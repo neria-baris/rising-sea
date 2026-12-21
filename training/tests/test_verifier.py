@@ -25,7 +25,8 @@ def prop(definition, ok=True):
 def cfg(**over):
     c = copy.deepcopy(schema.CONFIG)
     c["verifier"].update({"v2_backend": "a", "escalate_backend": "b", "v3_backend": "c",
-                          "v2_confidence": 0.8, "weights": {"v2": 0.5, "v3": 0.5}, "pass_threshold": 0.6})
+                          "v2_confidence": 0.8, "weights": {"v2": 0.5, "v3": 0.5}, "pass_threshold": 0.6,
+                          "escalate_batch": False})
     c["verifier"].update(over)
     return c
 
@@ -114,6 +115,19 @@ class CascadeTest(unittest.TestCase):
         self.assertAlmostEqual(r.stages["v2"]["score"], 1.0)
         self.assertTrue(all(i["escalated"] and i["first_label"] != i["label"] for i in r.stages["v2"]["items"]))
         self.assertAlmostEqual(r.cost, 4 * 0.01 + 4 * 0.1 + 0.05)
+
+    def test_batched_escalation_is_one_call(self):
+        def batch(prompt):  # answers every listed object by its name, like oracle()
+            lines = prompt.split("OBJECTS:")[1].split("Reply")[0].strip().splitlines()
+            return {"items": [{"i": int(l.split(".")[0]), "satisfies": l.split(". ", 1)[1].startswith("E"),
+                               "confidence": 0.9} for l in lines if l.strip()]}
+        a = backends.FakeJudge(decide=lambda q, o: ("no" if "<object>\nE" in q else "yes", 0.5), cost_per_call=0.01)
+        b = backends.FakeJudge(grade=batch, cost_per_call=0.1)
+        c = backends.FakeJudge(grade=GOOD, cost_per_call=0.05)
+        v = Verifier(cfg(escalate_batch=True), {"a": a, "b": b, "c": c})
+        r = v.verify(REC, prop(REF))
+        self.assertEqual((r.escalations, b.calls), (4, 1))
+        self.assertAlmostEqual(r.stages["v2"]["score"], 1.0)
 
     def test_confident_wrong_is_not_escalated(self):
         v, a, b, c = make(decide_a=lambda q, o: ("no", 0.99))

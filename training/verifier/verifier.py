@@ -106,6 +106,31 @@ class Verifier:
         item["correct"] = item["label"] == expected
         return item
 
+    def _v2_batched(self, definition, jobs):
+        """First pass on the decision judge item by item; all low-confidence items then go to the escalation
+        judge in one grading call (one call per proposal instead of one per item)."""
+        def first(j):
+            q = _read("v2_decide.md").replace("{definition}", definition).replace("{object}", j[0])
+            label, conf = self.judge(self.vc["v2_backend"]).decide(q, YES_NO)
+            return {"expected": j[1], "label": label, "confidence": round(conf, 3), "escalated": False}
+        with ThreadPoolExecutor(max_workers=max(1, self.cfg["workers"])) as ex:
+            items = list(ex.map(first, jobs))
+        unsure = [k for k, it in enumerate(items) if it["confidence"] < self.vc["v2_confidence"]]
+        if unsure:
+            listing = "\n".join(f"{n}. {jobs[k][0]}" for n, k in enumerate(unsure))
+            g = self.judge(self.vc["escalate_backend"]).grade(
+                _read("v2_batch.md").replace("{definition}", definition).replace("{objects}", listing))
+            answers = {a.get("i"): a for a in (g.get("items") or []) if isinstance(a, dict)} if isinstance(g, dict) else {}
+            for n, k in enumerate(unsure):
+                a = answers.get(n)
+                if a is not None and isinstance(a.get("satisfies"), bool):
+                    it = items[k]
+                    it.update(escalated=True, first_label=it["label"], label="yes" if a["satisfies"] else "no",
+                              escalated_confidence=round(backends._clip(a.get("confidence", 0.5)), 3))
+        for it in items:
+            it["correct"] = it["label"] == it["expected"]
+        return items
+
     def verify(self, record, proposal):
         v = schema.Verdict(record.id, proposal.sample_idx, 0.0, False)
         c0 = self._cost()
@@ -116,8 +141,11 @@ class Verifier:
         d = proposal.definition
         # V2
         jobs = [(o, "yes") for o in record.examples] + [(o, "no") for o in record.nonexamples]
-        with ThreadPoolExecutor(max_workers=max(1, self.cfg["workers"])) as ex:
-            items = list(ex.map(lambda j: self._v2_item(d, j[0], j[1]), jobs))
+        if self.vc.get("escalate_batch"):
+            items = self._v2_batched(d, jobs)
+        else:
+            with ThreadPoolExecutor(max_workers=max(1, self.cfg["workers"])) as ex:
+                items = list(ex.map(lambda j: self._v2_item(d, j[0], j[1]), jobs))
         v2 = sum(i["correct"] for i in items) / len(items) if items else 0.0
         v.escalations = sum(i["escalated"] for i in items)
         v.stages["v2"] = {"score": v2, "n": len(items), "escalations": v.escalations, "items": items}
