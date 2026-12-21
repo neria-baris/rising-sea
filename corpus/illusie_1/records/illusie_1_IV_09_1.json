@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_09#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 70,
+ "term": "A-homotopie (entre A-algèbres)",
+ "move": "Among equivalent formulations of a notion, keep the one built from limits, since it transports automatically to objects with extra algebraic structure.",
+ "guiding_question": "Which of the equivalent forms of my definition is still meaningful when the objects carry extra structure?",
+ "situation": "Simplicial rings and their modules are the working setting for deriving algebraic constructions. For simplicial modules, two maps can be compared through a chain-level deformation that respects the additive structure, and this comparison behaves well under the Dold–Puppe correspondence. Quillen's analogous comparison for simplicial rings uses path-type objects built from a cosimplicial interval. One wants to classify simplicial algebras up to a relation of this kind, so that algebras become a localization and resolutions of an algebra can be compared directly. The difficulty is that natural deformations of the underlying sheaves of sets do not respect addition or multiplication, and the interval-based cylinder is not itself an algebra, so it cannot serve as the carrier. What is missing is a notion P: a relation between parallel algebra morphisms that is defined inside the algebra category, reduces to the known comparison in the module case, and yields the localization and a factorization into an equivalence followed by a fibration. Construct such a notion and verify that it is an equivalence relation compatible with composition.",
+ "forbidden_terms": [
+  "A-homotopy",
+  "A-homotopie",
+  "homotopy",
+  "homotopie",
+  "algebra homotopy",
+  "A-homotopic"
+ ],
+ "reference": "For a simplicial ring A and parallel A-algebra morphisms u0, u1 : P → Q, an A-homotopy between them is an A-algebra morphism u : P → Hom_S(Δ(1), Q), where the right-hand side carries its natural A-algebra structure, such that d0∘u = u0 and d1∘u = u1. Thus u0 and u1 are related exactly when they are the two endpoint restrictions of a single A-algebra morphism into the internal path object of Q.",
+ "examples": [
+  "The identity morphism P → P paired with itself, witnessed by the degeneracy composite P → Hom_S(Δ(1), P) that is constant on the interval.",
+  "Two equal A-algebra morphisms u0 = u1 : A → Q, witnessed by the constant morphism A → Hom_S(Δ(1), Q) obtained from u0 by the degeneracy.",
+  "A pair of A-algebra morphisms P → Q that factor through a common A-algebra morphism P → Hom_S(Δ(1), Q) whose endpoint evaluations are the given two morphisms.",
+  "When Q is a constant simplicial A-algebra, the internal path object Hom_S(Δ(1), Q) is identified with Q, and the constant path gives a relation between u0 and itself."
+ ],
+ "nonexamples": [
+  "A pair of maps of underlying simplicial sets with the correct endpoints, where the connecting map is not an A-algebra morphism because it fails to respect addition or multiplication.",
+  "Two A-module maps related by a chain-level deformation in the module category, which does not give an A-algebra morphism into the path object of the algebra.",
+  "A candidate morphism into Hom_S(Δ(1), Q) whose endpoints d0 and d1 are not the given u0 and u1, so the boundary conditions fail."
+ ],
+ "old_notion": "A chain-level deformation of underlying simplicial modules, which does not respect the algebra structure.",
+ "leak": []
+}

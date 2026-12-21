@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_03#9",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 22,
+ "term": "filtration de Hodge d'une structure de Hodge réelle",
+ "move": "Keep the half of a decomposition that algebra can construct and recover the rest from a symmetry.",
+ "guiding_question": "Which part of my structure is algebraic and deforms well, and can it determine the rest?",
+ "situation": "Let V be a finite-dimensional real vector space whose complexification carries a decreasing filtration F, and fix an integer weight n. For smooth projective complex varieties, the cohomology in each degree is naturally such an object. Its classes can be represented by forms with prescribed numbers of holomorphic differentials, and Griffiths's periods vary holomorphically in families. The aim is to show that the filtration F, together with the real structure, determines a pure object of weight n, so that the complexification splits into pieces indexed by pairs (p, n-p) without choosing harmonic representatives. The difficulty is that the standard splitting comes from harmonic theory, which is analytic, does not obviously arise from algebraic constructions, and is not known to vary holomorphically in families. Over open varieties, the natural data should come from truncating a logarithmic de Rham complex, and one must then verify a transversality condition on the graded pieces of the weight filtration. What is missing is a notion P, attached to F and the real structure, that is algebraic, deforms well in families, and forces the splitting.",
+ "forbidden_terms": [
+  "Hodge filtration",
+  "filtration de Hodge",
+  "Hodge structure",
+  "structure de Hodge",
+  "Hodge",
+  "bigrading"
+ ],
+ "reference": "Let V be a real vector space of weight n, with complexification V_C = direct sum over p+q=n of V^{p,q}, where complex conjugation exchanges V^{p,q} and V^{q,p}. The Hodge filtration on V_C is the decreasing filtration F^p V_C = direct sum over p' >= p of V^{p', n-p'}, for each integer p.",
+ "examples": [
+  "H^1(E, R) for a complex elliptic curve E, weight 1: F^1 is the line of holomorphic 1-forms, and F^2 = 0.",
+  "R(-1), the real Tate structure of weight 2 with V_C = V^{1,1}: F^1 = V_C and F^2 = 0.",
+  "H^2(X, R) for a K3 surface X, weight 2: F^2 is the line of holomorphic 2-forms.",
+  "H^1(A, R) for a complex abelian variety A of dimension g, weight 1: F^1 has complex dimension g."
+ ],
+ "nonexamples": [
+  "A real line L in C^2 with conj(L) = L as the filtration F^1 of a weight-1 space: no splitting V_C = L + conj(L) exists.",
+  "On a nonzero weight-1 space, the filtration with F^0 = V_C and F^1 = 0: this forces V^{1,0} = 0, hence V_C = 0 by conjugation.",
+  "A filtration whose pieces are all conjugation-stable real subspaces, such as one coming from a real flag: the conjugate of each F^p equals F^p, so no pieces of type (p, n-p) are recovered."
+ ],
+ "old_notion": "The bigrading V_C = direct sum of V^{p,q}, the stronger datum from which the filtration is derived.",
+ "leak": []
+}

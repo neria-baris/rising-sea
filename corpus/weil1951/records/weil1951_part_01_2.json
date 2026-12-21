@@ -1,0 +1,34 @@
+{
+ "id": "weil1951_part_01#2",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 2,
+ "term": "idèles de k (group of ideles I_k)",
+ "move": "Assemble all local objects into one product restricted to be almost everywhere integral, and topologize it so that the integral part is open.",
+ "guiding_question": "Is there one object, with a good topology, that contains the data at every local site and every level of precision, instead of a family indexed by a chosen bound?",
+ "situation": "Let k be a global field, either a function field of a curve or a finite extension of Q. Each place v of k has a local field k_v, and k embeds diagonally into the collection of these local fields. Class field theory describes abelian extensions of k through quotients of a single arithmetic group, but the classical formulation works one modulus at a time. For each chosen bound m, one builds a separate ideal class group modulo m, and the groups for different bounds are related only by ad hoc maps. The full direct product of the local multiplicative groups is too large to be locally compact, so it cannot support the finiteness statements one wants. In the function field case, the local data at the points of a curve already suggests the right shape of the answer, but the number field case, with its archimedean places, does not fit the same pattern. What one wants is a notion P: a single group with a topology that contains every modulus-dependent group as a quotient by an open subgroup, is locally compact, admits a Haar measure, and turns the main finiteness and duality theorems into compactness statements about one quotient.",
+ "forbidden_terms": [
+  "idèles",
+  "ideles",
+  "idèle",
+  "idele",
+  "I_k",
+  "adèles",
+  "restricted product"
+ ],
+ "reference": "For a global field k, the group of ideles I_k is the set of families (a_v) with a_v in k_v^× for every place v and a_v in the unit group O_v^× for all but finitely many v, topologized so that the product of the O_v^× is an open subgroup. Equivalently, I_k is the restricted product of the k_v^× with respect to the O_v^×, and the quotient of I_k by the product of the O_v^× is discrete, so that I_k is a locally compact abelian group.",
+ "examples": [
+  "For k = Q: the family with a_2 = 2 at the prime 2, a_∞ = -1 at the real place, and 1 at every other place.",
+  "For k = Q: the diagonal image of the rational number 6, whose components are 6 at every place (principal, hence not a unit at finitely many places).",
+  "For k = F_q(t): the family equal to the uniformizer t - a at one finite point a and 1 at all other places.",
+  "For k = Q: the family equal to 1 at every finite place and a_∞ = 3 at the real place."
+ ],
+ "nonexamples": [
+  "The full product of all k_v^× over all places v, with no condition on the components: it is not locally compact.",
+  "The direct sum of the k_v^×, consisting of families with only finitely many nontrivial components: it has the wrong topology and lacks the open unit subgroup.",
+  "For k = Q: the family with a_p = p at every prime p, which fails to be a unit at almost all places."
+ ],
+ "old_notion": "The ray class group modulo a chosen conductor m, which is an ideal-theoretic quotient that requires a new group for each m.",
+ "leak": []
+}

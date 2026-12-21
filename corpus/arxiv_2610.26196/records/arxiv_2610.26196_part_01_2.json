@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26196_part_01#2",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 4,
+ "term": "multiring category",
+ "move": "Keep only the property that makes the operation commute with taking invariants, and add the stronger axioms as separate layers.",
+ "guiding_question": "Which single property of my operation makes it pass to homology, and which extra properties are needed only later?",
+ "situation": "Consider finite-dimensional modules over a Hopf algebra H over a field k, with tensor product taken over k. This abelian monoidal category has a unit, duals, and finite-dimensional Hom spaces, and its derived category carries a tensor product whose cohomology can be computed by a Künneth formula. The goal is to identify a broader class of abelian monoidal categories, containing examples such as representations of quantized Borel algebras and quantized function algebras of groups, for which the same cohomological computations remain valid. Current results rely on the full set of finite tensor axioms, including rigidity, a simple unit, and finiteness of Hom spaces, although the cohomological arguments use far less. One would like to isolate a notion P that suffices for the tensor product to pass to derived categories and for the Künneth formula to hold, and to determine which further properties are needed only for later statements such as additivity of amplitude bounds. What is missing is a precise accounting of which structural condition each step of this argument actually uses.",
+ "forbidden_terms": [
+  "multiring category",
+  "multiring",
+  "multitensor category",
+  "multitensor",
+  "biexact",
+  "ring category",
+  "catégorie multianneau"
+ ],
+ "reference": "A multiring category over k is a k-linear abelian monoidal category whose tensor product is k-bilinear and exact in each variable separately (biexact). No rigidity, simple unit, or finiteness of Hom spaces is required. A multitensor category is a multiring category that is also rigid.",
+ "examples": [
+  "Vect_k: all k-vector spaces, finite- or infinite-dimensional, with the tensor product over k (not rigid).",
+  "Finite-dimensional modules over a finite-dimensional Hopf algebra over k, with tensor product over k (a finite tensor category, hence multitensor).",
+  "Vect_k × Vect_k with componentwise tensor product, where the unit decomposes as a pair.",
+  "All comodules over a Hopf algebra over a field k, with tensor product over k (abelian because k is a field)."
+ ],
+ "nonexamples": [
+  "Modules over k[x] with tensor product over k[x]: k-linear and abelian, but tensoring is not exact in each variable (Tor terms appear).",
+  "Finitely generated projective modules over k[x] with tensor product over k: monoidal and k-linear, but not abelian."
+ ],
+ "old_notion": "finite tensor category (simple unit, rigidity, finite-dimensional Hom spaces)",
+ "leak": []
+}

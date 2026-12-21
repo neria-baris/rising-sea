@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_13#3",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": 101,
+ "term": "Z{t}-complexe de De Rham d'un ensemble simplicial",
+ "move": "Enlarge the coefficient ring by exactly the formal operations needed for a characteristic-zero construction to exist integrally, and add an auxiliary grading that isolates the correct answer.",
+ "guiding_question": "Which single operation that my construction relies on is unavailable over the coefficients I really need, and can I adjoin it formally while keeping a grading that tracks what I adjoined?",
+ "situation": "Let A be a coefficient ring and let X be a space whose cohomology we want to model. For a fixed prime ℓ, the aim is a graded commutative differential model of X with coefficients in Z/ℓ^n that is compatible with reduction in n and passage to limits, from which a rational homotopy type over Q_ℓ can be read off. A model example exists over the rationals: polynomial forms on a triangulated space, required to restrict compatibly to faces and taken relative to the sum of barycentric coordinates, give a commutative model with the expected cohomology. Integrating polynomials in that setting requires division, which is unavailable for integral coefficients or coefficients modulo ℓ^n. Ordinary cochain complexes fail to be commutative. One wants a functor from spaces to graded commutative algebras that works integrally, respects coefficient reduction, and carries a grading recording which generators were introduced, so that cohomology can be computed degree by degree. What is missing is a notion P: a way of adjoining the operation needed for the Poincaré lemma over a ring lacking the relevant divisions, together with a weight record of what was adjoined. Establish whether such a notion P exists and yields the expected finiteness and comparison results.",
+ "forbidden_terms": [
+  "Z{t}",
+  "de Rham",
+  "complexe de De Rham",
+  "de Rham complex",
+  "Z{t}-complex",
+  "simplicial",
+  "Ω(X, A)"
+ ],
+ "reference": "For a simplicial set X and a ring A, the object Ω(X, A) is the bigraded complex whose (i,p)-component is the set of simplicial maps from X to the (i,p)-bihomogeneous part of the simplicial DG algebra Ω_Δ ⊗ A, that is, Ω(X, A) = Hom(X, Ω_Δ ⊗ A). Here Ω_Δ is built from the simplex coordinates t with divided powers, so that integration of t^(n-1) remains defined over Z, and the extra t-grading records the weight of each form.",
+ "examples": [
+  "X = Δ^1 (the standard 1-simplex) with A = Q: recovers the rational polynomial-form model of an interval.",
+  "X a finite simplicial set with A = Z: an integral model whose cohomology matches the ordinary cohomology of X.",
+  "X a finite simplicial set with A = Z/ℓ^n: the mod ℓ^n model used to build ℓ-adic invariants.",
+  "X = Δ^n with A = Z and the t-grading kept: each weight piece is separately computable."
+ ],
+ "nonexamples": [
+  "Ordinary normalized cochains of X with Z coefficients: the cochain algebra is not commutative.",
+  "Polynomial forms over Z without divided powers in t: the Poincaré lemma fails because integration needs division by n.",
+  "The same construction with the t-grading collapsed: the weight record is lost, so degree-by-degree cohomology cannot be read off."
+ ],
+ "old_notion": "Sullivan-style polynomial forms on a simplicial complex with rational coefficients, which require division by integers.",
+ "leak": []
+}

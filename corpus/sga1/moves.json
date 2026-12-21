@@ -1,0 +1,445 @@
+{
+ "moves": [
+  {
+   "name": "Define by the one property the proof consumes",
+   "trigger": "A standing hypothesis excludes cases you need, yet the argument uses only one of its consequences. Basis: mostly inferred from comparing hypotheses with proofs; stated or shown for flatness and fibre functors.",
+   "guiding_question": "Which single consequence of my strong hypothesis does the proof really use, and what is the whole class of things that has it?",
+   "template": "Argument under strong hypothesis H, plus its one used consequence P → the class 'all objects or maps with P', with the old theorem restated for it.",
+   "how": "Flat modules are those for which tensoring stays exact, which is all that free or split modules were used for. Submersive maps keep only the quotient topology, so open-set descent covers proper and flat coverings at once. A fibre functor keeps only the exactness and conservativity of taking the fibre at a base point. Universally open morphisms keep only the topological lifting that point counting needs.",
+   "modern_lens": "Barr–Beck: exactness plus conservativity is what makes descent work. Acyclic objects for a derived functor follow the same pattern.",
+   "evidence": [
+    "sga1_IV_01#1",
+    "sga1_IX_01#2",
+    "sga1_V_03#2",
+    "sga1_I_03#2",
+    "sga1_VIII_01#2"
+   ]
+  },
+  {
+   "name": "Demand the property after every change of base",
+   "trigger": "The argument moves to another base (a bigger field, an overlap, a fibre product) and then uses a property that need not survive the move. Basis: inferred for most events; universal injectivity and radicial are given with the base-change form in their definitions.",
+   "guiding_question": "Over which other contexts does my argument silently reuse this property, and what destroys it there?",
+   "template": "Fragile property P → 'universally P': P holds after every admissible change of context.",
+   "how": "Universally open and universally submersive force stability by construction. A separable scheme requires reducedness after every field extension, because reducedness alone is lost over imperfect fields. Universal injectivity replaces plain injectivity to make a smoothness criterion true. Composite: usually applied after 'the consumed property' has been isolated.",
+   "modern_lens": "The 'geometrically P' and 'universally P' closures; these are the coverings of h- and v-type topologies.",
+   "evidence": [
+    "sga1_I_03#2",
+    "sga1_IX_01#3",
+    "sga1_X_01#1",
+    "sga1_II_01#6",
+    "sga1_I_01#8",
+    "sga1_VIII_02#2"
+   ]
+  },
+  {
+   "name": "Add the independent condition that excludes the bad example",
+   "trigger": "A candidate notion admits a degenerate example where information is lost or a theorem fails. Basis: stated for the node (étale) and for quasi-compactness; shown or inferred for the others.",
+   "guiding_question": "Which example satisfies my definition and still misbehaves, and what separate condition rules out exactly that?",
+   "template": "Weak notion N + counterexample → N and C, where C is checked independently and both halves keep their permanence properties.",
+   "how": "Unramified plus flat gives étale (the double point). Étale plus finite gives a covering (sheets no longer disappear). Faithfully flat plus quasi-compact excludes the sum of all local rings. Finite plus 'every component dominates' excludes material hidden over the boundary. The projecting cone works in reverse: it keeps fibres nice and breaks flatness to show a global hypothesis cannot be dropped.",
+   "modern_lens": "Formally étale = unique infinitesimal lifting; the added conditions are finiteness or continuity axioms of a topology.",
+   "evidence": [
+    "sga1_I_01#5",
+    "sga1_I_01#6",
+    "sga1_VIII_01#3",
+    "sga1_XII_02#1",
+    "sga1_XI_01#12"
+   ]
+  },
+  {
+   "name": "Relativize: member property on every fibre, plus continuity",
+   "trigger": "A property is understood for one object over a point, but the theorem concerns a varying family. Basis: inferred (shown in the equivalent criteria for unramifiedness).",
+   "guiding_question": "What must each member satisfy, and what condition on how members vary makes the pointwise checks enough?",
+   "template": "Property P of one object → family property: continuity of variation (flatness or finiteness) plus P, in stable form, on every fibre.",
+   "how": "Unramified imposes separability fibre by fibre. An étale cover is a continuously varying family of finite separable algebras. A separable morphism is flat with fibres reduced after any extension, exactly what the étaleness of the Stein factorization consumes. Relative normal crossings asks every stratum to be smooth over the base. Composite of 'stable under base change' and 'conjunction of conditions'.",
+   "modern_lens": "Flatness with geometric fibre conditions; in the proper case π0 of the fibres forms a local system.",
+   "evidence": [
+    "sga1_I_01#3",
+    "sga1_I_01#6",
+    "sga1_X_01#2",
+    "sga1_XIII_03#2"
+   ]
+  },
+  {
+   "name": "Locally the standard model, with 'local' as a chosen parameter",
+   "trigger": "Objects visibly behave like a simple model but are not globally or literally equal to it, or fall outside the range where the notion was defined. Basis: stated (formal smoothness, non-noetherian étale); inferred or shown (smooth, torsor).",
+   "guiding_question": "What is the model case, and after which harmless change of viewpoint does every good object look like it?",
+   "template": "Model M + class of admissible localizations L → objects that become M (or are pulled back from a tame instance) after some map in L.",
+   "how": "Smooth = locally étale over affine space. Formally smooth = a power series algebra after a finite free extension that absorbs the residue field. Étale without noetherian hypotheses = locally pulled back from the noetherian case. A torsor = trivial after a base change along which descent works, with that class left as a parameter. Tameness of objects in a stack is tested through local trivializations. Formal permanence comes almost free.",
+   "modern_lens": "Sites and topoi make the class of local maps explicit; noetherian approximation systematizes the pullback-from-tame-case form.",
+   "evidence": [
+    "sga1_II_01#1",
+    "sga1_III_01#1",
+    "sga1_IX_01#1",
+    "sga1_XI_01#16",
+    "sga1_XIII_03#8"
+   ]
+  },
+  {
+   "name": "Rewrite a pointwise condition intrinsically",
+   "trigger": "A condition is phrased with points, roots or coordinates that stop being meaningful or stable when the setting changes. Basis: inferred for the need; the equivalent intrinsic forms are shown.",
+   "guiding_question": "Can my condition be written as an identity, a vanishing, or a property of a canonical map, so that it spreads and transports?",
+   "template": "Condition on points or elements → equivalent condition on the structure itself (identity between defining data, canonical map, diagonal).",
+   "how": "Distinct roots becomes (F,F') = the unit ideal, checkable on the closed fibre. Unramified becomes Ω¹ = 0 or an open diagonal. Applying 'regular embedding' to the diagonal gives a chart-free notion, differential smoothness. Separatedness is recalled as a property of the diagonal.",
+   "modern_lens": "Cotangent complex and infinitesimal lifting criteria; the 'diagonal trick' turns any class of maps into a property of objects.",
+   "evidence": [
+    "sga1_I_02#1",
+    "sga1_I_01#3",
+    "sga1_II_03#1",
+    "sga1_VIII_02#3"
+   ]
+  },
+  {
+   "name": "Good means the canonical comparison map is an isomorphism",
+   "trigger": "You want to say 'independent', 'free' or 'transitive' without choosing elements or assuming that any exist. Basis: inferred for the need; the equivalences are stated.",
+   "guiding_question": "What free or product-shaped model maps canonically onto my structure, and are the good cases exactly those where that map is invertible?",
+   "template": "Structure + canonical map from its free model → the property 'the map is an isomorphism'.",
+   "how": "Regular generators: the polynomial ring over A/J maps isomorphically to the associated graded. Formal principal homogeneity: P×G → P×P is an isomorphism, meaningful even when P has no points and in any category.",
+   "modern_lens": "Pseudo-torsors; degeneration to the normal cone.",
+   "evidence": [
+    "sga1_II_02#2",
+    "sga1_III_02#1",
+    "sga1_V_01#6",
+    "sga1_XI_01#14",
+    "sga1_V_03#8"
+   ]
+  },
+  {
+   "name": "Separate the shape of the solution set from existence",
+   "trigger": "Solutions are non-canonical and may not exist locally or globally. Basis: inferred (the text flags non-canonicity as essential).",
+   "guiding_question": "What can I say about all solutions before knowing there is one: what acts on them, freely and transitively?",
+   "template": "Problem with possibly empty solution set → group of differences acting on it (pseudo-torsor), then existence added as a second condition.",
+   "how": "The difference of two extensions of a map is a derivation whether or not extensions were constructed, so the action is unconditional. Adding local nonemptiness gives a torsor and therefore one class in H¹ whose vanishing gives a global solution. The same two-step definition reappears in Galois categories and over schemes.",
+   "modern_lens": "Fibres of a deformation problem are empty or torsors; torsors are maps to a classifying stack BG.",
+   "evidence": [
+    "sga1_III_02#1",
+    "sga1_III_02#2",
+    "sga1_V_03#9",
+    "sga1_XI_01#14",
+    "sga1_XI_01#16"
+   ]
+  },
+  {
+   "name": "Turn the incompatibility of choices into an obstruction class",
+   "trigger": "Local solutions exist and are locally equivalent but cannot be glued canonically, or a map is onto only locally. Basis: stated for lifting of schemes; shown for connecting maps.",
+   "guiding_question": "If I make all the local choices, where does their disagreement live, and which part survives every change of choice?",
+   "template": "Local solutions + choices → defect on overlaps, modulo changes of choice → canonical class that vanishes iff a global solution exists.",
+   "how": "Lifting smooth schemes: the failure of transitivity of the chosen isomorphisms is a 2-cocycle in H², with solutions classified by H¹. A torsor gives a class in H¹. Exactness of group schemes is defined so that the fibre over a section is a torsor, which yields the connecting map. Composite with the previous move, one level higher.",
+   "modern_lens": "Abelian gerbes (Giraud) and the Ext degrees of the cotangent complex: automorphisms, solutions, obstructions.",
+   "evidence": [
+    "sga1_III_03#1",
+    "sga1_III_02#2",
+    "sga1_XI_02#3",
+    "sga1_XI_02#2"
+   ]
+  },
+  {
+   "name": "Define by the maps into or out of it; construct later",
+   "trigger": "The wanted object needs choices or a recipe that does not exist in the generality at hand. Basis: stated for quotients; inferred or shown for pullback and analytification.",
+   "guiding_question": "Can I say what a map into or out of the desired object is, from test objects I understand, and only then ask that it exist?",
+   "template": "Wanted construction → functor of maps it should have → its representing object, with existence proved by closure from basic cases.",
+   "how": "A quotient represents invariant maps. An inverse image is a cartesian arrow. The analytic space of a scheme is universal among analytic spaces mapping to it, built from the affine line, products, subobjects and gluing; functoriality and products then follow formally. Effective epimorphism characterizes a cover as recovering the base from its overlaps.",
+   "modern_lens": "Representability and adjoints; the same universal property defines other analytifications; stacks keep the functor when no object exists.",
+   "evidence": [
+    "sga1_V_01#1",
+    "sga1_VI_02#4",
+    "sga1_XII_01#1",
+    "sga1_VIII_02#5"
+   ]
+  },
+  {
+   "name": "Replace a chosen operation by an existence property",
+   "trigger": "An operation is defined only up to unique isomorphism, and composing chosen versions piles up coherence data. Basis: shown and stated (cleavages make the theory heavy).",
+   "guiding_question": "Which of my operations is really a choice among uniquely isomorphic results, and can a property of arrows replace the choice and its coherences?",
+   "template": "Operations f* with coherence isomorphisms → existence and closure of universal arrows in one total object; morphisms must preserve those arrows.",
+   "how": "Inverse image becomes any object carrying a cartesian arrow. A fibred category is existence plus closure under composition. A cartesian functor preserves those arrows, giving compatibility with pullback without ever choosing one.",
+   "modern_lens": "Straightening and unstraightening; choices form a contractible space.",
+   "evidence": [
+    "sga1_VI_02#5",
+    "sga1_VI_02#8",
+    "sga1_VI_02#6",
+    "sga1_VI_05#1"
+   ]
+  },
+  {
+   "name": "Package a family as one object over its parameter space",
+   "trigger": "Data live over many bases, or an invariant is recomputed separately at each point, and relations between indices cannot be expressed. Basis: stated for fibred categories; inferred for the jet and relative π1 cases.",
+   "guiding_question": "Can my indexed collection be a single object with a map to the index, such that fibres recover the members and compatible families are its sections?",
+   "template": "Members X_s with transport → total object X → S; member = pullback to s; coherent family = structure-preserving section; single version at the universal point.",
+   "how": "A category over a base holds objects over all bases; its cartesian sections are descent data; quasi-coherent modules with pullback form one such object, so descent becomes one sentence. Principal parts do Taylor expansion at a variable point. The relative fundamental group is a group over the base whose fibres are the fibrewise groups.",
+   "modern_lens": "Grothendieck construction, limits as sections, lisse sheaves of groups.",
+   "evidence": [
+    "sga1_VI_01#8",
+    "sga1_VI_02#7",
+    "sga1_VIII_01#1",
+    "sga1_II_03#2",
+    "sga1_XIII_07#1"
+   ]
+  },
+  {
+   "name": "Upgrade morphisms and test them under restriction",
+   "trigger": "A naive notion of map or equivalence between families fails to restrict to members, or a bare set of maps forgets isomorphisms the classification needs. Basis: shown (naive equivalence is not stable) and inferred.",
+   "guiding_question": "What must a map preserve to act on each member, do my maps have maps between them, and does my equivalence survive every restriction?",
+   "template": "Families → maps commuting with projections, comparisons invisible on the base, forming a category; equivalence = equivalence after every base change.",
+   "how": "E-functors, vertical natural transformations, the Hom category over E and E-equivalences are built in this order. The last is characterized fibrewise and by base change.",
+   "modern_lens": "The 2-category of objects over a base; isofibrations make strict fibres correct.",
+   "evidence": [
+    "sga1_VI_01#9",
+    "sga1_VI_01#10",
+    "sga1_VI_01#12",
+    "sga1_VI_02#2"
+   ]
+  },
+  {
+   "name": "Widen 'localization' to any map that preserves and detects",
+   "trigger": "The available notion of locality is too coarse to trivialize or glue the objects. Basis: inferred for the need; the split-case reduction is shown.",
+   "guiding_question": "Along which changes of setting can I verify a statement and legitimately bring the answer back, ideally reaching a trivial case?",
+   "template": "Restriction to subsets → pullback along any map that both preserves and reflects the relevant exactness.",
+   "how": "Base change is redefined as a fibre product along an arbitrary map. Faithful flatness is exact plus faithful; base changing by the cover itself produces a section, where descent is automatic. These maps then serve as the localizations for torsors and for cohomology. Composite with 'consumed property' and 'stable under base change'.",
+   "modern_lens": "Grothendieck topologies; comonadic descent; descendability.",
+   "evidence": [
+    "sga1_VI_01#13",
+    "sga1_IV_01#3",
+    "sga1_VIII_01#2",
+    "sga1_XI_02#4"
+   ]
+  },
+  {
+   "name": "Re-encode the problem into a form already solved",
+   "trigger": "A theorem covers one kind of object and the target is another that can be written in terms of it. Basis: stated or shown.",
+   "guiding_question": "Can my hard objects be written as easy objects with extra structure, or my problem as an instance of another universal problem, respecting the operation I control?",
+   "template": "Hard object or datum → equivalent encoding (easy object + operations, relation, action, degenerate stack) → apply the existing theorem and translate back.",
+   "how": "Affine spaces become algebras, so module descent applies. A descent datum becomes an equivalence relation and effectivity a quotient problem. A sheaf of sets becomes a discrete stack so one definition of properness covers both. A group with monodromy becomes a finite étale group over the base.",
+   "modern_lens": "Algebra objects descend with any symmetric monoidal stack.",
+   "evidence": [
+    "sga1_VIII_01#7",
+    "sga1_VIII_03#4",
+    "sga1_XIII_01#6",
+    "sga1_XIII_07#1"
+   ]
+  },
+  {
+   "name": "Restrict to pieces that carry the extra structure",
+   "trigger": "A theorem solves the local or simple case, but arbitrary local pieces do not inherit the symmetry or gluing data. Basis: inferred; criteria shown.",
+   "guiding_question": "Which local pieces are closed under the symmetry, so that each can be solved on its own and then glued?",
+   "template": "Object with structure → cover by stable pieces of the solvable type → solve piecewise and assemble; the existence of such a cover becomes the criterion.",
+   "how": "Effectivity of descent reduces to a cover by stable affines, automatic for radicial maps. Admissible actions are those with invariant affine charts, checked orbit by orbit. The same orbit condition settles finite locally free descent.",
+   "modern_lens": "Open substacks of the quotient; when no such cover exists, enlarge to algebraic spaces.",
+   "evidence": [
+    "sga1_VIII_03#2",
+    "sga1_VIII_03#3",
+    "sga1_V_01#2",
+    "sga1_VIII_03#5"
+   ]
+  },
+  {
+   "name": "Turn a theorem's conclusion into a definition, level by level",
+   "trigger": "A desired equivalence or theorem holds beyond its usual hypotheses, or only partly. Basis: shown and stated.",
+   "guiding_question": "Which conclusion do I use downstream, can it be split into injective, bijective and higher parts, and for which pairs (map, coefficients) does each hold?",
+   "template": "Theorem 'H implies comparison map is an equivalence' → graded class: comparison faithful / fully faithful / equivalence, stably under base change.",
+   "how": "Descent morphism names full faithfulness and effective descent adds essential surjectivity. Cohomological properness in dimensions -1, 0, 1 turns the proper base change conclusion into a property of (coefficients, map), which then composes and passes through dévissage. Effective epimorphism and effective equivalence relation are the same pattern.",
+   "modern_lens": "Prestack versus stack; Beck–Chevalley conditions; truncation levels of a comparison map.",
+   "evidence": [
+    "sga1_VIII_02#7",
+    "sga1_VIII_03#5",
+    "sga1_XIII_01#5",
+    "sga1_VIII_03#4"
+   ]
+  },
+  {
+   "name": "Lift a gluing diagram into an abstract axiom",
+   "trigger": "Diagram chases keep using one exactness fact about a covering, independent of how the diagram arose. Basis: inferred from the stability checks that follow the definitions.",
+   "guiding_question": "Which exactness of my gluing diagram does the argument use, how many overlap levels does it need, and do my functors preserve it?",
+   "template": "Concrete covering diagram → abstract diagram with coherence data: unique lifting of compatible maps (two levels), compatible objects with cocycle (three).",
+   "how": "Exact diagrams of stacks keep the comparison isomorphisms as data and are preserved by direct and inverse image, so properness transfers along them.",
+   "modern_lens": "Truncated 2-limits; descent along Čech nerves and hypercovers.",
+   "evidence": [
+    "sga1_XIII_02#1",
+    "sga1_XIII_02#2"
+   ]
+  },
+  {
+   "name": "Reconstruct the symmetry object from what observations preserve",
+   "trigger": "The classical construction of an invariant (loops, paths, a universal object) is unavailable, but the objects it classified and their observable values still exist. Basis: inferred for the gap; the construction is shown.",
+   "guiding_question": "What did my classical invariant classify, and what is the group of all transformations of the observations commuting with every map between those objects?",
+   "template": "Category of objects + observation functor F → Aut(F), with objects equivalent to its continuous representations.",
+   "how": "The fundamental group is Aut of the fibre functor; verifying the axioms for étale covers gives π1 of a scheme, covering both Galois groups and topological coverings. The tame group is obtained the same way.",
+   "modern_lens": "Tannakian reconstruction; points of a topos.",
+   "evidence": [
+    "sga1_V_02#4",
+    "sga1_V_04#6",
+    "sga1_XIII_03#7"
+   ]
+  },
+  {
+   "name": "Axiomatize once, then feed new instances",
+   "trigger": "A reconstruction argument uses only a few closure properties, and other classes of objects have them. Basis: shown (the axioms are verified and the theorem applied).",
+   "guiding_question": "Which few properties suffice to rebuild the structure, and which other classes of objects, including subclasses of mine, satisfy them?",
+   "template": "Proof about one example → axioms (auxiliary choices only required to exist) → verify for a new class → receive its symmetry group.",
+   "how": "Galois category is the named class. Étale covers, tame covers, covers with compatible group action and slices each get a fundamental group with no new construction. Non-connected bases lead to the multi-Galois variant. Composite: tame π1 = boundary condition + closure check + this theorem + pro-object.",
+   "modern_lens": "Locally constant objects of a topos; Noohi groups for the infinite case.",
+   "evidence": [
+    "sga1_V_03#1",
+    "sga1_V_04#6",
+    "sga1_XIII_03#6",
+    "sga1_IX_03#3",
+    "sga1_V_04#9"
+   ]
+  },
+  {
+   "name": "Read a presentation off the gluing data",
+   "trigger": "Objects over a glued or quotient space are described by local objects with extra data, but no group yet acts on them. Basis: shown.",
+   "guiding_question": "In the data defining an object, which symbols act as operators and which conditions as relations, and what universal object do they present?",
+   "template": "Local symmetry groups + gluing bijections + compatibilities → generators and relations, completed in the category where representations live.",
+   "how": "Van Kampen for π1: the gluing bijections become generators, equivariance and cocycle conditions relations, followed by a profinite completion that respects local topologies. For a quotient by a finite group, an extension of the group by π1 is formed and the inertia images are killed.",
+   "modern_lens": "Colimits of profinite groupoids; descent for étale homotopy types.",
+   "evidence": [
+    "sga1_IX_02#1",
+    "sga1_IX_03#3"
+   ]
+  },
+  {
+   "name": "Obtain the universal object as a system of approximations",
+   "trigger": "The universal object that would represent everything does not exist among finite or admissible objects. Basis: stated.",
+   "guiding_question": "Is there a compatible system of approximations that represents the same functor?",
+   "template": "Non-representable functor → pro-object representing it → properties and automorphisms of the functor read on the system.",
+   "how": "The fundamental pro-object plays the universal cover, and its comparison gives independence of base point. The tame universal cover is built identically. Composite with the observation-group move.",
+   "modern_lens": "Pro-étale sites make the limit a genuine object.",
+   "evidence": [
+    "sga1_V_03#3",
+    "sga1_V_04#7",
+    "sga1_XIII_03#7"
+   ]
+  },
+  {
+   "name": "Find a cofinal family with maximal or explicit symmetry",
+   "trigger": "An invariant is a limit over all test objects, too unwieldy to compute or to organize into groups. Basis: shown.",
+   "guiding_question": "Is there a small family of especially symmetric or explicit test objects through which all others factor?",
+   "template": "Limit over all objects → cofinal subfamily (self-trivializing or given by formulas) → limit of their symmetry groups.",
+   "how": "Galois objects are obtained by adjoining all solutions at once. Multiplication by n is cofinal among isogenies, giving the Tate module. Kummer covers dominate all tame covers locally, giving an explicit product of Z_l(1).",
+   "modern_lens": "Self-trivializing torsors in any topos.",
+   "evidence": [
+    "sga1_V_02#3",
+    "sga1_XI_01#9",
+    "sga1_XIII_08#1"
+   ]
+  },
+  {
+   "name": "Keep all the choices, or add a marking to kill the ambiguity",
+   "trigger": "Identifications are defined only up to conjugacy or non-unique isomorphism, which blurs functoriality or classification. Basis: stated for the groupoid; inferred for pointing.",
+   "guiding_question": "Should I keep every choice with its isomorphisms (to stay canonical), or mark one (to make correspondences exact)?",
+   "template": "Choice-dependent invariant → groupoid of all choices; or objects + marked point → rigid lattice or honest action.",
+   "how": "The fundamental groupoid removes the base point. Pointed connected objects correspond exactly to open subgroups. A section of the family turns an outer action into a genuine one, which allows the relative fundamental group.",
+   "modern_lens": "Gerbes versus rigidification (level structures).",
+   "evidence": [
+    "sga1_V_03#5",
+    "sga1_V_03#6",
+    "sga1_V_04#1",
+    "sga1_XIII_07#1"
+   ]
+  },
+  {
+   "name": "Shrink to the local symmetry at a point",
+   "trigger": "A global symmetry does not tell what happens where a property fails. Basis: inferred; surjection onto residue automorphisms is given in the text.",
+   "guiding_question": "Which symmetries fix this point, which of them are invisible after passing to geometric test points, and what does their size tell me?",
+   "template": "Global group + point → stabilizer → subgroup acting trivially on the point's data → criterion for good behaviour.",
+   "how": "Decomposition group, then inertia, redefined as the plain stabilizer of a geometric point so that it is invariant under base change. Tameness is then a condition on the order of inertia, closed under subobjects and products.",
+   "modern_lens": "Inertia stack; trivial inertia means a torsor.",
+   "evidence": [
+    "sga1_V_01#3",
+    "sga1_V_01#4",
+    "sga1_XIII_03#1"
+   ]
+  },
+  {
+   "name": "Tame the class by a local condition at the bad locus",
+   "trigger": "A theorem or finiteness fails only because of wild behaviour near a boundary. Basis: inferred (the text shows the theorem for the restricted class and calls its definition technical).",
+   "guiding_question": "Where exactly does the counterexample live, and what is the weakest local condition there that excludes it while keeping all the harmless objects?",
+   "template": "Ill-behaved invariant → condition at generic boundary points → sub-invariant and subclass closed under the structural operations.",
+   "how": "Tame algebras give tame sheaves, tame H¹, tame covers and then a tame fundamental group. The restriction is local at the divisor and not a global prime-to-p condition on orders. Base change and finite generation are recovered.",
+   "modern_lens": "Kummer log étale topology makes tame covers honestly étale: change the notion of space.",
+   "evidence": [
+    "sga1_XIII_03#1",
+    "sga1_XIII_03#4",
+    "sga1_XIII_03#5",
+    "sga1_XIII_08#1"
+   ]
+  },
+  {
+   "name": "Control an object by its generic part",
+   "trigger": "Good global objects seem determined by their restriction to a dense or generic part, but extensions can be ambiguous or ramified. Basis: stated for normal bases; inferred for analytic covers.",
+   "guiding_question": "Is my object recovered from its generic data by a canonical reconstruction, which data arise this way, and what rules out spurious extensions?",
+   "template": "Objects → faithful restriction to generic data → define the essential image (or forbid components supported on the missing part).",
+   "how": "Étale covers of a normal base are normalizations in function algebras, so unramified algebras over the field are defined as those coming from them, with products allowed for base change. Finite analytic covers require every component to dominate.",
+   "modern_lens": "Surjection from the generic π1 with inertia as kernel; purity and intermediate extension.",
+   "evidence": [
+    "sga1_I_03#1",
+    "sga1_XII_02#1"
+   ]
+  },
+  {
+   "name": "Compare through an ambient object equivalent to one side",
+   "trigger": "Two objects have no direct map, though both map into a larger one. Basis: inferred gap; the diagram construction is shown.",
+   "guiding_question": "Is there a larger object containing both, in which one of them is indistinguishable from the whole for my invariant?",
+   "template": "A → X ← B with B → X invertible on invariants → specialization map from A to B, up to the recorded choices.",
+   "how": "Over a complete base the special fibre carries the π1 of the whole family, giving specialization from any other fibre, surjective under separability. Exposé XIII repeats the construction for prime-restricted and tame groups.",
+   "modern_lens": "Cospans with an invertible leg; nearby cycles.",
+   "evidence": [
+    "sga1_X_01#3",
+    "sga1_XIII_04#1"
+   ]
+  },
+  {
+   "name": "Enlarge the class until the operation closes or the invariant stops jumping",
+   "trigger": "An operation leaves the class, or an invariant drops at special parameters because part of the structure is invisible. Basis: stated for the jumping π1 and universes; inferred for constructible sets.",
+   "guiding_question": "What is the smallest larger class closed under my operations, or which finer object keeps what was lost?",
+   "template": "Class or invariant + escaping operation or jump → enlarged class that is closed or of constant size + a test that recovers the old property.",
+   "how": "Constructible sets are stable under images, and openness returns via generizations. Allowing infinitesimal finite groups keeps torsion kernels of constant degree (a proposed true fundamental group). A universe is a set closed under all intended constructions.",
+   "modern_lens": "Definable sets and quantifier elimination; Nori's fundamental group scheme.",
+   "evidence": [
+    "sga1_IV_02#1",
+    "sga1_XI_01#11",
+    "sga1_VI_01#2"
+   ]
+  },
+  {
+   "name": "Use the natural coefficient object and present it by an exact sequence",
+   "trigger": "Classical case-by-case theories need special hypotheses only to identify coefficients with a familiar object, or fail for some of them. Basis: stated (hypotheses become unnecessary; Kummer says nothing at p).",
+   "guiding_question": "Which hypotheses only serve an identification, what is the natural object, and can I write it as the kernel of a surjective self-map whose cohomology I know?",
+   "template": "Coefficient K → natural form of K as kernel of u: G → G′ (surjective in the local sense) → classification of K-torsors from the long exact sequence.",
+   "how": "μn replaces Z/n, removing the roots-of-unity hypothesis. id − Frobenius on the additive group gives Artin–Schreier; the kernel of Frobenius gives αp. Composite with the torsor definition of exactness.",
+   "modern_lens": "Tate twists; Lang isogenies; Frobenius modules.",
+   "evidence": [
+    "sga1_XI_02#8",
+    "sga1_XI_03#1",
+    "sga1_XI_03#2",
+    "sga1_XI_02#3"
+   ]
+  },
+  {
+   "name": "Unify parallel computations through duality and one universal object",
+   "trigger": "Several similar classifications use unrelated methods, and one case appears to escape the common machinery. Basis: stated.",
+   "guiding_question": "Is there a duality on coefficients that makes every case 'maps from the dual into one object'?",
+   "template": "Case-by-case results for coefficients G → Torsors(G) = Hom(D(G), U) for one universal object U.",
+   "how": "Cartier duality and the Picard scheme absorb both Kummer and Artin–Schreier theory, once the infinitesimal parts of Pic are kept. Composite with the previous move and with enlargement to infinitesimal groups.",
+   "modern_lens": "Flat duality for commutative group stacks.",
+   "evidence": [
+    "sga1_XI_03#3",
+    "sga1_XI_02#8",
+    "sga1_XI_03#1"
+   ]
+  },
+  {
+   "name": "Weaken a model identification to what still yields the invariant",
+   "trigger": "Objects are only covered or probed by a well-understood model, so arguments that need an isomorphism with it do not apply. Basis: shown for unirationality; rational connectedness is a 2003 addition, not part of the original seminar.",
+   "guiding_question": "Do I need the object to be the model, or only to receive a dominant map or enough small probes from it, and what weaker conclusion survives?",
+   "template": "Isomorphism with model → dominant map from model, or probes joining general points → bounded or unchanged conclusion.",
+   "how": "Unirational instead of rational gives finite π1 instead of trivial. Later, rational curves through two general points, with a separability condition, recover triviality.",
+   "modern_lens": "Algebraic analogue of path-connectedness with the projective line as interval.",
+   "evidence": [
+    "sga1_XI_01#1",
+    "sga1_XI_01#5"
+   ]
+  }
+ ]
+}

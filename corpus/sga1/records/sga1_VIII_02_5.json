@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_02#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 180,
+ "term": "épimorphisme effectif",
+ "move": "Characterise a good covering by the universal property that the base is the quotient of the cover by its self-overlaps.",
+ "guiding_question": "When is my object fully reconstructed from a cover and its overlaps, judged by maps out of it instead of by its elements?",
+ "situation": "Consider a morphism p: X' → X of schemes that covers X, in the sense that every point of X lies under some point of X'. Maps out of X' are easy to produce and compare, but a map out of X is what one actually wants to build. A useful model is a topological space obtained by gluing copies of pieces along identifications of points, where a function on the glued space is exactly a function on the pieces that agrees on identified points. For structured spaces, one must also check that the sheaves of functions match. The goal is to show that morphisms of schemes can be defined after a base change along a cover of X, using only data living on X' and on its fibre products with itself. What is missing is a notion P on p that guarantees every compatible family of data on X' comes from a unique datum on X, with no further hypotheses. Identify P, and state precisely what must be checked to verify it.",
+ "forbidden_terms": [
+  "effective epimorphism",
+  "épimorphisme effectif",
+  "effective epi",
+  "epimorphism",
+  "coequalizer",
+  "exact sequence"
+ ],
+ "reference": "A morphism g: S' → S of schemes (or of ringed spaces) is an effective epimorphism if S is the coequalizer, in the category of schemes, of the two projections S' ×_S S' ⇉ S'. Equivalently, the diagram S' ×_S S' ⇉ S' → S is exact, so that morphisms out of S correspond bijectively to morphisms out of S' that agree on the two pullbacks to S' ×_S S'.",
+ "examples": [
+  "An open covering ⊔ U_i → X of a scheme by open subschemes.",
+  "Spec B → Spec A for a faithfully flat ring map A → B.",
+  "Spec B → Spec A for a finite locally free ring map A → B of positive rank.",
+  "A faithfully flat, quasi-compact, finitely presented morphism of schemes such as an fppf covering."
+ ],
+ "nonexamples": [
+  "The inclusion Spec k → A^1_k of a closed point, which is not surjective.",
+  "The morphism Spec Q → Spec Z, whose image is only the generic point, so it misses most of the target.",
+  "The open immersion of a nonempty proper open subscheme U ⊂ X, which is a monomorphism but not surjective."
+ ],
+ "old_notion": "A morphism that is an epimorphism in the category of schemes (cancellable on the right), which gives uniqueness of factorisations but no existence of the induced map out of the target.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.24471_part_01#7",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 5,
+ "term": "stable category of a quasi-Frobenius category",
+ "move": "Quotient out what every relevant probe annihilates, and record the weaker structure that survives on the quotient.",
+ "guiding_question": "What is invisible to every measurement I care about, and what structure remains after I declare it zero?",
+ "situation": "Consider the category of finite-dimensional modules over the algebra k[x]/x², where k is a field. It is abelian, and its short exact sequences are plentiful. For this algebra, the homology of multiplication by x computes a vector space that records what survives once certain summands are ignored. The goal is to build a tensor triangulated category whose Balmer spectrum can be matched with functors defined on the original abelian category, so that supports become computable. The obstacle is that the summands which lift freely generate a tensor ideal contained in every support kernel, so they carry no information about points. Discarding them, however, destroys abelianness, and short exact sequences must be replaced by triangles. What is missing is a notion P that converts this abelian category into a triangulated one while keeping the tensor structure, and that recovers the vector-space computation in the model case.",
+ "forbidden_terms": [
+  "stable category",
+  "catégorie stable",
+  "quasi-Frobenius",
+  "Frobenius",
+  "projective",
+  "injective",
+  "modulo projectives"
+ ],
+ "reference": "For a quasi-Frobenius abelian category A, in which the projective and injective objects coincide and there are enough of them, the stable category is the quotient of A by the ideal of morphisms that factor through a projective object. In this setting these morphisms are exactly those that factor through an injective object. The quotient is triangulated, with suspension given by the cosyzygy construction.",
+ "examples": [
+  "mod k[x]/x²: the stable category is equivalent to finite-dimensional vector spaces over k.",
+  "mod k[x,y]/(x²,y²): a self-injective finite-dimensional algebra, so its stable category is nontrivial.",
+  "mod Z/4Z: a self-injective ring, with stable category whose objects are the nonfree modules.",
+  "mod kG for a finite group G over a field whose characteristic divides |G|: the stable module category of G."
+ ],
+ "nonexamples": [
+  "mod Z: Z is projective but not injective as a module over itself, so projectives and injectives do not coincide.",
+  "mod k[x]: k[x] is not self-injective, since it is not injective over itself.",
+  "mod k[[x]]: k[[x]] is projective but not injective over itself, so the quasi-Frobenius condition fails."
+ ],
+ "old_notion": "",
+ "leak": []
+}

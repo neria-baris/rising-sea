@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.04382_part_01#5",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 7,
+ "term": "mixed configuration space M_{n,k}",
+ "move": "Enlarge the parameter space so that it tracks the background objects and the object under study together, then forget the latter to obtain a fibration.",
+ "guiding_question": "Which extra datum do I need to follow during a deformation, and what is the space of the old data together with it, fibred over the old data?",
+ "situation": "Consider a family of n disjoint circles moving through a three-dimensional ball, where one wants to understand how the complement of these circles deforms under ambient isotopy. In the planar disc setting the picture is classical: ordered punctures and a distinguished boundary-adjacent location can be treated as one kind of object, and forgetful maps between their arrangement spaces form a fibration whose fibre is a free group, yielding a split exact sequence. In the three-dimensional setting the punctures have become circles, while the distinguished location must remain a single point. The goal is to build a space that tracks such a location together with the circles, and to compare the outcome when two such locations are present. The obstacle is that forgetting the circles' motion loses where the location travels during a deformation, while simply adding a further circle introduces motions that no single location can perform, namely other circles threading through it. What is missing is a notion P that records exactly the motions available to the data at hand, so that the forgetful map to the circles alone is a fibration with the expected fibre and the resulting sequence splits. Once P is available, the single-location case should identify the space with a semidirect product involving a free group and a loop braid group, which is the input needed for the main theorem about the braid-like invariant.",
+ "forbidden_terms": [
+  "mixed configuration space",
+  "M_{n,k}",
+  "espace de configuration mixte",
+  "mixed configuration",
+  "configuration space",
+  "mixed space"
+ ],
+ "reference": "The mixed configuration space M_{n,k}, for n, k in N, is the space of pairs (c, (p_1, ..., p_k)) where c is a configuration of n distinct circles in R_n and p_1, ..., p_k are pairwise distinct ordered points of Int(B^3) that lie outside every circle of c. The circles and the points are recorded together, so the points move with the circles during a deformation.",
+ "examples": [
+  "n = 0, k = 3: three pairwise distinct ordered points in Int(B^3), with no circles present.",
+  "n = 1, k = 1: one unknotted circle in R_n together with one point of Int(B^3) off that circle.",
+  "n = 2, k = 2: two disjoint unlinked circles with two distinct ordered points, one inside each complementary region.",
+  "n = 1, k = 0: a single circle with no points, which satisfies the condition vacuously in the point coordinates."
+ ],
+ "nonexamples": [
+  "n = 2, k = 1: two circles together with a point lying on one of the circles, which is excluded because the points must avoid the circles.",
+  "n = 1, k = 2: one circle with two points p_1 and p_2 at the same location, which violates pairwise distinctness.",
+  "n = 1, k = 1 with the point placed on the boundary sphere of B^3, which is excluded because the points lie in the interior."
+ ],
+ "old_notion": "The space R_n of n-circle configurations alone, which records only the circles and forgets where a distinguished location travels during an isotopy.",
+ "leak": []
+}

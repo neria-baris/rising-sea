@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_03#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 30,
+ "term": "image réciproque d'un préfaisceau",
+ "move": "Define the reverse operation as the adjoint of the easy one, and treat existence as a separate question.",
+ "guiding_question": "If one direction of transport is easy, can I define the other by the property that maps out of it match maps into the easy one?",
+ "situation": "Let f: X → Y be a continuous map of topological spaces, and let K be a category in which sections of sheaves take values. The direct image f_* carries sheaves on X to sheaves on Y without difficulty, and restricting a sheaf to a subspace is a familiar operation whose stalks at points of the subspace are those of the original sheaf. Composing functions on Y with f suggests what one wants: a way to move an assignment G of data on the open sets of Y backwards to X, so that stalks at image points are those of G. The naive formula U ↦ G(f(U)) fails, because f(U) for an open U in X is in general not open in Y, so G need not be defined there. The standard étalé-space construction works only when the values are sets of elements, and it does not carry over to a general category K. What is missing is a notion P: a construction, characterized by a property rather than by an explicit formula, that produces such a backward transport from G and is compatible with composing maps.",
+ "forbidden_terms": [
+  "inverse image",
+  "image réciproque",
+  "pull-back",
+  "left adjoint",
+  "adjoint",
+  "presheaf",
+  "préfaisceau"
+ ],
+ "reference": "Given a continuous map f: X → Y and a presheaf G on Y with values in K, the inverse image of G is a sheaf f*G on X together with a morphism p: G → f_*(f*G) such that for every sheaf F on X, composition with p gives a bijection Hom_X(f*G, F) ≅ Hom_Y(G, f_*F) natural in F. Equivalently, f* is the left adjoint of the direct image f_*, and the pair (f*G, p) is unique up to unique isomorphism.",
+ "examples": [
+  "The restriction i*F of a sheaf F on Y to a subspace Z ⊂ Y, as the inverse image along the inclusion i: Z → Y.",
+  "The constant sheaf A_X on X as the inverse image of the constant presheaf A on a space Y along f: X → Y.",
+  "The restriction F|_U of a sheaf F on X to an open U ⊂ X, as the inverse image along the inclusion of U.",
+  "The constant sheaf A_X on X as the inverse image of A along the map X → a one-point space."
+ ],
+ "nonexamples": [
+  "The direct image f_*F of a sheaf F on X, which goes the other way and is a right adjoint rather than the left adjoint being defined.",
+  "The assignment U ↦ G(f(U)), which is not a sheaf in general and is undefined when f(U) is not open.",
+  "The étalé-space construction of the transport, which uses elements and does not apply to values in a general category K."
+ ],
+ "old_notion": "The étalé-space construction of the inverse image, which uses elements and fails for general value categories.",
+ "leak": []
+}

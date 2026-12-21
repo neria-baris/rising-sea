@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_02#7",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 21,
+ "term": "composantes irréductibles",
+ "move": "Define the pieces of a decomposition by maximality, and prove finiteness separately under an extra hypothesis.",
+ "guiding_question": "Can I define the parts of my object by a maximality property that needs no finiteness, and recover finiteness later?",
+ "situation": "Consider a topological space X, such as the zero locus of the polynomial xy in the plane, which is the union of the two coordinate axes. There the pieces are finite in number and can be read off from the minimal primes of the ideal. The goal is to split an arbitrary space into such pieces without any finiteness hypothesis, in a way that survives restriction to an open subset and pullback along a continuous map. For general rings this is hard. A space may contain infinitely many pieces of the expected kind, and the classical argument for finiteness uses the chain condition on closed subsets, which fails outside the noetherian setting. The plan is to separate what produces the pieces from what produces their finiteness: first obtain the pieces from a property that uses no finiteness input, then recover finiteness under extra hypotheses. Known results suggest that such pieces should be compatible with open subsets and with fibres over generic points. These compatibilities are established only in the noetherian case, and no candidate notion P has been shown to carry them over to arbitrary spaces. What is missing is a notion P, defined without finiteness, that picks out these pieces canonically and behaves well under restriction and base change.",
+ "forbidden_terms": [
+  "irreducible components",
+  "composantes irréductibles",
+  "irreducible",
+  "irréductibles",
+  "maximal irreducible subspaces",
+  "components"
+ ],
+ "reference": "A subspace Y of X is an irreducible component of X when Y is maximal, under inclusion, among the nonempty irreducible subspaces of X. Here a subspace is irreducible when it is nonempty and is not the union of two proper subspaces that are closed in it. Every such maximal subspace is automatically closed in X.",
+ "examples": [
+  "The zero locus of xy in the plane: the x-axis and the y-axis are its pieces.",
+  "A discrete space: each one-point subset is a piece.",
+  "The real line with its usual topology: its pieces are the one-point subsets.",
+  "An infinite set with the cofinite topology: the whole space is its only piece."
+ ],
+ "nonexamples": [
+  "The point (1,0) in the zero locus of xy: it is irreducible but lies inside the x-axis.",
+  "The two-point set {0,1} in the real line: not irreducible, since it is a union of two proper closed subsets.",
+  "The open interval (0,1) in the real line: not irreducible, since it is the union of two proper subsets closed in it."
+ ],
+ "old_notion": "The classical finite decomposition of a noetherian algebraic set into irreducible closed pieces, read off from the minimal primes of its ideal.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_01#23",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 8,
+ "term": "algebraic localization algebra",
+ "move": "Encode locality as a one-parameter family shrinking to zero scale, so that globalisation becomes evaluation.",
+ "guiding_question": "Can the source of my comparison map be realised as families inside the target that become arbitrarily local, so the map is just evaluation?",
+ "situation": "Let X be a proper metric space with bounded geometry, and consider the K-theory of its coarse structure. Assembly maps relate a homology theory built from elliptic operators on X to the K-theory of a Roe-type algebra of operators with controlled range. The right-hand side is concrete: its classes can be twisted by a fixed formula and compared directly. The left-hand side is harder. The standard description of its classes is technically heavy, and the passage from it to the K-theory of the operator algebra is not visibly induced by a homomorphism of algebras, so it is hard to twist. A natural model is an elliptic operator on a manifold or polyhedron, cut down at finer and finer scales, which produces a family of operators that becomes more and more local as the scale shrinks. The goal is to build a model of the left side out of operators of the same kind as those on the right, so that both sides can be twisted by the same formula and compared by cutting and pasting. What is missing is a notion P that records locality at each scale, so that forgetting the scale becomes evaluation at a single time. Can the source of a comparison map be realised as families inside the target that become arbitrarily local, so that the map is simply evaluation?",
+ "forbidden_terms": [
+  "localization algebra",
+  "localisation algebra",
+  "algèbre de localisation",
+  "CL[X]",
+  "localization",
+  "finite propagation"
+ ],
+ "reference": "CL[X] is the ∗-algebra of all bounded, uniformly continuous functions f: [0,∞) → C_f[X], where C_f[X] is the algebra of finite-propagation operators on X, such that the propagation of f(t) tends to zero as t → ∞. Here the propagation of an operator is the supremum of the distances d(x,y) over pairs of points where its kernel is nonzero.",
+ "examples": [
+  "f(t) = multiplication by a fixed bounded uniformly continuous function on X, constant in t (propagation 0 for all t).",
+  "f(t) = the operator with kernel k(x,y)·ρ(t·d(x,y)), where ρ is a smooth cutoff vanishing on [1,∞); its propagation is at most 1/t, which tends to zero.",
+  "f(t) = a continuous path of operators whose kernels are supported in d(x,y) ≤ 1/(1+t) and depend norm-continuously on t."
+ ],
+ "nonexamples": [
+  "f(t) = a fixed shift operator on ℤ, constant in t: propagation 1 for every t, so it does not tend to zero.",
+  "f(t) = ρ(t·d(x,y)) with ρ a step function: propagation tends to zero, but f is not uniformly continuous in t.",
+  "f(t) = a bounded path with propagation tending to zero but whose kernels grow in norm, so f is not bounded."
+ ],
+ "old_notion": "The finite-propagation algebra C_f[X] (or its norm closure, the Roe algebra C*[X]), which has no time parameter and no condition on propagation as the scale shrinks.",
+ "leak": []
+}

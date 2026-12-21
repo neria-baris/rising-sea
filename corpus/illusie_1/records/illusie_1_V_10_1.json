@@ -1,0 +1,31 @@
+{
+ "id": "illusie_1_V_10#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 349,
+ "term": "série L (resp. classe totale de Chern) de E relative au morphisme X → Y",
+ "move": "Globalise a relative algebraic invariant by rewriting a morphism of spaces as a map of rings on the source.",
+ "guiding_question": "Can a morphism in my geometric setting be re-encoded as an algebraic structure map on one object, where the construction is already done?",
+ "situation": "We work with a morphism of ringed topoi f: X → Y and a perfect complex E on X. In the algebraic setting, a ring map A → B with a perfect complex on B yields a family of ring-valued invariants that satisfy base change and functoriality. The model case is where X and Y are schemes and the structure sheaves give a single ring map: B = O_X and A = f⁻¹O_Y, so the geometric morphism is encoded as one algebraic structure map on one object. The goal is to transport those algebraic invariants to geometric language for morphisms of ringed topoi, and to prove that they are pullback functorial in commutative squares of such morphisms. What is missing is a notion P that attaches to the pair (f, E) an invariant depending only on the morphism and E, not on a presentation, and that is compatible with pullback along squares. The difficulty is that the algebraic construction was phrased for rings in one fixed topos, whereas the geometric setting involves two topoi. One must identify which module of first-order data controls the invariant and verify that the construction is well defined under the finiteness hypotheses. Find notion P, and check that it reduces to the algebraic invariant in the model case.",
+ "forbidden_terms": [
+  "L-series",
+  "série L",
+  "total Chern class",
+  "classe totale de Chern",
+  "Chern"
+ ],
+ "reference": "For a morphism of ringed topoi f: X → Y whose relative cotangent complex L_{X/Y} has finite flat amplitude, and a perfect complex E on X, the L-series (resp. total Chern class) of E relative to the module of relative differentials Ω_{X/f^{-1}O_Y} is obtained by applying the algebraic L-series (resp. total Chern class) construction to E, with that module in place of the absolute cotangent data. The result depends only on f and E.",
+ "examples": [
+  "f: X → Y a smooth morphism of schemes, with E any perfect complex on X (L_{X/Y} is locally free, hence of finite flat amplitude).",
+  "The identity morphism X → X, where L_{X/X} = 0 and E is any perfect complex on X.",
+  "A finite étale morphism X → Y, where L_{X/Y} vanishes and E is any perfect complex on X.",
+  "X = Spec K → Spec k for a finite separable field extension K/k, with E a perfect complex of K-vector spaces."
+ ],
+ "nonexamples": [
+  "E the residue field k of k[x_1, x_2, ...] at the origin, which is not perfect since it has no finite resolution by finitely generated free modules.",
+  "A morphism X → Y whose relative cotangent complex has unbounded Tor-amplitude, so the finite flat amplitude hypothesis fails even when E is perfect."
+ ],
+ "old_notion": "The algebraic L-series or total Chern class of a perfect complex over a single ring map A → B, which does not handle a general morphism of ringed topoi.",
+ "leak": []
+}

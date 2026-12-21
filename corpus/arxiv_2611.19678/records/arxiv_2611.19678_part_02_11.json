@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.19678_part_02#11",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 10,
+ "term": "Clifford operator Cx0",
+ "move": "Generalise a formula by factoring it into primitive operations and substituting a controlled analogue for each.",
+ "guiding_question": "What are the primitive operations hidden in my explicit formula, and which substitute for each preserves the estimates?",
+ "situation": "We study admissible ℓp-Busemann spaces M, where geodesics, logarithm maps and tangent data are available, but the tangent geometry is ℓp rather than Hilbertian. On Euclidean space the Bott class is represented by multiplication by the vector x − x0, extended by one orthogonal time coordinate t, and the functional calculus of this multiplication yields the Bott homomorphism, whose norm measures distance from a fixed base point x0. The aim is to build the same kind of generalised position object at x0 on M, so that a Bott map can be constructed from it. The obstacle is that M has no vector x − x0. The natural ℓp tangent vector obtained from the logarithm map does not square to a scalar in any algebra the way the Euclidean vector does. What is missing is a notion P: a way to attach to each point x of M a graded multiplicative object whose action on the tangent data at x recovers the Euclidean position vector, whose square controls a norm, and whose estimates survive the passage from Hilbert to ℓp geometry. Without P the functional calculus cannot be defined, and the Bott map cannot be transported to the Busemann setting.",
+ "forbidden_terms": [
+  "Clifford operator",
+  "C_{x0}",
+  "Cx0",
+  "opérateur de Clifford",
+  "Clifford",
+  "Clifford multiplication",
+  "Cl_C"
+ ],
+ "reference": "Let M be an admissible ℓp-Busemann space and let x0 be a point of M. The Clifford operator C_{x0} is the section over M that sends each point (x, t) to (ϕ(−J_x(log_x x0)), t) in H_x × tR ⊂ Cl_C(H_x ⊕ tR), where log_x is the logarithm map at x, J_x is the tangent-space map at x, and ϕ is the ℓp substitute map. It is defined for every x0 in M.",
+ "examples": [
+  "Euclidean space R^n with its ℓ2 norm, taking any point x0 as the centre (the model case).",
+  "A point x0 in a Hilbert space H, viewed as an admissible ℓ2-Busemann space.",
+  "A point x0 in a finite-dimensional ℓp^n space with 1 < p < ∞, provided the space is admissible in the sense of the source."
+ ],
+ "nonexamples": [
+  "A discrete metric space, which has no geodesics and no logarithm map at any point.",
+  "A tree with the path metric, which is Busemann-type but has no linear tangent structure for the substitute map ϕ to act on.",
+  "An ℓp-Busemann space that fails the admissibility condition, so that the tangent map J_x is not defined at the relevant points."
+ ],
+ "old_notion": "The Euclidean (Hilbert-space) operator of Clifford multiplication by x − x0, as used in Hilbert–Hadamard theory.",
+ "leak": []
+}

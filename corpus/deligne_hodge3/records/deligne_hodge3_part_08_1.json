@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_08#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 57,
+ "term": "biextension de K_1 et K_2 par un faisceau abélien H (pour des complexes de degrés 0 et -1)",
+ "move": "Extend a structure from objects to two-term complexes by putting it on the main terms and adding compatible trivializations along each differential.",
+ "guiding_question": "My structure is defined for single objects. If an object is really a presentation by a map, what extra trivialization data make the structure independent of the presentation?",
+ "situation": "Let M1 and M2 be 1-motives over a base, each presented as a two-term complex of sheaves: a lattice or group sheaf in degree -1 mapping to a commutative group sheaf in degree 0. We want an algebraic pairing T(M1) ⊗ T(M2) → Z(1) between their Tate-type modules, so that duality, the ℓ-adic Weil pairings and the de Rham pairing through curvature can all be read off from one construction. The model is the Poincaré torsor on A × A' for dual abelian varieties, a rank-one structure over G_m that already yields the Weil pairings on torsion and the polarization pairing on H_1. Grothendieck's treatment of such structures for plain group sheaves, in SGA 7, gives the starting point, but it only applies to objects that are single groups. Once an object is presented by a map, a pairing must also record what happens on the lattices that cover the abelian part and on their interaction. What is missing is a notion P that attaches to a pair of presented complexes a structure of this kind, together with the extra data that makes the result independent of the chosen presentations. One wants P to be functorial, to identify with morphisms of Hodge structures, and to recover the Cartier dual.",
+ "forbidden_terms": [
+  "biextension",
+  "biextensions",
+  "bi-extension",
+  "biextension de",
+  "biadditive sections",
+  "Biext"
+ ],
+ "reference": "A biextension of two-term complexes K_1 = [A_1 → B_1] and K_2 = [A_2 → B_2], concentrated in degrees 0 and -1, by an abelian sheaf H is a biextension P of the underlying sheaves B_1 and B_2 by H, together with two biadditive sections trivializing the pullbacks of P to A_1 × B_2 and to B_1 × A_2, which agree on A_1 × A_2.",
+ "examples": [
+  "K_1 = [0 → A] and K_2 = [0 → A^] for an abelian variety A with dual A^, with the Poincaré biextension of A × A^ by G_m, where the trivialization conditions are vacuous.",
+  "K_1 = [Z → E] for an elliptic curve E with a point P, and K_2 = [0 → E^] with the Poincaré structure, where the trivialization over Z × E^ is given by the point P.",
+  "K_1 = K_2 = [0 → 0], the zero complexes, with the trivial structure for any abelian sheaf H, which satisfies all conditions uniquely.",
+  "K_1 = [Λ → G] with G a torus and Λ a lattice, paired with K_2 = [0 → G'] for the dual torus G', where the structure is built from the Poincaré pairing on G × G'."
+ ],
+ "nonexamples": [
+  "A biextension of the underlying group sheaves B_1 and B_2 alone, with no trivialization data over A_1 × B_2 or B_1 × A_2.",
+  "A pair of biadditive trivializations over A_1 × B_2 and B_1 × A_2 whose restrictions to A_1 × A_2 disagree, so the compatibility fails.",
+  "A structure on the underlying sheaves whose trivializations are only set-theoretic sections, not biadditive ones."
+ ],
+ "old_notion": "Biextension of the underlying group sheaves B_1 and B_2 by H (Grothendieck, SGA 7), which ignores the lattice parts A_1 and A_2.",
+ "leak": []
+}

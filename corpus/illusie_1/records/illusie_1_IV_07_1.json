@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_07#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 54,
+ "term": "cylindre (et objet des chemins) de X",
+ "move": "Represent a relation between two maps as a single map out of an auxiliary object built from a universal interval, or into its adjoint.",
+ "guiding_question": "Can the equivalence relation I am using between maps be represented by maps into or out of one universal object?",
+ "situation": "We work with simplicial sheaves on a site T and want to understand when two maps between them are homotopic. In the classical setting of simplicial sets, homotopy is a relation on maps given by a combinatorial recipe: a family of simplices that witnesses a deformation from one map to the other. This relation is not itself a morphism of the category, so it cannot be transported along a change of base, compared with localization at homotopy equivalences, or formulated sheaf-wise without rechecking every simplex. The target is to show that the homotopy category of simplicial sheaves on T is the localization of the category of simplicial sheaves at homotopy equivalences. Achieving this requires a notion P attached to each simplicial sheaf X, built so that a homotopy between two maps becomes a morphism into or out of one universal object. The adjunction structure of the topos of simplicial sheaves is known and suggests the shape of P, but the precise object carrying the deformation has not been identified, and the factorization of a map through P has not been proved.",
+ "forbidden_terms": [
+  "cylinder",
+  "cylindre",
+  "path object",
+  "objet des chemins",
+  "path space",
+  "Homs",
+  "mapping cylinder"
+ ],
+ "reference": "For a simplicial sheaf X on a site T, the cylinder of X is the simplicial sheaf Δ(1) × X, the product of X with the simplicial interval Δ(1) formed in simplicial sheaves. The path object of X is the simplicial sheaf Homs(Δ(1), X), the internal simplicial Hom from Δ(1) into X, whose sections over an object U of T are maps Δ(1) × U → X. Both constructions are functorial in X.",
+ "examples": [
+  "The terminal simplicial sheaf, whose cylinder is the simplicial interval Δ(1) itself.",
+  "A constant simplicial set K viewed as a simplicial sheaf, whose cylinder is the constant sheaf on K × Δ(1).",
+  "A representable simplicial sheaf h_U, whose cylinder is Δ(1) × h_U and whose path object has sections over V given by maps Δ(1) × V × U → ... (sheafified).",
+  "A simplicial sheaf of sets X, whose path object has sections over U given by maps Δ(1) × U → X."
+ ],
+ "nonexamples": [
+  "The coproduct X ⊔ X, which has no interval factor and so carries no deformation between its two copies.",
+  "The plain product X × X, which is a product of two copies of X without the interval parameter.",
+  "The internal endomorphism sheaf of X, which is a Hom object with no interval parameter and so does not represent homotopies."
+ ],
+ "old_notion": "A combinatorial homotopy relation between two maps, with no object representing it.",
+ "leak": []
+}

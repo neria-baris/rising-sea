@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_06#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 199,
+ "term": "catégorie des points Points(E)",
+ "move": "Keep the morphisms between instances of a notion instead of passing to the set of instances.",
+ "guiding_question": "Do the objects I am collecting have meaningful maps between them that a set would throw away?",
+ "situation": "Let E be a topos, that is, a category equivalent to the category of sheaves on some site, and ask how much of its structure can be read off from simple invariant objects attached to it. Known examples suggest a model. For a topological space, each suitable local observer maps into the space, and these observers are related by a specialization order. For a classifying topos BG, a single observer whose symmetries are exactly G captures the whole topos. One is trying to build a canonical collection of such observers for an arbitrary topos, together with compatible transformations between them, so that the collection becomes an invariant of E that is functorial in E. For finite topoi it should be rich enough to recover the defining category. What is missing is a notion P: a family of test objects mapping into E from a fixed base topos, whose arrows are not chosen by hand but are induced by the structure of the situation. A bare set of such observers, up to isomorphism, forgets the automorphisms and the specialization maps that carry the Galois-theoretic and topological information. Find the notion P that turns the collection into an organized invariant.",
+ "forbidden_terms": [
+  "catégorie des points",
+  "category of points",
+  "Points(E)",
+  "Pt(E)",
+  "points of a topos",
+  "Homtop"
+ ],
+ "reference": "Pt(E) = Hom_top(P, E), the category of points of the topos E, is the category whose objects are geometric morphisms from the topos P of sets to E. Its morphisms are the 2-cells between these morphisms, that is, natural transformations between the corresponding inverse image functors.",
+ "examples": [
+  "E = Set: Pt(E) is equivalent to the terminal category, with one object and only its identity arrow.",
+  "E = BG for a finite group G: Pt(E) is equivalent to BG itself, a single object whose automorphisms are G.",
+  "E = Sh(X) for a sober topological space X: Pt(E) is the underlying set of X, with arrows given by the specialization order.",
+  "E = Sh(X) for a finite discrete set X: Pt(E) is the discrete category on X."
+ ],
+ "nonexamples": [
+  "The set of isomorphism classes of geometric points of BG: a one-element set, with the group G lost.",
+  "The specialization preorder on a space X, obtained by forgetting the 2-cells: a poset, not the category of morphisms.",
+  "The topos Sh(X) itself: a category of sheaves, not a category of geometric morphisms from P."
+ ],
+ "old_notion": "The bare set of isomorphism classes of geometric points, which forgets automorphisms and specializations.",
+ "leak": []
+}

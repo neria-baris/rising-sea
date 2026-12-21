@@ -1,0 +1,33 @@
+{
+ "id": "fga_3part_04#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 25,
+ "term": "faisceaux inversibles équivalents",
+ "move": "Quotient out the variation that comes only from the parameter space, by identifying objects that agree locally on it.",
+ "guiding_question": "Which differences between my objects belong to the background rather than to the objects, and how can I remove them canonically?",
+ "situation": "Let X be a scheme over a base S, and consider the problem of classifying line bundles on X in a way that respects the base. Over a field the classification is ordinary: two line bundles are identified exactly when they are isomorphic, as with divisor classes on a variety. Over a general base the situation changes. Isomorphism classes of line bundles on X are not local on S: a line bundle pulled back from S, which is trivial on small pieces of S, remains a distinct isomorphism class on X and carries no information about the structure of X over S. One is trying to build a classification of line bundles on X relative to S that is suitable for stating rationality criteria, and to prove that such classes descend along the base. The natural candidates fail, because an isomorphism class depends on the global identification of X and does not track the fibration. What is missing is a notion P on pairs of line bundles that removes the twists coming from the base, so that each bundle is identified with a canonical representative and the classification becomes well behaved under base change.",
+ "forbidden_terms": [
+  "faisceaux inversibles équivalents",
+  "equivalent invertible sheaves",
+  "equivalent line bundles",
+  "equivalence",
+  "équivalents",
+  "equivalent"
+ ],
+ "reference": "Two invertible sheaves F1 and F2 on X are equivalent over S if every point s of S has an open neighbourhood U such that the restrictions of F1 and F2 to the preimage X_U of U are isomorphic. The relation is local on S and is weaker than isomorphism on X, since it allows the two sheaves to differ by a twist pulled back from the base.",
+ "examples": [
+  "S = Spec k a field: U = S is always a valid neighbourhood, so the relation reduces to ordinary isomorphism of invertible sheaves on X.",
+  "A line bundle L on X and L tensored with the pullback of an invertible sheaf M from S, since M is trivial on an open cover of S.",
+  "The structure sheaf O_X and the pullback of any invertible sheaf from S, which becomes trivial on X_U for a suitable cover U of S.",
+  "Two invertible sheaves on X that become isomorphic after restriction to X_U for each member of an open cover of S."
+ ],
+ "nonexamples": [
+  "L and L(D) for a divisor D on X whose restriction to some fibre is not principal, so they fail to be isomorphic over any neighbourhood of that point.",
+  "Two line bundles on a family of curves over a connected base with different fibre degrees, which are not isomorphic on X_U for any open U.",
+  "Two invertible sheaves isomorphic on the fibre over one closed point of S but not over any neighbourhood of that point."
+ ],
+ "old_notion": "Isomorphism classes of invertible sheaves on X, which do not respect the base S.",
+ "leak": []
+}

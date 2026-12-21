@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_I_10#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 78,
+ "term": "Ind(C)_Π",
+ "move": "Shrink the class of allowed formal colimits until the weaker smallness of the building blocks suffices for the old proof.",
+ "guiding_question": "Which subclass of limits is the only one my building blocks need to respect, and is it still enough to build everything?",
+ "situation": "A category E is to be rebuilt from a small full subcategory C of its objects, by forming a canonical category of formal colimits of diagrams of objects of C. Every set is the colimit, over a highly directed ordered set, of its subsets of bounded cardinality. For finite bounds this is the classical presentation of a module as a filtered colimit of finitely presented ones. The goal is to show that the colimit functor from the formal construction to E is fully faithful, and then an equivalence. The difficulty is that the objects of C are known only to satisfy a notion P, and maps out of them need not commute with arbitrary filtered colimits, so the naive formal construction fails to be fully faithful. The full faithfulness argument uses commutation only for the particular systems that occur. What is missing is a way to cut down the admissible formal colimits so that this argument still goes through while every object of E is still recovered. Once that is settled, E is equivalent to the restricted construction, and functors out of E that preserve P-accessibility correspond to functors out of C when the target satisfies a left exactness condition. The open question is which class of limits the building blocks must respect, and whether that class is still rich enough to build everything.",
+ "forbidden_terms": [
+  "Ind(C)_Π",
+  "Ind(𝐶)_Π",
+  "ind-object",
+  "ind-objects",
+  "ind-objets",
+  "Ind(C)",
+  "Ind(𝐶)",
+  "Π-large"
+ ],
+ "reference": "Let Π be a cardinal bound and let Ind(C) be the category of formal filtered colimits of objects of C. Ind(C)_Π is the full subcategory of Ind(C) consisting of the ind-objects (X_i)_{i∈I} whose indexing ordered set I is large compared with Π. Objects outside this subcategory are those whose indexing sets are too small relative to Π.",
+ "examples": [
+  "A system (X_i)_{i∈I} indexed by the finite subsets of a set of cardinality exceeding Π, ordered by inclusion.",
+  "A constant system over a directed set I of cardinality exceeding Π, with every X_i equal to one fixed object of C.",
+  "A system of objects of C indexed by the directed set of all subsets of size at most a fixed infinite cardinal, where that cardinal exceeds Π."
+ ],
+ "nonexamples": [
+  "A system indexed by a finite ordered set, which is too small compared with Π.",
+  "A system indexed by the natural numbers when Π is at least countable, since the index set is not large relative to Π.",
+  "A system indexed by a one-element set, which is trivially small."
+ ],
+ "old_notion": "Ind(C), the category of all formal filtered colimits of objects of C, with no cardinality restriction on the indexing ordered sets.",
+ "leak": []
+}

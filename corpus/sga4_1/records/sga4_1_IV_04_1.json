@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_04#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 183,
+ "term": "morphisme de sites",
+ "move": "Define morphisms of presentations as those that induce morphisms of the presented objects, then give a practical sufficient test.",
+ "guiding_question": "What must a map between presentations satisfy to induce a genuine map between the objects presented, and how can that be checked on generators?",
+ "situation": "Consider two presentations of categories of sheaves, each given by a small category equipped with a covering structure. In the first presentation the category consists of the Zariski opens of a scheme. In the second it consists of the étale schemes over that scheme, which carry a finer covering structure and determine the same underlying space. It is known that each presentation determines a category of sheaves, and that the étale presentation contains the Zariski one through the obvious inclusion of opens. The model example is this inclusion, which transports coverings in one direction and carries sheaves along with it. The aim is to build, from nothing more than a map between the two presentations, a geometric map between the categories of sheaves they present, one that can be read as a change of viewpoint running in the reverse direction. What is missing is a notion P that a map between presentations must satisfy so that the induced pullback of sheaves is well behaved and the geometric map exists. Without P, the transfer from presentation to sheaves is unavailable, and cohomology computed in the two settings cannot be compared.",
+ "forbidden_terms": [
+  "morphism of sites",
+  "morphisme de sites",
+  "site morphism",
+  "left exact",
+  "exact à gauche",
+  "continuous functor",
+  "morphism of topoi"
+ ],
+ "reference": "A functor f: C → C′ between sites is a morphism of sites from C′ to C when f is continuous and the induced functor f_s: C̃′ → C̃ on the associated categories of sheaves is left exact. Note the reversal of direction: the morphism goes from C′ to C, not from C to C′. In that case f_s is the inverse image functor of a morphism of topoi g: C̃ → C̃′ that extends f.",
+ "examples": [
+  "For a continuous map of spaces f: X → Y, the functor V ↦ f⁻¹(V) from opens of Y to opens of X is a morphism of sites from X to Y, since it preserves finite intersections and the terminal object.",
+  "The inclusion of the Zariski opens of a scheme into its étale site is a morphism of sites from the étale site to the Zariski site.",
+  "For a morphism of schemes f: X → Y, the base change functor V ↦ X ×_Y V from the étale site of Y to that of X is a morphism of sites from the étale site of X to that of Y.",
+  "For an open immersion U ⊂ X, the restriction functor V ↦ V ∩ U from opens of X to opens of U is a morphism of sites from U to X."
+ ],
+ "nonexamples": [
+  "The direct image assignment V ↦ f(V) for a continuous map f: it goes the wrong way for this definition and does not give a morphism of sites from Y to X.",
+  "The functor V ↦ V ∩ U on opens of X for a fixed open U, which sends the whole space to U and so fails to preserve the terminal object, hence fails the exactness requirement."
+ ],
+ "old_notion": "A continuous functor between sites, with no exactness condition on the induced functor of sheaves.",
+ "leak": []
+}

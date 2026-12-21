@@ -1,0 +1,33 @@
+{
+ "id": "fga_5part_01#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 4,
+ "term": "épimorphisme effectif",
+ "move": "Demand that the round trip from a map to its induced relation and back to a quotient returns the original object.",
+ "guiding_question": "Is my 'surjection' strong enough that everything about the target can be reconstructed from the source plus its overlaps?",
+ "situation": "Let f: X → Y be a morphism in a category where fibre products exist. Each point of Y is covered by a piece of X, and the overlaps of these pieces are measured by the self-product X ×_Y X together with its two projections to X. In the model case of a map of sets that reaches every point of the target, Y is determined by X: points of X lying over the same point of Y can be identified, and Y is recovered as the result. The aim is to single out which morphisms X → Y let one reconstruct the whole target from the source. Right now one only knows that f is cancellable on the right, meaning two maps out of Y that agree after composing with f must be equal. This is too weak, since it says nothing about which maps out of X come from Y. We want a notion P of morphisms f: X → Y such that, when f has P, the target Y is recovered from X and its overlaps, and such that P is stable under base change and holds for covers of the geometric kind. What is missing is a criterion for P that can be checked from the overlaps alone.",
+ "forbidden_terms": [
+  "effective epimorphism",
+  "épimorphisme effectif",
+  "effective epi",
+  "epimorphism",
+  "épimorphisme",
+  "effective"
+ ],
+ "reference": "A morphism f: X → Y is an effective epimorphism if the fibre product R = X ×_Y X exists, the cokernel (coequalizer) of its two projections R ⇉ X exists, and the induced morphism from that cokernel to Y is an isomorphism. Equivalently, Y is the quotient of X by the relation identifying points that lie over the same point of Y, in the sense of the universal property of that quotient.",
+ "examples": [
+  "A surjective map of sets X → Y: the quotient of X by identifying points with the same image is Y itself.",
+  "A faithfully flat ring map A → B, viewed as a morphism Spec B → Spec A: descent recovers Spec A as the quotient of Spec B by its self-overlaps.",
+  "A split surjection of abelian groups or modules, which has a section and so presents its target as a quotient.",
+  "An fpqc covering X → Y of schemes, such as a finite flat surjective morphism, with X lying over Y."
+ ],
+ "nonexamples": [
+  "The inclusion of the naturals into the integers ℕ → ℤ: it is injective but not surjective, and the quotient of ℕ by its self-overlaps is ℕ, not ℤ.",
+  "The empty set mapping into a one-point set ∅ → {pt}: the self-overlaps are empty and the quotient is ∅, not the point.",
+  "An open immersion U → X of schemes with U a proper open subscheme: the quotient of U by its self-overlaps is U, which is not isomorphic to X."
+ ],
+ "old_notion": "Epimorphism: a morphism f: X → Y such that any two maps out of Y agreeing after composition with f are equal; weaker, because it does not reconstruct Y from X.",
+ "leak": []
+}

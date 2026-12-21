@@ -1,0 +1,30 @@
+{
+ "id": "deligne_hodge3_part_02#5",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 12,
+ "term": "descente cohomologique universelle",
+ "move": "Strengthen a useful property to require that it persist under every base change, so that it defines a topology.",
+ "guiding_question": "Does my good property survive pullback, and if not, what happens if I demand that it does?",
+ "situation": "We are building a hypercovering formalism for sheaves on topological spaces, in which covers are applied repeatedly to fibre products formed at earlier stages. The model cases are clear: proper surjections and open coverings both keep their useful behaviour when pulled back along arbitrary continuous maps. The inductive construction needs a cover to remain usable at every stage, so we need a class of maps stable enough to iterate. Our current candidate property asks only that a given map itself be a good cover. It does not persist when the map is pulled back along a continuous map into an arbitrary base, so the inductive step can fail at the first level where a pullback is taken. We want to show that the hypercovering spectral sequence behaves well when covers are drawn from a class closed under composition and fibre products. What is missing is a notion P that a map may satisfy: it should hold for the model cases, be inherited by every pullback, and support the spectral sequence argument. Identify which property P should be imposed, and verify that it closes under the operations the construction uses.",
+ "forbidden_terms": [
+  "universal cohomological descent",
+  "descente cohomologique universelle",
+  "universally of cohomological descent",
+  "universal descent",
+  "cohomological descent"
+ ],
+ "reference": "A continuous map a: X → S is of universal cohomological descent if, for every continuous map u: S' → S, the base change a': X ×_S S' → S' of a along u is of cohomological descent. Equivalently, a is of cohomological descent and this remains true after every base change.",
+ "examples": [
+  "Proper surjective continuous maps, such as a finite surjection between compact Hausdorff spaces.",
+  "Open coverings of a topological space, viewed as the disjoint union of its open pieces mapping to the space.",
+  "The identity map of any topological space."
+ ],
+ "nonexamples": [
+  "The inclusion of the closed point {0} into the real line: restriction from ℝ to a point is not an equivalence on sheaf categories.",
+  "The open inclusion of (0, 1) into ℝ: it is not surjective, so its pullbacks do not cover the base."
+ ],
+ "old_notion": "Cohomological descent for the single map a, without requiring this to persist under every base change.",
+ "leak": []
+}

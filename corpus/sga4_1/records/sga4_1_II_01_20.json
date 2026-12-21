@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_II_01#20",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 118,
+ "term": "faisceau associé à un préfaisceau",
+ "move": "Construct the universal object satisfying a condition by freely adding locally defined solutions as a filtered colimit, iterating until the condition holds.",
+ "guiding_question": "If I cannot build the completion point by point, can I build it by taking a filtered colimit of approximate solutions over finer and finer tests?",
+ "situation": "We work with presheaves of sets on a 𝒰-site, a category equipped with covering sieves, and we study the full subcategory of presheaves that satisfy local gluing and uniqueness. The model case is a topological space, where a presheaf can be completed by looking at its values locally, through stalks and the space of germs. For a general site no points exist, so this construction is unavailable. Applying the Čech-style colimit over covering sieves once yields a presheaf that is separated but not yet complete: existence of glued sections may still fail, and when the site is large the colimit need not be small. One is trying to build, for every presheaf, a canonical completion inside that subcategory that is functorial, compatible with finite limits, and universal among maps into the subcategory. What is missing is a notion P: a functorial procedure, built from filtered colimits of approximate solutions over finer and finer covering sieves, that produces such a completion without referring to points.",
+ "forbidden_terms": [
+  "faisceau associé",
+  "associated sheaf",
+  "sheafification",
+  "sheafify",
+  "reflector",
+  "left adjoint"
+ ],
+ "reference": "For a presheaf F on a site, the associated sheaf aF is a sheaf together with a morphism F → aF that is universal among morphisms from F to sheaves. Equivalently, a is the left adjoint of the inclusion of the category of sheaves into the category of presheaves, and aF is unique up to unique isomorphism.",
+ "examples": [
+  "The constant presheaf with value a set S on a space X, whose associated sheaf is the sheaf of locally constant S-valued functions.",
+  "The presheaf U ↦ bounded functions on U, whose associated sheaf is the sheaf of locally bounded functions.",
+  "Any presheaf that is already a sheaf, e.g. the sheaf of continuous real functions on a space, where aF is F itself.",
+  "The presheaf U ↦ {sections of a sheaf G over U that vanish on a dense open}, whose associated sheaf is G restricted to the same dense open region, up to the stated identification."
+ ],
+ "nonexamples": [
+  "The constant presheaf with value S on a connected space X with |S| > 1, which is not a sheaf and so is not its own associated sheaf.",
+  "The presheaf obtained after one Čech-style colimit step over covering sieves: separated, but in general still not a sheaf."
+ ],
+ "old_notion": "The associated sheaf built from stalks and the étalé space, which requires points and is unavailable on a general site.",
+ "leak": []
+}

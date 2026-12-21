@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_03#6",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 18,
+ "term": "mixte",
+ "move": "Define a class by the mere existence of a filtration with good graded pieces, and prove canonicity later.",
+ "guiding_question": "Can I define the class by existence of a decomposition, which is cheap to preserve, and earn its uniqueness as a theorem?",
+ "situation": "Let X be a variety over a finite field F_q and let F be an ℓ-adic sheaf on X, with ℓ different from the characteristic. Sheaves whose stalks have Frobenius eigenvalues of one fixed absolute value are well understood, and they arise from smooth proper varieties. The model example is the cohomology of a non-proper variety, such as the affine line with a point removed, where stalks receive contributions with different Frobenius absolute values at once. Current tools assume a single controlled absolute value, so they do not apply to these examples. The aim is to build a class of sheaves that contains the well-behaved ones, is closed under extensions, tensor products and the standard six operations, and can be checked stalk by stalk. What is missing is a notion P that yields this closure and is cheap to verify on a given sheaf. It is not yet known which natural candidates for P are stable under the six operations. Propose the notion P, explain why the well-behaved sheaves satisfy it, and state which closure properties it must have.",
+ "forbidden_terms": [
+  "mixed",
+  "mixte",
+  "mixed sheaf",
+  "pointwise pure",
+  "weight filtration",
+  "weights",
+  "pure",
+  "filtration"
+ ],
+ "reference": "A sheaf F on a variety over a finite field is mixed if it admits a finite filtration by subsheaves whose successive quotients are pointwise pure sheaves. Its weights are the weights of the nonzero successive quotients.",
+ "examples": [
+  "The constant sheaf Q_ℓ on a smooth proper variety, which has a single quotient that is pointwise pure of weight 0.",
+  "The extension j_!Q_ℓ on P^1 with a rational point removed, where j is the open immersion, with quotients Q_ℓ and the skyscraper at the point.",
+  "A two-dimensional Galois representation with Frobenius eigenvalues 1 and q, a split extension of Q_ℓ by Q_ℓ(-1), with two quotients of distinct weights.",
+  "The sheaf Q_ℓ(-1) on a point, which is pointwise pure of weight 2 and so has a trivial one-step filtration."
+ ],
+ "nonexamples": [
+  "The direct sum of Q_ℓ(-n) for all n ≥ 0 on a point, which has infinitely many weights and so admits no finite filtration by pointwise pure pieces.",
+  "A complex local system with no Frobenius structure, since no arithmetic weights are defined for it and the condition cannot even be stated."
+ ],
+ "old_notion": "Pointwise pure sheaves of a single weight, which are the special case with only one graded piece.",
+ "leak": []
+}

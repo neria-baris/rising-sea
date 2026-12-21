@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_13#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 107,
+ "term": "catégorie localisée D:(A) (quasi-isomorphismes verticaux)",
+ "move": "Realize the category you want to act on as a retract of a larger one where the needed operation is defined, by separating two incompatible structures into two independent directions.",
+ "guiding_question": "If my operation works on two special classes of objects separately, can I embed a general object into a two-parameter world where each part falls in one class, then collapse?",
+ "situation": "Known: for a commutative ring A, non-additive functors such as symmetric, exterior and divided powers can be extended from modules to complexes concentrated on one side, by the simplicial construction of Dold and Puppe and dually by cosimplicial constructions. The model case is a complex with terms in both negative and positive degrees, arranged as an array indexed by two integers, so that the negative part lies along one axis and the positive part along the other. One direction can then be treated simplicially and the other cosimplicially. What one wants to build is a uniform extension of an arbitrary functor F to all such two-sided complexes, whose value is a total complex obtained by applying F termwise. The difficulty is that termwise application is only meaningful for arrays related by suitable maps, and a naive choice of maps yields total objects that depend on choices. One must identify a notion P on maps of such arrays that is preserved by termwise application of F, makes the total object well defined, and forces the relevant spectral sequence to converge. Missing is a precise statement of which maps satisfy P, and a proof that the resulting construction agrees with the usual extension when F is additive.",
+ "forbidden_terms": [
+  "localized category",
+  "localization",
+  "D:(A)",
+  "vertical quasi-isomorphism",
+  "catégorie localisée",
+  "vertical cohomology"
+ ],
+ "reference": "Let C:(A) be the category of bicomplexes of A-modules, with two differentials indexed by the two gradings. The category D:(A) is obtained from C:(A) by formally inverting exactly those morphisms f: K -> L for which, for every index p, the induced map on the cohomology of the p-th column (the complex taken with respect to the second differential) is an isomorphism; these are the vertical quasi-isomorphisms.",
+ "examples": [
+  "The identity morphism of any bicomplex K, which induces the identity on every column cohomology.",
+  "A morphism between one-column bicomplexes given by a quasi-isomorphism of the ordinary complexes in that column.",
+  "The inclusion of a bicomplex into a larger one obtained by adjoining columns that are acyclic, inducing isomorphisms on each original column's cohomology.",
+  "A termwise isomorphism of bicomplexes, which is an isomorphism on every column and hence on every column cohomology."
+ ],
+ "nonexamples": [
+  "A map that induces an isomorphism on horizontal cohomology but not on column cohomology.",
+  "A morphism of bicomplexes that is a quasi-isomorphism of total complexes but not an isomorphism on column cohomology, since total acyclicity does not control the columns.",
+  "The zero map between two nonzero one-column bicomplexes, which is not an isomorphism on column cohomology."
+ ],
+ "old_notion": "Localization at quasi-isomorphisms of total complexes, which does not control the column cohomology data that termwise application of a non-additive functor requires.",
+ "leak": []
+}

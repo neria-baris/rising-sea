@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_05#7",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 36,
+ "term": "filtration par le poids (proposition-définition 1.7.5)",
+ "move": "Turn a choice-dependent grading into a canonical filtration by checking that changes of choice are triangular.",
+ "guiding_question": "My decomposition depends on a choice I can vary: do the changes only move things in one direction, so that the filtration is intrinsic?",
+ "situation": "Let K be a local field with residue characteristic p, and let ℓ be a prime different from p. Consider a continuous ℓ-adic representation V of the Weil group of K, such as the Tate module of a Tate curve over K. In that example V is a two-dimensional non-split extension of a line with trivial inertia action by a twisted line, and inertia acts unipotently through a nilpotent operator N attached to a chosen lift F' of Frobenius. The natural first attempt is to split V into generalized eigenspaces of F', which produces a decomposition with the expected eigenvalue sizes. But this splitting depends on the chosen lift, and changing the lift moves the subspaces, so the resulting data is not canonical. The goal is to produce a finite filtration of V that is stable under the entire Weil group, so that it attaches to V intrinsically and can be used to control the inertia action. What is missing is a notion P: a condition that singles out exactly one such filtration for each representation of interest, and that is compatible with the monodromy operator. With P in hand, one could then ask which representations have finite inertia action.",
+ "forbidden_terms": [
+  "weight filtration",
+  "filtration par le poids",
+  "filtration by weight",
+  "weight",
+  "poids",
+  "pure",
+  "monodromy filtration"
+ ],
+ "reference": "For an ℓ-adic representation V of the Weil group W(K̄/K) of a local field K, with integer weights i, there exists a unique finite increasing filtration M of V that is stable under W(K̄/K) and whose graded pieces Gr_i^M(V) are i-pure of weight i. The filtration is determined by the nilpotent operator N of V, and it is independent of any choice of Frobenius lift.",
+ "examples": [
+  "The Tate module of a Tate curve, a non-split extension of Q_ℓ by Q_ℓ(1) with unipotent inertia action.",
+  "A direct sum Q_ℓ ⊕ Q_ℓ(1) with N = 0, where the filtration has two steps and is canonical.",
+  "The ℓ-adic Tate module of a semistable abelian variety over K with toric reduction.",
+  "A one-dimensional representation of W(K̄/K) with finite image, whose filtration has a single step."
+ ],
+ "nonexamples": [
+  "A decomposition of V into generalized eigenspaces of a fixed lift F', which changes when the lift changes.",
+  "The kernel of N alone, which is stable under inertia but not under the full Weil group.",
+  "The trivial one-step filtration of the non-split Tate extension, whose single graded piece is not of one fixed kind."
+ ],
+ "old_notion": "The monodromy filtration of N relative to a chosen lift F' of Frobenius, which depends on that lift.",
+ "leak": []
+}

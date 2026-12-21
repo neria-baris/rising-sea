@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_02#11",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 13,
+ "term": "poids d'un Q_ℓ-faisceau",
+ "move": "Promote the desired numerical bound on one object to a named property of families, defined pointwise, so that it can be attacked with global tools and tensor amplification.",
+ "guiding_question": "Can I turn the estimate I want into a property of a whole family that is stable under products, so that a weak global bound applied to high powers gives the sharp local one?",
+ "situation": "Let U be an open curve over a finite field, and let F be a lisse Q_ℓ-sheaf on U arising as the middle cohomology of the fibres of a pencil of varieties over U. For one smooth projective variety over one finite field, the Riemann hypothesis constrains the zeros and poles of the zeta function. An induction over families needs a property of the whole coefficient sheaf F that can be checked fibre by fibre over all closed points of U, and that is stable under tensor products and Tate twists. The model case is the family itself: each closed point has its own residue field and its own Frobenius, so the local data varies with the point. The goal is to show that a symplectic lisse sheaf with open monodromy, with values in Q_ℓ(-β) and rational local characteristic polynomials, has a specified size β. What is missing is a notion P that can be tested at every closed point, that survives taking tensor powers, and that lets the radius of convergence of each local factor be compared with the global product. Without P, the coinvariant computation gives only a global pole, not the sharp local bound.",
+ "forbidden_terms": [
+  "weight",
+  "poids",
+  "pure",
+  "purity",
+  "poids d'un faisceau",
+  "Frobenius eigenvalues"
+ ],
+ "reference": "A lisse Q_ℓ-sheaf F on a curve U over F_q has weight β if, for every closed point x of U with residue field of cardinality q_x, the eigenvalues of the geometric Frobenius at x acting on the stalk F_x̄ are algebraic numbers all of whose complex conjugates have absolute value q_x^{β/2}. This is the notion used in Deligne's Weil II, stated for each closed point rather than for a single variety.",
+ "examples": [
+  "Q_ℓ(r) for an integer r: the Frobenius at each x acts by q_x^{-r}, so the sheaf has weight -2r.",
+  "The constant sheaf Q_ℓ on U: every Frobenius acts by 1, so the weight is 0.",
+  "R^i f_* Q_ℓ for a smooth projective morphism f: X → U: by Deligne's theorem these sheaves have weight i.",
+  "A rank-one lisse sheaf of finite order, with Frobenius eigenvalues roots of unity: weight 0."
+ ],
+ "nonexamples": [
+  "Q_ℓ ⊕ Q_ℓ(-1): the summands have weights 0 and 2, so the sum has no single weight.",
+  "A non-split extension of Q_ℓ(-1) by Q_ℓ: the graded pieces have weights 0 and 2, so the extension is mixed.",
+  "A lisse sheaf whose Frobenius eigenvalues at a dense set of points have absolute value 1 but are not algebraic: the algebraicity condition fails even though the absolute value bound holds at those points."
+ ],
+ "old_notion": "",
+ "leak": []
+}

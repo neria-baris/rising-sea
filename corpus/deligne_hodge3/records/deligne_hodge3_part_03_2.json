@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_03#2",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 17,
+ "term": "diviseur à croisements normaux d'un schéma simplicial",
+ "move": "Extend a local-model notion to a diagram by imposing it termwise plus exactly the compatibility that makes its associated invariant functorial.",
+ "guiding_question": "What is the weakest compatibility that makes my termwise construction glue into one object over the whole diagram?",
+ "situation": "Known: for a smooth variety U whose complement in a smooth compactification X is a closed set with controlled local structure, the logarithmic de Rham theory of the earlier chapter yields a filtered complex with weight filtration. The model case is a single pair U = X minus a boundary. The goal is to handle non-complete, singular varieties through cohomological descent. One has a diagram of smooth schemes X_0, X_1, X_2, ... linked by face and degeneracy maps, and wants to apply the logarithmic theory levelwise. Choosing a compactification separately at each level gives no maps between the resulting log complexes, because the boundaries need not be preserved by the structure maps. What is missing is a notion P attached to each level, such that the open parts form a diagram compatible with all structure maps and each level carries the logarithmic theory. One must determine the weakest compatibility that makes the levelwise constructions glue into one object over the whole diagram.",
+ "forbidden_terms": [
+  "normal crossings divisor",
+  "diviseur",
+  "croisements normaux",
+  "normal crossings",
+  "simplicial",
+  "schéma simplicial",
+  "simplicial scheme"
+ ],
+ "reference": "A normal crossings divisor on a smooth simplicial scheme X_• is a family D_• = (D_n) with each D_n ⊂ X_n a normal crossings divisor, such that the complements U_n = X_n − D_n form a simplicial subscheme U_• of X_•. Equivalently, for every structure map f: X_m → X_n of the diagram, f must carry U_m into U_n, so that the open parts form a sub-diagram.",
+ "examples": [
+  "Constant diagram X_n = X for a smooth variety X with one normal crossings divisor D, and D_n = D for all n.",
+  "Čech nerve of a finite open cover {X_i} of a smooth X, where D_{i0...ik} is the restriction of a global normal crossings divisor D ⊂ X to the intersection of the X_{i_j}.",
+  "Nerve X_n = X^{n+1} over a smooth X with D_n equal to the union of the pullbacks of a normal crossings divisor D ⊂ X along the projections.",
+  "Constant diagram X_n = X with D_n = D a normal crossings divisor on a smooth surface, where D has two components meeting transversally at a point."
+ ],
+ "nonexamples": [
+  "Diagram of smooth schemes where D_0 is a normal crossings divisor but D_1 is chosen independently, so the face maps do not carry U_1 into U_0.",
+  "Constant diagram X_n = A^2 with D the cuspidal cubic y^2 = x^3, which has a non-normal-crossings singularity.",
+  "Constant diagram with D = {y(y − x^2) = 0}, whose two branches are tangent at the origin rather than transverse."
+ ],
+ "old_notion": "A compactification with boundary chosen separately on each level of the diagram, with no compatibility imposed on the structure maps.",
+ "leak": []
+}

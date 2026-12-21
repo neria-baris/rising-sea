@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_02#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 20,
+ "term": "espace irréductible",
+ "move": "Restate an algebraic property of the defining data as an intrinsic property of the resulting space.",
+ "guiding_question": "Which property of my equations or presentation can be restated using only the structure of the space they define?",
+ "situation": "Let S be the underlying space of the spectrum of a commutative ring, or of a prescheme, equipped with its Zariski topology. Known examples include the affine line over a field, where every nonempty open set is the complement of finitely many points, and the spectrum of an integral domain. One wants to express, through a notion P defined only from the open sets of S, the generic behaviour of sheaves on S: constant presheaves should already be sheaves, and locally simple sheaves should be simple. The classical formulation of this behaviour is stated through polynomial equations and needs an auxiliary universal domain to locate generic points, so it does not transfer to arbitrary preschemes. Connectedness is too weak for this purpose, since a space can be connected while consisting of two pieces that meet at a point, as the zero locus of a product of two linear forms in the plane shows. What is missing is a purely topological property P of S that holds for the spectra and preschemes of interest and forces the sheaf-theoretic conclusions. Can one identify such a P and check that it holds for the spectra in question?",
+ "forbidden_terms": [
+  "irreducible",
+  "irréductible",
+  "reducible",
+  "closed",
+  "union",
+  "réunion"
+ ],
+ "reference": "A topological space X is irreducible if it is nonempty and cannot be written as the union of two distinct proper subspaces that are both closed in X. Equivalently, X is nonempty and any two nonempty open subsets of X intersect.",
+ "examples": [
+  "The affine line over an algebraically closed field with its Zariski topology.",
+  "The spectrum of an integral domain, such as Spec(Z).",
+  "The projective line over a field with its Zariski topology.",
+  "A one-point space."
+ ],
+ "nonexamples": [
+  "The empty space, which is excluded by the nonemptiness requirement.",
+  "The zero locus of xy in the affine plane: connected, but the union of two lines meeting at a point.",
+  "Spec of a product of two fields, which is a two-point discrete space."
+ ],
+ "old_notion": "Classical irreducibility of algebraic sets, defined by primality of the ideal of polynomials vanishing on the set and stated in a universal domain.",
+ "leak": []
+}

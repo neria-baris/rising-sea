@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_01#2",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 3,
+ "term": "objet filtré",
+ "move": "Bundle an auxiliary structure with its carrier into a single object and study the category of such pairs.",
+ "guiding_question": "Which extra data do I keep carrying by hand, and what happens if it becomes part of the object?",
+ "situation": "Let C be an abelian category. In the model case, the de Rham complex of forms on a smooth variety comes with a family of subcomplexes, one for each integer p, consisting of forms of degree at least p. Cohomology of this complex, duals, tensor products and Hom objects are all computed in C, but each construction is only useful if the family of subcomplexes is carried along by hand. Every time one forms a subquotient, a cohomology group or a tensor product, one must check again that the family of subobjects behaves compatibly, and this checking repeats across many arguments. The goal is to prove that every statement about subobjects of such a structure yields, by duality, a statement about its quotients, which would halve the length of proofs of exactness lemmas. To make this work, one needs a notion P that treats the complex and its family of subobjects as one mathematical entity, so that functors and duals can be applied to that entity directly. What is missing is an expression of P in C under which duality and the tensor product act on the entity without extra bookkeeping.",
+ "forbidden_terms": [
+  "filtered object",
+  "objet filtré",
+  "filtered",
+  "filtration",
+  "filtré",
+  "filtre"
+ ],
+ "reference": "A filtered object of an abelian category A is a pair (X, F) where X is an object of A and F is a filtration on X, namely a family of subobjects F^pX of X indexed by p in Z with F^{p+1}X contained in F^pX for all p. The filtration is part of the data of the pair, so morphisms of filtered objects are morphisms of A that respect the subobjects F^pX.",
+ "examples": [
+  "The de Rham complex of a smooth variety with F^p equal to the forms of degree at least p.",
+  "The integers Z with F^p Z equal to p^p Z for a fixed prime p.",
+  "A complex C with the stupid truncations sigma_{>=p}C as its family of subcomplexes.",
+  "A vector space V with a chain V containing V^1 containing V^2 and so on, each V^p a subspace."
+ ],
+ "nonexamples": [
+  "A graded object V = direct sum of V_p with no nested family of subobjects, since a grading is a direct sum decomposition, not a chain.",
+  "A single subobject Y of X with no family indexed by integers.",
+  "A family of subobjects increasing in p, so that F^{p+1}X contains F^pX, which runs in the opposite direction."
+ ],
+ "old_notion": "A bare object with a separately tracked family of subobjects, rechecked at each construction.",
+ "leak": []
+}

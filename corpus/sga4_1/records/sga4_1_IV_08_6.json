@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_IV_08#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 215,
+ "term": "stable par changement de base (relation)",
+ "move": "Turn a hereditary predicate into a subobject of the terminal object.",
+ "guiding_question": "Is my property inherited along the maps, and if so what object does it define?",
+ "situation": "Consider a topological space and the category whose objects are its open subsets, with inclusions as morphisms. We want to make precise what it means for a condition on an open set to be local, as a step toward defining opens of a topos. A known case: for a continuous real function f on R, the condition that f is bounded on an open set U behaves well, since if it holds on U it holds on every smaller open set inside U. Similar good behaviour appears for properties of schemes such as smoothness, which persist when one passes to open subschemes. What is missing is a notion P, assigned to each open set, with exactly this inheritance behaviour. Our current statements about open sets are assertions about each individual object, and they cannot be compared with subobjects of the ambient space. We are trying to build a formal device that records the collection of open sets satisfying a notion P, and we need to identify what kind of object that collection is. Identifying it would let us extend the construction to presheaves on the opens.",
+ "forbidden_terms": [
+  "stable par changement de base",
+  "stable under base change",
+  "changement de base",
+  "base change",
+  "stable",
+  "stability"
+ ],
+ "reference": "A relation T on an object X of a category C is stable under base change if, for every morphism X' → X in C, T(X) implies T(X'). In other words, the relation holds on X and is then automatically inherited by every object mapping into X.",
+ "examples": [
+  "(0,1) ⊂ R with f(x) = x: f is bounded on (0,1), and so on every open inside it",
+  "The empty open set ∅ of R, for any f: the relation holds vacuously",
+  "R with f = arctan: f is bounded on R, and so on every open inside R",
+  "(0,1) with f(x) = sin(1/x): f is bounded by 1 on (0,1), and so on every open inside it"
+ ],
+ "nonexamples": [
+  "(0,1) with f(x) = 1/x: f is unbounded near 0, so the relation fails on this object",
+  "R with f(x) = x: f is unbounded in both directions, so the relation fails on R"
+ ],
+ "old_notion": "A pointwise assertion about a single object, with no requirement on the objects mapping into it.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_IX_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_IX",
+ "page": 193,
+ "term": "étale en x (morphisme étale)",
+ "move": "Extend a property beyond the range where it is understood by declaring it to hold for whatever is locally obtained by base change from an instance within that range.",
+ "guiding_question": "Do my own constructions take me outside the class of objects where my definitions make sense, and can I define the property there as pulled back from a tame case?",
+ "situation": "We want to treat a class of morphisms, a notion P, as a fibred category over all schemes rather than only noetherian ones, and to study its descent properties. What is known: over a locally noetherian base there is a well-behaved local notion P, and it recovers finite field extensions over a field and local analytic isomorphisms over the complex numbers. Any new definition must agree with the old one in those cases. The difficulty is that our own constructions leave the noetherian world. Forming the self fibre product S' x_S S' of a covering such as Spec of a completion over a noetherian local ring produces a scheme that is generally not noetherian, and the old definition has no meaning there. A fibred category needs the notion on every base change, so descent statements cannot be transferred directly. What is missing is a definition of P on arbitrary schemes that is stable under base change, together with a verification that the standard statements about P reduce to the noetherian case.",
+ "forbidden_terms": [
+  "étale",
+  "etale",
+  "étale morphism",
+  "morphisme étale",
+  "étale en x",
+  "unramified"
+ ],
+ "reference": "A morphism f: X → S is étale at a point x of X if there exist an affine open neighbourhood U of s = f(x) in S and an affine open neighbourhood V of x in f^{-1}(U) such that f restricted to V is isomorphic over U to a base change V0 ×_{U0} U of a morphism V0 → U0 that is étale in the classical noetherian sense (flat, unramified and locally of finite presentation), where U0 is an affine noetherian scheme and U → U0 is a morphism. The morphism f is étale if it is étale at every point of X.",
+ "examples": [
+  "An open immersion U ⊂ X, which is locally an isomorphism onto an open subscheme.",
+  "Spec L → Spec K for a finite separable field extension L/K.",
+  "The squaring map G_m → G_m, z ↦ z², over the complex numbers, whose derivative 2z is nonzero everywhere.",
+  "Spec ℤ[1/2][x]/(x² − 2) → Spec ℤ[1/2], since the discriminant 8 is a unit there."
+ ],
+ "nonexamples": [
+  "The closed immersion Spec k → A¹_k of the origin, which is not flat.",
+  "The map A¹_ℂ → A¹_ℂ, x ↦ x², which ramifies at the origin.",
+  "Spec k[x]/(x²) → Spec k, whose fibre over the point is non-reduced."
+ ],
+ "old_notion": "The same local condition defined only over locally noetherian bases, where it is then extended to other bases by pulling back from a noetherian model.",
+ "leak": []
+}

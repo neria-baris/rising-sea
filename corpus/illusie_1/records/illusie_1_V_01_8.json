@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_01#8",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 282,
+ "term": "quasi-isomorphisme filtré",
+ "move": "Define equivalence of structured objects as equivalence on each elementary constituent, and check that it matches the other natural formulations.",
+ "guiding_question": "Which family of observations should detect equivalence for my structured objects, and do the natural candidate families agree?",
+ "situation": "We work with complexes in an abelian category, each equipped with a decreasing sequence of subcomplexes indexed by the integers, and with morphisms that respect these sequences. Consider a map of short exact sequences of such objects. In the model case, if the map induces isomorphisms in homology on the subobject and on the quotient, then by the five lemma it induces an isomorphism in homology on the middle term. Our aim is to build a derived category in which we invert exactly the morphisms that should count as equivalences, so that the associated graded object of a filtered complex becomes a functor into the graded derived category. Inverting only the morphisms that are isomorphisms in homology of the underlying complexes is too coarse: it forgets the pieces of the filtration that carry the information we need. We therefore look for a notion P of morphism between these objects, one that can be tested on the filtration steps and on the graded pieces, that is closed under composition, and that supports the calculus of fractions we need. The task is to identify P and to decide whether the natural candidate families of test conditions agree.",
+ "forbidden_terms": [
+  "filtered quasi-isomorphism",
+  "quasi-isomorphisme filtré",
+  "quasi-isomorphism",
+  "quasi-isomorphisme",
+  "filtré quasi",
+  "acyclic cone"
+ ],
+ "reference": "A morphism f: X -> Y of filtered complexes is a filtered quasi-isomorphism if, for every integer i, the induced map F^i f: F^i X -> F^i Y is a quasi-isomorphism of complexes. Equivalently, the induced map gr^i f on each graded piece is a quasi-isomorphism for every i, and equivalently the cone of f is an acyclic filtered complex.",
+ "examples": [
+  "The identity morphism of any filtered complex.",
+  "A strict isomorphism of filtered complexes, that is, an isomorphism of complexes that maps each filtration step onto the corresponding step.",
+  "The zero map from the zero complex to a filtered complex all of whose graded pieces are acyclic.",
+  "A morphism of filtered complexes whose cone has every graded piece acyclic, for instance the inclusion of a filtration step into the whole complex when that quotient is an acyclic filtered complex."
+ ],
+ "nonexamples": [
+  "The zero map 0 -> X, where X is the acyclic complex Z -> Z (identity) in degrees -1 and 0, filtered by F^0 = X and F^1 = the degree 0 copy of Z: the total complex is acyclic but the graded piece gr^1 X = Z is not.",
+  "A morphism that is an isomorphism on the first filtration step but not on the second, so that its associated graded map fails to be an isomorphism on that piece.",
+  "A morphism that is a quasi-isomorphism of the underlying complexes but whose filtration steps are not all quasi-isomorphisms."
+ ],
+ "old_notion": "A quasi-isomorphism of the underlying (unfiltered) complexes, which ignores the filtration.",
+ "leak": []
+}

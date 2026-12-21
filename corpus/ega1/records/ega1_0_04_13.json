@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_04#13",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 39,
+ "term": "image réciproque d'un O_Y-module",
+ "move": "Combine the naive pull-back with extension of scalars so that the result lives over the new base's algebra.",
+ "guiding_question": "After pulling my object back, what further step makes it native to the new setting, and which exactness is lost in doing so?",
+ "situation": "Let f: X → Y be a continuous map of ringed spaces, and let F be a module over the structure sheaf of Y. Known: F can be transported along f to obtain a sheaf of abelian groups on X, and the structure sheaf of Y maps to the structure sheaf of X along f. Model example: when Y is a smooth variety and F is a vector bundle, restricting F to a closed subvariety X of Y gives a module over the structure sheaf of X. In commutative algebra, a module M over a ring A can be turned into a module over a larger ring B along a homomorphism A → B. The goal is to build, from F, a module over the structure sheaf of X that depends functorially on F and is left adjoint to the direct image functor along f. What is missing is a notion P that upgrades the transported abelian sheaf to a module over the structure sheaf of X while keeping the construction compatible with sums and with the transport. Without P, the transported object carries a module structure only over a smaller sheaf of rings, so its adjunction with direct images does not hold.",
+ "forbidden_terms": [
+  "image réciproque",
+  "inverse image",
+  "pullback",
+  "pull-back",
+  "f^*F",
+  "tensor product",
+  "extension of scalars",
+  "f^{-1}O_Y"
+ ],
+ "reference": "For a continuous map f: X → Y of ringed spaces and an O_Y-module F, the inverse image f^*F is the O_X-module f^{-1}F ⊗_{f^{-1}O_Y} O_X, where f^{-1}F is the inverse image sheaf of abelian groups, a module over f^{-1}O_Y, and the tensor product is taken over f^{-1}O_Y using the canonical morphism f^{-1}O_Y → O_X. This is the sheaf associated to the presheaf of such tensor products on open sets. It is left adjoint to the direct image functor f_*.",
+ "examples": [
+  "O_Y itself: its inverse image is O_X.",
+  "A line bundle L on Y: its inverse image is a line bundle on X with the same transition functions composed with f.",
+  "For a closed subscheme i: Z → Y with ideal sheaf I, the module F/IF on Z is the inverse image of F under i.",
+  "For a morphism of affine schemes Spec B → Spec A and a module M over A, the O-module on Spec B corresponding to M ⊗_A B."
+ ],
+ "nonexamples": [
+  "The sheaf of abelian groups f^{-1}F alone: it is generally not an O_X-module, since it carries no action of O_X.",
+  "The direct image f_*G of an O_X-module G: an O_Y-module, but it runs from X to Y rather than from Y to X.",
+  "O_X ⊗_Z f^{-1}F, tensored over the integers: an O_X-module, but it ignores the map f^{-1}O_Y → O_X and is not the adjoint of direct image."
+ ],
+ "old_notion": "The sheaf inverse image f^{-1}F, a sheaf of abelian groups with no O_X-module structure.",
+ "leak": []
+}

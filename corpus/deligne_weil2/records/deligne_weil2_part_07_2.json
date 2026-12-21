@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_07#2",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~2",
+ "page": 54,
+ "term": "transformée de Fourier (et transformée de Fourier-Laplace) d'une mesure μ sur G",
+ "move": "Reinterpret a family of series indexed by test objects as the transform of a single positive measure, so that all the inequalities needed follow from positivity of that measure.",
+ "guiding_question": "Can the quantities I want to compare be written as one positive object paired with varying test functions, so that each square among the tests yields an inequality?",
+ "situation": "Consider the logarithmic derivative of an L-function attached to a family of representations of a group G, indexed by places v and powers n. It is a series whose coefficients are positive and whose terms are traces of a representation evaluated at a Frobenius-type element x_v^n. In Dirichlet's setting and in Serre's equidistribution setting, this series is the basic object from which non-vanishing on the boundary of the region of absolute convergence is derived. The aim is to compare the orders of poles attached to different representations rho, and to obtain positivity inequalities that hold uniformly for all test representations at once, independent of the places and of the arithmetic. What is missing is a notion P that packages these positively weighted traces into a single object which can be paired with varying test representations, so that each square of a test representation yields a non-negative quantity. With such a notion P, the argument would reduce to checking non-negativity for rho tensor its dual and passing to a limit at the edge of convergence. At present one has only term-by-term estimates, obtained from a trigonometric inequality applied to an Euler product, and these do not extend to an arbitrary group G.",
+ "forbidden_terms": [
+  "Fourier",
+  "Laplace",
+  "transformée",
+  "transformée de Fourier",
+  "Fourier transform",
+  "Fourier-Laplace",
+  "μ̂"
+ ],
+ "reference": "For a measure mu of finite total variation on a locally compact group G and a unitary virtual representation tau of G, the transform mu-hat(tau) is the integral over G of Tr tau(g) with respect to mu(g), and it is defined whenever the total variation |mu| is finite. Dropping the unitarity requirement on tau gives the same integral for arbitrary virtual representations, which is the Fourier-Laplace variant.",
+ "examples": [
+  "A finite sum of Dirac masses sum_i a_i delta_{g_i} on G, paired with a unitary tau: the value is sum_i a_i Tr tau(g_i).",
+  "Normalized Haar measure on a finite group G, paired with a nontrivial irreducible unitary tau: the value is 0.",
+  "An L^1 density f(g) dg on a compact group G, paired with a unitary tau: the value is the integral of f(g) Tr tau(g) dg.",
+  "A finite measure on G paired with a finite-dimensional non-unitary virtual representation, in the Fourier-Laplace variant."
+ ],
+ "nonexamples": [
+  "Lebesgue measure on R paired with the trivial character: the total mass is infinite, so the integral is not defined.",
+  "The measure mu(n) = 1/|n| for n nonzero on Z: the total variation is infinite, so no value is defined.",
+  "A finite measure paired with the constant scalar function g maps to 2, which is not the trace of any virtual representation."
+ ],
+ "old_notion": "The classical Fourier transform of an integrable function on G, which is the special case where the measure has an L^1 density with respect to Haar measure.",
+ "leak": []
+}

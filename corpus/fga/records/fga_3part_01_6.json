@@ -1,0 +1,34 @@
+{
+ "id": "fga_3part_01#6",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 7,
+ "term": "épimorphisme strict (strict epimorphism)",
+ "move": "Take the property that makes surjections useful (maps constant on fibres factor uniquely) and state it through test morphisms, as the definition of the right surjectivity.",
+ "guiding_question": "Which property of the familiar notion do I actually use, and does it still follow from the formal definition in my setting? If not, should that property be the definition?",
+ "situation": "We study morphisms out of a space X' into a base X, viewed as a covering or quotient presentation of X. The model case is a surjection of sets, which identifies the target with the quotient of the source by the relation 'same image', so a map out of the source that respects this identification factors through the target uniquely. In categories of schemes and sheaves, the naive version of this property is too weak. It guarantees that a factorization through X is unique when it exists, but says nothing about whether it exists. We want to build a notion P of a morphism X' → X that guarantees existence of such factorizations. The guarantee should come from a test on pairs of maps built from X' and its self-comparison over X, without assuming that points or fibres can be taken. The open question is which property of the set-theoretic case survives in general categories with finite limits, and whether P can be characterized by a universal property rather than by inspecting points.",
+ "forbidden_terms": [
+  "strict epimorphism",
+  "épimorphisme strict",
+  "strict epi",
+  "effective epimorphism",
+  "descent morphism",
+  "descent",
+  "epimorphism",
+  "coequalizer"
+ ],
+ "reference": "A morphism f: X' → X is a strict epimorphism when it is an epimorphism and, for every morphism u: X' → Z, u factors through f exactly when u∘p1 = u∘p2, where p1, p2: X'×_X X' → X' are the two projections of the fibre product over X. The condition uses the fibre product, so it is meaningful exactly where that fibre product exists.",
+ "examples": [
+  "A surjection of sets A → B, where B is the quotient of A by the relation 'same image'.",
+  "A quotient map of topological spaces onto the quotient space.",
+  "The map ⊔ U_i → X from the disjoint union of a Zariski open cover of a scheme X.",
+  "A surjective homomorphism of abelian groups A → A/K, where K is the kernel of the map."
+ ],
+ "nonexamples": [
+  "The inclusion Z → Q of rings: an epimorphism of rings that is not surjective.",
+  "An open immersion U → X: a monomorphism that is not an epimorphism."
+ ],
+ "old_notion": "Plain epimorphism (weaker): a morphism f such that two maps out of the target agree whenever they agree after composition with f.",
+ "leak": []
+}

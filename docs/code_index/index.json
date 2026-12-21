@@ -1,0 +1,2961 @@
+{
+ "counts": {
+  "classes": 0,
+  "code files": 4,
+  "dynamic imports, dynamic expression or unresolved": 0,
+  "dynamic imports, internal": 0,
+  "dynamic imports, stdlib/external literal": 0,
+  "files indexed": 348,
+  "functions and methods (incl. tests)": 33,
+  "import cycles (strongly connected components)": 0,
+  "import statements, external": 2,
+  "import statements, internal ambiguous": 0,
+  "import statements, internal resolved": 2,
+  "import statements, internal unresolved": 0,
+  "import statements, standard library": 21,
+  "internal edges (file to file, with kind and line)": 6,
+  "python files": 3
+ },
+ "cycles": [],
+ "edges": [
+  [
+   "harness/harness.py",
+   "harness/lean_gate.py",
+   "import",
+   22
+  ],
+  [
+   "scripts/poc_data.sh",
+   "survey.py",
+   "invoke",
+   9
+  ],
+  [
+   "scripts/poc_data.sh",
+   "survey.py",
+   "invoke",
+   10
+  ],
+  [
+   "scripts/poc_data.sh",
+   "survey.py",
+   "invoke",
+   11
+  ],
+  [
+   "scripts/poc_data.sh",
+   "survey.py",
+   "invoke",
+   12
+  ],
+  [
+   "survey.py",
+   "harness/harness.py",
+   "import",
+   26
+  ]
+ ],
+ "excluded_prefixes": [],
+ "files": {
+  ".githooks/post-commit": {
+   "kind": "other",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "61625756676a7a610471157ac4f583eadf07cedb3c46b0e837dce1ecab1158f7"
+  },
+  ".githooks/post-merge": {
+   "kind": "other",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "ebf04edb464c1e75ab1e6bd079ae248c9ed617ca45134437358222286d8867f7"
+  },
+  ".gitignore": {
+   "kind": "other",
+   "lines": 20,
+   "purpose": "",
+   "sha256": "d0e24bf22974e5411e2a25a1d6c21cac7383034adddc93e2699b30e03e680f4c"
+  },
+  "ARCHITECTURE.md": {
+   "kind": "markdown",
+   "lines": 55,
+   "purpose": "Architecture",
+   "sha256": "4fb53ea13822d8e4093bfd2d5a49a8880cba1f031cbf6184e739fbccfad95308"
+  },
+  "README.md": {
+   "kind": "markdown",
+   "lines": 73,
+   "purpose": "Rising sea: post-training for finding the right definition",
+   "sha256": "05e1f51f807cbd697c275847e45c76ef496c046d8516bb062a1733aeafcaabd7"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_01.json": {
+   "kind": "json",
+   "lines": 134,
+   "purpose": "",
+   "sha256": "7f7f71bfa4e48cd9f8da43c5990325d2a5cbb83d4abcd7cdb360814a60a342c1"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_02.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "878038bc9519ed6d453d2ea110d7c57fae1a3ae8cb399a216758e3a9f18ce222"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_03.json": {
+   "kind": "json",
+   "lines": 173,
+   "purpose": "",
+   "sha256": "62728573f65df352d7c516ae9a68dec69b55dd67601313d431a3e73c717ea9f9"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_04.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "f12a6d42a4bce514a621022c0609f93a0e15d5a11251c851ba2b022a1281bdde"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_05.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "d62e78cd8b7ec614b671f7f792fa11ed7a14b8cc0cad38cb45be6cadb8035cae"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_06.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "0a653a42e35ba5d8902c032355566f10a3218ac25a4f94a34c1e109c3ecd739f"
+  },
+  "corpus/deligne_hodge2/events/deligne_hodge2_part_07.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "d3414d8ec6494ec875d32f8b719780a50731ff29b2ac2e73467063b63d1d8dbf"
+  },
+  "corpus/deligne_hodge2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "cd1a7393d9580ab4a89e2e0977ec8d99bb9401b2c0c3b62e9b13f702a07ae367"
+  },
+  "corpus/deligne_hodge2/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "a350d6cd0fc85dc0704740dfcec32098379ea3520101ba41c15b40cbb23000d6"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_01.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "939768cae8deac4367abcc3a2d8810669bc693a76f3359c3da921cd66ac0c3c4"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_02.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "e76975b939c20159a1f35990dabc3e0a7fd2562d467710e1cc6f77188b30a748"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_03.json": {
+   "kind": "json",
+   "lines": 134,
+   "purpose": "",
+   "sha256": "5633ae3f55e1cc2bb771afd578cc22749c7fe243f11b3889ac6839ed825e20cb"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_04.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "b1c9a9be73b5f36e3cda032acc7b87037a621d91c29a578ea6294227cd7d9db4"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_05.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "4b2741e32e61d7b6c25c694ba65f896c70a763a9e0c2f7256e34fbc1b78924a7"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_06.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "cc043597ba55564f525c84c2535d75110e2b2c17a62ef9a18eedc2b10dd29f28"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_07.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "5dbc70e7bc13f6e9752292a164d24662b3bc139f4f32ffd751a1912d27706256"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_08.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "4f7b47a6874dfa857060491888e906b80f125e83d28573882c1ed1889cf9d736"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_09.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "60ee2f5c3aa09eea98b46b8d4315f9b3b91396fe1c4a65fee97ed214f4c1b248"
+  },
+  "corpus/deligne_hodge3/events/deligne_hodge3_part_10.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "454ac4b8a5b1baed3e0bcaa6d13eb9255134369fef2a35934e1b00cddb6d5914"
+  },
+  "corpus/deligne_hodge3/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "2d873fffd4250d4ea2395fd45f85caaf30834fafd2132d3ec79537eda72514a1"
+  },
+  "corpus/deligne_hodge3/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 46,
+   "purpose": "",
+   "sha256": "ac6a5e1292a9b60b524bd200b203e7cb6631038a5c78b1d261bf233b85d41573"
+  },
+  "corpus/deligne_weil1/events/deligne_weil1_part_01.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "9a95d65ad461e29852158fdf6ab682f79705ae4678695f26a5a2979544765d04"
+  },
+  "corpus/deligne_weil1/events/deligne_weil1_part_02.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "74411c428971aafead8e7eab0a0d68239a42e6b864eb1ac64adaea4a1ad0d2ed"
+  },
+  "corpus/deligne_weil1/events/deligne_weil1_part_03.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "1238048586ecd8b542f8008c473265f0e4401ee8eee32ace41c16b9e968ee121"
+  },
+  "corpus/deligne_weil1/events/deligne_weil1_part_04.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "885f0c55810198ef2b2dd186e573520a555c310807f1aeb05f3910fdb3556479"
+  },
+  "corpus/deligne_weil1/events/deligne_weil1_part_05.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "ac0bbcfd6214317966142c639b0664f28c1c1916f5a95abfc406d67bc4be58c5"
+  },
+  "corpus/deligne_weil1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "5da665b7dfa276494627b29f946483e63673fdc03f5001ab07e900ac66f1ecfd"
+  },
+  "corpus/deligne_weil1/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "9adf3865dc8d560cd015326ec95c05363383a85bea1bc10566d49c6a9e0c8ca1"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_01.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "bef9053fa54fca4443785dac0f7b7404d117bbc338d7121cef5ce6368f81f468"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_02.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "0886afff2eb67265209d9cc57ac0c00b3376dd6fbf6fe4cef3b5b1b389ebb658"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_03.json": {
+   "kind": "json",
+   "lines": 199,
+   "purpose": "",
+   "sha256": "229ed6503dd0720b0ad9329f084b9e52b1a4bb32d1df705a4803a1b558883298"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_04.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "f81de484ea65ef5a61adb89afcf93d7b7485d5e603d05aada148ea7eb0c00aa0"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_05.json": {
+   "kind": "json",
+   "lines": 147,
+   "purpose": "",
+   "sha256": "a789823c9b0a9259c0e956a3fa76d7bff4cdbffef33f645cee4657ac3a0a9d63"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_06.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "0cb3a4d982e9c065718d21fd77591f957476e4c47f57e4800c8cbfba4825afe7"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_07.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "f62b77556467ac19d5bf92c2c6d5f45ee12d94893a97999b454d3fc1989dd696"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_08.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "17c516991fc02187ad2491e6aad904eeb30e2c782b48a90602d5404bd9310b91"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_09.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "5404d5d1ca13912645e376aa006691028a50565ed0544483f76b06ed316cb16d"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_10.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "9c641a755c2e9ad567385d2970e2abb7e16ec2555719a02f925cc1eca5ccd3b7"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_11.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "ee169df5d82875c1cdb5adf7aaa69b651954696aaf43c01e559f9ae6ea1781e7"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_12.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "89e964d464c823f92319286ba958b7b632c3613780dfa94fa9a735454bc45fff"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_13.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "0ea93a4cba5b6cf10c72b40e2f5719ff62e3aa76d2481a0ca0dc41ec4b5af721"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_14.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "4d1c91480ec84c9f3990667040bd155aa59cbb198f90140ceee99ce335ef5cb2"
+  },
+  "corpus/deligne_weil2/events/deligne_weil2_part_15.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "f838a24609bef68d63679ca3597e72456254822bc7aeaf1ed2051d43a10f2e9f"
+  },
+  "corpus/deligne_weil2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "f481aed041aa8d0a2bab7784ffc6543f48995f1b31a7f0a0bee5766cd2e2b976"
+  },
+  "corpus/deligne_weil2/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 51,
+   "purpose": "",
+   "sha256": "223bff32bdeb487c8addac4d4504d30a78b945b6e531d2e15548be6744eded63"
+  },
+  "corpus/ega1/events/ega1_0_01.json": {
+   "kind": "json",
+   "lines": 212,
+   "purpose": "",
+   "sha256": "b067b5eede6356a68a4e52fce086d551294326028e513c9894e0fe2bdd28e5c0"
+  },
+  "corpus/ega1/events/ega1_0_02.json": {
+   "kind": "json",
+   "lines": 251,
+   "purpose": "",
+   "sha256": "ede660dd8be867277f49cd7c50637e1244cc3058526330d59548c81d15cf6edb"
+  },
+  "corpus/ega1/events/ega1_0_03.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "424432e73b207ecfea09b0b83e251ed789cd101e7545d7c94b90180abad11229"
+  },
+  "corpus/ega1/events/ega1_0_04.json": {
+   "kind": "json",
+   "lines": 173,
+   "purpose": "",
+   "sha256": "18d78516e8e319e81cb763ebe4e8eaf4f123e571e229a9529e4cb89f292514b2"
+  },
+  "corpus/ega1/events/ega1_0_05.json": {
+   "kind": "json",
+   "lines": 134,
+   "purpose": "",
+   "sha256": "8154b5efa2314412b30decf9f29263064007072150ae0a0b91b2a4d31b5106ae"
+  },
+  "corpus/ega1/events/ega1_0_06.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "80466b18d20e6278745c03443a0b5ef459f19922c867af3e4a69202311934da2"
+  },
+  "corpus/ega1/events/ega1_0_07.json": {
+   "kind": "json",
+   "lines": 147,
+   "purpose": "",
+   "sha256": "6ce9d73d9bccf8fe154ff2c9edd3a5a0dd93a2dd1663bc337e2c899b5cde17f2"
+  },
+  "corpus/ega1/events/ega1_0_08.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "cd1f55c91fdbe1c5de2b6fb330940901bd71ac77134a1fbe057d35b236f7bbb1"
+  },
+  "corpus/ega1/events/ega1_0_09.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "deb5d87bab5946861cb539978a338c5076fc44ac646a11e2119c8a29c8694915"
+  },
+  "corpus/ega1/events/ega1_0_10.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "ee8142ccc63df275a7604420da310298c6053117ec18d777e1aa329add7dfb48"
+  },
+  "corpus/ega1/events/ega1_0_11.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "4b15930b76aa75bec15bcd3e2c3bb350796f93e0fb85508c6f042797c33e0ba9"
+  },
+  "corpus/ega1/events/ega1_0_12.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "67ba9dabebec3f1219375ece51bf367df2a82dc45388d7ebf8a6c91e3db8ada9"
+  },
+  "corpus/ega1/events/ega1_0_13.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "0d355970583fb35c47423943ab94f46c3775168e256e089d56860b536e7c61f6"
+  },
+  "corpus/ega1/events/ega1_0_14.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "eeec35694c57481a8024a27cf71f4c331702fc1a42f23f6e459c9add50b3cf39"
+  },
+  "corpus/ega1/events/ega1_0_15.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "41596c02e3949fdb9670c99a59bc83c07d36d57eb2a197ad5b8a2180b31b84c1"
+  },
+  "corpus/ega1/events/ega1_0_16.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "572b175befdba9bd8cc9d4c7b6ceb121218bd2b9192ddc7bfeb1344d8e1c3c2f"
+  },
+  "corpus/ega1/events/ega1_0_17.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "5a8ae48a2a06afca6b915f792e1fe735590480b8fde6a6c90cb9b69594856104"
+  },
+  "corpus/ega1/events/ega1_0_18.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "6d9cff4768e8899f59c8bd2dbfa9736c0111776aa61d14dda5cc0b41d9c215a8"
+  },
+  "corpus/ega1/events/ega1_0_19.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "e28150168d4f22a5cff9c1dcedf636889f43543c08ed374f815d1f869d7a2d93"
+  },
+  "corpus/ega1/events/ega1_0_20.json": {
+   "kind": "json",
+   "lines": 112,
+   "purpose": "",
+   "sha256": "0dfa7f29161205f1c7aeb179a5873df86ac9d53834f72bc52c535109c7c27645"
+  },
+  "corpus/ega1/events/ega1_0_21.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "8567fe9008582a2f358f3c98d2476c60ab9e72e7bf67901dff833700a74f2cd6"
+  },
+  "corpus/ega1/events/ega1_0_22.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "4e774f89e7d95d1d4399ed459285ce8d3f28ef7c21012671b45acdcbdfc58a94"
+  },
+  "corpus/ega1/events/ega1_0_23.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "53d1d34bf51dbf0ebcd520a6c9b48e819f6bfe2ceadc0443b52c4c471ad595a5"
+  },
+  "corpus/ega1/events/ega1_0_24.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "7550692f0690d0bd6c1017464b9c4d02e969284dcd21b60450e8f47fc6ae7ea7"
+  },
+  "corpus/ega1/events/ega1_0_25.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "3dd5d672badb8ac881426f67e072fd8d0e7fe35584d8e6712d51a36c196e3ec8"
+  },
+  "corpus/ega1/events/ega1_0_26.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "3ac26495f97699ff38324f30ae8959de664f58914f059eea3745c640956776bf"
+  },
+  "corpus/ega1/events/ega1_0_27.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega1/events/ega1_0_28.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega1/events/ega1_part_01.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega1/events/ega1_part_02.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "8a5e369855772d8b32a5efe3695ed0a33eddd22e92c525cb122f01c85f27d4ae"
+  },
+  "corpus/ega1/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 128,
+   "purpose": "",
+   "sha256": "a1194f0ebe31350a9c6af759656ee4a8fe1b71ca09e7e3319c8446e20f9234b3"
+  },
+  "corpus/ega2/events/ega2_0_01.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "e33f00de096a485a313b680a797b03ef5afdd5d148efc5f5c3d9cbad7d08f888"
+  },
+  "corpus/ega2/events/ega2_II_01.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "6d0a4ff49ef01eee62a0284a70394f77629e4f9df241db4d5ae60e9e66098c9e"
+  },
+  "corpus/ega2/events/ega2_II_02.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "5f21b7effa6129ef5c34737a9d35d394c869c33c706186c724d5fd0401706117"
+  },
+  "corpus/ega2/events/ega2_II_03.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "113dc1edfed8dadc82f94643f2d6c90f53d71da3626b3c94752cdc352f30397e"
+  },
+  "corpus/ega2/events/ega2_II_04.json": {
+   "kind": "json",
+   "lines": 65,
+   "purpose": "",
+   "sha256": "69d603925e45e7f3326ca1c4c6b65ae101bee07fc7e4ccb3c39114901226c2ce"
+  },
+  "corpus/ega2/events/ega2_II_05.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "71e7db9d6b7e8f16737e88637cf647d42ba0374707d71b1b8b21079a441a2b5f"
+  },
+  "corpus/ega2/events/ega2_II_07.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "e7c5c6556b05fb2c5aa98011302e11eed7953bebdc4b2c6def4b7c4d52ab2036"
+  },
+  "corpus/ega2/events/ega2_II_08.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "7c57014c8525b71e22ac17806c16212fc36378b293fa17240537949f9973d8f0"
+  },
+  "corpus/ega2/events/ega2_II_09.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "4b9afc698ee9a290c7a029a741d29a8f90ef7c83b08e3b4b8d851a5927b7aaa0"
+  },
+  "corpus/ega2/events/ega2_II_10.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "f5ac840dcedee7667f45cc5322df580333afcf488d575dcaaea3d711adb29d79"
+  },
+  "corpus/ega2/events/ega2_II_11.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "f6074cbb2b472455f8858c9fda71671e85f403f0410053d60d23893f4fa245b2"
+  },
+  "corpus/ega2/events/ega2_II_12.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "e3ff8cf91b45cf7a687e909afb5c5c44681e32a86756c128fc2275978c05d64e"
+  },
+  "corpus/ega2/events/ega2_II_13.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "93da633c51bfd5a06d83071204e485a65af022fbc3b13dbb222ea4bb5b8ee63d"
+  },
+  "corpus/ega2/events/ega2_II_14.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "2a2b70eb04d2ed214694c01f27aed78fcadc84b0430b9d9bcbf38f7173054f25"
+  },
+  "corpus/ega2/events/ega2_II_15.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "e8990e04a2e53031bf1f6405fcdd09e1c285c794322a0b78e1a53b345ed3ff95"
+  },
+  "corpus/ega2/events/ega2_II_16.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "23f3d51160b88d7aaca35c9e440a134e7935904f5479f58b661f98e14b96840e"
+  },
+  "corpus/ega2/events/ega2_II_17.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "d7cfd12dd1e3a3a7071076a6050eed14a74d1ca46297c65c2c591c8f9bc27e17"
+  },
+  "corpus/ega2/events/ega2_II_18.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "efe7145005e1d2f3e07606da93bd5b79a4c481f9eaffbafb9a095cde834dc423"
+  },
+  "corpus/ega2/events/ega2_II_19.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "b3d41294dc1e87732fcea286943b16a997f7cc54a1b9471f867fe70c5695ae5a"
+  },
+  "corpus/ega2/events/ega2_II_20.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "f1e01fef96cbab8a7e9709c1ceaa9feebdb2593653d36b7499e713b14332cb45"
+  },
+  "corpus/ega2/events/ega2_II_21.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "0c653d08d2508ced1a33a41b930cf90eb3ed916c8ff96ba87f64b8ed3075da3d"
+  },
+  "corpus/ega2/events/ega2_II_22.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega2/events/ega2_II_23.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega2/events/ega2_II_24.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "a63ce65102dd3b66efe2a78d1ed422c428b31ac51a43116de7419c242d6c4d78"
+  },
+  "corpus/ega2/events/ega2_II_25.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "41f1de376b4c624da7501557d0c2f66360edee14a43b20dead5f9963d3a25e8d"
+  },
+  "corpus/ega2/events/ega2_II_26.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega2/events/ega2_II_27.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega2/events/ega2_part_01.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "14fb519701383172a8b488b3ef1c3618ab36a21af015f165ea26a24fe27a8c3b"
+  },
+  "corpus/ega2/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "ab9205579a6d165c8931e08697b1d4c641250fb2dcf79b936d485e0227c28378"
+  },
+  "corpus/ega3_1/events/ega3_1_0_01.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "462363b2451ef9a8174c2003fdcf64bde3da31a3a98fb85fd929331734d2843a"
+  },
+  "corpus/ega3_1/events/ega3_1_0_02.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "b06fbcbfbd4b5ca7571a693d8fcf03733497f1073a9eb0e6903e90f37438ddc8"
+  },
+  "corpus/ega3_1/events/ega3_1_0_03.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "8a1d34f62e0dba8b8dcb3837ec6bdf680cc21c1aad03002ec667b6e9f6c968f4"
+  },
+  "corpus/ega3_1/events/ega3_1_0_04.json": {
+   "kind": "json",
+   "lines": 147,
+   "purpose": "",
+   "sha256": "513d8e8c238ee74310352354d06f2211df7a4edeac9739dd78702a40654a8a82"
+  },
+  "corpus/ega3_1/events/ega3_1_0_05.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "87b50beb117f5178ac2e3edf599cd9ac809ba50b572857c6e1a8371ecf85d292"
+  },
+  "corpus/ega3_1/events/ega3_1_0_06.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "edcb0b8be60a828e30950832793f5adfb1e5f4f1a2e4db43950fc29d7a2b9385"
+  },
+  "corpus/ega3_1/events/ega3_1_0_07.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "e26e48933114b4bf7212e40752c6445f6571f29b1ce23fb7dbb3895a0480a7ee"
+  },
+  "corpus/ega3_1/events/ega3_1_0_08.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "2e2245eebc20e8a07ed4d8da4d626f1fbeccddbc2ad9dba4278c0cfec96bbb98"
+  },
+  "corpus/ega3_1/events/ega3_1_0_09.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "4fc3092e029e6398239b8057f2106bf789029f39d34d717eea7f319d86cb60d1"
+  },
+  "corpus/ega3_1/events/ega3_1_0_10.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "296ef5965fb5b3990c4ca60669232c1d17b3438848ce04bc575cddd5971a2b49"
+  },
+  "corpus/ega3_1/events/ega3_1_III_01.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "996822a5343fbfd0a410229e05be9f3b2e8df76f78b0f6e6bc2fd2a752acfdde"
+  },
+  "corpus/ega3_1/events/ega3_1_III_02.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "89ee8cedfbdad3e9450b2761697d5cd50fde2121ae6d0e2afffc5183985edb16"
+  },
+  "corpus/ega3_1/events/ega3_1_III_03.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_1/events/ega3_1_III_04.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "7116b1b3fd3b79ccbc9dfff687e78bfa897671c0a5042a321ef1a5544212cfd5"
+  },
+  "corpus/ega3_1/events/ega3_1_III_06.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_1/events/ega3_1_III_07.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "55e8b987aabed68b7c70cb17c9194bb1d015f5da74ee93d6094ff7b72887411f"
+  },
+  "corpus/ega3_1/events/ega3_1_III_08.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_1/events/ega3_1_III_09.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "10dc317090305366c107875b1d10bee32d56cace2711ae769317981e6b0fa9ba"
+  },
+  "corpus/ega3_1/events/ega3_1_III_10.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "3fc70aea7a57adc01651264fa76f169a69c201ed494dcb24151b08db741f13e7"
+  },
+  "corpus/ega3_1/events/ega3_1_III_11.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_1/events/ega3_1_part_01.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "ace6c96a5323b71a2ed8a5a60c6f0d720fcc44e55838f652f4e92c5372a7e76d"
+  },
+  "corpus/ega3_1/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 26,
+   "purpose": "",
+   "sha256": "95a85ea514670946e8e4ed71b3bd3e294133c38fa67d4e30dac4eea319a1803c"
+  },
+  "corpus/ega3_2/events/ega3_2_III_01.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "622bb03f05224c088fda7a9da5f8f60003083196ae2a8ad5a9a90bae11f1de54"
+  },
+  "corpus/ega3_2/events/ega3_2_III_02.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "64b625f8af821e03f3771db26484757ede3460909573392d244efb9593900782"
+  },
+  "corpus/ega3_2/events/ega3_2_III_03.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "d67feb795e7d2a85a105e5bee2e5b35b8be1ba6af22d0a2064ebd536977eb80d"
+  },
+  "corpus/ega3_2/events/ega3_2_III_04.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "9dedd3d81eb99c7bcd5fe3d4d65b73d5969ac9524fe0d631b2829b95c0ddd221"
+  },
+  "corpus/ega3_2/events/ega3_2_III_05.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "50c3bbe0fb5161343cdfce2f7d60ed5e2b92249bf8be8d986975304e91359840"
+  },
+  "corpus/ega3_2/events/ega3_2_III_06.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "3f79bf74f23650d19257275d943d491f9f313d5c2a30eaa3d0a4bb45b166fbe8"
+  },
+  "corpus/ega3_2/events/ega3_2_III_07.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "0da397a94ab91f12b87c3b5a5c8e8e310262ee7ad832d82c811cf9ccf3a39bf4"
+  },
+  "corpus/ega3_2/events/ega3_2_III_08.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "889fe495abc3404ba052e5cb23341a416381797fa28d8bbc409dbb5d0a1cd039"
+  },
+  "corpus/ega3_2/events/ega3_2_III_09.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "6e180f1902776196e3fb1e5fda991f50db7cb027d165e58da6458ad7ab83b7af"
+  },
+  "corpus/ega3_2/events/ega3_2_III_10.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "14eee22e50959a768da9b17b08a78e65a4b529e097e1c1de2cf71693c5f88d78"
+  },
+  "corpus/ega3_2/events/ega3_2_III_11.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "a34da66d283ef7faacdbe64f71ab669f7022c728279c4d72a122efb193f86980"
+  },
+  "corpus/ega3_2/events/ega3_2_part_01.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/ega3_2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "2cb1259ed111042c3c8cec5032c7d19dba76a027ada8d3e58978c367dee0b8b5"
+  },
+  "corpus/ega3_2/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 12,
+   "purpose": "",
+   "sha256": "2b272dc2e704683535d46e0be958b94c44d945d7bf32a076ed178a6664441fb7"
+  },
+  "corpus/ega4_1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "b0a5f3521cee8dc691c53181ffef79929de4b778e1a26b4e00898fea394c26f8"
+  },
+  "corpus/ega4_2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "b7d082a6fce8ae6f6704c6dbfd104cfaf9adbd0b259149e9c2bda00b35801c71"
+  },
+  "corpus/ega4_3/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "f413eaf245ec3a4dd1dbb153363006a151985e2f02067c6e8d0670f828807aef"
+  },
+  "corpus/ega4_4/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "60f583576d44340dcf812ee4bd2a94cc99484796a60a7f96963251fd868cd0a3"
+  },
+  "corpus/esquisse/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "a420747e4e4cf62de3b1d49d7dd1b01f330ddcb5c75c42d1c2a4072af3b9d6bc"
+  },
+  "corpus/fga_149/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "a26f67443fd918523cfe5a4cd8e5c419853e58d6981688cba6a3b97d75db4b7e"
+  },
+  "corpus/fga_182/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "f3a2f54d43acf6f90b8dcecd3d5e0cacc74edb29f82350ca0313f6b2255d04c5"
+  },
+  "corpus/fga_190/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "e01c28f2dc59dddd12d821be28c1fe0aedd3e2a199c1bbad1cd5c7845fb3326c"
+  },
+  "corpus/fga_195/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "bc25ebfdb04a2c729052b51392f7e39d6f574d4606e24a20b5929c8e4d2d9e54"
+  },
+  "corpus/fga_212/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "f712611c5942a35a78c82ef37c089f2a1a91961ca96e6a512c89f027c8bb0f19"
+  },
+  "corpus/fga_221/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "7e485630ab611370f0f4ac981069eff89cbb064a7ea58989c1b73f38a45c60e4"
+  },
+  "corpus/fga_232/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "d7ae759a104f2576c70edc89a14c3febf17ee6b2737361b985828848d31c8e56"
+  },
+  "corpus/fga_236/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "6224a3386ea62db820cce92f81f0a835eaba372af0964c5e35ab3967796ed212"
+  },
+  "corpus/giraud/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "ffd6e6b0d5ee416b682af212eb6ea4188b3da95dbd424020bd8e1dfc3f3e8c40"
+  },
+  "corpus/illusie_1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "38b63bd0fef72306fbfdc701e5a2725f3ade4356f37d3b1eba2028f44a10d8fb"
+  },
+  "corpus/illusie_2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "cff41b8a8f227c14cd8234b5acb122c37039aecc6f412d967a395e288108b036"
+  },
+  "corpus/sga1/critic.json": {
+   "kind": "json",
+   "lines": 445,
+   "purpose": "",
+   "sha256": "5f22ac3720a4928f59f007cdf1c7b3334fedffbdd19abad5425a36388254177f"
+  },
+  "corpus/sga1/dossiers/sga1_I.json": {
+   "kind": "json",
+   "lines": 245,
+   "purpose": "",
+   "sha256": "383eb456dd0eff7e6aab258d295fac8db0d736d763fd0b1ca8481ebe2d5bfb16"
+  },
+  "corpus/sga1/dossiers/sga1_II.json": {
+   "kind": "json",
+   "lines": 286,
+   "purpose": "",
+   "sha256": "25013a0f39950cb5e0f8dcb3f5a2090686e844fa8447a37fc6d220e9085d1a9b"
+  },
+  "corpus/sga1/dossiers/sga1_III.json": {
+   "kind": "json",
+   "lines": 173,
+   "purpose": "",
+   "sha256": "bd5577c4295d9299a43bcd051dfa3afe04109fd79ccfdce96c3733e5c2afc6c4"
+  },
+  "corpus/sga1/dossiers/sga1_IV.json": {
+   "kind": "json",
+   "lines": 125,
+   "purpose": "",
+   "sha256": "53e0b417a0c106d7afe294ac85205b08d1d6cd66156989ec26cf015f3e1f4d75"
+  },
+  "corpus/sga1/dossiers/sga1_IX.json": {
+   "kind": "json",
+   "lines": 204,
+   "purpose": "",
+   "sha256": "1489eefd2163c71d1fc2b0c17d02c098860190ab6cecef9629a94e6a6acd7a48"
+  },
+  "corpus/sga1/dossiers/sga1_V.json": {
+   "kind": "json",
+   "lines": 485,
+   "purpose": "",
+   "sha256": "0ce376fb3a55421754c4be3b59f2ec85a6debc869ce6d095b071c33f48462179"
+  },
+  "corpus/sga1/dossiers/sga1_VI.json": {
+   "kind": "json",
+   "lines": 466,
+   "purpose": "",
+   "sha256": "c2675c658a36559c5cf5dc56146769313730ca26abf29a7034f1a9309c7c85dd"
+  },
+  "corpus/sga1/dossiers/sga1_VIII.json": {
+   "kind": "json",
+   "lines": 365,
+   "purpose": "",
+   "sha256": "9c1a4c10d83006f895cbe33fc1a17ae21a85bdfee1a7fd9ac57b3468309b11f7"
+  },
+  "corpus/sga1/dossiers/sga1_X.json": {
+   "kind": "json",
+   "lines": 125,
+   "purpose": "",
+   "sha256": "a6d3003653fa089ab19ce64ad09d8bfda70d304cf5d503ac649285802cf9ee97"
+  },
+  "corpus/sga1/dossiers/sga1_XI.json": {
+   "kind": "json",
+   "lines": 485,
+   "purpose": "",
+   "sha256": "21c9676070ac498a277667950ac0c027c9808385b15347cc3b8242d929816b41"
+  },
+  "corpus/sga1/dossiers/sga1_XII.json": {
+   "kind": "json",
+   "lines": 85,
+   "purpose": "",
+   "sha256": "6f88ff491f269e3d50ca1a5fd9ff7583a8ad9fbccc846723ed8c46c6be1cf303"
+  },
+  "corpus/sga1/dossiers/sga1_XIII~1.json": {
+   "kind": "json",
+   "lines": 366,
+   "purpose": "",
+   "sha256": "da16a18d914502c35752f0b9b475ac6d39605d6cc9037f4737a9f16e323bd459"
+  },
+  "corpus/sga1/dossiers/sga1_XIII~2.json": {
+   "kind": "json",
+   "lines": 84,
+   "purpose": "",
+   "sha256": "060fa62c8a42c271ce6c6f544691bb9393ec91df15fe2698d9590ee719e34dfd"
+  },
+  "corpus/sga1/events/sga1_III_01.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "9173d50b19045112d3d726e4ef47299c3c420953c62263f525aebf783a76e8ac"
+  },
+  "corpus/sga1/events/sga1_III_02.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "8ad0ba1d53e5d400bec70a8e6fd64b2eae4e4781c06b9e79ea6df4de3aaaf26e"
+  },
+  "corpus/sga1/events/sga1_III_03.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "67753ac7101f61dbfaf9aaba3d8818d018c376a116fc27bd62a13c0a08034704"
+  },
+  "corpus/sga1/events/sga1_II_01.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "7a59e96e42ce0ff7cb5387e21ddb49635f47b19387c3838ceaa3f6f7fc7554b4"
+  },
+  "corpus/sga1/events/sga1_II_02.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "bd08641fa33994f1a2845068d578bdb42567de0fb30c41ba4742d0b7032e1197"
+  },
+  "corpus/sga1/events/sga1_II_03.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "99a078d1097e27f4480a144f8ac2bcb581979288763e46fe07591c48003ece9b"
+  },
+  "corpus/sga1/events/sga1_IV_01.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "3bce5409757b8bd0bcda027f9a607be3cf97478b977457104d0aa0c24001d8e8"
+  },
+  "corpus/sga1/events/sga1_IV_02.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "11513183e71c41a9dad98841b037ec93ef04f906d2ecb27ce0f0001af5969f22"
+  },
+  "corpus/sga1/events/sga1_IX_01.json": {
+   "kind": "json",
+   "lines": 69,
+   "purpose": "",
+   "sha256": "8d08d478e1fb2bb6603c02742430b4cdede9d66cc5bcaed63c5952ccdefc1825"
+  },
+  "corpus/sga1/events/sga1_IX_02.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "6a8e1bf93b5d4db32a3b986321ea918c4181eaee6de20df7a53361ee533f2d0d"
+  },
+  "corpus/sga1/events/sga1_IX_03.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "5afa825c86c8ffc5ddf565cb54e136f3cfce35d6c90ac4f015d5d7a6bb3855fa"
+  },
+  "corpus/sga1/events/sga1_I_01.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "62639c563a1ca3385cb322ca0b5a43aaa43bae6f896aab35dd9e820ef359d673"
+  },
+  "corpus/sga1/events/sga1_I_02.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "d8bc3742078116699c7f9f08106a249a161949edd09f7eca09e05b487f537f41"
+  },
+  "corpus/sga1/events/sga1_I_03.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "c42e4f726b7e64cf19d2421389f865bd30b04b82e15956870391cad30d96263c"
+  },
+  "corpus/sga1/events/sga1_VIII_01.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "e7a5c81c730bdd2650f88974b9b5b770d8d76b87cee7bf49220b57572cb7e74f"
+  },
+  "corpus/sga1/events/sga1_VIII_02.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "9837c3dea27c86f9f18182abca715ae6727ec63b8f3d30a8c0e83b84baa9efd2"
+  },
+  "corpus/sga1/events/sga1_VIII_03.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "59600259b38fdff5320a90fdaf587437b4575cf3e071a1fffaf82f6a65f5e05b"
+  },
+  "corpus/sga1/events/sga1_VI_01.json": {
+   "kind": "json",
+   "lines": 173,
+   "purpose": "",
+   "sha256": "5cd3f9b381be8a9e935bc0c52246d662f4e112e1c868cfd62918105b119978ea"
+  },
+  "corpus/sga1/events/sga1_VI_02.json": {
+   "kind": "json",
+   "lines": 147,
+   "purpose": "",
+   "sha256": "1b9f39e6cb479e611a2fe7ec9832311ef126cac2a98bb0e17a85b5e86f7cdc30"
+  },
+  "corpus/sga1/events/sga1_VI_03.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "0e42abb6adedcc2985cee3016c4388fbaa301ab472f7e382898ca7ab9a089266"
+  },
+  "corpus/sga1/events/sga1_VI_04.json": {
+   "kind": "json",
+   "lines": 160,
+   "purpose": "",
+   "sha256": "12302446bb240755a44c43487c16177758e2326f91f5bbf2b41feb9bda489c0c"
+  },
+  "corpus/sga1/events/sga1_VI_05.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "96b334d71f908c34875fd7f86c05ce861e7a6be32d50bc6afaab60acffa952d0"
+  },
+  "corpus/sga1/events/sga1_V_01.json": {
+   "kind": "json",
+   "lines": 95,
+   "purpose": "",
+   "sha256": "a5ad1344de2af2a82796c4a19754243aa42e1c5bb827b755271c72b6bc139ce0"
+  },
+  "corpus/sga1/events/sga1_V_02.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "57945cf4f9e672599ba59bc0434c7d513832a6f0e803684f8d3acc61125c0148"
+  },
+  "corpus/sga1/events/sga1_V_03.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "a2c50423c916da78cdc692fb6e57dd07b63574156d04c9b176ac4be55802ecb7"
+  },
+  "corpus/sga1/events/sga1_V_04.json": {
+   "kind": "json",
+   "lines": 121,
+   "purpose": "",
+   "sha256": "5668e870c70c06c815233e3b3d9778e4aafe03821c8aa3d636275e59e4d93672"
+  },
+  "corpus/sga1/events/sga1_XIII_01.json": {
+   "kind": "json",
+   "lines": 82,
+   "purpose": "",
+   "sha256": "54c94c6472067aa4eb436efe989e7ee02134c352d9b6a0977b369d8746ad38a5"
+  },
+  "corpus/sga1/events/sga1_XIII_02.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "ef26e6ab18c92af2745602728a3d54479011c519053c116549e04cdc49cf4f19"
+  },
+  "corpus/sga1/events/sga1_XIII_03.json": {
+   "kind": "json",
+   "lines": 147,
+   "purpose": "",
+   "sha256": "257250ae909a1b237608ed3333c543026cb6b22e18ed7cefbd00d3b7fad35c14"
+  },
+  "corpus/sga1/events/sga1_XIII_04.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "8136d6b5e44c882dafe3bb14fc9b188dd6cb4555b6a78cc339b1942590fcfb57"
+  },
+  "corpus/sga1/events/sga1_XIII_05.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "3a51afe1739ce029db024c2de028bca2454e79a9a99e90c37356225781bc48e6"
+  },
+  "corpus/sga1/events/sga1_XIII_06.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "9446b846b1ed67fb3e8d06475ed732611f2c5528bfb7ede2cb93d3e3055f0627"
+  },
+  "corpus/sga1/events/sga1_XIII_07.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "4728a29e32e9fef3ddfee1140ef0395ae909e02f9b65a33dc76ed25d25f7dd50"
+  },
+  "corpus/sga1/events/sga1_XIII_08.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "2af8eba3b3b29e415f782643ad8a67c6fd7d30b0529c308df03efe0268a40f3e"
+  },
+  "corpus/sga1/events/sga1_XIII_09.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/sga1/events/sga1_XII_01.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "b73fee2a32e659c98324e1dc339fa1aa8b061bdc85382aabb5a734302ebfe680"
+  },
+  "corpus/sga1/events/sga1_XII_02.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "06f5bb1ee3805a687b6d0dabfe1fef49ff3207f6a45d250d7181eac103b7ff6a"
+  },
+  "corpus/sga1/events/sga1_XII_03.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/sga1/events/sga1_XI_01.json": {
+   "kind": "json",
+   "lines": 212,
+   "purpose": "",
+   "sha256": "18fa2fd07cfea5ce778b1f059e4c2e81da2ba408a6cfae550c52c695c9e2c158"
+  },
+  "corpus/sga1/events/sga1_XI_02.json": {
+   "kind": "json",
+   "lines": 108,
+   "purpose": "",
+   "sha256": "070e31c7b0989cc4e668fde843ce6e504b991fda26761db15dfa8fc72a4a83c5"
+  },
+  "corpus/sga1/events/sga1_XI_03.json": {
+   "kind": "json",
+   "lines": 43,
+   "purpose": "",
+   "sha256": "7f4a852dc678f95f34c1204c7b20c48f59bb074dcd607b55b0ccc1b1864bfd2d"
+  },
+  "corpus/sga1/events/sga1_X_01.json": {
+   "kind": "json",
+   "lines": 46,
+   "purpose": "",
+   "sha256": "fad20ec99b3641bf3fe57b8c5d4fdc43d25007ad9aec0d0f23e0dabce4b4c061"
+  },
+  "corpus/sga1/events/sga1_X_02.json": {
+   "kind": "json",
+   "lines": 56,
+   "purpose": "",
+   "sha256": "1911e3e530cc856977bb6f8a85ecf37703bb7339825d90f77583fc9b4f1862b1"
+  },
+  "corpus/sga1/events/sga1_X_03.json": {
+   "kind": "json",
+   "lines": 17,
+   "purpose": "",
+   "sha256": "fc1782610ef2190d760616390b8ba8514f96ffe41857a19ce3625d8886769ee6"
+  },
+  "corpus/sga1/events/sga1_front_01.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/sga1/events/sga1_front_02.json": {
+   "kind": "json",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "79fd09bd28ffa0c9ffa00c8547a8bc98dbf0a5dead156779be1c657ab04152ba"
+  },
+  "corpus/sga1/moves.json": {
+   "kind": "json",
+   "lines": 445,
+   "purpose": "",
+   "sha256": "9087bdc4b7c8c5c6439d5a2e7acc08777af8ff75c441e0f48f9d76b64277896f"
+  },
+  "corpus/sga1/period.json": {
+   "kind": "json",
+   "lines": 392,
+   "purpose": "",
+   "sha256": "6bbcebe9c0d05592fef38b593ac6017f8e1ec712f1bde3ae83c1afa3b12d1686"
+  },
+  "corpus/sga1/records/sga1_III_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "5ae9d1712389290a8e4163d4876e237fc124f2053dc28737a4586d7d8980c79d"
+  },
+  "corpus/sga1/records/sga1_III_02_1.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "e79d94addcc4de89499307100f48ecfaffb6482c49d5438f0d7bc678c1ddc272"
+  },
+  "corpus/sga1/records/sga1_III_02_2.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "946c742c763330f8777dfa0ce29cf6ae7b3c8aa7d0595eaac00225336d503fd5"
+  },
+  "corpus/sga1/records/sga1_III_03_1.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "f885ee92d6b9b628a43b7b11a48713594d58e7b7fe7bcd65b65b4d378f3f9d44"
+  },
+  "corpus/sga1/records/sga1_II_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "9e06b5912733a1f16f8822590d4f9269c9b97c812ca458deaf78b7c27e28051e"
+  },
+  "corpus/sga1/records/sga1_II_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "7a3e841246c3e9bf4bc2ccd12da8a00abb5aee3702f87da9ddee9f580e7edb46"
+  },
+  "corpus/sga1/records/sga1_II_02_2.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "e05fa8abf6492f35bd3e26ce90ede59d14f5e2cb3184eb4ad59cdab5022145b6"
+  },
+  "corpus/sga1/records/sga1_II_02_3.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "93a62fa82c2fcc0315e5f2bfebcd29ec149f3e4e72f3d953e3aad06bbd76c2ad"
+  },
+  "corpus/sga1/records/sga1_II_02_4.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "bacd63e06e99ff6a3c2c324b461e29a5b3c2ff711c938c78ccc2a3088ca5b5c7"
+  },
+  "corpus/sga1/records/sga1_II_03_1.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "d6315c97ebb4a4ac98eb1c65f218f5803d3ec4b37cda64d853d29a57a1a732bb"
+  },
+  "corpus/sga1/records/sga1_II_03_2.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "64bd40fbe06ac084df86ed92df89c9dbc6a20426723853b225e8ec7be52fe979"
+  },
+  "corpus/sga1/records/sga1_IV_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "7a96b51f2cd5912a5191c04d6a6e6ea07dffc71faeed6f5f766141f4b5ae81eb"
+  },
+  "corpus/sga1/records/sga1_IV_01_3.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "6f446afaa600f6988949e0ddb2f5db4a6ac1a184127fc0e3e36e103431620e0f"
+  },
+  "corpus/sga1/records/sga1_IV_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "aabee1c19f760351dc9b6c715f7ca878c3a5cec479700c86900f94dc2e691ad3"
+  },
+  "corpus/sga1/records/sga1_IX_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "3fbd5959f8d9636d3ffe28e391df8910e36642d1fddaea5162ccfae2eb202802"
+  },
+  "corpus/sga1/records/sga1_IX_01_2.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "1effcd9614f8964f8ecc54e81c7369ff93ffb73aa8fa6176fc0658f48376715e"
+  },
+  "corpus/sga1/records/sga1_IX_01_3.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "d6cf26ca9e9568da412d38e8b9a0c697eb55ce20d85b8e88eeb0c6bdfdd5a475"
+  },
+  "corpus/sga1/records/sga1_IX_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "dc14a59899561118717312fc21ef609b13acb562365bfa045d1ab0918f29188a"
+  },
+  "corpus/sga1/records/sga1_IX_03_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "28a99eedbbf59aa0b7f453fb89a5af0de5e6fd0c3dcdf3198273e9e71d8d96f0"
+  },
+  "corpus/sga1/records/sga1_I_01_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "d0249d3d93fd9079b7cb8504a2a05e0a1547d5d78b31212c09754129c2811dd2"
+  },
+  "corpus/sga1/records/sga1_I_01_5.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "aa1ee9acd8f6a587cd69c8a2f9efbf8fbef405063ecf9fb1a87bc2dfd08210c0"
+  },
+  "corpus/sga1/records/sga1_I_01_6.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "c213bfd4efe820528b684896013f019d94ef62d30d55710ec7b75495c9ab3e82"
+  },
+  "corpus/sga1/records/sga1_I_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "b200a6db14f3728f9ca55bf0ef955015b42ff4bdd68a4910847c207e19a0ca78"
+  },
+  "corpus/sga1/records/sga1_I_03_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "e79058af9553308ebbe9876dd179caa2e061f3f367c240be118ead60c4da6050"
+  },
+  "corpus/sga1/records/sga1_I_03_2.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "c04b89fb0e2f1cc3c9b4b36eddd0d407a0a8566f35a2c7d2540c18bb64e4c10d"
+  },
+  "corpus/sga1/records/sga1_VIII_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "e19a9a8212649b6d5525929e12a33fd72995187b8bd0f3625bff8f1a63ca9275"
+  },
+  "corpus/sga1/records/sga1_VIII_01_2.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "ebcc03839710d2a71f3303b244e375c6de2e6aaf547179bfc20a1d740b861f5b"
+  },
+  "corpus/sga1/records/sga1_VIII_01_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "e8aac189b002e0b02e0eac919e365885ae8f81907d00b7917fa6567d79f3f1d5"
+  },
+  "corpus/sga1/records/sga1_VIII_01_7.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "01da640307411076d3aa61772f27cf6f5a6238e0775fb213d411036cc0f37dce"
+  },
+  "corpus/sga1/records/sga1_VIII_02_5.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "c21f957557e4a1ffe9e20d218e2aeab364f96b1d45d8603a9c9f5a546f662451"
+  },
+  "corpus/sga1/records/sga1_VIII_02_7.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "4bddec94f2dfa90b88933f9bea7c3aadedb7e399acc1df37c873858ae704b5b6"
+  },
+  "corpus/sga1/records/sga1_VIII_03_2.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "db36606f60d9721f5dc586a5b89d549dcca0fc5dab24f9ea639825c85a2712dc"
+  },
+  "corpus/sga1/records/sga1_VIII_03_4.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "2ca28601f7bb1d7036c158ace706541055f6196be813c1539ba3b00a79fcfeea"
+  },
+  "corpus/sga1/records/sga1_VIII_03_5.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "7530710f7fd833c644e96f59b2a4867c75da52df5a4726071f9720d8fa6d921b"
+  },
+  "corpus/sga1/records/sga1_VI_01_10.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "6cf1d289a90852f1c33b03d022a590e854df1d9dbb42c681b7777209df6689e9"
+  },
+  "corpus/sga1/records/sga1_VI_01_12.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "d4d45ce00db7783f5433b7d8487d282a013fb9086fcacfb6dabf0e613d54f84b"
+  },
+  "corpus/sga1/records/sga1_VI_01_13.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "5cdb6165b73a3fd28922c1295045d3a9b3a2390923b1ef998ce887ea4897e41a"
+  },
+  "corpus/sga1/records/sga1_VI_01_2.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "6f337c974fd19068642385692f3a2c150f5bb80e65c38aa241ed245100646859"
+  },
+  "corpus/sga1/records/sga1_VI_01_8.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "84b144b99d03546e3d30793578fef1bf6c1d64d99e547745294314103ed5fc23"
+  },
+  "corpus/sga1/records/sga1_VI_01_9.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "93c16a9a4c0067b873580ba1205f3bc0f9500a9dd9f167cb856dad3d29f457f2"
+  },
+  "corpus/sga1/records/sga1_VI_02_1.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "5e2f4f02050ce7f728873f874f5fedf0a848f4778c85a4d81b3f65d2dad4caa5"
+  },
+  "corpus/sga1/records/sga1_VI_02_4.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "44ff1ad742eca89fcd84a47f5a23c50f5ade64382c7158174eb094994d9694ce"
+  },
+  "corpus/sga1/records/sga1_VI_02_5.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "6f36daaca38b303e25b7044ddbbcc85bfbca9a6f79bb97b98c3ffbe0bf32b47b"
+  },
+  "corpus/sga1/records/sga1_VI_02_6.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "dbfeea42f5d7383256545d178e6c1d12663c6a4f3dfda0626db2567422e4a2e4"
+  },
+  "corpus/sga1/records/sga1_VI_02_7.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "e44ae4bca3fae39d76c6d3817f2d659245aa0963cbe9f33ebc3e949b0a57114e"
+  },
+  "corpus/sga1/records/sga1_VI_02_8.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "de07831afb56232a3ec0a30e55bb7c6a5d91c312df3329814f7bb0547e926bb4"
+  },
+  "corpus/sga1/records/sga1_V_01_1.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "88f696067c9b0d804ee72846dd2f2b2e70477dafc73d9fe846968dfaf5641003"
+  },
+  "corpus/sga1/records/sga1_V_01_2.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "dceab1a4bf904d5ec28070f681de6043ccbd97121281a3bcf6769025081baf89"
+  },
+  "corpus/sga1/records/sga1_V_01_3.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "aea0f230863fa8abd15318916726b5c8eb68f582f9f5f1021c5fa5ea898ca7f1"
+  },
+  "corpus/sga1/records/sga1_V_01_4.json": {
+   "kind": "json",
+   "lines": 31,
+   "purpose": "",
+   "sha256": "709d109761e9c431c74a314e0c6e803d4efd5eaedec1e03abfc91cca58f5948d"
+  },
+  "corpus/sga1/records/sga1_V_02_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "7ce384ca4c91ec6289c09763cf05256e9209e1c95b9e78e4b6b50b88c8b56ff7"
+  },
+  "corpus/sga1/records/sga1_V_02_4.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "0736682b749f98ad1c9d7d82634eee86f34d50aba79beb717bb374c7723c425e"
+  },
+  "corpus/sga1/records/sga1_V_03_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "241909d83996a20af7c4161ce42fed44de7d722efe1e5ebca3649ea174da9623"
+  },
+  "corpus/sga1/records/sga1_V_03_2.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "182bc0be6da32db3ef1a17de053146a12318b413e0d15b36e3ad75495e5e5cec"
+  },
+  "corpus/sga1/records/sga1_V_03_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "709693588ed8d69f67ec3690fd2bb3eb2ff83c347f0840f074247a6177999065"
+  },
+  "corpus/sga1/records/sga1_V_03_5.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "c663985c2bc733236d8e65722d3f67a75080bb68ff5e6b248dc286f97812bae2"
+  },
+  "corpus/sga1/records/sga1_V_04_1.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "b2f7aa77985ecd0147ab4ecaeec1a7f26436f27aa6c1567a885c51657e655a00"
+  },
+  "corpus/sga1/records/sga1_V_04_6.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "e4c4d0aef571ba2679f0161bed75a6dc86a63acfcfd7ae40031df20203fe1d94"
+  },
+  "corpus/sga1/records/sga1_XIII_01_5.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "d97d230e5ac1723f914a0c08d3449c8b7893c1b94a0e51a9d6a0573d05f753dc"
+  },
+  "corpus/sga1/records/sga1_XIII_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "c58b79379c200954b5a29ed5d9f01064fb8e6f8584049303fe7e5cb2a14a6a22"
+  },
+  "corpus/sga1/records/sga1_XIII_02_2.json": {
+   "kind": "json",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "eed1d8e3b77aaf0921813a044648046eeda4aa8930d3906f8c1bcfddee9e17ee"
+  },
+  "corpus/sga1/records/sga1_XIII_03_1.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "052679ebbd59830b52e0e5c1ef3bffdafcdd34e76be1ccf38df054f88ecb6c52"
+  },
+  "corpus/sga1/records/sga1_XIII_03_2.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "f9ec5d290ca0b83fa14aa58d4ee7d2fdf6a90da62e7bf67744326ad9c0b41456"
+  },
+  "corpus/sga1/records/sga1_XIII_03_4.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "c61fea0f5199854bacdc947b2b97809e31a4c7e2ad5542d4e7a5b488957ca823"
+  },
+  "corpus/sga1/records/sga1_XIII_03_5.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "8cbe09bfe113e95f432a09c63cfab1158669240da14aa0fabea25e196d1a097d"
+  },
+  "corpus/sga1/records/sga1_XIII_03_6.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "4ed9cd508dcee48dea9cd267da651bbbe97cc9afc83fa5c1bb019b4e098314fb"
+  },
+  "corpus/sga1/records/sga1_XIII_03_7.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "ada4673c9f3e442556231d98b8917947660e5b278df2250d48db613eff6c2280"
+  },
+  "corpus/sga1/records/sga1_XIII_07_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "4e8c627c2f8db41bb1bea3a6b3f784b2089cb709c9664919e81cd4f0d28591d5"
+  },
+  "corpus/sga1/records/sga1_XIII_08_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "adac4d38a8a3f28f594b14d3b58bf09ac8e69f1394e78cefbe444253958b896e"
+  },
+  "corpus/sga1/records/sga1_XII_01_1.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "a149b6d0fe1fc56bc3bfe5f3a4bcf55c8495527d36c5c510d0d7f3e2d601314a"
+  },
+  "corpus/sga1/records/sga1_XII_02_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "3be5021687018c5e803f4749ecebdb7439fa1a6051d1c9b9003d90194dd8127b"
+  },
+  "corpus/sga1/records/sga1_XI_01_1.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "5679fb83adf453d5091faea0ed4ec427a1edd69f45be25616a55d88af6ab4af5"
+  },
+  "corpus/sga1/records/sga1_XI_01_11.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "e775656389a7303049ad40e789edfd7b9d17db935cba03fb91f063191c07bd9e"
+  },
+  "corpus/sga1/records/sga1_XI_01_12.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "da0cf24f4e5f21f537a4e81baccd84cc3ab8d98e182241155a0532378390a716"
+  },
+  "corpus/sga1/records/sga1_XI_01_16.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "3a31d92f0378429f80109ee99caf4b350090ca105655dcffa37dcfb3aa4db224"
+  },
+  "corpus/sga1/records/sga1_XI_01_5.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "d8e415b8a30967e162dc814b7339d0421f2a4a597d1d76ecaac8579faae027bc"
+  },
+  "corpus/sga1/records/sga1_XI_01_7.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "7c4a9b4623ce48ee7cd76b53261f7df5248c53888b0b191f62e50ebf61959d5a"
+  },
+  "corpus/sga1/records/sga1_XI_01_9.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "eef1f063784016bbf3844e4dfe76651414f388f2fc458556163f4d4afa4b684e"
+  },
+  "corpus/sga1/records/sga1_XI_02_2.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "f222ea0d7434f15c1d17e13ddfee131d18cd284911465979a7a4b87c25c73cd1"
+  },
+  "corpus/sga1/records/sga1_XI_02_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "618191b2d1e0e20dad4c44851378f1abac142a526728a4f5696c985459722cd6"
+  },
+  "corpus/sga1/records/sga1_XI_02_8.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "c1f0bcfe8e6295da72f6d00fb6ff3154258fcde7e3c908fecde44a9bb81181e0"
+  },
+  "corpus/sga1/records/sga1_XI_03_1.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "571c3f4f7bec2161005b64f48dbd37b57735e45771271f63496cf05e3c5119b4"
+  },
+  "corpus/sga1/records/sga1_XI_03_3.json": {
+   "kind": "json",
+   "lines": 33,
+   "purpose": "",
+   "sha256": "7335b7c1644907ca97a07ba7ee0c10a5032b8c7c6c9a4ba083337140672cde4c"
+  },
+  "corpus/sga1/records/sga1_X_01_1.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "73781e115232bce1246d65b5939b3c1bdf1f5fafa51886cd98daf0122b6b5f19"
+  },
+  "corpus/sga1/records/sga1_X_01_2.json": {
+   "kind": "json",
+   "lines": 35,
+   "purpose": "",
+   "sha256": "c8eadbc8f0c3439da33c76cdfeea0813721d3ff2cc254039c31cc91632b6fdc9"
+  },
+  "corpus/sga1/records/sga1_X_01_3.json": {
+   "kind": "json",
+   "lines": 34,
+   "purpose": "",
+   "sha256": "23e22ba4831685a9612f83f5ac69885fa85bca11f706157690f78fb1464a927a"
+  },
+  "corpus/sga1/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 342,
+   "purpose": "",
+   "sha256": "ed580fbf5bdd43ff7c27f658a47f0f24917856863e376606ac8077962fb56ab9"
+  },
+  "corpus/sga2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "fec9f7ce5e00f5c8a7acc33074973aae8f93e28d7fa929f61b4657ba32e7d188"
+  },
+  "corpus/sga3_1/source.txt": {
+   "kind": "text",
+   "lines": 12,
+   "purpose": "",
+   "sha256": "5db77382e8f5831f275cbfe9aa7c6921ff6291ccb3af845ae08c0ad5d2132857"
+  },
+  "corpus/sga3_2/source.txt": {
+   "kind": "text",
+   "lines": 11,
+   "purpose": "",
+   "sha256": "64c86af6bad233b6d81a6048297e120430e679729be98efa29bdcb8ecc07b5da"
+  },
+  "corpus/sga3_3/source.txt": {
+   "kind": "text",
+   "lines": 10,
+   "purpose": "",
+   "sha256": "645f7b702714f885fc622dc29f6f7a268443163491fc3d168d1ab4c9c1528c2e"
+  },
+  "corpus/sga4_1/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "ad1d262daa795b2849a1b4afa53ab7c0d2e4add5871e4fd1a755b41dc118bb73"
+  },
+  "corpus/sga4_2/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "dc4b80278104957b3ecf04680f529bd9e054864aad6f8c49898b444884a5ae7d"
+  },
+  "corpus/sga4_3/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "4bc4ff97b9ffc85de06eaac000d29bf9399267d7fe62987648924a7e3b1be7c9"
+  },
+  "corpus/sga4half/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "290a871cb054a70706c6840ee8f0979160e59daeb3bee986727bd722530f8e59"
+  },
+  "corpus/sga5/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "10e56c6013ae0a67e32db9c7948da15b037eb00ca2fbfc733263e3329a6d7ec0"
+  },
+  "corpus/sga7_1/source.txt": {
+   "kind": "text",
+   "lines": 2,
+   "purpose": "",
+   "sha256": "0a1336ac642bb8ac3a6297aeda7929ac94e215b13cb135cc5472147056829ef0"
+  },
+  "corpus/tohoku/source.txt": {
+   "kind": "text",
+   "lines": 2,
+   "purpose": "",
+   "sha256": "8c813adff1068a294d9b81ae0cd77ecce271ea5c427e0e32b33d25b8dd23d487"
+  },
+  "corpus/verdier/source.txt": {
+   "kind": "text",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "03ffaf51c8f540b2b44e18bbd6ffaa03f8d3ba91137eb5d9faf69a6f177f107d"
+  },
+  "harness/README.md": {
+   "kind": "markdown",
+   "lines": 38,
+   "purpose": "Rising-sea harness (extension)",
+   "sha256": "d1d920eb23e5b2d1e3f42f6bae38401cecb735e3661996a9b7271c1f59526541"
+  },
+  "harness/catalog.md": {
+   "kind": "markdown",
+   "lines": 64,
+   "purpose": "Catalog of abstraction moves (seed)",
+   "sha256": "1b9036253ce0ff1fe01a44f69d0f8f244968bbaa3500e303d3edf81b68fcade5"
+  },
+  "harness/catalog.next.md": {
+   "kind": "markdown",
+   "lines": 185,
+   "purpose": "Catalog of abstraction moves",
+   "sha256": "662a3ff9f63a9cebddcf33d12f290c1b0877a3fdbc19c6897f62d8bc353dae6a"
+  },
+  "harness/harness.py": {
+   "kind": "python",
+   "lines": 173,
+   "purpose": "Rising-sea harness: search for new definitions by applying abstraction moves, gate them, judge them, keep survivors.",
+   "sha256": "aaedd6bad02a79604d3c76981ee1d0e217b8bb067ab89504c2a94245691fd768"
+  },
+  "harness/lean_gate.py": {
+   "kind": "python",
+   "lines": 106,
+   "purpose": "Hard checks on one candidate definition written in Lean 4 + Mathlib.",
+   "sha256": "d1dea8b0f6035ceb9b53fe23573ec8d4ebcc15598c6780d282bfd60b9daa2eed"
+  },
+  "harness/library/calibration_uniform.jsonl": {
+   "kind": "jsonl",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "0a6f4703bd6d5cddaf300f14e5ba3df1b1e953e0feb41440098d4b5a0885e047"
+  },
+  "harness/prompts/generator.md": {
+   "kind": "markdown",
+   "lines": 31,
+   "purpose": "Frozen spec (do not modify)",
+   "sha256": "7006c6e5c1dc6afe5a3ce417e070c0a1bbaf68d510cad6ded239b1c4e490474e"
+  },
+  "harness/prompts/judge.md": {
+   "kind": "markdown",
+   "lines": 24,
+   "purpose": "Frozen spec",
+   "sha256": "0371aabdfed953c2b2942fd284562cbeea935ab3dc830ca330680d8bfd7cb2e1"
+  },
+  "harness/runs/calibration_uniform/round_01/EntourageSheaf.json": {
+   "kind": "json",
+   "lines": 40,
+   "purpose": "",
+   "sha256": "5738b82243c36dd75a48debde8cffb554b72e50b600ab35f386138d7d9b63da0"
+  },
+  "harness/runs/calibration_uniform/round_01/PairClosenessFunctor.json": {
+   "kind": "json",
+   "lines": 40,
+   "purpose": "",
+   "sha256": "9012419facb40936c840699b2e6e79970c9efe16a1d1a9a5300569416558e2f3"
+  },
+  "harness/runs/calibration_uniform/round_01/generator.json": {
+   "kind": "json",
+   "lines": 27,
+   "purpose": "",
+   "sha256": "215f79ef089cfa86d7ead7eae0fc891998716145add5a6a6e5c52bbcb4f4e786"
+  },
+  "harness/runs/calibration_uniform/round_01/usage.jsonl": {
+   "kind": "jsonl",
+   "lines": 3,
+   "purpose": "",
+   "sha256": "52e967d8b3c4104ca2ef12597eb1503ae7bcbeb8fdbfac53719c9f64bd45fd1c"
+  },
+  "harness/specs/calibration_uniform.json": {
+   "kind": "json",
+   "lines": 32,
+   "purpose": "",
+   "sha256": "03bec122354d09c6346e0147b1856aeee238176cac5beb865fbfe8bff0142aed"
+  },
+  "harness/specs/calibration_uniform.json.sha256": {
+   "kind": "sha256",
+   "lines": 1,
+   "purpose": "",
+   "sha256": "4ffd5f6d670c0ca8ad24710ae39c6b340fe006afd393923f85170e2c12b09de9"
+  },
+  "prompts/survey_critic.md": {
+   "kind": "markdown",
+   "lines": 28,
+   "purpose": "",
+   "sha256": "6f822c700f52357efba73c002f2815c6ff7384233136cc869c1380b9c7fd38e1"
+  },
+  "prompts/survey_dossier.md": {
+   "kind": "markdown",
+   "lines": 61,
+   "purpose": "",
+   "sha256": "cfdef500e6bd1166d204d17a3a7dfcc39486debd4f55554d0f97774782395ee1"
+  },
+  "prompts/survey_extract.md": {
+   "kind": "markdown",
+   "lines": 23,
+   "purpose": "",
+   "sha256": "84d55bb6bab32ded12eb690e3204de3d4f8e21f75ade4393499a8b947ee6ae3b"
+  },
+  "prompts/survey_merge.md": {
+   "kind": "markdown",
+   "lines": 22,
+   "purpose": "Catalog of abstraction moves",
+   "sha256": "fe8444f8e3f8dba6c93a72d62f8b659bf5a3f8019ab07d78ac50cd4e5325342c"
+  },
+  "prompts/survey_moves.md": {
+   "kind": "markdown",
+   "lines": 30,
+   "purpose": "",
+   "sha256": "21a44d3b7bd641efcabb6f7f748b509f7bb9ebca2e3d12fe333faa49648b4ca1"
+  },
+  "prompts/survey_period.md": {
+   "kind": "markdown",
+   "lines": 31,
+   "purpose": "",
+   "sha256": "91aada1fccf83b2691cc5ab6dba96c17ccce2ec18a889aa01b0fad76266938dd"
+  },
+  "scripts/poc_data.sh": {
+   "kind": "shell",
+   "lines": 15,
+   "purpose": "Data stage: survey stages up to moves (no critic), P works at a time.",
+   "sha256": "e7814e7fb08bdb07e7c8fd051868be77f4e08cd2c1cd7f4af974c9f4590b6394"
+  },
+  "survey.py": {
+   "kind": "python",
+   "lines": 318,
+   "purpose": "Survey pipeline: read primary texts of Grothendieck's school and reverse-engineer how new definitions were made.",
+   "sha256": "d3762c448819ff981a7577cd79ff7c993b8d7f6029265c1e4a9af85ecfca76da"
+  }
+ },
+ "problems": [],
+ "python": {
+  "harness/harness.py": {
+   "constants": [
+    "HERE",
+    "INFORMAL_RULES",
+    "LEAN_RULES"
+   ],
+   "doc": "Rising-sea harness: search for new definitions by applying abstraction moves, gate them, judge them, keep survivors.",
+   "doc1": "Rising-sea harness: search for new definitions by applying abstraction moves, gate them, judge them, keep survivors.",
+   "dynamic": [],
+   "error": "",
+   "imports": [
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 11,
+     "module": "",
+     "names": [
+      "argparse"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "argparse"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 12,
+     "module": "",
+     "names": [
+      "hashlib"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "hashlib"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 13,
+     "module": "",
+     "names": [
+      "json"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "json"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 14,
+     "module": "",
+     "names": [
+      "random"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "random"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 15,
+     "module": "",
+     "names": [
+      "re"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "re"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 16,
+     "module": "",
+     "names": [
+      "sys"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "sys"
+    },
+    {
+     "candidates": [],
+     "form": "from",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 17,
+     "module": "pathlib",
+     "names": [
+      "Path"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "pathlib"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 21,
+     "module": "",
+     "names": [
+      "claude_worker"
+     ],
+     "status": "external",
+     "targets": [],
+     "top": "claude_worker"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "same directory",
+     "lazy": false,
+     "level": 0,
+     "line": 22,
+     "module": "",
+     "names": [
+      "lean_gate"
+     ],
+     "status": "internal",
+     "targets": [
+      "harness/lean_gate.py"
+     ],
+     "top": "lean_gate"
+    }
+   ],
+   "symbols": [
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 36,
+     "kind": "function",
+     "name": "sha",
+     "qual": "sha",
+     "sig": "def sha(path)",
+     "start": 35
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 45,
+     "kind": "function",
+     "name": "load_spec",
+     "qual": "load_spec",
+     "sig": "def load_spec(path)",
+     "start": 39
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 49,
+     "kind": "function",
+     "name": "parse_moves",
+     "qual": "parse_moves",
+     "sig": "def parse_moves(catalog_text)",
+     "start": 48
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 56,
+     "kind": "function",
+     "name": "extract_json",
+     "qual": "extract_json",
+     "sig": "def extract_json(text)",
+     "start": 52
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 67,
+     "kind": "function",
+     "name": "ask",
+     "qual": "ask",
+     "sig": "def ask(prompt, model, budget, label, run_dir)",
+     "start": 59
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 75,
+     "kind": "function",
+     "name": "library_summary",
+     "qual": "library_summary",
+     "sig": "def library_summary(lib_path)",
+     "start": 70
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 80,
+     "kind": "function",
+     "name": "accepted",
+     "qual": "accepted",
+     "sig": "def accepted(rule, scores)",
+     "start": 78
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 144,
+     "kind": "function",
+     "name": "run",
+     "qual": "run",
+     "sig": "def run(a)",
+     "start": 83
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 169,
+     "kind": "function",
+     "name": "main",
+     "qual": "main",
+     "sig": "def main()",
+     "start": 147
+    }
+   ],
+   "syspath": [
+    {
+     "dirs": [
+      "harness"
+     ],
+     "expr": "[str(HERE), 'X:\\\\shared-tools\\\\agents']",
+     "line": 20
+    }
+   ]
+  },
+  "harness/lean_gate.py": {
+   "constants": [
+    "DECL",
+    "HERE"
+   ],
+   "doc": "Hard checks on one candidate definition written in Lean 4 + Mathlib.",
+   "doc1": "Hard checks on one candidate definition written in Lean 4 + Mathlib.",
+   "dynamic": [],
+   "error": "",
+   "imports": [
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 10,
+     "module": "",
+     "names": [
+      "json"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "json"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 11,
+     "module": "",
+     "names": [
+      "re"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "re"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 12,
+     "module": "",
+     "names": [
+      "shutil"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "shutil"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 13,
+     "module": "",
+     "names": [
+      "subprocess"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "subprocess"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 14,
+     "module": "",
+     "names": [
+      "sys"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "sys"
+    },
+    {
+     "candidates": [],
+     "form": "from",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 15,
+     "module": "pathlib",
+     "names": [
+      "Path"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "pathlib"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 96,
+     "module": "",
+     "names": [
+      "argparse"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "argparse"
+    }
+   ],
+   "symbols": [
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 23,
+     "kind": "function",
+     "name": "lean_available",
+     "qual": "lean_available",
+     "sig": "def lean_available(lean_dir)",
+     "start": 21
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 44,
+     "kind": "function",
+     "name": "static_checks",
+     "qual": "static_checks",
+     "sig": "def static_checks(spec, code, name)",
+     "start": 26
+    },
+    {
+     "decorators": [],
+     "doc": "Count known_* theorems and the length of their proofs (text after ':=' up to the next declaration).",
+     "end": 56,
+     "kind": "function",
+     "name": "known_stats",
+     "qual": "known_stats",
+     "sig": "def known_stats(code)",
+     "start": 47
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 92,
+     "kind": "function",
+     "name": "check",
+     "qual": "check",
+     "sig": "def check(spec, code, name, lean_dir=HERE / 'RisingSea', timeout=900)",
+     "start": 59
+    }
+   ],
+   "syspath": []
+  },
+  "survey.py": {
+   "constants": [
+    "CENTRAL_CAP",
+    "GROUP_UNITS",
+    "HEAD",
+    "HERE",
+    "MARKS",
+    "UNIT_PAGES"
+   ],
+   "doc": "Survey pipeline: read primary texts of Grothendieck's school and reverse-engineer how new definitions were made.",
+   "doc1": "Survey pipeline: read primary texts of Grothendieck's school and reverse-engineer how new definitions were made.",
+   "dynamic": [],
+   "error": "",
+   "imports": [
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 15,
+     "module": "",
+     "names": [
+      "argparse"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "argparse"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 16,
+     "module": "",
+     "names": [
+      "concurrent.futures"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "concurrent"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 17,
+     "module": "",
+     "names": [
+      "json"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "json"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 18,
+     "module": "",
+     "names": [
+      "re"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "re"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 19,
+     "module": "",
+     "names": [
+      "sys"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "sys"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 20,
+     "module": "",
+     "names": [
+      "unicodedata"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "unicodedata"
+    },
+    {
+     "candidates": [],
+     "form": "from",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 21,
+     "module": "pathlib",
+     "names": [
+      "Path"
+     ],
+     "status": "stdlib",
+     "targets": [],
+     "top": "pathlib"
+    },
+    {
+     "candidates": [],
+     "form": "import",
+     "how": "",
+     "lazy": false,
+     "level": 0,
+     "line": 25,
+     "module": "",
+     "names": [
+      "claude_worker"
+     ],
+     "status": "external",
+     "targets": [],
+     "top": "claude_worker"
+    },
+    {
+     "candidates": [],
+     "form": "from",
+     "how": "same directory",
+     "lazy": false,
+     "level": 0,
+     "line": 26,
+     "module": "harness.harness",
+     "names": [
+      "extract_json"
+     ],
+     "status": "internal",
+     "targets": [
+      "harness/harness.py"
+     ],
+     "top": "harness"
+    }
+   ],
+   "symbols": [
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 36,
+     "kind": "function",
+     "name": "normalize",
+     "qual": "normalize",
+     "sig": "def normalize(text)",
+     "start": 32
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 40,
+     "kind": "function",
+     "name": "squash",
+     "qual": "squash",
+     "sig": "def squash(s)",
+     "start": 39
+    },
+    {
+     "decorators": [],
+     "doc": "Split one or more extracted texts (one work, e.g. the parts of EGA IV) into units of <= UNIT_PAGES pages,",
+     "end": 71,
+     "kind": "function",
+     "name": "prep",
+     "qual": "prep",
+     "sig": "def prep(work, srcs)",
+     "start": 46
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 82,
+     "kind": "function",
+     "name": "ask",
+     "qual": "ask",
+     "sig": "def ask(prompt, model, budget, label, work, effort='low')",
+     "start": 74
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 86,
+     "kind": "function",
+     "name": "tpl",
+     "qual": "tpl",
+     "sig": "def tpl(name)",
+     "start": 85
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 111,
+     "kind": "function",
+     "name": "extract",
+     "qual": "extract",
+     "sig": "def extract(a)",
+     "start": 89
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 118,
+     "kind": "function",
+     "name": "load_events",
+     "qual": "load_events",
+     "sig": "def load_events(work)",
+     "start": 114
+    },
+    {
+     "decorators": [],
+     "doc": "Stage A1: the work's period and later lenses on it, to ground inferred triggers and sharpen moves.",
+     "end": 136,
+     "kind": "function",
+     "name": "period",
+     "qual": "period",
+     "sig": "def period(a)",
+     "start": 121
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 141,
+     "kind": "function",
+     "name": "period_text",
+     "qual": "period_text",
+     "sig": "def period_text(work)",
+     "start": 139
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 145,
+     "kind": "function",
+     "name": "unit_text",
+     "qual": "unit_text",
+     "sig": "def unit_text(stem, work)",
+     "start": 144
+    },
+    {
+     "decorators": [],
+     "doc": "Dossier group of a unit: its exposé label, or label~k when the exposé has more than GROUP_UNITS units.",
+     "end": 156,
+     "kind": "function",
+     "name": "group_of",
+     "qual": "group_of",
+     "sig": "def group_of(stem, work)",
+     "start": 152
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 161,
+     "kind": "function",
+     "name": "units_of",
+     "qual": "units_of",
+     "sig": "def units_of(group, work)",
+     "start": 159
+    },
+    {
+     "decorators": [],
+     "doc": "Stage A2: for each exposé/chapter, reconstruct model example, target, gap, diagnosis and payoff of its",
+     "end": 203,
+     "kind": "function",
+     "name": "dossier",
+     "qual": "dossier",
+     "sig": "def dossier(a)",
+     "start": 164
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 220,
+     "kind": "function",
+     "name": "moves",
+     "qual": "moves",
+     "sig": "def moves(a)",
+     "start": 206
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 229,
+     "kind": "function",
+     "name": "context_for",
+     "qual": "context_for",
+     "sig": "def context_for(event_id, work, width=1500)",
+     "start": 223
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 235,
+     "kind": "function",
+     "name": "quote_context",
+     "qual": "quote_context",
+     "sig": "def quote_context(quote, group, work, width=800)",
+     "start": 232
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 267,
+     "kind": "function",
+     "name": "critic",
+     "qual": "critic",
+     "sig": "def critic(a)",
+     "start": 238
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 282,
+     "kind": "function",
+     "name": "merge",
+     "qual": "merge",
+     "sig": "def merge(a)",
+     "start": 270
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 294,
+     "kind": "function",
+     "name": "cost",
+     "qual": "cost",
+     "sig": "def cost(a)",
+     "start": 285
+    },
+    {
+     "decorators": [],
+     "doc": "",
+     "end": 314,
+     "kind": "function",
+     "name": "main",
+     "qual": "main",
+     "sig": "def main()",
+     "start": 297
+    }
+   ],
+   "syspath": [
+    {
+     "dirs": [
+      "."
+     ],
+     "expr": "[str(HERE), 'X:\\\\shared-tools\\\\agents']",
+     "line": 24
+    }
+   ]
+  }
+ },
+ "schema": 1,
+ "shell": {
+  "scripts/poc_data.sh": {
+   "functions": [
+    {
+     "line": 7,
+     "name": "run"
+    }
+   ],
+   "invokes": [
+    {
+     "line": 9,
+     "target": "survey.py",
+     "token": "survey.py"
+    },
+    {
+     "line": 10,
+     "target": "survey.py",
+     "token": "survey.py"
+    },
+    {
+     "line": 11,
+     "target": "survey.py",
+     "token": "survey.py"
+    },
+    {
+     "line": 12,
+     "target": "survey.py",
+     "token": "survey.py"
+    }
+   ]
+  }
+ },
+ "sources_digest": "7165948f08bfb40621a500709b2c2c88de9b2b17f06bdf3151e9b8e68448a454"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.31188_part_01#11",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 2,
+ "term": "group G∞ of germs at ∞",
+ "move": "Identify objects that agree near the place where all the tests are made.",
+ "guiding_question": "Which differences between my objects can never affect the tests I apply, and what is the quotient that forgets them?",
+ "situation": "Consider the group of all orientation-preserving homeomorphisms of the real line, and the left orders it admits. Translations and affine maps x ↦ ax + b with a > 0 form the model examples: what matters about them is their behaviour as points tend to +∞, while their behaviour on bounded regions is noise. Two other groups, both arising from quasi-isometries of the line, carry rich families of left orders, and the open question is how the left orders of the homeomorphism group compare with theirs. Any such comparison must be made on an object that records only what happens as points tend to +∞. No notion P does this yet: the homeomorphism group retains local data irrelevant to asymptotic questions, and tests comparing two maps eventually cannot be formulated on it. The task is to construct a notion P, show that its left orders can be analysed, and decide whether it contains a nontrivial image of a perfect finitely generated group, which would force its left orders to be non-Conradian and numerous.",
+ "forbidden_terms": [
+  "germ",
+  "germs at infinity",
+  "germe",
+  "germe à l'infini",
+  "G∞",
+  "germ at ∞"
+ ],
+ "reference": "The group G∞ is the set of equivalence classes of orientation-preserving homeomorphisms f: R → R, where f and g are equivalent if there exists x0 in R with f(x) = g(x) for all x ≥ x0. Its group law is induced by composition of homeomorphisms, which respects the equivalence relation.",
+ "examples": [
+  "x ↦ x + 1: a translation, whose class is nontrivial because it differs from the identity on every tail.",
+  "x ↦ 2x: an affine map with positive slope, whose class is nontrivial.",
+  "x ↦ x + 1 + (1/2)sin x: a non-affine homeomorphism (derivative at least 1/2), whose class is nontrivial.",
+  "A homeomorphism equal to the identity on [0, ∞) and arbitrary on (−∞, 0): its class is the identity element."
+ ],
+ "nonexamples": [
+  "x ↦ −x: orientation-reversing, so it is not an orientation-preserving homeomorphism and gives no element.",
+  "x ↦ x²: continuous but not injective on R, so it is not a homeomorphism.",
+  "f(x) = x for x ≤ 0 and f(x) = x + 1 for x > 0: discontinuous at 0, so it is not a homeomorphism."
+ ],
+ "old_notion": "The group Homeo+(R) of orientation-preserving homeomorphisms of the line, whose elements are the maps themselves rather than classes of maps agreeing on a tail.",
+ "leak": []
+}

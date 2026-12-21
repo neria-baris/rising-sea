@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_08#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 67,
+ "term": "A-module quasi-fini (sur A)",
+ "move": "Weaken a finiteness hypothesis to finiteness of the reduction at the closed point, and recover the strong form after completion.",
+ "guiding_question": "Which finiteness survives when I look only at the special fibre, and in which completed setting does it become full finiteness?",
+ "situation": "Let (A, m) be a local ring with residue field k = A/m, and let A → B be a local homomorphism arising from a map of varieties. A point of the source is isolated in its fibre: the fibre algebra is finite-dimensional over k, yet the local ring at that point is not a finite module over the base, because localization destroys the finiteness that the closed fibre still enjoys. Arguments comparing adic topologies on modules over such rings have so far relied on finite generation, a hypothesis that is too strong here, and on Nakayama-type reasoning that works only at the closed point. The goal is to compare the m-adic and the B-adic topologies under this homomorphism and to deduce that a module over B is finite once it is completed. What is missing is a notion P, applied to modules over A and checked only on the special fibre, which guarantees that the two topologies agree and are separated, and which upgrades to full finiteness after completion over a complete, separated base. Can a condition read off from the special fibre alone carry enough information to control the completed module?",
+ "forbidden_terms": [
+  "quasi-fini",
+  "quasi-finite",
+  "quasi-finiteness",
+  "M/mM",
+  "finite rank",
+  "quasi-fini (sur A)"
+ ],
+ "reference": "Let A be a local ring with maximal ideal m and residue field k = A/m. An A-module M is quasi-finite if M/mM is a finite-dimensional vector space over k.",
+ "examples": [
+  "A itself, as a module over A, since A/mA = k is one-dimensional.",
+  "The residue field k as an A-module, since k/mk = k is one-dimensional.",
+  "The fraction field K of a discrete valuation ring A, since mK = K so K/mK = 0, although K is not finitely generated.",
+  "Any finitely generated A-module, since its quotient by m is spanned by the images of the generators."
+ ],
+ "nonexamples": [
+  "The free A-module A^(N) of countably infinite rank, since its quotient by m is an infinite-dimensional k-vector space.",
+  "The direct sum over n ≥ 1 of A/x^n A for A = k[x] localized at (x), since its quotient by m has one copy of k for each n."
+ ],
+ "old_notion": "Finite generation: a finitely generated A-module, which is strictly stronger, since it forces the quotient by m to be finite-dimensional but not conversely.",
+ "leak": []
+}

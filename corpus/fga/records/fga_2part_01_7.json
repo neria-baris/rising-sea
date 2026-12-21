@@ -1,0 +1,33 @@
+{
+ "id": "fga_2part_01#7",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 4,
+ "term": "morphisme propre",
+ "move": "Abstract from a family of embedded examples the property they keep under every change of base, and take that stable property as the definition.",
+ "guiding_question": "Which property of my standard good examples remains true after every pullback, and is it all that the proofs need?",
+ "situation": "We study families of algebraic varieties parametrized by a base scheme, together with the coherent sheaves living on them. Over a field, the varieties we understand best are projective: they sit inside projective space, and their coherent cohomology is finite-dimensional and well behaved. Projective varieties are the leading examples, and in topology compact spaces play an analogous role. The difficulty is that projectivity depends on a chosen embedding and is stronger than the finiteness arguments actually need. We want finiteness and comparison theorems for higher direct images of coherent sheaves along a morphism of schemes, valid in a generality that includes families with no embedding available. Intuition suggests that a property of the map itself, rather than of an embedding, should drive the proofs. Any candidate must survive restriction of families along arbitrary maps of schemes, and it must still allow passage to formal completions along subschemes. We are looking for a notion P that is intrinsic to the morphism, that the good examples satisfy, and that is enough to prove the theorems. What is missing is a precise formulation of P that is preserved under every change of base and yields finiteness of the direct images.",
+ "forbidden_terms": [
+  "proper morphism",
+  "morphisme propre",
+  "proper",
+  "propre",
+  "universally closed",
+  "separated"
+ ],
+ "reference": "A morphism of schemes f: X → Y is proper if it is separated, of finite type, and universally closed, meaning that for every morphism Y' → Y the base change X ×_Y Y' → Y' is a closed map. Universal closedness is what survives arbitrary base change, while separatedness and finite type are the remaining conditions in the definition.",
+ "examples": [
+  "Spec k → Spec k, and any projective variety over a field k mapping to Spec k.",
+  "The projective space P^n_S → S over any base scheme S.",
+  "A finite morphism Spec B → Spec A, where B is a finitely generated A-module.",
+  "The blow-up of a variety along a subscheme, which is a birational morphism."
+ ],
+ "nonexamples": [
+  "The affine line A^1_k → Spec k: its base change along the projection is not a closed map.",
+  "The open immersion of A^1 minus the origin into A^1: its image is not closed.",
+  "The line with a doubled origin mapping to A^1: it is universally closed and of finite type but not separated."
+ ],
+ "old_notion": "Projective morphism, and completeness of a variety over a field.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "deligne_hodge3_part_04#2",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 25,
+ "term": "A-complexe de Hodge cohomologique de poids n sur X",
+ "move": "Keep the data local and demand the key property only of its global sections.",
+ "guiding_question": "Which part of my data is constructed locally and which property holds only globally, and can the definition separate them?",
+ "situation": "Let X be a compact Kähler manifold. The de Rham complex of differential forms, with its stupid filtration, computes the complex cohomology of X, and the Poincaré lemma identifies it with the cohomology of the constant sheaf. One wants to attach to an arbitrary topological space a package of sheaf-level data that can be pushed forward along continuous maps and augmented, so that its global sections carry the analytic and arithmetic structure seen in the compact case. A package of this kind is naturally built locally, and any construction must be stable under restriction to open subsets and under gluing. The desired property, however, concerns global sections only: it is a statement about the cohomology of the whole space and cannot be verified on a covering. Imposing it directly on local data breaks gluing, while dropping it loses the classical theory, which should appear as one instance. What is missing is a notion P that separates the constraints which are local from the constraint which is global, so that the local data remain free and the global condition is imposed on derived global sections alone. Such a notion P would have to be preserved under pushforward and augmentation, and it would have to reduce to the classical case on compact Kähler manifolds.",
+ "forbidden_terms": [
+  "cohomological Hodge complex",
+  "complexe de Hodge cohomologique",
+  "Hodge complex",
+  "Hodge",
+  "Hodge structure"
+ ],
+ "reference": "An A-cohomological Hodge complex of weight n on a topological space X is a triple (K_A, (K_C, F), α) consisting of a bounded complex K_A of sheaves of A-modules, a bounded filtered complex (K_C, F) of complex sheaves, and an isomorphism α: K_C ≅ K_A ⊗ C in the derived category. The triple must satisfy the global axiom (GHC): each H^k(X, K_A) is finitely generated over A, the filtered global complex RΓ(X, K_C) with F gives a Hodge structure of weight n+k on H^k(X, K_C), and the spectral sequence of F degenerates at E_1.",
+ "examples": [
+  "Z on a point with trivial filtration and identity α, of weight 0: global sections are Z and C in degree 0.",
+  "(Q_X, (Ω^•_X with stupid filtration, Poincaré isomorphism)) for a compact Kähler manifold X, of weight equal to its dimension-graded weight.",
+  "Rf_* applied to the classical model for a proper holomorphic map f between compact Kähler manifolds."
+ ],
+ "nonexamples": [
+  "The constant sheaf Z/2 on a point: its global sections carry torsion, so no Hodge lattice can be attached to them.",
+  "The constant sheaf Q on C^* with the algebraic de Rham complex and stupid filtration: the global sections are infinite-dimensional, so H^k is not finitely generated.",
+  "Q_X and C_X with trivial filtration on a compact Kähler surface X: the global H^1 does not split in the form required by the Hodge-type axiom."
+ ],
+ "old_notion": "A polarizable pure Hodge structure on the cohomology groups of a compact Kähler manifold, with no sheaf-level data.",
+ "leak": []
+}

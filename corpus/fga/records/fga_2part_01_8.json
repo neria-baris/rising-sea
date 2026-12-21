@@ -1,0 +1,34 @@
+{
+ "id": "fga_2part_01#8",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 4,
+ "term": "complété formel",
+ "move": "Keep the underlying space fixed, take all finite-order thickenings, and pass to their inverse limit as a new geometric object.",
+ "guiding_question": "Is there a tower of finite-order approximations whose limit is an object on which my usual tools still work?",
+ "situation": "Let X be a scheme of finite type over a field, and let X' be a closed subset of X with ideal sheaf J of functions vanishing on X'. We want to understand the behaviour of X near X', where cohomology of sheaves on X is hard to access locally. Two existing approaches fall short. A Zariski open neighbourhood of X' is typically too large: its structure depends on the whole of X and does not isolate what happens along X'. The reduced closed subscheme on X' is too small: it remembers only functions on X' and forgets how X meets X' transversally. Classical examples, such as the ring of power series in a local parameter on a smooth curve at a point, show what the desired object should look like: it should encode functions together with their behaviour to every finite order along X'. The thickenings of X' cut out by successive powers of J form a tower of finite-order approximations, but each is a separate scheme living on the same underlying space. What is missing is a notion P that assembles this tower into a single ringed object, on which one can still compute cohomology, push forward along proper morphisms, and compare with the finite-order data.",
+ "forbidden_terms": [
+  "complété formel",
+  "formal completion",
+  "completion",
+  "completed",
+  "formal",
+  "inverse limit",
+  "Spf"
+ ],
+ "reference": "The formal completion of a scheme X along a closed subset X' is the ringed space whose underlying topological space is X' and whose structure sheaf is the inverse limit over n of the sheaves O_X/J^{n+1}, where J is the ideal sheaf of X'. Thus it packages the whole tower of thickenings of X' into one object carrying a sheaf of rings on X'.",
+ "examples": [
+  "The affine line over a field k completed along the origin, with structure ring k[[t]].",
+  "The plane A^2_k completed along the line x = 0, with structure ring k[y][[x]].",
+  "A smooth curve C completed along a point p, with structure ring the power series ring in a local parameter at p.",
+  "Spec Z completed along the closed point V(p), with structure ring the p-adic integers Z_p."
+ ],
+ "nonexamples": [
+  "The reduced closed subscheme X'_red with structure sheaf O_X/J: it forgets all higher-order information transverse to X'.",
+  "A Zariski open neighbourhood U of X' in X: its structure sheaf is just O_X restricted to U, not a limit over thickenings.",
+  "The single thickening Spec(O_X/J^2): it captures only first-order data and is not a limit over all orders."
+ ],
+ "old_notion": "Zariski's holomorphic functions along a subvariety, which capture only functions and not sheaves, cohomology or morphisms.",
+ "leak": []
+}

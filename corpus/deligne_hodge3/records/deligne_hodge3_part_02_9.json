@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_02#9",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 14,
+ "term": "espace classifiant simplicial B_G",
+ "move": "Define a non-existent or non-algebraic quotient by the simplicial system of its action groupoid.",
+ "guiding_question": "Can I replace a quotient that leaves my category by the diagram of the relations that would define it?",
+ "situation": "We study an algebraic group G acting on torsors. For a principal G-bundle P → S, the fibre powers P ×_S P ≅ G × P and their iterates are finite-dimensional algebraic varieties, so each level of the tower is algebraic. The model example is a bundle over a point, whose fibre powers are just the products G^n. What one wants is a single object of this algebraic kind whose cohomology is that of the universal space of G-torsors, so that Hodge-theoretic tools apply to characteristic classes and to the Eilenberg-Moore spectral sequence. The usual universal space is an infinite-dimensional topological space and carries no mixed Hodge structure. What is missing is a notion P: a simplicial object, built from G and its products alone with no base S, that is universal for G-torsors and remains algebraic at every level.",
+ "forbidden_terms": [
+  "classifying space",
+  "espace classifiant",
+  "B_G",
+  "BG",
+  "simplicial quotient",
+  "quotient of a point",
+  "bar construction"
+ ],
+ "reference": "The simplicial space B_G whose n-simplices are the n-fold Cartesian products G^n, with face maps that multiply adjacent factors or drop an end factor and degeneracy maps that insert the identity element. Equivalently, it is the simplicial quotient of a point by the topological group G, that is, the Čech-type nerve of the map from a point to the quotient of a point by G. Its geometric realization is the topological classifying space of G.",
+ "examples": [
+  "G the trivial group: the simplicial space is a point at every level.",
+  "G = Z/2 as a discrete group: the simplicial set has n-simplices (Z/2)^n and its realization is homotopy equivalent to RP^infinity.",
+  "G = S^1 as a topological group: the realization is homotopy equivalent to CP^infinity.",
+  "G = G_m as an algebraic group over C: each level is the algebraic variety G_m^n, so the tower is algebraic at every level."
+ ],
+ "nonexamples": [
+  "The single space G^0 = pt with no higher levels: it lacks the group-multiplication faces that encode the relations among the G^n.",
+  "The simplicial space with n-simplices G^n but every face map equal to the projection onto the last factor: it fails the simplicial identities.",
+  "The contractible topological space EG with free G-action: it is infinite-dimensional and not a simplicial algebraic object."
+ ],
+ "old_notion": "The topological classifying space BG built by a Milnor join or CW construction, which is infinite-dimensional and not algebraic.",
+ "leak": []
+}

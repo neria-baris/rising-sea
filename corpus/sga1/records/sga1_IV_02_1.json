@@ -1,0 +1,33 @@
+{
+ "id": "sga1_IV_02#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_IV",
+ "page": 98,
+ "term": "constructible (partie constructible)",
+ "move": "Enlarge a class of objects that an operation does not preserve to the closure under finite combinations that it does preserve, then recover the original property by an extra, easily checked condition.",
+ "guiding_question": "My operation takes me out of the class I care about: what is the smallest slightly larger class it preserves, and what extra test brings me back?",
+ "situation": "Let X be a topological space and let f: X → Y be a morphism of algebraic varieties over an algebraically closed field. Open sets and closed sets are not stable under taking images: the map (x,y) ↦ (x,xy) on the affine plane sends the plane onto a set that is neither open nor closed. Its image is the plane with one line removed, together with the origin. Such images look like the result of combining a few simple pieces, yet neither the open sets nor the closed sets describe them. Flat morphisms give pointwise information, through lifting of generizations, but this alone does not decide whether the image of an arbitrary subset is open. The goal is to show that the image of a neighbourhood under a flat morphism is a neighbourhood. To do this one needs a notion P: a class of subsets of X that contains the open and closed sets, is preserved by the operation above, and on which openness can be tested pointwise through generizations. Identify P, and state the properties it must have to support the openness criterion.",
+ "forbidden_terms": [
+  "constructible",
+  "constructible set",
+  "partie constructible",
+  "locally closed",
+  "finite union",
+  "réunion finie",
+  "localement fermées"
+ ],
+ "reference": "A subset of a topological space X is constructible if it is a finite union of locally closed subsets of X. Here a locally closed subset is an intersection of an open subset of X with a closed subset of X.",
+ "examples": [
+  "An open subset U of X, which is locally closed (take the closed set X).",
+  "A closed subset of X, such as the closed interval [0,1] in the real line.",
+  "The set {(a,b) : a ≠ 0} ∪ {(0,0)} in the affine plane over ℂ, which is the image of (x,y) ↦ (x,xy).",
+  "The finite set {0,1} in the affine line over ℂ, a union of two closed points."
+ ],
+ "nonexamples": [
+  "The set ℤ of integers inside the affine line over ℂ with the Zariski topology: it is infinite and its complement is infinite, so it is neither finite nor cofinite.",
+  "The set {1/n : n ≥ 1} inside the affine line over ℂ with the Zariski topology: it is infinite with infinite complement, so it is not a finite union of locally closed pieces there."
+ ],
+ "old_notion": "Open and closed subsets, which are not stable under images; the notion P is the smallest class containing both that is preserved by images of morphisms of finite type.",
+ "leak": []
+}

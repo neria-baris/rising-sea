@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_01#3",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 4,
+ "term": "loop braid group LB_n and pure loop braid group PLB_n",
+ "move": "When the phenomenon vanishes in higher dimension, raise the dimension of the moving objects to keep their codimension.",
+ "guiding_question": "If my invariant becomes trivial in the new setting, what must change along with the setting so that the source of nontriviality survives?",
+ "situation": "Artin braid groups describe motions of points in a disc, and they control Nielsen equivalence of fixed points on surfaces: two fixed-point classes are related exactly when a braid carries one to the other. In dimension three this method has no direct analogue, because points moving in a 3-manifold carry no nontrivial braiding information. Their fundamental group records only permutations and the ambient group. The obstruction is one of codimension: removing a point from a surface leaves a rich fundamental group, while removing a point from a 3-manifold does not. One would like a different family of moving objects in the 3-ball whose motions act on the free group by automorphisms, and whose structure is rich enough that fixed-point equivalence becomes a conjugacy problem. The candidate is a notion P of symmetries of the ball, built from motions of a configuration of n components, which should yield a homomorphism onto automorphisms of a free group. What is missing is a precise choice of which configuration to move and which symmetries to allow, so that the relevant invariants remain nontrivial.",
+ "forbidden_terms": [
+  "loop braid group",
+  "loop braid",
+  "pure loop braid",
+  "LB_n",
+  "PLB_n",
+  "tresses de lacets",
+  "mapping class group"
+ ],
+ "reference": "LB_n is the mapping class group of the pair (B^3, C), that is, the group of isotopy classes of homeomorphisms of the 3-ball that send the trivial link C of n unknotted circles to itself. PLB_n is the pure mapping class group of the same pair, consisting of those classes that map each component of C to itself.",
+ "examples": [
+  "The identity homeomorphism of the 3-ball, which fixes the trivial link C pointwise.",
+  "A swap of two adjacent unknotted circles that keeps each circle unknotted and unlinked from the rest.",
+  "A pass-through move in which one circle is threaded through another and then returned to its original position.",
+  "A full rotation of the whole configuration about an axis through the link, which maps C to itself."
+ ],
+ "nonexamples": [
+  "A homeomorphism of the 3-ball that knots one of the circles, so the image of C is no longer a trivial link.",
+  "A motion of n points in a disc, which is an Artin braid rather than a motion of circles in the 3-ball.",
+  "A homeomorphism of the 3-ball that carries C to a different trivial link, so it does not map the link to itself."
+ ],
+ "old_notion": "The Artin braid group on n strands, defined from motions of points in a disc, which does not transfer to dimension three.",
+ "leak": []
+}

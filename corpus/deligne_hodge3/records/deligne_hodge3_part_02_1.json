@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_02#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 9,
+ "term": "foncteurs cohomologie H^p(X., F)",
+ "move": "Among equivalent definitions of an invariant, take the one computed by a complex on which the extra structure can be carried.",
+ "guiding_question": "Which definition of my invariant produces an explicit intermediate object that I can filter or decorate?",
+ "situation": "We study a simplicial topological space X. and want an invariant that assigns to each coefficient object F on the space a family of abelian groups indexed by integers p. When the coefficients are constant, the natural candidate is the homology-style invariant of the geometric realization of X., which works under mild hypotheses. Our coefficients are genuine sheaves with nontrivial local structure, and the realization approach gives no handle on them. It produces no chain-level object that we can filter, and it says nothing about how each piece X_p, an ordinary space, contributes. A model case is the Čech nerve of an open covering, where a Leray-type spectral sequence has a first page built from the groups attached to the individual pieces. The goal is an invariant with a spectral sequence whose first page is computed piece by piece, together with a well-behaved intermediate object. We are looking for a notion P that produces such an object from F, one we can filter and decorate. What is missing is a construction that handles sheaf coefficients directly, carries the spectral sequence, and reduces to the realization-based invariant in the constant case.",
+ "forbidden_terms": [
+  "cohomology",
+  "cohomologie",
+  "cohomology functor",
+  "derived functor",
+  "foncteur dérivé",
+  "global sections",
+  "cosimplicial"
+ ],
+ "reference": "For a simplicial topological space X. and an abelian sheaf F on X., the cohomology functors H^p(X., F) are the right derived functors of the global-sections-type functor on cosimplicial sheaves, so H^p(X., F) = R^p Γ(X., F) computed on the cosimplicial sheaf of sections. Concretely, they can be computed by replacing F levelwise by an acyclic resolution, taking global sections, and then passing to the total complex, which gives a spectral sequence whose first term is the cohomology of the individual X_p with coefficients in F restricted to each X_p.",
+ "examples": [
+  "The constant simplicial space on a point, with coefficients F, where H^p recovers the ordinary p-th cohomology of the point with coefficients in F.",
+  "The Čech nerve of an open covering of a space with a sheaf F, whose invariants give the Čech-to-derived spectral sequence.",
+  "A simplicial space X. with each X_p a point-free disjoint union of spaces, where the first page is the direct sum of the groups of the X_p.",
+  "A simplicial space whose realization is a CW complex, with constant coefficients, where the invariant agrees with the cohomology of the realization."
+ ],
+ "nonexamples": [
+  "The naive invariant that takes the cohomology of X_0 alone, which ignores all higher simplices and so has no spectral sequence over the simplicial structure.",
+  "The global-sections functor applied to F without higher derived terms, which gives only the degree-zero part and cannot produce a filtered total object.",
+  "The realization-based invariant with sheaf coefficients where no levelwise resolution is used, which fails to be well-defined for non-constant sheaves in general."
+ ],
+ "old_notion": "The cohomology of the geometric realization of X., which handles constant coefficients under suitable hypotheses but does not work directly with sheaf complexes or filtrations.",
+ "leak": []
+}

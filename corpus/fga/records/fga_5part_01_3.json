@@ -1,0 +1,34 @@
+{
+ "id": "fga_5part_01#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 4,
+ "term": "relation d'équivalence effective",
+ "move": "Name as a condition the property that holds automatically in the model case but is not implied by the universal property in the general one.",
+ "guiding_question": "When I pass from data to a derived object, can I recover the data from the object, and if not automatically, which comparison map must be an isomorphism?",
+ "situation": "A pair of morphisms p1, p2 from a scheme R to a scheme X is given, and the data satisfies the reflexive, symmetric and transitive requirements of a relation. In the category of sets, such data always produce a quotient set Y, and the pairs of points of X that Y identifies are exactly the pairs already linked in R. One can therefore pass between the relation and its quotient in both directions without loss. In the category of schemes, a quotient object Y for such a pair exists whenever the required limits exist, but Y may identify more pairs of points than R relates, even over a field and for finite schemes. The aim is to isolate the class of such pairs for which the relation and the quotient determine each other, and to show that finite locally free surjections X to Y give rise to pairs in this class. What is missing is a notion P: an intrinsic condition on the pair that guarantees the set-theoretic recovery of R holds scheme-theoretically, together with a proof that finite locally free data satisfy P.",
+ "forbidden_terms": [
+  "relation effective",
+  "effective relation",
+  "effective equivalence",
+  "équivalence effective",
+  "effective",
+  "couple d'équivalence",
+  "equivalence couple"
+ ],
+ "reference": "Let p1, p2: R to X be morphisms of schemes forming an equivalence couple, that is, a reflexive, symmetric and transitive pair. The couple is effective if its cokernel Y exists in the category of schemes, the fibre product X x_Y X exists, and the morphism R to X x_Y X with components p1 and p2 is an isomorphism; the relation defined by the couple is then called effective.",
+ "examples": [
+  "The diagonal relation R = X, with p1 = p2 = identity, on any scheme X: the cokernel is X, and X x_X X is X, so the comparison map is an isomorphism.",
+  "The kernel pair of a finite locally free surjection X to Y of affine schemes, where the quotient recovers Y and the fibre product recovers the kernel pair.",
+  "The relation given by the action of a finite group G acting freely on a scheme X, with quotient X/G, where the fibre product over the quotient recovers the orbit relation.",
+  "The relation on a finite étale cover of a field, given by a finite Galois extension, where the quotient is the base field."
+ ],
+ "nonexamples": [
+  "Over a field k, a finite scheme X with a relation R whose cokernel Y identifies more pairs of points than R relates, so that X x_Y X strictly contains R.",
+  "A pair where the comparison map R to X x_Y X is a closed immersion that is not an isomorphism, so that nilpotent or extra scheme-theoretic structure is lost.",
+  "A pair for which the cokernel does not exist in the category of schemes, so the quotient cannot be formed at all."
+ ],
+ "old_notion": "An equivalence couple whose cokernel exists, without requiring the comparison map to the fibre product to be an isomorphism.",
+ "leak": []
+}

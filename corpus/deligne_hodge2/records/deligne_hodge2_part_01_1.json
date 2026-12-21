@@ -1,0 +1,35 @@
+{
+ "id": "deligne_hodge2_part_01#1",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 3,
+ "term": "filtration décroissante (resp. croissante)",
+ "move": "Replace a splitting that is not canonical by the canonical nested chain of subobjects that it would split.",
+ "guiding_question": "If my object does not split canonically into pieces, what nested chain of sub-objects is still canonical?",
+ "situation": "Let U be a smooth complex variety obtained from a compact curve X by removing finitely many points. The cohomology H^1(U, C) contains a natural subspace coming from H^1(X, C), and the remaining quotient is detected by residues at the removed points. No canonical complement to that subspace exists, so the vector space does not decompose. The usual tool relating H*(U) to smooth projective varieties is a spectral sequence, and it delivers only an abutment with some extra structure that is not a grading. The goal is to build a notion P, attached to any object A of an abelian category and indexed by integers, that records how A is built from its approximations in both index directions. With P in place, one can define two invariants of H^n(X, C) that can be manipulated together, state a lemma relating them, and derive a comparison theorem. What is missing is a definition of P that is compatible with morphisms, exact sequences, and tensor products, and that reduces to a direct-sum splitting whenever such a splitting exists.",
+ "forbidden_terms": [
+  "filtration",
+  "filtrations",
+  "filtration décroissante",
+  "filtration croissante",
+  "filtered",
+  "decreasing filtration",
+  "increasing filtration",
+  "subobject"
+ ],
+ "reference": "A decreasing filtration of an object A in an abelian category is a family (F^n A) indexed by integers n, where each F^n A is a subobject of A and F^{n+1} A is contained in F^n A for all n, so that F^m A is contained in F^n A whenever m is at least n. An increasing filtration is a family (F_n A) indexed by integers, where each F_n A is a subobject of A and F_n A is contained in F_{n+1} A for all n, so that the inclusions run in the opposite direction. The two notions are related by the sign of the index, and each is a chain of subobjects of A.",
+ "examples": [
+  "H^1 of an elliptic curve E, with F^1 = H^{1,0}(E) contained in F^0 = H^1(E, C), which is a decreasing family of length two.",
+  "A vector space V = C^2 with F^0 = V, F^1 = a fixed line L, and F^2 = 0, a decreasing family.",
+  "The powers I^n of an ideal I in a commutative ring R, as R-submodules of R, which are decreasing in n.",
+  "The group Q with L_n = p^{-n} Z for integers n, which are subgroups increasing in n, giving an increasing family."
+ ],
+ "nonexamples": [
+  "A direct-sum decomposition V = V_1 + V_2 placed at indices 0 and 1 with no inclusion between V_1 and V_2.",
+  "The family that equals V for even n and 0 for odd n, which is not monotone in n.",
+  "The family of quotients A -> A/I^n, which runs in the wrong direction because it consists of quotient objects, not subobjects."
+ ],
+ "old_notion": "A direct-sum grading, meaning a splitting of the object into canonical pieces indexed by integers.",
+ "leak": []
+}

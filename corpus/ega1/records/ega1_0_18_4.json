@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_18#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 151,
+ "term": "morphisme quasi-compact",
+ "move": "Factor a compound hypothesis into independent ones and give the relative topological part its own name.",
+ "guiding_question": "Which part of my finiteness hypothesis is about how many pieces there are, and which about each piece?",
+ "situation": "Consider morphisms between schemes whose geometry is built from affine pieces. In the classical setting of varieties, the preimage of any affine open of the target is covered by affine opens of the source, and the covering is finite. The usual finiteness hypothesis bundles two demands together: that the covering be finite, and that the local algebras be finitely generated. The aim is a relative notion P on morphisms that isolates the global covering demand alone, so that a finite type morphism splits into a P-part and an algebraic part. P should be stable under composition and base change. A useful test case is an infinite disjoint union of points lying over a single point. It covers the target with infinitely many pieces and so should fail P, whereas every morphism out of a single affine scheme should satisfy it. What is missing is a definition of P for arbitrary targets, not only affine ones or ones that are finitely covered. One must check that P reduces to the covering condition over affine bases and is preserved by the stated operations.",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasi-compactness",
+  "quasi-compacte",
+  "quasi-compact morphism",
+  "morphisme quasi-compact",
+  "compact"
+ ],
+ "reference": "A morphism f: X -> Y is quasi-compact if the inverse image f^{-1}(V) is quasi-compact for every quasi-compact open subset V of Y. Equivalently, the source X is quasi-compact whenever Y is affine.",
+ "examples": [
+  "Any morphism from a quasi-compact scheme to an affine scheme.",
+  "The identity morphism of any scheme.",
+  "A finite morphism, such as Spec of a finite ring extension mapping to its base.",
+  "A closed immersion Z -> X, since each preimage of an open is a closed subset of a quasi-compact open."
+ ],
+ "nonexamples": [
+  "An infinite disjoint union of copies of Spec k mapping to Spec k: the preimage of the whole target is not quasi-compact.",
+  "A disjoint union of countably many copies of the affine line mapping to the affine line by the identity on each copy."
+ ],
+ "old_notion": "Absolute quasi-compactness of the source X, which says nothing about morphisms over a non-quasi-compact base.",
+ "leak": []
+}

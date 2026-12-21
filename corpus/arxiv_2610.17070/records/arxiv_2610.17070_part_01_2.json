@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.17070_part_01#2",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 2,
+ "term": "E-invariants E(M,N), E⁻(M,N), E(M), E⁻(M)",
+ "move": "Drop the quotient that forces two dual expressions to agree, and study the resulting pair of invariants and the locus where they still coincide.",
+ "guiding_question": "Where does a duality hold only after discarding some terms, and what do the two sides measure if I keep those terms?",
+ "situation": "Let A be a finite-dimensional algebra over a field, and let M and N be finitely generated modules. Over a hereditary algebra, a single number attached to the pair (M, N) is the same whether one reads it from the projective side or the injective side. The model case comes from modules over Jacobian algebras of quivers with potential, where this number measures failure of rigidity under mutation. The goal is to state a symmetry between two numbers, one on the projective side and one on the injective side of the module category, and to ask which algebras satisfy it. What is missing is a notion P that produces both numbers from unquotiented data and identifies exactly when they agree. A local selfinjective algebra suggests that the symmetry can fail. One therefore needs to determine which algebras admit it, and how the numbers behave when one passes to a quotient by an idempotent ideal.",
+ "forbidden_terms": [
+  "E-invariant",
+  "E-invariants",
+  "invariants E",
+  "E⁻-invariant",
+  "Auslander–Reiten translate",
+  "AR translate",
+  "extension dimension",
+  "Ext group"
+ ],
+ "reference": "For a finite-dimensional algebra A and A-modules M and N, set E(M,N) = dim_k Hom_A(N, τM) and E⁻(M,N) = dim_k Hom_A(τ⁻N, M), where τ is the Auslander–Reiten translate and τ⁻ its inverse. Write E(M) = E(M,M) and E⁻(M) = E⁻(M,M); these four numbers are the E-invariants of the pair or module.",
+ "examples": [
+  "Any pair of modules M, N over a hereditary algebra: both E(M,N) and E⁻(M,N) equal dim Ext¹(M,N).",
+  "A = k[x]/(x²) with M = N the simple module: τ is the identity here, so E(M) = E⁻(M) = 1.",
+  "The local selfinjective algebra from the source, where the two invariants of one module are E(M) = 3 and E⁻(M) = 6."
+ ],
+ "nonexamples": [
+  "The stable Hom space between N and τM, which is a quotient of the full Hom and drops the terms that the invariant keeps.",
+  "dim Hom_A(N, M) alone, which omits the translate and agrees with E(M,N) only when τM is isomorphic to M.",
+  "dim Ext¹(M,N) over a non-hereditary algebra, which is computed from the stable quotient and not from the full Hom into τM."
+ ],
+ "old_notion": "",
+ "leak": []
+}

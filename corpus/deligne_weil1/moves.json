@@ -1,0 +1,144 @@
+{
+ "moves": [
+  {
+   "name": "Rebuild a global invariant from intrinsic local atoms",
+   "trigger": "A classical invariant is phrased through features of one special setting (a particular base or coordinates), although its formula only uses a list of indivisible local pieces and a size for each. Basis: inferred for the gap; the reuse of the local product is shown.",
+   "guiding_question": "Which formula of mine only needs a list of indivisible pieces and a size or local datum for each, and what are those pieces intrinsically?",
+   "template": "A global invariant tied to a special setting -> the intrinsic atoms of an object, a size (and orbit length) for each, and the invariant as the product of one local factor per atom.",
+   "how": "The zeta function is defined from closed points and residue field sizes alone, covering both Euler's product and point counting over finite fields. The degree of a closed point (the size of its Frobenius orbit) turns the product back into counts over all extensions. The local factor det(1 - F_x) then allows any coefficients in the same product. This gives one function with a local product and, through cohomology, a global determinant. The estimate later uses both.",
+   "modern_lens": "The pattern local Euler product plus global spectral expression is the same as for automorphic L-functions: positivity is read factor by factor and poles are read globally.",
+   "evidence": [
+    "deligne_weil1_part_01#1",
+    "deligne_weil1_part_01#4",
+    "deligne_weil1_part_01#6"
+   ]
+  },
+  {
+   "name": "Recast the sought set as fixed points of an operator",
+   "trigger": "You need to count or describe solutions, and a linear-invariant tool exists for fixed points of self-maps, but the symmetry at hand does not act on the object in the right way. Basis: inferred for the gap; the transversality that makes the formula work is stated.",
+   "guiding_question": "Can the condition that singles out my objects be written as 'fixed by T', where T preserves the structure and acts on a linear invariant?",
+   "template": "A defining condition on solutions -> a self-map T whose fixed points (and those of T^n) are the solutions, plus traces of T on invariants; fix the direction of T so the actions agree.",
+   "how": "x -> x^q makes points over F_q fixed points of a genuine morphism, with multiplicity one because its differential vanishes. Orbits of T become the closed points, each with a degree. Naming the geometric Frobenius as the inverse of the arithmetic one makes the Galois action and the geometric action match. The result is Z as an alternating product of characteristic polynomials, so the problem becomes one about eigenvalues.",
+   "modern_lens": "Trace formulas for correspondences and the function-sheaf dictionary generalize this: a set of solutions is replaced by a pair (space, endomorphism), and counting becomes functorial.",
+   "evidence": [
+    "deligne_weil1_part_01#3",
+    "deligne_weil1_part_01#4",
+    "deligne_weil1_part_01#7"
+   ]
+  },
+  {
+   "name": "Let the constant slot hold variable coefficients",
+   "trigger": "A theorem holds for constant data, but the argument needs to cut the object into a family, where the data on the pieces varies, twists under symmetry and jumps at special places. Basis: inferred.",
+   "guiding_question": "What is the smallest class of coefficient objects that contains my basic examples and survives every operation my induction applies to them?",
+   "template": "A formula with trivial coefficients -> a class of coefficient objects, constant piece by piece with a symmetry action on each fibre, and the same formula with the local action inserted.",
+   "how": "Sheaves that are locally constant on the pieces of a finite stratification replace constant coefficients. The factor 1 - t^deg becomes a determinant of the local operator on the fibre, so the Euler product and the trace formula extend to L-functions. This lets the main estimate be a statement about sheaves on a curve.",
+   "modern_lens": "This is the coefficient category of a six-functor formalism: closure under pushforward is what makes induction by fibring possible.",
+   "evidence": [
+    "deligne_weil1_part_01#5",
+    "deligne_weil1_part_01#6"
+   ]
+  },
+  {
+   "name": "Carry the choice as an object instead of choosing",
+   "trigger": "A construction depends on identifying two things by an arbitrary choice, and symmetries you care about move that choice. Basis: stated (the set of isomorphisms is a torsor on which the automorphisms act).",
+   "guiding_question": "Where did I pick a generator, sign, orientation or unit, and what acts on the set of possible picks?",
+   "template": "A structure requiring a choice -> a rank-one object whose generators are the choices, on which all symmetries act; state formulas with tensor powers of it.",
+   "how": "Local orientations are packaged as an orientation sheaf, and an orientation becomes a trivialization of it. The orientations of C become the generators of a module Z(1), which in the algebraic setting is the roots of unity, defined on any base where l is invertible. Twisted coefficients follow. Duality becomes equivariant, and the action of Frobenius on the twist (multiplication by q) produces the pairing of eigenvalues α with q^n/α, hence the functional equation.",
+   "modern_lens": "This is the Tate twist. Tracking it is the bookkeeping of weights, and normalizations such as q^(n/2) come from it.",
+   "evidence": [
+    "deligne_weil1_part_02#1",
+    "deligne_weil1_part_02#2",
+    "deligne_weil1_part_02#5",
+    "deligne_weil1_part_02#6",
+    "deligne_weil1_part_02#10"
+   ]
+  },
+  {
+   "name": "Factor out the universal part and transport only that",
+   "trigger": "A structure defined by special means (charts, local choices) is needed where those means do not exist. In the known intermediate case it turns out not to depend on the particular object. Basis: shown for the descent from manifolds to complex varieties; the gap over an abstract base is inferred.",
+   "guiding_question": "Which part of this structure depends on my object, and which is a universal constant (times a dimension) that I can build separately?",
+   "template": "An object-by-object structure in a rich setting -> one universal rank-one piece of the base and its powers; rebuild that piece in the poor setting and reattach it to every object.",
+   "how": "The orientation sheaf of a smooth complex variety of dimension r is the constant sheaf Z(r). So only Z(1) needs an algebraic substitute, the roots of unity. Twisting any sheaf by it then gives the trace on top cohomology and duality with coefficients. It composes with 'carry the choice as an object'.",
+   "modern_lens": "In six-functor terms the dualizing object of a smooth map is an invertible twist and shift, computed once.",
+   "evidence": [
+    "deligne_weil1_part_02#3",
+    "deligne_weil1_part_02#4",
+    "deligne_weil1_part_02#7",
+    "deligne_weil1_part_02#8"
+   ]
+  },
+  {
+   "name": "Reduce to a family with only the mildest degeneracies",
+   "trigger": "You want induction on size by slicing into a family, bad members cannot be avoided, and genericity is not automatically good enough in your setting. Basis: stated (a general pencil may fail to have the properties).",
+   "guiding_question": "If some members of my family must be bad, what is the simplest badness they can have, and can I arrange that nothing worse occurs?",
+   "template": "An object to be studied by induction -> a one-parameter family of smaller objects, defined by an explicit list of allowed degeneracies, plus an existence proof (after changing the presentation if needed).",
+   "how": "The Lefschetz pencil turns the usual consequences of general position into a definition: a transverse axis, finitely many singular fibres, one ordinary quadratic point each. Re-embedding secures existence. The hyperplanes giving singular sections are gathered into the dual variety, which controls where the pencil meets trouble. Local theory then applies at each bad fibre and the bad fibres are related to one another.",
+   "modern_lens": "This is Morse theory in algebraic form. Semistable reduction and alterations follow the same strategy.",
+   "evidence": [
+    "deligne_weil1_part_03#1",
+    "deligne_weil1_part_03#3"
+   ]
+  },
+  {
+   "name": "Pass to the parameter space and excise the bad locus",
+   "trigger": "A statement is needed for every instance, or for several special points of one family, and the instances are hard to compare one at a time. Basis: shown.",
+   "guiding_question": "What is the space of all my instances, where exactly do they degenerate, and what does connectedness of the rest let me transfer?",
+   "template": "Individual instances -> a universal family over a parameter space, the degenerate locus as a subobject, and transport of a property across the connected good locus.",
+   "how": "A universal polynomial over the open set of nonzero discriminant gives locally constant sheaves, so one particular polynomial proves the statement for all. The dual variety makes the set of singular sections an irreducible object, and this is used to show that all vanishing cycles are conjugate under the fundamental group of the complement.",
+   "modern_lens": "The moduli and monodromy method: deformation invariance over the good locus, and monodromy around the discriminant.",
+   "evidence": [
+    "deligne_weil1_part_05#1",
+    "deligne_weil1_part_05#2",
+    "deligne_weil1_part_03#3"
+   ]
+  },
+  {
+   "name": "Name what disappears and express all change through it",
+   "trigger": "At a degeneration several things fail at once (comparison map, symmetry action), and the familiar geometric picture that explained them is unavailable. Basis: inferred for the gap; the concentration of both failures on one line is shown.",
+   "guiding_question": "What is the smallest piece that is lost at the degeneration, and can every other change be written as a formula in it?",
+   "template": "A generic state, a degenerate state and their discrepancy -> one distinguished element (up to sign and twist) such that the comparison sequence and the symmetry action are formulas in it.",
+   "how": "The vanishing cycle is characterized cohomologically, without a disc or a shrinking sphere. It yields the specialization sequence and the Picard-Lefschetz formula. Globally it gives the span E and the description of the invariants as its orthogonal.",
+   "modern_lens": "Nearby and vanishing cycle functors turn the single class into an object supported on the singular locus, for arbitrary singularities.",
+   "evidence": [
+    "deligne_weil1_part_03#2",
+    "deligne_weil1_part_03#4"
+   ]
+  },
+  {
+   "name": "Strip away the inert and inherited parts to reach the essential piece",
+   "trigger": "The natural total object mixes the part carrying the phenomenon with parts that are fixed, degenerate or coming from a simpler level, so the hypothesis of the key theorem fails on the whole. Basis: inferred.",
+   "guiding_question": "Which part of my object is new or actually moved, and what must I quotient or discard before the strong hypothesis can hold?",
+   "template": "A composite object -> the subobject generated by what really moves or is new, modulo what the pairing or operators cannot separate; aim for an indecomposable piece.",
+   "how": "E is spanned by the vanishing cycles, its orthogonal is the invariant part, and E/(E∩E^⊥) is irreducible because the cycles are conjugate. Restricting to primitive (new) cusp forms removes forms from lower level, so that the desired bound concerns a single pair of Frobenius eigenvalues. This composes with 'name what disappears'.",
+   "modern_lens": "Big monodromy arguments and decomposition into primitive or simple pieces. With hard Lefschetz (announced for the sequel) the radical E∩E^⊥ vanishes.",
+   "evidence": [
+    "deligne_weil1_part_03#4",
+    "deligne_weil1_part_04#2"
+   ]
+  },
+  {
+   "name": "Replace an unknown symmetry by the largest group it can be",
+   "trigger": "A computation or density argument depends on a symmetry image that is hard to describe element by element but satisfies forced constraints (a preserved form, a prescribed multiplier). Basis: shown.",
+   "guiding_question": "What constraints force my symmetries into some group, and if the image is open or dense there, what can I compute from that group alone?",
+   "template": "A symmetry image plus forced relations -> the ambient group cut out by them, a proof that the image is large in it, then invariants or measures computed in the ambient group.",
+   "how": "With large symplectic monodromy, coinvariants of tensor powers are given by the explicit pairings ε_P indexed by pairings of the indices, so the global cohomology and its poles become computable. The subgroup H of Z × CSp records the link between the Frobenius power and the multiplier. Openness of the image in H, with a measure-zero bad set, gives the density argument.",
+   "modern_lens": "Equidistribution and moment methods (Weil II, Katz-Sarnak): the monodromy group determines the statistics of Frobenius.",
+   "evidence": [
+    "deligne_weil1_part_02#12",
+    "deligne_weil1_part_04#1"
+   ]
+  },
+  {
+   "name": "Make the target estimate a family property and amplify by tensor powers",
+   "trigger": "A sharp bound on individual local quantities is wanted, while global tools give only a lossy bound on aggregates. Positivity is available on even powers. Basis: inferred; the text states only that reading Rankin catalysed the argument.",
+   "guiding_question": "Can I define my estimate pointwise for a whole family closed under products, so that a weak global bound on the k-th power gives the sharp local bound as k grows?",
+   "template": "A desired bound -> a named pointwise property (a weight); form even tensor powers, use positivity to bound each local factor by the global product, locate the global pole from invariants, take the 2k-th root.",
+   "how": "The weight of a sheaf is defined through all complex conjugates of local eigenvalues. Positive local coefficients make each factor converge at least as far as the whole product. The pairings ε_P compute the global pole. The constant loss disappears as k grows, giving weight β. This composes local factors, variable coefficients, twists (which normalize the weight) and the large-symmetry computation.",
+   "modern_lens": "The tensor power trick as a general amplification principle. Weil II's pure and mixed sheaves show that weight is stable under the standard operations, and Laumon's Fourier transform proof gives another route to it.",
+   "evidence": [
+    "deligne_weil1_part_02#11",
+    "deligne_weil1_part_02#12"
+   ]
+  }
+ ]
+}

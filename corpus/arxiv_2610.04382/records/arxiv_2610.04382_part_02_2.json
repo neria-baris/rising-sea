@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_02#2",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 12,
+ "term": "ϕβ-conjugate (ϕ-twisted conjugate in F_n)",
+ "move": "Specialise the choice-of-path equivalence to the case where the induced map is an explicit automorphism.",
+ "guiding_question": "When a symmetry acts on both my data and my choices, what twisted form of equivalence do the data satisfy?",
+ "situation": "Let F_n be the free group on n generators, and let β be a braid whose action induces an automorphism ϕ of F_n. Elements of F_n record lifts of fixed points of a map on the link complement, and one asks when two such coordinates represent the same fixed-point class. A coordinate depends on a chosen path from a base point, so changing the path alters the element in a controlled way. The model case is the fundamental group of a link complement, where the classical relation on the group is well understood and the induced automorphism is ϕ. What is sought is a criterion that a pair of elements of F_n must satisfy to be declared equivalent, so that the resulting classes correspond exactly to the equivalence classes of the induced extensions. Known results supply the Nielsen condition, and the braid conditions are to be derived from the same data. What is missing is a notion P that identifies which pairs of elements represent the same class under a symmetry acting on both the data and the choices. The task is to formulate P precisely and prove that it bridges the Nielsen and braid conditions.",
+ "forbidden_terms": [
+  "ϕβ-conjugate",
+  "twisted conjugate",
+  "twisted conjugacy",
+  "conjugate",
+  "conjugacy",
+  "conjugué",
+  "Reidemeister relation"
+ ],
+ "reference": "Two elements u and w of F_n are called ϕβ-conjugate if there exists an element v in F_n such that w = ϕβ(v) u v^{-1}, where ϕβ is the automorphism of F_n induced by the braid β. The relation is the ordinary conjugacy relation twisted by ϕβ, and it reduces to ordinary conjugacy when ϕβ is the identity.",
+ "examples": [
+  "u = x1, w = x2 with ϕβ swapping x1 and x2, witnessed by v = x1 (since ϕβ(x1) = x2 gives w = x2 x1 x1^{-1} = x2).",
+  "u = x1, w = x1^2 x2^{-1} with ϕβ swapping x1 and x2, witnessed by v = x2.",
+  "u = 1, w = x2 x1^{-1} with ϕβ swapping x1 and x2, witnessed by v = x1.",
+  "u = w, for any u in F_n, witnessed by v = 1."
+ ],
+ "nonexamples": [
+  "u = x1, w = x1 x2 with ϕβ swapping x1 and x2: the exponent-sum difference (0,1) is not of the form (d,-d) required by the swap.",
+  "u = x1, w = x1^2 with ϕβ swapping x1 and x2: the exponent-sum difference (1,0) is not of the form (d,-d).",
+  "u = 1, w = x1 x2 with ϕβ swapping x1 and x2: the exponent-sum difference (1,1) is not of the form (d,-d)."
+ ],
+ "old_notion": "Ordinary conjugacy in F_n, obtained by taking the induced automorphism to be the identity.",
+ "leak": []
+}

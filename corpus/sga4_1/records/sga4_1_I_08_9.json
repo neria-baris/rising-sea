@@ -1,0 +1,35 @@
+{
+ "id": "sga4_1_I_08#9",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "66",
+ "term": "couple minimal (X, u)",
+ "move": "Replace a condition of injectivity by a minimality condition that can be reached by repeatedly simplifying the representative.",
+ "guiding_question": "Can the good representatives be characterised as those that cannot be simplified further, so that a finiteness condition produces them?",
+ "situation": "Let F be a left exact functor, and consider the family of its representable subfunctors. One wants to show that this family is filtered and has F as its colimit, so that F is strictly ind-representable. In Grothendieck's pro-representability theorem for Artin rings, each element of F(A) is pushed down to a subobject on which it is already defined. That reduction is the model for what is needed here. The obstacle is that the criterion requires every morphism X → F to factor through a representable subfunctor, and exactness alone does not supply such a factorisation. Monicity of a morphism into F is too strong to hold in general, since it quantifies over all pairs of arrows into X. It fails whenever the morphism admits some simplification that still reproduces it. A descending chain condition on subobjects would rule out such simplifications. What is missing is a notion P of morphisms into F, such that a morphism with P is automatically a monomorphism, and such that morphisms with P exist under a finiteness hypothesis. The task is to identify P and derive the required factorisations from it.",
+ "forbidden_terms": [
+  "minimal",
+  "minimality",
+  "minimale",
+  "minimal couple",
+  "couple minimal",
+  "strict epimorphism",
+  "strict quotient",
+  "épimorphisme strict"
+ ],
+ "reference": "A morphism u: X → F is minimal if, for every factorisation u = u′∘p in which p is a strict epimorphism, p is an isomorphism. Equivalently, no proper strict quotient of X still carries u. The French source phrases this for the pair (X, u), as 'on dit que u (ou le couple (X, u)) est minimal si pour toute factorisation de u en…'.",
+ "examples": [
+  "Any monomorphism of sets, such as the inclusion of a subset A ⊂ F, since every surjective factor of an injection is bijective.",
+  "The identity morphism id_X of any object X, since any factorisation through a split monomorphism forces the epimorphic factor to be an isomorphism.",
+  "An injective homomorphism of abelian groups, such as 2Z → Z, since its strict epimorphic factors are injective as well as surjective.",
+  "The inclusion of a submodule into a module over a commutative ring, for the same reason as the injective case of sets."
+ ],
+ "nonexamples": [
+  "The surjection Z → Z/2 of abelian groups, which factors through itself with a non-isomorphic strict epimorphism.",
+  "The non-injective map {0, 1} → {*} of sets, which factors through the identity of its image with a non-bijective strict epimorphism.",
+  "The zero morphism Z → 0, which factors through the projection Z → Z/2 with a non-isomorphic strict epimorphism."
+ ],
+ "old_notion": "Monomorphism: u is a monomorphism if u∘a = u∘b implies a = b for all pairs of arrows a, b into X.",
+ "leak": []
+}

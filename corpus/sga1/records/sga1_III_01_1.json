@@ -1,0 +1,33 @@
+{
+ "id": "sga1_III_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_III",
+ "page": 65,
+ "term": "homomorphisme formellement lisse (algèbre formellement lisse sur A)",
+ "move": "Declare that an object has a property if it takes the standard model form after a harmless (finite, free) change of base.",
+ "guiding_question": "Which objects behave exactly like my finiteness-restricted class but fall outside it, what normal form do they share, and what base change is needed before every case shows that form?",
+ "situation": "Let A → B be a local homomorphism of noetherian local rings whose residue extension is finite. Lifting problems for morphisms are well understood when B is a localization of a finitely generated A-algebra, so finite-type schemes already have a satisfactory theory. Several natural objects fall outside that class yet behave in the same way. One is the completion of a polynomial-type ring at a point, which looks like the base with finitely many free coordinates added, though it is not of finite type. Another is the local ring of a product Y × Cⁿ at a point, viewed over the local ring of Y, where analytic methods give the same picture. The goal is a notion P on such homomorphisms that covers completions and analytic local rings, so that extension properties can be studied uniformly for finite-type and non-finite-type objects alike. What is missing is a criterion that survives a finite free extension of the base, because the residue extension can obstruct the naive test. Such a criterion should also imply flatness and yield structure theorems that reduce questions to a model after base change.",
+ "forbidden_terms": [
+  "formally smooth",
+  "formal smoothness",
+  "formellement lisse",
+  "formal",
+  "smooth",
+  "lisse",
+  "power series"
+ ],
+ "reference": "A local homomorphism A → B of noetherian local rings with finite residue extension is formally smooth if there exists a finite local A-algebra A′, free as an A-module, such that every local component of B ⊗_A A′ is isomorphic over A′ to a formal power series algebra A′[[t_1,…,t_n]]. The number n of variables may depend on the component.",
+ "examples": [
+  "A → A[[t]] for any noetherian local ring A, taking A′ = A.",
+  "Z_p → W(F_{p²}), the unramified extension of the p-adic integers, which is finite free with separable residue extension.",
+  "A → A[[t_1,…,t_n]] for any noetherian local ring A and any finite n.",
+  "k[[x]] → k[[x,y]] with x ↦ x, for a field k, where the extra variable is absorbed by the power series description."
+ ],
+ "nonexamples": [
+  "Z_p → Z_p[ζ_p], a ramified extension whose fibre is not reduced, so no finite free base change makes it a power series ring.",
+  "k[[x]] → k[[y]] with x ↦ y², where the closed fibre k[y]/(y²) is not reduced and cannot match a power series algebra over any base change."
+ ],
+ "old_notion": "Smoothness of a local homomorphism that is a localization of a finitely generated algebra over the base, which excludes completions and analytic local rings.",
+ "leak": []
+}

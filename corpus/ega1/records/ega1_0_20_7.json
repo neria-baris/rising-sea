@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_20#7",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 168,
+ "term": "produit tensoriel de faisceaux quasi-cohérents sur S",
+ "move": "Pull both inputs back to the common product and apply the ordinary operation there.",
+ "guiding_question": "Is there one operation on the product whose special cases are the two I have been treating separately?",
+ "situation": "Two S-preschemes X and Y each carry a quasi-coherent sheaf, F on X and G on Y, and the goal is to combine them into one sheaf living on the fibre product X ×_S Y. At present one can only combine sheaves that live on the same space, and one moves a sheaf between spaces only by inverse image, which is handled as a separate operation. The model case is a product of two spaces: functions f(x)g(y) depend on both coordinates at once, and for affine S-preschemes Spec A and Spec B the question reduces to pairing an A-module with a B-module over the base ring R. What one wants is a notion P: a single operation on the product whose special cases recover the combination on one space and the compatibility with pull-back. The aim is to show that such an operation exists, that it is compatible with base change, and that it recovers the usual construction when X = Y = S. What is missing is an explicit operation on sheaves over the product that does this uniformly.",
+ "forbidden_terms": [
+  "relative tensor product",
+  "produit tensoriel",
+  "tensor product",
+  "external tensor product",
+  "tensor",
+  "tensoriel",
+  "⊗"
+ ],
+ "reference": "For S-preschemes X and Y with projections p: X ×_S Y → X and q: X ×_S Y → Y, and quasi-coherent sheaves F on X and G on Y, the relative tensor product of F and G over S is the quasi-coherent sheaf p*F ⊗ q*G on X ×_S Y, where ⊗ denotes the tensor product of O_{X×_S Y}-modules. This is the completion of the verbatim start from the paraphrase and the standard treatment in EGA I.",
+ "examples": [
+  "S = Spec R, X = Spec A, Y = Spec B, F = O_X, G = O_Y: the result is the structure sheaf of Spec(A ⊗_R B).",
+  "M on Spec A and N on Spec B over Spec R: the result is the sheaf attached to the A ⊗_R B-module M ⊗_R N.",
+  "F = O_X and G a sheaf on Y: the result is q*G, since the combination with the trivial sheaf returns the pull-back.",
+  "X = Y = S with F and G on S: the result is the ordinary combination of F and G on S."
+ ],
+ "nonexamples": [
+  "p*F alone on X ×_S Y: a pull-back of a single sheaf, with no second sheaf combined in.",
+  "p*F ⊕ q*G on X ×_S Y: the direct sum of the two pull-backs, which combines them additively rather than multiplicatively.",
+  "Hom(p*F, q*G) on X ×_S Y: an internal Hom sheaf, which is a different construction from combining the two sheaves."
+ ],
+ "old_notion": "The ordinary combination of quasi-coherent sheaves on a single prescheme, with inverse image treated as a separate operation.",
+ "leak": []
+}

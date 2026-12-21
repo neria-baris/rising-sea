@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_15#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 120,
+ "term": "Algèbre (ou complexe) de Koszul de u",
+ "move": "Assemble the functor values on the two ends of a map into one differential algebra that turns direct sums into tensor products and resolves the functor value on the cokernel.",
+ "guiding_question": "How does my non-additive invariant of the middle term of an exact sequence decompose in terms of the ends, and what happens when the middle term is trivial?",
+ "situation": "Let A be a commutative ring and let u: E → F be a morphism of A-modules, with E and F locally free of finite type. We study what happens to the powers of these modules when u is regarded as a two-term object whose cokernel is a shifted module, and in particular how derived powers of that shifted module can be computed. For a finite sequence of elements of A, a classical construction produces a bigraded object whose homology measures the failure of the sequence to be regular, and this object is exact exactly when the sequence is regular. We want an analogous functorial object attached to an arbitrary morphism of modules. It should reduce to the known case when u is given by a sequence, respect direct sums, agree on split sequences, and extend to flat modules by a limiting argument. Both a symmetric-type variant and a divided-type variant are needed, since they differ away from characteristic zero. What is missing is a notion P of such an object for a general morphism of modules, together with a duality between the two variants for locally free modules of finite type.",
+ "forbidden_terms": [
+  "Koszul",
+  "Koszul complex",
+  "Koszul algebra",
+  "complexe de Koszul",
+  "algèbre de Koszul",
+  "Koszul derivation",
+  "Kos"
+ ],
+ "reference": "For a morphism u: E → F of A-modules, the Koszul algebra (or complex) of u is the bigraded algebra ∧E ⊗ SF (resp. ΓE ⊗ ∧F), equipped with the Koszul derivation d of Proposition 4.3.1.2, and is denoted Kos_•(u) (resp. Kos^•(u)). Here ∧ denotes exterior powers, S symmetric powers and Γ divided powers.",
+ "examples": [
+  "u: A → A, multiplication by a non-zero-divisor x, so that E = A and F = A.",
+  "u: A² → A, (a, b) ↦ xa + yb, for a sequence x, y of elements of A.",
+  "u = id_E for a free A-module E of rank 2, where the morphism is an isomorphism.",
+  "u: A^n → 0, the zero target, with E free of rank n and F = 0."
+ ],
+ "nonexamples": [
+  "The bare module E with no morphism u to a second module F, since the construction is determined by a morphism and nothing else is given.",
+  "The Čech complex of a sequence of elements, which is built from localizations rather than from a morphism of modules E → F.",
+  "A map of sets E → F that is not A-linear, since the bigraded algebra and its derivation require A-linearity of u."
+ ],
+ "old_notion": "The classical complex of a finite sequence of elements of a commutative ring, which is the special case of a morphism A^n → A given by that sequence.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga1_XIII_03#6",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 294,
+ "term": "catégorie C_t((U,X)/S) des revêtements modérément ramifiés",
+ "move": "Take the full subcategory of objects satisfying a closure-stable condition and feed it to an existing axiomatic recognition theorem.",
+ "guiding_question": "Is my class of good objects closed under the operations an existing classification theorem requires, so that the theorem hands me a symmetry group for that class?",
+ "situation": "Let S be a base scheme and let X be a smooth curve over S, with U an open subscheme of X whose complement is a divisor. The étale fundamental group of U is too large to control in positive characteristic: for an open curve it is not topologically finitely generated, and it does not behave well under base change. In characteristic zero, every finite étale cover of U has the good behaviour one wants, and a punctured Riemann surface is the model case. The aim is to select a subclass of finite étale covers of U that is again a Galois category, so that its classifying group is a quotient of the full fundamental group with finite generation and base change. This requires a notion P on covers of U, assessed at the points of X not in U, that is preserved by subobjects, finite products, and base extension, so that a classification theorem applies. The open problem is to identify a notion P with these closure properties and to verify that it yields a group classifying the P-covers.",
+ "forbidden_terms": [
+  "tame",
+  "tamely ramified",
+  "tameness",
+  "ramification",
+  "modérément ramifié",
+  "modérément ramifiés",
+  "C_t"
+ ],
+ "reference": "A finite étale cover V -> U is tamely ramified on X relative to S if, at every point of X not in U lying over S, the normalization of X in V is tame: the ramification indices of V over that point are invertible in the residue field. Equivalently, the inertia groups at those points have orders prime to the residue characteristic.",
+ "examples": [
+  "y^n = x over G_m in characteristic 0, for any n >= 1 (all ramification indices are invertible)",
+  "y^3 = x over G_m in characteristic 2, since 3 is invertible at 0 and infinity",
+  "y^(p-1) = x over G_m in characteristic p, with ramification index p-1 prime to p at 0",
+  "The trivial cover, a disjoint union of copies of U, which is unramified everywhere"
+ ],
+ "nonexamples": [
+  "y^p - y = 1/x over G_m in characteristic p, an Artin-Schreier cover with inertia of order p at 0",
+  "y^2 - y = 1/x over G_m in characteristic 2, with inertia of order 2 at 0 (wild)",
+  "A degree-p Galois cover in characteristic p ramified with index p at a point of X not in U"
+ ],
+ "old_notion": "All finite étale covers of U, i.e. the full category whose classifying group is the étale fundamental group of U.",
+ "leak": []
+}

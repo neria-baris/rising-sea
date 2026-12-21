@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_03#9",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 20,
+ "term": "torsion (faisceau déduit par torsion)",
+ "move": "Tensor with a rank-one object pulled back from the base to move an invariant to a normal form.",
+ "guiding_question": "Which trivial deformation changes my invariants uniformly, and what normal form can I reach with it?",
+ "situation": "Consider lisse ℓ-adic sheaves on a smooth variety X over a finite field, with Frobenius eigenvalues at closed points carrying weights. Every such sheaf has a determinant, and its eigenvalues are algebraic numbers of prescribed absolute value. One wants to reduce a general sheaf to a standard normal form, so that statements proved for the standard ones pass to all sheaves. A model case is the rank-one sheaf whose Frobenius acts by a constant scalar of weight −2, attached to the cyclotomic character; multiplying a sheaf by such a rank-one object shifts all its weights uniformly. However, the scalars available in this model case are restricted: they produce only even integer shifts, and only unit scalars arise from the étale data. Consequently, real weights that are not integers and determinants of large order cannot be normalized away. What is missing is a notion P that changes every local Frobenius eigenvalue by the same predictable factor, coming from the base field, and that can be chosen freely to bring invariants into standard range. Establish a precise construction with this property and show that it preserves the relevant structure.",
+ "forbidden_terms": [
+  "torsion",
+  "twist",
+  "twisted",
+  "par torsion",
+  "Tate twist",
+  "twisting"
+ ],
+ "reference": "For a sheaf F and a unit b, the sheaf F(b) is defined as the tensor product of F with the inverse image of the rank-one sheaf Q_b under the structure morphism to the base field. F(b) is said to be obtained from F by torsion, meaning the operation of tensoring with such a rank-one sheaf of constant Frobenius scalar b.",
+ "examples": [
+  "Q_ℓ on a curve over F_q, where Q_ℓ(b) is the constant rank-one sheaf whose Frobenius acts by multiplication by b.",
+  "A rank-two lisse sheaf with Frobenius eigenvalues α, β, whose image under the operation has eigenvalues bα, bβ.",
+  "A rank-one sheaf L of finite order, whose image L(b) for a root of unity b remains of finite order.",
+  "A pure sheaf F of weight 0 and its Tate-type shift F ⊗ Q_ℓ(1), which has weight −2."
+ ],
+ "nonexamples": [
+  "A non-split extension of Q_ℓ by Q_ℓ(1), which is not of the form F ⊗ L for any rank-one sheaf L.",
+  "A direct sum of two sheaves with unrelated Frobenius eigenvalues, which admits no single scalar rescaling the whole sum uniformly.",
+  "A sheaf whose Frobenius eigenvalues are multiplied by a factor depending on the closed point, so no uniform constant factor exists."
+ ],
+ "old_notion": "",
+ "leak": []
+}

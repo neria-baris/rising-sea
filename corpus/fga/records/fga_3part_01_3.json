@@ -1,0 +1,33 @@
+{
+ "id": "fga_3part_01#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 6,
+ "term": "donnée de descente (descent datum) relative to S' -> S",
+ "move": "Replace the symmetries used to compare copies of an object by an isomorphism between its two pullbacks to the self-overlap, subject to the compatibility forced on the triple overlap.",
+ "guiding_question": "If my object came from a smaller or global one, what identifications between its copies would it automatically carry, and which consistency laws would they satisfy?",
+ "situation": "Let S' → S be a morphism of schemes, and consider quasi-coherent sheaves on S' that come from S. For a finite Galois extension of fields L/K, Weil's approach shows that an L-vector space carrying a compatible action of the Galois group comes from a K-vector space, and Hilbert 90 governs the rank-one case. A second model is an open cover S' = ⊔U_i, where sheaves on the pieces that agree on overlaps assemble into a sheaf on S. Cartier handled purely inseparable extensions with derivations. These approaches cover different situations and do not reduce to one another over a general base. The goal is a single equivalence: for a faithfully flat, quasi-compact morphism S' → S, quasi-coherent sheaves on S should correspond to quasi-coherent sheaves on S' equipped with a notion P. What is missing is a precise formulation of notion P that works uniformly for Galois, inseparable, and open-cover cases. Notion P must be stated using only the two projections from S' ×_S S' to S', and it must hold automatically for every sheaf pulled back from S. Determine the conditions that notion P imposes so that the equivalence holds.",
+ "forbidden_terms": [
+  "descent datum",
+  "donnée de descente",
+  "descent",
+  "gluing datum",
+  "donnée de recollement",
+  "cocycle"
+ ],
+ "reference": "For a morphism S' → S and a quasi-coherent sheaf E on S', a descent datum is an isomorphism φ: p1*E → p2*E on S' ×_S S', where p1, p2 are the two projections, such that (i) the pullback of φ along the diagonal S' → S' ×_S S' is the identity, and (ii) on S' ×_S S' ×_S S', the pullback p13*φ equals the composite of p23*φ and p12*φ. Condition (ii) is the cocycle condition, and condition (i) is the normalization on the diagonal.",
+ "examples": [
+  "The canonical datum on p*E for E over S, where the two pullbacks of p*E to S' ×_S S' are identified by the canonical isomorphism.",
+  "For L/K finite Galois, an L-vector space with a semilinear Gal(L/K) action, equivalently a family of compatible conjugate identifications.",
+  "For S' = ⊔U_i an open cover, a family of sheaves on the U_i with isomorphisms on the pairwise overlaps that satisfy the triple-overlap compatibility.",
+  "For a faithfully flat map Spec R → Spec A, an R-module with an identification of R ⊗_A R-modules that is the identity on the diagonal and compatible on triple tensor products."
+ ],
+ "nonexamples": [
+  "On L ⊗_K L for a quadratic extension, an isomorphism that is the identity on the diagonal but fails the triple-product compatibility.",
+  "An isomorphism between the two pullbacks that is multiplication by a unit u ≠ 1 on a line bundle, so it is not the identity on the diagonal.",
+  "An arbitrary isomorphism between the two pullbacks with no compatibility conditions, which generally cannot recover a sheaf over S."
+ ],
+ "old_notion": "Weil's Galois-action data for finite separable extensions and Cartier's derivation data for purely inseparable extensions, each a special case that does not cover the general base.",
+ "leak": []
+}

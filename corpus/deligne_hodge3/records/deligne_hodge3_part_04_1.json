@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_04#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 25,
+ "term": "A-complexe de Hodge de poids n",
+ "move": "Replace the objects of a theory by cochain-level data satisfying the theorems of the theory as axioms.",
+ "guiding_question": "Which conclusions of my basic theory do the later arguments use, and can I carry them as data on the complex rather than on its cohomology?",
+ "situation": "Let X be a compact Kähler manifold. Its constant sheaf and its holomorphic de Rham complex have global sections that compute the cohomology of X, and the cohomology groups of X decompose into pieces indexed by integers. One wants an input to a theorem about iterated constructions on such data, where cones, shifts and totalizations of the relevant complexes must be taken. The known facts are stated only on each cohomology group separately: each group admits its decomposition, but these decompositions do not obviously persist when one passes to a cone or to a spectral sequence, because no structure is given on the complexes themselves. The model case is the global sections of the constant sheaf and of the holomorphic de Rham complex, where all the required compatibilities hold. What is missing is a notion P: a way of recording the decomposition at the level of the complex, together with a finiteness condition on its cohomology, so that shifts and graded pieces of such complexes can be handled uniformly. One would like to identify which properties of the cohomology are actually used by the later arguments, and whether these properties can be carried as data on the complex rather than on its groups.",
+ "forbidden_terms": [
+  "A-complexe de Hodge de poids n",
+  "A-Hodge complex of weight n",
+  "complexe de Hodge",
+  "Hodge complex",
+  "Hodge complexes",
+  "Hodge structure",
+  "Hodge"
+ ],
+ "reference": "An A-Hodge complex of weight n is a pair consisting of a bounded complex K_Z of A-modules whose cohomology groups are finitely generated, together with a filtered complex (K_C, F) of complex vector spaces and an isomorphism K_Z ⊗ C ≅ K_C. The differential of K_C is strictly compatible with F, and each cohomology group H^k(K_C) with its induced filtration is an A-Hodge structure of weight n+k.",
+ "examples": [
+  "The complex Z placed in degree 0 (A = Z, n = 0), whose single cohomology group Z carries a weight-0 Hodge structure.",
+  "The constant complex Z shifted to degree 1 (n = -1), whose cohomology H^1 = Z carries a weight-0 Hodge structure.",
+  "The cochain complex of a finite triangulation of a compact Kähler manifold with rational coefficients (n = 0), whose H^k is pure of weight k.",
+  "The complex Q placed in degree 0 with a weight-0 Hodge structure on Q, tensored with C, and an identity isomorphism, which is strictly compatible with the trivial filtration."
+ ],
+ "nonexamples": [
+  "The unbounded complex with Z in every degree and zero differential, because its cohomology is not finitely generated.",
+  "A two-term complex C --d--> C over C whose differential is not strict for the given filtration, so the image of d fails to be compatible with F.",
+  "A family of Hodge structures attached to each cohomology group of a complex, with no filtered complex or compatible differential behind them."
+ ],
+ "old_notion": "A Hodge structure placed on each cohomology group separately, with no data recorded on the complex itself.",
+ "leak": []
+}

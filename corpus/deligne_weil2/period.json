@@ -1,0 +1,348 @@
+{
+ "dates": [
+  {
+   "item": "Publication: Publications Mathématiques de l'IHÉS, tome 52 (1980), pp. 137-252.",
+   "source": "cited (title page)"
+  },
+  {
+   "item": "Manuscript received by the journal on 1 June 1979. This is the end point of the writing.",
+   "source": "cited (end of text)"
+  },
+  {
+   "item": "Final writing c. 1977-1979. The text cites Sullivan 1977, Miller 1978, Morgan 1978, SGA 4½ (1977) and SGA 5 (1977), so at least §5 (the Q_ℓ-homotopy type) and the bibliography were completed then.",
+   "source": "cited (dates of bibliography items)"
+  },
+  {
+   "item": "The program was formulated by 1974. Deligne's ICM Vancouver address (August 1974), 'Poids dans la cohomologie des variétés algébriques' [3], announced the yoga of weights for arbitrary varieties and coefficient sheaves. That yoga is what Weil II establishes. Weil I (proof of RH for smooth projective varieties) was written in 1973 and published in 1974.",
+   "source": "cited ([1],[3]) + period knowledge"
+  },
+  {
+   "item": "The core method (Rankin-type squaring and tensor-power argument on an L-function, plus local monodromy) carries over from Weil I (1973). The extension to arbitrary lisse ι-pure sheaves on curves (Theorem 2, 3.2.3) and the hard Lefschetz theorem were probably obtained c. 1974-1977 and circulated before 1979. Exact dating of these intermediate results is uncertain.",
+   "source": "period knowledge (approximate)"
+  },
+  {
+   "item": "No seminar: unlike the SGA volumes, this is a single-author research memoir. It is the culmination of the étale-cohomological program of SGA 4/5/7.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Weil I (Deligne 1974). Gives RH for smooth projective varieties over F_q. It also supplies the method: Grothendieck's rationality formula for L-functions, the Rankin trick with tensor powers, Lefschetz pencils and Kazhdan-Margulis-type largeness of monodromy, and local monodromy. The present text is designed to generalize all of this to coefficients.",
+   "source": "cited ([1])"
+  },
+  {
+   "item": "Grothendieck's ℓ-adic formalism: proper base change, smooth base change, finiteness of Rf_! and Rf_*, Poincaré-Verdier duality, the functors f^*, f_*, f_!, f^!, ⊗ and RHom, and cohomological dimension. Theorem 1 is reduced to Theorem 2 'parallel to the proof of the finiteness theorem for Rf_*' (SGA 4 XIV 1).",
+   "source": "cited (SGA 4, SGA 4½, SGA 5)"
+  },
+  {
+   "item": "Deligne's generic base change and finiteness theorems for Rf_* ('Théorèmes de finitude en cohomologie ℓ-adique', SGA 4½). These are needed for mixedness of Rf_* (not only Rf_!).",
+   "source": "cited (SGA 4½)"
+  },
+  {
+   "item": "Grothendieck-Lefschetz trace formula for Rf_! on non-proper varieties, and the cohomological expression of L-functions: Z(U_0, F_0, t) = ∏ det(1 - F t, H^i_c)^{(-1)^{i+1}}. This is 'la formule de Grothendieck pour la fonction Z' used in step C of the introduction.",
+   "source": "cited (SGA 4½ Rapport, Fonctions L modulo ℓ^n et modulo p; SGA 5)"
+  },
+  {
+   "item": "Construction of Q_ℓ-sheaves as projective systems of Z/ℓ^n-sheaves tensored with Q_ℓ, and Frobenius action on stalks (I, 1.11-1.13, 1.18).",
+   "source": "cited (SGA 5 V-VI; Weil I)"
+  },
+  {
+   "item": "Étale fundamental group and Galois-theoretic description of lisse sheaves as continuous representations of π_1. This includes the exact sequence 1 → π_1(X) → π_1(X_0) → Gal(F̄/F_q) → 1 used to define Weil sheaves.",
+   "source": "cited (SGA 1)"
+  },
+  {
+   "item": "Theory of vanishing and nearby cycles (RΨ, RΦ), Picard-Lefschetz formula, Lefschetz pencils, and the local monodromy theorem (Grothendieck's quasi-unipotence of inertia on ℓ-adic representations). These give §1.7, §3.1 and §4.",
+   "source": "cited (SGA 7 I, XIII-XV, XIX)"
+  },
+  {
+   "item": "Serre, Corps locaux: ramification groups, the structure of inertia (wild part pro-p, tame quotient ∏_{ℓ≠p} Z_ℓ(1)), and local class field theory. These are used for local monodromy (§1.7) and the tame/wild analysis.",
+   "source": "cited ([10])"
+  },
+  {
+   "item": "Serre, Abelian ℓ-adic representations: Frobenius elements, Chebotarev density, locally algebraic representations, rationality and integrality of Frobenius eigenvalues, and ℓ-adic Lie groups. This is background for weights, determinants and equidistribution (§3.5).",
+   "source": "cited ([11])"
+  },
+  {
+   "item": "Deligne, 'Les constantes des équations fonctionnelles des fonctions L': Weil-Deligne representations (ρ, N) attached to ℓ-adic representations of the Weil group of a local field, and the nilpotent monodromy operator N. This is the language of §1.7-1.9.",
+   "source": "cited ([5])"
+  },
+  {
+   "item": "Deligne's Hodge theory II/III: the weight filtration, mixed Hodge structures, strictness, and the 'théorie des poids' as a model. Weil II is its ℓ-adic counterpart.",
+   "source": "cited ([2])"
+  },
+  {
+   "item": "Steenbrink's limit mixed Hodge structure and the monodromy weight filtration on nearby cycles. This is the complex-analytic model for the local monodromy of pure sheaves (§1.8) and the local invariant cycle theorem (§3.6).",
+   "source": "cited ([12])"
+  },
+  {
+   "item": "Jacobson-Morosov theorem: a nilpotent N in a reductive Lie algebra embeds in an sl_2-triple. Its consequence used here is the existence and uniqueness of the monodromy filtration M attached to a nilpotent endomorphism (§1.6).",
+   "source": "period knowledge (named in table of contents §1.6)"
+  },
+  {
+   "item": "Hadamard-de la Vallée-Poussin method (1896): non-vanishing of ζ on Re s = 1 via positivity of 3 + 4cos θ + cos 2θ, and of auxiliary products of L-functions. §2 transposes it to ℓ-adic L-functions to get purity from estimates of absolute convergence.",
+   "source": "period knowledge (named in §2)"
+  },
+  {
+   "item": "Rankin's trick (1939) and positivity of |trace|^2 for tensor squares F ⊗ F^∨. These were used in Weil I to bound eigenvalues from convergence of the L-function of F^{⊗2k}.",
+   "source": "period knowledge (used in Weil I, cited)"
+  },
+  {
+   "item": "Weyl equidistribution criterion and Peter-Weyl theory for compact groups. These underlie the equidistribution theorems (§3.5), Sato-Tate-type statements for Frobenius conjugacy classes in the monodromy group.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck-Ogg-Shafarevich Euler characteristic formula and Swan conductors. These control H^1 of lisse sheaves on curves and the wild part of local monodromy.",
+   "source": "period knowledge (contained in SGA 5 X, cited)"
+  },
+  {
+   "item": "Katz-Messing (1974): consequences of RH such as independence of ℓ for some invariants, hard Lefschetz-type statements and the Künneth standard conjecture over finite fields. This is a model for applying weights to geometric statements.",
+   "source": "cited ([7])"
+  },
+  {
+   "item": "Rational homotopy theory: Sullivan minimal models, DGMS formality of compact Kähler manifolds via the dd^c-lemma, and Morgan's mixed Hodge structures on the rational homotopy of smooth varieties. These motivate §5, which grades the Q_ℓ-homotopy type by weights.",
+   "source": "cited ([6],[9],[13])"
+  },
+  {
+   "item": "Miller's de Rham complex with arbitrary coefficients and Grothendieck's idea of a Z_ℓ-de Rham complex for simplicial sets. These are used to define the Q_ℓ-homotopy type (§5.1).",
+   "source": "cited ([8], 'd'après Grothendieck et Miller')"
+  },
+  {
+   "item": "Artin-Mazur étale homotopy type (1969). It is the natural home for an ℓ-adic homotopy type of a variety.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil's RH for curves and abelian varieties (1940s) and Weil's original conjectures (1949). They give the notion of weight via |α| = q^{w/2}.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne's Ramanujan-Petersson via Weil I, using the cohomology of Kuga-Sato varieties with coefficients in Sym^k of the Tate module of the universal elliptic curve. This is a basic example of the cohomology of a lisse pure sheaf on a curve.",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "Deligne, 'Sommes trigonométriques' and 'Applications de la formule des traces aux sommes trigonométriques' (SGA 4½): Artin-Schreier and Kummer sheaves and estimates of exponential sums via cohomology.",
+   "source": "cited (SGA 4½)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Extend the Weil conjectures from H^i(X, Q_ℓ) for smooth projective X to cohomology with coefficients and to arbitrary schemes of finite type over F_q. The goal is to pass from pointwise properties of a sheaf (Frobenius eigenvalues at closed points) to properties of its cohomology (Theorem 1: Rf_! preserves mixedness of weight ≤ n).",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Establish the ℓ-adic yoga of weights announced at ICM 1974. Every H^i of a variety should carry a weight filtration, and the weights should be bounded as for mixed Hodge structures (H^i_c has weights ≤ i; H^i of smooth X has weights ≥ i).",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "Prove the hard Lefschetz theorem in characteristic p (§4.1). It is one of Grothendieck's standard conjectures and was out of reach in Weil I.",
+   "source": "cited (table of contents §4.1) + period knowledge (standard conjectures 1969)"
+  },
+  {
+   "item": "Weight-monodromy conjecture in equal characteristic: for a pure lisse sheaf on a curve, the weights of Frobenius on the inertia invariants at a puncture are controlled by the monodromy filtration (§1.8, §3.7). This parallels Steenbrink's limit MHS.",
+   "source": "cited (§1.8 'Monodromie locale des faisceaux purs', [12]) + period knowledge"
+  },
+  {
+   "item": "Local invariant cycle theorem (§3.6). This is the ℓ-adic analogue of the topological/Hodge-theoretic statement that classes invariant under local monodromy come from the special fibre.",
+   "source": "cited (table of contents) + period knowledge"
+  },
+  {
+   "item": "Equidistribution of Frobenius conjugacy classes in the geometric monodromy group (§3.5), as in Sato-Tate. It is motivated by exponential sums such as Kloosterman sums and families of curves.",
+   "source": "cited (table of contents) + period knowledge (Katz's program)"
+  },
+  {
+   "item": "Estimates for exponential and character sums in many variables (generalized Weil bound). These were needed by analytic number theory.",
+   "source": "period knowledge (SGA 4½ Sommes trig., cited)"
+  },
+  {
+   "item": "Structure of mixed sheaves (§3.4): existence of a weight filtration for mixed lisse sheaves, and semisimplicity of pure lisse sheaves over F̄ (geometric semisimplicity, §3.4.1). This is the analogue of semisimplicity of the monodromy of polarized VHS.",
+   "source": "cited (table of contents) + period knowledge"
+  },
+  {
+   "item": "Q_ℓ-homotopy type (§5): show that Frobenius weights give a grading forcing formality-type results. This is analogous to the DGMS formality of Kähler manifolds and Morgan's MHS on homotopy.",
+   "source": "cited ([6],[9])"
+  },
+  {
+   "item": "Monodromy of Lefschetz pencils and the gcd theorem (§4.4-4.5). These answer geometric questions about vanishing cycles, complementing SGA 7 XIX.",
+   "source": "cited (SGA 7)"
+  },
+  {
+   "item": "Removing choices: the author dislikes the axiom of choice implicit in isomorphisms ι: Q̄_ℓ → C. This drives the formulation of weights via all ι (§1.2.11) and real weights.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Independence of ℓ and integrality of Frobenius eigenvalues. Deligne's conjectures (1.2.10) predict that every irreducible lisse sheaf with determinant of finite order is pure of weight 0 and has 'companions' for other ℓ.",
+   "source": "cited (1.2.10, inside text) + period knowledge"
+  },
+  {
+   "item": "Grothendieck's motivic program. Weights are the shadow of the grading of motives, and Weil II supplies their cohomological realization over finite fields.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Frobenius weights ↔ Hodge weights. Pure sheaves correspond to polarizable VHS, mixed sheaves to admissible variations of MHS, and the weight filtration to Deligne's W. Weil II is consciously the ℓ-adic transposition of Hodge II/III.",
+   "source": "cited ([2],[3])"
+  },
+  {
+   "item": "Local monodromy at a puncture of a curve over F_q ↔ monodromy of a degenerating family over a punctured disc. The monodromy weight filtration in Steenbrink's limit MHS corresponds to the monodromy filtration of N on inertia invariants.",
+   "source": "cited ([12], §1.7-1.9)"
+  },
+  {
+   "item": "Analytic number theory ↔ ℓ-adic L-functions. The Hadamard-de la Vallée-Poussin argument for the prime number theorem becomes a purity criterion. The absolute convergence region of an Euler product gives an upper bound, and positivity gives non-vanishing on the boundary.",
+   "source": "cited (§2 title)"
+  },
+  {
+   "item": "Number fields ↔ function fields, and archimedean ↔ non-archimedean places. Corps locaux is used for the local structure, and §1.10 treats non-archimedean absolute values of eigenvalues (slopes) alongside complex absolute values.",
+   "source": "cited ([10], §1.10)"
+  },
+  {
+   "item": "Kähler formality ↔ weight formality. In DGMS, the dd^c-lemma implies formality. Here, purity of weights splits filtrations and forces the minimal model to be generated in a controlled way (§5.3).",
+   "source": "cited ([6], §5)"
+  },
+  {
+   "item": "Topology of Lefschetz pencils ↔ ℓ-adic Lefschetz pencils. Picard-Lefschetz formulas, vanishing cycles and the hard Lefschetz theorem are transferred from the topological and Hodge settings.",
+   "source": "cited (SGA 7)"
+  },
+  {
+   "item": "Compact Lie groups and Weyl equidistribution ↔ Frobenius conjugacy classes in monodromy groups (Sato-Tate philosophy).",
+   "source": "period knowledge (§3.5)"
+  },
+  {
+   "item": "Positivity/polarization ↔ squaring trick. Hodge-theoretic positivity (Hodge-Riemann relations) and Rankin's positivity of F ⊗ F^∨ play the same role: they force eigenvalue control from inequalities.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Galois group of a finite field ↔ Weil group Z. The analogy with archimedean and local Weil groups leads to 'Weil sheaves' (representations of the Weil group rather than the Galois group).",
+   "source": "cited (([5]), Weil-Deligne representations) + period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Beilinson-Bernstein-Deligne(-Gabber), 'Faisceaux pervers' (Astérisque 100).",
+   "appeared": "1982 (Luminy conference 1981)",
+   "reveals": "The real content of Weil II is stability of mixed complexes under the six operations (§6). Combined with the perverse t-structure and Gabber's purity of intermediate extensions, this yields the decomposition theorem. Pure weight is the arithmetic substitute for a polarization, and it is why semisimplicity holds. Tool: weights compatible with a t-structure give splittings."
+  },
+  {
+   "item": "Gabber's purity theorem (IC complexes of pure lisse sheaves are pure).",
+   "appeared": "c. 1980-82 (via BBD)",
+   "reveals": "Weil II's local monodromy analysis on curves (§1.8) is the one-dimensional case of purity of j_{!*}. This explains why j_* rather than j_! is the natural object in Theorem 2."
+  },
+  {
+   "item": "Laumon's ℓ-adic Fourier transform proof of Weil II.",
+   "appeared": "1987 (Publ. IHES 65)",
+   "reveals": "Fourier-Deligne transform plus stationary phase reduces the theorem to the curve case and to Weil I-type estimates. The key structural input is that Fourier transform preserves purity, which gives a cleaner reason why mixedness propagates under Rf_!."
+  },
+  {
+   "item": "Morihiko Saito's mixed Hodge modules.",
+   "appeared": "1988-1990",
+   "reveals": "Mixed Hodge modules are a complex-analytic category with all six operations and weights, exactly mimicking Weil II §6. This confirms that Deligne's mixed-sheaf formalism is the correct shape of a theory of weights, independent of Frobenius."
+  },
+  {
+   "item": "L. Lafforgue's Langlands correspondence for GL_n over function fields; Drinfeld's companion theorem; Deligne's finiteness theorem.",
+   "appeared": "2002; 2012; 2012",
+   "reveals": "Deligne's conjectures 1.2.10 are proved. Every irreducible lisse sheaf with determinant of finite order is pure of weight 0, has algebraic eigenvalues in a number field, and has ℓ'-companions. The hypothesis 'ι-mixed' is therefore automatic, so Weil II applies to all Q̄_ℓ-sheaves. Purity is seen as a consequence of automorphy."
+  },
+  {
+   "item": "Kedlaya's p-adic Weil II (rigid cohomology, overconvergent F-isocrystals); Abe's p-adic Langlands and companions.",
+   "appeared": "2006; 2018",
+   "reveals": "The Weil II method (curve case, local monodromy via p-adic monodromy theorem, Rankin trick) is cohomology-agnostic. Any Weil cohomology with a good local monodromy theorem and a trace formula yields weights."
+  },
+  {
+   "item": "Ekedahl's adic formalism; Bhatt-Scholze pro-étale topology; condensed/solid ℓ-adic sheaves.",
+   "appeared": "1990; 2015; 2019-",
+   "reveals": "Weil II's ad hoc Q_ℓ-sheaves (projective systems ⊗ Q) and their derived categories become an honest derived category D(X_proét, Q_ℓ). The definitions of 'mixed complex' then extend verbatim. The original constructions are shown to be presentations of a canonical object."
+  },
+  {
+   "item": "Weil II and six operations for algebraic stacks (Laszlo-Olsson; Shenghao Sun's Weil II for stacks; Behrend's trace formula).",
+   "appeared": "2008-2012",
+   "reveals": "Weights and Theorem 1 make sense for Artin stacks, as needed for moduli of bundles and Langlands. The stability statements of §6 are local in the smooth topology, so descent is the tool."
+  },
+  {
+   "item": "Categorical trace and the function-sheaf dictionary (Arinkin-Gaitsgory-Kazhdan-Raskin-Rozenblyum-Varshavsky; Gaitsgory-Lurie).",
+   "appeared": "2010s-2022",
+   "reveals": "Grothendieck's trace formula, the engine of Weil II, is the decategorification of a trace of Frobenius on a category of sheaves. Weights become a filtration on categorical traces, which suggests weight arguments at the level of categories of automorphic sheaves."
+  },
+  {
+   "item": "Motivic lenses: Deligne's 'Catégories tannakiennes'; mixed motives (Beilinson, Voevodsky, Ayoub, Cisinski-Déglise étale motives); S. Morel's weight truncations; Huber's mixed realizations.",
+   "appeared": "1980s-2010s",
+   "reveals": "Mixed ℓ-adic sheaves over F_q are a realization of mixed motives, and the weight filtration is the shadow of the motivic weight structure (Bondarko). Real weights and ι-weights are bookkeeping, and the robust invariant is the integer weight grading. Tool: define weights as a t-structure-like truncation (Morel) to obtain intermediate extensions functorially."
+  },
+  {
+   "item": "Scholze's perfectoid proof of weight-monodromy for complete intersections; tilting to equal characteristic.",
+   "appeared": "2012",
+   "reveals": "Weil II's equal-characteristic weight-monodromy result (§1.8) is the input transported to mixed characteristic. This shows that the function-field case is the source case and suggests tilting as a general tool to import Weil II statements."
+  },
+  {
+   "item": "Katz's monodromy and equidistribution program (Gauss sums, Kloosterman sums and monodromy; Katz-Sarnak random matrices).",
+   "appeared": "1987-1999",
+   "reveals": "§3.5 makes the geometric monodromy group the determining invariant. Purity forces Frobenius classes to equidistribute in a compact form of the Zariski closure of monodromy. Tool: compute monodromy groups to obtain statistics."
+  },
+  {
+   "item": "Weight arguments for formality (Cirici-Horel; Petersen; Dupont).",
+   "appeared": "2016-2020s",
+   "reveals": "§5 is a prototype. Purity of weights forces formality of the relevant algebraic models, even with torsion-adjacent coefficients. Weights act as a Z-grading lifting to chain level up to homotopy, as in DGMS."
+  },
+  {
+   "item": "de Jong's conjecture / Drinfeld's argument and Kashiwara's conjecture (semisimplicity of pushforward of semisimple perverse sheaves) via twistor/Hodge modules (Mochizuki, Sabbah) and via Lafforgue (Drinfeld, Gaitsgory).",
+   "appeared": "2000s",
+   "reveals": "The geometric semisimplicity of pure sheaves (§3.4.1) is a purity-implies-semisimplicity principle. It extends to settings without Frobenius by replacing weights with twistor/harmonic structures, which pinpoints which part of Weil II is 'polarization'."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Deligne, La conjecture de Weil I (Publ. IHES 43, 1974): direct predecessor, cited as 'I'.",
+   "source": "cited ([1])"
+  },
+  {
+   "item": "SGA 1, Revêtements étales et groupe fondamental (Grothendieck, LNM 224).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4, Théorie des topos et cohomologie étale des schémas (Artin-Grothendieck-Verdier, LNM 269, 270, 305).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4½, Cohomologie étale (Deligne, LNM 569): Rapport, Théorèmes de finitude, Sommes trigonométriques, Fonctions L modulo ℓ^n et modulo p.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 5, Cohomologie ℓ-adique et fonctions L (Grothendieck, LNM 589).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 7, Groupes de monodromie en géométrie algébrique I (Grothendieck) and II (Deligne-Katz) (LNM 288, 340), especially XIX 4.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I-IV (Grothendieck-Dieudonné).",
+   "source": "cited"
+  },
+  {
+   "item": "Deligne, Théorie de Hodge I-III (ICM 1970; Publ. IHES 40, 44).",
+   "source": "cited ([2])"
+  },
+  {
+   "item": "Deligne, Poids dans la cohomologie des variétés algébriques (ICM Vancouver 1974).",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "Deligne, Formes modulaires et représentations ℓ-adiques (Sém. Bourbaki 355, 1969).",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "Deligne, Les constantes des équations fonctionnelles des fonctions L (Antwerp, LNM 349).",
+   "source": "cited ([5])"
+  },
+  {
+   "item": "Katz-Messing, Some consequences of the Riemann hypothesis for varieties over finite fields (1974).",
+   "source": "cited ([7])"
+  },
+  {
+   "item": "Grothendieck, Formule de Lefschetz et rationalité des fonctions L (Sém. Bourbaki 279, 1964-65).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, Standard conjectures on algebraic cycles (Bombay 1968/1969).",
+   "source": "period knowledge"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge3_part_05#5",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 38,
+ "term": "diagramme (8.3.1.1) vérifiant a) et b)",
+ "move": "Turn the properties used of a particular auxiliary model into the definition of the admissible models.",
+ "guiding_question": "What properties must an auxiliary model have for my construction and its independence proof to work, regardless of how it was built?",
+ "situation": "Let X_• be a simplicial scheme, such as the simplicial classifying scheme B_G or the cone of a morphism. For a single scheme X there is a smooth model that sits inside a larger space, and the weights and Hodge filtrations of its cohomology can be computed from that embedding. The goal is to give every simplicial scheme a mixed Hodge structure on its cohomology by choosing, for each X_n, a model inside a larger space, and then comparing the resulting spectral sequences. The difficulty is that the terms X_n may be singular or non-complete, and resolving them degree by degree does not respect the face and degeneracy maps. What is missing is a notion P: a way to choose, for the whole simplicial scheme at once, auxiliary models that are compatible with all face maps and whose independence of choice can be proved. Show that a model satisfying P transports the structure and yields a well-defined invariant on H^*(X_•, Z).",
+ "forbidden_terms": [
+  "diagramme",
+  "diagram",
+  "admissible",
+  "vérifiant",
+  "admissibility",
+  "proper hypercovering"
+ ],
+ "reference": "Given a simplicial scheme X_•, a diagram is a simplicial scheme Z_• together with an open immersion j: X_• → Z_• whose image is dense in each degree, such that Z_• is proper. In addition, for each n the natural morphism Z_n → (cosk_{n-1} sk_{n-1} Z_•)_n, the map to the matching object, must be proper and surjective.",
+ "examples": [
+  "The constant simplicial scheme Gm ⊂ P^1: a dense open immersion into a proper scheme, with trivial simplicial structure.",
+  "The constant pair U ⊂ X̄, where U is the complement of a normal-crossings divisor in a projective X̄ and U is dense.",
+  "A Čech-type simplicial proper scheme whose matching maps are finite and surjective, over a proper base."
+ ],
+ "nonexamples": [
+  "A^1 ⊂ P^1 ⊔ P^1 as a constant pair: the image of the open immersion is not dense.",
+  "Gm ⊂ A^1 as a constant pair: the dense open immersion exists, but the target is not proper.",
+  "A pair where a degree-1 term maps to its matching object by a proper but non-surjective map, for example after dropping a component."
+ ],
+ "old_notion": "A single-scheme compactification with no simplicial structure, which is resolved degree by degree and so does not respect face maps.",
+ "leak": []
+}

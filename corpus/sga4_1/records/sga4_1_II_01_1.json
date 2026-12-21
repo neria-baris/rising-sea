@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_01#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 111,
+ "term": "topologie",
+ "move": "Replace a chosen generating presentation by the saturated set of all data it forces, and axiomatise the closure properties of that set.",
+ "guiding_question": "Which of the data I specify actually affect the outcome, and what is the largest collection that gives the same outcome?",
+ "situation": "Consider a small category C and its presheaves of sets. For a topological space, the open subsets form a category whose arrows are inclusions, and a collection of opens whose union is U can be used to decide when local data glue to global data. In algebraic geometry the same idea must work beyond spaces. Étale maps to a scheme, and the fpqc and fppf families of SGA 3, have objects that are not subsets and may have nontrivial automorphisms, so a set-theoretic union no longer makes sense. Presentations by families are unsatisfactory: distinct families can determine the same local data, the axioms require fibre products that may not exist, and the admissible families have no clean order or intersections. The aim is to equip C with a minimal extra structure under which a notion P of local-to-global data is well defined on presheaves, and such that every presheaf has an associated object satisfying P, with a universal property. What is missing is a precise description of the structure on C that makes P meaningful and that reflects every case met in practice.",
+ "forbidden_terms": [
+  "topology",
+  "topologie",
+  "Grothendieck topology",
+  "sieve",
+  "crible",
+  "covering"
+ ],
+ "reference": "A topology J on a category C assigns to each object X a set J(X) of sieves on X. It satisfies (T1) stability: if S is in J(X) and f: Y -> X is any morphism, then the pullback of S along f is in J(Y); (T2) locality: if S is in J(X) and R is a sieve on X such that the pullback of R along every f in S lies in J(Y), then R is in J(X); and (T3) maximality: the maximal sieve on X lies in J(X).",
+ "examples": [
+  "The trivial topology: J(X) consists of only the maximal sieve for every object X of C.",
+  "The discrete topology: J(X) is the set of all sieves on X, for any category C.",
+  "The Zariski topology on the category of open subschemes of a scheme, where J(U) is the set of sieves whose union is U.",
+  "The fpqc topology on the category of affine schemes, where the sieves in J(X) are those containing a flat covering family of X."
+ ],
+ "nonexamples": [
+  "A assignment J(X) = {the empty sieve} for every X: it fails maximality (T3), since the maximal sieve is absent.",
+  "An assignment on a category with an arrow Y -> X where J(X) contains a sieve S but J(Y) does not contain its pullback: it fails stability (T1).",
+  "An assignment closed under pullback and containing the maximal sieve, but omitting a sieve R all of whose pullbacks lie in J: it fails locality (T2)."
+ ],
+ "old_notion": "Grothendieck pretopology (a coverage: a class of covering families stable under pullback and closed under a composition axiom), which the sieve-based formulation replaces.",
+ "leak": []
+}

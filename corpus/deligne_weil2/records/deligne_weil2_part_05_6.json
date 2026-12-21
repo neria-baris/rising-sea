@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_05#6",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 36,
+ "term": "logarithme de la partie unipotente de la monodromie locale",
+ "move": "Linearize a group action on a small subgroup, obtaining an infinitesimal operator independent of finite ambiguities.",
+ "guiding_question": "Can I replace a group action defined only up to finite ambiguity by its infinitesimal generator, and what twist makes that canonical?",
+ "situation": "Consider a degenerating family of curves over a punctured disc, and let V be the ℓ-adic representation of the inertia group I on the cohomology of the generic fibre, equipped with a Frobenius action and its weights. The model example is the Picard–Lefschetz transvection T of a single vanishing cycle: a linear map that fixes a hyperplane and sends each vector to itself plus a multiple of a fixed vector, so that T − 1 squares to zero. The goal is to attach to local monodromy a linear, choice-free operator to which the weight-filtration theory applies, so that a Frobenius-equivariant shift of weights by two can be read off. The difficulty is that the inertia action is unipotent only on an open subgroup of finite index, so no canonical generator of that action exists and any operator built from it depends on a chosen generator and a chosen subgroup. One is trying to construct a notion P that is intrinsic to the representation, independent of these choices, and compatible with the Weil group action. What is missing is a procedure that passes from the finite-index, choice-dependent monodromy to a canonical linear object.",
+ "forbidden_terms": [
+  "logarithm",
+  "logarithme",
+  "log",
+  "nilpotent",
+  "exp",
+  "exponential"
+ ],
+ "reference": "Let V be an ℓ-adic representation of the inertia group I whose monodromy action ρ is unipotent on a finite-index open subgroup. The logarithm of the unipotent part of local monodromy is the unique nilpotent Lie-algebra action ρ_* such that ρ(σ) = exp(ρ_*(σ)) for all σ in I, identified with a nilpotent morphism N: V(1) → V, where V(1) is the Tate twist. Its existence and uniqueness do not depend on the chosen finite-index subgroup or on a generator of the monodromy.",
+ "examples": [
+  "A unipotent transvection T = [[1,1],[0,1]] on Q_ℓ², with N = [[0,1],[0,0]] satisfying T = exp(N).",
+  "The Tate curve: monodromy [[1,n],[0,1]] on H¹, with N the corresponding nilpotent matrix up to Tate twist.",
+  "The Picard–Lefschetz transvection on H¹ of an elliptic curve acquiring a single node.",
+  "Monodromy of a semistable family, where the inertia action is unipotent on all of I."
+ ],
+ "nonexamples": [
+  "Multiplication by −1 on a rank-one Tate twist: finite order and not unipotent, so no nilpotent N satisfies exp(N) = −1.",
+  "The diagonal action diag(ζ, ζ⁻¹) with ζ a primitive root of unity: finite order and semisimple, with no nonzero nilpotent generator.",
+  "Multiplication by a Frobenius-type scalar q on a one-dimensional space: infinite order and semisimple, so not unipotent."
+ ],
+ "old_notion": "The local monodromy operator T itself, defined only on a finite-index subgroup of inertia and depending on a chosen generator.",
+ "leak": []
+}

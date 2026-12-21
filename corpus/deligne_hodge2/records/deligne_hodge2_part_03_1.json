@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge2_part_03#1",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 17,
+ "term": "hypercohomologie R^nT(K) d'un complexe K",
+ "move": "Extend an invariant from objects to complexes by replacing them with equivalent computable ones and proving independence of the replacement.",
+ "guiding_question": "Can I define my invariant on any good replacement and show that the answer does not depend on which one I chose?",
+ "situation": "Consider a complex K of objects in an abelian category, and a left exact additive functor T that sends some objects to acyclic objects in a suitable sense. For a single object A, the derived functors of T measure how T fails to be exact, and these are computed by resolving A with a sequence of acyclic objects. The model example is the cohomology of a variety computed from its de Rham complex: the sheaves of forms carry cohomology of their own, so one must treat the whole complex rather than its terms one at a time. The aim is to assign to K a family of groups that records the behavior of T on the complex, so that these groups can carry the spectral sequences used to compute the cohomology of a space. The obstacle is that the usual construction applies to single objects and does not extend directly to complexes. Any extension must also avoid depending on the particular replacement of K that one happens to choose, since a choice of resolution should not change the outcome. What is missing is a notion P that assigns to a complex such groups in a way that is functorial and stable under the choice of replacement.",
+ "forbidden_terms": [
+  "hypercohomologie",
+  "hypercohomology",
+  "R^nT",
+  "derived functor",
+  "dérivé",
+  "quasi-isomorphisme",
+  "quasi-isomorphism"
+ ],
+ "reference": "Let T be a left exact additive functor between abelian categories. For a bounded below complex K, the hypercohomology R^nT(K) is defined as H^n(T(K')), where K' is a quasi-isomorphic complex whose terms are T-acyclic, that is, R^iT vanishes on them for i>0. This is independent of the choice of K' up to canonical isomorphism, since any two such replacements are connected through a common acyclic replacement.",
+ "examples": [
+  "The de Rham complex of a smooth variety, with T the global sections functor, whose hypercohomology gives the de Rham cohomology.",
+  "A bounded complex of injective objects, where the hypercohomology is simply H^n(T(K)) because each term is already acyclic.",
+  "A complex concentrated in a single degree, where the hypercohomology reduces to the ordinary derived functor of its unique nonzero term."
+ ],
+ "nonexamples": [
+  "A complex whose terms are not acyclic and which is not replaced by an acyclic complex, so T(K) computes a naive cohomology that depends on the chosen terms.",
+  "The plain cohomology H^n(K) of a complex, which ignores T entirely and is not an invariant of T."
+ ],
+ "old_notion": "Derived functors applied termwise to individual objects, which fail to be well defined for complexes.",
+ "leak": []
+}

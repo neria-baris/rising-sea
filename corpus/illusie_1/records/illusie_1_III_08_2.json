@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_III_08#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_III~2",
+ "page": 224,
+ "term": "faiblement d'intersection complète (algèbre B sur A)",
+ "move": "Promote a property of an invariant that characterizes a classical class to be the definition of that class, discarding the finiteness hypotheses needed only for the classical description.",
+ "guiding_question": "Is there a property of an intrinsic invariant equivalent to my notion in the good cases, which still makes sense when the presentations defining the notion no longer exist?",
+ "situation": "Consider a morphism of schemes that is locally a regular immersion into a smooth scheme, which is the classical model. Its relative homological invariant, built from the conormal sheaf of the immersion and the sheaf of differentials, is a two-term object in adjacent degrees, and this shape is what gives the morphism good behavior under composition, descent and base change. The goal is to define a notion P for arbitrary ring maps and for morphisms of ringed topoi, where no local presentation through an immersion and a smooth map is available and finiteness hypotheses cannot be assumed. One wants to prove that P is stable under composition, that it descends along covers, and that it survives Tor-independent base change. What is missing is a characterization of P by an intrinsic property of the relative invariant that coincides with the classical notion where that notion is defined, and that still makes sense without any presentation. Can one identify such a property, and does it recover the expected permanence statements?",
+ "forbidden_terms": [
+  "weakly complete intersection",
+  "faiblement d'intersection complète",
+  "complete intersection",
+  "intersection complète",
+  "cotangent complex",
+  "amplitude plate"
+ ],
+ "reference": "A ring B that is an A-algebra is weakly complete intersection over A if its cotangent complex L_{B/A} is isomorphic in D(B) to a complex of flat B-modules concentrated in degrees -1 and 0. Equivalently, the cotangent complex has flat amplitude in [-1,0].",
+ "examples": [
+  "A -> A_f, a localization of A at an element f: the cotangent complex is zero.",
+  "A -> A/(f), with f a nonzerodivisor of A: the cotangent complex is a free A/(f)-module in degree -1.",
+  "A -> A[x]/(x^2) for any ring A: the cotangent complex is a complex of free modules in degrees -1 and 0.",
+  "k -> k[x_1,...,x_n]/(f_1,...,f_r) over a field k, with f_1,...,f_r a regular sequence of polynomials."
+ ],
+ "nonexamples": [
+  "k -> k[x,y]/(x^2,xy) over a field k: a singular finite-type algebra whose ideal needs two generators in codimension one, so the required complex does not exist.",
+  "k -> k[x,y,z]/(xz,yz) over a field k: singular along a line, with the same obstruction; by Quillen's converse for finite-type algebras, the condition fails."
+ ],
+ "old_notion": "Local complete intersection morphisms in the sense of SGA 6, defined by local factorization through a regular immersion followed by a smooth morphism.",
+ "leak": []
+}

@@ -1,0 +1,4 @@
+# Only needed for real runs (tests and --dry-run need nothing). Versions unpinned: unconfirmed, docs show tinker 0.43.0.
+tinker
+tinker-cookbook
+transformers

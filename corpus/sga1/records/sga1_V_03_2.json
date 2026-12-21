@@ -1,0 +1,35 @@
+{
+ "id": "sga1_V_03#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": "120",
+ "term": "foncteur fondamental",
+ "move": "Replace a point by the properties of the functor of taking the fibre at it.",
+ "guiding_question": "What does my chosen point or coordinate do as a functor, and which properties of that functor are all I ever use?",
+ "situation": "Let C be a category of finite covers that behaves like the finite étale covers of a connected scheme. In the model case one fixes a geometric point a of the base and records, for each cover X, the set of points of X lying above a. The recording depends on the chosen point, and that dependence is an awkward external datum. One cannot vary a inside C, because an abstract category has no points at all. The aim is to treat the base point as a variable object of an enlarged setting and to prove that any two admissible choices give equivalent results. What the argument seems to need is only a few structural features of the recording procedure: it must respect the way covers are pulled back and glued along fibre products, it must respect the terminal object, and it must remain compatible with the finiteness of the constructions. A notion P, isolating exactly these features, is what is missing. Once one has it, new base points can be manufactured, for instance over an auxiliary base from a point of the recording of the base itself, and the comparisons between points can be organised as morphisms.",
+ "forbidden_terms": [
+  "fundamental functor",
+  "foncteur fondamental",
+  "fundamental",
+  "exact",
+  "conservative",
+  "pro-representable",
+  "fibre functor",
+  "finite sets"
+ ],
+ "reference": "A fundamental functor on a Galois category C is a functor F from C to the category of finite sets that is exact, meaning it commutes with finite projective limits and with finite inductive limits, and that is conservative, meaning a morphism u of C such that F(u) is bijective is an isomorphism. Such a functor is pro-representable by a pro-object PF of C.",
+ "examples": [
+  "The functor sending a finite étale cover X of a connected scheme to the set of geometric points of X above a fixed geometric point a.",
+  "The forgetful functor from finite G-sets to finite sets, for a finite group G.",
+  "The functor sending a finite G-set to its underlying finite set, where G is any finite group and the Galois category is that of finite G-sets.",
+  "The functor sending a finite étale algebra over a separably closed field k to the set of k-algebra homomorphisms from it into k, which is exact and conservative."
+ ],
+ "nonexamples": [
+  "The constant functor sending every object of C to a one-point set: it is exact but not conservative, since it sends non-isomorphic morphisms to bijections.",
+  "The functor sending a cover X to its set of connected components: it does not commute with fibre products in general, so it is not exact.",
+  "A functor to finite sets that preserves finite limits but is not conservative, because it sends some nonidentity morphism between covers to a bijection."
+ ],
+ "old_notion": "A fibre functor attached to a chosen geometric point of the base; it depends on that point and is not intrinsic to the category.",
+ "leak": []
+}

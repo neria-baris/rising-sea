@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_07#11",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 60,
+ "term": "faisceau simplicial de Kan",
+ "move": "Name the objects whose map to the terminal object has the good relative property, and check that every object is equivalent to one of them.",
+ "guiding_question": "For which objects does the naive computation give the correct answer, and can every object be replaced by one of them?",
+ "situation": "Simplicial sheaves on a site carry a homotopy theory, and the singular complex of a topological space is the model example: there, homotopy classes of maps can be read off directly from the object. For a general simplicial sheaf, this naive computation fails. Homotopy classes of maps need not compute morphisms in the derived category, because the path objects used to define homotopies do not behave well with respect to the maps that should be inverted. The aim is to single out a sub-collection of simplicial sheaves on which morphisms in the derived category are computable from homotopy classes of maps, and to show that every simplicial sheaf can be replaced by an object of that sub-collection. What is missing is a notion P, a condition on an object that is preserved under the constructions needed for factorization, so that the formal lifting arguments go through. Known constructions suggest that such a replacement exists, but the required property has not yet been isolated, so the comparison theorem cannot yet be stated for the full category.",
+ "forbidden_terms": [
+  "Kan type",
+  "de Kan",
+  "Kan",
+  "fibration",
+  "fibrant",
+  "faisceau de Kan"
+ ],
+ "reference": "A simplicial sheaf X is of Kan type when its projection X → * to the terminal simplicial sheaf is a fibration in the local (Jardine) model structure. Equivalently, every horn inclusion Λ^n_k → Δ^n, pulled back along maps into X, admits lifts locally on the site, so X has the local horn-filling property.",
+ "examples": [
+  "The constant simplicial sheaf on the singular complex of a topological space, which is locally Kan.",
+  "The nerve of a sheaf of groupoids, whose simplices are strings of composable local isomorphisms.",
+  "The Ex^∞ replacement of any simplicial sheaf, constructed sectionwise and then sheafified.",
+  "A constant simplicial sheaf whose value is a discrete set, since it has no nondegenerate simplices above dimension zero."
+ ],
+ "nonexamples": [
+  "The simplicial interval Δ^1, whose single arrow has no inverse, so the horn Λ^2_1 has no filler.",
+  "The boundary ∂Δ^2 of the 2-simplex, a hollow triangle in which the horn Λ^2_0 cannot be filled.",
+  "The nerve of the additive monoid of natural numbers, where no arrow is invertible and horns fail to fill."
+ ],
+ "old_notion": "Objectwise Kan: every section X(U) is a Kan complex, a stronger requirement that fails for many sheafified objects.",
+ "leak": []
+}

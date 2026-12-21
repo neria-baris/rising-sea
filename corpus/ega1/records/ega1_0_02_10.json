@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_02#10",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 23,
+ "term": "faisceau à valeurs dans K",
+ "move": "Rewrite an axiom stated with elements as a universal property, so that it makes sense in any category.",
+ "guiding_question": "Can my axiom be said using only maps into or out of the object, with no mention of its elements?",
+ "situation": "Consider a topological space X and an assignment that attaches to each open subset U a structure of some kind, together with restriction maps from larger open sets to smaller ones. Such assignments arise naturally: continuous or holomorphic functions on open sets, and sections of vector bundles. The aim is a single criterion that applies uniformly to every kind of structure, including sets, groups, rings, and topological rings used in formal geometry. The criterion should say when the value on a large open set is controlled by the values on smaller open sets that together exhaust it. For ordinary functions this control follows from an elementwise argument. That argument depends on the objects having elements, and it does not transfer cleanly to topological rings, where matching elements does not determine the correct topology. What is needed is a notion P, stated for an arbitrary target category, that picks out exactly the assignments with this control and that also covers the pseudo-discrete cases, where the topology is trivial. The open problem is to formulate P so that it applies to every target category without referring to the elements of its objects.",
+ "forbidden_terms": [
+  "faisceau",
+  "sheaf",
+  "sheaves",
+  "faisceau à valeurs",
+  "sheaf values",
+  "presheaf",
+  "préfaisceau",
+  "gluing"
+ ],
+ "reference": "Let K be a category with finite limits, and let F assign to each open set U of X an object F(U) of K, with restriction morphisms for U contained in V. Then F is a sheaf with values in K when, for every open set U and every open covering {U_i} of U, the canonical morphism from F(U) to the limit of the diagram formed by the F(U_i) and the F(U_i ∩ U_j), with its two parallel arrows given by restrictions, is an isomorphism.",
+ "examples": [
+  "Continuous real-valued functions on open subsets of a manifold, with restriction of functions.",
+  "Holomorphic functions on open subsets of a complex manifold.",
+  "Sections of a vector bundle over open subsets of a space, as abelian groups or modules.",
+  "Continuous functions with values in a fixed topological ring, on open subsets of a space."
+ ],
+ "nonexamples": [
+  "Bounded continuous real functions on open subsets of R: locally bounded pieces need not be globally bounded.",
+  "The assignment U to the set of connected components of U, on a two-point discrete space.",
+  "The constant assignment U to a fixed set A, on a two-point discrete space, where the value on the whole space is too small."
+ ],
+ "old_notion": "Definition by unique gluing of compatible elements, which works for sets and groups but does not handle topological rings.",
+ "leak": []
+}

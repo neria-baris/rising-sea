@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_07#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 58,
+ "term": "f-plat en un point x (faisceau f-plat en x)",
+ "move": "Localize an algebraic property at each point of the source, measured relative to the corresponding point of the target.",
+ "guiding_question": "Can a global condition on a family be stated pointwise, with each point of the total space judged over its image in the parameter space?",
+ "situation": "Consider a morphism f: X → Y of ringed spaces and a sheaf F of modules on X, regarded as a family of objects parametrised by Y. The model example is a family of varieties over a smooth curve, where a coherent sheaf on the total space should vary without jumps near a given point, so that its behaviour at nearby fibres is controlled uniformly. What is known: over a single ring, a module-theoretic condition determines whether exact sequences of modules remain exact after a change of coefficients. That condition is absolute, depending only on the module itself. The aim is to build a notion P of a sheaf on X relative to f, judged point by point, so that a global family satisfying P at every point inherits exact sequences of sheaves, and so that P composes under successive morphisms. What is missing is a way to decide which ring governs the condition at each point x of X. The relevant base ring changes from point to point, and no property of the sheaf considered alone can express it. Propose the notion P.",
+ "forbidden_terms": [
+  "flat",
+  "flatness",
+  "plat",
+  "f-flat",
+  "f-plat",
+  "flat module"
+ ],
+ "reference": "A sheaf F of O_X-modules is f-flat at a point x of X if its stalk F_x is a flat module over the local ring O_{Y,f(x)} of the base at f(x), where O_{Y,f(x)} acts on F_x through f. Equivalently, tensoring F_x over O_{Y,f(x)} preserves injections of O_{Y,f(x)}-modules. The condition is pointwise: it is imposed at each point x of X and is judged over the local ring of the image point f(x) in Y.",
+ "examples": [
+  "The structure sheaf O_X itself, for f the identity morphism of any ringed space.",
+  "Any locally free sheaf of finite rank on X, for any morphism f.",
+  "O_X for f: Spec k[t] -> Spec k[s] with s mapsto t^2, since k[t] is free over k[t^2] on 1 and t.",
+  "The ideal (t) in k[t] over k[s] with s mapsto t^2, free over k[t^2] on the basis t and t^2."
+ ],
+ "nonexamples": [
+  "k[t]/(t) = k over k[s] with s mapsto t^2: s acts as zero on the nonzero element 1, so the module is not free or flat over k[s].",
+  "k[t]/(t^2) over k[s] with s mapsto t^2: s acts as zero on the nonzero element 1, so the module fails the required injectivity."
+ ],
+ "old_notion": "Local freeness of the sheaf over the base at every point, a strictly stronger requirement.",
+ "leak": []
+}

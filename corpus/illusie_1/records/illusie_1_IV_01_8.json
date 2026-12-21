@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_01#8",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 244,
+ "term": "faisceau simplicial gradué de T",
+ "move": "Combine two independent indexing structures by observing that they commute.",
+ "guiding_question": "Does the added structure commute with the machinery I already have, so that the machinery applies levelwise?",
+ "situation": "Work in a topos T equipped with a structure object O and an O-module M0. The known tool is the cotangent complex of an algebra. It is well behaved for complexes of objects of T and is invariant under homotopy. One wants to resolve the trivial extension O ⊕ M0 by free algebras, where each stage is a free algebra on a family of objects of T indexed by the integers. The resolution is organized along a second, combinatorial index, and the weight decomposition must survive at every stage. Chain complexes do not suffice, because resolving an algebra is not additive. What is missing is a notion P: a class of objects closed under cylinders, cones, path and loop objects, and homotopies, so that these constructions transfer to the weighted setting without new proofs. The open question is whether the combinatorial index and the weight index commute, so that the existing machinery applies levelwise to each weight.",
+ "forbidden_terms": [
+  "graded simplicial sheaf",
+  "faisceau simplicial gradué",
+  "Simpl(T)gr",
+  "simplicial",
+  "graded",
+  "sheaf"
+ ],
+ "reference": "A graded simplicial sheaf of T is an object of the category Simpl(T)gr of simplicial objects in graded sheaves of T, that is, a functor from the opposite of the simplex category Δ to the category of Z-graded objects of T. Equivalently, it is a simplicial object of the topos T^Z, with morphisms the natural transformations between such functors.",
+ "examples": [
+  "The constant family at a fixed Z-indexed family of objects of T, repeated in every combinatorial degree.",
+  "A single Z-indexed family of objects of T viewed in combinatorial degree 0 and empty elsewhere.",
+  "The bar construction of a weight-graded algebra over T, with each stage a Z-indexed family of objects of T.",
+  "The nerve of a weight-preserving functor from a small category to the category of Z-indexed families of objects of T."
+ ],
+ "nonexamples": [
+  "A bare Z-indexed family of objects of T with no combinatorial direction, which lacks the simplex-indexed structure.",
+  "A chain complex of Z-indexed families of objects of T, where the differential runs in the weight direction and there is no combinatorial functoriality.",
+  "A simplicial object of T with no weight decomposition at all, which lacks the Z-indexing of each stage."
+ ],
+ "old_notion": "Chain complexes of Z-indexed families of objects of T, which are insufficient for resolving algebras because the resolution process is not additive.",
+ "leak": []
+}

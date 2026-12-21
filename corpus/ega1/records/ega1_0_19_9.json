@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_19#9",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 161,
+ "term": "faisceau des fonctions rationnelles",
+ "move": "Turn an invariant defined open by open into a sheaf, then find when no sheafification is needed.",
+ "guiding_question": "My invariant is defined on each piece and restricts; what sheaf does it form, and when does it glue unaided?",
+ "situation": "On a scheme X one attaches to each open subset U an invariant defined from the generic behaviour of U, and these invariants restrict compatibly under passage to smaller opens. The model example is an irreducible variety, where a single field serves as the invariant on every nonempty open set, and this constant assignment is used in arguments about Cartier divisors and in FAC-type descent. The aim is to build a quasi-coherent algebra that contains the structure sheaf, in which modules can be embedded and their torsion measured. The assignment is functorial under restriction, so it forms a presheaf, but nothing guarantees that it satisfies the gluing conditions when X has several components of varying dimension. What is missing is a notion P that converts this assignment into a well-behaved object: one that glues, is quasi-coherent, and has as its pieces the local rings at generic points. Determine when the given assignment already glues, and identify what object must be constructed when it does not.",
+ "forbidden_terms": [
+  "rational functions",
+  "rational function",
+  "function field",
+  "sheaf of algebras",
+  "fonctions rationnelles",
+  "faisceau des fonctions rationnelles"
+ ],
+ "reference": "For a scheme X, the sheaf of rational functions is the sheaf of algebras associated to the presheaf U ↦ R(U) on open subsets U of X, where R(U) is the ring of rational functions on U. Its sections over an open set are obtained by gluing local data from the generic points, so that for a reduced scheme with finitely many irreducible components it is the product of the function fields of those components.",
+ "examples": [
+  "X an integral scheme: the constant sheaf with value the function field k(X).",
+  "X = Spec of a Dedekind domain A: the constant sheaf with value Frac(A).",
+  "X = Spec(k × k) with two disjoint points: the sheaf k × k, the product of the two residue fields.",
+  "X a reduced scheme with finitely many irreducible components: the product of the function fields of the components."
+ ],
+ "nonexamples": [
+  "The structure sheaf O_X itself, since its local rings may contain nonzerodivisors that are not units.",
+  "The presheaf U ↦ R(U) on a scheme with infinitely many components, which need not satisfy the sheaf axioms.",
+  "The sheaf of nilpotent-free functions on Spec k[ε]/(ε²), which fails to be a field at the unique point."
+ ],
+ "old_notion": "The presheaf U ↦ R(U) of rational functions before sheafification.",
+ "leak": []
+}

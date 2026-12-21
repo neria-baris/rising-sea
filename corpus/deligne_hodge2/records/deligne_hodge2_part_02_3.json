@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge2_part_02#3",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 11,
+ "term": "filtration birégulière",
+ "move": "Weaken a uniform finiteness hypothesis to finiteness in each degree, which is all the proofs use.",
+ "guiding_question": "Does my argument need a uniform bound, or only a bound for each index separately?",
+ "situation": "We are building the spectral sequence of a complex K equipped with a decreasing sequence of subcomplexes F^p K. The goal is to define the cycle groups Z_r, the boundary groups B_r and the pages E_r so that the spectral sequence is well-defined and converges. The model case is the sequence of subcomplexes on the de Rham complex of a smooth variety that keeps, in each degree n, only forms of degree at least p. This model is natural even though the de Rham complex is unbounded above. Existing arguments assume a uniform bound on how many steps the sequence can take across all components of K. That bound holds for complexes bounded in both directions but fails for complexes bounded only below, while dropping every bound loses convergence. We want a notion P on such sequences that controls the sequence component by component, strong enough to guarantee convergence and to make degeneration at E_1 equivalent to strictness of the differential. Which property do the proofs actually need: a uniform bound across components, or only a bound for each index separately?",
+ "forbidden_terms": [
+  "birégulière",
+  "bi-régulière",
+  "biregular",
+  "bi-regular",
+  "filtration birégulière",
+  "bi-regular filtration",
+  "finite filtration"
+ ],
+ "reference": "A decreasing sequence of subcomplexes F^p K of a complex K is bi-regular if, for each n, the induced sequence on the component K^n is finite: there exist integers a_n <= b_n with F^p K^n = K^n for p <= a_n and F^p K^n = 0 for p > b_n. The bound may depend on n, so no uniform bound across components is required.",
+ "examples": [
+  "The stupid sequence on any complex: F^p K^n = K^n for p <= n and F^p K^n = 0 otherwise.",
+  "The shifted stupid sequence on any complex: F^p K^n = K^n for p <= n+2 and 0 otherwise.",
+  "The trivial sequence on any complex: F^p K = K for p <= 0 and F^p K = 0 for p >= 1.",
+  "The form-degree sequence on the de Rham complex of a smooth variety, which is finite on each component despite the complex being unbounded above."
+ ],
+ "nonexamples": [
+  "The I-adic sequence I^p Z[t] with I = (t), on Z[t] placed in degree 0: infinitely many distinct steps in a single component.",
+  "The p-adic sequence p^p Z on Z placed in degree 0: infinitely many distinct steps in a single component.",
+  "The sequence on K^0 = direct sum over m >= 0 of Z e_m with F^p spanned by the e_m for m >= p: infinitely many steps in K^0."
+ ],
+ "old_notion": "A uniform bound: a single integer bounding the number of steps of the sequence across all components of K.",
+ "leak": []
+}

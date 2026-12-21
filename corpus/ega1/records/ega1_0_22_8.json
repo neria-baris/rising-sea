@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_22#8",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 184,
+ "term": "ouvert formel affine",
+ "move": "Name the open parts of a general object that are isomorphic to a standard model, so they can serve as charts.",
+ "guiding_question": "Which pieces of a general object look like my standard model, and are there enough of them?",
+ "situation": "We study a topologically ringed space X that arises as the completion of an affine variety A along a closed subset Z. Its structure sheaf is built from completed rings, and the most basic pieces we can compute with are the opens D(f), where f is a function on A. Each such piece carries a ring given by a completed localisation of the coordinate ring, and this ring is of the same type as the one we started with. The goal is to build general spaces of this kind by gluing together many small pieces, each of which looks exactly like a standard model. To glue, we need to know which open subsets of an arbitrary space are such pieces, and whether these pieces cover every point and form a base of the topology. At present we only have the global models, meaning the whole space when it is itself one of them. We lack a notion P that identifies, inside an arbitrary space, those open subsets that are isomorphic to a standard model, in each of the variants where the ring is adic or noetherian. Without such a notion we cannot show that the pieces form a base, and the gluing construction stays unavailable. We must decide what plays the role of the affine open in this setting, and test whether enough such opens exist.",
+ "forbidden_terms": [
+  "formal affine open",
+  "ouvert formel affine",
+  "formal affine",
+  "affine formal scheme",
+  "ouvert formel",
+  "formal open"
+ ],
+ "reference": "An open subset U of a topologically ringed space X is a formal affine open if the induced topologically ringed space on U is isomorphic to an affine formal scheme Spf A. In the adic variant A must be an adic ring, and in the noetherian variant A must be a noetherian adic ring.",
+ "examples": [
+  "Spf Z[[t]] with the t-adic topology, taken as an open of itself (noetherian variant).",
+  "D(1+x) in the completion of k[x] along (x), whose ring is k[[x]], an open of the completed space.",
+  "Spf A for an adic ring A admitting a finitely generated ideal of definition, taken as an open of itself.",
+  "Spf of the p-adic integers Z_p, viewed as the whole formal space of its own adic ring."
+ ],
+ "nonexamples": [
+  "The formal completion of P^2 along a line, which is a formal scheme that is not affine.",
+  "Spec k[x,y] minus the origin, an open subscheme of an affine scheme that is not itself affine.",
+  "Spf A for a topological ring A with no ideal of definition, which fails the adic requirement."
+ ],
+ "old_notion": "Global affine formal models only: the whole space X, when X is itself an affine formal scheme, with no notion of local pieces.",
+ "leak": []
+}

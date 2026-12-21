@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_01#3",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": "5",
+ "term": "structure de Hodge mixte sur un A-module",
+ "move": "Abstract the coefficient ring to the minimal properties the existing proofs use, so that all cases are one definition and the old results transfer unchanged.",
+ "guiding_question": "Which properties of my base ring or base object do my proofs really use, and can the definition be stated for everything that has them?",
+ "situation": "Let U = X − D be a smooth variety obtained as the complement of a divisor D in a proper variety X, and let H^n(U) be its cohomology with coefficients in Z, Q or R. For smooth U, this cohomology is already rich enough to be studied through the geometry of X and D. For instance, H^1 of a punctured curve splits into pieces that record the two different ways loops can wind around the missing points. The open problem is to extend this picture to singular curves, where a nodal curve should contribute an extra piece to its first cohomology that no smooth model predicts. The difficulty is that the bookkeeping is currently set up separately for each coefficient ring, first over the integers and then over the rationals, and real coefficients need yet another treatment. One would like a single notion P, attached to any variety or simplicial scheme and usable uniformly with any of these coefficients, that organizes the cohomology into comparable pieces and makes morphisms respect those pieces. The goal is to decide which properties of the coefficient ring the existing proofs actually use, and then to build a notion P that is stated once and proved for every ring having those properties. What is missing is a verified list of such properties and a proof that the resulting notion behaves well under morphisms.",
+ "forbidden_terms": [
+  "mixed Hodge structure",
+  "structure de Hodge",
+  "Hodge",
+  "weight",
+  "filtration",
+  "poids"
+ ],
+ "reference": "A mixed Hodge structure over a ring A is a finitely generated A-module H_A together with a finite increasing filtration W of H_Q = H_A ⊗ Q and a finite decreasing filtration F of H_C = H_A ⊗ C. The graded pieces of W are required to be Hodge structures over A ⊗ Q, so that the whole object is built from pure pieces glued along W and F.",
+ "examples": [
+  "H^1 of a smooth projective curve of genus g minus n ≥ 2 points, with Z or Q coefficients: a piece of weight 1 of rank 2g and a piece of weight 2 of rank n − 1.",
+  "H^1(G_m, Q) = Q(−1): a pure object of weight 2, with the Hodge filtration concentrated in one degree.",
+  "H^1 of a nodal cubic curve with Z coefficients: a weight 0 piece coming from the loop at the node, together with a weight 1 piece from the normalization.",
+  "The same nodal-curve cohomology tensored with R, showing that real coefficients are handled by the same description."
+ ],
+ "nonexamples": [
+  "A Q-vector space with a finite decreasing filtration F and an increasing filtration W, but with no finitely generated Z-lattice H_Z underlying it.",
+  "A finitely generated Z-module whose rationalization has an increasing filtration, but whose graded pieces are not Hodge structures over Q.",
+  "A finitely generated Z-module with a filtration on its complex realization that is not compatible with the rational weight structure, so the two filtrations do not come from a single lattice."
+ ],
+ "old_notion": "Separate definitions over Z and over Q, with no uniform treatment for real coefficients and no single axiom set stated for all coefficient rings.",
+ "leak": []
+}

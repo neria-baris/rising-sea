@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_07#9",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 61,
+ "term": "anneau préadique",
+ "move": "Recover the classical special case as an intrinsic property of the general object, after checking independence of witnesses.",
+ "guiding_question": "After generalizing, which condition singles the classical case back out, and is it independent of the choices used to state it?",
+ "situation": "Consider a topological ring A that carries a general framework in which an open subring of the ring is singled out and controls the topology. The model example is a noetherian local ring with its maximal-ideal topology before completion, such as the integers localized at a prime p. The aim is to locate the classical ideal-based topology inside this general framework and to show that it does not depend on which ideal is used to describe it. The difficulty is that for an arbitrary ideal I whose powers tend to zero, the sets I^n need not be neighbourhoods of zero, so the topology cannot be read off from the algebra of one ideal. One must identify a notion P, expressed in terms of the topology and a chosen ideal, that holds for the classical case and is independent of the choices made. Once such a notion P is found, the classical theory should apply: finitely generated modules over noetherian rings satisfying notion P become separated and complete. What is missing is a precise criterion P that singles out the classical case and does not depend on the chosen ideal.",
+ "forbidden_terms": [
+  "preadic",
+  "préadique",
+  "preadmissible",
+  "préadmissible",
+  "adic",
+  "adique",
+  "fundamental system"
+ ],
+ "reference": "A preadmissible topological ring A is preadic if there exists an ideal I of A, called a definition ideal, such that the powers I^n are open and form a fundamental system of neighbourhoods of 0 in A. Equivalently, every neighbourhood of 0 contains some I^n, and each I^n is a neighbourhood of 0.",
+ "examples": [
+  "Z with the p-adic topology given by the ideal pZ (the powers p^n Z form a neighbourhood basis of 0).",
+  "Z_(p) with the topology given by the ideal pZ_(p).",
+  "k[x] with the topology given by the ideal (x), where k is a field.",
+  "Any ring with the discrete topology, using the zero ideal, since {0} is open."
+ ],
+ "nonexamples": [
+  "The real numbers Q or R with their usual topology: the only ideals are 0 and the whole ring, and {0} is not a neighbourhood of 0.",
+  "Any ring with the indiscrete topology: the powers of the zero ideal are {0}, which is not open.",
+  "Z with the topology induced from the real absolute value: the ideal 2Z has powers 2^n Z that do not tend to zero, and the zero ideal does not give neighbourhoods."
+ ],
+ "old_notion": "The classical ideal-adic topology defined from one fixed ideal, as in the older theory of adic rings.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga1_XI_01#12",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 239,
+ "term": "cône projetant projectif",
+ "move": "Test the necessity of a hypothesis by collapsing a nontrivial subobject to a point, so that all local data look good while the global conclusion fails.",
+ "guiding_question": "What construction keeps every pointwise hypothesis true while making the object jump at one place?",
+ "situation": "Consider a projective variety V over an algebraically closed field k, embedded in P^r, with nontrivial fundamental group, and a surface Y in P^(r+1) built from V in which a single point is special. Y has one isolated singularity, and its resolution X is a P^1-bundle over V. We want a counterexample to a descent statement for fundamental groups in families: a proper morphism f: Y -> S with S normal, whose fibres are separable and smooth away from one point, yet where the expected specialization of the fundamental group fails. Known theorems require f to be separable as a morphism, a condition that includes flatness over S. What is missing is a notion P of a morphism that is a global condition on f, strictly stronger than the conditions on its fibres, so that the theorem holds under P and fails without it. We need to decide whether P is necessary, or whether fibrewise hypotheses alone can force the conclusion. The guiding question is which construction keeps every fibrewise hypothesis satisfied while making the geometry change at one place, and whether such a construction over a normal base exhibits the failure.",
+ "forbidden_terms": [
+  "cone",
+  "cône",
+  "projective cone",
+  "projecting cone",
+  "cône projetant",
+  "cône projetant projectif",
+  "vertex",
+  "sommet"
+ ],
+ "reference": "Let V be a projective scheme in P^r_k with homogeneous ideal I in k[x_0,...,x_r]. The projective cone Y in P^(r+1)_k over V is the closed subscheme cut out by the same homogeneous polynomials, regarded in k[x_0,...,x_(r+1)] without x_(r+1), and its vertex y_0 = [0:...:0:1] is the point through which every line joining y_0 to a point of V passes. Equivalently, Y is the union of the lines joining y_0 to the points of V.",
+ "examples": [
+  "x0 x2 - x1^2 = 0 in P^3: the quadric cone over a smooth conic in P^2, vertex [0:0:0:1].",
+  "The cubic cone in P^3 over a smooth plane cubic curve, with an isolated singular point.",
+  "A plane in P^3 containing the vertex, the cone over a line in P^2.",
+  "The cone over the Veronese surface in P^5, embedded in P^6 with singular vertex."
+ ],
+ "nonexamples": [
+  "A smooth quadric surface in P^3, which has no singular point and is not a cone over a projective scheme.",
+  "The P^1-bundle resolving the vertex of a cubic cone: it maps onto the cone but is not itself one.",
+  "A twisted cubic curve in P^3, which is not a union of lines through a single point."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_III_03#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_III~1",
+ "page": 183,
+ "term": "suite exacte des parties principales",
+ "move": "Turn a universal operator into a universal extension by taking an object with two canonical sections and using one for the structure and the other for the transport.",
+ "guiding_question": "Is there one universal object, built from two canonical copies of what I have, whose two identifications differ exactly by the operator I am trying to understand?",
+ "situation": "Let A → B be a morphism of commutative rings, and let Ω¹_{B/A} be the B-module of Kähler differentials. In the model case of a smooth complex variety X and a vector bundle E, the first-order jets of E fit into a short exact sequence 0 → Ω¹⊗E → J¹E → E → 0. Atiyah showed that this sequence splits exactly when E carries a holomorphic connection. The open question is whether an analogous extension can be attached to an arbitrary morphism A → B and an arbitrary B-module M, functorially in A → B, so that its class recovers the universal derivation d: B → Ω¹_{B/A}. The target is to identify the connecting arrow of the transitivity triangle for A → B → C with the explicit map that sends an A-derivation u of B to the class of the C-extension that u defines. At present the connecting arrow is built from resolutions, while the map on extensions is written by hand, and nothing yet links the two. One has a candidate algebra, B ⊗_A B modulo the square of the diagonal ideal, which carries two splittings whose difference is d. What is missing is a notion P: a canonical extension of B-modules, attached to M and A → B, whose class is the universal derivation and which compares directly with the explicit map.",
+ "forbidden_terms": [
+  "principal parts",
+  "parties principales",
+  "suite exacte des parties principales",
+  "exact sequence of principal parts",
+  "principal",
+  "partie principale"
+ ],
+ "reference": "For a ring morphism A → B, let P¹_{B/A} = (B ⊗_A B)/I², where I is the kernel of the multiplication map B ⊗_A B → B. For a B-module M, tensoring the exact sequence 0 → Ω¹_{B/A} → P¹_{B/A} → B → 0 on the right with M gives an exact sequence of B-modules 0 → Ω¹_{B/A} ⊗_B M → P¹_{B/A} ⊗_B M → M → 0. This sequence is functorial in the morphism A → B.",
+ "examples": [
+  "A = C, B = O_X on a smooth complex variety X, M = E a vector bundle: the sequence is the first-order jet sequence 0 → Ω¹⊗E → J¹E → E → 0.",
+  "Any A → B with M = B and B étale over A: Ω¹_{B/A} = 0, so the sequence reduces to an isomorphism M → M.",
+  "A = k → B = k[x], M = B: P¹ is free over B with basis 1 ⊗ 1 and 1 ⊗ x − x ⊗ 1, so the sequence is exact.",
+  "A = k[t] → B = k[t, x], M = B: the sequence describes first-order jets of B relative to the parameter t."
+ ],
+ "nonexamples": [
+  "0 → I → B ⊗_A B → B → 0 with I the diagonal ideal: exact, but the kernel is I rather than I/I² = Ω¹_{B/A}.",
+  "0 → Ω¹_{B/A} ⊗ M → (Ω¹_{B/A} ⊗ M) ⊕ M → M → 0 with the split middle term: exact, but the extension class is zero and it carries no universal derivation.",
+  "A = k, B = k[x]/(x²), M = B: Ω¹_{B/A} is not a free module of the expected rank, so the middle term fails to be the module of first-order jets as required."
+ ],
+ "old_notion": "Atiyah's first-order jet sequence of a vector bundle on a smooth complex variety, which is the special case A = C, B = O_X, M locally free.",
+ "leak": []
+}

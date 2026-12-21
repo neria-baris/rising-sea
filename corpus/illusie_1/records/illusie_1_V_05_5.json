@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_V_05#5",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 313,
+ "term": "Lf* filtré/gradué (image inverse dérivée)",
+ "move": "Reuse the class of piecewise-acyclic resolutions to derive every operation of the same exactness type.",
+ "guiding_question": "Which resolutions already built for one operation also control the others, so that all of them commute with decomposition?",
+ "situation": "We work with complexes carrying a finite decreasing filtration, and we want to transport them along a morphism of varieties f: X' → X so that the result is compatible with the associated graded objects and with tensor products. For a filtered vector bundle E on X, the naive pullback f*E is a model case: its successive quotients are the pullbacks of the graded pieces, so gr(f*E) = f*(gr E). This compatibility is exactly what the functoriality of Chern classes requires. For general filtered complexes, however, the naive pullback f* is only right exact. Applied to an arbitrary representative, it does not preserve filtered quasi-isomorphisms, and it does not commute with taking gr. One is trying to build a notion P that acts on the whole filtered derived category, agrees with the naive pullback on bundles, and satisfies compatibility with gr and with the derived tensor product. What is missing is a canonical choice of replacement objects on which the naive functor can be applied so that the outcome does not depend on the choice. Which replacements already constructed for another operation also control this one?",
+ "forbidden_terms": [
+  "Lf*",
+  "derived inverse image",
+  "image inverse dérivée",
+  "derived pullback",
+  "filtered flat resolution",
+  "flat resolution"
+ ],
+ "reference": "For a morphism f: X' → X, the filtered derived inverse image Lf* sends a filtered complex K to f* applied to a filtered resolution P → K by filtered flat objects, meaning a filtered quasi-isomorphism whose graded terms are flat. Its graded analogue, defined the same way with graded flat resolutions, is also called Lf*. Forgetting the filtration recovers the usual derived inverse image, and in the filtered case one has Lf* gr L ≅ gr Lf* L.",
+ "examples": [
+  "A filtered complex of flat O_X-modules, pulled back termwise along f, with its filtration preserved.",
+  "A filtered vector bundle E on X, whose graded pieces are locally free, so that f*E has graded pieces f*(gr E).",
+  "A graded complex of flat O_X-modules, pulled back degreewise by f.",
+  "A filtered complex concentrated in a single filtration degree with flat terms, whose derived pullback is the usual one."
+ ],
+ "nonexamples": [
+  "The naive termwise pullback f* applied to a filtered complex of non-flat sheaves, which need not preserve filtered quasi-isomorphisms.",
+  "A graded complex whose naive pullback is computed without any flat replacement, so that gr fails to commute with the operation."
+ ],
+ "old_notion": "The naive termwise pullback f* on filtered complexes, valid only when the terms are already flat.",
+ "leak": []
+}

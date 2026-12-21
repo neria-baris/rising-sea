@@ -1,0 +1,31 @@
+{
+ "id": "illusie_1_IV_01#9",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 244,
+ "term": "quasi-isomorphisme (de faisceaux simpliciaux gradués)",
+ "move": "Define equivalence through the forgetful functor and check that it can be tested componentwise.",
+ "guiding_question": "Which notion of sameness in the enriched setting is reflected by forgetting the enrichment, so that old invariance theorems carry over?",
+ "situation": "A graded free resolution of a graded object is built by adjoining generators weight by weight, and one wants the resulting graded cotangent complex to depend only on the object, not on the choice of resolution. Consider a graded free resolution mapping to B ⊕ M, where B and M are graded sheaves of algebras. This map is expected to be an equivalence: it resolves B in weight 0, resolves M in weight 1, and the pieces in higher weights are acyclic. What is missing is a precise criterion that decides which graded maps are inverted in the homotopy theory of graded simplicial sheaves. Call such a criterion a notion P. It must be defined uniformly for graded sheaves, graded modules and graded algebras. It must also agree with the ungraded criterion, so that earlier invariance theorems can be reused without reproof. The task is to propose notion P so that it is preserved when the grading is forgotten, and so that it can be checked one weight at a time.",
+ "forbidden_terms": [
+  "quasi-isomorphism",
+  "quasi-isomorphisme",
+  "quasi-iso",
+  "quasi-isomorphic",
+  "quasi-isomorphisms"
+ ],
+ "reference": "A morphism f: X → Y of graded simplicial sheaves is a quasi-isomorphism if the underlying morphism of ungraded simplicial sheaves is a quasi-isomorphism; equivalently, each weight component f_i is a quasi-isomorphism of simplicial sheaves. The two formulations agree because the underlying ungraded object is the direct sum of its weight components, and the cohomology sheaves split accordingly by weight.",
+ "examples": [
+  "The identity morphism of any graded simplicial sheaf.",
+  "A morphism of graded simplicial sheaves that is an isomorphism in every weight.",
+  "The projection from B ⊕ M to B, where M is a graded sheaf concentrated in weight 1 and acyclic there."
+ ],
+ "nonexamples": [
+  "The zero map from a constant sheaf Z placed in weight 0 to the zero object, which changes the cohomology in weight 0.",
+  "The projection from B ⊕ M to B, where M is a non-acyclic graded sheaf in weight 1, which fails in weight 1 only.",
+  "The inclusion of the weight-0 part into a graded object whose weight-1 part has nonzero cohomology, which fails in weight 1 only."
+ ],
+ "old_notion": "",
+ "leak": []
+}

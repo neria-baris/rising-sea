@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_16#7",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 134,
+ "term": "préschéma séparé / schéma",
+ "move": "Obtain the absolute version of a relative property by taking the final object as base.",
+ "guiding_question": "Which of my glued objects behave like the classical ones, and what one condition on overlaps singles them out?",
+ "situation": "We study glued objects built from affine pieces, where each piece is the spectrum of a commutative ring and the pieces are glued along open subsets. Among these, the affine and projective pieces behave well in the classical setting of Serre and Chevalley, while the line with a doubled origin does not. We want to recover, among glued objects over the integers, the well-behaved class that matches these classical models. A natural candidate is a notion P imposed on how the pieces overlap: it should force the intersection of any two affine pieces to be affine, with a controlled ring, and it should hold for the model examples but fail for the doubled line. What is missing is a precise condition on the gluing data, checkable from the overlaps, that yields quasi-compact maps between such objects and includes the classical models. We need the right restriction on the gluing that gives these properties without assuming them in advance.",
+ "forbidden_terms": [
+  "separated",
+  "séparé",
+  "scheme",
+  "schéma",
+  "préschéma",
+  "preschema",
+  "Spec(Z)"
+ ],
+ "reference": "A prescheme X is separated when its structure morphism to Spec(Z) is separated, which means the diagonal X → X ×_Z X is a closed immersion. Such a separated prescheme is also called a scheme.",
+ "examples": [
+  "Spec(Z): the final object, trivially separated over itself.",
+  "Spec(A) for any commutative ring A: affine objects over Z are separated.",
+  "P^n_Z: projective space over Z, separated.",
+  "A^1_Z: the affine line over Z, separated."
+ ],
+ "nonexamples": [
+  "The line with doubled origin over a field k: two affine lines glued along the complement of the origin, whose diagonal is not a closed immersion.",
+  "Two copies of Spec(Z) glued along the generic point Spec(Q): the overlap is affine but the diagonal fails to be closed."
+ ],
+ "old_notion": "Chevalley's schemes: separated preschemes of finite type over a field, which the new notion generalizes to the base Z.",
+ "leak": []
+}

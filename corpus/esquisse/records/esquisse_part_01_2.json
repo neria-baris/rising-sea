@@ -1,0 +1,35 @@
+{
+ "id": "esquisse_part_01#2",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 5,
+ "term": "groupoïdes de Teichmüller T_{g,v}",
+ "move": "Replace an invariant that depends on one arbitrary choice by one built on a whole symmetric family of choices with the comparisons between them.",
+ "guiding_question": "Which choice in my invariant is broken by the symmetries I care about, and can I keep all admissible choices at once?",
+ "situation": "Consider the moduli spaces of smooth algebraic curves of genus g with v marked points, over the algebraic closure of Q, for a range of pairs (g,v). The simplest case is M_{0,4}, the projective line minus three points, whose profinite π1 is free on two generators and carries a faithful outer action of the absolute Galois group Gal(Q̄/Q). Gluing operations and forgetful maps link these spaces into a tower, and each link induces a map between their π1's. Yet a π1 requires a chosen base point, and no single point survives all the symmetries and gluings in the tower. Each induced map is therefore determined only up to conjugacy, and the tower cannot be written coherently. The goal is to describe the Galois action on all these π1's simultaneously, and ultimately on Gal(Q̄/Q) itself, using only group-theoretic data attached to the first level. What is missing is a notion P that assigns to the whole tower an object on which the Galois action is compatible with every operation at once, without fixing any base point. Find P, and show that it determines the action from the first level.",
+ "forbidden_terms": [
+  "groupoïdes de Teichmüller",
+  "Teichmüller groupoid",
+  "Teichmuller groupoid",
+  "T_{g,v}",
+  "groupoid",
+  "groupoïde",
+  "fundamental groupoid",
+  "groupoïdes fondamentaux"
+ ],
+ "reference": "For each pair (g,v), T_{g,v} is the fundamental groupoid of the open moduli stack M_{g,v} over the algebraic closure of Q, whose objects are geometric points and whose morphisms are homotopy classes of paths between them. The operations of the moduli tower, such as gluing and forgetful maps, are transported to these groupoids, forming a structure analogue across all (g,v). The absolute Galois group acts on the whole system compatibly with these transported operations.",
+ "examples": [
+  "T_{0,3}: the groupoid of the moduli stack of three-pointed genus-zero curves, which is a point with only trivial arrows.",
+  "T_{0,4}: the groupoid of M_{0,4}, whose vertex groups are free of rank two.",
+  "T_{0,5}: the groupoid of M_{0,5} with the gluing operations to the level T_{0,4} transported to it.",
+  "T_{1,1}: the groupoid of the moduli stack of once-marked elliptic curves, whose vertex group is SL2(Z) up to the usual identifications."
+ ],
+ "nonexamples": [
+  "The fundamental group of M_{0,4} at one chosen base point: a single group, whose maps to other levels are defined only up to conjugacy.",
+  "The set of connected components of the whole tower: it forgets all paths, so it cannot carry the Galois action on path classes.",
+  "The fundamental groupoid of one M_{g,v} with no transported gluing or forgetful operations: it has no tower structure for the Galois action to commute with."
+ ],
+ "old_notion": "The fundamental group of each M_{g,v} at a chosen base point, carrying only the outer Galois action.",
+ "leak": []
+}

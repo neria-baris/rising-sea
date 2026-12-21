@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.19678_part_03#5",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 20,
+ "term": "twisted localization algebra CL*(X, A(M))",
+ "move": "Apply the same functorial construction to both sides of a comparison so that the auxiliary twisting commutes with it.",
+ "guiding_question": "If I modify the target of a comparison map, what matching modification of the source makes the comparison square commute?",
+ "situation": "Let X be a proper metric space carrying a coefficient system of C*-algebras built from a manifold M, together with a map f relating the coefficient data to X. One wants to compare two K-theoretic constructions. The analytic side is an assembly map built from operators of uniformly bounded propagation, twisted by the coefficients. The geometric side factors through Bott maps. At present the comparison runs in only one direction: the bounded-propagation operator algebra, twisted by the coefficients, carries the analytic K-theory, but no algebra on the geometric side carries the matching twisted homology and commutes with evaluation. The model example is a family of bundle-valued controlled operators indexed by a time parameter s, whose control degenerates as s grows, with supports remaining near the image of f. What is missing is a notion P: a construction on such parametrized families that yields a C*-algebra, with evaluation at each s a homomorphism compatible with the twisting. Without P, the source of the comparison square has no twisted analogue, and injectivity of the analytic assembly map cannot be transferred across the square. Construct P, verify that the square commutes, and identify which twisting data on the source must change when the target is modified.",
+ "forbidden_terms": [
+  "twisted localization algebra",
+  "localization algebra",
+  "CL*(X, A(M))",
+  "algèbre de localisation tordue",
+  "localisation tordue",
+  "CL[X, A(M)]"
+ ],
+ "reference": "CL*(X, A(M)) is the completion of the *-algebra CL[X, A(M)] with respect to the norm ||g|| = sup_s ||g(s)||, where CL[X, A(M)] consists of bounded, norm-continuous maps g from [0, ∞) into the twisted algebra A(M) whose propagation tends to zero as s tends to infinity and whose values are supported within a fixed ball around f(X). The completion is taken in this sup norm, so the resulting object is a C*-algebra and evaluation at each s is a *-homomorphism compatible with the twisting.",
+ "examples": [
+  "s ↦ exp(-s)·P, where P is a bundle-twisted projection of propagation zero supported near f(x), which is a norm-continuous controlled family whose propagation tends to zero.",
+  "s ↦ 0, the zero family, which lies in the algebra trivially.",
+  "a norm-limit of a sequence of controlled families whose propagations tend to zero uniformly in the supports, which lies in the completion.",
+  "s ↦ B_s, a band-matrix family with band width 1/(1+s) and coefficients in A(M) supported in the fixed ball, which satisfies the propagation and support conditions."
+ ],
+ "nonexamples": [
+  "the constant family s ↦ T, where T is a bounded operator of fixed propagation 1, since its propagation does not tend to zero.",
+  "s ↦ exp(-s)·Q, where Q is a band operator whose support escapes every fixed ball around f(X) as s grows, since the support condition fails.",
+  "a family that is controlled in propagation but not norm-continuous in s, such as a step function in s, since it lies outside the continuous families used in the construction."
+ ],
+ "old_notion": "the twisted Roe algebra C*(X, A(M)), which uses only operators of uniformly bounded propagation and has no parameter s.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_16#6",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 134,
+ "term": "morphisme séparé",
+ "move": "Restate a pointwise separation axiom as a property of the diagonal arrow, and attach it to morphisms rather than objects.",
+ "guiding_question": "Can a property I state using points and neighbourhoods be rewritten as a property of one canonical map, so that it makes sense relatively and survives base change?",
+ "situation": "Gluing affine pieces is a standard way to build new geometric objects, but it readily produces pathological examples. Two copies of the affine line glued along the complement of the origin give an object whose points cannot be told apart by any neighbourhood condition in the Zariski topology. In classical settings, Hausdorff spaces are the model: points are distinguished by disjoint open sets, and this absolute topological condition works well there. One wants to prove that two maps agreeing on a dense open subset of a reduced source into a well-behaved target must agree wherever both are defined, and that graphs and sections of maps are closed subobjects. What is missing is a notion P of a map between such objects that is relative to the base, stable under base change, and rules out the doubled-origin pathology without appealing to points. The known absolute topological condition does not survive change of base, so a new relative notion P is needed.",
+ "forbidden_terms": [
+  "separated morphism",
+  "morphisme séparé",
+  "séparé",
+  "separated",
+  "diagonal",
+  "closed immersion",
+  "immersion fermée"
+ ],
+ "reference": "A morphism of preschemes f: X → Y is separated if the diagonal morphism Δ: X → X ×_Y X is a closed immersion. Equivalently, the diagonal is a closed immersion, so the relative condition concerns only the closedness of this canonical map, which is always an immersion.",
+ "examples": [
+  "Any morphism between affine schemes Spec A → Spec B, since the diagonal of an affine morphism is a closed immersion.",
+  "An open immersion U → X, since its diagonal is an isomorphism.",
+  "The projective space P^n_Y → Spec Y over any base Y.",
+  "A closed immersion Z → X, since the diagonal of a closed immersion is an isomorphism."
+ ],
+ "nonexamples": [
+  "The affine line with doubled origin mapped to Spec k over a field k, whose diagonal has non-closed image.",
+  "A spectrum of a discrete valuation ring with its closed point doubled, glued along the generic point, mapped to Spec of the ring.",
+  "The map from a line with two origins to the affine line, where the diagonal fails to be a closed immersion."
+ ],
+ "old_notion": "An absolute Hausdorff-type topological condition on the underlying space, which is not relative to the base and is not stable under base change.",
+ "leak": []
+}

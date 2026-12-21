@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VI_01#8",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 137,
+ "term": "catégorie au-dessus de E (E-catégorie)",
+ "move": "Encode a family of structures indexed by a base as one total structure with a projection to the base.",
+ "guiding_question": "Can my indexed family be packaged as a single object with a map to the index, so that relations between different indices become ordinary arrows?",
+ "situation": "Consider a gluing problem posed on a family of pieces, their pairwise overlaps, and their triple overlaps. At each stage one has objects together with isomorphisms relating objects at different stages. In algebraic geometry the model case is the collection of all pairs consisting of a scheme S and a module on S. Here the assignment must remember which scheme each module lives on, because base change moves objects from one scheme to another. The aim is to prove a descent statement once, in a setting general enough to apply to schemes and to other parametrized families, without fixing choices of pullback functors. What is missing is a notion P: a single structure that packages a varying family of categories together with a map to the indexing object E, so that relations between different indices become ordinary arrows, and so that fibre products, base change and fibres arise as limits. The open question is whether the descent datum can be formulated inside notion P before any specialization to schemes is made.",
+ "forbidden_terms": [
+  "category over E",
+  "E-category",
+  "E-catégorie",
+  "au-dessus de E",
+  "over E",
+  "fibred category"
+ ],
+ "reference": "A category over E is a pair (F, p) consisting of a category F and a functor p: F → E, called its structure functor. Equivalently, it is an object of the slice category Cat/E.",
+ "examples": [
+  "The identity functor 1_E: E → E, which is the terminal object of Cat/E.",
+  "The projection E × C → E for any fixed category C.",
+  "The category of elements of a presheaf X on E, with its canonical projection to E.",
+  "The inclusion of a single object e of E as a one-object category, with the functor sending it to e."
+ ],
+ "nonexamples": [
+  "A set-indexed family of categories F_e, one for each object e of E, with no functors between the F_e and no map to E.",
+  "A category F together with only a function from the objects of F to the objects of E, which is not required to preserve composition or identities.",
+  "A functor s: E → F going from E into a category F, which is a section rather than a map to E."
+ ],
+ "old_notion": "An indexed family of categories with chosen pullback functors along each arrow of E, which presupposes those choices.",
+ "leak": []
+}

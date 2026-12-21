@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_II_02#5",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 121,
+ "term": "foncteur canonique ε_C de C dans C̃",
+ "move": "Compose the universal embedding with the universal correction to represent the original objects inside the better-behaved category.",
+ "guiding_question": "How do my original objects appear inside the completed category, and which of their relations become genuine categorical properties there?",
+ "situation": "Let C be a small site, a category of opens or schemes equipped with a Grothendieck topology whose covering families we need to control. Each object of C can be viewed as a functor on C, but these functors only form a presheaf category, and there a covering family is generally not an epimorphic family, so the topology is invisible. The model example is a scheme viewed through its functor of points as an étale sheaf, or an open of a space viewed as the sheaf it represents. We want to send every object of C into the category of sheaves on the site, so that the colimit and exactness properties already established become available. What is missing is a notion P: a rule assigning to each object of C a sheaf, compatible with finite limits, such that covering families become epimorphic families of sheaves. We have the functors of points and the sheaves inside the presheaf category, but no way yet to combine them into a notion P that respects the topology. Find P and show it is well behaved.",
+ "forbidden_terms": [
+  "canonical functor",
+  "foncteur canonique",
+  "ε_C",
+  "C̃",
+  "sheafification",
+  "Yoneda embedding"
+ ],
+ "reference": "The canonical functor ε_C: C → C̃ is the composite of the Yoneda embedding h: C → Ĉ, sending X to Hom_C(−, X), with the sheafification functor a: Ĉ → C̃, which is left adjoint to the inclusion of C̃ into Ĉ. Since a preserves finite projective limits, ε_C = a∘h is a functor from C into the category of sheaves C̃ that preserves finite projective limits.",
+ "examples": [
+  "Opens U of a topological space with its covering topology: U goes to the sheaf of maps from - into U, which is the sheaf the open represents.",
+  "Affine schemes over a base with the étale topology: Spec A goes to its functor of points restricted to affines, which is already a sheaf.",
+  "A poset whose only covering sieves are the maximal ones: every presheaf is a sheaf, so the functor is just the Yoneda embedding."
+ ],
+ "nonexamples": [
+  "The plain Yoneda embedding into presheaves, which fails to land in sheaves when the topology is finer than the presheaf topology.",
+  "A functor sending every object to the constant sheaf on a point, which ignores the morphisms of C.",
+  "The sheafification functor alone, defined on presheaves rather than on the objects of C."
+ ],
+ "old_notion": "The Yoneda embedding into the presheaf category, which does not see the topology.",
+ "leak": []
+}

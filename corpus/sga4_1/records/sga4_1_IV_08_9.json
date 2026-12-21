@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_08#9",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 216,
+ "term": "ouvert d'un topos",
+ "move": "Translate a set-level notion into a property expressed only by arrows, and take that as the definition.",
+ "guiding_question": "How is this familiar object seen from the category built on top of it?",
+ "situation": "We work in a Grothendieck topos E, a category of sheaves that plays the role of a generalized space. Classically, a space X comes with a family of subsets along which it can be cut, and these subsets carry the local structure needed for localization and for splitting X into complementary pieces. A topos has no points to choose subsets from, and its objects depend on the site used to present them, so the same topos can be presented by different sites with different apparent subsets. Consider a sheaf F on a space with a group G acting on it, where the invariant pieces are the relevant ones. What is missing is a notion P, attached to objects of E and to a distinguished one-point object of E, that behaves like a subset of a space, is stable under passing to slices, and yields closed complements and a gluing statement. The task is to identify, purely inside the category, which objects should carry the property P, so that classical localization can be rebuilt without reference to points or to a chosen site.",
+ "forbidden_terms": [
+  "open",
+  "ouvert",
+  "opens",
+  "subobject",
+  "sous-objet",
+  "final object",
+  "terminal object"
+ ],
+ "reference": "Let E be a topos with final object 1. A notion P of E is a subobject U of 1, that is, a monomorphism U to 1. For an object X of E, a notion P of X is a notion P of the induced topos E/X, equivalently a subobject U of X.",
+ "examples": [
+  "Sh(X) for a topological space X: subobjects of the final sheaf correspond to open subsets of X.",
+  "Set: the subobjects of the one-point set are the empty set and the whole point.",
+  "Sh(X) for a G-space X: the G-invariant open subsets of X give notions of the topos.",
+  "For a sheaf F on a space, each subsheaf of F is a notion of the slice E/F."
+ ],
+ "nonexamples": [
+  "The closed point {0} in R, which is closed but not open, and whose skyscraper sheaf does not arise as a subobject of the final sheaf.",
+  "The closed interval [0,1] in R, which is not open, so it gives no subobject of the final sheaf."
+ ],
+ "old_notion": "The open subset of a topological space, defined using points and a chosen topology.",
+ "leak": []
+}

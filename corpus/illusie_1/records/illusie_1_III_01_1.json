@@ -1,0 +1,35 @@
+{
+ "id": "illusie_1_III_01#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_III~1",
+ "page": 163,
+ "term": "extension d'Algèbres (A-extension)",
+ "move": "Treat the solutions of a first-order extension problem as a category that depends functorially and additively on its coefficients, so that its isomorphism classes and automorphisms become two consecutive invariants of one theory.",
+ "guiding_question": "What are all the first-order enlargements of my object with a prescribed kernel, what are their symmetries, and how does this whole category change when the kernel, the base or the object changes?",
+ "situation": "Consider commutative rings living in an arbitrary topos, where a ring may be described locally but local splittings and free presentations need not globalize. Basic examples are the dual numbers B ⊕ M over a base ring B, and the inclusion Spec k ⊂ Spec k[ε], a closed immersion of a point into a first-order thickening with the same underlying space. A deformation over the dual numbers has this same shape, and the split case is the trivial one. The goal is to build a category of objects that classifies the low-degree part of the cotangent complex. One wants to organize all first-order enlargements of a ring B by a module M, record their morphisms, and check their functoriality in the three variables A, B and M. Once these objects are fixed, the aim is to identify their isomorphism classes with Ext^1 against L_{B/A}. What is missing is a notion P that singles out exactly these first-order enlargements of B by M from arbitrary surjections of rings, keeping track of their automorphisms so that the resulting groupoid becomes a Picard category.",
+ "forbidden_terms": [
+  "algebra extension",
+  "A-extension",
+  "extension d'Algèbres",
+  "extension d'algèbres",
+  "extension",
+  "square zero",
+  "square-zero",
+  "ideal"
+ ],
+ "reference": "Let T be a topos and A, B, M be as usual. An algebra extension of B by M in T is a commutative diagram E → B → 0 of ring sheaves in T in which E → B is a surjective morphism whose kernel I satisfies I·I = 0. The ideal I then carries a unique B-module structure compatible with the product in E.",
+ "examples": [
+  "k[ε]  →  k, with ε² = 0: kernel (ε), and ε·ε = 0.",
+  "B ⊕ M  →  B, the trivial case with kernel M and zero product on M.",
+  "k[x]/(x^4)  →  k[x]/(x^2): kernel (x^2), and (x^2)·(x^2) = x^4 = 0.",
+  "Z/p²  →  Z/p: kernel pZ/p², and (p)·(p) = p² = 0 in Z/p²."
+ ],
+ "nonexamples": [
+  "k[x]  →  k[x]/(x^2): kernel (x^2) has (x^2)·(x^2) = x^4 ≠ 0 in k[x].",
+  "Z  →  Z/p: kernel pZ has p·p = p² ≠ 0 in Z.",
+  "k[x]/(x^3)  →  k: kernel (x) has x·x = x^2 ≠ 0."
+ ],
+ "old_notion": "",
+ "leak": []
+}

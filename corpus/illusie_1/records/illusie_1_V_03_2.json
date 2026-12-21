@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_V_03#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 291,
+ "term": "objet de type injectif (filtré)",
+ "move": "Call a structured object good when its elementary constituents are good, choosing the condition so that the functor of interest commutes with taking constituents.",
+ "guiding_question": "What condition on the pieces makes my operation commute with decomposition into pieces?",
+ "situation": "Let A be an abelian category and CF(A) the category of filtered complexes of objects of A. For a filtered vector space over a field, the filtration splits, so the object is degreewise a direct sum of its graded pieces, although the differentials need not respect this splitting. The goal is to resolve filtered complexes so that a filtered derived Hom is defined and its graded version agrees with the derived Hom of the graded objects. CF(A) is not abelian, so there is no ready-made way to single out the good objects that compute such a derived functor. Moreover, the natural map from filtered Hom to graded Hom is not an isomorphism for arbitrary targets. What is missing is a notion P on filtered complexes that makes filtered statements reduce to graded ones: a condition under which Hom out of acyclic objects vanishes and extensions split compatibly with the filtration. Find a notion P that achieves this, and explain why it suffices for the resolutions to compute the filtered derived functor.",
+ "forbidden_terms": [
+  "injective type",
+  "type injectif",
+  "objet de type injectif",
+  "injectif",
+  "injective",
+  "injective complex"
+ ],
+ "reference": "A filtered complex L of CF(A) is of injective type when each graded piece gr^p L is a complex of injective objects of A. Equivalently, each filtration piece F^p L is a complex of injective objects of A.",
+ "examples": [
+  "Q/Z concentrated in degree 0, with trivial filtration, over abelian groups (divisible groups are injective over Z).",
+  "Q in degree 0 with zero differential and trivial filtration, over abelian groups.",
+  "Q/Z in degrees 0 and 1 with differential multiplication by 2, with trivial filtration, over abelian groups.",
+  "The zero filtered complex."
+ ],
+ "nonexamples": [
+  "Z concentrated in degree 0 with trivial filtration: Z is not divisible, so it is not injective over Z.",
+  "Z/2 concentrated in degree 0 with trivial filtration: a finite nonzero group is not injective over Z."
+ ],
+ "old_notion": "",
+ "leak": []
+}

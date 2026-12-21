@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_02#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 245,
+ "term": "suite exacte de S-groupes",
+ "move": "Define surjectivity by requiring the fibres of the map to be torsors under the kernel, which is exactly what the desired connecting map consumes.",
+ "guiding_question": "What is the weakest meaning of 'surjective' that still lets me turn a failure to lift into a well-defined obstruction class?",
+ "situation": "Work with commutative affine group schemes over a base scheme S, and with a chain of homomorphisms A → B → C between them. The model case is the n-th power map on the multiplicative group, whose kernel is the group of n-th roots of unity and which is surjective on points only after extracting roots. One wants a connecting map from the sections over C to the first cohomology of A, and then a long cohomology sequence relating the cohomology of A, B and C. The obstacle is that a section of C need not lift to B over S, so the naive condition on the chain gives no well-defined class. No abelian category of sheaves is at hand to say in what sense B → C is surjective. The task is to identify a notion P, imposed on such chains, under which a failure to lift becomes a well-defined obstruction class and the six-term sequence follows. What is the weakest notion P that achieves this?",
+ "forbidden_terms": [
+  "suite exacte",
+  "exact sequence",
+  "exactness",
+  "exact",
+  "torsor",
+  "principal homogeneous bundle",
+  "principal bundle"
+ ],
+ "reference": "A sequence G′ →u G →v G″ of commutative affine S-groups is exact when v∘u = 0 and G, regarded as an S-scheme over G″ via v, is a principal homogeneous bundle over G″ under G′ (locally trivial for the fppf topology), so that u identifies G′ with the kernel of v and v is faithfully flat.",
+ "examples": [
+  "1 → μ_n → G_m →(n-th power) G_m → 1 over a base S where n is invertible: the power map is an fppf-locally trivial μ_n-torsor.",
+  "0 → G′ → G′ × G″ → G″ → 0 for any commutative affine G′, G″: the split projection is a trivial G′-bundle over G″.",
+  "0 → Z/pZ → G_a →(F − 1) G_a → 0 over an F_p-algebra (Artin–Schreier): the map F − 1 is a Z/p-torsor over G_a.",
+  "0 → α_p → G_a →(x ↦ x^p) G_a → 0 over an F_p-algebra: the Frobenius is faithfully flat with kernel α_p."
+ ],
+ "nonexamples": [
+  "1 → G_m →(id) G_m →(x ↦ x^2) G_m → 1: the composite v∘u is the squaring map, which is not zero.",
+  "1 → G_m →(id) G_m →(trivial map) G_m → 1: v∘u = 0 and the kernel of v is G_m, but v is not surjective, so G is not a bundle over G″."
+ ],
+ "old_notion": "Exactness of the sequence as a sequence of sheaves on the big fppf site, with the surjectivity of v required only as a statement about points or sections.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_03#5",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 176,
+ "term": "objet constant de valeur I",
+ "move": "Define an absolute notion as the pullback from the terminal object, so that its properties follow from those of morphisms.",
+ "guiding_question": "Is this supposedly basic object the pullback of something from the simplest case along a canonical map?",
+ "situation": "Let E be a topos, let f: E → Set be the unique geometric morphism from E to the topos of sets, and let I be a set. On a topological space X, sheaves of I-valued functions that are locally determined by a finite partition give a clear model. They serve as coefficients for cohomology, and their global sections recover I when X is connected. In an arbitrary topos there are no points and no open covers, so the construction cannot be copied directly. One wants a uniform way to attach to I an object of E, so that the global sections functor and the functor from I-valued data are related by adjunction across the morphism f. Such a construction should also decide when a space is connected, and it should send groups to group objects. What is missing is a notion P of an object of E, determined by I and by the structure of E alone, that is canonical with respect to all such morphisms and guarantees the required exactness properties. Find the object of E that realizes this, and verify that it has property P in every topos, not only in categories of sheaves.",
+ "forbidden_terms": [
+  "constant object",
+  "objet constant",
+  "constant",
+  "constant sheaf",
+  "value",
+  "valeur"
+ ],
+ "reference": "For a set I, the object of value I in a topos E is the coproduct in E of I copies of the terminal object e_E, equivalently the inverse image f^*(I) of I under the unique geometric morphism f: E → Set. For a site C, this agrees with the sheaf associated to the constant presheaf with value I.",
+ "examples": [
+  "I itself in Set, since the terminal object is a singleton and a coproduct of I singletons is I.",
+  "The sheaf on a topological space X of continuous maps from X to I with I discrete, whose sections are locally constant functions.",
+  "The G-set I with trivial action, viewed as an object of the topos of G-sets.",
+  "The presheaf U ↦ I on a category of opens, which lies in the presheaf topos Set^(C^op)."
+ ],
+ "nonexamples": [
+  "The initial object of a nontrivial topos when I is a singleton, since a single copy of the terminal object is terminal, not initial.",
+  "A coproduct of copies of a representable presheaf y(c) with c not terminal, which does not come from copying the terminal object.",
+  "The sheaf of continuous real-valued functions on a space X, which is not built from I by copying the terminal object."
+ ],
+ "old_notion": "Locally constant sheaves on a space, defined through local triviality on a covering family of opens or a site.",
+ "leak": []
+}

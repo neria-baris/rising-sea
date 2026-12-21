@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_02#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 146,
+ "term": "image inverse d'un objet par f",
+ "move": "Turn an operation into an existence property: any object with a universal arrow counts, and picking one comes afterwards.",
+ "guiding_question": "Which operation in my theory is really a choice among uniquely isomorphic results, and can I work with all of them at once?",
+ "situation": "We study a fibred category F over a base category, where each fibre F_S collects objects of some geometric kind, such as vector bundles on spaces or quasi-coherent sheaves on schemes. For a morphism f: T → S in the base, one wants to move an object of F_S to an object of F_T. The model example is restriction of a fibre bundle along a continuous map, where the bundle on the target is transported to the source. At present the transport is a functor f* that someone has chosen by hand, and identities such as (f∘g)* = g*f* hold only after fixing auxiliary data, so it is unclear which parts of the construction are forced. What is missing is a notion P, relative to an object ξ of F_S and the morphism f, that a candidate object over T must satisfy and that says when such a candidate exists. One would also like to know whether a notion P candidate is determined up to a unique isomorphism, so that all transports can be handled simultaneously and composition holds without extra verification.",
+ "forbidden_terms": [
+  "inverse image",
+  "image inverse",
+  "cartesian",
+  "cartésien",
+  "f-morphisme",
+  "cartesian morphism"
+ ],
+ "reference": "Let F be a fibred category over a base category C, let f: T → S be a morphism of C, and let ξ be an object of F_S. An inverse image of ξ along f is an object η of F_T together with a cartesian morphism α: η → ξ lying over f. Such a pair need not exist; when it does, it is unique up to a unique isomorphism of objects of F_T compatible with α.",
+ "examples": [
+  "Pullback of a vector bundle E on X along a continuous map f: Y → X, where the pullback bundle with its canonical map to E is the inverse image.",
+  "Restriction of a sheaf of abelian groups on X to a subspace Y ⊂ X, with the canonical map from the restricted sheaf, viewed in the fibred category of sheaves.",
+  "Base change of a quasi-coherent sheaf on a scheme S along a morphism T → S, with its canonical map to the original sheaf.",
+  "Pulling back a line bundle L on S along the identity-compatible map f with the canonical isomorphism, giving an inverse image in each fibre."
+ ],
+ "nonexamples": [
+  "A fibrewise linear map from the trivial bundle over T to a line bundle over S that is zero, which lies over f but is not cartesian.",
+  "A morphism from a sub-bundle of a pullback to ξ over f whose image is strictly smaller than the full transported bundle."
+ ],
+ "old_notion": "A fixed, chosen pullback functor f* on each fibre, treated as a given operation whose composition law holds only after choosing data.",
+ "leak": []
+}

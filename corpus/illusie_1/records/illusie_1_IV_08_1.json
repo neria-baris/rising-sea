@@ -1,0 +1,35 @@
+{
+ "id": "illusie_1_IV_08#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 63,
+ "term": "Hot.(T)kan",
+ "move": "Restrict to a full subcategory of well-behaved representatives, after dividing by homotopy, on which localization admits an explicit calculus.",
+ "guiding_question": "On which subclass of representatives do the equivalences become stable under the operation I need, here pullback?",
+ "situation": "We study the homotopy category of simplicial sheaves on a site T, where morphisms are formed by inverting the weak equivalences. The model example is the homotopy theory of spaces, equivalent to that of CW complexes, realized on the punctual topos. The aim is to show that the derived category of simplicial sheaves can be computed on a restricted family of objects, using right fractions. Left fractions do not express maps out of X as a limit over resolutions of X, which is what cohomology requires. Right fractions need quasi-isomorphisms to be stable under pullback, and this holds only along certain maps between well-behaved objects. The task is to find a subclass of representatives, carrying a notion P, on which the equivalences are stable under pullback. Then morphisms in the localized category become fractions whose denominator is a P-equivalence, and the limit formulas for cohomology should follow. What is missing is a notion P that objects can satisfy, that is stable under the required pullbacks, and that covers the simplicial sheaves appearing in the examples.",
+ "forbidden_terms": [
+  "Kan",
+  "Kan object",
+  "Kan sheaf",
+  "Kan complex",
+  "faisceau de Kan",
+  "Hot.(T)kan",
+  "D.(T)kan",
+  "fibrant"
+ ],
+ "reference": "A simplicial sheaf X on the site T is Kan when X(U) is a Kan complex for every object U of T. The Kan objects form the full subcategory Hot.(T)kan of the homotopy category Hot.(T) on these simplicial sheaves, and D.(T)kan is the localization of Hot.(T)kan at the quasi-isomorphisms.",
+ "examples": [
+  "The constant simplicial sheaf on the 2-simplex, whose every section is the Kan complex Δ^2.",
+  "The simplicial sheaf U ↦ Ex^∞(S(U)) for any simplicial presheaf S, whose sections are Kan complexes.",
+  "The nerve of a sheaf of groups G, given sectionwise by the nerve of the group G(U).",
+  "The constant simplicial sheaf on the classifying simplicial set of a finite group."
+ ],
+ "nonexamples": [
+  "The constant simplicial sheaf on the boundary of the 2-simplex, whose horn Λ^2_1 has no filler.",
+  "The constant simplicial sheaf on the horn Λ^2_1 itself.",
+  "The nerve of the additive monoid of natural numbers, since the edge 1 has no inverse and so no horn fills."
+ ],
+ "old_notion": "",
+ "leak": []
+}

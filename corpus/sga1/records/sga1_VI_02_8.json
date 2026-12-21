@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_02#8",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 148,
+ "term": "catégorie fibrée (foncteur fibrant)",
+ "move": "Replace a family of operations with coherence data by existence and closure properties of universal arrows in the total object.",
+ "guiding_question": "Can the coherence data I keep carrying around be replaced by a property that guarantees they exist and are unique?",
+ "situation": "We study the collection of all pairs (S, X), where S is a base object and X is an object lying over S, together with a projection sending each pair to its base. Over a fixed base, the objects form an ordinary category, and along any map between bases one can move objects from the target base to the source. Familiar instances are vector bundles over varying topological spaces and modules over varying commutative rings. The goal is a uniform framework for gluing and descent that covers all such families at once and can then be specialized to the category of schemes. The naive attempt packages the data as a strict functor assigning to each base its category of objects, together with chosen pullback functors. This fails because pulling back along two composable maps yields a result only up to a canonical isomorphism, so the strict functor axioms cannot hold as stated. One is therefore trying to establish a notion P on the projection that makes these transport operations available and makes composites of transport maps behave correctly without extra bookkeeping. What is missing is a property of the projection itself that guarantees the transport data exist and are unique up to unique isomorphism, so that constructions can be carried out without arbitrary choices.",
+ "forbidden_terms": [
+  "fibred category",
+  "fibrée",
+  "fibrant functor",
+  "foncteur fibrant",
+  "fibration",
+  "cartesian morphism"
+ ],
+ "reference": "A functor p: F → E is fibred when (FibI) for every morphism u: U → V in E and every object Y of F over V there exists a morphism φ: X → Y of F lying over u that is cartesian, and (FibII) a composite of two cartesian morphisms is again cartesian.",
+ "examples": [
+  "Pairs (X, E) with E a vector bundle over the topological space X, projecting to X, over the category of topological spaces.",
+  "Pairs (A, M) with M an A-module for a commutative ring A, projecting to A.",
+  "The identity functor of any category E over itself.",
+  "The Grothendieck construction of a presheaf of sets P on E: objects are pairs (U, x) with x in P(U), projecting to U."
+ ],
+ "nonexamples": [
+  "A discrete category over the arrow category a → b with one object over a and one over b but no morphism lying over the arrow, so inverse images fail to exist.",
+  "A category over E with objects over the points of a poset where a morphism of the base has no lift to the chosen object above its target."
+ ],
+ "old_notion": "A strict contravariant functor S ↦ F_S assigning a category to each base, with chosen inverse image functors satisfying strict composition laws.",
+ "leak": []
+}

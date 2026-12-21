@@ -1,0 +1,381 @@
+{
+ "moves": [
+  {
+   "name": "Manufacture points that every map preserves",
+   "trigger": "You have an algebra of observables but no underlying space, or your current notion of point is not carried along by every map of the algebras. Basis: inferred. The text shows that the chosen points pull back along all maps but does not state the failure of the older notion.",
+   "guiding_question": "What elementary observations of my object exist for every instance of it and can be composed with every map?",
+   "template": "Takes an algebraic object and its maps -> returns a set of points (ways of evaluating into the simplest targets, identified by kernels), functorial by precomposition.",
+   "how": "Primes replace maximal ideals because the preimage of a prime is prime. A point is then an evaluation into a field, every ring gets a spectrum, and every ring map induces a continuous map by a one-line argument. The requirement of functoriality decides what a point is. This composes with 'Read elements as functions' to give the topology.",
+   "modern_lens": "A point is a class of maps to fields. Point-free spectra (Joyal) build the space from the lattice of radicals without choosing points first.",
+   "evidence": [
+    "ega1_0_01#5",
+    "ega1_0_09#2",
+    "ega1_0_10#1"
+   ]
+  },
+  {
+   "name": "Read abstract elements as functions",
+   "trigger": "Elements of an abstract structure should have values, zero sets and regions of invertibility, but they are not functions into any fixed set. Basis: inferred for the topology; shown for values, where the text warns that vanishing at a point differs from the germ being zero.",
+   "guiding_question": "If my elements were functions, what would their value at a point be, where would they vanish, and are those zero sets closed under the operations a topology needs?",
+   "template": "Takes abstract elements and a set of points -> returns a value at each point (in a target that may vary with the point), zero sets, and from them a geometry.",
+   "how": "The value of f at x is its image in the residue field k(x). Zero sets V(E) form a topology, giving a correspondence between closed sets and radical ideals for every ring, and non-vanishing loci of sections are open. Geometric arguments become available where there were no coordinates.",
+   "modern_lens": "Only the lattice of radicals is needed, and the spaces obtained are Hochster's spectral spaces.",
+   "evidence": [
+    "ega1_0_09#1",
+    "ega1_0_06#2",
+    "ega1_0_06#3",
+    "ega1_0_09#2"
+   ]
+  },
+  {
+   "name": "Write down what the concrete model gave for free",
+   "trigger": "Passing from concrete objects to abstract ones silently loses a property that arguments relied on, such as evaluating, inverting near a point or respecting vanishing. Basis: inferred, with the pointwise equivalences shown in the text.",
+   "guiding_question": "Which property did my examples and their maps have automatically that I now have to require by hand?",
+   "template": "Takes a concrete model and its abstraction -> returns an explicit local condition on objects and on maps.",
+   "how": "'Sections are functions' is replaced by 'stalks are local rings', and 'pull-back of functions' by 'the stalk maps are local homomorphisms'. These two conditions recover openness of non-vanishing loci and compatible residue fields, and so allow nilpotents and arbitrary rings without losing geometric arguments.",
+   "modern_lens": "Changing what counts as 'local' and as an admissible map changes the spectrum (Hakim, Cole).",
+   "evidence": [
+    "ega1_0_01#6",
+    "ega1_0_06#1",
+    "ega1_0_11#9"
+   ]
+  },
+  {
+   "name": "Make the action on data part of the map",
+   "trigger": "Objects carry a structure over a support, and a map of supports no longer determines what happens to the structure. Basis: inferred.",
+   "guiding_question": "If my observables are given data rather than functions on points, what must a map specify besides where the points go?",
+   "template": "Takes (support, structure) -> objects are pairs; maps are compatible pairs, each component with the variance of the model case.",
+   "how": "Ringed spaces separate the space from its sheaf of rings, and a morphism is a continuous map together with an independent map on sections. Restriction, gluing and transport of modules are then defined once, before any local model is chosen. Composes transport by preimages with an adjoint change of structure.",
+   "modern_lens": "Morphisms in a fibred category or Grothendieck construction.",
+   "evidence": [
+    "ega1_0_04#2",
+    "ega1_0_03#3",
+    "ega1_0_04#3",
+    "ega1_0_01#16"
+   ]
+  },
+  {
+   "name": "Choose maps so that the realization is faithful",
+   "trigger": "Algebraic data have been realized geometrically, but the ambient category has more maps between the realizations than the data do. Basis: shown (criteria are proved, then adopted as definitions); the counterexamples that motivate them are inferred.",
+   "guiding_question": "Which local test on a map detects that it comes from the underlying data?",
+   "template": "Takes a realization functor into a larger category -> returns the condition on maps that makes it an equivalence onto its image, adopted as the definition of map everywhere.",
+   "how": "Locality characterizes morphisms induced by ring maps and becomes the definition of a morphism of preschemes. Locality plus continuity does the same for formal schemes, where the proof is repeated with 'continuous homomorphism'. Maps into affine models then reduce to algebra.",
+   "modern_lens": "Spec is adjoint to global sections on locally ringed spaces (EGA I, 2nd edition).",
+   "evidence": [
+    "ega1_0_11#9",
+    "ega1_0_11#8",
+    "ega1_0_22#10",
+    "ega1_0_22#5"
+   ]
+  },
+  {
+   "name": "Turn the construction's output into a class of standard models",
+   "trigger": "A construction from input data is reversible, so its results can be studied as objects in their own right. Basis: inferred; the equivalence itself is shown.",
+   "guiding_question": "Can the input be recovered from the output, and which objects arise this way, independently of the input used?",
+   "template": "Takes a faithful, invertible construction -> returns an intrinsic class of model objects, anti-equivalent or equivalent to the input category.",
+   "how": "Affine schemes are the ringed spaces isomorphic to some Spec A, and formal affines the topologically ringed spaces isomorphic to some Spf A. Questions about models become algebra (morphisms are ring maps, products are tensor products). For Spf, the structure had to remember the topology so that global sections return A.",
+   "modern_lens": "Representable objects in a category of sheaves or functors.",
+   "evidence": [
+    "ega1_0_11#1",
+    "ega1_0_22#4",
+    "ega1_0_22#3"
+   ]
+  },
+  {
+   "name": "Define global objects as locally standard, with nothing else required",
+   "trigger": "The models cover only the simplest cases, and existing global notions carry extra hypotheses that exclude wanted objects. Basis: inferred from the absence of hypotheses; the non-affine example is shown.",
+   "guiding_question": "What are all the objects that look like a model near every point, and are there enough model-like pieces to compute with?",
+   "template": "Takes model objects -> (a) names the open pieces isomorphic to a model, as a property and not a chosen atlas; (b) defines general objects as those covered by such pieces.",
+   "how": "Affine opens and preschemes, then word for word formal affine opens and formal preschemes. Gluing becomes unconditional, proofs reduce to algebra on a basis, and pathologies are dealt with later by properties such as separatedness. Composes with the model class and the faithful choice of maps.",
+   "modern_lens": "A good category containing some bad objects is preferred to a bad category of good ones; algebraic spaces and stacks repeat the pattern with other charts.",
+   "evidence": [
+    "ega1_0_11#2",
+    "ega1_0_11#3",
+    "ega1_0_22#8",
+    "ega1_0_22#9"
+   ]
+  },
+  {
+   "name": "Specify on a generating family and let gluing do the rest",
+   "trigger": "The object has an explicit formula only on special pieces, and that formula may depend on how a piece is described. Basis: shown.",
+   "guiding_question": "On which small family can I compute, is the answer independent of the presentation, and does it satisfy the compatibility that determines everything else?",
+   "template": "Takes values on a basis -> checks independence and gluing there -> returns the whole object by limits.",
+   "how": "The structure sheaf and M~ are given by fractions on the D(f), after showing that the fraction ring depends only on the open. General sections never need a formula, and exactness follows stalk by stalk from localization.",
+   "modern_lens": "The comparison lemma for sites; Zariski descent.",
+   "evidence": [
+    "ega1_0_03#1",
+    "ega1_0_10#2"
+   ]
+  },
+  {
+   "name": "Define by the universal property, then compute on models",
+   "trigger": "The naive construction (on elements or underlying sets) gives the wrong answer or is unavailable in the new setting. Basis: stated for fractions and inverse images, inferred for products and sheaves.",
+   "guiding_question": "What should the answer do with respect to every test object, whatever its elements are?",
+   "template": "Takes a desired operation -> returns the object characterized by maps into or out of it; an explicit model on simple cases; general existence by gluing using uniqueness.",
+   "how": "Fractions are the initial ring inverting S; inverse image is the adjoint of direct image; the fibre product is computed by the tensor product on affines and glued; the sheaf axiom is restated through Hom(T, -) so that it holds in any category. Uniqueness up to unique isomorphism removes choices, and transitivity laws become formal.",
+   "modern_lens": "Yoneda and representability.",
+   "evidence": [
+    "ega1_0_01#13",
+    "ega1_0_03#4",
+    "ega1_0_12#7",
+    "ega1_0_02#10",
+    "ega1_0_02#11"
+   ]
+  },
+  {
+   "name": "Run the standard operation, then return to the category",
+   "trigger": "A standard operation produces something that lacks the required axiom or lives over the wrong structure. Basis: stated for completed fractions, shown for module pull-back and push-forward.",
+   "guiding_question": "After the naive step, what universal repair or change of structure makes the result a native object here?",
+   "template": "Takes an operation that leaves the category -> composes it with a reflection (sheafify, complete) or a change of scalars -> returns a native object with the same universal property.",
+   "how": "Localization followed by completion; presheaf operations followed by sheafification; sheaf inverse image followed by tensoring up; direct image followed by restriction of scalars. Universal properties and functoriality are inherited from the two steps, though some exactness may be lost.",
+   "modern_lens": "Composite of adjoints with a reflective localization; derived versions recover lost exactness.",
+   "evidence": [
+    "ega1_0_08#3",
+    "ega1_0_03#5",
+    "ega1_0_04#13",
+    "ega1_0_04#12"
+   ]
+  },
+  {
+   "name": "Make one universal operation absorb the separate ones",
+   "trigger": "Several operations with their own hypotheses keep looking like instances of one another. Basis: stated for tensor products, shown or inferred for base change.",
+   "guiding_question": "If I vary which input is viewed as the base or take one to be trivial, which familiar operations fall out?",
+   "template": "Takes one universal construction -> re-reads it as a functor or specializes its inputs -> returns extension of the ground, inverse image, fibre, intersection as cases.",
+   "how": "The fibre product read over its second factor is change of base; applied to an inclusion it gives the inverse image of a subobject with its structure; the external tensor product contains ordinary tensor product and pull-back. Theorems such as transitivity are then proved once.",
+   "modern_lens": "Pull-back in fibred categories; kernel formalism.",
+   "evidence": [
+    "ega1_0_13#4",
+    "ega1_0_15#3",
+    "ega1_0_20#7",
+    "ega1_0_13#3"
+   ]
+  },
+  {
+   "name": "Replace the fixed background by a map to a variable base",
+   "trigger": "A ground, parameter or coefficient system is built into the foundations, though in examples it varies. Basis: stated that the absolute case is the one over the final base; the need is inferred.",
+   "guiding_question": "Can my constant be re-expressed as a map to an object, and then be allowed to be any object?",
+   "template": "Takes objects over a fixed ground -> returns objects with a structure map to any base and maps commuting with it; old and absolute cases are particular bases.",
+   "how": "An A-algebra structure is a map to Spec A, so S can be any prescheme. Families, fibres and reduction become one theory, and confusion between statements about a special fibre and about the whole model is removed. Conversely, taking the final base turns relative separatedness into the absolute notion.",
+   "modern_lens": "Slice categories; relative geometry over a topos.",
+   "evidence": [
+    "ega1_0_12#4",
+    "ega1_0_12#5",
+    "ega1_0_16#7",
+    "ega1_0_22#11"
+   ]
+  },
+  {
+   "name": "Turn a property of objects into a property of maps",
+   "trigger": "A property is stated for an object over one ground or ring, while the real question concerns a family in which that ring changes from point to point. Basis: inferred; the independence of the cover is shown.",
+   "guiding_question": "Is this property really about the object, or about the object relative to what it sits over?",
+   "template": "Takes an absolute property -> states it pointwise or over pieces of the target -> checks independence of choices and closure under composition and base change.",
+   "how": "Flatness is judged at each point over the image point, then applied to the structure sheaf to give flat morphisms; finite type and quasi-compactness are tested over an affine cover of the target. Stable classes of maps result, and they can be composed and re-based without reproving.",
+   "modern_lens": "Classes of morphisms as the vocabulary of geometry and as the covers of topologies.",
+   "evidence": [
+    "ega1_0_07#1",
+    "ega1_0_07#2",
+    "ega1_0_17#3",
+    "ega1_0_18#4"
+   ]
+  },
+  {
+   "name": "Express an elementwise condition through a canonical map",
+   "trigger": "A condition is phrased with points or elements that the new objects lack or that behave badly. Basis: shown for the diagonal and torsion formulas; the failure of the elementwise version is inferred.",
+   "guiding_question": "Which single canonical map expresses 'equal', 'negligible' or 'indistinguishable', so that the condition is a property of that map?",
+   "template": "Takes a condition on elements -> returns a property of a canonical arrow (diagonal closed or invertible, kernel of passage to the generic case zero or everything).",
+   "how": "Separatedness is closedness of the diagonal; monomorphism is its invertibility; graphs and sections are its pull-backs. Torsion is the kernel of the map to the generic situation. Stability and cancellation follow formally, and quasi-coherence of the torsion part comes with the kernel.",
+   "modern_lens": "The hierarchy of conditions on the diagonal; torsion theories as kernels of localizations.",
+   "evidence": [
+    "ega1_0_16#2",
+    "ega1_0_16#6",
+    "ega1_0_20#1",
+    "ega1_0_20#2"
+   ]
+  },
+  {
+   "name": "Use maps from test objects as elements",
+   "trigger": "The underlying elements of an object do not commute with basic constructions, or are too few to test a property. Basis: inferred; the set-like formulas obtained are shown.",
+   "guiding_question": "What are the elements of my object with values in an arbitrary probe, and which probes suffice to test my property?",
+   "template": "Takes object X -> returns the functor T -> Hom(T, X); constructions and properties are checked on these sets.",
+   "how": "Points of a product become the fibre product of point sets, sections are points, and diagonal identities are verified as identities of sets. Functions are likewise maps to a universal line, so they inherit the theory of maps.",
+   "modern_lens": "Functor of points; testing on Artin rings gives deformation theory.",
+   "evidence": [
+    "ega1_0_13#2",
+    "ega1_0_13#1",
+    "ega1_0_16#2",
+    "ega1_0_19#4"
+   ]
+  },
+  {
+   "name": "Ask for the property after every change of context",
+   "trigger": "A property or count holds here but changes when the ground is enlarged or the base is changed. Basis: inferred; the stability of the repaired notion is shown.",
+   "guiding_question": "Does this survive every change of base, and if not, what test on extended points gives the stable version?",
+   "template": "Takes an unstable property or number -> evaluates it on all field-valued points or after passing to a closed field -> returns a stable notion with an intrinsic criterion.",
+   "how": "Injectivity becomes injectivity on K-points (radicial), with a criterion on residue extensions. Naive point count is replaced by the rank of the function algebra, and by the number of points over an algebraically closed field. Composition, sum and product laws then hold. Composes with test-object elements.",
+   "modern_lens": "The general recipe 'universally P'.",
+   "evidence": [
+    "ega1_0_14#1",
+    "ega1_0_14#2",
+    "ega1_0_18#2",
+    "ega1_0_18#3"
+   ]
+  },
+  {
+   "name": "Promote what the argument uses to the hypothesis",
+   "trigger": "Proofs or constructions use only one consequence of a strong structural assumption, and wanted examples fail the assumption. Basis: mostly inferred.",
+   "guiding_question": "What is the least my formulas and proofs need from this input?",
+   "template": "Takes a construction with a strong hypothesis -> isolates the property consumed -> defines the class of all inputs having it.",
+   "how": "Fractions need only denominators closed under product; exactness under change of ring needs flatness, not freeness; Noetherian induction needs only chain conditions on closed sets; convergence of approximations needs only completeness and powers tending to zero. More examples are covered and each result is proved once.",
+   "modern_lens": "",
+   "evidence": [
+    "ega1_0_01#12",
+    "ega1_0_06#4",
+    "ega1_0_02#8",
+    "ega1_0_07#8",
+    "ega1_0_01#14"
+   ]
+  },
+  {
+   "name": "Require preservation to detect as well",
+   "trigger": "You move a problem to a better setting and must bring conclusions back, but the move can lose information. Basis: shown that flat localizations fail to be faithful; the need for descent is inferred.",
+   "guiding_question": "If something vanishes or holds after the change, what guarantees it did before?",
+   "template": "Takes a structure-preserving change -> adds non-annihilation or surjectivity -> returns a change along which properties can be tested.",
+   "how": "Faithful flatness is flatness plus detection of zero; for spaces it is flat plus surjective. Injectivity, flatness and noetherianness can then be verified upstairs and descended. Composes a local good-behaviour condition with a coverage condition.",
+   "modern_lens": "Faithfully flat descent and conservative exact functors.",
+   "evidence": [
+    "ega1_0_06#5",
+    "ega1_0_07#3"
+   ]
+  },
+  {
+   "name": "Keep the local form, drop the global bound",
+   "trigger": "A finiteness or global condition is bundled into a definition, though arguments work near a point and natural objects violate it. Basis: shown that results extend; stated in part.",
+   "guiding_question": "Which part of my hypothesis concerns how many pieces or generators there are, and which the form of each piece?",
+   "template": "Takes a compound finite notion -> splits or weakens it -> returns independent notions, then rechecks which theorems survive.",
+   "how": "Quasi-coherent keeps local presentations without finiteness; finite type splits into quasi-compact plus locally of finite type; irreducible components are defined by maximality, with finiteness proved later under noetherian assumptions. Each theorem then carries only the hypothesis it needs, and the classes close under sums and pull-back.",
+   "modern_lens": "",
+   "evidence": [
+    "ega1_0_05#2",
+    "ega1_0_18#4",
+    "ega1_0_18#5",
+    "ega1_0_02#7"
+   ]
+  },
+  {
+   "name": "Globalize a local property after testing its stability",
+   "trigger": "A useful property belongs to the algebra of one chart, or holds only point by point, and global arguments need it without depending on a chart. Basis: shown for stability under localization; the need is inferred.",
+   "guiding_question": "Does my property survive shrinking, can it be checked on any cover, and on a model does it give back the original notion?",
+   "template": "Takes an algebraic property or datum -> requires it on a neighbourhood of every point -> proves independence of cover and agreement on models.",
+   "how": "Noetherian preschemes, finite-type sheaves and algebras, and ideals of definition are defined this way. Requiring common generators on a neighbourhood lets information spread from a point, and objects with no global algebra can still be treated.",
+   "modern_lens": "Affine-locality of properties.",
+   "evidence": [
+    "ega1_0_17#1",
+    "ega1_0_22#2",
+    "ega1_0_05#4",
+    "ega1_0_22#6"
+   ]
+  },
+  {
+   "name": "Remember the relations, not only the underlying set",
+   "trigger": "Different structured subobjects share one underlying set, so set-level operations lose multiplicities or compatibility. Basis: inferred.",
+   "guiding_question": "What data, beyond its elements, says how this part was cut out, and which such data correspond one to one to the parts I mean?",
+   "template": "Takes a subobject -> defines it by the quotient of functions (imposed equations) -> returns a classification by algebraic data and a property of inclusion maps stable under isomorphism and base change.",
+   "how": "Subpreschemes are given by quasi-coherent ideals, preimages by pulled-back equations, and immersions are recognized locally. Intersections and fibres then exist with correct structure; closed formal subschemes are obtained by the same recipe with coherent ideals.",
+   "modern_lens": "Derived geometry also remembers relations among the equations.",
+   "evidence": [
+    "ega1_0_14#3",
+    "ega1_0_14#4",
+    "ega1_0_14#5",
+    "ega1_0_15#3",
+    "ega1_0_25#4"
+   ]
+  },
+  {
+   "name": "Single out the extremal solution",
+   "trigger": "Many objects satisfy the requirement (containers, extensions, structures, representatives) and none is yet preferred. Basis: shown for the constructions; the ambiguity behind some is inferred.",
+   "guiding_question": "Is there a largest or smallest admissible choice, and which condition guarantees that it exists and is computable locally?",
+   "template": "Takes a family of admissible solutions -> finds the maximal or minimal one (largest set of relations, largest extension, maximal domain) -> returns a canonical object.",
+   "how": "Closed image uses the largest ideal killed by the map; canonical extension takes the largest subsheaf with the given restriction; the reduced structure is the smallest on its space; a rational map gets a largest domain when the source is reduced and the target separated. Transitivity and uniqueness then follow from extremality.",
+   "modern_lens": "Image factorizations and saturation through adjunctions.",
+   "evidence": [
+    "ega1_0_21#1",
+    "ega1_0_21#2",
+    "ega1_0_15#5",
+    "ega1_0_19#5",
+    "ega1_0_02#7"
+   ]
+  },
+  {
+   "name": "Quantify away the auxiliary choice",
+   "trigger": "A construction or property is defined using a chosen representative (an ideal, a generating sequence, a representative map) that is not canonical and may not exist globally. Basis: inferred for the motive; independence is shown.",
+   "guiding_question": "What characterizes all acceptable choices, and are they cofinal in one another?",
+   "template": "Takes a chosen datum -> characterizes the class of acceptable data -> takes the property or the limit over all of them -> computes with any cofinal family.",
+   "how": "Ideals of definition replace one adic ideal; completion of a sheaf is the limit over all ideals with the given support; fundamental systems recover the structure sheaf; germs of maps over dense opens identify representatives. Results become canonical while calculations still use one convenient choice.",
+   "modern_lens": "Pro-objects and ind-objects formalize independence of the presentation.",
+   "evidence": [
+    "ega1_0_07#6",
+    "ega1_0_23#3",
+    "ega1_0_23#1",
+    "ega1_0_19#1",
+    "ega1_0_07#9"
+   ]
+  },
+  {
+   "name": "Give a local invariant or neighbourhood its own space",
+   "trigger": "Local or infinitesimal information exists algebraically, but the topology has no subset small enough to carry it. Basis: inferred.",
+   "guiding_question": "Can the germ or neighbourhood be encoded in the functions of a new object with a map back to the original?",
+   "template": "Takes a local algebraic invariant -> realizes it as an object of the geometric category with a canonical map to the original.",
+   "how": "Spec of a local ring is the germ at a point and classifies generizations and maps from local objects. The completion along a closed subset keeps that subset as space and puts all orders of approximation into the sheaf. Local questions become global questions on the new object.",
+   "modern_lens": "Points of a topos; formal completion as a subfunctor of points.",
+   "evidence": [
+    "ega1_0_12#3",
+    "ega1_0_24#1",
+    "ega1_0_22#3"
+   ]
+  },
+  {
+   "name": "Build the limit object from a tower of finite stages",
+   "trigger": "A wanted object or operation is exact only in the limit of approximations, while the theory already works at each finite level. Basis: shown for constructions; stated for the equivalence over a base.",
+   "guiding_question": "What is known at every level, what stays fixed across levels, and which maps make the levels compatible under change of base?",
+   "template": "Takes a construction on discrete or finite stages -> applies it level by level -> takes the limit, keeping the invariant support and the limit topology.",
+   "how": "Restricted power series, completed tensor product, formal spectra and formal subschemes arise this way. Adic morphisms are those whose levels are base changes of one another, giving an equivalence with compatible towers, so problems reduce to ordinary objects.",
+   "modern_lens": "Ind-schemes and formal deformation theory.",
+   "evidence": [
+    "ega1_0_08#2",
+    "ega1_0_09#3",
+    "ega1_0_22#3",
+    "ega1_0_25#1",
+    "ega1_0_25#2"
+   ]
+  },
+  {
+   "name": "Test the property on the bottom layer",
+   "trigger": "A richer object adds thickenings or completion over a simpler shadow, and the old definition fails or needs extra hypotheses upstairs. Basis: shown for the equivalences; the reason for the chosen wording of separatedness is inferred.",
+   "guiding_question": "Which clause of the property does the real work, and is it already decided by the lowest-order reduction?",
+   "template": "Takes a property and an object with a simple reduction -> proves the reduction controls it (using completeness or insensitivity to infinitesimals) -> defines or tests it there.",
+   "how": "Finite type of an adic formal scheme is read from the first reduction; separatedness is closedness of the diagonal's image, so it holds exactly when the reduction is separated; finiteness at the closed fibre becomes full finiteness over a complete base. Permanence results are inherited without new proofs.",
+   "modern_lens": "Topological Nakayama; invariance of properties under nilpotent thickenings.",
+   "evidence": [
+    "ega1_0_25#3",
+    "ega1_0_26#1",
+    "ega1_0_08#1",
+    "ega1_0_07#4"
+   ]
+  },
+  {
+   "name": "Check that the old theory is a special case",
+   "trigger": "A general framework replaces established ones and must be shown to contain them and to explain what is new. Basis: stated for Chevalley's structures, shown or inferred elsewhere.",
+   "guiding_question": "Which extra conditions single out the classical objects, can each classical axiom be restated intrinsically, and what do the new elements mean there?",
+   "template": "Takes an older theory -> identifies the parameter values and properties that recover it -> gives a dictionary in both directions.",
+   "how": "Algebraic preschemes over a field recover varieties, with classical points as closed points; adic rings recover classical completion; Chevalley's sets of local rings are matched by axioms, with 'related local rings are identical' expressing separatedness. Older results can be reused, and unnecessary hypotheses become visible.",
+   "modern_lens": "Separation by refinement of local rings is the valuative criterion.",
+   "evidence": [
+    "ega1_0_18#1",
+    "ega1_0_07#9",
+    "ega1_0_20#8",
+    "ega1_0_20#6",
+    "ega1_0_20#5"
+   ]
+  }
+ ]
+}

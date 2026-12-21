@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_23#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 186,
+ "term": "système fondamental d'Idéaux de définition (d'un préschéma formel)",
+ "move": "Single out a cofinal family of approximations, checked locally, from which the whole object can be reconstructed as a limit.",
+ "guiding_question": "Is there a family of finite approximations, compatible and cofinal, such that every question about my object can be asked level by level?",
+ "situation": "We study a space that is best understood through its finite-order thickenings rather than through its points alone. On affine pieces, the structure sheaf is recovered as a projective limit of quotients of the ring by a decreasing sequence of nilpotent-type subsheaves. For a p-adically complete ring this sequence is the powers of p, and for a subvariety it is the successive infinitesimal neighbourhoods cut out by powers of its generating functions. The aim is to write the whole space as a limit of ordinary schemes (X, O/J_λ), so that statements and constructions can be reduced level by level to usual schemes. The obstacle is that a single choice gives one finite order, and powers of one such choice do not suffice without finiteness hypotheses. Global choices of this kind may not exist. What is missing is a notion P: a property of a family of global choices, compatible across levels, that holds locally on a covering and guarantees that the object is recovered from its quotients. Determine which families have property P, and show that the resulting limit reproduces the space.",
+ "forbidden_terms": [
+  "fundamental system",
+  "système fondamental",
+  "ideal of definition",
+  "idéal de définition",
+  "formal scheme",
+  "préschéma formel",
+  "cofinal",
+  "ideal"
+ ],
+ "reference": "A formal scheme X admits a fundamental system of ideals of definition if there is a covering of X by formal affine open subsets U_a such that, for each a, the restrictions to U_a of the ideals form a fundamental system of ideals of definition of the affine formal scheme induced on U_a (EGA I, 10.3.6 and 10.5). On an affine formal scheme, a fundamental system of ideals of definition is a family of ideals of definition that is cofinal among all ideals of definition.",
+ "examples": [
+  "Spf Z_p with the family of ideals (p^n), n ≥ 0: a single chart with a cofinal family of powers of p.",
+  "Spf k[[x]] for a field k with the family (x^n): the completion of the affine line at the origin.",
+  "The completion of P^1_k along a rational point, with the global family of powers of the ideal sheaf of that point.",
+  "The completion of an affine noetherian scheme along a closed subscheme, with the powers of its defining ideal sheaf."
+ ],
+ "nonexamples": [
+  "Spec Z as an ordinary scheme: it carries no formal structure, so no family of thickenings is defined.",
+  "Spec(A/I^2) read as a formal object: only finitely many levels exist, so there is no projective limit over all orders.",
+  "A ring with a non-finitely generated ideal of definition whose ordinary powers fail to be cofinal among all such ideals."
+ ],
+ "old_notion": "A formal scheme admitting a single global ideal of definition, which is available only under noetherian-type hypotheses.",
+ "leak": []
+}

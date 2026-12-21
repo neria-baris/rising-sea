@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_08#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 214,
+ "term": "famille couvrante (dans cat(O))",
+ "move": "Rebuild a concept from the order structure it uses, discarding the underlying elements.",
+ "guiding_question": "Which structure on my parts is used by the argument, with the elements never mentioned?",
+ "situation": "Let O be an ordered set, viewed as a category with an arrow x to y whenever x is at most y. The model example is the lattice of open subsets of a space, ordered by inclusion. For such a space, sheaves are defined using only inclusions, intersections, and the way opens are gathered together, and the sheaf condition reads off structure from families of arrows with a common target. The aim is to build a topos from the lattice O alone, without points, and to recognise which topoi arise from an ordered set of opens in this way. What the construction needs is a notion P on families of arrows into a fixed target, stated entirely in the order of O, that makes the sheaf conditions meaningful and that remains stable under base change. Without P, the topos cannot be recovered as the topos of opens, and morphisms into it cannot be described as order-theoretic maps preserving finite infima and all suprema. The points of the space are unavailable in this setting, so the old pointwise formulation cannot be transported directly. One must find which feature of the order carries the exhaustion of a target by a family, and show that this feature suffices for the sheaf theory.",
+ "forbidden_terms": [
+  "covering family",
+  "famille couvrante",
+  "covering",
+  "couvrante",
+  "cover",
+  "supremum"
+ ],
+ "reference": "In the category cat(O) of an ordered set O, a family of morphisms U_i to U with common target U is called covering if U is the supremum of the U_i in O. Equivalently, U is the least upper bound of the family in the order of O.",
+ "examples": [
+  "In the subsets of {a,b} ordered by inclusion, the arrows {a} to {a,b} and {b} to {a,b} form a covering family.",
+  "In the opens of the real line, the arrows (0,1.5) to (0,2) and (1,2) to (0,2) form a covering family, since their union is (0,2).",
+  "In the chain {0 < 1}, the arrows 0 to 1 and 1 to 1 with target 1 form a covering family.",
+  "In any ordered set with a least element, the empty family with target that least element is covering."
+ ],
+ "nonexamples": [
+  "In the opens of the real line, the arrows (0,1) to (0,2) and (1,2) to (0,2): their supremum is (0,2) minus the point 1, not (0,2).",
+  "In the subsets of {a,b}, the single arrow {a} to {a,b} is not covering because the supremum of {a} is {a}.",
+  "In the chain {0 < 1 < 2}, the arrows 0 to 2 and 1 to 2: the supremum of 0 and 1 is 1, not 2."
+ ],
+ "old_notion": "Pointwise covering of a space: a family of opens is exhaustive when every point of the space lies in some member of the family.",
+ "leak": []
+}

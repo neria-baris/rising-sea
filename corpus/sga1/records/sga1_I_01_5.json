@@ -1,0 +1,35 @@
+{
+ "id": "sga1_I_01#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_I",
+ "page": 20,
+ "term": "morphisme étale (en x, et homomorphisme étale)",
+ "move": "When a candidate notion admits a counterexample in which information is lost, add the independent condition that forbids the loss, and define the notion as the conjunction of the two.",
+ "guiding_question": "My notion captures 'no extra infinitesimal directions'; which example satisfies it but is still not a local equivalence, and what continuity condition on the family would exclude it?",
+ "situation": "We study morphisms of finite-type schemes and seek a local condition P that makes a morphism behave like a local isomorphism. If a family of such maps behaves like a covering, it could carry a fundamental group. The model case is analytic: a local isomorphism of complex spaces, where the inverse function theorem makes the map locally invertible near each point. The algebraic analogue should compare the local ring of the source with that of the target at a point, and recover an isomorphism on completions when the residue fields agree. The obstruction is the normalization of an ordinary double point. Near the node it is surjective on completions yet not injective, so it is not a local isomorphism, and something must rule out this kind of surjection. We want to show that a morphism satisfying P, which is also proper and radicial, is an open immersion, and that P is preserved under composition and base change. Conditions that check only the non-infinitesimal part of the map seem insufficient. Which condition on the local rings should exclude the node while keeping the identity, open immersions and finite separable extensions? We have not yet identified a notion P that does this.",
+ "forbidden_terms": [
+  "étale",
+  "etale",
+  "morphisme étale",
+  "homomorphisme étale",
+  "étale morphism",
+  "flat",
+  "unramified",
+  "net"
+ ],
+ "reference": "A morphism of finite type f: X → Y is étale at a point x if f is flat at x and unramified at x, and f is étale if it is étale at every point of X. A local homomorphism A → B of finite type is étale if B is flat over A and unramified over A.",
+ "examples": [
+  "The identity morphism of any scheme X over itself.",
+  "An open immersion U → X of a Zariski open subscheme U of X.",
+  "Spec L → Spec K for a finite separable field extension L/K.",
+  "The map z ↦ z² on the punctured complex line G_m over C, a double covering."
+ ],
+ "nonexamples": [
+  "The closed immersion Spec k[x]/(x²) → Spec k[x]: unramified but not flat.",
+  "The normalization of the nodal cubic: unramified at the points over the node but not flat there.",
+  "The projection A¹_k → Spec k: flat but ramified, since its module of differentials is nonzero."
+ ],
+ "old_notion": "Unramified morphisms, where only the vanishing of the module of differentials at each point is required; this is too weak, since the normalization of a node satisfies it.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2611.24471_part_01#3",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 2,
+ "term": "finite symmetric tensor category",
+ "move": "Impose the finiteness conditions of the basic examples so that the auxiliary constructions exist, then track which condition each step needs.",
+ "guiding_question": "Which finiteness assumption makes my constructions exist, and is it preserved by the maps I care about?",
+ "situation": "Recall the familiar example Rep G, the category of representations of a group scheme G over a field k, which is rigid, symmetric monoidal, and well behaved for the constructions considered here. The problem is to build, from an arbitrary symmetric monoidal category C, a stable quotient on which a bijection between closed points of a target and a class of distinguished objects can be proved. Current constructions rely on a stable category and on a bounding lemma, and both use a notion P that Rep G possesses but that a general category may lack. Without P, the stable category is not available and no bound on the size of the target is known. One wants to determine which part of the hypothesis each step truly uses, and whether P is preserved when passing along surjective semi-exact functors. The goal is to prove that under the weakest form of P the bijection holds, and that for each realised closed point the target admits a concrete description, which would yield the desired result in characteristic zero for Tannakian categories. What is missing is a formulation of P that is both sufficient for the constructions and stable under the relevant functors.",
+ "forbidden_terms": [
+  "finite",
+  "finiteness",
+  "finitely many",
+  "enough projectives",
+  "projective objects",
+  "catégorie finie",
+  "tensorielle symétrique finie",
+  "finie"
+ ],
+ "reference": "A symmetric tensor category C is called finite if it has finitely many simple objects and enough projective objects. Equivalently, C is finite when its set of isomorphism classes of simple objects is finite and every object admits a surjection from a projective object.",
+ "examples": [
+  "Rep(G) for G a finite group scheme over an algebraically closed field: finitely many simples and enough projectives.",
+  "Rep(Z/2) over C in characteristic 0: two simple objects and semisimple, hence enough projectives.",
+  "Rep(Z/p) over an algebraically closed field of characteristic p: one simple object, with the regular representation as a projective cover of the trivial object.",
+  "Rep(mu_p) over an algebraically closed field of characteristic p: diagonalizable, with finitely many simples and enough projectives."
+ ],
+ "nonexamples": [
+  "Rep(G_m) over C: simples are characters indexed by Z, so there are infinitely many simple objects.",
+  "Rep(SL_2) over C: infinitely many simple objects, one for each nonnegative highest weight.",
+  "Rep(G_a) over a field of characteristic 0: only the trivial simple object, but no enough projectives since the unipotent group admits no projective covers."
+ ],
+ "old_notion": "",
+ "leak": []
+}

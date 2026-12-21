@@ -1,0 +1,34 @@
+{
+ "id": "sga1_XI_03#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 252,
+ "term": "homomorphisme de Frobenius",
+ "move": "Find an endomorphism of a well-understood group whose kernel is the coefficient group wanted, and read the classification from the long exact sequence.",
+ "guiding_question": "Can I present the coefficients I care about as the fixed points or kernel of a self-map on an object whose cohomology I can already compute?",
+ "situation": "Over a base scheme S of characteristic p, one wants to classify principal covers with group Z/p. Kummer theory handles cyclic covers of order n through the multiplicative group and the exact sequence whose kernel is mu_n, but when p is the characteristic that sequence degenerates: mu_p is infinitesimal and carries no information about Z/p. The model case is Artin-Schreier theory over a field, where cyclic extensions of degree p are given by equations x^p - x = a, and the solutions form a torsor under the constant group Z/p. The goal is a replacement exact sequence valid over arbitrary bases of characteristic p, in which the constant group Z/p appears as the kernel of a map between sheaves whose cohomology is computable. Equivalently, one seeks a notion P attached to an additive object already understood, such that the coefficients of interest arise as its fixed points or kernel. The missing ingredient is this notion P, which must be compatible with base change and must yield H^1(S, Z/p) in terms of coherent cohomology of the structure sheaf together with the action of P.",
+ "forbidden_terms": [
+  "Frobenius",
+  "homomorphisme de Frobenius",
+  "Frobenius homomorphism",
+  "Frobenius endomorphism",
+  "p-th power",
+  "endomorphism of Ga",
+  "Ga"
+ ],
+ "reference": "For an F_p-scheme S, the map Ga_S -> Ga_S sending a section x of the structure sheaf O_S to x^p is a homomorphism of S-group schemes, called the Frobenius homomorphism F. It is defined for every S-prescheme that is a base change of a prescheme over F_p, and it is additive because (x+y)^p = x^p + y^p in characteristic p.",
+ "examples": [
+  "Ga over F_p: the map x -> x^p, which is the identity on F_p-points.",
+  "Ga over F_p[t]: the map x -> x^p, a group endomorphism whose kernel is the constant group Z/p.",
+  "Ga over F_q with q a power of p: the map x -> x^p, a group endomorphism that is not an isomorphism.",
+  "Ga over Spec of a perfect field of characteristic p: the map x -> x^p, a group endomorphism with trivial kernel on points over a field."
+ ],
+ "nonexamples": [
+  "Ga over Q: x -> x^p is not additive, since (x+y)^p differs from x^p + y^p.",
+  "Ga over F_p: x -> x+1 is a translation, not a group homomorphism.",
+  "Gm over F_p: x -> x^p is a homomorphism of multiplicative groups, not of the additive group Ga."
+ ],
+ "old_notion": "The multiplicative Kummer isogeny x -> x^n on Gm with kernel mu_n, which fails to give Z/p-covers when p is the characteristic because mu_p is infinitesimal.",
+ "leak": []
+}

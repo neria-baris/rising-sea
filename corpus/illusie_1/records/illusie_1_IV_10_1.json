@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_IV_10#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 82,
+ "term": "cône de u",
+ "move": "Form a homotopy-invariant quotient by first embedding the source functorially into a contractible object and then taking the ordinary pushout.",
+ "guiding_question": "Which replacement of my map makes the naive quotient invariant, and can the replacement be chosen functorially?",
+ "situation": "Let A be a simplicial ring and consider the derived category D(A) of A-modules. One wants a family of triangles in D(A) that behaves like the exact triangles of classical homological algebra, with each triangle determined by a single morphism. For ordinary chain complexes over a ring, the model case is well understood: a morphism of complexes comes with a third object that sits in a sequence with its source and target, and this sequence is compatible with quasi-isomorphisms. Over a simplicial base, the obvious attempt fails. Taking the naive quotient of the target by the image of the source is not invariant under quasi-isomorphism once the morphism is not injective, so it represents the wrong homotopy type. What is known is that every module admits a functorial embedding into a contractible module, which suggests replacing the morphism before taking a quotient. What is missing is a notion P that assigns to each morphism a canonical object of D(A), independent of choices, that agrees with the naive construction when the morphism is injective and recovers the classical third term in the classical case. One aims to show that the resulting triangles satisfy the expected axioms and that the construction is functorial in the morphism.",
+ "forbidden_terms": [
+  "cône de u",
+  "cône",
+  "cone",
+  "mapping cone",
+  "cocartesian",
+  "pushout"
+ ],
+ "reference": "For a morphism u: E→F of A-modules, C(u) is the A-module obtained as the pushout of u along the canonical map E→ΣE, where ΣE is the suspension of E. Equivalently, C(u) is the cokernel of the diagonal map E→ΣE⊕F, so that 0→E→ΣE⊕F→C(u)→0 is exact. The assignment u↦C(u) is functorial in u.",
+ "examples": [
+  "u = id_E: E→E, with C(u) ≅ ΣE",
+  "u: 0→F, the zero map from the zero module, with C(u) ≅ F",
+  "u: E→0, the zero map to the zero module, with C(u) ≅ ΣE"
+ ],
+ "nonexamples": [
+  "The naive quotient F/u(E) of a non-injective u, which is not invariant under quasi-isomorphism",
+  "The kernel ker(u) ⊂ E, which is a submodule of the source rather than a construction from the target",
+  "The image u(E) ⊂ F, which lies in the same exact sequence but is not the third term"
+ ],
+ "old_notion": "The naive quotient F/u(E), i.e. the cokernel of u, which is correct only when u is injective.",
+ "leak": []
+}

@@ -1,0 +1,280 @@
+{
+ "dates": [
+  {
+   "item": "Main theorem (Riemann hypothesis part of the Weil conjectures, Thm 1.6 / Lemma 1.7) proved by Deligne in the first half of 1973. The text says the result of §3 was 'catalysed' by reading Rankin 1939.",
+   "source": "cited (text, §3) + period knowledge (dating)"
+  },
+  {
+   "item": "Text follows six lectures given at Cambridge, July 1973. N. Katz's notes were used.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Manuscript received 20 September 1973.",
+   "source": "cited (end of bibliography)"
+  },
+  {
+   "item": "Published in Publ. Math. IHÉS 43 (1974), pp. 273-307.",
+   "source": "cited (title page)"
+  },
+  {
+   "item": "A sequel is announced: refinements of the intermediate results and hard Lefschetz. It appeared as 'La conjecture de Weil II', Publ. Math. IHÉS 52 (1980), circulated from about 1978.",
+   "source": "cited (announcement) + period knowledge (dates of Weil II)"
+  },
+  {
+   "item": "Underlying seminars: SGA 4 (1963-64; LNM 1972-73), SGA 5 (1965-66; circulated by IHÉS, 'definitive version' not yet published, later LNM 589, 1977), SGA 7 I (1967-69, LNM 288, 1972) and SGA 7 II (Deligne-Katz, LNM 340, 1973).",
+   "source": "cited (bibliography) + period knowledge (seminar years)"
+  }
+ ],
+ "available": [
+  {
+   "item": "Étale cohomology (SGA 4). Used for: H^i (VII); compactly supported H^i_c (XVII 5.1); finiteness (XIV 1, XVII 5.3); cohomological dimension and vanishing beyond 2 dim X (X); Poincaré duality (XVIII 3.2.5). Proved for torsion sheaves and extended to Q_l-sheaves by formal limits.",
+   "source": "cited"
+  },
+  {
+   "item": "Constructible Q_l-sheaves (SGA 5 VI). The equivalence between lisse ('constant tordu') Q_l-sheaves on connected X and continuous finite-dimensional l-adic representations of pi_1(X, x-bar) (1.9 b). Comparison with local systems over C (1.9 c).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck–Lefschetz trace formula for Frobenius on H^*_c (non-proper case, using dF = 0) and the resulting cohomological formula Z = prod det(1 - F^* t, H^i_c)^((-1)^(i+1)). Also the analogous formula for L-functions of Q_l-sheaves.",
+   "source": "cited (Grothendieck, Bourbaki 279, Dec 1964; SGA 5)"
+  },
+  {
+   "item": "Comparison between the geometric Frobenius endomorphism F, the arithmetic Frobenius substitution phi in Gal, and the Frobenius at closed points F_x (1.4, 1.11, 1.15).",
+   "source": "cited (SGA 5 XV §§1-2)"
+  },
+  {
+   "item": "Poincaré duality in the form (2.12) for j_* of a tamely ramified sheaf on a curve. Obtained from SGA 4 XVIII by a local computation, or transcendentally by lifting to characteristic 0.",
+   "source": "cited (SGA 4 XVIII; SGA 5 definitive version)"
+  },
+  {
+   "item": "Lefschetz theory in étale cohomology: Lefschetz pencils and their existence after re-embedding; the local Picard–Lefschetz formula (SGA 7 XIV 3.2, XIII-XV); global theory with vanishing cycles, the Leray spectral sequence of the blown-up pencil X~ -> D, and the vanishing part E with its orthogonal (SGA 7 XVII); irreducibility of monodromy on E/(E ∩ E^perp) (SGA 7 XVIII).",
+   "source": "cited"
+  },
+  {
+   "item": "Lefschetz's classical topological theory of pencils and vanishing cycles (L'analysis situs et la géométrie algébrique, 1924).",
+   "source": "cited"
+  },
+  {
+   "item": "Rankin's 1939 method for bounding Ramanujan's tau(n). It studies tensor squares and powers of the associated Dirichlet series, whose coefficients are positive, and locates their poles. This is the model for Lemma 3.3 (the log derivative of the L-function of the 2k-th tensor power has positive rational coefficients).",
+   "source": "cited"
+  },
+  {
+   "item": "Weil's 1949 statement of the conjectures (rationality, functional equation, Riemann hypothesis, Betti numbers) and his proof for curves and abelian varieties via Castelnuovo/Rosati positivity.",
+   "source": "cited ([4]) + period knowledge (proof for curves, 1940-48)"
+  },
+  {
+   "item": "Dwork's p-adic proof of rationality (1960). Dwork's cohomological interpretation and functional equation for smooth projective hypersurfaces.",
+   "source": "cited (text, 1.2)"
+  },
+  {
+   "item": "Crystalline cohomology of Grothendieck–Berthelot. Monsky–Washnitzer ideas and Lubkin's p-adic Weil cohomology (1968).",
+   "source": "cited (text, 1.2); Berthelot's thesis LNM 407 (1974) is period knowledge"
+  },
+  {
+   "item": "Elementary tools from the text itself: the identity d/dt log det(1 - Ft, V)^(-1) = sum Tr(F^n, V) t^(n-1); Hankel-determinant criterion for rationality of a power series; Fatou's lemma on rational power series with integer coefficients; Gauss's lemma.",
+   "source": "cited (text, 1.5.3 and proof of 1.7 ⇒ 1.6)"
+  },
+  {
+   "item": "Landau/Pringsheim principle: a power series or Dirichlet series with positive coefficients has a singularity at the real point of its circle or line of convergence. This, with positivity in Lemma 3.3, gives the 'fundamental estimate' from poles.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kazhdan–Margulis-type argument: a subgroup of Sp containing enough transvections (Picard–Lefschetz) and acting irreducibly has open closure. Used for hypothesis (ii) of 3.2, via 5.10.",
+   "source": "period knowledge (used in §5; cf. SGA 7)"
+  },
+  {
+   "item": "SGA 1: the étale fundamental group, Galois categories and specialization of pi_1. Needed for 1.9 b and for the arithmetic vs geometric pi_1 exact sequence.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Proper and smooth base change (SGA 4 XII, XVI) and Artin's comparison theorem with classical cohomology (SGA 4 XI, XVI). Needed for R^n f_* to be a local system on U and for transferring Lefschetz's topology.",
+   "source": "period knowledge (contained in SGA 4)"
+  },
+  {
+   "item": "Grothendieck–Ogg–Shafarevich Euler characteristic formula and Swan conductors. Grothendieck's l-adic local monodromy theorem (quasi-unipotence, SGA 7 I).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's standard conjectures (1968-69), which would imply RH via a Hodge-index positivity. Deligne's proof deliberately bypasses them.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's Kähler analogue (1960): for a polarized endomorphism of a compact Kähler manifold, eigenvalues on H^i have absolute value q^(i/2), proved via Hodge–Riemann positivity.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Earlier special cases: Hasse (elliptic curves, 1933); Weil (curves, abelian varieties); Lang–Weil estimates (1954); Stepanov–Bombieri elementary proof for curves (1969-73); Deligne's proof for K3 surfaces via Kuga–Satake (1972).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne's 1969 reduction of the Ramanujan–Petersson conjecture to Weil's conjectures for Kuga–Sato varieties (Bourbaki 355). Applied in §8.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne's Hodge theory II/III (1971-74): weights in characteristic 0, motivated by the Weil-conjecture philosophy of weights.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures. Rationality (Dwork 1960; Grothendieck 1964) and functional equation (Grothendieck) were already known. The remaining open part was the Riemann hypothesis |alpha| = q^(i/2) for eigenvalues of Frobenius on H^i of smooth projective varieties.",
+   "source": "cited ([4], 1.2, 1.6)"
+  },
+  {
+   "item": "Independence of l and integrality of the characteristic polynomials of Frobenius on each H^i. Here this is derived from RH (1.7 ⇒ 1.6), not from motives.",
+   "source": "cited (1.6, 1.7)"
+  },
+  {
+   "item": "The Ramanujan–Petersson conjecture |tau(p)| <= 2 p^(11/2) and its analogues for higher weight. Rankin's paper on tau(n) is the catalyst for §3, and §8 gives 'first applications'.",
+   "source": "cited ([3], §8) + period knowledge (Deligne 1969 reduction)"
+  },
+  {
+   "item": "Hard Lefschetz in characteristic p, announced as an application of the sequel.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Need for a Weil cohomology in characteristic p with the full formalism (finiteness, duality, trace formula, Lefschetz pencils). This is the l-adic program of SGA 4/5/7, and the p-adic rivals of Dwork, Monsky–Washnitzer, Lubkin and Berthelot.",
+   "source": "cited (1.2, 1.3)"
+  },
+  {
+   "item": "Grothendieck's program to prove RH via the standard conjectures, which stalled on Hodge-index positivity in characteristic p. This created the need for a positivity substitute: Rankin's tensor-power trick plus large monodromy.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Estimates for exponential sums (Kloosterman sums, sums over complete intersections) and point counts on varieties over finite fields.",
+   "source": "period knowledge (subject of §8 and of SGA 4½)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Number fields vs function fields: the Hasse–Weil zeta of a scheme of finite type over Z specializes to Riemann's zeta for Spec Z, and to Z(X; t) with t = q^(-s) over F_q. RH for varieties over F_q is the analogue of the classical RH.",
+   "source": "cited (1.1)"
+  },
+  {
+   "item": "Topology vs algebra: Lefschetz's complex-topological theory of pencils, vanishing cycles and Picard–Lefschetz monodromy is transported to étale cohomology. Lefschetz's fixed-point formula becomes the trace formula for Frobenius.",
+   "source": "cited ([2], SGA 7, 1.5)"
+  },
+  {
+   "item": "Galois representations vs local systems: lisse Q_l-sheaves correspond to l-adic representations of pi_1. Over C, constructible Q_l-sheaves are made of Z_l-local systems on strata.",
+   "source": "cited (1.9 b, c)"
+  },
+  {
+   "item": "Modular forms vs l-adic sheaves: Rankin's method for Dirichlet series of cusp forms (squaring, positivity, location of poles) is transported to L-functions of tensor powers of a symplectic local system on a curve.",
+   "source": "cited ([3], §3)"
+  },
+  {
+   "item": "Poincaré duality vs functional equation: duality on H_c and H, and a symplectic form on a sheaf of weight beta with values in Q_l(-beta), play the role of the functional equation and unitarity.",
+   "source": "cited (§2, 3.2(i))"
+  },
+  {
+   "item": "Frobenius eigenvalues vs Hodge theory: 'weight' as absolute value of Frobenius corresponds to Hodge weight. RH corresponds to Hodge–Riemann positivity and Serre's Kähler analogue. Deligne's mixed Hodge theory was explicitly built on this analogy.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Arithmetic vs geometric monodromy: Frobenius elements in the arithmetic pi_1 are controlled by the Zariski closure of the geometric monodromy group (here, open in Sp). This is a precursor of Chebotarev/equidistribution reasoning.",
+   "source": "cited (3.2(ii)) + period knowledge"
+  },
+  {
+   "item": "Grothendieck's function-sheaf dictionary: a Q_l-sheaf on X_0 corresponds to the function x -> Tr(F_x) on rational points, and cohomological operations correspond to operations on functions.",
+   "source": "period knowledge (formalized in SGA 4½, 1977)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Weil II: mixed and pure Q_l-sheaves; stability of mixedness under f_!, Rf_*, duality and tensor; semicontinuity of weights; hard Lefschetz in char p; equidistribution theorem.",
+   "appeared": "Deligne, Publ. IHÉS 52 (1980)",
+   "reveals": "The pointwise definition of weight (3.1: absolute values of Frobenius eigenvalues at closed points) is the right one because it is checkable on closed points, multiplicative under tensor, and compatible with duality. The curve-plus-pencil argument of Weil I is really a statement about how weights behave under Rf_!. Tool suggested: define a property by Frobenius traces at closed points, then prove it is preserved by the six operations."
+  },
+  {
+   "item": "Perverse sheaves and the decomposition theorem (BBD).",
+   "appeared": "Beilinson–Bernstein–Deligne–(Gabber), Astérisque 100 (1982)",
+   "reveals": "Purity is the engine behind semisimplicity and the decomposition theorem, which are proved over F_q via weights and then transferred to C. Weights are the char-p substitute for Hodge-theoretic positivity. This explains why Deligne's route avoids the standard conjectures."
+  },
+  {
+   "item": "Laumon's proof of Weil II via the l-adic Fourier transform and stationary phase.",
+   "appeared": "Laumon, Publ. IHÉS 65 (1987)",
+   "reveals": "The positivity and pole-location step of §3 can be replaced by harmonic analysis on sheaves (Fourier–Deligne transform). Sharper tool: transforms that preserve purity reduce general estimates to curves and to dimension counts."
+  },
+  {
+   "item": "Function-sheaf dictionary and trace functions; Katz's monodromy computations; Katz–Sarnak.",
+   "appeared": "SGA 4½ (1977); Katz, Gauss Sums, Kloosterman Sums and Monodromy Groups (1988); Katz–Sarnak (1999)",
+   "reveals": "The hypotheses of 3.2 (symplectic form, monodromy open in Sp, rational traces) are a 'big monodromy' principle. Moments of Frobenius traces, controlled through tensor powers, compute the Zariski closure of monodromy. Rankin's trick is a moment method."
+  },
+  {
+   "item": "Tensor-power ('amplification') trick as a general principle.",
+   "appeared": "folklore; e.g. Tao's exposition of the tensor power trick (2008)",
+   "reveals": "Why §§3 and 7 work: a bound with a constant loss on V^(⊗k), or on X^k, gives |alpha|^k <= C q^(k(w/2) + c), so the loss disappears as k -> ∞. Weak bounds plus tensor powers give sharp bounds. This is a reusable way to upgrade inequalities."
+  },
+  {
+   "item": "L. Lafforgue's Langlands correspondence for GL_n over function fields. Drinfeld's existence of l-adic companions.",
+   "appeared": "Lafforgue, Invent. Math. 147 (2002); Drinfeld, Moscow Math. J. (2012)",
+   "reveals": "Deligne's Weil II conjecture holds: every irreducible lisse sheaf with finite-order determinant is pure and has companions for all l. This explains the 'independence of l' that Weil I extracts from RH (1.7 ⇒ 1.6). Purity is automorphic in origin."
+  },
+  {
+   "item": "p-adic analogues: Katz–Messing (1974) consequences for crystalline cohomology; Kedlaya's p-adic Weil II for overconvergent F-isocrystals (2006); rigid cohomology.",
+   "appeared": "1974-2006",
+   "reveals": "The proof structure (curves, Lefschetz pencils, tensor powers, duality) is formal enough to run in any cohomology with a six-functor formalism and Frobenius. RH is a property of the formalism, not of l-adic coefficients specifically."
+  },
+  {
+   "item": "Pro-étale and condensed formalisms.",
+   "appeared": "Bhatt–Scholze, 'The pro-étale topology for schemes' (2015); Clausen–Scholze condensed mathematics (2019 onward)",
+   "reveals": "Bibliographic note A says Q_l-sheaves are obtained by 'formal passages to the limit' from torsion sheaves. Pro-étale and condensed theories make Q_l-sheaves honest sheaves with topological coefficients. This explains why these limits behave well and suggests defining continuous coefficients directly rather than as pro-systems."
+  },
+  {
+   "item": "Motivic viewpoint: weights as a motivic grading; Jannsen's semisimplicity of numerical motives; Tate and Hodge standard conjectures.",
+   "appeared": "Grothendieck (1960s, motives); Jannsen, Invent. Math. 107 (1992)",
+   "reveals": "RH says the Frobenius of a motive of weight i is a q-Weil number of weight i. Integrality and l-independence are shadows of a Q-structure. Weil I obtains these without motives by proving a weight-detecting inequality."
+  },
+  {
+   "item": "Saito's mixed Hodge modules; de Cataldo–Migliorini's Hodge-theoretic proof of the decomposition theorem.",
+   "appeared": "Saito (1988-90); de Cataldo–Migliorini (2005)",
+   "reveals": "This makes the weight / Hodge analogy precise. Pure sheaves correspond to polarizable Hodge modules, and the symplectic form in 3.2(i) corresponds to a polarization. Positivity in Hodge theory and tensor-power positivity in Weil I play the same role."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "A. Grothendieck, 'Formule de Lefschetz et rationalité des fonctions L', Séminaire Bourbaki 279 (Dec 1964)",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4, Théorie des topos et cohomologie étale des schémas (Artin, Grothendieck, Verdier; 1963-64; LNM 269, 270, 305)",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 5, Cohomologie l-adique et fonctions L (1965-66; circulated by IHÉS)",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 7 I, Groupes de monodromie en géométrie algébrique (Grothendieck; LNM 288)",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 7 II (Deligne–Katz; LNM 340), which contains the Lefschetz pencil theory: XIII-XV, XVII, XVIII",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1, Revêtements étales et groupe fondamental (1960-61)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 2, Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (1962)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA (Grothendieck–Dieudonné, 1960-67), the scheme-theoretic foundations",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Standard conjectures on algebraic cycles' (Bombay 1968 / 1969)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne, 'Formes modulaires et représentations l-adiques', Séminaire Bourbaki 355 (1969)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne, 'Théorie de Hodge II' (Publ. IHÉS 40, 1971) and 'La conjecture de Weil pour les surfaces K3' (Invent. Math. 15, 1972)",
+   "source": "period knowledge"
+  }
+ ]
+}

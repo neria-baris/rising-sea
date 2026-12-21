@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_06#7",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 200,
+ "term": "famille conservative de points",
+ "move": "Name the joint-detection property of a family of probes and use it as the hypothesis.",
+ "guiding_question": "Which family of test cases is enough to decide the statements I care about?",
+ "situation": "Let E be a Grothendieck topos, and suppose we wish to probe its objects through a collection of distinguished points. On a topological space X, sheaves are compared stalk by stalk: a morphism of sheaves is invertible exactly when it is invertible at every stalk, and for the étale topology of a scheme one geometric point above each scheme point already suffices. Arguments of this kind reduce questions about sheaves to pointwise questions about sets. On an arbitrary topos this reduction is not automatic, because a chosen collection of points might fail to distinguish objects that really differ. For instance, the closed point of the Sierpiński space cannot see a morphism of sheaves that is nontrivial only on the open point. The goal is to determine which collections of points allow statements such as equality, monomorphism, epimorphism, or initiality of objects to be checked on fibres. What is missing is a notion P, attached to a collection of points of E, that is strong enough to make such checks valid for every topos and that can be verified in concrete cases.",
+ "forbidden_terms": [
+  "famille conservative",
+  "conservative family",
+  "conservative",
+  "conservatif",
+  "fibre functor",
+  "family of points"
+ ],
+ "reference": "A family (p_i : P → E)_{i∈I} of points of the topos E is conservative if the associated fibre functors F ↦ p_i^*(F) jointly reflect isomorphisms. Equivalently, a morphism u in E is an isomorphism if and only if p_i^*(u) is an isomorphism for every index i ∈ I.",
+ "examples": [
+  "Sheaves on a topological space X with the family of all its points x ∈ X, whose fibre functors are the stalk functors.",
+  "The étale topos of a scheme with one geometric point over each scheme point.",
+  "The classifying topos of a finite group G with its single point, whose fibre functor is the forgetful functor to sets.",
+  "The topos Set with its single identity point."
+ ],
+ "nonexamples": [
+  "Sheaves on the Sierpiński space with only its closed point: a morphism nontrivial on the open point can be invertible on the closed stalk.",
+  "The étale topos of a discrete valuation ring with only its closed point, which misses the generic fibre entirely.",
+  "The topos Set with the empty family of points, since a non-invertible map of sets is detected by no point."
+ ],
+ "old_notion": "A single point whose fibre functor reflects isomorphisms, a stronger requirement that fails on many toposes.",
+ "leak": []
+}

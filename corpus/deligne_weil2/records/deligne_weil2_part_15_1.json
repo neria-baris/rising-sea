@@ -1,0 +1,32 @@
+{
+ "id": "deligne_weil2_part_15#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": 113,
+ "term": "complexe potentiellement pur",
+ "move": "Replace a hypothesis that cannot be formulated on the given object by the existence of a model on which it can, provided the conclusion descends from the model.",
+ "guiding_question": "Can the strong hypothesis my proof needs be required only of some presentation of the object, if the conclusion does not depend on the presentation?",
+ "situation": "Let f: X → S be a proper morphism over the henselization S of a curve over a finite-type Z[1/N]-scheme, with closed fibre X_s and generic fibre X_η. For a complex K in the bounded derived category of X, one asks when the specialization map from the cohomology of the special fibre to the cohomology of the generic fibre, restricted to invariants under local monodromy, is surjective. The model example is a proper degenerating family over a small disc, where the local invariant cycle theorem gives this surjectivity for coefficients in a fixed sheaf. The goal is to extend this statement to arbitrary complexes K satisfying a notion P, over any algebraically closed field, so that the rest of the argument can proceed geometrically on hyperplane sections and pencils. The difficulty is that over a strictly local base on an algebraically closed field there is no arithmetic structure to use, so a hypothesis stated on the object K itself has no meaning. One must find a condition of this kind that is strong enough to force surjectivity and that is preserved by the operations used in the proof. Determine a notion P that meets these requirements, prove the surjectivity theorem for complexes satisfying P, and verify that P behaves well under base change and restriction to closed subschemes.",
+ "forbidden_terms": [
+  "potentially pure",
+  "potentiellement pur",
+  "pure complex",
+  "purity",
+  "pure",
+  "weights"
+ ],
+ "reference": "A complex K in D^b(X), for a proper morphism f: X → S with S the henselization of a curve over a finite-type Z[1/N]-scheme, is potentially pure if the pair (X/S, K) arises from an arithmetic situation consisting of a geometric generic point of an integral base, a smooth curve S_0 with a section, a proper morphism X_0 → S_0, and a pure complex K_0 on X_0. Equivalently, (X/S, K) is obtained from these data by base change along the chosen generic point.",
+ "examples": [
+  "The constant sheaf Q_l on X, when X is the base change of a smooth proper scheme over a finite field from the spreading-out data.",
+  "The pushforward of a pure complex K_0 on a proper smooth family X_0 → S_0 over a curve over a finite field, base changed to S.",
+  "The dualizing complex of a proper smooth X over S, arising from a smooth proper model X_0 over S_0.",
+  "The intersection complex of an integral proper variety that admits a spreading-out with pure intersection cohomology."
+ ],
+ "nonexamples": [
+  "A complex on X over a field that is not finitely generated over Z[1/N], so that no finite-type arithmetic model exists.",
+  "A complex on a non-proper family over S, for which no proper morphism X_0 → S_0 compatible with the given data can be arranged."
+ ],
+ "old_notion": "A pure complex over a finite field, which is a stronger notion that requires a Frobenius action and therefore cannot be stated over an algebraically closed field.",
+ "leak": []
+}

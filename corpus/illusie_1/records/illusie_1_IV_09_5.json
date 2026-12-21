@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_09#5",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 74,
+ "term": "quasi-isomorphisme (de A-modules, A-algèbres, A-algèbres/B)",
+ "move": "Define equivalences of structured objects as those whose underlying unstructured map is an equivalence.",
+ "guiding_question": "Can sameness for my structured objects be tested on a simpler underlying object where it is already understood?",
+ "situation": "Let A be a simplicial ring in a topos, and consider the categories of A-modules, A-algebras, and A-algebras over a fixed base B. In each category one wants to invert a class of arrows in order to build a derived category with a calculus of fractions. The model case is the class of maps of chain complexes that induce isomorphisms on homology, where the theory is well understood and yields a calculus of fractions in the derived category of modules. For algebras, there is no linear homology attached to the algebra itself, so no direct analogue of that homology criterion is available. What one wants is a notion P of arrow among these structured objects, stable under the operations needed for fractions, that can be checked without using the algebraic operations at all. The task is to find a criterion, stated in terms of the structured arrow, that decides when P holds, and to prove that P produces the calculus of fractions in the derived setting, even when the topos has no enough points. At present, P is undefined for algebras, and the existing theory covers only modules.",
+ "forbidden_terms": [
+  "quasi-isomorphisme",
+  "quasi-isomorphism",
+  "quasi-iso",
+  "weak equivalence",
+  "forgetful",
+  "underlying"
+ ],
+ "reference": "A morphism in A-Mod, A-Alg, or A-Alg/B is called a quasi-isomorphisme (quasi-isomorphism) if the morphism of simplicial sheaves of sets underlying it is a quasi-isomorphism, that is, it induces isomorphisms on the sheaves of homotopy groups π_n for all n and at every base point. The condition is tested on the underlying simplicial sheaf of sets after forgetting the algebraic structure, and it does not require any linear homology of the structured object.",
+ "examples": [
+  "A map of simplicial A-modules that induces isomorphisms on all homotopy sheaves, such as a free resolution P → M of an A-module M.",
+  "A map of simplicial A-algebras from a cofibrant replacement of an A-algebra to that algebra, when its underlying simplicial sheaf map is a homotopy isomorphism.",
+  "The identity morphism of any object of A-Alg/B.",
+  "A map of simplicial A-algebras over B that is an isomorphism on π_0 and all higher π_n of the underlying simplicial sheaves."
+ ],
+ "nonexamples": [
+  "A surjection of A-modules M → N with nonzero kernel, which fails to be an isomorphism on π_1 of the underlying simplicial sheaves.",
+  "The inclusion A → A[x] of A-algebras, which is an isomorphism on π_0 but not on the higher homotopy sheaves.",
+  "The map of discrete rings k → k[ε]/(ε²), which fails to be an isomorphism on π_0 of the underlying sheaves."
+ ],
+ "old_notion": "A morphism of A-modules inducing isomorphisms on the homology of the underlying complexes of modules, which has no analogue for A-algebras.",
+ "leak": []
+}

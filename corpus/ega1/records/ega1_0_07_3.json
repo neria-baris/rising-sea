@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_07#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 59,
+ "term": "morphisme fidèlement plat d'espaces annelés",
+ "move": "Combine a local good-behaviour condition with surjectivity to obtain a map along which truth can be tested.",
+ "guiding_question": "Along which changes of viewpoint can a property be checked without losing or inventing information?",
+ "situation": "Let f: X → Y be a morphism of ringed spaces, and consider the pullback functor f* on sheaves of modules. For some morphisms, one can decide whether a module on Y vanishes by inspecting its pullback to X. This works for a disjoint union of open sets whose union reaches all of Y, and for the inclusion of a field into a finite extension of that field. The goal is to isolate a class of morphisms, defined by a notion P, along which every property of modules on Y can be tested after pullback without losing or inventing information. Other morphisms fail this test. An open immersion that omits a region of Y loses everything supported there, and the inclusion of a closed point into the affine line also loses information. It is unclear which combination of covering the target and local behaviour of the pullback is required, and whether notion P survives composition and base change. Known test cases include the identity map and the map Spec A[t] → Spec A. What is missing is a single criterion that separates the good morphisms from these near misses.",
+ "forbidden_terms": [
+  "faithfully flat",
+  "faithful flatness",
+  "fidèlement plat",
+  "flat",
+  "faithful",
+  "surjective"
+ ],
+ "reference": "A morphism f: X → Y of ringed spaces is faithfully flat if f is surjective on underlying topological spaces and, for every point x of X, the stalk O_{X,x} is a faithfully flat module over O_{Y,f(x)}. Equivalently, the local ring map at each point is flat and faithful, and the image of f covers all of Y.",
+ "examples": [
+  "Disjoint union of open subsets ⊔U_i → Y whose images cover Y, with each U_i → Y an open immersion.",
+  "Spec L → Spec K for a finite field extension K ⊂ L.",
+  "Spec A[t] → Spec A for a commutative ring A.",
+  "The identity morphism of any ringed space."
+ ],
+ "nonexamples": [
+  "Open immersion U → Y with U a proper open subset of Y: it misses the points of Y outside U.",
+  "Closed point inclusion Spec k → Spec k[t] for a field k: not surjective, and the stalk k is not flat over k[t] localized at (t).",
+  "Spec k[t]/(t^2) → Spec k[t]: the image is the closed subscheme V(t), so it misses the generic points, and the stalks are not flat."
+ ],
+ "old_notion": "Flat morphism of ringed spaces: stalkwise flatness without the surjectivity requirement.",
+ "leak": []
+}

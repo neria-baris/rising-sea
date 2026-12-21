@@ -1,0 +1,33 @@
+{
+ "id": "fga_2part_03#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 19,
+ "term": "point géométrique",
+ "move": "Redefine a point as a map from a test object chosen so that the structure splits completely over it, making the fibre a plain set.",
+ "guiding_question": "What kind of probe should count as a point, so that the fibres over it are simple enough to be compared with a familiar theory?",
+ "situation": "Let X be a connected scheme, and consider its finite étale coverings. The aim is to build a fundamental group of X that classifies these coverings, in the way the fundamental group of a topological space is built from coverings over a base point. In topology, the base point has a finite fibre on which the fundamental group acts, and the fibre functor is what makes covering theory work. For a scheme, the naive analogue fails: an ordinary point x of X has a residue field that need not be rich enough, so the set of points of a covering lying over x has the wrong cardinality and does not behave like a topological fibre. Galois theory suggests that passing to a suitable extension of the residue field, in which every polynomial splits into linear factors, restores the correct count. What is missing is a notion P, a kind of probe into X whose fibres are finite and comparable with the classical theory. Once such a P is available, one would want to show that the resulting fibre functor determines the fundamental group up to canonical isomorphism, and that changing the probe changes the group only up to inner automorphism when X is connected. The difficulty is to choose P so that it is general enough to detect all coverings and simple enough to compute with.",
+ "forbidden_terms": [
+  "geometric point",
+  "point géométrique",
+  "geometric points",
+  "algebraically closed",
+  "algebraic closure",
+  "closed field"
+ ],
+ "reference": "A geometric point of a scheme X is a morphism a: Spec Ω → X, where Ω is an algebraically closed field. Its image x = a(·) is a point of X, and Ω is an extension of the residue field of x, so that a is a point of X together with a chosen algebraically closed extension of its residue field.",
+ "examples": [
+  "a: Spec C → Spec Z[i] given by the embedding of Z[i] into C, a point over the prime (2) with Ω = C",
+  "the map Spec k̄ → Spec k for a field k, where k̄ is an algebraic closure of k",
+  "a: Spec C̄(t) → A¹_C at the generic point, with Ω the algebraic closure of C(t)",
+  "a: Spec F̄_p → Spec F_p, the canonical point of a finite field"
+ ],
+ "nonexamples": [
+  "Spec Q → Spec Z, where Q is a field but not algebraically closed",
+  "Spec Z_(p) → Spec Z, where the source is a local ring but not an algebraically closed field",
+  "Spec R → A¹_C at a real point, where R is not algebraically closed"
+ ],
+ "old_notion": "an ordinary point of the scheme, i.e. a prime ideal, with its possibly non-algebraically-closed residue field",
+ "leak": []
+}

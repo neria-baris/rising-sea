@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_01#13",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 114,
+ "term": "topologie canonique",
+ "move": "Define the extremal structure for which a prescribed family of objects keeps the desired property.",
+ "guiding_question": "What is the strongest condition I can impose while all my basic examples still satisfy it?",
+ "situation": "Let C be a category with hom-sets in a fixed universe, and consider the functors from C^op to sets. Several natural objects of C already behave well. Families of maps into them glue predictably along certain covering families. Schemes with descent data glue along faithfully flat quasi-compact and étale coverings, and finite G-sets glue along jointly surjective families. Across these examples the same gluing phenomenon recurs, and one wants to know which families of maps into an object of C are safe to use when deciding whether that object is determined by its local data. The model case is descent for schemes along faithfully flat and étale coverings. The aim is to build a notion P that singles out, from the structure of C alone, exactly which covering families are safe. Then every object of C would be faithfully seen through them, C would embed into its corresponding functor category, and the embedding would commute with projective limits. What is missing is a notion P that is intrinsic to C, is strong enough that all basic examples satisfy it, and gives full faithfulness for any coarser choice of covering families.",
+ "forbidden_terms": [
+  "topologie canonique",
+  "canonical topology",
+  "canonical",
+  "finest topology",
+  "largest topology",
+  "representable"
+ ],
+ "reference": "A Grothendieck topology on a U-category C is canonical if it is the finest (largest, containing the most covering sieves) topology for which every representable presheaf is a sheaf. Equivalently, a sieve on an object X covers exactly when its inclusion into the representable presheaf at X is an effective epimorphism of presheaves.",
+ "examples": [
+  "Affine schemes with the fpqc topology, where the representables are sheaves for faithfully flat covers.",
+  "Topological spaces with open covers, where a family of open embeddings covers when the representables glue along it.",
+  "Finite G-sets with coverings given by jointly surjective families of equivariant maps.",
+  "The opposite of commutative rings with families of faithfully flat ring maps as coverings."
+ ],
+ "nonexamples": [
+  "The indiscrete topology on a nonempty set-like category, where the empty sieve covers, so the representable at a nonempty object fails the gluing condition.",
+  "Finite sets with the topology in which a single non-surjective map covers, so representables fail to glue along it.",
+  "A category with a topology strictly coarser than the finest one, where some representable is not a sheaf for the extra coverings that the finest topology would admit."
+ ],
+ "old_notion": "Ad hoc descent data along a chosen family of coverings, such as faithfully flat or étale ones, fixed in advance rather than derived from C.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_01#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 276,
+ "term": "classe cl(E)",
+ "move": "Among equivalent descriptions of an invariant, take the one built only from operations that exist in the larger category, and use it as the definition there.",
+ "guiding_question": "Which of the known characterizations of my invariant uses only operations that still make sense for the more general objects?",
+ "situation": "Let X be a smooth scheme over a field k. For a locally free sheaf on X, Hodge cohomology records a degree-one invariant that measures how far the bundle is from being trivial to first order. For a line bundle, this invariant is the logarithmic derivative of its transition functions, and for vector bundles it is determined by the determinant line bundle. One wants a parallel invariant of degree one in Hodge cohomology for every perfect complex on X, including complexes that are not complexes of vector bundles and therefore have no projective bundle over which to work. The invariant should be additive on distinguished triangles and compatible with base change. The model example is the logarithmic derivative for line bundles, which the new invariant must recover. What is missing is a notion P that assigns this invariant to a perfect complex directly, using only operations that make sense for complexes.",
+ "forbidden_terms": [
+  "Chern class",
+  "first Chern class",
+  "Chern",
+  "cl(E)",
+  "classe cl",
+  "classe de Chern",
+  "c_1",
+  "Atiyah morphism"
+ ],
+ "reference": "For a perfect complex E on a smooth k-scheme X, cl(E) is the morphism O_X -> Ω^1_{X/k}[1] in the derived category obtained by composing the Atiyah morphism E -> E ⊗ Ω^1_{X/k}[1] with the trace contraction E ⊗^L E^∨ -> O_X. For a line bundle this recovers the class of the logarithmic derivative of transition functions.",
+ "examples": [
+  "A line bundle L on a smooth variety over C, whose class is the dlog of its transition functions in H^1(X, Ω^1).",
+  "The trivial bundle O_X^r, whose class is zero.",
+  "The shifted complex L[1] for a line bundle L, whose class is the negative of the class of L.",
+  "A vector bundle on a smooth projective curve, whose class in H^1(C, Ω^1) is a scalar multiple of its degree."
+ ],
+ "nonexamples": [
+  "The residue field at a singular point of a nodal curve, which has an infinite resolution by free modules and so is not perfect.",
+  "The Atiyah morphism E -> E ⊗ Ω^1[1] alone, before the trace is applied, since it lands in Hom(E, E ⊗ Ω^1[1]) rather than Hom(O_X, Ω^1[1])."
+ ],
+ "old_notion": "The classical first Chern class of a locally free sheaf, defined via dlog of transition functions or the determinant bundle, and valid only for vector bundles.",
+ "leak": []
+}

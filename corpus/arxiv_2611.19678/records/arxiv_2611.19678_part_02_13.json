@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_02#13",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 11,
+ "term": "Bott homomorphism βx0",
+ "move": "Represent an unbounded or inadmissible object by the morphism that evaluates all admissible functions on it.",
+ "guiding_question": "Can I replace an object too large for my category by the map that records every well-behaved function of it?",
+ "situation": "Let M be a complete Riemannian manifold, and let A(M) be its coefficient algebra, whose K-theory governs the coarse and localization pictures used to study M. Fix a base point of M. The Euclidean case is classical: on R^n, the periodicity theorem identifies graded functions on the real line with K-theory classes, realized through an operator built from the position vector. On a general manifold the natural analogue of that operator is unbounded and so does not lie in the coefficient algebra; its square root and sign must be reached by bounded means. The aim is to build a morphism from graded functions on the real line into the algebra of sections over M, injective on K-theory, that varies continuously with the base point and whose translates to nearby base points twist the Roe and localization algebras compatibly with maps between spaces. What is missing is a notion P that turns the unbounded geometric operator into a bounded, multiplicative transfer, so that K-theoretic information is carried by a single morphism. Proving injectivity and checking naturality under change of base point are the central steps.",
+ "forbidden_terms": [
+  "Bott homomorphism",
+  "homomorphisme de Bott",
+  "Bott map",
+  "Bott",
+  "Clifford multiplication",
+  "functional calculus"
+ ],
+ "reference": "For a point x0 of a Riemannian manifold M, the Bott homomorphism β_{x0} sends a graded function f in C0(R) to the section (x, t) ↦ f(C_{x0}(x, t)) of the coefficient algebra Π(M), where C_{x0} is the self-adjoint, unbounded, Clifford-type operator attached to x0 and f(C_{x0}) is defined by the functional calculus of C_{x0}. Definition 3.4 of the source gives this map for every base point x0 ∈ M.",
+ "examples": [
+  "M = R, base point 0, and f(t) = t e^{-t^2}: the image under β_0 is the section (x, t) ↦ f(C_0(x, t)).",
+  "M = R^n with any base point x0, and an even Gaussian f(t) = e^{-t^2} in C0(R): the image is the corresponding section built from the position operator at x0.",
+  "M = R^n, base point the origin, and an odd Schwartz function f: the graded case of the homomorphism, which is injective on K-theory by the periodicity theorem."
+ ],
+ "nonexamples": [
+  "Evaluation f ↦ f(0) from C0(R) to the scalars: it uses no operator at all and is not injective on K-theory.",
+  "f ↦ f(T) for a bounded self-adjoint operator T on a fixed Hilbert space: the operator is bounded, so no unbounded geometric construction is involved and the map is not the base-point homomorphism.",
+  "The zero homomorphism from C0(R) into Π(M): it is a homomorphism but kills all K-theory classes."
+ ],
+ "old_notion": "The unbounded operator C_{x0} used directly as an element of the coefficient algebra, which is impossible because it is unbounded.",
+ "leak": []
+}

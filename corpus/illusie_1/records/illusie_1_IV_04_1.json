@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_04#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 261,
+ "term": "obstruction canonique w(B,Id)",
+ "move": "Solve the universal instance of a family of problems and derive all the others by composing with the parameter.",
+ "guiding_question": "Which choice of parameter is universal, and after fixing it, does my invariant split into a part depending only on the object and a part depending only on the perturbation?",
+ "situation": "Let B0 be a commutative ring, let B → B0 be a square-zero thickening with kernel I, and let M0 be a flat B0-module. The lifting problem for M0 across B is well understood in the model case: when M0 is locally free, the relevant kernel is forced to be I ⊗ M0, and the classical obstruction lies in H^2(End(M0) ⊗ I). What remains open is how this obstruction varies with the thickening. Each obstruction depends at once on the thickening, on a target module, and on a prescribed map, so any part that depends only on the thickening is hidden inside it. One wants a notion P attached to the thickening alone, such that the obstruction for every prescribed map is determined by P through a formal operation, and such that the resulting invariant splits into a factor depending only on the module and a factor depending only on the thickening. What is missing is a choice of distinguished prescribed data whose value determines all the others, together with a proof that the splitting holds for flat modules as well as locally free ones.",
+ "forbidden_terms": [
+  "canonical obstruction",
+  "obstruction canonique",
+  "w(B,Id)",
+  "identity",
+  "relative obstruction",
+  "canonical"
+ ],
+ "reference": "Let B → B0 be a square-zero extension with kernel I, and let u0 be a prescribed map in the lifting problem. The obstruction w(B,u0) is the relative obstruction to lifting the B0-module structure across B for the map u0. The canonical obstruction w(B,Id) is the case u0 = Id, and every relative obstruction w(B,u0) is obtained from it by composing with u0.",
+ "examples": [
+  "k[ε]/(ε²) → k with kernel kε, for a field k, where the canonical obstruction of a module is defined and lies in the appropriate Ext-group.",
+  "Z/p² → Z/p with kernel pZ/p², where the canonical obstruction of a rank-one locally free module is defined.",
+  "The trivial square-zero extension B0 ⊕ I → B0 for a B0-module I, where the canonical obstruction is computed for the split lifting.",
+  "A square-zero thickening of a smooth affine k-algebra by a finite-dimensional ideal, with a flat module given on the base."
+ ],
+ "nonexamples": [
+  "A relative obstruction w(B,u0) with u0 not equal to the identity, which is defined but is not the canonical one.",
+  "The thickening k[x]/(x³) → k[x]/(x²), whose kernel is not square-zero, so the notion does not apply.",
+  "The classical class in H^2(End(M0) ⊗ I) for a fixed module M0, which depends on the module as well as the thickening and so is not the canonical one."
+ ],
+ "old_notion": "The classical obstruction class in H^2(End(M0) ⊗ I) for a locally free module M0, which depends on both the module and the thickening.",
+ "leak": []
+}

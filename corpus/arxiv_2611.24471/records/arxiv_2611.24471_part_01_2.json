@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.24471_part_01#2",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 2,
+ "term": "symmetric tensor category",
+ "move": "Keep the formal properties of a class of representation categories and forget the object being represented.",
+ "guiding_question": "Which properties of my examples do the arguments actually use, once I forbid myself the concrete realisation?",
+ "situation": "Support theories for finite group schemes, finite supergroups, and certain categories with no group behind them aim to share one construction: a functor to Ver_p^∞ that detects structure in a uniform way. The known cases are representations of finite group schemes, super vector spaces, and the Verlinde categories in characteristic p. Each of these has duals, a product of objects, and a unit whose endomorphisms are the base field. None of this is guaranteed to come from a fibre functor to vector spaces, and in positive characteristic, even for supergroups, such a functor may not exist. The aim is to prove a support result for all these categories at once, including the conjectured behaviour of the functor, by passing through abelian envelopes. What is missing is a notion P, stated purely in terms of intrinsic properties of the objects and their morphisms, that holds in the known cases and is strong enough for the arguments to run without choosing any concrete realisation.",
+ "forbidden_terms": [
+  "symmetric tensor category",
+  "catégorie tensorielle symétrique",
+  "tensor category",
+  "symmetric monoidal",
+  "rigid",
+  "locally finite"
+ ],
+ "reference": "A symmetric tensor category over a field k is a k-linear abelian category equipped with a symmetric monoidal structure that is rigid, meaning every object has a dual, and locally finite, meaning every object has finite length and Hom spaces are finite-dimensional over k. Its unit object must have endomorphism ring k.",
+ "examples": [
+  "Finite-dimensional representations of a finite group scheme over k, with the usual tensor product and symmetry.",
+  "Finite-dimensional super vector spaces over k (sVec), with the Koszul sign rule as symmetry.",
+  "The Verlinde category Ver_p in characteristic p > 2, whose unit has endomorphism ring k.",
+  "Finite-dimensional representations of a finite supergroup scheme over k."
+ ],
+ "nonexamples": [
+  "Finite-dimensional modules over the Drinfeld double of a finite group: braided, but not symmetric in general.",
+  "Coherent sheaves on a projective curve under the tensor product: torsion sheaves have no duals.",
+  "All modules over the group algebra of an infinite discrete group: abelian and monoidal, but not locally finite."
+ ],
+ "old_notion": "Tannakian category: a symmetric tensor category admitting an exact faithful fibre functor to finite-dimensional vector spaces over k.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_07#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 58,
+ "term": "f-plat (F f-plat en tous les points; morphisme plat)",
+ "move": "Turn a property of objects relative to a map into a property of the map by applying it to the canonical object.",
+ "guiding_question": "Which maps make my basic transport operation exact, and is that class closed under composition and base change?",
+ "situation": "Consider a morphism of schemes f: X -> Y, with the structure sheaf O_X. Pullback along f, the basic transport operation, is right exact on modules and nothing more. A projection X x Y -> Y and an open immersion are models in which transport behaves well: the inverse image of a finitely presented module commutes with Hom, and fibres do not change under transport. A blow-up of the plane at the origin is the contrasting case, where a fibre jumps and transport loses exactness. One wants a notion P of morphisms, relative to the sheaf O_X, such that pullback is exact exactly when P holds, that P is stable under composition, and that P survives base change. What is missing is a condition, checked stalk by stalk, that yields P for the morphism as a whole rather than pointwise.",
+ "forbidden_terms": [
+  "flat",
+  "flatness",
+  "f-flat",
+  "plat",
+  "f-plat",
+  "flatly"
+ ],
+ "reference": "A sheaf F on X is f-flat at a point x when its stalk F_x is a flat module over the local ring O_{Y,f(x)}. A morphism f is flat at x when O_X is f-flat at x, flat over a point y of Y when it is flat at every point of the fibre f^{-1}(y), and flat when it is flat at every point of X.",
+ "examples": [
+  "The projection X x Y -> Y, for any scheme X over a field, is flat.",
+  "An open immersion U -> X is flat, since its stalks are local rings of X themselves.",
+  "The map A -> A[t] from a ring A to a polynomial ring over it is flat, since A[t] is free over A.",
+  "The localization A -> S^{-1}A at a multiplicative set S is flat."
+ ],
+ "nonexamples": [
+  "The blow-up of the plane at the origin, whose fibre over the origin is a line rather than a point.",
+  "The closed immersion Spec k -> Spec k[x] of the origin, since k[x]/(x) is not flat over k[x].",
+  "The inclusion of the ideal (x) into k[x], since the ideal is not flat over k[x] at the origin."
+ ],
+ "old_notion": "",
+ "leak": []
+}

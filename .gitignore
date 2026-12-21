@@ -1,0 +1,22 @@
+# Source texts are copyrighted: keep them local.
+corpus/**/*.pdf
+corpus/**/*.txt
+
+corpus/*/units/
+corpus/*/parts/
+corpus/*/v[0-9]*/
+__pycache__/
+*.pyc
+harness/RisingSea/
+.env
+*.events.txt
+corpus/*/log.txt
+.venv/
+# Verbatim extracts from copyrighted texts and download provenance stay local (see corpus/SOURCES.md).
+corpus/*/events/
+corpus/*/dossiers/
+corpus/*/critic.json
+corpus/**/source.txt
+scripts/poc_data.sh
+corpus/**/*.djvu
+results/dry-run/

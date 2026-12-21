@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26345_part_02#1",
+ "work": "arxiv_2610.26345",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26345_part",
+ "page": 9,
+ "term": "A1-n-covering",
+ "move": "After showing that an old notion is the lowest level of an intrinsic condition, keep the structural half of the condition and raise the level, imposing the bound in the localized world where the classification will live.",
+ "guiding_question": "If my category of invariant objects lacks the descent I need, can I work in the larger well-behaved category and single out the invariant families by a lifting condition?",
+ "situation": "We study maps of Nisnevich sheaves on smooth schemes over a field, viewed up to A1-homotopy, and ask how a Galois-type classification might extend to higher levels. The known case is Morel's level-zero theory, which describes certain A1-equivariant morphisms over a simplicial sheaf B through data living over its image in the ∞-topos. The goal is a parallel theory for higher levels, in the way higher descent data in an ∞-topos are governed by a Galois-type correspondence. Plain truncation of maps of Nisnevich sheaves ignores A1-homotopy, so it cannot be the right invariant. Morel's construction only reaches level zero and does not extend in a straightforward way. What is missing is a notion P that respects A1-equivalences, has a well-defined hierarchy of levels, and measures its truncation after passing to the A1-localized world. Once such a notion P is available, one hopes to classify its instances by invariant objects with an action of a relative loop object, after choosing a base section. Can one define a notion P so that the classification holds uniformly at every level, and so that the infinite level recovers the known theory?",
+ "forbidden_terms": [
+  "A1-n-covering",
+  "A1-covering",
+  "A¹-covering",
+  "n-covering",
+  "covering",
+  "revêtement A1",
+  "A1-fibration",
+  "fibration"
+ ],
+ "reference": "For 0 ≤ n ≤ ∞, a morphism p: E → B of Nisnevich sheaves on smooth schemes over a field is said to have the property if it is right orthogonal to the class of A1-equivalences, so that it is an A1-fibration. Additionally, its image under motivic localization L_mot(p) must be n-truncated.",
+ "examples": [
+  "The identity morphism of the sheaf G_m: it is right orthogonal to every class of maps, and G_m is A1-local and discrete, so its localization is 0-truncated.",
+  "The identity morphism of A^1 viewed as a sheaf over the base: its motivic localization is the identity of a point, which is n-truncated for every n.",
+  "The identity morphism of the terminal sheaf: trivially an A1-fibration, and its localization is a point, which is n-truncated for every n."
+ ],
+ "nonexamples": [
+  "The map P^1 → pt for n = 0: its motivic localization is the A1-homotopy type of P^1, which has nontrivial higher A1-homotopy sheaves, so it is not 0-truncated.",
+  "Any map whose motivic localization has nontrivial A1-homotopy sheaves in degree 1 and is required to be 0-truncated: the truncation clause fails at level 0."
+ ],
+ "old_notion": "Plain n-truncated morphisms of Nisnevich sheaves, which ignore A1-homotopy, together with Morel's level-zero A1-coverings that exist only at level 0.",
+ "leak": []
+}

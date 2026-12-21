@@ -1,0 +1,34 @@
+{
+ "id": "fga_6part_02#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_6part",
+ "page": 12,
+ "term": "Quot^P_{F/X/S}",
+ "move": "Split a classification problem along an invariant that is locally constant in families, and solve each finite part separately.",
+ "guiding_question": "Is my classification problem a disjoint union of smaller ones, indexed by something that cannot change under deformation?",
+ "situation": "Let S be a noetherian base, X projective over S with a chosen relatively ample sheaf, and F a coherent sheaf on X. One wants to show that the functor sending an S-scheme T to the set of coherent quotient sheaves of F pulled back to X_T, flat over T, is representable by a scheme.\n\nThe model case is the Grassmannian: over a point, one classifies quotients of a vector space of a fixed rank. For general projective X, such a quotient F→G should be recorded by the quotient of direct images in one large degree n, giving a point of a Grassmannian.\n\nThe obstacle is that the functor as a whole has no chance of being of finite type. The quotients it classifies vary without bound, so no single choice of n and no single Grassmannian can receive all of them, and the functor cannot be proved projective as it stands. A boundedness theorem is available, but only for families whose numerical behaviour is suitably controlled.\n\nWhat is missing is a notion P that cuts the classification problem into manageable parts, compatibly with base change. Is the problem a disjoint union of smaller ones, indexed by something that cannot change under deformation?",
+ "forbidden_terms": [
+  "Hilbert polynomial",
+  "polynôme de Hilbert",
+  "Quot^P",
+  "Quot scheme",
+  "Quot functor",
+  "Euler characteristic",
+  "fixed polynomial"
+ ],
+ "reference": "Let X be projective over a noetherian scheme S with relatively ample sheaf O_X(1), F coherent on X, and P a polynomial with rational coefficients. Quot^P_{F/X/S} is the subfunctor of Quot_{F/X/S} whose T-points are the coherent quotients G of F_T, flat over T, such that for every point t of T the Hilbert polynomial n ↦ χ(X_t, G_t(n)) equals P.",
+ "examples": [
+  "For X = S and F = O_S^m, the locally free quotients of rank r (P = r constant): the Grassmannian.",
+  "For F = O_X and P = d constant, the finite flat closed subschemes of X of degree d: the Hilbert scheme of d points.",
+  "Quotients O → O_H for flat families of degree-d hypersurfaces H in P^N, with P(n) = C(n+N, N) − C(n−d+N, N).",
+  "Invertible quotients of O^2 on P^1 of degree d ≥ 0, with P(n) = n + d + 1."
+ ],
+ "nonexamples": [
+  "The whole Quot functor of O on P^N, which mixes points, curves and hypersurfaces and is not quasi-compact.",
+  "A non-flat family of quotients whose fibre at one special point has a different polynomial, such as one where an embedded point appears only there.",
+  "Quotients of fixed generic rank and degree of support but varying lower coefficients, such as plane curves together with any number of extra points."
+ ],
+ "old_notion": "The Grassmannian of quotients of fixed rank, and the undivided functor Quot of all flat coherent quotients.",
+ "leak": []
+}

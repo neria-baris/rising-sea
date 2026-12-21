@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2610.17070_part_01#1",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 2,
+ "term": "τ-regular module",
+ "move": "Define a class as the equality case of a universal inequality that contains all previously known well-behaved examples.",
+ "guiding_question": "Which inequality in my setting is attained by all the well-behaved examples, and what do I get if I take equality itself as the definition?",
+ "situation": "Let A be a finite-dimensional algebra over an algebraically closed field, and fix a dimension vector d. The modules of dimension vector d form a variety on which the group of change of basis acts, and each module M has an orbit in this variety whose dimension can be compared with the local dimension of the variety at M. Homologically, each module also carries a count of its self-extensions. For path algebras of acyclic quivers, the variety is an affine space and the two counts agree for every module. Over the dual numbers K[x]/(x²), however, the simple module sits at a single point of its variety while carrying a nonzero self-extension, so the two counts can diverge. The aim is to isolate a notion P that singles out a class of modules on which these counts are controlled, that is open in families, and that is compatible with passing to idempotent quotients. Establishing that a notion P with these properties exists, and describing it well enough to work with, is what is missing.",
+ "forbidden_terms": [
+  "τ-regular",
+  "tau-regular",
+  "τ⁻-regular",
+  "E-invariant",
+  "codimension",
+  "regular module"
+ ],
+ "reference": "A module M is τ-regular if c(M) = E(M), where c(M) = dim mod_M(A,d) − dim O_M is the local dimension of the variety of modules near M minus the dimension of the orbit of M, and E(M) is the E-invariant (equal to dim Ext¹(M,M) in the hereditary case). Dually, M is τ⁻-regular if c(M) = E⁻(M).",
+ "examples": [
+  "The simple projective module at the sink of the quiver 1 → 2, over its path algebra: no self-extensions and an open orbit.",
+  "The Kronecker module of dimension vector (1,1) over the Kronecker quiver with two arrows: one self-extension and a one-dimensional gap between the orbit and the variety.",
+  "The indecomposable projective module at vertex 1 of the quiver 1 → 2, over its path algebra.",
+  "Any indecomposable module over the path algebra of an acyclic quiver, which is τ-regular by the affine-space description of the module variety."
+ ],
+ "nonexamples": [
+  "The simple module S over K[x]/(x²): the variety is a single point, so the geometric count is 0, but E(S) = 1.",
+  "The direct sum S ⊕ S over K[x]/(x²): the geometric count is 0, but its self-extension count is 4."
+ ],
+ "old_notion": "τ-rigidity (vanishing of the E-invariant), or projective dimension at most 1, both stronger than the geometry needs.",
+ "leak": []
+}

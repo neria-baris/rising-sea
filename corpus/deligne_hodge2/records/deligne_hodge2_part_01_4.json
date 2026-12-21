@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge2_part_01#4",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 4,
+ "term": "morphisme de objets filtrés",
+ "move": "Define maps as those preserving the added structure, then measure how far the resulting category is from being abelian.",
+ "guiding_question": "What is the weakest compatibility all my natural maps satisfy, and what good property does that class of maps fail to have?",
+ "situation": "We work in a category of objects carrying a decreasing family of subobjects indexed by the integers, and we want a good category of such objects. Known: on cohomology, a morphism of varieties induces a map that respects the graded pieces in a natural way. Pull-back of differential forms is the model, since it sends forms of degree p to forms of degree p. The goal is a category in which kernels, images and coimages of the natural maps exist, so that functoriality can be stated cleanly. The obstacle: the naive choice of maps does not give an abelian category, because the coimage and the image can carry different indexing families. So one looks for a notion P on maps between such objects that the natural maps satisfy automatically, that is weak enough to survive the natural constructions, and that makes the image and coimage agree. Once notion P is named and its consequences checked, the hope is that Hom sets assemble into the zeroth step of an internal Hom in the same formalism. What is missing is the choice of notion P and a verification that it yields an abelian category.",
+ "forbidden_terms": [
+  "objets filtrés",
+  "morphisme filtré",
+  "filtered objects",
+  "filtered morphism",
+  "filtration-preserving",
+  "filtration",
+  "filtré"
+ ],
+ "reference": "Given objects A and B each equipped with a decreasing family of subobjects indexed by the integers, a morphism (A, F) to (B, F) is a morphism f: A to B of the underlying objects such that f(F^n A) is contained in F^n B for every integer n. The condition is imposed only on the given families, and it is the compatibility that the natural maps satisfy.",
+ "examples": [
+  "The identity morphism of any object with a decreasing integer-indexed family of subobjects.",
+  "Pull-back of differential forms along a morphism of smooth varieties, with the family given by form degree.",
+  "The inclusion of an object with its restricted family into the ambient object with its family.",
+  "The zero map between any two such objects."
+ ],
+ "nonexamples": [
+  "A map f with f(F^n A) contained in F^(n-1) B for all n: it lowers the index by one and fails whenever F^n B and F^(n-1) B differ.",
+  "Wedge with a fixed 1-form, which sends forms of degree p to forms of degree p+1 and so mixes the graded pieces.",
+  "A map that ignores the families entirely and sends F^0 A onto a set meeting no F^n B nontrivially."
+ ],
+ "old_notion": "Plain morphisms of the underlying objects, ignoring the families entirely.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_II_03#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_II",
+ "page": 145,
+ "term": "suite exacte (vrai triangle) de transitivité relative à A → B → C",
+ "move": "Lift the whole composite to a tower of free replacements, so that a one-sidedly exact sequence becomes a genuine short exact sequence.",
+ "guiding_question": "My sequence is exact except at one end: can I replace the whole chain of maps, compatibly, by one in which each step is free, so that exactness holds on the nose?",
+ "situation": "Let A → B → C be a composite of simplicial commutative rings. The cotangent complexes L_{B/A}, L_{C/A} and L_{C/B} are the basic invariants of these maps, and one wants to relate them. The model example is geometric: for a subvariety of a smooth variety, the conormal sequence of Kähler differentials links the differentials of the subvariety, of the ambient variety, and the conormal bundle of the inclusion. That sequence is right exact in general, and it fails to be left exact for arbitrary ring maps, so the truncated theory only controls a few terms. One aims to prove that the three cotangent complexes fit into a triangle in the derived category of C-modules. What is missing is a notion P that would turn the three complexes into such a triangle, built from a compatible model of the composite in which every step is free. Without P, the comparison among the three complexes stays a heuristic about functoriality rather than a triangle with a precise identification of its maps.",
+ "forbidden_terms": [
+  "transitivity",
+  "transitivity sequence",
+  "true triangle",
+  "vrai triangle",
+  "suite exacte de transitivité",
+  "triangle de transitivité"
+ ],
+ "reference": "For a composite A → B → C of simplicial commutative rings, choose a cofibrant model P → Q of the composite, with Q resolving C over P, and take the canonical short exact sequence of Q-modules attached to P → Q. Extending scalars to C gives a sequence of C-modules, called the transitivity sequence (or true triangle), which depends functorially on the composite A → B → C and yields the distinguished triangle on the cotangent complexes.",
+ "examples": [
+  "k → k[x] → k[x]/(x²), with the free resolutions of each step chosen compatibly, so that the sequence is exact on the nose after base change to k[x]/(x²).",
+  "A → B → B/I for a regular quotient B = A[t] and I = (t), using the free model P = A[t] → Q = A[t] to compute the sequence.",
+  "A composite of polynomial maps k → k[x_1,...,x_n] → k[x_1,...,x_n]/(f), where the sequence is built from a free model of the second map.",
+  "The composite of a smooth map A → B followed by a localization B → B[1/s], where the sequence reduces to a short exact sequence of free modules."
+ ],
+ "nonexamples": [
+  "The classical conormal sequence Ω_{B/A} ⊗ C → Ω_{C/A} → Ω_{C/B} → 0 for an arbitrary composite, which is only right exact and has no left term in general.",
+  "The sequence of Kähler differentials of a single map B → C taken without any compatible model of the composite A → B → C.",
+  "A truncated complex of cotangent complexes that gives only the first few terms of a long exact sequence, with no triangle in the derived category."
+ ],
+ "old_notion": "The classical right-exact conormal sequence of Kähler differentials Ω_{B/A} ⊗ C → Ω_{C/A} → Ω_{C/B} → 0, which is exact only on the right.",
+ "leak": []
+}

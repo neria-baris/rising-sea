@@ -1,0 +1,396 @@
+{
+ "moves": [
+  {
+   "name": "Presentation → generated invariant",
+   "trigger": "Different choices of generating data give identical results, so the definition carries distinctions that no theorem can see. Basis: stated for sites with the same sheaf category; inferred for covering families and sieves.",
+   "guiding_question": "Which of the data I specify actually affect the outcome, and what is the object they generate that my results really depend on?",
+   "template": "Takes a notion defined through chosen generators. Returns the saturated object they generate, calls presentations equivalent when they generate the same one, and reads properties of a presentation off that object.",
+   "how": "Covering families give way to sieves, the full set of what the families force, with axioms stating its closure properties. 'Covering family' is then recovered by testing the generated sieve. At the next level the site gives way to the topos, and equivalence of topoi replaces comparison of sites or spaces. This gives lattice operations on topologies, freedom to pick a convenient site, and invariance by construction. The topos definition composes this move with 'Intrinsic recognition by behaviour'.",
+   "modern_lens": "A presentation is like generators and relations for a group. The comparison lemma acts as a Morita theory, and one chooses whichever presentation makes the needed property visible.",
+   "evidence": [
+    "sga4_1_II_01#1",
+    "sga4_1_II_01#7",
+    "sga4_1_IV_01#1",
+    "sga4_1_IV_02#11"
+   ]
+  },
+  {
+   "name": "Keep only the consumed interface",
+   "trigger": "A theory is stated on a concrete kind of object, but new cases that should obey it lack that object's parts (points, subsets, set-like values), while the proofs never seem to use them. Basis: mostly inferred; stated for value categories (rings, groups, modules).",
+   "guiding_question": "What does my construction actually ask of its input and of its output type, and can anything that answers those requests replace them?",
+   "template": "Takes a theory over a concrete carrier. Lists the operations and relations its arguments use. Returns a definition on any carrier providing them, with each unused fixed ingredient turned into a parameter.",
+   "how": "A space is reduced to a category with covering data (site). An ordered set with sups and finite infs, plus distributivity, is enough to define covers and rebuild 'opens' with no points. The target of a presheaf becomes a variable category. One associated-sheaf theorem then serves every case.",
+   "modern_lens": "Point-free topology (locales) is the order-theoretic case. Internal algebra in a topos is the parameterised-values case.",
+   "evidence": [
+    "sga4_1_II_01#6",
+    "sga4_1_IV_08#4",
+    "sga4_1_II_03#5"
+   ]
+  },
+  {
+   "name": "Intrinsic recognition by behaviour",
+   "trigger": "Objects are known only through how they were built, yet new examples arise that have no obvious construction of that kind but behave the same way. Basis: stated (the intrinsic properties characterise topoi) and shown (G-sets pass the criterion at once).",
+   "guiding_question": "Which properties of the constructed objects characterise them, so that membership can be checked without exhibiting a construction?",
+   "template": "Takes a class defined by construction. Returns a list of behavioural (exactness, closure, generation) conditions equivalent to it, or the single condition that implies the others.",
+   "how": "Giraud's criterion admits G-sets, pro-group actions and slices as topoi immediately, so existing theory applies to them. Points are reduced to one functor with two preservation properties. Sub-topoi are reduced to one condition, a left exact reflector, which already implies the sub-object is a topos.",
+   "modern_lens": "Recognition theorems of this kind survive generalisation: Giraud axioms for higher topoi, and left exact localisations as the definition of subtopos.",
+   "evidence": [
+    "sga4_1_IV_01#1",
+    "sga4_1_IV_02#1",
+    "sga4_1_IV_02#6",
+    "sga4_1_IV_06#4",
+    "sga4_1_IV_09#1"
+   ]
+  },
+  {
+   "name": "Elements → arrows",
+   "trigger": "A classical notion is phrased with members, subsets or images of underlying sets, and the new objects have none. Basis: inferred in most events; shown for points and opens, where the classical case is checked.",
+   "guiding_question": "On the model example, which statement purely about maps between objects says the same thing as my element-wise definition?",
+   "template": "Takes an element-wise notion. Returns a formulation in maps (maps from a simplest object, subobjects of the unit, injectivity of restriction maps, full faithfulness), adopted as definition and verified on the classical case.",
+   "how": "Point becomes a map from the punctual topos. Open becomes a subobject of the final object. Joint surjectivity becomes joint injectivity of Hom(B,C) into the Hom(A_i,C). Subspace becomes full faithfulness of extension. Surjection becomes a conservative morphism, and disjoint decomposition becomes a coproduct decomposition of the final object.",
+   "modern_lens": "Internal logic of a topos: predicates are subobjects and points are set-valued models.",
+   "evidence": [
+    "sga4_1_IV_06#1",
+    "sga4_1_IV_08#9",
+    "sga4_1_I_11#3",
+    "sga4_1_IV_08#19",
+    "sga4_1_IV_08#13",
+    "sga4_1_IV_09#9"
+   ]
+  },
+  {
+   "name": "Probe with every test object",
+   "trigger": "The ambient category is arbitrary: it has no elements and may lack the limits needed to write the familiar condition. Basis: shown.",
+   "guiding_question": "Can I define this by requiring that the sets of maps from (or into) every test object satisfy the familiar set-level version?",
+   "template": "Takes a definition that makes sense for sets. Returns: an object of any category has the property iff every Hom-set it produces has it.",
+   "how": "Sheaves with values in any category, equivalence relations on presheaves and epimorphic families are all defined this way. Set-level facts transfer with no existence hypotheses, and sheaves of algebraic structures become the same thing as structures in sheaves.",
+   "modern_lens": "Yoneda transfer: models of a finite-limit theory in sheaves are sheaves of models.",
+   "evidence": [
+    "sga4_1_II_03#6",
+    "sga4_1_I_11#9",
+    "sga4_1_I_11#3"
+   ]
+  },
+  {
+   "name": "Compatibility data as one extension problem",
+   "trigger": "A local-to-global condition is written with indices, overlaps and chosen families, or a covering only determines maps without constructing them. Basis: inferred for the need; shown in the closure proofs.",
+   "guiding_question": "Can my compatibility condition be written as: every map defined on this smaller object extends, uniquely, to the larger one?",
+   "template": "Takes 'compatible local data glue'. Returns one object R encoding the compatible data, and the condition that Hom(X,F) → Hom(R,F) is injective or bijective. It is obtained by demanding that the evident necessary compatibility also be sufficient.",
+   "how": "Strict epimorphic families require the obvious necessary condition on (g_i), tested on arbitrary objects, to be sufficient, so no fibre products are needed. Sheaf and separated presheaf become conditions on one sieve. A diagonal condition then captures exactly the maps that become isomorphisms (bicovering). Locality and closure proofs become formal colimit arguments.",
+   "modern_lens": "Orthogonality: the good objects are the local objects of a reflective localisation, which carries over to ∞-categories.",
+   "evidence": [
+    "sga4_1_I_11#4",
+    "sga4_1_II_01#11",
+    "sga4_1_II_01#12",
+    "sga4_1_II_03#3"
+   ]
+  },
+  {
+   "name": "Extremal structure for a requirement",
+   "trigger": "A structure must be put on an object so that given objects or maps behave well, and there is no natural choice of generators. Basis: shown (existence of a finest or coarsest topology).",
+   "guiding_question": "Among all structures satisfying my requirement, is there a largest or smallest one, and what does it look like concretely?",
+   "template": "Takes a requirement closed under intersections or suprema of structures. Returns the extremal structure, then derives an explicit test for it.",
+   "how": "Canonical topology: finest keeping representables sheaves. Induced topology: finest making a functor continuous, chosen without any fibre products on the source. Generated topology: coarsest making given families or morphisms covering. Generated subtopos: supremum computed by intersecting classes of arrows. The explicit description is a separate, later theorem.",
+   "modern_lens": "Initial and final structures. A largest closure operator making given objects closed.",
+   "evidence": [
+    "sga4_1_II_01#13",
+    "sga4_1_III_02#1",
+    "sga4_1_II_01#8",
+    "sga4_1_III_02#2",
+    "sga4_1_IV_09#5"
+   ]
+  },
+  {
+   "name": "Closure on generators for one-step description",
+   "trigger": "The generated structure is defined only as an intersection or an iteration, so nothing can be tested or computed. Basis: stated (all covering sieves of a generated topology are hard to describe).",
+   "guiding_question": "What closure must the generators already have so that the object they generate is described in a single step?",
+   "template": "Takes arbitrary generators. Imposes the minimal stability conditions (base change, composition) observed in the examples. Returns a cofinality description and a finite-form test.",
+   "how": "Pretopologies give covering sieves as those containing a generated one, and the sheaf condition as the usual exact diagram. Cofinality criteria likewise reduce computations over a large index category to a small or ordered subfamily.",
+   "modern_lens": "Basis versus topology. cd-structures generate topologies from distinguished squares.",
+   "evidence": [
+    "sga4_1_II_01#9",
+    "sga4_1_I_04#3",
+    "sga4_1_I_04#4",
+    "sga4_1_II_01#16"
+   ]
+  },
+  {
+   "name": "Admissible maps = those that transport the structured objects",
+   "trigger": "Objects now carry no points, so maps cannot be functions, and the naive 'preserve the generating data' condition is insufficient or depends on the presentation. Basis: stated (continuity alone gives no morphism of topoi; 'covering' did not suffice where 'bicovering' was needed).",
+   "guiding_question": "What does a classical map do to the structure built over its target, and which preservation properties of that action can define a map here?",
+   "template": "Takes a notion of object. Returns maps defined by the transport they induce on the associated category (often contravariantly), with preservation requirements, and derives generator-level tests as theorems.",
+   "how": "A continuous functor is one whose composition preserves sheaves. A morphism of topoi is an adjoint pair with left exact inverse image, modelled on continuous maps. A morphism of sites is one inducing a morphism of topoi. The classical notion is recovered for sober spaces.",
+   "modern_lens": "Geometric morphisms preserve exactly finite limits and colimits. Diaconescu: maps into sheaves on C are flat, cover-preserving functors.",
+   "evidence": [
+    "sga4_1_III_01#1",
+    "sga4_1_IV_02#7",
+    "sga4_1_IV_04#1",
+    "sga4_1_III_01#2"
+   ]
+  },
+  {
+   "name": "Keep the arrows between instances",
+   "trigger": "A new notion is itself a map, so instances may be related by non-trivial maps that a set of instances would discard. Basis: shown (the Hom-category already exists); the loss of information is inferred.",
+   "guiding_question": "What are the maps between the things I just defined, and what classical relation do they detect?",
+   "template": "Takes a set of instances. Returns the category of instances, then interprets its arrows in the classical case (order, specialisation, symmetry).",
+   "how": "Morphisms of morphisms of topoi are natural transformations. On sober spaces they are exactly the specialisation order, which gives a precise equivalence with continuous maps. Points form a category, which yields specialisation and generisation on any topos.",
+   "modern_lens": "Categories of models; topoi presented by groupoids, where arrows between points are essential data.",
+   "evidence": [
+    "sga4_1_IV_02#9",
+    "sga4_1_IV_03#3",
+    "sga4_1_IV_06#2",
+    "sga4_1_IV_07#7"
+   ]
+  },
+  {
+   "name": "Embed in a larger, better-behaved world",
+   "trigger": "A construction needed (quotient, colimit, classifying object, exactness) fails in the original category, or the object of interest is not even a member of the current domain. Basis: shown for big topoi and sheafified Yoneda; the unmet need is partly inferred.",
+   "guiding_question": "What must my domain of test objects contain, and where can my objects sit faithfully so that every construction I need exists?",
+   "template": "Takes a category C lacking operations. Returns a faithful embedding into objects built over C (sheaves, formal colimits), possibly after enlarging the test objects. The original objects remain a recognisable subclass.",
+   "how": "Yoneda composed with sheafification turns coverings into epimorphisms. The big site makes a topological group an honest group object, so its classifying topos exists. Ind(C) supplies filtered colimits while C embeds as the essentially constant objects.",
+   "modern_lens": "Condensed sets use the same device for topological algebra, with size handled by cardinal cutoffs.",
+   "evidence": [
+    "sga4_1_II_02#5",
+    "sga4_1_IV_02#1",
+    "sga4_1_IV_02#2",
+    "sga4_1_I_05#7",
+    "sga4_1_I_05#9"
+   ]
+  },
+  {
+   "name": "The approximating system is the object",
+   "trigger": "The ideal object does not exist, or taking the actual limit loses information. Only a directed family of approximations is available. Basis: shown (a pro-set receiving no maps yet non-empty; non-ordered index categories needed); motivating examples inferred.",
+   "guiding_question": "If no single universal object exists, can the directed system of partial ones be the object, with maps defined by how it acts on test objects?",
+   "template": "Takes a missing limit, universal object or adjoint. Returns filtered systems as formal objects, morphisms defined through the functor they represent, and a weakened representability or adjunction with an exactness criterion.",
+   "how": "Ind- and pro-objects, pro-representable functors, pro- and ind-adjoints (representability asked pointwise), neighbourhoods of a point as a filtered system, and actions of a pro-group where each element lives at a finite level. Existence theorems become exactness conditions.",
+   "modern_lens": "Shape theory and pro-left adjoints; flat functors as points; adjoint functor theorems after Ind-completion.",
+   "evidence": [
+    "sga4_1_I_05#3",
+    "sga4_1_I_08#2",
+    "sga4_1_I_08#5",
+    "sga4_1_I_08#10",
+    "sga4_1_I_08#11",
+    "sga4_1_IV_02#6",
+    "sga4_1_IV_06#9"
+   ]
+  },
+  {
+   "name": "Universal completion with what the invariant cannot see",
+   "trigger": "Distinct inputs give the same output, or an input lacks ideal elements that the output already behaves as if it had. Basis: stated for non-sober spaces; inferred for idempotents.",
+   "guiding_question": "What canonical completion of my input leaves the invariant unchanged, and is it universal?",
+   "template": "Takes an object and an invariant blind to certain additions. Returns the universal object with all of them adjoined, on which the invariant becomes faithful.",
+   "how": "Sobrification adds the points the sheaf category already sees. The Karoubi envelope splits all idempotents, and finite topoi then correspond to finite Karoubian categories. The reconstruction problem reduces to the complete objects.",
+   "modern_lens": "Cauchy completion and Morita equivalence; unit of a reflection.",
+   "evidence": [
+    "sga4_1_IV_03#2",
+    "sga4_1_IV_07#4",
+    "sga4_1_IV_07#5",
+    "sga4_1_I_06#4"
+   ]
+  },
+  {
+   "name": "Describe a reflection by what it inverts",
+   "trigger": "A completion or a map identifies things, and one needs to recognise these identifications beforehand or build the intermediate object realising exactly them. Basis: shown in the covering and bicovering equivalences; inferred for the image factorisation.",
+   "guiding_question": "Which maps become surjective or invertible after I apply this operation, and what is the universal object that inverts precisely those?",
+   "template": "Takes a completion or a map f. Returns the class of arrows it makes invertible, tested locally, and the localisation at that class as the completed object or image.",
+   "how": "Covering and bicovering morphisms identify what sheafification turns into epimorphisms and isomorphisms, giving the bijection between topologies and left exact reflective subcategories. The image of a morphism of topoi is the sub-topos inverting what f* inverts, and yields a surjection–embedding factorisation.",
+   "modern_lens": "Left exact localisations are determined by a base-change-stable class of local equivalences; orthogonal factorisation systems.",
+   "evidence": [
+    "sga4_1_II_03#1",
+    "sga4_1_II_03#3",
+    "sga4_1_II_03#9",
+    "sga4_1_IV_09#4"
+   ]
+  },
+  {
+   "name": "Relative case by slicing",
+   "trigger": "Arguments need to work locally or over a base, but the classical local pieces (subobjects) are too few. Basis: inferred for the need; shown by the immediate verification that slices satisfy the criterion.",
+   "guiding_question": "If any object played the role of a local piece, would the category of things over it be an instance of the whole theory again?",
+   "template": "Takes an absolute theory and an object X. Returns the category over X as a new instance, with its comparison maps. A map X→Y is handled by applying the same construction over Y.",
+   "how": "Induced topos E/X with three adjoint functors. Transitivity of slices gives localisation morphisms for arrows at no extra cost. Forgetting a group action turns out to be a localisation, and a point lifts to E/X as a neighbourhood.",
+   "modern_lens": "Étale morphisms of topoi; descent says the assignment of slices is a stack.",
+   "evidence": [
+    "sga4_1_IV_04#3",
+    "sga4_1_IV_05#1",
+    "sga4_1_IV_05#5",
+    "sga4_1_I_02#7",
+    "sga4_1_I_03#1"
+   ]
+  },
+  {
+   "name": "Structured data form a space of their own",
+   "trigger": "An object with symmetry, gluing data or a quotient is needed, but forming it inside the old category gives a bad or non-existent result. Basis: stated (the quotient topos plays the role of the quotient); partly inferred for classifying objects.",
+   "guiding_question": "Instead of building the quotient or universal object, can I take the whole category of equivariant or descent data as that object?",
+   "template": "Takes a symmetry or relation. Returns the category of objects equipped with compatible action or descent data, checks that it satisfies the axioms of a space, and internalises it over any base.",
+   "how": "BG for a group, then for a group inside any topos by repeating the G-set definition there. Top(X)/R replaces a badly behaved orbit space, and étendues are those locally like a space. Torsors are classified by maps into BG. This composes internalisation with intrinsic recognition.",
+   "modern_lens": "Quotient stacks and classifying topoi; every topos is equivariant sheaves on a localic groupoid.",
+   "evidence": [
+    "sga4_1_IV_01#5",
+    "sga4_1_IV_01#6",
+    "sga4_1_IV_01#4",
+    "sga4_1_IV_12#4",
+    "sga4_1_IV_12#5"
+   ]
+  },
+  {
+   "name": "Evaluate and define by pullback along a canonical map",
+   "trigger": "A basic notion (stalk, constant coefficient, global value) has a classical ad hoc formula that needs points or a presentation. Basis: shown for constant objects; inferred for fibres.",
+   "guiding_question": "Is this supposedly primitive notion just change of base along a map to or from the simplest object?",
+   "template": "Takes a local or absolute notion. Returns it as inverse or direct image along the canonical map, so its properties follow from the general properties of maps.",
+   "how": "A fibre is pullback to a point. A constant object is pullback from the punctual topos and global sections is its adjoint. Preservation of algebraic structures comes for free, and connectedness becomes full faithfulness of the pullback.",
+   "modern_lens": "Global sections geometric morphism; its extra adjoints measure local connectedness and shape.",
+   "evidence": [
+    "sga4_1_IV_06#3",
+    "sga4_1_IV_03#5",
+    "sga4_1_IV_03#8",
+    "sga4_1_IV_03#7"
+   ]
+  },
+  {
+   "name": "Turn a closed predicate into an object",
+   "trigger": "Properties proved case by case are inherited along maps and can be checked on covers, but have no single object representing them. Basis: stated (local relations correspond to subsheaves of the final sheaf).",
+   "guiding_question": "Is my property inherited downward and glued upward, and if so, what object is the collection of places where it holds?",
+   "template": "Takes a predicate. Checks stability under restriction (giving a subobject) and under descent (making it a sheaf). Returns an object that can be intersected, joined, restricted to and complemented.",
+   "how": "Base change stability turns a relation into a sieve. Adding descent turns it into an open of the topos, independent of the site. Cosupports of groups and sections are then defined directly as opens, and supports as their closed complements.",
+   "modern_lens": "Subobject classifier: truth values are sieves, and locality is closure under the topology.",
+   "evidence": [
+    "sga4_1_IV_08#6",
+    "sga4_1_IV_08#7",
+    "sga4_1_IV_08#8",
+    "sga4_1_IV_08#10",
+    "sga4_1_IV_10#9"
+   ]
+  },
+  {
+   "name": "Split into parts plus interaction, then reverse",
+   "trigger": "A whole has a distinguished part and a complement, and one needs to know what extra data rebuilds the whole from them. Basis: shown (decomposition theorem); the cohomological need is not visible in these events.",
+   "guiding_question": "What is the minimal functor or datum linking the two pieces, and does any such datum produce a legitimate whole?",
+   "template": "Takes (whole, part). Returns (part, complement, gluing map) with conditions on the map, proves equivalence with the original, then uses the triple as a constructor of new wholes.",
+   "how": "The open and closed subtopoi give a gluing functor i*j*. Conversely any left exact accessible functor yields a topos of triples (F, U, rho). The same data can be re-encoded as a pro-adjoint or as a sheaf, whichever is easier. Disjoint decompositions are the case with no interaction.",
+   "modern_lens": "Recollement of derived categories and t-structures (perverse sheaves).",
+   "evidence": [
+    "sga4_1_IV_11#1",
+    "sga4_1_IV_11#3",
+    "sga4_1_IV_12#1",
+    "sga4_1_IV_12#2",
+    "sga4_1_IV_10#7"
+   ]
+  },
+  {
+   "name": "Name what the examples silently satisfy",
+   "trigger": "Familiar arguments use a feature that the new axioms do not guarantee, or a counterexample shows an expected statement failing. Basis: stated (all topoi used have enough points but others can be built; self-membered sets break a cardinal equality).",
+   "guiding_question": "What do all my examples satisfy that my axioms do not promise, and what exactly does my counterexample exploit?",
+   "template": "Takes an argument or expected equality that fails in general. Isolates the property used or the pathology exploited, names it as a hypothesis, and checks its independence and its stability under the basic operations.",
+   "how": "Enough points and conservative families delimit where stalkwise proofs work. Sober spaces are those rebuilt from their sheaves. Artinian sets exclude self-membership while keeping universes closed. Rigid topoi single out those where points have at most one arrow between them.",
+   "modern_lens": "Completeness theorems secure enough points for coherent topoi; well-founded inner models.",
+   "evidence": [
+    "sga4_1_IV_06#7",
+    "sga4_1_IV_06#8",
+    "sga4_1_IV_03#1",
+    "sga4_1_I_13#1",
+    "sga4_1_IV_13#1"
+   ]
+  },
+  {
+   "name": "Small family of probes controls the large",
+   "trigger": "A large structure or global functor must be tested or specified, but only small data can be checked. Basis: stated for reconstruction from a site; inferred for the need to bundle generation with smallness.",
+   "guiding_question": "Which small family of test objects or test points detects everything, and on it, what conditions guarantee that a partial datum extends?",
+   "template": "Takes a large category and questions about it. Returns a generating or conservative family (faithful, conservative and similar variants) and reconstruction of objects and functors from their values on it.",
+   "how": "Generating subcategories and U-sites make the associated sheaf exist. Conservative families of functors or points reduce equality, mono and epi to tests. A fibre functor on a site determines the point. Under exactness the variants of 'detects' coincide, so one can check the weakest.",
+   "modern_lens": "Locally presentable categories: a set of small generators determines the structure. Failure of small generation is what keeps condensed sets from being a topos.",
+   "evidence": [
+    "sga4_1_I_03#3",
+    "sga4_1_I_03#6",
+    "sga4_1_II_01#17",
+    "sga4_1_IV_06#6",
+    "sga4_1_IV_06#7",
+    "sga4_1_I_09#5"
+   ]
+  },
+  {
+   "name": "Adjustable size bound",
+   "trigger": "A finiteness or compactness hypothesis is too strong for natural examples or unstable under infinite operations, though the proof only needs a bound to exist. Basis: stated (a technical, remarkably stable variant of commuting with filtered colimits); the proof mechanism is inferred.",
+   "guiding_question": "Would my proof survive if 'finite' meant 'below a bound I am free to enlarge', and what properties of size does it really use?",
+   "template": "Takes a finiteness condition. Returns a family indexed by a cardinal, requires only that some index work, restricts the allowed colimits to match, and axiomatises a size filtration where no size is defined.",
+   "how": "Accessible functors are stable under small limits and colimits. Cardinal filtrations and covers by at most Π generators give small subcategories with E ≃ Ind(C)_Π, so accessible functors are determined on C. This composes with the small-probe move.",
+   "modern_lens": "κ-accessible and presentable categories; κ-cutoffs in place of universes.",
+   "evidence": [
+    "sga4_1_I_09#1",
+    "sga4_1_I_09#4",
+    "sga4_1_I_09#6",
+    "sga4_1_I_10#1",
+    "sga4_1_I_10#2"
+   ]
+  },
+  {
+   "name": "Close the totality or choose the stable version",
+   "trigger": "A natural definition or collection is destroyed by the operations one must apply to it (functor categories leave the class; a property is not invariant or not preserved). Basis: stated (the stronger notion of U-category is not preserved by functor categories; strictness is not isomorphism-invariant).",
+   "guiding_question": "Is my definition closed under every operation I will perform on it, and if not, which weaker or saturated version is?",
+   "template": "Takes a fragile notion or an informal totality. Returns a domain or a version closed under the needed operations (a universe, a smallness condition on Homs only, the closure under isomorphism).",
+   "how": "Universes make collections into sets closed under the usual constructions. U-categories ask only small Homs, so functor categories stay U-categories. 'Essentially small', 'essentially constant' and 'essentially strict' saturate under isomorphism.",
+   "modern_lens": "Grothendieck universes correspond to inaccessibles; presentability often replaces the full universe assumption.",
+   "evidence": [
+    "sga4_1_I_12#1",
+    "sga4_1_I_01#5",
+    "sga4_1_I_05#4",
+    "sga4_1_I_05#8",
+    "sga4_1_I_08#7"
+   ]
+  },
+  {
+   "name": "Remove the choice by taking the canonical one",
+   "trigger": "An object is presented by a chosen representative (system, embedding source) and properties or comparisons depend on the choice. Basis: stated for strict ind-objects; inferred for embeddings.",
+   "guiding_question": "Which part of my presentation is a choice, and can all admissible choices be taken at once or replaced by their common image?",
+   "template": "Takes equivalent representatives. Returns a canonical one (all sub-approximations, the essential image), unique up to unique isomorphism and comparable by inclusion.",
+   "how": "The ordered set of all representable subfunctors gives a saturated strict ind-object. Embeddings are replaced by strictly full subcategories, so sub-topoi form an ordered set with infima and suprema.",
+   "modern_lens": "Canonical diagrams in locally presentable categories; lex localisations as subtopoi.",
+   "evidence": [
+    "sga4_1_I_08#8",
+    "sga4_1_IV_08#20",
+    "sga4_1_II_01#1"
+   ]
+  },
+  {
+   "name": "Name the commutation of two operations",
+   "trigger": "Two constructions can be applied in either order, with a canonical comparison map that is not always bijective or surjective. Basis: shown.",
+   "guiding_question": "When does doing A then B equal doing B then A, and for which parameters or objects?",
+   "template": "Takes a canonical comparison map. Returns a named property of the parameter or object for which it is injective or bijective, plus a criterion, usually after finding the data form where it is tautological.",
+   "how": "Admissible index categories and indexed representations (diagrams of ind-objects versus ind-objects of diagrams), condition (PF) for Hom against filtered colimits, universal colimits against base change, accessibility, and filtered colimits against finite limits. These exactness facts power sheafification and reconstruction.",
+   "modern_lens": "Compact objects; Ind commuting with finite diagram categories.",
+   "evidence": [
+    "sga4_1_I_07#1",
+    "sga4_1_I_07#2",
+    "sga4_1_I_06#2",
+    "sga4_1_I_01#14",
+    "sga4_1_I_09#4"
+   ]
+  },
+  {
+   "name": "Freely add local solutions until the condition holds",
+   "trigger": "A universal corrected object is needed, and the classical pointwise construction is unavailable. Basis: inferred from the absence of points; the construction is shown.",
+   "guiding_question": "Can I build the completion as a filtered colimit of approximate solutions over finer and finer tests, repairing one defect per pass?",
+   "template": "Takes an object violating a local condition. Returns colim over refinements of the compatible data, iterated (uniqueness first, then existence), giving a reflector whose exactness comes from the filteredness.",
+   "how": "The associated sheaf is L applied twice. Filteredness of covering sieves makes it left exact, so the sheaf category inherits limit and colimit behaviour from sets. A small generating family keeps the colimit small. This composes the extension-problem, small-probe and commutation moves.",
+   "modern_lens": "Small object argument; transfinite iteration is needed in higher categories.",
+   "evidence": [
+    "sga4_1_II_01#20",
+    "sga4_1_II_01#12",
+    "sga4_1_II_01#17"
+   ]
+  },
+  {
+   "name": "Dualise, orienting the embedding",
+   "trigger": "A developed theory treats one variance, while natural objects of the opposite kind are present. Basis: stated (transport of structure and reversal of arrows).",
+   "guiding_question": "What does my theory say in the opposite structure, and which existing objects already live there?",
+   "template": "Takes a theory on C. Applies it to the opposite of C, choosing the direction of new maps so that original objects still embed covariantly, and translates all results.",
+   "how": "Pro-objects and their morphisms from ind-objects; cogenerating from generating; inductive limits and cocartesian squares from projective limits and cartesian ones. Theorems come without new proofs.",
+   "modern_lens": "Pro-completion as the free completion under cofiltered limits.",
+   "evidence": [
+    "sga4_1_I_08#1",
+    "sga4_1_I_08#3",
+    "sga4_1_I_04#2",
+    "sga4_1_I_11#2"
+   ]
+  }
+ ]
+}

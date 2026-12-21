@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_01#3",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 163,
+ "term": "Top(𝑋) (topos associé à un espace topologique)",
+ "move": "Encode a familiar object by the category of all variable data over it, then identify which special property distinguishes such encodings from general ones.",
+ "guiding_question": "If I replace my object by the category of everything that lives over it, what can I recover, and which property marks the objects that came from the old theory?",
+ "situation": "Let X be a small topological space. Classical theory attaches to X a rich algebraic invariant, computed by a construction that takes as input only the family of open subsets of X together with their coverings, never the points themselves. This is the model example: cohomology of X is built entirely from the lattice of opens and the data of which families cover which open. The aim is to build a uniform framework in which spaces and situations with group actions are objects of one kind, so that a space and such a situation can be compared directly. To do this, one must re-express X as an object of a larger universe in which its points are no longer primitive. Missing is a notion P: an intrinsic property of such re-expressed objects that separates those coming from ordinary spaces from the rest, and that allows one to test whether the new framework contains the old one. One wants to show that X can be recovered from the object that stands in for it, and to identify exactly which objects arise this way. At present no property of this kind is available for the general construction, and existing comparison results hold only under extra hypotheses on the space.",
+ "forbidden_terms": [
+  "Top(X)",
+  "topos",
+  "sheaf",
+  "sheaves",
+  "faisceaux",
+  "étalé"
+ ],
+ "reference": "For a small topological space X, Top(X) is the category of 𝒰-sheaves on the category Ouv(X) of open subsets of X, equipped with its canonical topology. Equivalently, Top(X) is the category of étale spaces over X, namely local homeomorphisms into X, with morphisms the commuting continuous maps over X.",
+ "examples": [
+  "Top(pt) for the one-point space: its sheaves are just sets, so Top(pt) is the category of sets.",
+  "Top(R) for the real line, containing the sheaf of continuous real-valued functions.",
+  "Top(S^1) for the circle, where covering spaces of S^1 give étale spaces over it.",
+  "Top(D) for a finite discrete space D with n points, equivalent to families of n sets indexed by D."
+ ],
+ "nonexamples": [
+  "Ouv(X) itself: the poset of opens is a category but not a topos.",
+  "The presheaf category on Ouv(X): a topos, but without the sheaf condition it is not Top(X).",
+  "The category of all topological spaces: it is not the sheaf topos of any single space."
+ ],
+ "old_notion": "Godement's classical category of sheaves on X, which Top(X) extends to a topos-theoretic framework.",
+ "leak": []
+}

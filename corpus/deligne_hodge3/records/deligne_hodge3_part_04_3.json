@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge3_part_04#3",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 26,
+ "term": "A-complexe de Hodge mixte",
+ "move": "Take the intermediate lemmas through which a proof uses its geometry as the axioms of a new object.",
+ "guiding_question": "At which few statements does my proof touch the specific example, and what happens if those become axioms?",
+ "situation": "Let X be a smooth proper complex variety and D a normal crossings divisor with U = X minus D. The cohomology of U is computed by the logarithmic de Rham complex, which carries a filtration by weights W and a second filtration F. For this pair the filtrations yield rational structure on cohomology and degeneration of the associated spectral sequences. Known proofs depend on the specific log complex of a normal crossings compactification. Many constructions, however, produce complexes of the same nature that are not log complexes of any single pair: simplicial schemes, relative situations, and open varieties whose compactifications are not normal crossings. The goal is one abstract statement, applicable to every such construction, that yields filtrations on cohomology and degeneration of the spectral sequences. The missing ingredient is a notion P, a set of axioms on a complex with a rational form, a filtered complex over the complex numbers, and comparison isomorphisms, sufficient to prove these conclusions. The question is which properties of the graded pieces of the weight filtration the proofs actually use, and whether those properties can serve as the defining conditions of P.",
+ "forbidden_terms": [
+  "mixed Hodge complex",
+  "A-complexe de Hodge mixte",
+  "complexe de Hodge mixte",
+  "Hodge complex",
+  "mixed Hodge",
+  "Hodge structure"
+ ],
+ "reference": "An A-mixed Hodge complex K consists of (a) a complex K_A in D^+(A) with finitely generated cohomology; (b) a filtered complex (K_Q, W) in D^+ of rational vector spaces with an isomorphism K_A tensor Q with K_Q; and (c) a bifiltered complex (K_C, W, F) with an isomorphism K_Q tensor C with K_C in the filtered derived category, compatible with (b). For each n, the graded pieces Gr^W_n K must form a pure A tensor Q Hodge complex of weight n.",
+ "examples": [
+  "The cochains RGamma(X, Z) of a smooth projective complex variety X, with W concentrated in a single weight.",
+  "The logarithmic de Rham complex of a pair (X, D) with X proper and D normal crossings, with its weight and Hodge filtrations.",
+  "The cochains RGamma(U, Q) of U = X minus D for X smooth proper and D normal crossings, with the induced filtrations.",
+  "The singular cochains of a finite simplicial complex with coefficients in Z(0), a complex of weight 0."
+ ],
+ "nonexamples": [
+  "Q placed in weight 1 as a rank-one rational complex: odd-weight rank-one structures cannot have symmetric Hodge numbers.",
+  "A complex whose cohomology is Q[t] or another infinitely generated module: finite generation of cohomology fails."
+ ],
+ "old_notion": "A pure Hodge complex of a single weight with no filtration W; the replacement allows several weights glued by W.",
+ "leak": []
+}

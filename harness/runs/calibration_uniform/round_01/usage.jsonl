@@ -1,0 +1,3 @@
+{"label": "generator", "model": "sonnet", "cost": 0.0419089, "exit": 0, "seconds": 21.8}
+{"label": "judge_EntourageSheaf", "model": "opus", "cost": 0.0767338, "exit": 0, "seconds": 20.7}
+{"label": "judge_PairClosenessFunctor", "model": "opus", "cost": 0.06997420000000001, "exit": 0, "seconds": 18.0}

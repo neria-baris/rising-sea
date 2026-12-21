@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_04#4",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 26,
+ "term": "A-complexe de Hodge mixte cohomologique sur X",
+ "move": "Lift an axiomatic global notion to a sheaf-level one whose graded pieces each come from the pure theory.",
+ "guiding_question": "Can my structure be specified locally, with graded pieces that are instances of an already understood pure theory, so that globalization is automatic?",
+ "situation": "Let X be a complex algebraic variety and A a coefficient ring. For sheaf-theoretic data on X, one wants a single object that packages a complex of sheaves, a filtration, and comparison isomorphisms, so that the global cohomology of the data carries a well-behaved structure. The motivating case is the complement U of a normal crossings divisor D in a smooth proper variety: the pushforward of constant coefficients from U, equipped with filtrations coming from the logarithmic de Rham complex of the pair, has global cohomology that is already understood. The task is to specify, for an arbitrary space X with sheaf data, a notion P that such data must satisfy so that the global cohomology automatically inherits the same structure. The obstacle is that the global requirement alone does not say how to produce the local data. Locally, the filtration pieces arise from strata indexed by intersections of components of D, and each such piece is a pushforward governed by an established theory. The question is whether P can be imposed locally on each piece, so that the global statement follows by general principles rather than by a separate check. What is missing is a precise local-to-global formulation of P that yields the required comparison isomorphisms and the global cohomology statement.",
+ "forbidden_terms": [
+  "mixed Hodge complex",
+  "Hodge mixte cohomologique",
+  "complexe de Hodge",
+  "mixed Hodge structure",
+  "Hodge complex",
+  "mixed Hodge"
+ ],
+ "reference": "A mixed Hodge complex K on a topological space X with coefficients in A consists of a complex K_A in D+(X, A) whose cohomology modules are of finite type, together with a filtered complex with increasing weight filtration W carrying a Q-structure and a bifiltered complex (K_C, W, F) over C with an isomorphism to K_A tensor C compatible with the filtrations. The axiom requires that each graded piece Gr^W_k be a cohomological Hodge complex of weight k, meaning its cohomology sheaves carry a pure Hodge structure of weight k in the appropriate sense.",
+ "examples": [
+  "Rj_*Q for j the inclusion of the complement of a normal crossings divisor in a smooth proper complex variety, with the canonical and logarithmic filtrations.",
+  "Rj_!Q for the same complement U, with its compact-support filtration.",
+  "Rf_*Q for a proper morphism f of complex algebraic varieties, with the filtrations induced by the decomposition theorem.",
+  "The constant complex Q on a point, with trivial weight and Hodge filtrations."
+ ],
+ "nonexamples": [
+  "A filtered complex whose single graded piece combines Q(0) and Q(-1) in one weight, so the graded piece is not pure of its weight.",
+  "A finite-type complex with a filtration but no comparison isomorphism with its complex-analytic counterpart over C.",
+  "The infinite direct sum of copies of Q on a point, whose cohomology is not of finite type."
+ ],
+ "old_notion": "A pure cohomological Hodge complex of a single weight, with no weight filtration on the sheaf data.",
+ "leak": []
+}

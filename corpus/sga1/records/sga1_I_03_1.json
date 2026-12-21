@@ -1,0 +1,33 @@
+{
+ "id": "sga1_I_03#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_I",
+ "page": 34,
+ "term": "algèbre non ramifiée (sur K, relativement à Y)",
+ "move": "Once objects are shown to be reconstructible from their generic data, define the class of generic data that come from them, using the canonical reconstruction, and allow finite products so that the class is closed under base change.",
+ "guiding_question": "If my global objects are determined by their restriction to a generic or simpler part, which data there extend, and is that class closed under the operations I need?",
+ "situation": "Let K be the function field of a normal connected variety Y, or more generally the fraction field of a normal domain. A finite cover of a normal Y is determined by its generic data: it is recovered as the integral closure of Y in its ring of rational functions, so the problem reduces to recognizing which finite-dimensional K-algebras L arise this way. The model example is a number field K over its ring of integers, where one keeps the extensions whose integral closure behaves well at every prime. The aim is to prove that the class of admissible K-algebras is closed under base change to other normal schemes and under composition of such data, and then to build a Galois-type classification of covers from it. What is missing is a notion P that picks out, among finite-rank K-algebras, exactly those whose associated covers over Y have the local behavior one wants, and that can be checked fiber by fiber over the points of Y.",
+ "forbidden_terms": [
+  "unramified",
+  "non ramifiée",
+  "unramified algebra",
+  "étale",
+  "separable",
+  "ramification"
+ ],
+ "reference": "A finite-rank K-algebra L is unramified over Y (or over K, when Y is understood) if L is a separable K-algebra, that is, a finite direct product of separable field extensions of K, and the normalization of Y in L is unramified over Y, equivalently étale over Y. The source states this for L of finite rank over K, with the base written as X in the opening line and Y in the surrounding discussion.",
+ "examples": [
+  "L = K, the trivial algebra, whose normalization of Y in K is Y itself.",
+  "L = Q(i) over K = Q with Y = Spec Z[1/2], where the discriminant -4 is supported only at the inverted prime 2.",
+  "L = Q(√-7) over K = Q with Y = Spec Z[1/7], where the discriminant -7 is supported only at the inverted prime 7.",
+  "L = K × K, a product of two copies of the base field, each factor separable and each normalization unramified."
+ ],
+ "nonexamples": [
+  "L = Q(√-3) over K = Q with Y = Spec Z, since the discriminant -3 is nontrivial at the prime 3 in Y.",
+  "L = Q[x]/(x^2), which is not separable because it is not reduced.",
+  "L = F_p(t^(1/p)) over F_p(t), a purely inseparable extension that fails the separability requirement."
+ ],
+ "old_notion": "An unramified extension of a number field or function field defined only for fields, with no normalization over a base scheme and no condition on K-algebras.",
+ "leak": []
+}

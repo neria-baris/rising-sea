@@ -1,0 +1,213 @@
+[
+ {
+  "first_submitted": "2026-12-05",
+  "id": "2612.08734",
+  "title": "Tropical algebraic dimensions",
+  "cats": [
+   "math.AG"
+  ],
+  "pages": 33,
+  "abstract": "Translating algebraic independence into tropical language yields the notion of tropical algebraic independence. Using this, we introduce the notion of tropical algebraic dimensions for certain classes of polyhedral spaces. A compact irreducible polyhedral curve has tropical algebraic dimension one, while the tropicalization of an irreducible projective variety of dimension $n$ has tropical algebraic dimension $n$. For any $n \\geq 2$ and $0 \\leq k \\leq n$, we show the existence of a compact irreducible smooth tropical variety of dimension $n$ with tropical algebraic dimension $k$. In fact, such examples are given by real tori with integral structures. A key ingredient of the proof is universal tropical abelian varieties under real tori with integral structures, which are also of independent interest."
+ },
+ {
+  "first_submitted": "2026-10-19",
+  "id": "2610.26345",
+  "title": "On the notion of $\\mathbb{A}^1$-coverings",
+  "cats": [
+   "math.AT",
+   "math.AG"
+  ],
+  "pages": 21,
+  "abstract": "We introduce the notion of $\\mathbb{A}^1$-$n$-coverings and begin the development of their theory over an arbitrary base scheme $S$, in analogy to that of higher coverings in an $\\infty$-topos. We show that for $n=0$, our notion recovers Morel's $\\mathbb{A}^1$-coverings between simplicial sheaves. Under suitable assumptions, we then provide a Galois-theoretic classification of $\\mathbb{A}^1$-$n$-coverings. Finally, we answer a question of Morel concerning a geometric criterion for $\\mathbb{A}^1$-coverings in the negative."
+ },
+ {
+  "first_submitted": "2026-10-19",
+  "id": "2610.26196",
+  "title": "Simple-shifted monoidal derived equivalences for tensor categories",
+  "cats": [
+   "math.CT"
+  ],
+  "pages": 20,
+  "abstract": "In this paper, we investigate monoidal derived equivalences between tensor categories with infinitely many isomorphism classes of simple objects. We introduce the notion of a simple-shifted monoidal derived equivalence and prove that a simple-shifted monoidal derived equivalence gives rise to a tensor equivalence. In addition, we investigate which tensor categories have the property that every monoidal derived equivalence between them is necessarily simple-shifted, and we establish some sufficient conditions for this property. As a corollary, we prove that if a tensor category is monoidally derived equivalent to the finite-dimensional representation category of either the quantized enveloping algebra $U_q(\\mathfrak{g})$, the quantized Borel subalgebra $U_q^{\\geq 0}(\\mathfrak{g})$, or the quantized coordinate ring $\\mathcal{O}_{q}(G)$ (for a suitable $q$), it is tensor equivalent to the corresponding category."
+ },
+ {
+  "first_submitted": "2026-11-23",
+  "id": "2611.31188",
+  "title": "On the space of left orders on the groups $QI(\\mathbb{R}_+),\\,QI(\\mathbb{R}_+)/H \\text{ and }G_\\infty$",
+  "cats": [
+   "math.GT",
+   "math.DS"
+  ],
+  "pages": 13,
+  "abstract": "We introduce the notion of a left order on a group with a certain specification of signs for the elements of a subset. We obtain an equivalent criterion for the existence of such a left order and apply it to obtain a new proof of the fact that any of the groups $QI(\\mathbb{R}_+),\\,QI(\\mathbb{R}_+)/H,\\,G_\\infty$ admits infinitely many non-Conradian left orders. We introduce the notion of separation of free subsemigroups of a left ordered group by its left translation induced actions on a point in the group and show that the above three groups admit such left orders. We also construct a subset of the set of left orders on any of the three groups, show the subset is a perfect set and give a new proof of the fact that the sets of the left orders on these three groups are uncountable."
+ },
+ {
+  "first_submitted": "2026-11-15",
+  "id": "2611.19678",
+  "title": "$\\ell^p$-Busemann space and the coarse Novikov conjecture",
+  "cats": [
+   "math.KT",
+   "math.MG"
+  ],
+  "pages": null,
+  "abstract": "We introduce the notion of an \\(\\ell^p\\)-Busemann space, which is a complete Busemann convex geodesic metric space whose tangent cones admit uniformly controlled homogeneous bi-Lipschitz embeddings into \\(\\ell^p\\)-spaces. An \\(\\ell^p\\)-Busemann space is called admissible if it contains dense sequences of closed convex subsets isometric to certain Finsler manifolds. We then prove that the rational coarse Novikov conjecture holds for proper metric spaces with bounded geometry that admit coarse embeddings into admissible \\(\\ell^p\\)-Busemann spaces."
+ },
+ {
+  "first_submitted": "2026-12-11",
+  "id": "2612.18231",
+  "title": "Integral points on thin sets of type II: a Galois-group-dependent polynomial sieve",
+  "cats": [
+   "math.NT"
+  ],
+  "pages": 32,
+  "abstract": "Let $F(Y,X_1,\\dots,X_n)\\in \\mathbb{Z}[Y,X_1,\\dots,X_n]$ be an absolutely irreducible polynomial with $\\text{deg}_Y F\\geq 2$, and monic in $Y$. This polynomial defines an affine thin set of type II, and one can count the integral points on the set of bounded height: $$N_1(F,B) := \\#\\{\\mathbf{x}\\in \\mathbb{Z}^n\\cap [-B,B]^n: \\exists y \\in \\mathbb{Z}, F(y,\\mathbf{x})=0\\}.$$ In this paper, we construct a new variant of the polynomial sieve to upper bound both $N_1(F,B)$ and study the generalized count $$N_e(F,B) := \\#\\{\\mathbf{x}\\in \\mathbb{Z}^n\\cap [-B,B]^n: \\exists g(Y,\\mathbf{x}) \\in \\mathbb{Z}[Y] \\text{ of degree $e$ s.t. } g(Y,\\mathbf{x}) \\mid F(Y,\\mathbf{x})\\}.$$ In particular, for a generic class of polynomials $F(Y,\\mathbf{X})$, we show that for all $ε>0$, \\begin{equation} N_e(F,B) \\ll_{F,ε} B^{n-1+\\frac{1}{n+1}+ε}. \\end{equation} In doing so, we introduce a new notion of a $n$-genuinely closed extension, building on the theory developed by recent work of Bonolis, Pierce, and Woo of strongly $n$-genuine and $n$-genuine extensions."
+ },
+ {
+  "first_submitted": "2026-11-18",
+  "id": "2611.24471",
+  "title": "Semi-exact functors and the conjecture of Coulembier and Flake",
+  "cats": [
+   "math.RT",
+   "math.CT"
+  ],
+  "pages": 17,
+  "abstract": "We introduce the notion of semi-exact functors between abelian categories, which are characterised by either preserving or breaking exactness of sequences. We prove semi-exact functors are always exact with respect to a canonically determined exact structure. For a symmetric tensor category $\\mathscr{C}$, we define a support theory by considering all $\\Bbbk$-linear symmetric monoidal, semi-exact functors $\\mathscr{C}\\to\\operatorname{Ver}_{p^\\infty}$ up to equivalence, and conjecture that it agrees with the Balmer spectrum of the stable category when $\\mathscr{C}$ is finite. We prove a weak form of this conjecture and other results for Tannakian categories and in characteristic 0. Critical to the positive characteristic case is a functor constructed by Coulembier and Flake who were interested in higher Frobenius functors. We show that their construction, which relies on the theory of abelian envelopes, gives a natural source for semi-exact functors, and at least in the Tannakian setting gives all $\\Bbbk$-linear, symmetric monoidal, semi-exact functors."
+ },
+ {
+  "first_submitted": "2026-09-26",
+  "id": "2609.32549",
+  "title": "A construction of polyptych lattices via a pair of Gorenstein PL cones",
+  "cats": [
+   "math.AG"
+  ],
+  "pages": 38,
+  "abstract": "The theory of polyptych lattices seeks to incorporate, into a single combinatorial framework, the piecewise-linear bijections (mutations) that appear in many theories that generalize toric geometry, such as Newton-Okounkov bodies, toric degenerations, cluster varieties, and other areas. The link to algebraic geometry comes from the accompanying notion of detropicalizations of polyptych lattices, and their associated compactifications. The main result of this manuscript gives a concrete construction of a strict dual pair $(\\mathcal{E}, \\mathcal{F})$ of polyptych lattices, which we call a Gorenstein PL cone extension. To define our construction, we introduce the notion of Gorenstein PL cones, which are a polyptych analogue of a Gorenstein cone in the classical setting. If the original polyptych lattices are detropicalizable, then the new polyptych lattices $\\mathcal{E},\\mathcal{F}$ are also detropicalizable, via a simple explicit formula. Our Gorenstein PL cone extensions give a rich source of examples of strict dual pairs of polyptych lattices. In particular, any pair of Gorenstein-Fano polytopes $Δ,Δ'$ of dimension $n,n'$ respectively, gives rise to a strict dual pair $(\\mathcal{E}(Δ,Δ'), \\mathcal{F}(Δ,Δ'))$ of detropicalizable polyptych lattices of rank $n+n'+1$. Other examples can be built from cluster data."
+ },
+ {
+  "first_submitted": "2026-12-11",
+  "id": "2612.18681",
+  "title": "Structured Picard elements",
+  "cats": [
+   "math.AT"
+  ],
+  "pages": 35,
+  "abstract": "We introduce the notion of an $n$-strict structure on Picard elements, interpolating between ordinary and strict Picard elements, and establish some general theory thereof, including a new invariant of $\\Einf$-rings. We then present a wide range of applications, including disproofs of some conjectures of Hovey and Ravenel concerning the chromatic support of bordism spectra, the construction of a canonical $\\Einf$-version of the topological Jacobi orientation, and partially strict structures on certain line bundles in equivariant elliptic cohomology."
+ },
+ {
+  "first_submitted": "2026-11-30",
+  "id": "2612.00513",
+  "title": "Preradical-Induced Structures in Extriangulated Categories",
+  "cats": [
+   "math.CT",
+   "math.RA"
+  ],
+  "pages": 37,
+  "abstract": "We investigate the relationship between preradicals and extriangulated structures from an order-theoretic perspective. For an arbitrary biadditive bifunctor with values in a module category, we characterize the sub-bifunctors induced by preradicals in terms of fully invariant submodules. By extending the classical Raggi interval criterion to simultaneous prescriptions, we obtain an adjoint triple relating preradicals and additive sub-bifunctors. In the extriangulated setting, we introduce the notion of a closed preradical and construct the extriangulated hull of an arbitrary preradical as the least closed preradical dominating it. We prove that this construction defines a closure operator preserving directed suprema and that the hull is obtained through countably many iterations of a composition operator. Moreover, we show that this countable bound is optimal. As an application, we classify the closed preradical-induced sub-bifunctors of the extension bifunctor on finite abelian groups, obtain explicit formulas for the corresponding extriangulated hulls, and establish their relationship with the classical radical hull."
+ },
+ {
+  "first_submitted": "2026-10-03",
+  "id": "2610.04382",
+  "title": "Mixed configuration spaces, fixed points and Loop braid groups",
+  "cats": [
+   "math.GT"
+  ],
+  "pages": 17,
+  "abstract": "We introduce the notion of mixed configuration spaces of the $3$-ball. That is, we consider both distinct circles and distinct points in the interior of the $3$-ball and we prove that the projection onto the configuration space of circles of the $3$-ball is a locally trivial fibration. The key idea for defining the mixed configuration spaces is to study fixed points of orientation-preserving homeomorphism of the $3$-ball that leave invariant a trivial link of $n$ components in the interior of the $3$-ball. In particular, we prove that two fixed points are Nielsen equivalent if and only if the associated loop braids are conjugate by an element of a distinguished free subgroup of rank $n$. This result stands as a $3$-dimensional counterpart of the $2$-dimensional result where fixed points of homeomorphisms of the punctured disc are characterized in terms of braid elements of the classical Artin braid group."
+ },
+ {
+  "first_submitted": "2026-11-10",
+  "id": "2611.13723",
+  "title": "Periods and CM motives of abelian type",
+  "cats": [
+   "math.NT",
+   "math.AG"
+  ],
+  "pages": null,
+  "abstract": "We associate algebraic Hecke characters to certain invertible motives for absolute Hodge cycles with coefficients in a number field $K$, reversing a viewpoint of Schappacher. These motives $N$ include abelian motives and a new notion of algebraic motive. This Hecke character determines the complex and the $p$-adic periods of $N$, and is determined by the latter; this gives a proof of the Mumford-Tate conjecture for $N$. When $K$ and $N$ are abelian, we prove a refinement of the Gross-Deligne conjecture, as well as $l$-adic and $p$-adic variants. We also formulate a version of the algebraic relations between rational values of the gamma function given by Koblitz and Ogus in terms of a distribution with values in the Picard group of the category of (abelian) Chow motives."
+ },
+ {
+  "first_submitted": "2026-10-12",
+  "id": "2610.17070",
+  "title": "$E$-symmetric algebras I",
+  "cats": [
+   "math.RT"
+  ],
+  "pages": 17,
+  "abstract": "We study various symmetry conditions related to the Auslander-Reiten formula for finite-dimensional algebras. In particular, we define a new class of algebras which we call $E$-symmetric. A theorem by Derksen-Weyman-Zelevinksy implies that all Jacobian algebras are $E$-symmetric. We prove the converse for the class of monomial algebras."
+ },
+ {
+  "first_submitted": "2026-11-26",
+  "id": "2611.36202",
+  "title": "On the global rigidity of period maps for certain families of varieties",
+  "cats": [
+   "math.AG",
+   "math.CV"
+  ],
+  "pages": null,
+  "abstract": "Motivated by Farb's question on the global rigidity of period maps and the effective Geometric Shafarevich Conjecture, we introduce the notion of \\emph{$h$-deformation rigidity}: a holomorphic map is $h$-deformation rigid if it is the unique holomorphic map in its homotopy class. Using harmonic mapping theory, we develop a geometric criterion for this property and prove $h$-deformation rigidity for nonconstant holomorphic maps between equal-rank locally symmetric varieties of rank at least two with irreducible source lattice , as well as for certain ball-quotient inclusions and intermediate-Jacobian period maps. Then we study the rigidity problem for the period map via Kummer construction. We construct examples to show that the Kummer period map $\\mathcal A_2 \\to \\mathcal F_4$ is not globally rigid. On the other hand, combining $h$-deformation rigidity with arithmetic monodromy and lattice-theoretic counting, we obtain an explicit estimate $\\#\\mathrm{Hol}_{\\mathrm{nc}}(\\mathcal A_2,\\mathcal F_4)<2^{20249}$."
+ },
+ {
+  "first_submitted": "2026-12-07",
+  "id": "2612.10510",
+  "title": "Parametrized m-dimensional sectional category and their related invariants",
+  "cats": [
+   "math.AT"
+  ],
+  "pages": null,
+  "abstract": "We introduce the notion of parametrized $m$-dimensional sectional category and use this framework to define $m$-versions of the parametrized unpointed Lusternik Schnirelmann category and topological complexity in the sense of García-Calcines. We establish fundamental properties of these three invariants, which we collectively call parametrized $m$-invariants, and derive several upper and lower bounds for them. We further extend them to the fibrewise pointed setting and relate the resulting pointed invariants to their unpointed counterparts. We compute several examples of these parametrized $m$-invariants and show that they may differ from the corresponding existing parametrized invariants."
+ },
+ {
+  "first_submitted": "2026-12-15",
+  "id": "2612.24840",
+  "title": "Gorenstein injective objects over cleft coextensions",
+  "cats": [
+   "math.CT"
+  ],
+  "pages": null,
+  "abstract": "We investigate the preservation and characterization of Gorenstein injective objects under cleft coextensions of abelian categories. We introduce the notion of a cocompatible cleft coextension and establish sufficient conditions for cocompatibility in terms of the coperfectness and nilpotency of the associated endofunctor $\\mathrm{F}$. For a cocompatible cleft coextension $(\\mathcal{B},\\mathcal{A},i,e,r)$, we show that the right adjoints $p$ and $r$ of $i$ and $e$, respectively, preserve Gorenstein injective objects and that $r$ also reflects Gorenstein injectivity. Our main result relates Gorenstein injectivity in $\\mathcal{A}$ to an exactness condition in $\\mathcal{B}$. More precisely, for each object $X$ of $\\mathcal{A}$, we construct a canonical complex $e(X)\\rightarrow \\mathrm{F}(e(X))\\rightarrow \\mathrm{F}^2(e(X))$. Under the cocompatibility assumption, we prove that Gorenstein injectivity of $X$ implies both Gorenstein injectivity of $p(X)$ and exactness of this complex at $\\mathrm{F}(e(X))$. When the associated natural transformation $ζ:\\mathrm{F}\\rightarrow \\mathrm{F}^2$ is zero, these two conditions are also sufficient. We apply our results to $θ$-extension rings and obtain characterizations of Gorenstein injective modules over trivial extension rings, Morita rings with zero bimodule homomorphisms, and formal triangular matrix rings. For formal triangular matrix rings, we construct explicit examples of cocompatible cleft coextensions and describe the corresponding Gorenstein injective modules. Finally, using polynomial rings, we show that the nilpotency of $\\mathrm{F}$ is not necessary for cocompatibility and that the assumption $ζ=0$ cannot, in general, be omitted from the converse of our main result."
+ },
+ {
+  "first_submitted": "2026-10-23",
+  "id": "2610.32342",
+  "title": "Angle cocycles, Euler characteristic, and simplicial volume of smooth manifolds",
+  "cats": [
+   "math.GT",
+   "math.AT"
+  ],
+  "pages": 37,
+  "abstract": "A celebrated conjecture of Gromov states that for closed aspherical manifolds, the vanishing of simplicial volume implies the vanishing of the Euler characteristic. We prove Gromov's conjecture for closed convex projective manifolds and, more generally, for closed orientable smooth manifolds admitting an immersed straightening. Generalising the straightening of simplices in properly convex domains in real projective space, we introduce the notion of immersed straightening and prove that, for every integer $d\\geq 1$, there exists a constant $C_d>0$ such that every closed orientable smooth $d$-manifold $M$ admitting an immersed straightening satisfies $|χ(M)|\\le C_d||M||$."
+ },
+ {
+  "first_submitted": "2026-09-22",
+  "id": "2609.25628",
+  "title": "A surprising generalization of the Möbius function",
+  "cats": [
+   "math.NT"
+  ],
+  "pages": null,
+  "abstract": "We introduce a broad generalization of a recursive formula for the Möbius function $μ(n) = 1-n-\\sum_{d=2}^{n-1}μ(d)\\left[\\frac{n}{d}\\right]$ due to George Spencer-Brown. By replacing the greatest integer function $\\left[\\frac{n}{d}\\right]$ in this classical recurrence with an arbitrary arithmetic function $f\\left(\\left[\\frac{n}{d}\\right]\\right)$ with $f(1)=1$, we define a new generalized family of functions, denoted $\\star(n)$. We prove that $\\star(p) = -1$ if and only if $p$ is prime. This result yields a surprising algebraic characterization of primes and reveals a deep structural property underlying divisor sums and the greatest integer function."
+ },
+ {
+  "first_submitted": "2026-10-06",
+  "id": "2610.08218",
+  "title": "Truncation of dg categories and connective resolutions",
+  "cats": [
+   "math.RT",
+   "math.AC",
+   "math.AG",
+   "math.CT"
+  ],
+  "pages": 34,
+  "abstract": "We study the truncation $(-)^{\\leq0}$ of dg categories. We first show that given a dg category $\\mathscr{C}$ with shifts, for example a pretriangulated dg category, the canonical functor $\\mathscr{C}^{\\leq0}\\to\\mathscr{C}$ is a localization whose kernel is compactly generated by the $0$-th cohomology. Next we demonstrate that the derived category of the truncation serves as a triangulated analogue of the Auslander's category of coherent functors over abelian categories. We give a description of the Auslander-Reiten-Serre duality in terms of the inverse dualizing bimodule of the truncation. Building on truncations, we introduce the notion of connective resolutions of dg categories, defined as a localization functor from a connective dg category. This notion encompasses non-commutative resolutions of algebras in module categories, cluster tilting objects in triangulated categories, and also the truncation as the universal connective resolution. We give a sufficient condition for an object in a triangulated category to give a connective resolution of its enhancement in terms of finiteness of resolution dimension. Furthermore, we show that every proper dg module over a connective dg algebra is a direct summand of a dg module giving a connective resolution. Consequently, for every proper connective dg algebra, its bounded dg derived category has a connective resolution. Finally, we give some explicit description of the truncation for some categories including the derived and cluster categories of a Dynkin quiver, and the Yoneda category of a finite dimensional algebra."
+ },
+ {
+  "first_submitted": "2026-11-03",
+  "id": "2611.04145",
+  "title": "Admissible extremal rays and the anticanonical minimal model program",
+  "cats": [
+   "math.AG"
+  ],
+  "pages": null,
+  "abstract": "We develop an anticanonical minimal model program for projective $\\mathbb{Q}$-factorial klt pairs $(X,Δ)$ such that $-(K_{X}+Δ)$ is pseudoeffective. We first prove the cone and contraction theorems for potentially klt triples and establish the existence of flips for such triples. Using these results, we introduce the notion of admissible extremal rays and show that $(K_{X}+Δ)$-positive admissible extremal rays are precisely the rays that are to be contracted by $-(K_{X}+Δ)$-MMP. The elementary MMP steps associated to such admissible rays preserve klt singularities. For potentially klt pairs $(X,Δ)$ with $\\mathbb{Q}$-divisors $Δ$, we prove that every $(K_{X}+Δ)$-positive extremal ray is admissible and obtain a cone theorem for the $(K_{X}+Δ)$-positive part of the Mori cone. Assuming termination of the anticanonical minimal model program, we establish a dichotomy: potentially klt pairs admit anticanonical minimal models, whereas non-potentially klt pairs admit non-admissible models."
+ }
+]

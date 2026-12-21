@@ -1,0 +1,34 @@
+{
+ "id": "fga_7part_01#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_7part",
+ "page": 2,
+ "term": "groupe de Picard relatif restreint Pic'(X/S)",
+ "move": "When a classification functor fails to glue, replace it by its localisation over the parameter space, which discards distinctions that vanish locally.",
+ "guiding_question": "Which necessary property of the answer I am hoping for does my current construction already violate, and what is the smallest modification that forces it?",
+ "situation": "Let f: X -> S be a morphism of preschemes, and consider the functor that sends a parameter prescheme S' over S to the line bundles on the fibre product X x_S S'. In the model case X = V x T over a field, line bundles on the total space can be viewed as families of line bundles on the fibres. Some of these classes come only from the parameter space and carry no information about the fibres, and one would like to discard them. The absolute version of this functor fails a basic test: a class pulled back from the base can be nontrivial globally yet trivial on every member of an open cover, so the assignment is not local on the base. A functor that is to be representable must glue uniquely from local data, and this one does not, because its objects have automorphisms that obstruct gluing. The aim is to build a contravariant functor of S' that is local on the base, has a chance of being representable, and fits into an exact sequence with the absolute groups. What is missing is a notion P that removes the contribution of the base and enforces locality over S. Whether such a construction serves as the intermediate step toward a fully localised functor is still to be established.",
+ "forbidden_terms": [
+  "restricted relative Picard",
+  "Pic'(X/S)",
+  "Pic'",
+  "Picard",
+  "groupe de Picard",
+  "Picard relatif",
+  "restreint"
+ ],
+ "reference": "For a morphism f: X -> S, the restricted relative Picard group Pic'(X/S) is the group obtained from the absolute Picard groups of the base changes X x_S S' by a localized construction over S, applied to f: it is the sheaf on S associated to the functor S' -> Pic(X x_S S') modulo the classes pulled back from S', as given by formula (1.2). It is called restricted because it discards the contribution of the base, and it is local on S by construction.",
+ "examples": [
+  "O(H x T) on V x T for a hyperplane H of a projective V over a field: nontrivial on the fibres and not pulled back from T.",
+  "The class of a line bundle O(D) for a horizontal Cartier divisor D on V x T, flat over T, with nontrivial restriction to a fibre.",
+  "A local section over an open of S of the localized functor, given by a line bundle on X x_S U for U small enough that the classes glue.",
+  "The element of the localized group determined by a family of line bundles on the fibres that glue to a line bundle on the total space, taken modulo base classes."
+ ],
+ "nonexamples": [
+  "L = pr_T^*M for a line bundle M on the parameter space T: its class is zero in the localized group.",
+  "The absolute functor S' -> Pic(X x_S S') itself, which fails to be local on S' and so is not the localized group.",
+  "A line bundle on X whose class is pulled back from S, even though it is nontrivial globally on S."
+ ],
+ "old_notion": "The absolute functor S' -> Pic(X x_S S'), which is not local on S' and does not discard classes pulled back from the base.",
+ "leak": []
+}

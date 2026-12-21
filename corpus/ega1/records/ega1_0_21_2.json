@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_21#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 173,
+ "term": "prolongement canonique d'un sous-faisceau",
+ "move": "Extend a partial subobject canonically by taking the largest subobject of the ambient object whose restriction is the given one.",
+ "guiding_question": "When a partial object has many extensions, can an ambient object make one of them maximal and therefore canonical?",
+ "situation": "Let X be a prescheme, U an open subset of X, and G a sheaf of modules on X. Suppose F is a subsheaf of G restricted to U, and the goal is to extend F across all of X while staying inside G. Many different subsheaves of G may agree with F on U, so restriction alone does not determine the extension. Two simple attempts fail. Extending F by zero gives a sheaf whose behaviour near the complement of U is wrong for the purpose. Forming the direct image of F gives an object that is too large and loses finiteness. In the affine case, with U a principal open set and a submodule of the localized module, the right candidate is visible, but it is not yet clear how to define it on a general prescheme. What is needed is a notion P that singles out, among all subsheaves of G restricting to F on U, one determined by G and U alone, with no choices. Such a notion should be quasi-coherent whenever F is, and it should support the construction of finite-type extensions.",
+ "forbidden_terms": [
+  "canonical extension",
+  "prolongement canonique",
+  "extension canonique",
+  "largest subsheaf",
+  "sous-faisceau maximal",
+  "preimage under j_*"
+ ],
+ "reference": "For an open U of X and a subsheaf F of G|U, the canonical extension of F is the largest subsheaf G' of G whose restriction to U equals F. Equivalently, it is the preimage of j_*F under the canonical map G -> j_*(G|U), where j is the inclusion of U.",
+ "examples": [
+  "On X = A^2 with U = A^2 minus the origin and G = O_X, F = O_U: the extension is O_X itself (all functions on U extend, by Hartogs).",
+  "On X = A^1 with U = G_m, G = O_X, and F = the ideal sheaf of the subscheme {1} restricted to U: the extension is the ideal of {1} in O_X.",
+  "On any X with G = O_X and F = 0 on U, where U is dense and X is integral: the extension is 0, since every section vanishing on U is zero.",
+  "For a quasi-coherent G on an affine X = Spec A with U = D(f) and F the restriction of a submodule N of G_f: the extension is the preimage of N under G -> G_f."
+ ],
+ "nonexamples": [
+  "The extension by zero j_!O_U on A^1 with U = A^1 minus the origin: it restricts correctly to U but is strictly smaller than O_X, so it is not the largest.",
+  "The ideal m_0 of the origin inside O_X on A^2 with U = A^2 minus the origin: its restriction to U is O_U, yet it misses the functions that are nonzero at the origin, so it is not the largest such subsheaf.",
+  "The direct image j_*F of a quasi-coherent F on U when it is not contained in G: it is not a subsheaf of G, and in general it is not of finite type."
+ ],
+ "old_notion": "The direct image j_*F, which is too large and not of finite type.",
+ "leak": []
+}

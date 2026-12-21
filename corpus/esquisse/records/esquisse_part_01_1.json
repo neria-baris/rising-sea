@@ -1,0 +1,32 @@
+{
+ "id": "esquisse_part_01#1",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 5,
+ "term": "multiplicité (modulaire, algébrique ou analytique)",
+ "move": "Instead of identifying equivalent objects, keep the identifications and their self-symmetries as part of the parameter space.",
+ "guiding_question": "What information does my quotient or classification discard, and does my argument need exactly that?",
+ "situation": "Let the family of smooth complex curves of genus g with v labeled points be studied together with its compactification by nodal curves of stable type. Small cases such as elliptic curves show the difficulty: every elliptic curve carries a nontrivial symmetry fixing its origin, and a quotient that identifies isomorphic curves merges distinct situations and erases these symmetries. The goal is a fundamental groupoid for this family on which the absolute Galois group of the rationals acts compatibly with gluing curves along nodes and with forgetting marked points. Any such construction needs an enlarged object, a notion P, that remembers for each curve the full set of its self-identifications and how these vary in families. Without P, the fundamental group computed from the quotient is the wrong group, because it misses the mapping class group that should act. The task is to identify which data a notion P must retain so that the groupoid, its Galois action, and the operations of gluing and forgetting are all well defined. Decide whether a concrete notion P, applied to this family, yields the correct fundamental group and a compatible tower of groupoids across all genera and marked point counts.",
+ "forbidden_terms": [
+  "multiplicité",
+  "multiplicity",
+  "champ de modules",
+  "moduli stack",
+  "algebraic stack",
+  "stack"
+ ],
+ "reference": "A moduli stack for a class of geometric objects is a category fibered in groupoids over the category of schemes that satisfies descent, whose fiber over a scheme S consists of families of such objects parametrized by S, with isomorphisms of families as morphisms. Its points carry the automorphism groups of the objects, instead of identifying isomorphic objects as a coarse moduli space does.",
+ "examples": [
+  "The stack of smooth elliptic curves, where each elliptic curve has the inversion involution among its automorphisms.",
+  "The classifying stack BG of a finite group G, with a single object whose automorphism group is G.",
+  "The quotient stack [X/G] of a scheme X by a finite group G acting on it.",
+  "The Deligne-Mumford stack of stable curves of genus 2 with marked points."
+ ],
+ "nonexamples": [
+  "The coarse j-line A^1 parametrizing elliptic curves up to isomorphism, which discards the symmetry of each curve.",
+  "The discrete set of isomorphism classes of smooth genus-g curves, with no record of automorphisms."
+ ],
+ "old_notion": "The coarse moduli space, which identifies isomorphic objects and discards their automorphism groups.",
+ "leak": []
+}

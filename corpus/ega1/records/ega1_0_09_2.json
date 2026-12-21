@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_09#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 79,
+ "term": "spectre premier Spec(A)",
+ "move": "Instead of requiring a space to be given, manufacture its points canonically from the algebra, choosing the class of points stable under all morphisms.",
+ "guiding_question": "If my algebra of observables came from a space, what would its points have to be, and are they preserved by every morphism of algebras?",
+ "situation": "We want to attach a geometric object to every commutative ring with identity, so that ring homomorphisms induce maps between these objects in a functorial way. The local model is the coordinate ring of an affine variety over a field: there, the points of the variety correspond to certain distinguished subsets of the ring, and every irreducible closed set has a generic point that is itself one of the points. Classical algebraic geometry only handles finitely generated reduced algebras over a field, so the construction must be extended to arbitrary rings, including rings with nilpotent elements and arithmetic rings such as the integers, where one-dimensional objects appear. The obstacle is that the natural candidates for points, the maximal subsets of a given kind, are not stable under preimage along ring homomorphisms, so the resulting objects fail to be functorial. We are trying to build a collection of points indexed by a notion P that is preserved by every ring homomorphism, pulls back correctly, and yields a unique generic point for each irreducible closed set. What is missing is a precise choice of notion P, together with a check that it reproduces the points of a variety and the points of the integers.",
+ "forbidden_terms": [
+  "Spec(A)",
+  "prime spectrum",
+  "spectre premier",
+  "idéaux premiers",
+  "prime ideal",
+  "prime"
+ ],
+ "reference": "For a commutative ring A with identity, Spec(A) is the set of prime ideals of A, namely the proper ideals p such that ab in p implies a in p or b in p. It is called the prime spectrum of A, and in the standard treatment (Grothendieck, EGA I, 1.1) it carries the Zariski topology.",
+ "examples": [
+  "Z: the prime ideals are (0) and (p) for each prime number p.",
+  "A field k: the only prime ideal is (0), so Spec(k) is a single point.",
+  "k[x] for a field k: the zero ideal together with (f) for each irreducible polynomial f.",
+  "Z[x]/(x^2): the only prime ideal is (x), which contains all nilpotent elements."
+ ],
+ "nonexamples": [
+  "The set of all ideals of Z: (6) is an ideal that is not prime.",
+  "The maximal ideals of Z[x]: (0) and (x) are prime but not maximal, so they are missing.",
+  "The unit ideal of Z: it is not proper, so it is excluded."
+ ],
+ "old_notion": "The maximal ideals of a finitely generated algebra over a field, which give the classical closed points of an affine variety.",
+ "leak": []
+}

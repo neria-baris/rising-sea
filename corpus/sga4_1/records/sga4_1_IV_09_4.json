@@ -1,0 +1,35 @@
+{
+ "id": "sga4_1_IV_09#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 225,
+ "term": "sous-topos image d'un morphisme de topos",
+ "move": "Define the image as the localization at everything the map already inverts.",
+ "guiding_question": "What identifications does my map force, and what is the universal intermediate object realising exactly those?",
+ "situation": "One works with morphisms of topoi f: F → E, each given by an adjoint pair (f^*, f_*) with f^* left exact. For topological spaces the analogous question is easy: a continuous map Y → X passes through the set of points it reaches, with the induced topology, giving a surjection followed by a subspace inclusion. For topoi there is no underlying set to start from, and points may be too few or absent. Even for sober spaces, a set-theoretic answer can disagree with what sheaves detect: the sheaf-theoretic data of Y → X may single out a larger sober subspace of X than the one the points suggest.\n\nThe goal is a canonical factorisation of an arbitrary f as F → E′ → E, where the second arrow is an embedding (its direct-image functor is fully faithful) and the first behaves like a surjection, in the categorical sense that its pullback functor is conservative. What is known is that the arrows of E which f^* turns into isomorphisms record exactly what F cannot distinguish, and that embeddings into E correspond to topologies on E. What is missing is a notion P: an intermediate object, intrinsic to f, that realises precisely the identifications f forces and no others. How should one construct it, and by what universal property is it characterised?",
+ "forbidden_terms": [
+  "image",
+  "sous-topos image",
+  "topos image",
+  "surjection-embedding factorization",
+  "smallest subtopos",
+  "plus petit sous-topos"
+ ],
+ "reference": "For a morphism of topoi f: F → E, factor f, canonically up to equivalence, as f = i ∘ f′ with i: E′ → E an embedding of topoi and f′: F → E′ such that f′^* is conservative. The subtopos E′ of E defined by i is called the image of f. It is the smallest subtopos of E through which f factors.",
+ "examples": [
+  "For an embedding i: E′ → E, the image of i is the subtopos E′ itself.",
+  "For a continuous surjection Y → X of topological spaces, the image of Sh(Y) → Sh(X) is all of Sh(X).",
+  "For the inclusion of the set of closed points, with the induced topology, into Spec Z, the image is all of Sh(Spec Z), although the generic point is not reached.",
+  "For the morphism of presheaf topoi induced by a functor u: C → D, the image is the topos of presheaves on the full subcategory of D spanned by the objects u(c)."
+ ],
+ "nonexamples": [
+  "The whole of E, when f^* is not conservative: f factors through it, but a strictly smaller subtopos also works.",
+  "The closed subtopos on the closure of f(Y), for the inclusion of a non-closed open subspace Y into X: f factors through it, but it is not minimal.",
+  "The full subcategory of E formed by the objects isomorphic to some f_*(G): in general it is not a subtopos of E."
+ ],
+ "old_notion": "The set-theoretic image of a continuous map, equipped with the induced subspace topology.",
+ "leak": [
+  "image"
+ ]
+}

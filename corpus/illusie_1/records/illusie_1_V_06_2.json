@@ -1,0 +1,31 @@
+{
+ "id": "illusie_1_V_06#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 316,
+ "term": "possède la propriété P (complexe filtré ou gradué)",
+ "move": "Extend a property from plain objects to structured objects by testing it on the pieces into which the structure decomposes.",
+ "guiding_question": "For an object with extra structure, on which derived invariant of the structure should I impose finiteness so that every proof reduces to the unstructured case?",
+ "situation": "Let A be a commutative ring. In the derived category D(A), SGA 6 singles out perfect complexes, and their finiteness makes duals, traces and cup-products available. One wants the same machinery for complexes that carry extra structure, namely a filtration or a grading. Take a finite filtered complex coming from a short exact sequence of perfect complexes, whose successive quotients are locally bounded complexes of finite projective modules. The complex itself is perfect, yet this says nothing about the individual pieces, and those pieces are exactly what additivity of traces uses. The goal is to construct duals and traces for filtered and graded complexes inside their own derived categories, and to deduce biduality and product isomorphisms from the unstructured statements in two lines. What is missing is a notion P: a condition on filtered or graded complexes that reduces to the unstructured case and makes these constructions work. Which finiteness condition should be imposed on such a complex?",
+ "forbidden_terms": [
+  "propriété P",
+  "property P",
+  "possède",
+  "gr L",
+  "associated graded",
+  "underlying object"
+ ],
+ "reference": "A graded complex L has property P if the underlying object of D(A) has property P, and a filtered complex L has property P if its associated graded complex gr L has property P in D(A). For graded complexes, this is equivalent to requiring P of every cohomology object k^i(L). Here P is a finiteness condition on objects of D(A), such as finite perfect amplitude.",
+ "examples": [
+  "A filtered complex whose associated graded pieces are bounded complexes of finite projective modules.",
+  "A graded complex whose underlying object in D(A) is perfect, such as a bounded complex of finite projective modules.",
+  "A filtered complex from a short exact sequence of perfect complexes, with each successive quotient locally bounded of finite projective terms."
+ ],
+ "nonexamples": [
+  "A filtered complex whose underlying object is perfect but whose associated graded complex has an unbounded or infinite-rank term.",
+  "A graded complex of finitely generated modules of infinite projective dimension."
+ ],
+ "old_notion": "Perfectness of the underlying object in D(A) as in SGA 6, with no condition on the filtered or graded pieces.",
+ "leak": []
+}

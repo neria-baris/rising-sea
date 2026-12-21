@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_01#24",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 8,
+ "term": "localization algebra",
+ "move": "Complete the space of families in the uniform norm so that every evaluation remains a morphism.",
+ "guiding_question": "How can I topologise my families so that specialisation at a parameter remains a structure-preserving map?",
+ "situation": "Coarse geometry studies the large-scale structure of a proper metric space X, and operator algebras attached to X encode this structure through their K-theory. For a finite-dimensional simplicial polyhedron such as a Rips complex built on a uniformly discrete set, one considers bounded operators with finite propagation, meaning they move mass only over bounded distances. Time-indexed families of such operators form a rich collection, and the aim is a C*-algebra whose K-theory computes K-homology of X, so that the assembly map can be defined as a homomorphism out of it. At present one has only a normed *-algebra of such families, which is not complete. Its K-theory cannot be controlled, and limits over Rips complexes cannot be taken. What is missing is a notion P that completes these families while keeping evaluation at each time a contraction into the Roe algebra. With P in place, the coarse Novikov conjecture would reduce to injectivity of the map induced by evaluation in the limit over Rips complexes. The problem is therefore to topologise the families so that specialisation at a parameter remains structure-preserving.",
+ "forbidden_terms": [
+  "localization algebra",
+  "localisation algebra",
+  "algèbre de localisation",
+  "CL*(X)",
+  "CL[X]",
+  "localization"
+ ],
+ "reference": "CL*(X) is the norm completion of the *-algebra CL[X] of bounded, norm-continuous functions f: [0,∞) → C*_u(X) whose propagation tends to zero as t → ∞. The norm is the supremum ||f|| = sup_{t≥0} ||f(t)||, so CL*(X) is the closure of CL[X] in that norm.",
+ "examples": [
+  "t ↦ 0, the zero path, which trivially lies in CL[X] and its completion.",
+  "t ↦ e^{-t}·Id on ℓ²(X) for a uniformly discrete X, whose propagation is 0 for all t and whose sup norm is 1.",
+  "For X ⊂ ℝ uniformly discrete, t ↦ e^{-t}·K_t, where K_t has kernel supported on |x−y| ≤ 1/(1+t), so its propagation tends to 0.",
+  "For X = ℤ, t ↦ multiplication by the bounded diagonal function n ↦ e^{-t}cos(n/(1+t)), which has propagation 0 and is norm-continuous in t."
+ ],
+ "nonexamples": [
+  "t ↦ e^{-t}·S, where S is the shift on ℓ²(ℤ), since its propagation stays 1 for every t and does not tend to 0.",
+  "t ↦ (1+t)·Id, since its sup norm is infinite, so it has no finite norm to complete with."
+ ],
+ "old_notion": "The uncompleted *-algebra CL[X] of norm-continuous paths with propagation tending to zero, equipped only with a non-complete norm.",
+ "leak": []
+}

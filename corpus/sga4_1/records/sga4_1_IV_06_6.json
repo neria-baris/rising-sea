@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_IV_06#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 199,
+ "term": "foncteur fibre sur le site C",
+ "move": "Restrict a structure-preserving map to generators and characterise which restrictions extend.",
+ "guiding_question": "Can this global object be given by its values on a presentation, and which relations must those values respect?",
+ "situation": "Let C be a small site and let its sheaf topos be the category of sheaves on C. Sheaves on C are determined by their values on the generators, and colimits of representables recover every sheaf. A basic example comes from the étale site of a scheme: sending an étale U to the set of lifts of a fixed geometric point to U gives a functor on C. For a topological space X with a chosen x, sending an open U to a one-point set when x lies in U, and to the empty set otherwise, gives another. The question is which set-valued functors on C come from the topos in this way. The constant one-point functor on opens shows that not every assignment of sets on C is admissible. We want a notion P, stated entirely in terms of values on C, restriction maps, and relations among them, that holds exactly for the functors which arise from the topos. Proving that P is both necessary and sufficient is the missing step for describing the topos from its presenting site alone.",
+ "forbidden_terms": [
+  "fibre functor",
+  "foncteur fibre",
+  "fiber functor",
+  "fibre",
+  "fiber",
+  "essential image"
+ ],
+ "reference": "A functor Ψ: C → (U-Ens) from a small site C to U-small sets is a fibre functor on the site C if it is isomorphic to the restriction to C of a fibre functor on the sheaf topos C~. A fibre functor on C~ is a functor from sheaves on C to U-small sets that is left exact and commutes with all small colimits. Thus the condition is that Ψ lies in the essential image of the restriction functor from fibre functors on C~ to functors on C.",
+ "examples": [
+  "U ↦ the set of lifts of a geometric point x̄ to U, for an étale U over a scheme.",
+  "U ↦ {*} if x ∈ U and ∅ otherwise, for opens U of a topological space X and a point x.",
+  "U ↦ Hom_k(U, k̄) on the étale site of Spec k, for a field k with algebraic closure k̄.",
+  "The restriction to C of the stalk functor at a geometric point, evaluated on sheaves."
+ ],
+ "nonexamples": [
+  "U ↦ {*} for every open U: the constant one-point functor, which sends the empty open to a point instead of to ∅.",
+  "U ↦ C(U, {0,1}), the locally constant {0,1}-valued functions, which sends the empty open to a one-point set and so cannot be a restriction of a left exact colimit-preserving functor."
+ ],
+ "old_notion": "A fibre functor defined directly on the topos C~ itself, which requires the full sheaf category.",
+ "leak": []
+}

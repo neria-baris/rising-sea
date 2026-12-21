@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_08#8",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "66",
+ "term": "catégorie des sous-foncteurs représentables de F",
+ "move": "Replace a chosen approximating system by the canonical system of all approximations of the required kind contained in the object.",
+ "guiding_question": "Which part of my presentation is a choice, and can I take all admissible choices at once to get a canonical one?",
+ "situation": "Let C be a category of geometric objects and F a presheaf on C. Some such presheaves are unions of a growing family of pieces, each an object of C, as Q_p/Z_p is the union of the groups Z/p^n, or a formal completion is the union of its infinitesimal neighbourhoods. The aim is to decide from F alone whether it is such a union, and to produce a canonical description of it. At present any description is a presentation by a system of objects with transition maps, and such presentations are not unique: different systems can have isomorphic colimits while sharing no preferred pieces. Strictness of a system is not preserved by isomorphism of the colimit, so it cannot be checked on an arbitrary presentation. What is missing is a notion P of a pair (F, X) that is expressed without any chosen presentation, so that all admissible pieces of F together form a canonical index.",
+ "forbidden_terms": [
+  "représentable",
+  "representable",
+  "sous-foncteur",
+  "subfunctor",
+  "sous-foncteurs représentables",
+  "ordered set"
+ ],
+ "reference": "The full subcategory of C/F whose objects are monomorphisms X → F with X in C, regarded as the ordered set of subfunctors of F that are representable by objects of C, with the order given by factorization through monomorphisms. This category is the one associated with that ordered set, so each morphism corresponds to an inclusion of subfunctors.",
+ "examples": [
+  "The subgroups Z/p^n ⊂ Q_p/Z_p for n ≥ 0, as pieces of the group Q_p/Z_p.",
+  "The infinitesimal neighbourhoods Spec k[t]/(t^n) ⊂ Spec k[[t]] for n ≥ 1, as pieces of the formal completion.",
+  "The one-point subsets {n} ⊂ Z viewed as a set-valued presheaf on the category of sets.",
+  "The closed points Spec k ⊂ A^1_k with k-rational coordinate, as pieces of the affine line."
+ ],
+ "nonexamples": [
+  "The morphism A^1 → A^1, t ↦ t^2, which is not a monomorphism, so it does not give a piece of the target.",
+  "The subpresheaf of positive integers inside Z over finite sets, which is not representable by any finite set.",
+  "The presheaf of unordered pairs of points of A^1, which has no representing object in the category of schemes over k."
+ ],
+ "old_notion": "A presentation of F as a colimit of a strict system of objects of C chosen once and for all, which depends on the choice of system.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "weil1951_part_04#3",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 26,
+ "term": "automorphisme de Frobenius de Ω_v^ℓ sur k_v",
+ "move": "Lift a canonical symmetry of the reduction by defining it on canonical representatives.",
+ "guiding_question": "Is there a canonical symmetry visible on a simplified model, and canonical representatives through which it lifts uniquely?",
+ "situation": "Let k_v be a local field with finite residue field of characteristic p, and let Ω_v^ℓ be a finite unramified extension of k_v, with residue field of cardinality q. Over a finite field, the map x ↦ x^q on the algebraic closure is a field automorphism that generates the Galois group. In constant-field extensions of function fields it gives a canonical generator of the arithmetic Galois group. In characteristic zero no such map is available: raising elements to a fixed power does not give a field automorphism of the local field, and the residue action does not lift to it. One would like a canonical automorphism of Ω_v^ℓ over k_v whose powers are dense in the unramified Galois group, so that one element determines the group and can be used in Euler factors. The residue field action lifts exactly once one has a canonical set of representatives, with a unique representative in each residue class. What is missing is a notion P that singles out such an automorphism, exact on some canonical family of elements and compatible with the residue action. The task is to show that such a symmetry exists, is unique, and generates the unramified group.",
+ "forbidden_terms": [
+  "Frobenius",
+  "Frobenius automorphism",
+  "automorphisme de Frobenius",
+  "Frobenius element",
+  "Frobenius class",
+  "q-th power"
+ ],
+ "reference": "Let k_v be a local field with residue field of cardinality q and characteristic p, and let Ω_v^ℓ be an unramified extension of k_v. The Frobenius automorphism φ of Ω_v^ℓ over k_v is the automorphism satisfying ε^φ = ε^q for every root of unity ε in Ω_v^ℓ of order prime to p. Its restriction to the residue field is the q-power map, and its powers are dense in the unramified Galois group.",
+ "examples": [
+  "Q_2(ζ_3) over Q_2: unramified quadratic, with φ acting by ζ ↦ ζ^2 = ζ^{-1}.",
+  "Q_3(i) over Q_3: unramified quadratic, with φ acting by i ↦ i^3 = -i.",
+  "Q_5(ζ_3) over Q_5: unramified quadratic, with φ acting by ζ ↦ ζ^5 = ζ^2.",
+  "Q_2(ζ_7) over Q_2: unramified cubic, with φ acting by ζ ↦ ζ^2 on the seventh roots of unity."
+ ],
+ "nonexamples": [
+  "Q_2(i) over Q_2: ramified quadratic, so no unramified Frobenius is defined there and complex conjugation is not the required automorphism.",
+  "Q_p(ζ_p) over Q_p: totally ramified, and every root of unity it contains has order a power of p, so the rule on roots of unity of order prime to p is empty.",
+  "Q_p(√p) over Q_p: ramified quadratic with no nontrivial roots of unity beyond ±1, so the rule cannot determine a unique automorphism."
+ ],
+ "old_notion": "The q-th power map on the residue field, which is defined only on the residue field and does not lift canonically to the unramified extension.",
+ "leak": []
+}

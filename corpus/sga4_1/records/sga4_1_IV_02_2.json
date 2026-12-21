@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_IV_02#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 165,
+ "term": "gros topos de X (TOP(X))",
+ "move": "Embed a category of geometric objects fully faithfully into a category of sheaves on itself, gaining all the categorical constructions while losing no information.",
+ "guiding_question": "Can my objects be embedded faithfully into a larger world where every construction I need exists, even if that world is too big to compute in?",
+ "situation": "Fix a topological space X and consider all topological spaces equipped with a continuous map to X. Such spaces are legitimate objects of study, and their structure over X (fibres, local sections, relative cohomology) is well understood in a restricted setting where only étalé spaces over X are considered. That restricted setting is too small. An arbitrary space over X is not determined by the data it carries there, so the restricted view loses information about non-étalé objects. The model example is a topological group G regarded as a group object over a point, whose structure is encoded by how it acts on test spaces. One wants to treat every space over X uniformly, so that constructions which make sense for such objects, including classifying constructions and their cohomology, apply to them directly. What is missing is a notion P: a setting in which every space over X sits faithfully and in which the standard constructions are available, even if that setting is too large to compute in directly. The open question is whether P can be built from the test spaces over X alone, without first restricting to étalé data.",
+ "forbidden_terms": [
+  "gros topos de X",
+  "TOP(X)",
+  "gros topos",
+  "big topos",
+  "big site",
+  "(Esp)/X"
+ ],
+ "reference": "Let (Esp)/X be the category of all topological spaces over X, equipped with the topology whose covering families are the jointly surjective families of open embeddings into the total space. The big topos of X, denoted TOP(X), is the topos of sheaves on this big site (a 𝒱-topos for a fixed universe 𝒱).",
+ "examples": [
+  "TOP(pt): the topos of sheaves on the category of all topological spaces, obtained by taking X to be a point.",
+  "TOP(ℝ): the topos of sheaves on the category of all topological spaces over the real line.",
+  "TOP(S¹): the topos of sheaves on the category of all topological spaces over the circle."
+ ],
+ "nonexamples": [
+  "Sh(X), the small topos of X: sheaves on the open subsets of X, which only sees étalé spaces over X.",
+  "The category (Esp)/X itself, without the sheaf condition or the topology imposed on it.",
+  "The presheaf category on the spaces over X: it lacks the descent condition that the covering families impose."
+ ],
+ "old_notion": "The small topos of X: sheaves on the open subsets of X, equivalently sheaves on the étalé spaces over X.",
+ "leak": []
+}

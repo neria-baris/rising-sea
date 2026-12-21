@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_07#8",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 60,
+ "term": "anneau admissible",
+ "move": "Keep from the classical complete case only what makes successive approximation converge and the underlying space stay fixed.",
+ "guiding_question": "What minimal hypotheses make my approximate solutions converge to exact ones?",
+ "situation": "Consider topological rings whose topology is controlled by a fixed ideal I, with the powers I^n shrinking to zero. Known examples include the p-adic integers, realized as the limit of the finite rings Z/p^n, and the power series ring k[[t]], the limit of the rings k[t]/(t^n). In formal geometry one wants local models for formal schemes: projective limits of discrete rings whose transition kernels are nilpotent. The problem is to isolate a class of rings that is closed under the limits and constructions needed, and in which successive approximation of units and solutions converges to exact ones. Noetherian adic rings are too narrow to be closed under these constructions, while arbitrary linearly topologized rings are too broad, since their levels need not share a common underlying space. The aim is to find a notion P of ring, weaker than noetherianity, under which lifting by geometric series works and under which a fixed ideal of definition lies in the radical, yielding Nakayama-type statements. What is missing is the right hypothesis P.",
+ "forbidden_terms": [
+  "admissible",
+  "anneau admissible",
+  "admissible ring",
+  "préadmissible",
+  "preadmissible",
+  "separated",
+  "complete"
+ ],
+ "reference": "A topological ring A is admissible if it is preadmissible, separated and complete. Here preadmissible means that the topology of A is linear and admits an ideal of definition, that is, an open ideal I whose powers form a fundamental system of neighborhoods of 0. Separated means the intersection of all neighborhoods of 0 is zero, and complete means every Cauchy net (equivalently, every compatible family of approximations) converges.",
+ "examples": [
+  "The p-adic integers Z_p, with the p-adic topology.",
+  "The power series ring k[[t]] over a field k, with the t-adic topology.",
+  "Any finite ring, such as Z/4Z, with the discrete topology (ideal of definition 0).",
+  "The integers Z with the discrete topology (ideal of definition 0)."
+ ],
+ "nonexamples": [
+  "Z with the p-adic topology: preadmissible and separated, but not complete.",
+  "Q_p: separated and complete, but not preadmissible, since its only nonzero open ideal would have to be all of Q_p, so the topology is not linear with a proper ideal of definition.",
+  "Z with the indiscrete topology: preadmissible and complete, but not separated."
+ ],
+ "old_notion": "Adic noetherian ring: a noetherian ring with an ideal of definition whose adic topology is given, which is more restrictive than the present notion.",
+ "leak": []
+}

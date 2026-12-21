@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.31188_part_01#1",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 2,
+ "term": "left-invariant (left order) total order on a group",
+ "move": "Keep only the half of a symmetry condition that the natural source of examples actually satisfies.",
+ "guiding_question": "Which half of my compatibility condition do my examples really satisfy, and what survives if I ask only for that?",
+ "situation": "Consider the groups (Z,+) and (R,+), each carrying its usual ranking of elements, and groups of increasing maps of the line, where two maps can be compared by their values at a first point of disagreement, and then at further points to break ties. The goal is to study the collection of all such rankings on three large groups: how many there are, what types occur, and what the collection looks like as a topological space. The naive requirement that a ranking be compatible with multiplication on both sides seems too strong for groups of maps, since multiplying on one side moves the points at which comparisons are made, while multiplying on the other side does not. One would like to construct such rankings from group actions and prove that they exist by a compactness argument over a space of sign functions. What is missing is a notion P that such a ranking must satisfy for the examples to qualify, together with a proof that the examples satisfy it.",
+ "forbidden_terms": [
+  "left-invariant",
+  "left order",
+  "left-orderable",
+  "bi-invariant",
+  "ordre gauche-invariant",
+  "ordre à gauche"
+ ],
+ "reference": "A total order ⪯ on a group Γ is left-invariant if, for all g, h ∈ Γ with g ⪯ h and every f ∈ Γ, one has fg ⪯ fh. A left order on Γ is a total order that is left-invariant in this sense.",
+ "examples": [
+  "(Z,+) with the usual order: translation by any integer preserves comparisons.",
+  "(R,+) with the usual order: addition on the left preserves the usual inequality.",
+  "The free group F_2 with a Magnus-type ordering built from a first point of difference in reduced words.",
+  "The braid group B_3 with an ordering obtained from its action on the line by increasing maps."
+ ],
+ "nonexamples": [
+  "Z/2Z with 0 < 1: taking f = 1, g = 0, h = 1 would force 1 < 0, a contradiction.",
+  "The multiplicative group of nonzero reals with the usual order: multiplying by -1 reverses the comparison of 1 and 2.",
+  "Any nontrivial finite group such as S_3: no total order on a finite nontrivial group is left-invariant."
+ ],
+ "old_notion": "A bi-invariant total order, which must be preserved under multiplication on both sides.",
+ "leak": []
+}

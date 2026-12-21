@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2610.04382_part_01#2",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 4,
+ "term": "mapping class group MCG(M, N) and pure mapping class group PMCG(M, N)",
+ "move": "Quotient the symmetries of a space with a distinguished part by deformation, keeping the part distinguished throughout.",
+ "guiding_question": "Which symmetries of my object with its marked substructure should count as the same, and do they then form a group I can compute?",
+ "situation": "Loop braids generalize ordinary braids, and the braid group is classically understood through the disc with fixed marked points: an arrangement of points in a surface is carried back to itself, and the resulting group is a well-studied object. Here the ambient space is a three-dimensional ball containing n trivial circles, and the goal is to define the loop braid group LB_n as an instance of a general construction that is not yet available in this setting. Specifically, one wants a notion P that attaches a group to a manifold together with a distinguished submanifold, so that for the ball with circles the resulting group is LB_n, and so that a given self-map of the ball produces a loop braid. What is missing is a precise framework that sends a pair of this kind to a group one can actually compute. The known surface case already works, so the open question is which steps of that argument depend on the dimension being two, and whether they survive when the submanifold is replaced by circles in three dimensions. A successful notion P would recover braid groups for the disc and give LB_n for the ball.",
+ "forbidden_terms": [
+  "mapping class group",
+  "mapping class",
+  "MCG",
+  "PMCG",
+  "isotopy class",
+  "groupe modulaire",
+  "homeomorphism",
+  "homéomorphisme"
+ ],
+ "reference": "MCG(M, N), the mapping class group of M relative to N, is the group of isotopy classes, relative to N, of orientation-preserving self-homeomorphisms of (M, N). PMCG(M, N) is the subgroup of those classes that send each component of N to itself.",
+ "examples": [
+  "(D², n marked points): the group is Artin's braid group on n strands.",
+  "(T², one marked point): the group is SL(2, Z).",
+  "(S², 3 marked points): the group is finite, isomorphic to S_3.",
+  "(B³, n trivial circles): the group is the loop braid group LB_n."
+ ],
+ "nonexamples": [
+  "The full group of self-homeomorphisms of the ball, with no quotient by isotopy and no combinatorial description.",
+  "The classes obtained when orientation-reversing maps are also allowed, which give an extended group rather than the orientation-preserving one.",
+  "The absolute classes obtained when the submanifold is allowed to move, which do not fix N and so do not match the relative definition."
+ ],
+ "old_notion": "Braid groups defined as mapping class groups of the disc relative to points, a surface-only construction that the notion P generalizes.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_04#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 301,
+ "term": "internal Hom complex Hom'(L,M) of filtered complexes",
+ "move": "Let maps that do not preserve the structure exist, and grade them by how far they move it.",
+ "guiding_question": "Can the set of maps between my structured objects be given the same kind of structure, so that the usual adjunctions hold internally?",
+ "situation": "Let A be an abelian category with a tensor structure, and let CF(A) be the category of filtered complexes in A, with derived category DF in which one works. Its morphisms form a group of filtration-preserving maps only, and this group carries no filtration of its own. The model case is filtered vector spaces: a linear map is graded by how far it shifts the filtration, so the maps raising filtration by at least p form a natural family indexed by p. The same picture holds for sheaves of linear maps on a ringed topos. The goal is to build, from two filtered complexes L and M, a filtered complex of maps between them whose graded pieces match the corresponding maps of graded pieces. Then duals such as the dual of a filtered bundle become filtered objects. With such an object one could state a Cartan-type adjunction, a contraction and a trace inside DF, and turn the Atiyah-type arrow into a trace. What is missing is a notion P that assigns to any pair of filtered complexes an object of CF(A) with these properties, uniformly in L and M. The unfiltered group of morphisms does not carry the required filtration, and the underlying complex of maps does not record the filtration shift.",
+ "forbidden_terms": [
+  "internal Hom",
+  "filtered Hom",
+  "Hom'",
+  "Hom interne",
+  "Hom filtré",
+  "interne Hom"
+ ],
+ "reference": "For filtered complexes L and M in CF(A), the filtered internal Hom Hom'(L,M) is the complex of the usual internal Hom of the underlying complexes, with F^p Hom'(L,M) the subcomplex of maps f such that f(F^i L) is contained in F^(i+p) M for all integers i. Forgetting the filtrations recovers the usual complex of maps, and the filtration on maps is decreasing in p.",
+ "examples": [
+  "The field k with F^0 k = k and F^1 k = 0, paired with itself: the filtration on maps is k for p at most 0 and zero for p at least 1.",
+  "The field k with F^0 = F^1 = k and F^2 = 0 mapped to the field k with F^p = k for p at most 1 and zero for p at least 2: the filtration on maps is k for p at most 1 and zero for p at least 2.",
+  "The sheaf O_X with its trivial filtration paired with the de Rham complex of a smooth variety X with its Hodge filtration, on a ringed topos, computed degree by degree.",
+  "Two filtered complexes of finite-dimensional vector spaces over a field, where the filtration on maps is computed from the graded pieces of the two complexes."
+ ],
+ "nonexamples": [
+  "The group of filtration-preserving morphisms of filtered complexes, which is the p = 0 piece alone and has no steps for p at least 1.",
+  "The maps f with f(F^i L) contained in F^(i-p) M, which has the wrong sign and is not decreasing in p.",
+  "The usual complex of maps with the trivial filtration, which forgets the filtrations of L and M and cannot see their shifts."
+ ],
+ "old_notion": "The unfiltered group of morphisms of filtered complexes, consisting of filtration-preserving maps with no filtration of its own.",
+ "leak": []
+}

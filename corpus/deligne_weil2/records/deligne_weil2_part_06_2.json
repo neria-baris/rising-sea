@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_06#2",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~2",
+ "page": 45,
+ "term": "condition L(W', W'', (N_i))",
+ "move": "Turn a one-parameter characterization into a condition required uniformly over a whole positive cone of parameters, and chain it over subsets so that the objects attached to different strata are compatible.",
+ "guiding_question": "When a construction works along any one direction, is its result independent of the direction within a natural cone, and can that independence, with compatibility between faces, be made the definition?",
+ "situation": "Consider a variation of mixed structure over a punctured polydisc, where several commuting monodromy operators act on the fibre cohomology, one for each coordinate hyperplane through the origin. In one variable, Schmid's theory attaches to a single monodromy operator a canonical filtration, the monodromy filtration, which is compatible with a weight filtration already given on the fibre. The problem is to extend this to a normal crossings divisor. At a point where several branches meet, one must produce, for every subset J of branches, a filtration W(J) whose graded pieces are pure. Restricting to a curve that meets the branches with prescribed multiplicities reduces the problem to the one-variable case, and each such restriction yields a filtration. What is missing is a notion P that singles out one filtration for the whole collection of restrictions, so that the answers from different directions agree and the filtrations for nested sets of branches fit together. Without P, the restricted filtrations depend on the direction of approach, and nothing guarantees that they coincide. The task is to identify which property of the operators forces this independence, and to show that the resulting family of filtrations is unique.",
+ "forbidden_terms": [
+  "condition L",
+  "L-condition",
+  "condition (L)",
+  "positive combination",
+  "weighted sum",
+  "contact orders"
+ ],
+ "reference": "For finite increasing filtrations W' and W'' on a sheaf and a family of endomorphisms N_i, the condition L(W', W'', (N_i)) holds when each N_i stabilizes W' and satisfies N_i(W'_c) contained in W'_(c-a) for a fixed integer shift a. It further requires that, for every family of positive rational numbers c_i, the endomorphism N = sum c_i N_i induces isomorphisms Gr^{W'}_k Gr^{W''}_m to Gr^{W'}_(-k) Gr^{W''}_m for all k and m, where the second index is completed from the source's notation.",
+ "examples": [
+  "A vector space with W' symmetric about 0 and all N_i equal to zero.",
+  "A 2-dimensional sl2-representation with N_1 the raising nilpotent and W' the centered monodromy filtration of its Jacobson-Morozov triple.",
+  "The tensor product of two standard sl2-representations, with N_1 acting on the first factor, N_2 on the second, and W' the tensor product of centered filtrations.",
+  "A 3-dimensional space with one Jordan block of size 3 and W' centered at 0 with weights -2, 0, 2."
+ ],
+ "nonexamples": [
+  "A 2-dimensional space with a single nonzero nilpotent N and W' concentrated in one degree, so the isomorphisms between degrees k and -k fail for k nonzero.",
+  "A 3-dimensional space with a Jordan block of size 3 and W' centered at 1 instead of 0, so the symmetry Gr_k to Gr_(-k) breaks.",
+  "A pair of non-commuting nilpotent 2-by-2 matrices that do not both stabilize the given filtration W'."
+ ],
+ "old_notion": "The monodromy weight filtration of a single nilpotent endomorphism N, determined by N alone, with no independence requirement across a cone of combinations of several operators.",
+ "leak": []
+}

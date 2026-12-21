@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_IV_08#7",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 216,
+ "term": "stable par descente (relation)",
+ "move": "Require that a property verified on every piece of a cover holds for the whole.",
+ "guiding_question": "Can I conclude globally from verifying the property on each member of a cover?",
+ "situation": "Properties of morphisms of schemes are often known to survive base change: if a morphism has a given property over a base, its pullback along any map of bases still has it. Faithfully flat base change is the model case, where a flat surjection of bases lets one pull back and study a morphism over a simpler space. What is wanted is the converse direction: a way to certify a property of a scheme X by checking it on a collection of maps Y_i into X whose images jointly exhaust X, so that truth on the pieces settles the question for X. Base change gives truth only downward, from X to its pullbacks, and says nothing about X from its pieces. At present one verifies properties on X itself or on specific pieces, with no general principle for assembling the answer. The aim is to find a notion P of property of schemes that is preserved under gluing from local pieces, so that the assignment of such data to each scheme behaves like a sheaf. One must determine which natural candidate properties have this gluing behavior and which fail to have it.",
+ "forbidden_terms": [
+  "stable par descente",
+  "stable by descent",
+  "descente",
+  "descent",
+  "covering family"
+ ],
+ "reference": "A relation T on schemes is stable by descent if, for every covering family of morphisms X_i -> X, the conditions T(X_i) for all indices i imply T(X). The covering families meant are those of a Grothendieck topology such as the fpqc topology, so the images of the X_i jointly exhaust X in that topology.",
+ "examples": [
+  "Flatness of a morphism of schemes, checked after an fpqc covering of the target.",
+  "Being an affine morphism, checked on an fpqc covering of the target.",
+  "Quasi-compactness of a morphism, checked on an fpqc covering of the target.",
+  "Local finite presentation of a morphism, checked on an fpqc covering of the target."
+ ],
+ "nonexamples": [
+  "Connectedness of a scheme: two copies of a point cover the disjoint union X, each piece is connected, but X is not.",
+  "Irreducibility of a scheme: the same two-point example, where each piece is irreducible but X has two components."
+ ],
+ "old_notion": "Zariski-local property: a property verified only on Zariski open covers, a class strictly smaller than the properties that can be checked on general covers.",
+ "leak": []
+}

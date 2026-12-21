@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 18,
+ "term": "foncteur des modules pour X",
+ "move": "Classify objects together with a marking to a fixed reference, in families over small test bases, to remove the ambiguity that prevents gluing.",
+ "guiding_question": "Which symmetries make my classes fail to patch together, and what harmless extra marking would remove them?",
+ "situation": "Let X0 be a smooth proper curve of genus at least two over a field of characteristic p. Classically, curves of genus g form a family with 3g−3 parameters, and Kodaira–Spencer theory describes how complex manifolds vary. The problem is to describe all ways of thickening X0 along small local rings with nilpotent maximal ideal, including passage from characteristic p to a Cohen ring of mixed characteristic, and to organise these thickenings into a structure whose representability can be tested by a criterion. Each thickening is only determined up to isomorphism, and those isomorphisms may be nontrivial automorphisms that obstruct gluing local pieces together and prevent representability. In abstract or positive characteristic settings there is no analytic disc in which to vary X0, so one cannot appeal to a parameter space directly. The missing ingredient is a notion P that removes these symmetries without changing the underlying problem. Once a notion P is available, one hopes to show that the absence of infinitesimal automorphisms reduces to a condition on global tangent fields, which would yield a formal parameter space. Determine what notion P is and verify that it is compatible with gluing.",
+ "forbidden_terms": [
+  "moduli functor",
+  "foncteur des modules",
+  "functor of moduli",
+  "moduli",
+  "flat",
+  "deformation functor"
+ ],
+ "reference": "For a local artinian Λ-algebra A with residue field k, F(A) is the set of pairs (X, φ), where X is a flat A-scheme and φ is an isomorphism from the closed fibre X ×_A k onto X_0, taken up to isomorphisms of A-schemes compatible with φ. For a non-local artinian Λ-algebra A, F(A) is the product of F over its local factors, so F is multiplicative in A.",
+ "examples": [
+  "The trivial thickening X0 ×_k A with its canonical identification of the closed fibre with X0.",
+  "A flat first-order thickening of a smooth plane conic over k[ε]/(ε²), together with its identification of the closed fibre with the conic.",
+  "A flat lift of a smooth projective curve over F_p to Z/p²Z, together with its identification of the reduction with the given curve.",
+  "A flat thickening of a smooth projective variety X0 over k to W_2(k), together with an identification of its closed fibre with X0."
+ ],
+ "nonexamples": [
+  "The subscheme of A¹_A cut out by εx = 0 for A = k[ε]/(ε²), which is not flat over A.",
+  "A flat A-scheme whose closed fibre is abstractly isomorphic to X0 but comes with no chosen identification with X0.",
+  "A flat A-scheme whose closed fibre is a smooth curve of a different genus from X0."
+ ],
+ "old_notion": "Isomorphism classes of flat A-schemes whose closed fibre is abstractly isomorphic to X0, with no identification fixed, so that automorphisms can obstruct gluing.",
+ "leak": []
+}

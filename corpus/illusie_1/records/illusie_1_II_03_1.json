@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_II_03#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_II",
+ "page": 144,
+ "term": "complexe cotangent de X → Y (Lx/y)",
+ "move": "Globalize by making the local construction canonical enough to apply directly to the sheaf-level data, so that no patching is required.",
+ "guiding_question": "Which choice in my local construction prevents it from gluing, and is there a canonical, if bulky, replacement that commutes with restriction?",
+ "situation": "Let f: X → Y be a morphism of ringed topoi, so that f⁻¹O_Y → O_X is a morphism of sheaves of rings. For affine schemes over a base, the module of differential forms already measures how far a ring map is from smooth, and for a general morphism that module is only the degree-zero part of a larger object. One wants a single global, functorial invariant of f, living in the derived category of O_X-modules, that is compatible with pullback along commutative squares of ringed topoi, comes with a natural map to the module of differentials, and behaves well under composition. Known constructions choose free or projective resolutions ring by ring, but these do not glue over a space, and a general topos has too few projective objects to supply them. The missing ingredient is a notion P: a resolution-based construction that is strictly functorial, commutes with inverse image and stalks, and reduces on the affine level to the familiar differentials. The task is to build P and check that it recovers the degree-zero differentials on smooth examples while detecting the failure of smoothness elsewhere.",
+ "forbidden_terms": [
+  "cotangent complex",
+  "complexe cotangent",
+  "L_{X/Y}",
+  "Lx/y",
+  "cotangent",
+  "simplicial"
+ ],
+ "reference": "For a morphism f: X → Y of ringed topoi, the cotangent complex L_{X/Y} is the object of the derived category of O_X-modules given by a simplicial O_X-module obtained from a simplicial resolution P_• → O_X by simplicial O_X-algebras that are levelwise free over f⁻¹O_Y, namely L_{X/Y} = Ω_{P_•/f⁻¹O_Y} ⊗_{P_•} O_X computed levelwise. Its quasi-isomorphism class is independent of the chosen resolution, and it is functorial for commutative squares of ringed topoi and compatible with composition. In degree zero it maps to Ω_{X/Y}, and the map is an isomorphism in degree zero.",
+ "examples": [
+  "Smooth morphism A^n_Y → Y: the object is the locally free module of relative differentials Ω¹ placed in degree zero.",
+  "Closed immersion of a regular subscheme Z ⊂ X with ideal I: the object is the conormal sheaf I/I² shifted to degree −1.",
+  "Spec k[x]/(x²) → Spec k over a field k: a two-term complex with H^{-1} ≅ k and H^0 ≅ k.",
+  "Finite separable field extension K/k: the object is zero."
+ ],
+ "nonexamples": [
+  "Ω_{k[x]/(x²)/k} taken as a bare sheaf in degree zero: it discards the H^{-1} part from the example above.",
+  "The bare conormal sheaf I/I² of a non-regular closed immersion, without its derived structure, since it is only a sheaf and not a complex."
+ ],
+ "old_notion": "Kähler differentials Ω_{X/Y} in degree zero, which agree with the replacement only for smooth morphisms.",
+ "leak": []
+}

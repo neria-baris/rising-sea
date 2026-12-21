@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_07#10",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 61,
+ "term": "anneau adique",
+ "move": "Add completeness to a topological-algebraic condition so that an object is exactly the limit of its finite stages.",
+ "guiding_question": "Is my object determined by its successive approximations, and does every compatible family of approximations come from it?",
+ "situation": "Consider the ring Z_p and the power series ring k[[x_1,…,x_n]] over a field k. In both, an element is recovered from its successive approximations modulo powers of a fixed ideal, and finitely generated modules behave well because they can be built from their reductions. The aim is to isolate a class of rings with a good finiteness theory, large enough to contain these models and strong enough that formal geometry over them has the expected finiteness theorems. For a general ring A with an ideal I, the approximations A/I^n are available, but the situation is poor. A compatible family of approximations need not come from any element, and a module cannot in general be reconstructed from its truncations. The question is which condition P on A forces every compatible family of approximations to arise from a unique element, so that finite modules become limits of their reductions, and so that local rings of this kind are noetherian and faithfully flat over their localizations. One must decide whether a notion P defined this way captures the models, excludes pathological examples, and supports the finiteness results being sought. What is missing is a precise formulation of a notion P that makes these reconstruction statements hold.",
+ "forbidden_terms": [
+  "adic ring",
+  "anneau adique",
+  "adic",
+  "adique",
+  "preadic",
+  "separated",
+  "complete",
+  "completion"
+ ],
+ "reference": "An adic ring is a preadic ring, that is, a topological ring whose topology admits a fundamental system of neighborhoods of zero consisting of ideals, which is separated (zero is the only element lying in all neighborhoods of zero) and complete (every Cauchy net, equivalently every compatible family of approximations modulo the neighborhoods, converges).",
+ "examples": [
+  "Z_p with the p-adic topology: separated and complete.",
+  "k[[x]] with the (x)-adic topology, for a field k.",
+  "k[[x_1,…,x_n]] with the topology defined by the powers of (x_1,…,x_n).",
+  "Z_p[[T]] with the topology defined by the powers of (p, T)."
+ ],
+ "nonexamples": [
+  "Z with the p-adic topology: separated and preadic, but not complete.",
+  "k[x] with the (x)-adic topology: separated, but not complete.",
+  "A field k with the indiscrete topology: preadic and complete, but not separated."
+ ],
+ "old_notion": "Preadic ring: a topological ring whose topology has a fundamental system of neighborhoods of zero consisting of ideals, with no separation or completeness assumed.",
+ "leak": []
+}

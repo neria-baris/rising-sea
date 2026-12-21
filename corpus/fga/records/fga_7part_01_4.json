@@ -1,0 +1,33 @@
+{
+ "id": "fga_7part_01#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_7part",
+ "page": 3,
+ "term": "préschéma de Picard relatif (représentabilité du foncteur de Picard)",
+ "move": "Enlarge the notion of 'local' to all coverings under which representable objects are known to glue, take the associated sheaf, and ask for a representing object of that.",
+ "guiding_question": "For which notions of 'local' must any solution to my problem automatically glue, and does my candidate satisfy all of them?",
+ "situation": "Let X be a proper flat scheme over a base S. For each S-scheme T, consider the isomorphism classes of line bundles on X_T, modulo those pulled back from T. The question is whether this assignment can be packaged into a single object over S whose points over each T recover these classes. A model case: let k be a field and X a Brauer–Severi variety over k with no rational point, a twisted form of projective space. Over the algebraic closure, the class of O(1) is Galois-invariant, yet it need not descend to a line bundle over k. The naive assignment therefore has no evident home over k, and Galois-invariant data alone does not settle the matter. Localising for the Zariski or étale topology on S does not resolve this, because the assignment fails to glue along the coverings that matter for descent. What is missing is a notion P: a precise class of coverings for which the assignment must be a sheaf, together with a check that the candidate construction satisfies it. Once such a notion is identified, one can test whether the assignment is realised by a single object over S, and compare the result with cases where it is already known to exist.",
+ "forbidden_terms": [
+  "Picard prescheme",
+  "préschéma de Picard",
+  "Picard",
+  "Pic",
+  "representable",
+  "représentable",
+  "prescheme"
+ ],
+ "reference": "Let X → S be a morphism of schemes. When the relative Picard functor T ↦ Pic(X_T)/Pic(T), sheafified for the fppf topology, is representable by a scheme over S, that scheme is called the Picard prescheme of X over S. Its existence is a condition on the functor, not on the base alone.",
+ "examples": [
+  "The projective space P^n_S over S, whose Picard prescheme is the constant group scheme Z_S.",
+  "An abelian variety A over a field k, whose Picard prescheme has identity component the dual abelian variety of A.",
+  "A smooth projective geometrically connected curve C over a field k with a rational point, whose Picard prescheme is Z times the Jacobian of C.",
+  "A Brauer–Severi variety over a field k, whose Picard prescheme (after sheafification) is the constant group Z."
+ ],
+ "nonexamples": [
+  "The bare presheaf T ↦ Pic(X_T) for a Brauer–Severi variety over k, before fppf sheafification, which is not a sheaf in general.",
+  "The Galois-invariant group Pic(X_{\\bar k})^G alone, which is an abstract group and not a scheme over k."
+ ],
+ "old_notion": "The relative Picard functor as a plain functor on S-schemes, defined for every X but not necessarily a scheme.",
+ "leak": []
+}

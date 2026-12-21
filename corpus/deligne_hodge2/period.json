@@ -1,0 +1,321 @@
+{
+ "dates": [
+  {
+   "item": "Manuscript received by Publ. Math. IHÉS on 15 September 1970.",
+   "source": "cited (end of bibliography)"
+  },
+  {
+   "item": "Published in Publ. Math. IHÉS 40 (1971), pp. 5-57. The physical issue is often dated 1971/72.",
+   "source": "cited (title page); issue dating is period knowledge"
+  },
+  {
+   "item": "Presented as Deligne's doctoral thesis (thèse d'État) at the Université d'Orsay. The defense was around 1972.",
+   "source": "cited (footnote 1); defense date is period knowledge"
+  },
+  {
+   "item": "Companion announcement 'Théorie de Hodge, I' appeared at the ICM in Nice, September 1970. It sets out the yoga of weights behind the construction, and the text refers the reader to it.",
+   "source": "cited ([14])"
+  },
+  {
+   "item": "The core work was probably done between 1969 and mid-1970. It followed Deligne's 1968 Lefschetz/degeneration paper and the 1969-70 Lecture Notes on regular singular points. The sequel, 'Théorie de Hodge, III' (Publ. Math. IHÉS 44, 1974), extends mixed Hodge structures to singular and simplicial schemes using cohomological descent.",
+   "source": "cited ([2], [3]); Hodge III is period knowledge / later"
+  }
+ ],
+ "available": [
+  {
+   "item": "Classical Hodge theory of compact Kähler manifolds. This covers harmonic forms, the decomposition H^n = ⊕ H^{pq} with H^{qp} = conj(H^{pq}), and the Kähler identities. It also includes hard Lefschetz and the Hodge-Riemann bilinear relations, which give polarizations.",
+   "source": "cited ([9] Hodge, [12] Weil 'Variétés kählériennes')"
+  },
+  {
+   "item": "Hironaka's resolution of singularities in characteristic 0. It gives every smooth variety U a smooth compactification X in which D = X − U is a normal crossings divisor.",
+   "source": "cited ([8])"
+  },
+  {
+   "item": "Nagata's compactification theorem, which embeds an abstract variety in a complete one.",
+   "source": "cited ([11])"
+  },
+  {
+   "item": "Atiyah-Hodge on integrals of the second kind. They prove that the cohomology of an affine variety is computed by algebraic (meromorphic) forms. This is the precursor of computing H*(U) by forms with poles along D.",
+   "source": "cited ([1])"
+  },
+  {
+   "item": "Grothendieck's algebraic de Rham theorem (Publ. IHÉS 29, 1966). For smooth U, H*(U^an, C) ≅ H*(U, Ω^•_{U}) (algebraic forms), which together with GAGA gives an algebraic handle on H*(U, C).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne's degeneration criteria for spectral sequences via the Lefschetz theorem. These include E2-degeneration of the Leray spectral sequence for smooth projective morphisms and the 'théorème de la partie fixe' in its first form. Section 4.3 is a complement to this paper.",
+   "source": "cited ([2])"
+  },
+  {
+   "item": "Deligne, 'Équations différentielles à points singuliers réguliers' (LN 163). This supplies connections with logarithmic poles, the complex Ω^•_X(log D), regularity of Gauss-Manin, and the comparison theorems for meromorphic de Rham complexes.",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "Griffiths' period theory. It provides period domains, variations of Hodge structure, Griffiths transversality, and the period/pole-order filtration on rational integrals (Griffiths' 'On the periods of certain rational integrals', which treats the Hodge filtration via pole order).",
+   "source": "cited ([4], [5])"
+  },
+  {
+   "item": "Katz's work on nilpotent connections and the monodromy theorem (quasi-unipotence of local monodromy) via Turrittin. It is relevant to the monodromy and semisimplicity results in section 4.",
+   "source": "cited ([10])"
+  },
+  {
+   "item": "Grothendieck, 'Le groupe de Brauer III'. It contains the discussion of the Tate conjecture, the fixed-part and invariant-cycle issues, and the arithmetic analogues of Hodge-theoretic statements.",
+   "source": "cited ([6])"
+  },
+  {
+   "item": "Grothendieck's theorem on homomorphisms of abelian schemes (Invent. Math. 2, 1966). It is the model generalized in section 4.4, via rigidity of homomorphisms through the fixed part.",
+   "source": "cited ([7])"
+  },
+  {
+   "item": "Godement's sheaf theory: hypercohomology, canonical flasque resolutions, and the spectral sequences of filtered complexes of sheaves.",
+   "source": "cited ([TF] Godement)"
+  },
+  {
+   "item": "Zassenhaus' lemma (butterfly lemma). It underlies the canonical isomorphism Gr_F Gr_G ≅ Gr_G Gr_F used for bifiltered objects.",
+   "source": "cited (in text, 1.2.1)"
+  },
+  {
+   "item": "An unpublished argument of A. Borel used in the applications. Its exact role is not visible in the opening pages; it is plausibly connected to the monodromy and semisimplicity arguments of 4.2.",
+   "source": "cited ([13]); role is a guess (period knowledge)"
+  },
+  {
+   "item": "Spectral sequence of a filtered complex, hypercohomology, and Cartan-Eilenberg resolutions.",
+   "source": "period knowledge (Leray, Cartan-Eilenberg 1956, Grothendieck Tôhoku 1957)"
+  },
+  {
+   "item": "Verdier's derived categories (1963 'état 0', thesis 1967) and Hartshorne's Residues and Duality (1966). Illusie's filtered derived categories (Complexe cotangent, LN 239, 1971) were being developed simultaneously and give the natural home for filtered quasi-isomorphisms and hypercohomology of filtered complexes (§1.4).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Leray's theory of residues for forms with poles along a hypersurface (Problème de Cauchy III, 1959). This is the ancestor of the Poincaré residue map Res: Gr^W_m Ω^•(log D) → Ω^•_{D^(m)}[−m].",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Mumford-Tate groups (Mumford 1966) and the algebraic-group view of Hodge structures as representations of the Deligne torus S = Res_{C/R} G_m.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's GAGA (1956) and Chow's theorem, which give the algebraic/analytic comparison for proper varieties.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The Chow/Lang K/k-trace of abelian varieties, which section 4.1.2 imitates for Hodge structures as the (K/A)-trace.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Dwork's rationality theorem (1960), étale cohomology (SGA 4, 1963-64) and Grothendieck's ℓ-adic monodromy theorem (SGA 7, 1967-69). Together these give the arithmetic side where weights are defined by Frobenius eigenvalues.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Landman's monodromy theorem (thesis c. 1966, published 1973) and the Clemens-Schmid program then in progress.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Grothendieck's yoga of weights and motives. In ℓ-adic cohomology of non-proper or singular varieties, Frobenius eigenvalues come with several weights, so a complex counterpart (a weight filtration) should exist. The text says outright that [14] presents the yoga underlying the construction.",
+   "source": "cited ([14]); content of yoga is period knowledge"
+  },
+  {
+   "item": "The Weil conjectures and the expected 'mixed' structure of H^n of open varieties. The weights should lie between n and 2n for smooth U, which is what the introduction states for Hodge numbers (h^{pq}=0 for p>n or q>n).",
+   "source": "cited (introduction); Weil-conjecture link is period knowledge"
+  },
+  {
+   "item": "The need to extend Hodge theory beyond compact Kähler manifolds to smooth non-compact algebraic varieties (and later singular ones), in a functorial way independent of the compactification.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Integrals of the second kind and periods of rational integrals: describing H*(X − D) by forms with poles and controlling the Hodge filtration by pole order.",
+   "source": "cited ([1], [4])"
+  },
+  {
+   "item": "The theorem of the fixed part (global invariant cycles, 4.1.1). For a smooth projective family over a smooth base S with smooth compactification, the image of H^n(X̄) → H^n(X_s) equals the monodromy invariants, and the invariants carry a sub-Hodge structure.",
+   "source": "cited (sommaire 4.1; [2])"
+  },
+  {
+   "item": "Semisimplicity of the monodromy representation for families of smooth projective varieties (4.2). This is the complex analogue of the expected semisimplicity of Galois representations (Grothendieck/Tate).",
+   "source": "cited (sommaire 4.2); Galois analogue is period knowledge"
+  },
+  {
+   "item": "Generalizing Grothendieck's theorem on homomorphisms of abelian schemes (4.4.15) to a Hodge-theoretic rigidity statement.",
+   "source": "cited ([7], sommaire 4.4)"
+  },
+  {
+   "item": "Degeneration of spectral sequences: Hodge-de Rham at E1 for the logarithmic de Rham complex, and the weight spectral sequence at E2. These extend the degeneration criteria of [2].",
+   "source": "cited (introduction, [2])"
+  },
+  {
+   "item": "Monodromy and degenerations. Quasi-unipotence of local monodromy and the behaviour of Hodge structures near singular fibres motivated a theory where Hodge structures could be 'extended successively'.",
+   "source": "cited ([10]); limit-MHS connection is period knowledge"
+  },
+  {
+   "item": "Hodge and Tate conjectures as the motivic picture: Hodge structures as the transcendental realization of motives.",
+   "source": "period knowledge (Grothendieck's standard conjectures, 1968-69; Brauer III cited)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Frobenius weights in ℓ-adic cohomology correspond to Hodge weights. In this dictionary the weight filtration W is the counterpart of the filtration by absolute values of Frobenius eigenvalues, and the Hodge filtration F is an additional archimedean datum.",
+   "source": "cited ([14]); dictionary is period knowledge (Grothendieck)"
+  },
+  {
+   "item": "Hodge structures correspond to Galois representations. The Mumford-Tate group is analogous to the image of Galois, and polarizations give semisimplicity in both settings.",
+   "source": "period knowledge (Serre, Mumford, Tate)"
+  },
+  {
+   "item": "The Kähler package (hard Lefschetz, positivity) corresponds to the Riemann hypothesis part of Weil's conjectures. Serre's 1960 'analogue kählérien' of the Weil conjectures is the paradigm.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chow's K/k-trace of abelian varieties has a counterpart in the (K/A)-trace for Hodge structures and variations over a base.",
+   "source": "cited (introduction, 4.1.2); Chow-Lang analogy is period knowledge"
+  },
+  {
+   "item": "Local monodromy at a degeneration corresponds to inertia at a place of bad reduction. Quasi-unipotence holds on both sides (Grothendieck ℓ-adic, Katz/Landman/Borel complex).",
+   "source": "period knowledge; [10] cited"
+  },
+  {
+   "item": "Topology (Leray spectral sequence of j: U → X, Gysin maps) corresponds to algebra (the weight filtration on Ω^•_X(log D), with Poincaré residues giving the Gr^W pieces). The weight spectral sequence is a Leray spectral sequence 'décalé'.",
+   "source": "period knowledge; residues in sommaire 3.1 cited"
+  },
+  {
+   "item": "Algebraic de Rham cohomology corresponds to singular cohomology via periods (Atiyah-Hodge, Grothendieck, Griffiths).",
+   "source": "cited ([1], [4]); Grothendieck 1966 is period knowledge"
+  },
+  {
+   "item": "Function fields correspond to number fields. Families over a curve (VHS, fixed part) are the geometric counterpart of arithmetic statements like the Tate conjecture and the Mordell-Weil/trace theorem.",
+   "source": "period knowledge; [6] cited"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Deligne, Théorie de Hodge III: mixed Hodge structures on cohomology of arbitrary varieties via simplicial resolutions and cohomological descent; mixed Hodge complexes.",
+   "appeared": "1974",
+   "reveals": "The defining datum is a 'mixed Hodge complex': a filtered complex whose Gr^W pieces are pure Hodge complexes. This is exactly what the log-de Rham plus residue construction of §3 produces. The lemma of two filtrations and strictness then give everything formally, and the tool is reusable for any space admitting resolutions by smooth proper pieces."
+  },
+  {
+   "item": "Cubical hyperresolutions (Guillén, Navarro Aznar, Puerta, Pascual) and cdh / h-descent (Voevodsky).",
+   "appeared": "1988; 1990s",
+   "reveals": "Independence of the choice of compactification and resolution is a descent statement. Cohomology satisfies descent for proper hypercovers and blow-up squares, so any 'weight' construction defined on smooth projective varieties extends uniquely. Hence the recipe: define on the smooth projective case, then extend by descent."
+  },
+  {
+   "item": "Weight complexes (Gillet-Soulé) and weight structures (Bondarko, Hébert) on triangulated categories of motives.",
+   "appeared": "1996; 2010",
+   "reveals": "The weight filtration and weight spectral sequence reflect a 'weight structure' on motives, with pure (Chow) motives as heart. E2-degeneration of the weight spectral sequence comes from purity of realization of the heart, and the construction lifts to motives."
+  },
+  {
+   "item": "Tannakian categories (Saavedra 1972; Deligne-Milne 1982). MHS forms a neutral Tannakian category, pure polarizable HS form a semisimple subcategory, and there are Mumford-Tate groups of MHS.",
+   "appeared": "1972-1982",
+   "reveals": "The abelianness proof via strictness (1.2.10, 2.3.5) is what makes MHS a Tannakian category, so tensor constructions are exact and Gr^W is a fibre functor. The fixed-part and semisimplicity theorems become statements about algebraic monodromy groups being normal in Mumford-Tate groups (André)."
+  },
+  {
+   "item": "Weil II (Deligne) and the decomposition theorem (BBD): ℓ-adic weights for mixed sheaves, purity, and the decomposition theorem for pure perverse sheaves.",
+   "appeared": "1980; 1982",
+   "reveals": "This realizes the Frobenius side of the yoga. Theorems of Hodge II (fixed part, semisimplicity, E2-degeneration) have exact ℓ-adic analogues proven by weights. It confirms that 'weights + strictness' is the mechanism, and that semisimplicity comes from purity rather than from metrics."
+  },
+  {
+   "item": "Saito's mixed Hodge modules.",
+   "appeared": "1988-1990",
+   "reveals": "Mixed Hodge structures are the stalks over a point of a six-functor theory. The log pole and weight constructions are the Hodge-module version of j_* for an open immersion. Hodge II's theorem is the special case H*(U) = H*(X, j_* Q) with the weight filtration from the relative monodromy filtration."
+  },
+  {
+   "item": "Schmid's nilpotent and SL2-orbit theorems, Steenbrink's limit MHS, Cattani-Kaplan-Schmid, Clemens-Schmid sequence.",
+   "appeared": "1973-1986",
+   "reveals": "Weight filtrations also arise as monodromy filtrations of nilpotent logarithms of monodromy. Deligne's W is the mixed-Hodge-theoretic form of degeneration data. This gives a second, Lie-theoretic way to construct a weight filtration, with Jacobson-Morozov and relative monodromy filtrations as the general tools."
+  },
+  {
+   "item": "Logarithmic geometry (Fontaine-Illusie, K. Kato, Kato-Nakayama) and log de Rham / log crystalline cohomology.",
+   "appeared": "1988-1999",
+   "reveals": "Ω^•_X(log D) is the de Rham complex of the log scheme (X, D). Its independence from compactification and its residue filtration are log-geometric facts, and the method extends to semistable degenerations and to p-adic settings (Hyodo-Kato, Mokrane's p-adic weight spectral sequence)."
+  },
+  {
+   "item": "p-adic Hodge theory (Fontaine-Messing, Tsuji, Faltings; Scholze's pro-étale and prismatic theories).",
+   "appeared": "1980s-2020s",
+   "reveals": "The pair (W, F) has a p-adic counterpart: weakly admissible filtered (φ, N)-modules. Opposedness of F and its conjugate becomes admissibility. This suggests reading 'Hodge structure' as a comparison datum between two cohomology theories."
+  },
+  {
+   "item": "Deligne-Beilinson cohomology, Beilinson's absolute Hodge cohomology, Carlson's extensions of MHS.",
+   "appeared": "1980-1986",
+   "reveals": "The Ext-groups in the category MHS (computed via F^0 and strictness) are the natural receptacles for regulators and Abel-Jacobi maps. The 'successive extension' structure of H*(U) carries arithmetic information, and Ext^1_MHS(Z(0), H) is a Jacobian / intermediate Jacobian."
+  },
+  {
+   "item": "Rational homotopy MHS (Morgan, Hain), nonabelian Hodge theory (Simpson), twistor structures.",
+   "appeared": "1978-1992",
+   "reveals": "The log-pole construction is compatible with products (a mixed Hodge diagram of dg-algebras), so mixed Hodge theory also applies to homotopy types and fundamental groups. Simpson's λ-connections view Hodge filtrations as G_m-actions/degenerations."
+  },
+  {
+   "item": "Rees / [A^1/G_m] viewpoint on filtrations and filtered derived ∞-categories (Simpson; Moulinos; Bhatt's derived de Rham; Hodge-filtered de Rham stacks).",
+   "appeared": "1990s-2020s",
+   "reveals": "A filtration is a G_m-equivariant quasi-coherent sheaf on A^1 and Gr is restriction to 0. Strictness is flatness over A^1, which explains why strict morphisms make Gr exact (1.1.11). Opposed filtrations give a second G_m-action, so a Hodge structure is an S-equivariant object, and the lemma of two filtrations becomes a flatness statement over A^2/G_m^2."
+  },
+  {
+   "item": "Deligne-Illusie's characteristic-p proof of Hodge-de Rham degeneration, including log poles.",
+   "appeared": "1987",
+   "reveals": "E1-degeneration for Ω^•(log D) has a purely algebraic reason (Frobenius lifts mod p^2 / Cartier isomorphism). The analytic input of Hodge II enters only through the pure case, and logarithmic poles are the correct algebraic substitute for compactly supported forms."
+  },
+  {
+   "item": "Motivic viewpoints: Voevodsky's DM, Nori motives, Hodge realization (Huber, Ayoub, Choudhury-Gallauer).",
+   "appeared": "1990s-2010s",
+   "reveals": "Hodge II's MHS on H^n(U) is the Hodge realization of the motive of U. Functoriality and independence of compactification are inherited from the motivic category, so 'construct on generators, then descend' is the general tool."
+  },
+  {
+   "item": "Condensed / analytic stack perspectives (Clausen-Scholze) and Hodge realizations as six-functor formalisms.",
+   "appeared": "2019-2025",
+   "reveals": "This suggests treating R-mixed Hodge structures as modules over a ring stack (a 'Hodge stack') and the weight and Hodge filtrations as sheaves over the twistor line. It is speculative but offers a uniform framework for archimedean and p-adic comparison data."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "A. Grothendieck, 'Le groupe de Brauer III : Exemples et compléments' (Dix exposés sur la cohomologie des schémas, 1968).",
+   "source": "cited ([6])"
+  },
+  {
+   "item": "A. Grothendieck, 'Un théorème sur les homomorphismes de schémas abéliens', Invent. Math. 2 (1966).",
+   "source": "cited ([7])"
+  },
+  {
+   "item": "P. Deligne, 'Théorème de Lefschetz et critères de dégénérescence de suites spectrales', Publ. IHÉS 35 (1968).",
+   "source": "cited ([2])"
+  },
+  {
+   "item": "P. Deligne, 'Équations différentielles à points singuliers réguliers', LN 163 (1970).",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "N. Katz, 'Nilpotent connections and the monodromy theorem', Publ. IHÉS 39 (1971).",
+   "source": "cited ([10])"
+  },
+  {
+   "item": "P. Deligne, 'Théorie de Hodge, I' (ICM Nice 1970).",
+   "source": "cited ([14])"
+  },
+  {
+   "item": "A. Grothendieck, 'On the de Rham cohomology of algebraic varieties', Publ. IHÉS 29 (1966).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA (1960-67), especially for schemes, properness and finiteness.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 4 (1963-64): hypercohomology, cohomological descent (Saint-Donat's exposé Vbis), and the topos formalism later used in Hodge III.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 7 (1967-69): Grothendieck's ℓ-adic monodromy theorem and Deligne's exposés on Picard-Lefschetz theory.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Verdier's derived categories (1963 notes, thesis 1967) and Illusie's filtered derived category (Complexe cotangent, LN 239, 1971).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's motives and standard conjectures (1964-69, unpublished/expository), the source of the yoga of weights.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A. Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku, 1957): abelian categories and derived functors. This is the framework of §1.1, filtrations in an abelian category.",
+   "source": "period knowledge"
+  }
+ ]
+}

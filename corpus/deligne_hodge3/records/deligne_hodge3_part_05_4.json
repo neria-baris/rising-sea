@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_05#4",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 35,
+ "term": "structure de Hodge mixte J(α) sur H*(X)",
+ "move": "Define by transport through an auxiliary model, then prove independence because models form a cofiltered family and comparison maps are forced to be isomorphisms.",
+ "guiding_question": "Which part of my construction depends on a choice, and can any two choices be connected through a third by maps that preserve the structure?",
+ "situation": "Let X be a separated algebraic space over the complex numbers. When X is smooth and proper, its cohomology groups H^n(X, Z) carry a classical canonical, functorial structure that behaves well under morphisms. For singular X, one wants an analogous structure on H^n(X, Z), canonical and functorial for every separated X, that recovers the classical one when X is smooth. One possible approach is to build the cohomology from an auxiliary geometric object assembled out of smooth pieces that mirror X in a controlled way. The construction then produces a notion P on H^n(X, Z). The difficulty is that it involves a chosen auxiliary object, so it depends a priori on that choice. What is missing is an argument that the resulting notion P does not depend on the auxiliary data: any two choices should yield the same structure, compatibly with the maps relating them.",
+ "forbidden_terms": [
+  "structure de Hodge mixte J(α)",
+  "structure de Hodge mixte",
+  "mixed Hodge structure",
+  "Hodge structure",
+  "mixed Hodge",
+  "Hodge",
+  "J(α)"
+ ],
+ "reference": "For a separated algebraic space X over C with a chosen resolution diagram Y_• (a simplicial diagram of smooth proper varieties with normal-crossings compactifications, augmented to X and satisfying cohomological descent), the mixed Hodge structure on H^n(X, Q) is the one transported from the mixed Hodge structure on H^n(Y_•) via the canonical isomorphism H^n(X, Q) ≅ H^n(Y_•). This structure is independent of the choice of resolution diagram, since any two such diagrams are dominated by a third, and the induced maps are isomorphisms of mixed Hodge structures by strictness.",
+ "examples": [
+  "A smooth projective complex curve: the constant diagram recovers the classical pure structure on H^1.",
+  "A nodal cubic curve: H^1 is one-dimensional and carries a weight-zero structure.",
+  "The multiplicative group C^*: H^1 is Q(-1), a non-proper smooth variety with a weight-two structure.",
+  "A cuspidal cubic curve: H^1 is again one-dimensional of weight zero, distinguishing it from smooth genus-one curves."
+ ],
+ "nonexamples": [
+  "The line with doubled origin: a non-separated algebraic space, outside the domain where the construction applies.",
+  "A Hopf surface: a compact complex manifold that is not algebraic, so no algebraic resolution diagram exists.",
+  "The real points of a complex variety: the setting is real rather than complex, so the complex construction does not apply."
+ ],
+ "old_notion": "The classical pure Hodge structure on H^n of smooth projective complex varieties, which covers only smooth proper X.",
+ "leak": []
+}

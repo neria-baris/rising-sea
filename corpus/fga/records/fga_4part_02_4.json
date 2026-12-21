@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_02#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 14,
+ "term": "Hom(X, Y) (pré-schéma des morphismes)",
+ "move": "Define the space of maps by saying what a family of maps over any parameter space is, then derive the necessary hypotheses from that definition.",
+ "guiding_question": "If the collection of solutions should itself be a space, what is a family of solutions over an arbitrary parameter, and what must hold for such families to fit into one space?",
+ "situation": "Over a base S, one studies pairs of S-spaces X and Y and the collection of ways one can map X into Y. In the model cases this collection is already understood concretely: when Y is affine over S, or when X is finite over S, a map is specified by finitely many coordinates subject to polynomial equations, and the solutions form an algebraic object one can inspect directly. For a general pair, however, the collection has no visible geometric shape. Its elements can be compared, but there is no notion of a family of such ways parametrised by an arbitrary base T, and the several parameter spaces that appear in deformation questions have no common formulation. The aim is to build a single object over S whose points over any T are exactly the compatible families of these ways, so that automorphisms, sections and related solution sets all become points of one structure. What is missing is a notion P that tells us, for a given pair X, Y, when such an object can exist at all, and which hypotheses on X and Y guarantee that it does. Once such an object exists, the formal identities among these families should follow from general properties of fibre products. Find the notion P and the object it governs.",
+ "forbidden_terms": [
+  "Hom(X, Y)",
+  "Hom",
+  "pré-schéma des morphismes",
+  "morphism prescheme",
+  "representable",
+  "internal Hom",
+  "scheme of maps"
+ ],
+ "reference": "Let X and Y be S-preschemes, and consider the contravariant functor sending an S-prescheme T to the set Hom_S(X_T, Y_T) of S-morphisms between the base changes. If this functor is representable by an S-prescheme H, then H is denoted Hom(X, Y), and for every S-prescheme T there is a functorial bijection Hom_S(T, H) with Hom_S(X_T, Y_T).",
+ "examples": [
+  "Y = S-affine line A^1_S and X = S: the object is A^1_S itself, since maps from S to Y are points of Y.",
+  "X = Spec of a finite free algebra over S and Y = A^1_S: the solutions are tuples of coefficients, giving an affine space over S.",
+  "X = A^1_k and Y = A^1_k over a field k: the object is Spec k[a_0, a_1, ...], whose points are polynomial maps.",
+  "X and Y finite over S with Y affine: the object is affine over S, cut out by the coordinate equations of the maps."
+ ],
+ "nonexamples": [
+  "Near miss: T maps to the set of all set-theoretic maps between the underlying point sets of X_T and Y_T, which has no algebraic structure, so no prescheme over S can represent it.",
+  "Near miss: T maps to the set of maps X_T to Y_T that satisfy no compatibility with T-points, so the assignment is not a functor on S-preschemes and has no family structure."
+ ],
+ "old_notion": "The bare set of S-maps between X and Y, with no family or scheme structure.",
+ "leak": []
+}

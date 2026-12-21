@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_I_08#10",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "64",
+ "term": "pro-adjoint",
+ "move": "Relativise a weakened representability notion into a weakened adjoint by demanding it pointwise.",
+ "guiding_question": "My construction has no optimal solution: does it have an optimal system of solutions, and can I make that functorial?",
+ "situation": "Let f: C → C′ be a functor between small categories, and fix an object Y′ of C′. One would like the functor X ↦ Hom(Y′, f(X)) on C to be represented by an object of C, and these representing objects would then assemble into a functor from C′ back to C with a natural bijection of morphism sets. The model case is the inclusion of finite groups into all groups. It has no universal object among finite groups, because a general group need not be finite. Every group does have a canonical universal system of finite quotients, namely its profinite completion, so the desired object is a filtered system of objects rather than a single one. Deligne's extension by zero of coherent sheaves shows the same phenomenon on the sheaf side. Current methods fail because representability is a pointwise condition on each Y′, and a single representing object may not exist. What is missing is a notion P of functor that, applied pointwise to these representing functors, produces a replacement for the universal object as a system. The notion P should make the construction functorial and yield a natural bijection on morphisms. The task is to identify which hypothesis on f makes P available.",
+ "forbidden_terms": [
+  "pro-adjoint",
+  "adjoint",
+  "pro-representable",
+  "pro-representability",
+  "pro-objects"
+ ],
+ "reference": "A functor f: C → C′ admits a pro-adjoint if the induced functor f^∘*: Č′ → Č sends every pro-representable functor on C′ to a pro-representable functor on C. In that case these images define a functor g: Pro(C′) → Pro(C) together with bifunctorial isomorphisms Hom(g(Y′), X) ≃ Hom(Y′, f(X)) for X in C and Y′ in C′.",
+ "examples": [
+  "The inclusion of finite groups into all groups, whose pro-adjoint is profinite completion.",
+  "The identity functor on any small category, whose pro-adjoint is itself.",
+  "The inclusion of finite abelian groups into all abelian groups, whose profinite completion gives the pro-adjoint.",
+  "The inclusion of finite sets into sets, which is left exact and admits a pro-adjoint in this sense."
+ ],
+ "nonexamples": [
+  "The functor ℤ/n ⊗ − on abelian groups, which is right exact but not left exact, so it has no pro-adjoint.",
+  "The inclusion of nonempty finite sets into finite sets, which does not preserve equalizers because an equalizer can be empty."
+ ],
+ "old_notion": "An ordinary left adjoint whose representing objects lie in the original category C.",
+ "leak": []
+}

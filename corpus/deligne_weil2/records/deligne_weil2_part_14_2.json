@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_14#2",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": "112",
+ "term": "pur (complexe de poids n)",
+ "move": "Define an equality-type property as a one-sided bound imposed on both an object and its dual, so that stability of the one-sided bound gives stability of the property.",
+ "guiding_question": "I can propagate only an inequality: is there a duality that turns the reverse inequality into the same kind of inequality?",
+ "situation": "Consider a smooth projective variety over a finite field, with ℓ-adic cohomology. Its cohomology groups H^i carry Frobenius eigenvalues whose absolute values are controlled by i. Poincaré duality converts an upper bound on these eigenvalues into a matching lower bound, so the two inequalities together pin down the size of every eigenvalue. The same mechanism works on a smooth projective curve, where extending a well-behaved sheaf across a finite set of points preserves the control. The goal is to transport this control to singular and relative situations: proper direct images, hyperplane sections, and the invariant cycles of a degeneration. One-sided estimates, which bound eigenvalues only from above, are stable under these operations. Pointwise equality at every stalk is not, once fibres or coefficients are singular. What is needed is a notion P of complexes of sheaves: a condition with two sides, each stable under proper direct image. The reverse bound should come from applying the one-sided estimate to a companion complex built from the original one. Find a notion P under which proper direct images preserve the two-sided control in one step, and under which the local invariant cycle theorem extends to complexes satisfying P. Which condition, stated without reference to any particular degeneration, achieves this?",
+ "forbidden_terms": [
+  "pure",
+  "purity",
+  "pur",
+  "poids",
+  "weight",
+  "mixed",
+  "mixte",
+  "Verdier dual"
+ ],
+ "reference": "Over a finite field, a complex K of ℓ-adic sheaves is pure of weight n if K is mixed of weight at most n and its Verdier dual DK is mixed of weight at most −n. Thus both K and its dual satisfy a one-sided upper bound, and together these bounds force the Frobenius eigenvalues on the cohomology of K in each degree to have exactly the absolute value prescribed by n.",
+ "examples": [
+  "The constant sheaf Q_ℓ on a smooth proper variety over a finite field.",
+  "The intermediate extension j_{!*} of a local system on a smooth open subset of a smooth projective curve.",
+  "Rf_* Q_ℓ for a smooth proper morphism f between smooth varieties over a finite field.",
+  "Any complex that is a direct sum of shifted intermediate extensions of such local systems."
+ ],
+ "nonexamples": [
+  "j_! Q_ℓ for the open immersion of the complement of a rational point in P^1: its dual has the wrong weights on the two sides.",
+  "The constant sheaf Q_ℓ on a nodal projective curve: H^1 has a weight-0 part and a weight-1 part, so the bounds do not match."
+ ],
+ "old_notion": "Mixedness with an upper weight bound only, with no condition imposed on the dual complex.",
+ "leak": []
+}

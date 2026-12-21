@@ -1,0 +1,410 @@
+{
+ "moves": [
+  {
+   "name": "Specify by families, construct later",
+   "trigger": "A classifying object is wanted but has no construction yet, or existing coordinates for it lose information or do not behave in families. Basis: stated (fga_6part_03#1, fga_4part_01#1), shown (fga_2part_03#1), inferred (fga_4part_02#4, fga_5part_01#2).",
+   "guiding_question": "What is a solution over an arbitrary test object, and which single object would all such families be maps into (or out of)?",
+   "template": "A classification or construction problem -> a functor recording all solutions over all test objects. The wanted object is its representative, and existence becomes a separate theorem.",
+   "how": "Schemes of maps, Hilbert schemes, formal moduli and quotients are specified before they are built. This fixes uniqueness and base change in advance, and exposes the needed hypotheses (flatness for Hom in fga_4part_02#4). It also turns existence into checkable conditions on the functor. Hilbert schemes compose this with a reduction to quotients of a sheaf.",
+   "modern_lens": "Work first in presheaves or stacks, where a solution always exists, then ask whether it is geometric (Yoneda as a construction method; Artin's criteria).",
+   "evidence": [
+    "fga_4part_01#1",
+    "fga_4part_02#4",
+    "fga_6part_03#1",
+    "fga_2part_03#1",
+    "fga_4part_03#2",
+    "fga_5part_01#2"
+   ]
+  },
+  {
+   "name": "Impose set-level structure on all probes",
+   "trigger": "A notion is defined with elements (relation, group law, inverse, free action), but the objects at hand have no adequate points. Basis: shown (fga_5part_02#1, fga_4part_01#1), inferred (fga_5part_01#1).",
+   "guiding_question": "What would my elementwise axiom say if required of the set of maps from every test object, naturally?",
+   "template": "A set-theoretic structure -> the same structure on every set of maps into the object. Uniquely determined witnesses then become structure maps.",
+   "how": "Equivalence couples, internal groupoids, group objects and free actions are obtained with no new theory. A unique inverse becomes a symmetry map expressed by diagrams, which survives any functor preserving fibre products. Quotient problems can then be posed uniformly in any category.",
+   "modern_lens": "Yoneda transport of algebraic theories to internal structures; internal groupoids present stacks.",
+   "evidence": [
+    "fga_5part_01#1",
+    "fga_4part_01#1",
+    "fga_5part_02#1",
+    "fga_5part_02#2",
+    "fga_5part_01#7"
+   ]
+  },
+  {
+   "name": "Point property becomes map property",
+   "trigger": "A useful property is phrased with points or fibres, which are absent or misleading in the new setting. Basis: shown (fga_3part_01#6, fga_3part_04#4), inferred (fga_2part_01#4).",
+   "guiding_question": "Which equivalent formulation of the classical property mentions only morphisms, products and overlaps?",
+   "template": "A pointwise property -> a condition on a canonical map or on pairs of test maps, meaningful in any category with the needed products.",
+   "how": "Hausdorffness becomes closedness of the diagonal, which works over any base. 'Constant on fibres' becomes agreement on test pairs, giving strict epimorphisms. 'Invariant under conjugation' becomes agreement of two pullbacks, which covers both Weil's and Cartier's criteria.",
+   "modern_lens": "The hierarchy of conditions on the diagonal (separatedness, stacks).",
+   "evidence": [
+    "fga_2part_01#4",
+    "fga_3part_01#6",
+    "fga_3part_04#4"
+   ]
+  },
+  {
+   "name": "Compress operations into one indexed object",
+   "trigger": "A structure is a long list of maps and identities, and proofs need further operations derived from them. Basis: shown/stated (fga_5part_02#4).",
+   "guiding_question": "Are my operations and axioms just the functoriality of one object indexed by a family of test shapes?",
+   "template": "Operations plus axioms -> one functor on a category of shapes, with the axioms turned into the condition that certain gluings of shapes go to fibre products.",
+   "how": "Categories and groupoids are identified with particular (semi-)simplicial objects, fully faithfully, so the identification transports into any category. Proofs about quotients then use the face operations up to dimension 3 without re-deriving identities.",
+   "modern_lens": "Nerve and Segal conditions; requiring them up to homotopy gives Segal spaces and infinity-categories.",
+   "evidence": [
+    "fga_5part_02#3",
+    "fga_5part_02#4",
+    "fga_5part_02#5"
+   ]
+  },
+  {
+   "name": "Make the background a variable",
+   "trigger": "Theorems are stated over a fixed ground that the arguments barely use, or one needs varying, mixed or infinitesimal grounds. Basis: stated (fga_2part_01#3, fga_4part_02#6), inferred (fga_2part_01#6, fga_8part_03#1).",
+   "guiding_question": "What does my theorem actually use about the fixed ground, and what if it were a parameter that all constructions must commute with?",
+   "template": "An object over a fixed ground -> a map to an arbitrary base, with change of base as a basic operation and each absolute hypothesis re-expressed relatively.",
+   "how": "Schemes over S make families, fibres and base change ordinary operations. Finiteness, separation, the Picard space and abelian varieties are then each reformulated over S.",
+   "modern_lens": "The relative point of view: slice categories and pullback-stable properties of maps.",
+   "evidence": [
+    "fga_2part_01#3",
+    "fga_2part_01#5",
+    "fga_2part_01#6",
+    "fga_4part_02#6",
+    "fga_8part_03#1"
+   ]
+  },
+  {
+   "name": "Demand survival under every base change",
+   "trigger": "A property or structure that holds in the given situation is destroyed by restriction or change of parameters, so it does not define a functor. Basis: stated (fga_7part_02#2), inferred (fga_2part_01#7, fga_8part_02#1).",
+   "guiding_question": "Which pullback breaks my property, and what is the smallest addition that makes it hold after all of them?",
+   "template": "A fragile property -> its universal version, or the property plus the regularity that guarantees it, preferably testable one fibre at a time.",
+   "how": "Closedness becomes universal closedness, giving properness and finiteness theorems beyond projective maps. A divisor becomes a flat divisor, giving a representable functor of divisors. Openness becomes universal openness, testable on traits.",
+   "modern_lens": "'Universally P' as a general stabilising device; valuative criteria.",
+   "evidence": [
+    "fga_2part_01#7",
+    "fga_7part_02#2",
+    "fga_8part_02#1"
+   ]
+  },
+  {
+   "name": "Family = regularity of the map plus every fibre",
+   "trigger": "A classical kind of object must be allowed to vary, and a fibre-by-fibre list says nothing about how the fibres fit together. Basis: shown (fga_8part_03#1, fga_7part_02#2), stated (fga_2part_01#6), inferred (other cases).",
+   "guiding_question": "What must each fibre be, and what condition on the whole map keeps the fibres varying coherently?",
+   "template": "A class of objects -> maps to a base satisfying a continuity condition (flat, proper, smooth, locally finite) whose fibres lie in the class.",
+   "how": "Separable and simple morphisms, relative local complete intersections, abelian schemes and relative divisors are built this way. Fibrewise theorems then spread to neighbourhoods, and the conditions are often open in parameter spaces (fga_6part_03#3). Where no global substructure exists, the fibrewise pieces are kept as a mere subset (fga_8part_01#1).",
+   "modern_lens": "",
+   "evidence": [
+    "fga_8part_03#1",
+    "fga_7part_02#2",
+    "fga_2part_03#5",
+    "fga_6part_03#3",
+    "fga_2part_01#6",
+    "fga_8part_01#1"
+   ]
+  },
+  {
+   "name": "Promote the free lunch to a hypothesis",
+   "trigger": "A step that was automatic in the classical or model case fails in general. Basis: stated (fga_3part_03#1, fga_5part_01#3), inferred (fga_3part_03#2, fga_2part_01#6).",
+   "guiding_question": "Which step of my argument is automatic in the special case, and what exactly must I assume, and on which side, to keep it?",
+   "template": "A silently used property -> a named condition on the maps or data (exactness, conservativity, recoverability, finiteness).",
+   "how": "Flatness is placed on the base-change map rather than on the objects, which frees the sheaves from all hypotheses. Surjectivity is added so that pullback also detects. Effectivity names the fact that a relation can be recovered from its quotient.",
+   "modern_lens": "Exact and conservative pullback as the Barr-Beck hypotheses; effectivity of groupoids as a topos axiom.",
+   "evidence": [
+    "fga_3part_03#1",
+    "fga_3part_03#2",
+    "fga_5part_01#3",
+    "fga_2part_01#6"
+   ]
+  },
+  {
+   "name": "Turn the conclusion into the definition",
+   "trigger": "A theorem holds in scattered cases, or a familiar notion (surjection, quotient) is too weak in the new setting to deliver what it is used for. Basis: stated (fga_3part_01#6), inferred (fga_3part_01#4), shown (fga_5part_01#4, fga_5part_02#7).",
+   "guiding_question": "What do I actually want this map or object to do, and which class is exactly the class for which that holds?",
+   "template": "A desired conclusion (round trip returns the original, data descend, quotient behaves well) -> the defining property of a class, followed by sufficient criteria for membership.",
+   "how": "Descent and strict descent morphisms, strict and effective epimorphisms, and admissible relations are defined by what they accomplish. Theorems then take the form 'this concrete class of maps has the property'. Separating maps from objects (fga_3part_01#4) isolates two strengths.",
+   "modern_lens": "Collecting such maps as covers gives Grothendieck topologies; strict descent is the stack condition.",
+   "evidence": [
+    "fga_3part_01#4",
+    "fga_3part_01#6",
+    "fga_3part_01#8",
+    "fga_5part_01#4",
+    "fga_5part_01#3",
+    "fga_5part_02#7"
+   ]
+  },
+  {
+   "name": "Keep only what the proof uses",
+   "trigger": "A hypothesis excludes natural examples, or is stronger than the single step that needs it. Basis: stated (fga_2part_01#3, fga_8part_02#2), inferred (fga_5part_02#6, fga_8part_02#1).",
+   "guiding_question": "At which step is each hypothesis used, and what is the weakest condition that keeps that step alive?",
+   "template": "A strong hypothesis -> the bare property used by the argument, possibly stated as the absence of the one obstruction, or imposed only on the subset where it is needed.",
+   "how": "Dropping uniqueness of the witness in a relation lets one theorem cover group actions with fixed points. Flatness is weakened to universal openness along a subset. A fibre condition is restated as 'no additive component'. A torsor condition is allowed to have empty local sets (fga_6part_03#2).",
+   "modern_lens": "Quotient stacks and coarse quotients; the semi-abelian condition as the notion of good degeneration.",
+   "evidence": [
+    "fga_5part_02#6",
+    "fga_2part_01#3",
+    "fga_8part_02#1",
+    "fga_8part_02#2",
+    "fga_6part_03#2"
+   ]
+  },
+  {
+   "name": "Forget the construction, keep the structure",
+   "trigger": "Arguments use only the output of a construction, and objects with that output arise that do not come from the construction, or the global case has no explicit formula. Basis: shown (fga_2part_01#9, fga_5part_02#7), inferred (fga_2part_01#7).",
+   "guiding_question": "What properties of my explicit examples do the proofs use, and what are all the objects having them?",
+   "template": "Examples built in a special way -> the intrinsic properties actually used, taken as the definition; then ask which instances come from the original construction.",
+   "how": "Formal schemes are completions without an ambient scheme. Proper maps keep the stable closedness of projective ones without an embedding. A good quotient keeps the two exactness properties of the invariant ring, so the global case reduces to gluing.",
+   "modern_lens": "Separate formal existence of an object from its identification in examples.",
+   "evidence": [
+    "fga_2part_01#9",
+    "fga_2part_01#7",
+    "fga_5part_02#7"
+   ]
+  },
+  {
+   "name": "Compare the two pullbacks on overlaps",
+   "trigger": "One must decide when an object upstairs comes from downstairs, and the existing criteria use special symmetries or derivations that do not exist in general. Basis: stated (fga_3part_04#4), inferred (fga_3part_01#3).",
+   "guiding_question": "If my object came from below, what identification between its two copies would it carry, and what law would that satisfy on triple overlaps?",
+   "template": "A cover S' -> S and an object over S' -> an isomorphism of its two pullbacks with a cocycle condition; the obstruction lives in degree-one cohomology or at the diagonal.",
+   "how": "Galois invariance and height-one derivation conditions become one notion of descent datum. Non-abelian H^1 classifies the data, and first-order comparison on the diagonal gives the Atiyah-Cartier class. Composed with rigidification, mere equivalence of the two pullbacks suffices.",
+   "modern_lens": "Comonadic descent; coherent data on the whole Cech nerve in higher categories.",
+   "evidence": [
+    "fga_3part_01#2",
+    "fga_3part_01#3",
+    "fga_3part_04#4",
+    "fga_3part_04#5",
+    "fga_3part_02#6"
+   ]
+  },
+  {
+   "name": "Localise until it glues",
+   "trigger": "The candidate answer violates a property every genuine solution must have: local data do not glue. Basis: stated (fga_7part_01#2, fga_7part_01#4), inferred (fga_3part_04#3, fga_4part_02#6).",
+   "guiding_question": "For which notions of 'local' must any solution glue, and which distinctions in my candidate vanish locally?",
+   "template": "A presheaf of classes -> its sheaf for all coverings under which representable objects glue; then ask for representability.",
+   "how": "Absolute Picard classes are first localised over the base, discarding what comes only from the parameters, and then for faithfully flat coverings. The Brauer-Severi case shows why ordinary localisation is too weak. The Picard scheme composes this with representability and infinitesimal test bases.",
+   "modern_lens": "Sheafification for a Grothendieck topology; the Brauer class as the obstruction left over.",
+   "evidence": [
+    "fga_7part_01#2",
+    "fga_7part_01#4",
+    "fga_3part_04#3",
+    "fga_4part_02#6"
+   ]
+  },
+  {
+   "name": "Mark the objects to kill automorphisms",
+   "trigger": "Objects defined up to isomorphism have symmetries that prevent classes from patching or being representable. Basis: stated (fga_4part_03#1), shown (fga_3part_04#3), inferred (fga_4part_03#3).",
+   "guiding_question": "What mild extra datum, or condition, leaves the classification essentially unchanged but makes each object rigid?",
+   "template": "Objects with automorphisms -> objects with a marking to a reference (or a condition forcing rigidity), whose isomorphism classes glue.",
+   "how": "Sections along a base section make line bundle classes descend. The identification of the closed fibre with X0 sets up the moduli functor. Generic non-ramification makes local classes of coverings form a sheaf.",
+   "modern_lens": "Rigidification of gerbes; alternatively keep the symmetries and use stacks.",
+   "evidence": [
+    "fga_4part_03#1",
+    "fga_3part_04#2",
+    "fga_3part_04#3",
+    "fga_4part_03#3"
+   ]
+  },
+  {
+   "name": "Lift classes to objects with symmetries",
+   "trigger": "One manipulates equivalence classes or chosen representatives that do not pull back or glue. Basis: stated (fga_7part_01#1, cohomological form), inferred (fga_3part_04#1, functoriality).",
+   "guiding_question": "Which actual object stands behind my class, does it pull back along every map, and what is its automorphism group?",
+   "template": "Classes of representatives -> isomorphism classes of locally trivial objects, together with the automorphism functor that governs their gluing.",
+   "how": "Divisor classes become invertible modules, and divisors become modules with a regular section. This gives contravariance for every map, classification by H^1 of the units, and access to descent theorems.",
+   "modern_lens": "G_m-torsors, the Picard stack, maps into BG.",
+   "evidence": [
+    "fga_3part_04#1",
+    "fga_7part_01#1",
+    "fga_7part_02#1",
+    "fga_3part_02#7"
+   ]
+  },
+  {
+   "name": "Twisted form of a standard model",
+   "trigger": "Objects look standard after enlarging the context but not as given, and the existing notion of local triviality excludes them. Basis: inferred (fga_3part_04#8), stated (fga_3part_04#9).",
+   "guiding_question": "What becomes the standard object after an allowed cover, and which covers should be allowed for this symmetry group?",
+   "template": "A standard object with automorphism group G + a class of covers -> objects locally isomorphic to it, classified by H^1 with values in G; grade them by how mild the cover can be.",
+   "how": "Torsors are defined by faithfully flat triviality, with the object itself serving as the cover. Isotrivial and strictly isotrivial grade the covers against smoothness of G. GL(n)-torsors are identified with locally free sheaves.",
+   "modern_lens": "Torsors for a topology; comparison of Zariski, etale and flat H^1; special groups.",
+   "evidence": [
+    "fga_3part_04#8",
+    "fga_3part_04#9",
+    "fga_3part_04#10",
+    "fga_3part_02#6",
+    "fga_3part_02#7"
+   ]
+  },
+  {
+   "name": "Make the local problem tame, then measure gluing",
+   "trigger": "A global extension or construction problem mixes local solvability with global compatibility. Basis: stated (fga_6part_03#4), shown (fga_2part_02#1), inferred (the hypotheses chosen).",
+   "guiding_question": "Under what condition do local solutions exist and differ only by a controlled ambiguity, so that everything global is gluing?",
+   "template": "A global problem -> a condition giving local solutions (unique up to isomorphism, or a torsor) + a class in cohomology measuring failure to glue.",
+   "how": "Simple schemes have unique affine infinitesimal lifts. Extensions of a quotient form a formally principal sheaf, giving a canonical obstruction class. Rigid coverings and admissible relations let local solutions be assembled.",
+   "modern_lens": "Formal smoothness and the cotangent complex as the measure of local non-triviality; deformation-obstruction theory.",
+   "evidence": [
+    "fga_2part_02#1",
+    "fga_6part_03#2",
+    "fga_6part_03#4",
+    "fga_4part_03#3",
+    "fga_5part_02#7"
+   ]
+  },
+  {
+   "name": "Widen the test objects until nothing is lost",
+   "trigger": "An invariant disagrees with its predicted size, or two known theories cannot be written in one form, because the allowed probes are too restricted. Basis: stated (fga_2part_03#1, fga_3part_01#3), inferred (fga_4part_02#6).",
+   "guiding_question": "What structure does my choice of test objects make invisible, and which enlarged probes would see it?",
+   "template": "Probes that see too little -> admit degenerate or infinitesimal probes (non-reduced parameters, dual numbers) and redefine the object by its values on them.",
+   "how": "Nilpotent parameters reveal singular or non-reduced parameter spaces, explain the Igusa surface anomaly, and unify Galois and inseparable descent. Dual numbers give a finiteness test.",
+   "modern_lens": "Tangent and obstruction theory; derived test rings.",
+   "evidence": [
+    "fga_2part_03#1",
+    "fga_4part_02#6",
+    "fga_3part_01#3",
+    "fga_4part_01#10"
+   ]
+  },
+  {
+   "name": "Enlarge the ground until the answer stabilises",
+   "trigger": "Over the given ground, fibres or classes have the wrong size or depend on the presentation. Basis: inferred (fga_2part_03#2, fga_6part_01#2), shown (fga_8part_01#1).",
+   "guiding_question": "Over which enlargement of the ground does my object split or stop changing, and is my notion invariant under further enlargement?",
+   "template": "A ground-dependent notion -> evaluate over a sufficiently large ground, or identify presentations that agree after a common extension.",
+   "how": "Geometric points turn fibres of coverings into plain finite sets, giving the fundamental group. Sheaves over different fields become points of one set. A component through a rational point is shown to commute with field extension.",
+   "modern_lens": "Fibre functors and Galois categories; points of a stack.",
+   "evidence": [
+    "fga_2part_03#2",
+    "fga_6part_01#2",
+    "fga_8part_01#1"
+   ]
+  },
+  {
+   "name": "Take the limit of all finite-order approximations",
+   "trigger": "The wanted object lives at no finite level: the honest neighbourhood is too big, a single truncation too small, or no representative exists among the test objects. Basis: shown (fga_2part_01#8), stated (fga_4part_01#2), inferred (fga_4part_01#8).",
+   "guiding_question": "Do my finite-level data form a coherent tower that I can treat as one object with the usual tools?",
+   "template": "Compatible finite approximations -> a formal limit object (kept as a system, or realised topologically), with its points and finiteness recovered from the functor.",
+   "how": "Formal completion carries sheaves and cohomology along a closed set. Pro-objects make left exactness sufficient for representability. Formal varieties become complete topological algebras with a noetherianness test.",
+   "modern_lens": "Ind- and pro-completion; formal moduli problems.",
+   "evidence": [
+    "fga_2part_01#8",
+    "fga_4part_01#2",
+    "fga_4part_01#8"
+   ]
+  },
+  {
+   "name": "Solve formally first, algebraise afterwards",
+   "trigger": "The global solution is out of reach, but complete infinitesimal data around one instance can be built order by order. Basis: stated (fga_4part_03#2, fga_2part_01#9), shown (fga_2part_03#1).",
+   "guiding_question": "What can I construct completely around one given instance, and what extra condition makes that germ come from a global object?",
+   "template": "A global problem -> (1) a formal solution by successive approximation with obstructions; (2) a separate algebraisation criterion.",
+   "how": "Formal moduli exist where no global functor is available. Sheaves are lifted step by step and then algebraised by an existence theorem. The gap between the two steps is named (algebraisable).",
+   "modern_lens": "Artin approximation and algebraisation.",
+   "evidence": [
+    "fga_4part_03#2",
+    "fga_2part_01#9",
+    "fga_2part_01#11",
+    "fga_2part_03#1"
+   ]
+  },
+  {
+   "name": "Change the ambient category",
+   "trigger": "A wanted representative or closure property fails in the given category for a structural, recurring reason. Basis: stated (fga_4part_01#2, fga_5part_01#6).",
+   "guiding_question": "What should I formally adjoin or invert so that the property I need becomes true, and what stays faithful?",
+   "template": "A defective category -> a completion or localisation of it (functors, formal limits, inverted morphisms) in which the construction exists.",
+   "how": "Objects are embedded among functors, filtered limits are adjoined, and radicial surjections are inverted so that equivalence relations become effective. Existence in the larger setting is then separated from descent back to the original one.",
+   "modern_lens": "Free completions and localisations of categories.",
+   "evidence": [
+    "fga_4part_01#1",
+    "fga_4part_01#2",
+    "fga_5part_01#6"
+   ]
+  },
+  {
+   "name": "Make a necessary condition sufficient",
+   "trigger": "Existence cannot be shown directly, but every solution visibly satisfies certain testable properties. Basis: shown (fga_4part_01#5, fga_6part_01#3).",
+   "guiding_question": "What does every solution automatically satisfy, and what minimal supplement would make that enough to construct one?",
+   "template": "Necessary properties of solutions, stated in finitely checkable form -> a criterion 'these plus a smallness condition imply existence'.",
+   "how": "Left exactness plus minimal pairs gives pro-representability. Finitely many Hilbert polynomials plus being quotients of one sheaf leads to a boundedness criterion. Faithfully flat gluing serves as the test that shows which functor to ask about.",
+   "modern_lens": "Adjoint functor and Brown representability theorems; Schlessinger's criteria.",
+   "evidence": [
+    "fga_4part_01#5",
+    "fga_4part_01#6",
+    "fga_6part_01#3",
+    "fga_7part_01#4"
+   ]
+  },
+  {
+   "name": "Replace an ideal property by a checkable criterion",
+   "trigger": "The intended property lives in a finer or idealised world (analytic neighbourhoods, a whole family) and cannot be tested directly. Basis: inferred (fga_3part_02#1), stated (fga_4part_01#8), shown (fga_4part_02#1, fga_7part_02#2).",
+   "guiding_question": "Which finite, local or fibrewise test is equivalent to the property I really mean?",
+   "template": "An ideal property -> an equivalent condition on local rings, fibres, completions or a small test object, taken as the working definition.",
+   "how": "Etale is flatness plus a clean fibre, matching local isomorphism. Simplicity over A is tested by preservation of epimorphisms. Noetherianness is read on dual numbers. Relative divisors are recognised fibre by fibre.",
+   "modern_lens": "Infinitesimal lifting criteria.",
+   "evidence": [
+    "fga_3part_02#1",
+    "fga_4part_02#1",
+    "fga_4part_01#8",
+    "fga_7part_02#2"
+   ]
+  },
+  {
+   "name": "Prove finiteness before the space exists",
+   "trigger": "A parameter object must be shown to be of finite size, but it has not been constructed yet and the objects live over varying grounds. Basis: inferred (fga_6part_01#1), stated (fga_8part_03#3 motivation).",
+   "guiding_question": "Can all my objects be found, possibly with repetitions and extras, inside one family over a finite-size base?",
+   "template": "A set of objects -> 'bounded' if covered by one finite-type family; prove permanence under operations, then a numerical criterion.",
+   "how": "Asking only containment makes the property closed under unions, tensor products, Ext and direct images. It yields quasi-compactness of Quot and finiteness for components of Picard. Degree bounds give a tool for verifying it.",
+   "modern_lens": "Quasi-compactness in the moduli stack; boundedness as a standalone step in moduli theory.",
+   "evidence": [
+    "fga_6part_01#1",
+    "fga_6part_01#2",
+    "fga_6part_01#5",
+    "fga_8part_03#3"
+   ]
+  },
+  {
+   "name": "Slice by a deformation-invariant label",
+   "trigger": "The whole classification is too big to be finite, though it naturally splits into finite pieces. Basis: stated (fga_4part_02#3, fga_6part_02#1), inferred (choice of invariant).",
+   "guiding_question": "Which computable invariant cannot jump in a family, and is each level set finite?",
+   "template": "An unbounded classification -> a disjoint union indexed by a locally constant invariant; demand finiteness only piece by piece (locally), and prove it separately.",
+   "how": "The Hilbert polynomial splits Quot into projective pieces, each embeddable in a Grassmannian. Global finite type is weakened to local finite type so that Picard schemes with infinitely many components remain admissible.",
+   "modern_lens": "Moduli decomposed by numerical class.",
+   "evidence": [
+    "fga_6part_01#3",
+    "fga_6part_02#1",
+    "fga_4part_02#3"
+   ]
+  },
+  {
+   "name": "Canonise through a tautological element",
+   "trigger": "An invariant or pairing needs a preferred element or normalisation, and the available ones depend on coordinates or choices. Basis: shown (fga_1part_02#2), inferred (fga_1part_02#5).",
+   "guiding_question": "Which natural map or simplest sub-object already provides a distinguished element, and can I prove the choice immaterial?",
+   "template": "An abstract target space -> the image of a natural map or of the simplest sub-object, shown independent of choices and used as the normalisation.",
+   "how": "Restriction of forms gives a canonical local section for each subvariety. The class of any point gives a basis of top cohomology, which turns a composition pairing into a duality statement.",
+   "modern_lens": "Orientations and trace maps of dualising objects.",
+   "evidence": [
+    "fga_1part_02#2",
+    "fga_1part_02#5"
+   ]
+  },
+  {
+   "name": "Extend from where the construction works",
+   "trigger": "An invariant exists only for well-behaved objects, one at a time, while the laws to be proved need an algebraic domain and operations. Basis: stated (fga_1part_02#1).",
+   "guiding_question": "On which inputs is my construction already defined, and under which condition do the operations on them stay among those inputs?",
+   "template": "An invariant on good objects -> the free structure they generate, with operations restricted to good position; extend linearly and record what remains owed.",
+   "how": "Cycle classes are defined on nonsingular cycles. Transversality ensures the product stays nonsingular, and the compatibility theorem reduces by bilinearity to a local computation on two subvarieties.",
+   "modern_lens": "Define on generators first; refined Gysin maps and derived intersections later remove the restrictions.",
+   "evidence": [
+    "fga_1part_02#1",
+    "fga_1part_02#2",
+    "fga_1part_02#4"
+   ]
+  },
+  {
+   "name": "Find a second description of the same datum",
+   "trigger": "An object is defined in a form that does not show how it behaves or how to compute it, while another theory has a form that does. Basis: stated (fga_1part_03#1), shown (fga_3part_03#6, fga_3part_02#8).",
+   "guiding_question": "Which other structure does my datum amount to, in this special case, where the computation I need is already understood?",
+   "template": "An abstract datum + a special situation -> an equivalent concrete structure (adjoint of restriction, group cochains, connection), with a proof that the two agree.",
+   "how": "A subvariety class is identified with the pushforward given by duality, which leads to the diagonal class and a fixed-point formula. Formally principal covers turn Cech complexes into group cohomology. A p-base turns descent data into flat connections compatible with p-th powers.",
+   "modern_lens": "Gysin maps as adjoints; monadic descent specialised to group actions or connections.",
+   "evidence": [
+    "fga_1part_03#1",
+    "fga_3part_02#8",
+    "fga_3part_03#6"
+   ]
+  }
+ ]
+}

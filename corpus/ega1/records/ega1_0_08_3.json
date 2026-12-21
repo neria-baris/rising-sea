@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_08#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 72,
+ "term": "anneau complet des fractions A{S⁻¹}",
+ "move": "Redo a universal construction inside a subcategory by composing it with the completion that reflects into that subcategory.",
+ "guiding_question": "When a standard operation leaves my category, what object inside the category has the same universal property?",
+ "situation": "Consider a ring A equipped with a linear topology, and a multiplicative set S of elements whose images are to be inverted. The ordinary localization S^-1 A is well understood, and its algebraic properties are clear. The difficulty is that the natural topology on S^-1 A need not make it complete, and forming a completion after localizing does not obviously return a ring with the right behaviour. Model example: in a p-adically complete ring, inverting a single element T and then recompleting yields the ring of functions on a basic open of the formal line, which is exactly the local model one wants for formal schemes. The goal is to construct, for any such A and S, an object that stays inside the category of complete linearly topologized rings and that serves as the correct local piece. What is missing is a notion P: a construction inside this category that plays the role of localization, is functorial, transitive in S, and fits with flatness results over the local ring. Find the operation that resolves this, and identify the object it produces with its universal property.",
+ "forbidden_terms": [
+  "complete fractions",
+  "fractions ring",
+  "complete localization",
+  "separated completion",
+  "completed localization",
+  "A{S^-1}",
+  "inverse limit"
+ ],
+ "reference": "For a linearly topologized ring A and a multiplicative subset S of A, the complete ring of fractions A{S^-1} is the separated completion of the localization S^-1 A with respect to the topology whose basic neighbourhoods of 0 are the images of the ideals of A-neighbourhoods of 0 extended to S^-1 A. Equivalently, it is the inverse limit over the neighbourhoods lambda of the rings S_lambda^-1 A_lambda, where A_lambda = A/a_lambda. It is the universal complete linearly topologized A-algebra in which the elements of S become invertible.",
+ "examples": [
+  "Z_p{T, 1/T} = the completion of Z_p[T, 1/T] for the p-adic topology, the functions on the basic open of the formal line.",
+  "A = k[[x]] with S = {x^n}: the complete ring k((x)) of Laurent series with inverted x.",
+  "A = Z with the p-adic topology and S = {1, p-multiples excluded}: the ring Z_(p) completed, i.e. Z_p.",
+  "A = F_p[[t]] with S = {t^n} giving F_p((t))."
+ ],
+ "nonexamples": [
+  "S^-1 A itself when A is p-adically complete but S^-1 A is not complete, such as Z_p[1/p] before taking the completion.",
+  "The naive completion of S^-1 A that collapses to the zero ring when some element of S is topologically nilpotent in a degenerate way.",
+  "The localization of the completed ring A^ at S without recompletion, which is not complete in general."
+ ],
+ "old_notion": "Ordinary localization S^-1 A followed by a naive completion, which may fail to preserve the universal property among complete objects.",
+ "leak": []
+}

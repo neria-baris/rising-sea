@@ -1,0 +1,34 @@
+{
+ "id": "esquisse_part_03#7",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 24,
+ "term": "espace modéré",
+ "move": "Replace a too-general category by one axiomatised through the closure properties of its well-behaved examples.",
+ "guiding_question": "Which pathologies never occur in the cases I care about, and which closure properties of those cases would exclude them by axiom?",
+ "situation": "A geometer studies topological spaces that carry stratifications and compactifications, and wants to prove that tubular neighbourhoods exist and that stratified structures can be taken apart step by step. The paradigm case is the family of semianalytic subsets of real affine space, together with stratified moduli spaces and their behaviour at infinity. In these cases the wanted statements hold and are used repeatedly. General topological spaces are too wild, since they contain pathological subsets for which the statements are false. The smooth and piecewise-linear settings avoid such pathology but are too rigid, and they are not preserved by natural operations such as contracting a subspace or gluing two spaces along a closed piece. The arguments in the paradigm case use only a handful of stability properties of semianalytic sets. The open task is to identify a notion P of space that is broad enough to include the paradigm, closed under contraction and gluing, and that excludes the wild examples, so that tubular neighbourhoods and a dévissage theorem for tame proper maps can be formulated and proved. What is missing is precisely that notion P, together with a verification that the stability properties used in the paradigm are the right ones to take as basic.",
+ "forbidden_terms": [
+  "espace modéré",
+  "espace modere",
+  "moderate space",
+  "moderate topology",
+  "modéré",
+  "modere",
+  "moderate"
+ ],
+ "reference": "A moderate space is a topological space equipped with charts whose local models are semianalytic subsets of R^n. The class of admissible local models is required to satisfy axioms guaranteeing stability under restriction to open subsets, products with R^n, contraction, and gluing along closed pieces. These axioms are chosen so that the stability properties used in the theory of semianalytic sets hold for every admissible model.",
+ "examples": [
+  "R^n itself, covered by a single chart whose local model is R^n.",
+  "The closed unit disc in R^2, a compact semialgebraic and hence semianalytic set.",
+  "The closed half-line [0, infinity) in R, a semialgebraic set with boundary.",
+  "A finite union of closed triangles in R^2 glued along a common edge, a semianalytic polyhedron."
+ ],
+ "nonexamples": [
+  "The Cantor set in R, which has infinitely many connected components and is not semianalytic.",
+  "The closure of the graph of sin(1/x) for x > 0 together with the segment {0} x [-1, 1], which is not semianalytic.",
+  "The Warsaw circle, a compact connected space whose local topology is wild and not semianalytic."
+ ],
+ "old_notion": "Piecewise-linear polyhedra (PL spaces), which are too rigid and not stable under contraction and gluing.",
+ "leak": []
+}

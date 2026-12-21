@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_09#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 71,
+ "term": "foncteur π-préaccessible / π-accessible",
+ "move": "Turn a finiteness condition into one indexed by an adjustable cardinal, and require only that some bound exist.",
+ "guiding_question": "My finiteness hypothesis fails: would the proof still work if 'finite' meant 'smaller than some bound I am free to enlarge'?",
+ "situation": "Consider functors between large categories that are built from natural constructions: Hom out of a fixed object, the forgetful functor from modules to sets, and sheaf-theoretic functors on spaces that are not quasi-compact. Each of these respects colimits of diagrams whose relevant data are bounded in size, yet none respects all colimits, and the property fails to survive arbitrary limits. A functor between large categories is otherwise uncontrolled, since its values cannot be predicted from small data. One seeks a notion P of functor, defined by a condition on how the functor interacts with colimits indexed by sufficiently large ordered sets, such that P holds for the important functors and is stable under limits and colimits in suitable targets. The purpose is to use P to build small generating families inside a category with a good structure, so that a functor satisfying P is determined by its restriction to a small subcategory. The obstacle is that a naive finiteness hypothesis is too restrictive: the arguments with compact objects use only that finitely many data have an upper bound, and the open question is whether the bound can be replaced by a cardinal that is free to grow when an operation requires it.",
+ "forbidden_terms": [
+  "accessible",
+  "accessibility",
+  "préaccessible",
+  "preaccessible",
+  "π-accessible",
+  "accessible functor",
+  "π-preaccessible"
+ ],
+ "reference": "Let π be a regular cardinal and E a category satisfying L_π, the condition that E admits small inductive limits indexed by ordered sets of cardinality less than π. A functor f: E → F is π-accessible if, for every universe-small ordered set I that is large relative to π and every inductive system (X_i)_{i∈I} in E, the canonical map colim f(X_i) → f(colim X_i) is an isomorphism; it is π-preaccessible if this map is only required to be a monomorphism.",
+ "examples": [
+  "The forgetful functor from R-modules to sets, for any ring R: it commutes with all filtered colimits.",
+  "The functor sending a set X to the set of its finite subsets: a finite subset of a filtered colimit of sets comes from a single stage.",
+  "Tensor product with a finitely presented R-module, viewed as a functor from R-modules to R-modules: it commutes with filtered colimits."
+ ],
+ "nonexamples": [
+  "The power set functor on sets: the map from the colimit of power sets to the power set of the colimit is injective but not surjective, so it is preaccessible but not accessible.",
+  "The functor Hom(S, −) on sets for a set S of cardinality larger than π: a map from S into a colimit need not factor through any single stage when the index set is large relative to π."
+ ],
+ "old_notion": "Functors commuting with all filtered colimits, which is too strong for many natural functors and is not stable under infinite limits.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_I_13#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~3",
+ "page": 101,
+ "term": "ensemble artinien",
+ "move": "Exclude a pathology by requiring that every descending chain in the defining relation terminate, and verify that all the basic operations preserve this property.",
+ "guiding_question": "What feature does my counterexample to the expected statement exploit, and is there a sub-world without that feature that is still closed under everything I need?",
+ "situation": "Consider universes U in set theory, families of sets closed under pairing, union, power set and subsets, in the style of Grothendieck's construction. Each universe U has a cardinal card(U) and a bound c(U) on the cardinalities of its elements. The model example consists of sets built starting from the empty set: the empty set itself, the set containing only the empty set, the two-element set containing the empty set and that singleton, and every element of a fixed universe U1. In these examples each set is assembled in a controlled way from simpler pieces. One wants to show that card(U) equals c(U) for every universe in a restricted class, and to obtain further structural results. The difficulty is that the universe axioms, as stated, allow self-containing sets, such as a set equal to its own singleton. Taking uncountably many such sets produces a universe whose cardinality exceeds the bound c(U), so the expected equality fails. The task is to identify a notion P of sets that excludes these pathological configurations, to show that the sets satisfying P form a universe again, and to verify that this restriction loses nothing needed for the universe operations.",
+ "forbidden_terms": [
+  "ensemble artinien",
+  "artinien",
+  "artinian",
+  "Artin",
+  "descending chain"
+ ],
+ "reference": "A set x is artinian if there is no infinite sequence (x_n)_{n≥0} with x_0 = x and x_{n+1} ∈ x_n for all n. Equivalently, every descending ∈-chain starting at x is finite, so membership cannot be followed forever.",
+ "examples": [
+  "∅, the empty set: there is no element to descend into.",
+  "{∅}: its only element is ∅, which has no elements, so every descent has length at most 2.",
+  "ω = {0, 1, 2, ...}, the von Neumann natural numbers: every descent from ω ends inside a finite ordinal.",
+  "{∅, {∅}}: every descending membership chain starting here has length at most 3."
+ ],
+ "nonexamples": [
+  "The Quine atom a = {a}: the constant sequence a, a, a, ... is an infinite descending membership chain.",
+  "A set x_0 = {x_1}, with x_n = {x_{n+1}} for all n: the sequence x_0, x_1, x_2, ... descends forever."
+ ],
+ "old_notion": "",
+ "leak": []
+}

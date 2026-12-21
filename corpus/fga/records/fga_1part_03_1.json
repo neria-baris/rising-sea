@@ -1,0 +1,35 @@
+{
+ "id": "fga_1part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_1part",
+ "page": 21,
+ "term": "classe de cohomologie associée à Y",
+ "move": "Recharacterise an explicitly constructed object by how it pairs with all test objects, as the adjoint of restriction, and prove the two descriptions agree.",
+ "guiding_question": "Now that I have a perfect pairing, which of my explicit objects is simply the representative of an obvious linear functional, and what becomes computable if I define it that way?",
+ "situation": "Let X be a nonsingular projective variety over an algebraically closed field, and let Y be a nonsingular closed subvariety of X of codimension r. Coherent cohomology of locally free sheaves on X is well understood, and the cohomology of the sheaves of top-degree differentials carries a duality pairing on X. The inclusion of Y into X pulls back cohomology and behaves well under intersection. In topology, a closed oriented submanifold of a compact oriented manifold is detected by integrating over it, which suggests an algebraic counterpart. The aim is to attach to Y a canonical element of the cohomology of X in the degree matching its codimension, one that does not depend on choices and whose pairing with other cohomology can be computed. Existing constructions do not show how this element pairs with the rest of the cohomology, and there is no clear way to link local data along Y to a global functional. What is missing is a notion P that assigns to each nonsingular Y such a canonical element and makes its pairing with every class of X explicit and computable.",
+ "forbidden_terms": [
+  "cohomology class",
+  "classe de cohomologie",
+  "classe associée",
+  "fundamental element",
+  "élément fondamental",
+  "fundamental class",
+  "Poincaré dual",
+  "Gysin"
+ ],
+ "reference": "For a nonsingular closed subvariety Y of codimension r in a nonsingular projective variety X over an algebraically closed field, the cohomology class of Y is the element of H^r(X, Ω^r_X) obtained from the fundamental element of the dual space attached to Y through the duality theorem on X. Equivalently, it is the image of 1 under the map H^0(Y, O_Y) to H^r(X, Ω^r_X) defined by the local Ext description of Y in X. The degree is the codimension r, which is written n in the source's notation when Y has codimension n.",
+ "examples": [
+  "A closed point on a nonsingular projective curve, giving an element of H^1(X, Ω^1).",
+  "A nonsingular curve on a nonsingular projective surface, giving an element of H^1(X, Ω^1).",
+  "A nonsingular hyperplane section of a nonsingular projective surface, a curve of codimension one.",
+  "A line in P^3, a nonsingular subvariety of codimension two, giving an element of H^2(P^3, Ω^2)."
+ ],
+ "nonexamples": [
+  "A nodal plane cubic in P^2, excluded because it is singular.",
+  "The nonreduced divisor 2C on a nonsingular projective surface, which is not a nonsingular subvariety.",
+  "A closed point of a nonsingular affine variety, since the ambient variety is not projective."
+ ],
+ "old_notion": "A class defined through the topological Chern classes of the normal bundle, valid only over the complex numbers.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_02#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 283,
+ "term": "catégorie K_F(A) (resp. K_G(A))",
+ "move": "Reuse a standard two-step construction by checking which parts need only weak hypotheses on the base and supplying the remaining datum by hand.",
+ "guiding_question": "Which steps of the standard construction used only the weak properties that my new setting still has?",
+ "situation": "Let A be an additive category, and consider filtered complexes of objects of A together with the morphisms that respect the filtrations. We have a model example: Verdier's construction, which for any additive category B produces a category from B by identifying certain morphisms, and which can be applied to categories that are not abelian. Our aim is to build an analogous category on the same objects as the filtered complexes, whose morphisms are obtained from the filtered morphisms by identifying some of them. Known facts: the category of filtered complexes is additive, and the underlying unfiltered complexes already admit a similar identification. What is missing is a notion P that decides when two filtered morphisms should count as the same. Without P, the resulting morphism sets are too large to support the composition, the additive structure, and the fraction calculus we need. The task is to specify P precisely, check that it is compatible with composition and with the filtrations, and verify that the resulting category carries the structure needed for later computations.",
+ "forbidden_terms": [
+  "K_F(A)",
+  "K_G(A)",
+  "homotopy category",
+  "filtered homotopy",
+  "graded homotopy",
+  "homotopy classes"
+ ],
+ "reference": "K_F(A) has the same objects as the category C_F(A) of filtered complexes over A, and its morphisms are classes of filtered morphisms, where two filtered morphisms f, g: X → Y are identified when f − g = dh + hd for some map h of degree −1 satisfying h(F^p X) ⊂ F^p Y for all p. The category K_G(A) is defined in the same way from the graded complexes C_G(A), using graded maps h that need not respect any filtration.",
+ "examples": [
+  "The identity morphism of any filtered complex X, which is its own class.",
+  "Two filtered morphisms f, g: X → Y with f − g = dh + hd for a filtered map h of degree −1, so that f and g are identified.",
+  "The zero filtered complex, whose only endomorphism is identified with the zero class.",
+  "A filtered complex X with zero differential, and two filtered maps into a second such complex that differ by a filtered-respecting correction of degree −1."
+ ],
+ "nonexamples": [
+  "Two maps f, g: X → Y that differ by dh + hd for an h of degree −1 which does not respect the filtration, so that they are not identified.",
+  "Two filtered morphisms that agree after forgetting the filtration but differ on some level F^p, so that they remain distinct.",
+  "Two filtered morphisms that are not related by any null correction at all, even though they induce the same map on cohomology."
+ ],
+ "old_notion": "The category C_F(A) of filtered complexes with filtered morphisms as arrows, with no identification of morphisms.",
+ "leak": []
+}

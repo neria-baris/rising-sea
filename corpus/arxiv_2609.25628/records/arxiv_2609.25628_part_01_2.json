@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2609.25628_part_01#2",
+ "work": "arxiv_2609.25628",
+ "author": "grothendieck",
+ "group": "arxiv_2609.25628_part",
+ "page": 2,
+ "term": "⋆ (star function attached to a pair ⋆, f)",
+ "move": "Replace a specific ingredient of a recursive formula by an arbitrary normalized parameter, then ask which outputs do not depend on it.",
+ "guiding_question": "Which properties of this particular ingredient does my argument actually use, and which conclusions remain true when everything else about it is allowed to vary?",
+ "situation": "A conjecture concerns an arithmetic invariant that is attached to a pair of arithmetic functions and is computed by a recursion over the integers, without any factorization of n. The model example is the Möbius function, which takes the value −1 at primes and is governed by a recursion over quotients ⌊n/d⌋. A natural target is to show that the value at every prime is −1 whenever the second function takes the value 1 at 1. Numerical experiments with power functions as the second argument show the same behaviour for every exponent tried, but a statement indexed by the exponent cannot show that the power function plays no role. What is missing is a notion P in which the second function enters only through its values at quotients ⌊n/d⌋, so that one can ask for which n the value is independent of that function. One wants to decide when this independence holds, to explain why it holds at primes, and to see whether the failure at composites can be witnessed by a suitable choice of the second function.",
+ "forbidden_terms": [
+  "⋆",
+  "star function",
+  "fonction étoile",
+  "star-valued",
+  "star pair"
+ ],
+ "reference": "Let f: N → N be an arithmetic function with f(1) = 1. The function ⋆: N → N is defined by ⋆(1) = 1 and, for n ≥ 2, ⋆(n) = 1 − n − Σ_{d=2}^{n−1} ⋆(d)·f(⌊n/d⌋), so that ⋆ is the star function attached to the pair (⋆, f). The recursion determines ⋆(n) from the earlier values, and the sum runs over 2 ≤ d ≤ n − 1 only.",
+ "examples": [
+  "f ≡ 1 (the constant function 1): then ⋆(n) = −1 for every n ≥ 2.",
+  "f(m) = m: then ⋆ is the Möbius function µ.",
+  "f(m) = m²: a power variant in which ⋆(2) = −1 and ⋆(3) = −1.",
+  "f(m) = m³: another power variant, satisfying f(1) = 1 and giving ⋆(p) = −1 at every prime p."
+ ],
+ "nonexamples": [
+  "The pair with f(1) = 2: the hypothesis f(1) = 1 fails, so the recursion is not the one in the definition.",
+  "The constant function ⋆ ≡ 1 with f ≡ 1: it satisfies ⋆(1) = 1 but gives ⋆(2) = 1 where the recursion forces ⋆(2) = −1.",
+  "A recursion summing over 2 ≤ d ≤ n, including d = n: the term with d = n involves ⋆(n) itself, so the value is not determined by earlier values."
+ ],
+ "old_notion": "The Möbius function µ, the case f(m) = m, which the definition generalizes.",
+ "leak": []
+}

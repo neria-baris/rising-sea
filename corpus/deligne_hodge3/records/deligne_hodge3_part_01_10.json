@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_01#10",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": "7",
+ "term": "faisceau sur un espace topologique simplicial",
+ "move": "Package compatible data over a diagram as sheaves on one total site, so that the general theory applies unchanged.",
+ "guiding_question": "Can my compatible family of data be seen as one object in a category where the standard machinery already works?",
+ "situation": "Consider a tower of topological spaces X_0, X_1, X_2, ... in which each X_n carries its own coefficient data, and every order-preserving map between finite ordinals induces a continuous map between the spaces. The model case is a family of holomorphic de Rham complexes, one on each X_n, pulled back along the structural maps of the tower. The aim is a single object that carries the whole family, so that the cohomology of the entire tower can be computed with the standard machinery of injective resolutions, derived functors and spectral sequences. The difficulty is that the separate components do not see one another: local coefficient data on each individual X_n yields no global cohomology of the tower. The transition maps between components need not be isomorphisms, since the de Rham complexes only map to one another, but they must exist and compose coherently with the combinatorics of the ordinals. What is missing is a notion P that packages such a compatible family into one object of a category where the usual theory already works. Find P, and show that the cohomology it produces recovers the expected derived functors of the tower.",
+ "forbidden_terms": [
+  "sheaf on a simplicial space",
+  "faisceau sur un espace topologique simplicial",
+  "simplicial space",
+  "simplicial",
+  "sheaf",
+  "faisceau"
+ ],
+ "reference": "A sheaf F on a simplicial space X_* is a family of sheaves F^n on each X_n together with, for every morphism f: [m] -> [n] of the simplex category Δ, a morphism of sheaves on X_m from X_n(f)^{-1} F^n to F^m, where X_n(f): X_m -> X_n is the induced map. These morphisms must be compatible with composition and identities in Δ.",
+ "examples": [
+  "The constant family Z on each X_n, with identity transition maps.",
+  "The family of structure sheaves O on each X_n, with pullback of functions along each structural map.",
+  "The family of de Rham complexes of holomorphic forms on each X_n, with pullback of forms along each structural map.",
+  "Equivariant sheaves for a group action, viewed through the nerve of the action groupoid."
+ ],
+ "nonexamples": [
+  "A bare list of sheaves on the X_n with no transition morphisms between them, so no coupling across the tower.",
+  "A family with transition morphisms given only for the outer face maps and not for the degeneracy maps, so compatibility with all of Δ fails.",
+  "A single sheaf on the disjoint union of the X_n, which forgets the tower structure entirely."
+ ],
+ "old_notion": "Coefficients on a single space X, such as an ordinary sheaf on the realisation, which cannot record separate component data.",
+ "leak": []
+}

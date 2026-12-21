@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_25#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 209,
+ "term": "sous-préschéma fermé d'un préschéma formel",
+ "move": "Transport a classical subobject notion to limit objects by performing it on every approximation and checking that the results assemble.",
+ "guiding_question": "Which class of relations can I impose on my limit object so that the quotient stays in the same category?",
+ "situation": "Let A be a noetherian ring complete for the topology defined by an ideal of definition a, and consider the space X built from A whose functions are the inverse limit of the rings A/a^n. Each finite level Spec(A/a^n) is an ordinary scheme, and classically one describes the subobjects of an ordinary scheme by relations on its structure sheaf. The goal is to build, for X, a comparable notion of subobject: given a family of relations on X, one wants an object Y of the same kind whose functions are the quotient of those of X by the relations, together with a morphism Y to X that is injective on functions. A natural candidate arises from a level-by-level construction: a relation at level n must be compatible with the relations at level n+1, and the inverse limit of the compatible levels should be the desired object. Test cases include the plane over A with one equation imposed, and the curve defined by an exponential series in one variable, which is not algebraic. What is missing is a notion P that says exactly which relations on X yield a quotient that remains an object of the same kind, so that the quotient is well defined and the resulting morphism has the expected properties.",
+ "forbidden_terms": [
+  "closed formal subscheme",
+  "sous-préschéma fermé",
+  "closed subscheme",
+  "closed immersion",
+  "formal scheme",
+  "préschéma formel",
+  "coherent ideal",
+  "idéal cohérent"
+ ],
+ "reference": "A closed formal subscheme of a locally noetherian formal scheme X is a formal scheme Y whose underlying space is the support of O_X/J for a coherent ideal sheaf J of O_X, with structure sheaf O_X/J. Y is the closed formal subscheme defined by J, and the inclusion Y to X is a closed immersion.",
+ "examples": [
+  "Spf(A/a) inside Spf(A) for A adic noetherian with ideal of definition a, defined by the relation a itself",
+  "Spf(Z_p/(p^n)) inside Spf(Z_p) for the p-adic topology, defined by the relation p^n",
+  "Spf(Z_p[[t]]/(t^2-p)) inside Spf(Z_p[[t]]) for the (p,t)-adic topology, defined by one equation",
+  "Spf(k[[x,y]]/(y-exp(x))) inside Spf(k[[x,y]]) for k of characteristic zero, defined by a transcendental series and so not from an algebraic curve"
+ ],
+ "nonexamples": [
+  "Spf(k[[x]]) to Spf(k[[x]]) given by x mapping to x^2: finite, but the ring map is not surjective, so it is not an immersion of this kind",
+  "The open complement of the divisor x=0 in Spf(k[[x,y]]): open, and not cut out by any relation",
+  "Spec(Q_p) mapped into Spf(Z_p): an ordinary scheme with no formal structure, so not an object of this kind"
+ ],
+ "old_notion": "Closed subschemes of ordinary schemes, defined by quasi-coherent ideal sheaves, with no completion condition.",
+ "leak": []
+}

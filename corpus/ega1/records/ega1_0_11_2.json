@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_11#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 96,
+ "term": "ouvert affine",
+ "move": "Name the sub-pieces of a general object that are isomorphic to standard models, as a property rather than as chosen data.",
+ "guiding_question": "Which pieces of my object are copies of the standard model, and are there enough of them near every point?",
+ "situation": "Consider a ringed space X, where local sections and the rings attached to them are the only data available. Proofs about X keep reducing to a small neighbourhood of a point, where the space looks like a standard model: a principal open D(f) inside a space of ring-theoretic origin, or a standard chart of projective space. On such a piece one computes with coordinates and a single commutative ring. The aim is to identify the open subsets of X on which this dictionary applies, so that statements about a general space can be established by computing in rings and then transported back to X. What is missing is a notion P of open subsets. P should not depend on any chosen covering of X, should be stable under shrinking an open set, and should hold arbitrarily close to every point. Which pieces of X are copies of the standard model, and are there enough of them near every point?",
+ "forbidden_terms": [
+  "ouvert affine",
+  "affine open",
+  "affine scheme",
+  "schéma affine",
+  "affine",
+  "Spec",
+  "spectrum"
+ ],
+ "reference": "An open subset V of a ringed space X is called an affine open if the induced ringed space (V, O_X|V) is an affine scheme. Equivalently, V is affine open when, with the restricted structure sheaf, it is isomorphic to Spec of some commutative ring. This is a property of the open subset V itself, not of a particular covering of X.",
+ "examples": [
+  "Spec A is an affine open of itself, for any commutative ring A.",
+  "D(f) in Spec A is an affine open, since (D(f), O|D(f)) is isomorphic to Spec A_f.",
+  "The standard chart D_+(x_0) in Proj of a graded ring is an affine open of Proj.",
+  "The generic point of Spec of a discrete valuation ring: the open set {generic point} is Spec of the fraction field, hence an affine open."
+ ],
+ "nonexamples": [
+  "P^1 viewed as an open subset of itself is not affine, since it is covered by two charts but is not isomorphic to any Spec of a ring.",
+  "A^2 minus the origin, as an open subset of A^2, is not affine, though it is covered by two affine opens.",
+  "An open subset of a non-affine variety that contains a projective line is not affine, even though it is open."
+ ],
+ "old_notion": "The older notion treats affineness as a property of the whole space X: X itself must be isomorphic to Spec of a ring.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_11#3",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~3",
+ "page": 89,
+ "term": "famille épimorphique",
+ "move": "Replace an element-wise covering property by its effect on maps out of the object: the family of restriction maps is jointly injective for every test object.",
+ "guiding_question": "Which property of 'these pieces cover the whole' do I actually use, and can it be stated purely as: data on the whole are determined by their restrictions to the pieces?",
+ "situation": "Let C be a category in which objects need not have elements, so one cannot ask point by point whether a family of pieces fills an object. Consider a family of morphisms f_i: A_i -> B with common target B, as in an open covering of a space or an étale covering family of a scheme. Such families are used constantly in generation and covering statements, but the properties used are left implicit. The question is what can be concluded about morphisms out of B when they are tested only through their behaviour on the pieces A_i, and tested against arbitrary objects C of the category. The model example is an open covering of a topological space. What is known is that these families behave well in familiar categories, and that in sets the pieces must fill B element by element. What is missing is a notion P, expressed without points, that captures exactly the information about B carried by the pieces. The task is to define P, check it on coverings, and show how it supports the later generation results.",
+ "forbidden_terms": [
+  "famille épimorphique",
+  "epimorphic family",
+  "épimorphique",
+  "epimorphic",
+  "epimorphism",
+  "jointly epimorphic"
+ ],
+ "reference": "A family of morphisms f_i: A_i -> B with common target B in a category C is called epimorphic if, for every object X of C, the induced map Hom(B,X) -> product over i of Hom(A_i,X), sending g to the family of composites g∘f_i, is injective. Equivalently, two morphisms out of B that become equal after composition with every f_i are themselves equal.",
+ "examples": [
+  "Open covering {U_i -> X} of a topological space X, in the category of topological spaces.",
+  "Étale covering family {U_i -> X} of a scheme X, in the category of schemes.",
+  "Family {A_1 -> B, A_2 -> B} of maps of sets whose images together exhaust B.",
+  "The one-member family consisting of the identity morphism id_B: B -> B."
+ ],
+ "nonexamples": [
+  "The inclusion of a proper open subset U -> X alone, as a single family in topological spaces.",
+  "The inclusion Z -> Q as a single family of morphisms of abelian groups.",
+  "The inclusion of a point {0} -> R as a single family in topological spaces."
+ ],
+ "old_notion": "Joint surjectivity of a family of maps of sets, a stronger element-wise condition that has no direct meaning in a general category.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VI_01#9",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 137,
+ "term": "E-foncteur",
+ "move": "Take as morphisms of families the maps of total objects that commute with the projections.",
+ "guiding_question": "What must a transformation leave untouched for it to act separately on each member of my family?",
+ "situation": "We study categories that come with a labelling map to a fixed base category E, so that each object is assigned a base object, much as a vector bundle is assigned a point of a space. The model example is a vector bundle on a space X, viewed as an object of a category indexed by X, together with its fibre over each point. Known: any two such categories have a total category, and an ordinary functor between total categories can always be written down. Base change along a functor u: E' → E produces a new indexed category indexed by E', and we want its interaction with morphisms to be controlled. What we aim to build is a notion P for a functor between two such families, so that it acts separately on each base object, is closed under composition, and yields an isomorphism for base change identifying morphisms of the pulled-back families with morphisms of the originals. The gap is that ordinary functors fail P: a functor may send an object assigned to one base object to an object assigned to another, so the labelling is not preserved and the formalism collapses. We need a condition on the underlying functor that forces it to respect the labelling exactly, and a check that this condition survives composition and base change.",
+ "forbidden_terms": [
+  "E-foncteur",
+  "E-functor",
+  "foncteur sur E",
+  "functor over E",
+  "projection functors",
+  "commutes with projections"
+ ],
+ "reference": "Given categories F and G each equipped with a functor to E, with projections p: F → E and q: G → E, an E-functor from F to G is a functor f: F → G satisfying q∘f = p. Such functors are closed under composition, and the identity of F is an E-functor.",
+ "examples": [
+  "The identity functor of any category F with a functor p to E, since q = p and p∘id = p.",
+  "A map between two discrete categories over a set E, i.e. a function between the two sets that preserves the labels in E.",
+  "The composite of two E-functors F → G → H, which again satisfies the label equation.",
+  "Any functor between two categories whose base is a one-point category, since the labelling condition is automatically satisfied."
+ ],
+ "nonexamples": [
+  "The swap of two objects labelled 0 and 1 in a discrete category over {0,1}: it exchanges the labels, so the label equation fails.",
+  "A bijection on objects induced by a permutation σ of base labels, which satisfies q∘f = σ∘p but not q∘f = p.",
+  "The constant functor sending every object to a single object labelled by one base point, when source objects carry other labels."
+ ],
+ "old_notion": "An ordinary functor between the total categories, with no condition on how it treats the labelling maps.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "fga_4part_01#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 4,
+ "term": "foncteur pro-représentable",
+ "move": "Enlarge the category by formal filtered limits of its own objects and ask for representability there.",
+ "guiding_question": "If no single object solves my problem, do its finite-level solutions form a coherent system that I can treat as one object?",
+ "situation": "A moduli problem over artinian local algebras with a fixed residue field asks for a universal object that classifies deformations. The deformation functor is defined only on artinian objects, and no artinian algebra corepresents it, because the universal ring is complete and infinite-dimensional. A similar obstruction appears for fundamental groups of preschemes. The Galois-type fundamental group should describe all covers, yet no finite cover accounts for the whole group. In the model cases, the profinite Galois group and the complete local ring are known to govern their finite-level data. The goal is a notion P that treats the whole family of finite or artinian approximations as one object outside the test category, while keeping the property that every map from it to a test object factors through finitely many stages. What is missing is a criterion, checkable on finite diagrams, that decides when a functor on artinian objects admits such a description.",
+ "forbidden_terms": [
+  "pro-représentable",
+  "pro-representable",
+  "pro-representability",
+  "projective system",
+  "filtered system",
+  "pro-object"
+ ],
+ "reference": "A functor F: C -> Ens is pro-representable if there exist a filtered index category I and a projective system (X_i) of objects of C indexed by I such that F is isomorphic to the functor Y -> colim_{i in I} Hom_C(X_i, Y). Equivalently, F is a filtered colimit of representable functors indexed by a filtered category.",
+ "examples": [
+  "Y -> Hom_cont(G, Y) on finite groups Y, for a profinite group G = lim G/N.",
+  "A -> Hom_local(R, A) on artinian local k-algebras, for a complete local ring R = lim R/m^n.",
+  "Y -> Hom(Z_p, Y) on finite abelian p-groups Y, for the p-adic integers Z_p = lim Z/p^n."
+ ],
+ "nonexamples": [
+  "A -> {ideals of A} on artinian local rings: not a Hom-functor and fails left exactness on finite diagrams.",
+  "A -> {nilpotent elements of A} on artinian rings: no compatible family of representing objects is evident, and it fails the finite-diagram test."
+ ],
+ "old_notion": "Representability by a single object of the test category, which fails for these functors.",
+ "leak": []
+}

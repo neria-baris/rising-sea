@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.24471_part_01#13",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 6,
+ "term": "kernel object ideal Kφ of an LSM functor",
+ "move": "Attach to each probe the set of objects it annihilates and treat that set as the point the probe determines.",
+ "guiding_question": "What does my test send to zero, and is that vanishing set closed under the operations that would make it a 'point'?",
+ "situation": "Consider a tensor-triangulated category of modular representations, together with a tensor functor φ to a graded or field-valued target that serves as a probe of the category. The model example is the rank-variety-type probe on modules over k[x]/x²: the modules on which the probe takes the value zero are exactly the projective modules, and the probe annihilates the relevant maps between them. The goal is to build a map from the space of such probes to the points of the Balmer spectrum, so that each probe singles out a definite collection of objects. At present the probe speaks only about morphisms. It tells us which maps it annihilates, and these maps form a family closed under tensoring with arbitrary morphisms. A point of the spectrum, however, is a family of objects, not of arrows. No canonical way has been written down to pass from the arrow-level behavior of the probe to an object-level family. What is missing is a notion P that converts the probe's vanishing data into a collection of objects, stable under tensoring with arbitrary objects, and that is prime in the sense needed for a point. One must decide which part of the probe's data the spectrum can actually detect, and verify that the resulting collection has the required properties. Without this extraction, the correspondence from probes to points cannot be stated, and the corollary identifying the objects whose support contains a fixed point remains unproved.",
+ "forbidden_terms": [
+  "kernel object ideal",
+  "object ideal",
+  "kernel ideal",
+  "Kφ",
+  "ker φ",
+  "idéal objet",
+  "noyau objet"
+ ],
+ "reference": "For a tensor functor φ from a tensor-triangulated category C to a target category, let ker φ be the tensor ideal of morphisms f in C with φ(f) = 0. The object ideal K_φ is the class of objects X of C such that the identity morphism 1_X lies in ker φ, equivalently φ(1_X) = 0. Thus K_φ = Ob(ker φ) consists of the objects killed by φ on their identity.",
+ "examples": [
+  "The zero object 0, which is killed by any functor because its identity is zero.",
+  "The module k[x]/x² itself, which is projective, so the rank-variety probe vanishes on its identity.",
+  "Any tensor product X ⊗ P with P projective over the group algebra, since the tensor ideal property forces its identity to be killed.",
+  "A projective module P over a finite-dimensional algebra under a Duflo–Serganova-type functor."
+ ],
+ "nonexamples": [
+  "The unit object 1 of C, whose identity is sent to a nonzero element by a nonzero probe.",
+  "The trivial module k over k[x]/x², which is not projective and has full rank variety, so its identity is not killed.",
+  "A non-projective indecomposable module with nonzero rank variety, whose identity survives the probe."
+ ],
+ "old_notion": "The tensor ideal ker φ of morphisms annihilated by the functor, which is a family of arrows rather than of objects.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_01#7",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 237,
+ "term": "variété abélienne",
+ "move": "Restate a classical object as a group object in a larger category, defined by the few properties that the arguments use.",
+ "guiding_question": "Which structural properties of my classical object do the proofs actually use, and can I take those as the definition in a wider setting, including families?",
+ "situation": "Consider the following research problem. Over the complex numbers, projective complex tori, such as the Jacobians of smooth algebraic curves, carry a rigid algebraic structure. Their fundamental group is a lattice of rank twice the genus, and every unramified cover compatible with the structure is an isogeny. The aim is to compute the fundamental group of such an object over an arbitrary algebraically closed field, including positive characteristic, where the classical pointwise formulation sees only points and misses the infinitesimal part of the kernel of multiplication by n. One also wants the same statements for families of such objects over a base, which the pointwise setting does not handle directly. A natural strategy is to find a notion P that is stable under base change, that is detected by morphisms into finite-type objects, and that gives enough rigidity to show that extensions of such an object by a finite object are classified by first cohomology. What is missing is a notion P, phrased intrinsically over a base, whose defining properties are exactly the ones the relevant proofs use.",
+ "forbidden_terms": [
+  "abelian variety",
+  "variété abélienne",
+  "abelian",
+  "abélienne",
+  "group scheme",
+  "schéma en groupes"
+ ],
+ "reference": "An abelian variety over a field k is a group scheme over k that is proper, smooth, and connected over k. Equivalently, it is a proper, smooth, connected group scheme over k, and it is automatically commutative.",
+ "examples": [
+  "The Jacobian of a smooth projective curve of genus g over k.",
+  "An elliptic curve over k, given by a Weierstrass equation with its group law.",
+  "A projective complex torus C^g/Lambda over C, viewed as an algebraic group.",
+  "The Jacobian of a genus-2 curve over a finite field F_p."
+ ],
+ "nonexamples": [
+  "G_m over k: a smooth connected commutative group, but not proper.",
+  "Z/2Z over k: a proper smooth commutative group, but not connected.",
+  "mu_p over F_p: a proper connected commutative group, but not smooth."
+ ],
+ "old_notion": "A projective variety with a group law, where the structure is described only by its points, as in Weil's classical formulation over a field.",
+ "leak": []
+}

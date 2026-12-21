@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_III_02#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_III",
+ "page": 146,
+ "term": "topologie induite sur C par la topologie de C′ au moyen du foncteur u",
+ "move": "Equip a structureless object with the extremal structure for which a given map into a structured object is admissible, then compute that structure explicitly.",
+ "guiding_question": "If my source object lacks the structure I need, is there a largest or smallest structure on it that makes the map to the structured object behave, and what does it look like concretely?",
+ "situation": "We have a category C with a functor u into a category C′ that already carries a well-behaved notion of covering, so its sheaves are understood. The model cases are a basis B of opens of a space X, viewed inside the opens of X, and affine schemes étale over a scheme. In these cases a sheaf is determined by its values on the smaller category, yet the covering condition is read in the larger one, even when the smaller category is not closed under intersections. The goal is a theory of sheaves on C itself, comparable with those on C′ by a comparison lemma. What is missing is a notion P of covering families on C that is canonical and compatible with u. Declaring a family covering whenever its image covers in C′ is a natural guess, but it needs C to have fibre products and u to preserve them; otherwise the declared families need not be stable under base change. Can P be pinned down by a universal property, with no covering families chosen by hand? If so, what does P look like concretely, and does it give a testable description of covering sieves after every base change?",
+ "forbidden_terms": [
+  "topologie induite",
+  "induced topology",
+  "topologie la plus fine",
+  "finest topology",
+  "induced",
+  "continuous"
+ ],
+ "reference": "Let u: C → C′ be a functor into a site C′. The topology induced on C by u is the finest topology on C for which u is continuous, meaning that for every sheaf F on C′ the presheaf F∘u is a sheaf on C. It exists and does not depend on the chosen universe.",
+ "examples": [
+  "The identity functor of a site, whose induced topology is the original topology of the site.",
+  "The inclusion of a basis of opens of a topological space X into the site of opens of X.",
+  "The inclusion of the affine étale schemes over S into the big étale site of S."
+ ],
+ "nonexamples": [
+  "A pretopology on C in which covering families are declared by hand and need not be stable under base change.",
+  "The indiscrete topology on C when C′ has non-trivial sheaves, since it does not make u continuous."
+ ],
+ "old_notion": "A pretopology on C declared by hand (for example, families whose images cover in C′), valid only when u preserves fibre products.",
+ "leak": []
+}

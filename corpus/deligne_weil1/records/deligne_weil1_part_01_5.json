@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_01#5",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 6,
+ "term": "Q_ℓ-faisceau (faisceau constructible)",
+ "move": "Enlarge a class of locally constant data to data that are locally constant piece by piece, so that the class is closed under the operations one needs, including pushing forward along families.",
+ "guiding_question": "What is the smallest class of coefficient objects that contains my basic examples and is closed under every operation my induction performs on them?",
+ "situation": "We are studying how trace formulas with varying coefficients behave under fibration. Over an algebraically closed field of characteristic zero, with an auxiliary prime ℓ, the basic examples are the constant coefficient object on a variety and the cohomology of the fibres of a smooth proper family. These fibre cohomologies vary with monodromy and degenerate on a closed set. Their monodromy is a continuous ℓ-adic representation that may have infinite image, so finite coverings and finite-coefficient arguments cannot control them. The goal is to show that the L-functions attached to these objects factor as alternating products of determinants, which requires that every induction step keeps the objects inside a fixed class. What is missing is a notion P: a class of coefficient objects that contains the basic examples above, is closed under restriction, pushforward, tensor products, and the other operations the induction performs, and still supports an alternating-determinant formula for L-functions.",
+ "forbidden_terms": [
+  "Q_ℓ-sheaf",
+  "Q_l-sheaf",
+  "Q_ℓ-faisceau",
+  "faisceau constructible",
+  "constructible sheaf",
+  "piecewise constant",
+  "stratification"
+ ],
+ "reference": "A Q_ℓ-sheaf F on a variety X over an algebraically closed field is constructible if there is a finite partition of X into locally closed subsets such that the restriction of F to each piece is a locally constant sheaf of finite-dimensional Q_ℓ-vector spaces. Equivalently, F is obtained from a constructible sheaf of Z_ℓ-modules by tensoring with Q_ℓ, so its stalks are finite-dimensional.",
+ "examples": [
+  "The constant Q_ℓ-sheaf on a variety X over C.",
+  "R^i f_* Q_ℓ for a smooth proper morphism f: Y → X, which is locally constant on an open set and constructible on all of X.",
+  "j_! Q_ℓ for an open immersion j of a variety into a smooth curve.",
+  "A rank-2 locally constant Q_ℓ-sheaf (local system) on a connected curve, from a representation with infinite image."
+ ],
+ "nonexamples": [
+  "The direct sum of countably many copies of Q_ℓ on a point, whose stalk is infinite-dimensional.",
+  "The pushforward of the constant Q_ℓ along the map from the spectrum of a separable closure of a field to the spectrum of that field, whose stalks are infinite-dimensional."
+ ],
+ "old_notion": "Torsion constructible sheaves with finite coefficients (Z/ℓ^n Z-modules), which do not capture ℓ-adic monodromy with infinite image.",
+ "leak": []
+}

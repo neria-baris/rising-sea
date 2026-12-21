@@ -1,0 +1,34 @@
+{
+ "id": "fga_7part_02#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_7part",
+ "page": 10,
+ "term": "diviseur de Cartier relatif sur X/S",
+ "move": "Impose on the object in the total space exactly the flatness that makes its defining property hold on every fibre and persist under any change of parameters.",
+ "guiding_question": "What condition must my structure satisfy so that it remains the same kind of structure after every change of parameters, and can that condition be checked one parameter value at a time?",
+ "situation": "Let S be a locally noetherian base and let X → S be a morphism of finite type. One wants to study, as S varies, the closed subschemes of X that cut out a codimension-one, locally principal piece on each member of a family. A model case is a family of curves on a surface parametrised by T: a hypersurface in X×T that contains no entire member of the family, so that it meets each member in a well-behaved hypersurface. The aim is to build a functor from schemes over S to sets of such subobjects, representable when X is projective over S, and to attach to each object of this functor an invertible module that varies well with the parameter. The naive absolute notion of a locally principal closed subscheme does not work: pulling back along a change of base can produce an equation that vanishes identically on a fibre, or that fails to be a non-zero element there, so the object stops being of the same kind over S'. What is missing is a notion P that a closed subscheme of X must satisfy over S so that it stays of the same kind under every base change, and that can be checked one point of S at a time.",
+ "forbidden_terms": [
+  "diviseur de Cartier relatif",
+  "relative Cartier divisor",
+  "Cartier divisor",
+  "diviseur relatif",
+  "relative divisor",
+  "flat",
+  "divisor",
+  "Cartier"
+ ],
+ "reference": "Let f: X → S be locally of finite type with S locally noetherian, and let D be a closed subscheme of X defined by an ideal I. At a point x of X, D is a relative Cartier divisor when I is invertible at x and D is flat over S at x; equivalently, X is flat over S at x and a local generator of I restricts to a non-zero-divisor on the fibre X_s through x.",
+ "examples": [
+  "Over S = Spec k[t], the closed subscheme of X = A^1_S cut out by x - t, which is a section of X → S.",
+  "Over S = Spec k[t], the closed subscheme of A^2_S cut out by xy - t, which meets each fibre in a nonzero plane curve xy = c.",
+  "Over S = Spec k[t], the closed subscheme of A^1_S cut out by x^2 - t, which is finite and flat of degree 2 over S.",
+  "Over a field k, a closed point x of a smooth curve X over k."
+ ],
+ "nonexamples": [
+  "In A^1 over k[t], the subscheme cut out by xt: principal, but it contains the entire fibre over t = 0.",
+  "In A^1 over k[t], the closed point cut out by (x, t): its ideal is not invertible, since it is not locally principal."
+ ],
+ "old_notion": "The absolute Cartier divisor on X: an invertible ideal with no condition on its behaviour under base change.",
+ "leak": []
+}

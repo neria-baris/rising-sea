@@ -1,0 +1,135 @@
+{
+ "moves": [
+  {
+   "name": "Re-found on a local model",
+   "trigger": "A basic notion is defined separately by case, or relies on finiteness or auxiliary structure that the next setting lacks. Basis: shown for infinite extensions, where the finite-degree definitions no longer apply; inferred for the uniform treatment of ordinary and exceptional places.",
+   "guiding_question": "Which property do my arguments really use, and can I define the notion by comparing with a completed local model that exists in every case?",
+   "template": "Case-bound or finiteness-bound definition -> complete or localize at a probe, keep only the property used, and define the global notion through its local image (for example, global object intersected with a canonical local one).",
+   "how": "A valuation is taken as whatever yields a locally compact completion, so archimedean and discrete places, and number and function fields, run in parallel. Decomposition and inertia fields are defined by intersecting with canonical extensions of the completion, so they make sense in any degree and agree with the classical ones in the finite case. The global decomposition group is then identified with a local Galois group, so local structure transfers directly.",
+   "modern_lens": "All absolute values can be treated as points of one spectrum (Ostrowski, Berkovich). A choice of place amounts to an embedding of the local Galois group into the global one.",
+   "evidence": [
+    "weil1951_part_01#1",
+    "weil1951_part_04#1",
+    "weil1951_part_04#2"
+   ]
+  },
+  {
+   "name": "Pack the indexed family into one topologized object",
+   "trigger": "A theory needs a new object for each choice of bound, level or finite set of exceptional sites, while each statement involves only finitely many of them. Basis: inferred. The text shows that the unrestricted product has no useful topology but does not state the complaint about moduli.",
+   "guiding_question": "Is there one object, with a good topology, that holds the data at every site and every precision, so that each bounded version is a quotient or open piece of it?",
+   "template": "Family of level-dependent objects -> product of all local objects, restricted to be almost everywhere integral, with the integral part open. Levels become small subgroups of it.",
+   "how": "Idèles replace the full product, which is too large to be locally compact, with a restricted one that is locally compact. The conditions attached to an integral ideal reappear as compact subgroups that shrink to the identity, which lets one compare the connected component with open subgroups and pass to the quotient.",
+   "modern_lens": "The restricted product is now the standard local-to-global construction. Condensed mathematics handles its mixed discrete, profinite and connected topology uniformly.",
+   "evidence": [
+    "weil1951_part_01#2",
+    "weil1951_part_01#4",
+    "weil1951_part_02#3"
+   ]
+  },
+  {
+   "name": "Quotient by the globally coherent data",
+   "trigger": "Every invariant of interest is blind to data that come from a single global source, and a conservation law shows those data satisfy a constraint automatically. Basis: stated for the product formula killing the degree of principal idèles; inferred for reading C_k as the universal carrier of reciprocity.",
+   "guiding_question": "Which part of the assembled local data comes from one global element and is invisible to all my invariants, and what remains after dividing by it?",
+   "template": "Assembled local data plus a diagonal image of global data -> their quotient, on which every coherent invariant is a function.",
+   "how": "Principal idèles form a discrete subgroup on which the degree vanishes, so degree descends to C_k. C_k receives all the congruence class groups at once, carries the Hecke characters, splits into a compact part times R or Z, and in the function-field case is isomorphic to a Galois-type group. It composes with packing local data into one object: first assemble, then divide.",
+   "modern_lens": "C_k is the module of a class formation and the first case (GL_1) of the automorphic quotient.",
+   "evidence": [
+    "weil1951_part_01#3",
+    "weil1951_part_01#4",
+    "weil1951_part_01#1"
+   ]
+  },
+  {
+   "name": "Build the missing object from its extension data",
+   "trigger": "A structure has a concrete realization in one setting, but in the parallel setting no natural object realizes it, although its pieces (a sub-part, a quotient, local behaviour) are known. Basis: shown that the number-field C_K is not a Galois group; inferred that the answer is to specify the group by a factor-set class.",
+   "guiding_question": "If the object existed, what gluing data would it have, which shadows must it cast, and can I build it from that data alone?",
+   "template": "Known kernel, known quotient and a class of gluing data -> an abstract extension with the required image and intersection, standing in for the absent object.",
+   "how": "Factor systems turn extensions into cohomology classes that can be compared and chosen. G_{K,k} is built as an extension of g(K/k) by C_K with conditions at real places and compatibility between fields, and no field extension supplies it. Its decomposition groups are then specified by their image in the Galois group and their intersection with C_K.",
+   "modern_lens": "This is the Weil group of a class formation: the extension realizing the fundamental class. The gerbe reading explains why it is canonical only up to inner automorphism.",
+   "evidence": [
+    "weil1951_part_01#6",
+    "weil1951_part_03#3",
+    "weil1951_part_04#5"
+   ]
+  },
+  {
+   "name": "Separate the obstruction carriers from the invisible remainder",
+   "trigger": "A piece of the object is too complicated to compute with, yet the argument only needs to know what it contributes to certain obstructions. Basis: inferred. The text proves the properties and uses them, but does not state this as a strategy.",
+   "guiding_question": "Can I split the messy part into a few explicit factors that carry the obstruction and a remainder with one simple property that makes it contribute nothing?",
+   "template": "Complicated component -> explicit compact, finite and one-site factors carrying the nontrivial classes, times a remainder known only through a vanishing property.",
+   "how": "The maximal compact torus part is cut out, the real sign components are split off as a finite 2-group, and each ramified real place is isolated as a factor with a single nontrivial invariant cocycle. The quotient D_k/D'_k is never described. It is only shown to be uniquely divisible, which kills cohomology of the finite group and permits equivariant splittings such as C_k = X × C_k^0.",
+   "modern_lens": "A uniquely divisible module is a Q-vector space, hence cohomologically trivial for every finite group, and can be dropped from extension computations.",
+   "evidence": [
+    "weil1951_part_02#1",
+    "weil1951_part_02#2",
+    "weil1951_part_02#4",
+    "weil1951_part_02#6"
+   ]
+  },
+  {
+   "name": "Spend the free choice on a normal form",
+   "trigger": "Data are defined only up to a rescaling, change of representatives or convention, and this leaves laws or conditions cluttered or non-uniform. Basis: stated for the choice of convention and the reduction through normalized factor systems; inferred for the global normalization of valuations.",
+   "guiding_question": "What can I fix in the representatives or conventions so that the key law or test becomes one short uniform statement?",
+   "template": "Object with harmless freedom plus a desired law or condition -> a normalization under which the law is an identity or the test reduces to a few elements.",
+   "how": "Valuation scalings are fixed together so that the product formula becomes a single additive identity. Triviality of 0-cocycles is redefined as being a norm, so dimension 0 behaves like the other cohomological statements. Normalized factor systems let a condition on cyclic subgroups be replaced by one on elements of order 2.",
+   "modern_lens": "The norm convention for degree 0 is what Tate cohomology systematizes.",
+   "evidence": [
+    "weil1951_part_01#1",
+    "weil1951_part_02#5",
+    "weil1951_part_03#1"
+   ]
+  },
+  {
+   "name": "Choose, prove the choices equivalent, define up to equivalence",
+   "trigger": "A needed sub-object cannot be obtained intrinsically and its construction depends on auxiliary choices that the stated conditions do not fix. Basis: stated for the dependence on the choice of representatives; shown for the conjugacy of the results.",
+   "guiding_question": "Do all my choices differ by a symmetry that the later invariants cannot detect?",
+   "template": "Choice-dependent construction -> proof that any two results are conjugate -> the notion is the whole conjugacy class, with its derived data.",
+   "how": "Without a field there is no stabilizer to take, so H_z is built from chosen representatives. Two choices differ by conjugation, using a cohomological vanishing. Inertia and Frobenius are determined by H_z, so they are defined up to inner automorphism and depend only on the prime, not on the chosen valuation above it. This is enough for invariant functions.",
+   "modern_lens": "This is local-global compatibility: the embedding of a local Weil group into the global one is defined up to conjugacy.",
+   "evidence": [
+    "weil1951_part_04#5",
+    "weil1951_part_04#6",
+    "weil1951_part_04#7"
+   ]
+  },
+  {
+   "name": "Keep the whole ambiguity and average over it",
+   "trigger": "A quantity a formula needs is defined only modulo an ambiguity subgroup, so no distinguished element exists in the degenerate cases. Basis: shown (Frobenius is a coset of inertia, and the mean over it is defined).",
+   "guiding_question": "Instead of picking a lift, can I carry the whole set of lifts and take its invariant mean?",
+   "template": "Ill-defined element -> coset of all lifts; value of a function there -> its mean under the normalized invariant measure on the ambiguity group.",
+   "how": "The Frobenius class is taken as the full coset of possible lifts, so ramified and unramified primes are handled alike. The mean over each power of the class uses Haar measure on compact inertia and does not depend on the chosen class. The L-function is then defined from these means.",
+   "modern_lens": "For linear representations this average is the trace of Frobenius powers on inertia invariants.",
+   "evidence": [
+    "weil1951_part_04#4",
+    "weil1951_part_04#9",
+    "weil1951_part_04#10"
+   ]
+  },
+  {
+   "name": "Pin down a symmetry by what it preserves and does to the reduction",
+   "trigger": "A distinguished symmetry or subgroup is visible in a finite or simplified model, but its old description does not survive in the richer setting. Basis: shown.",
+   "guiding_question": "What intrinsic action characterizes this symmetry, and is there a canonical set of representatives on which the simplified rule holds exactly?",
+   "template": "Rule on the reduction -> subgroup preserving the local datum, or exact action on canonical representatives -> the lifted symmetry, or the set of all lifts.",
+   "how": "Decomposition and inertia groups obtained by duality from fields are re-characterized as stabilizers of the valuation and by their action on residues. The q-th power map, not an automorphism in characteristic zero, is imposed on roots of unity of order prime to q, which lift residues uniquely. Where inertia leaves several lifts, they are all those satisfying the congruence.",
+   "modern_lens": "These are Teichmüller representatives. Keeping integer powers of Frobenius instead of their closure gives the local Weil group.",
+   "evidence": [
+    "weil1951_part_04#2",
+    "weil1951_part_04#3",
+    "weil1951_part_04#4"
+   ]
+  },
+  {
+   "name": "Re-run the formula on one larger symmetry object",
+   "trigger": "Two families of invariants with parallel formulas live on different objects, and a larger object now has both as special cases. Basis: stated for the aim of a factorization containing Artin's; inferred for the choice of unitary representations and the analysis of the formula's ingredients.",
+   "guiding_question": "Which ingredients does the old formula actually consume, does the larger object supply each of them, and do its representations include both old families?",
+   "template": "Two parallel theories plus a common symmetry object -> supply its local data, take its representations, rewrite the formula with invariant means, then check specialization, inflation and induction.",
+   "how": "Characters of G_{K,k} include Hecke characters and Galois characters. After decomposition, inertia and Frobenius data are built inside the group, Artin's shape of definition is kept, linear in invariant functions, with finite averages replaced by Haar averages. It gives Hecke and Artin L-functions as special cases, and Artin's induction calculation carries over. This composes the extension, conjugacy-class and averaging moves.",
+   "modern_lens": "These are the first Langlands parameters. Characterizing invariants by additivity, inflation and induction became the template for local constants.",
+   "evidence": [
+    "weil1951_part_04#8",
+    "weil1951_part_04#10",
+    "weil1951_part_04#7"
+   ]
+  }
+ ]
+}

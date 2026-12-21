@@ -1,0 +1,32 @@
+{
+ "id": "fga_2part_01#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 3,
+ "term": "S-préschéma",
+ "move": "Turn a fixed background parameter into part of the data, studying objects equipped with a map to an arbitrary base and allowing that base to be changed.",
+ "guiding_question": "Which object am I treating as a fixed background, and what happens if it becomes a variable that my constructions must commute with?",
+ "situation": "Classical algebraic geometry studies varieties over a fixed field k, and the algebras that appear there are reduced, so they carry no memory of a parameter space. Consider a family of varieties spread over a parameter space, as in a fibration. Over a point of the parameter space one recovers an ordinary variety, and infinitesimal thickenings of that point should be allowed as well. One wants to prove statements about such families, for example finiteness for a proper map between them, and to pass to fibres and to change the parameter space. The goal is a single framework in which the base may be a field, the integers, an Artinian ring, or a space. At present each result is proved only after the base has been fixed as a field and the algebras are assumed reduced. Those arguments cannot be transported when the base moves to mixed characteristic or to an infinitesimal parameter. The missing ingredient is a notion P that would let the base enter the data of each object, so that constructions commute with changes of base. Which notion P would turn the base from a fixed background into a variable?",
+ "forbidden_terms": [
+  "S-préschéma",
+  "S-prescheme",
+  "relative prescheme",
+  "over S",
+  "structure morphism",
+  "base prescheme"
+ ],
+ "reference": "Fix a prescheme S. An S-prescheme is a prescheme X together with a morphism of preschemes X → S, called the structure morphism. When S = Spec(A) this amounts to giving O_X the structure of a sheaf of A-algebras.",
+ "examples": [
+  "A^n_k = Spec k[x_1,...,x_n] viewed as a prescheme over S = Spec k.",
+  "Spec k[ε] with ε² = 0, viewed over Spec k, a nilpotent thickening of a point.",
+  "Spec F_p viewed over Spec Z, since Z → F_p is a ring map.",
+  "Spec Z/4 viewed over Spec Z, since Z → Z/4 is a ring map."
+ ],
+ "nonexamples": [
+  "Spec F_p as a candidate prescheme over Spec Q: no ring map Q → F_p exists, so no morphism to S is possible.",
+  "Spec Z/4 as a candidate prescheme over Spec Z/2: no ring map Z/2 → Z/4 exists, because 2 is nonzero in Z/4."
+ ],
+ "old_notion": "Varieties over a fixed field k, with reduced algebras and no nilpotents, where the base is never a variable.",
+ "leak": []
+}

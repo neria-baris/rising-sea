@@ -1,0 +1,35 @@
+{
+ "id": "weil1951_part_04#2",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 25,
+ "term": "groupes d'inertie et de décomposition de v dans Γ",
+ "move": "Translate the intermediate objects into subgroups by duality, then characterize those subgroups intrinsically by what they preserve.",
+ "guiding_question": "Which subgroup of symmetries preserves a given local datum, and which part of it acts invisibly on the reduction?",
+ "situation": "We work with a Galois extension Ω/k whose group Γ is infinite and carries the Krull topology, and we fix a place v of Ω. In finite Galois extensions the picture is clear: attached to a prime above a given rational prime there are canonical symmetries, and a finer collection of symmetries acts without effect on the residue field. This finite picture is the model we want to transport. The aim is to obtain local data of Γ attached to v, which can be lifted to the absolute Galois group G_{K,k} and used to factor an L-function as Artin's does. Finite-level constructions do not suffice, because the objects must be compatible under passage to the limit over all finite subextensions, including the maximal abelian extension. What is missing is a notion P: a rule attaching to v a subgroup of Γ that is intrinsic, records exactly which symmetries preserve the local datum, and singles out the part acting invisibly on the reduction. Once such subgroups exist, the Galois correspondence should convert them into fields, and one must check that they can be read off without reference to those fields. If this works, the targets of the local maps in G_{K,k} acquire an explicit description.",
+ "forbidden_terms": [
+  "inertia group",
+  "decomposition group",
+  "groupe d'inertie",
+  "groupe de décomposition",
+  "inertia",
+  "decomposition",
+  "inertia field",
+  "decomposition field"
+ ],
+ "reference": "For a Galois extension Ω/k with group Γ and a place v of Ω, the decomposition group of v is the subgroup D_v of Γ consisting of the σ with σ(v) = v, and the inertia group of v is the subgroup I_v of D_v consisting of the σ that act trivially on the residue field of v. The fixed field of D_v is the decomposition field and the fixed field of I_v is the inertia field, and by the Galois correspondence these subgroups are closed and determined by these fields.",
+ "examples": [
+  "Q(i)/Q at the prime 3: the prime is inert, so the decomposition group is all of Z/2 and the inertia group is trivial.",
+  "Q(i)/Q at the prime 2: the prime is totally ramified, so the decomposition group and the inertia group are both all of Z/2.",
+  "Q(ζ_5)/Q at the prime 5: the prime is totally ramified, so both groups equal the whole group Z/4.",
+  "The maximal unramified extension of Q_p over Q_p: the Galois group is Ẑ, the inertia group is trivial, and the decomposition group is all of Ẑ."
+ ],
+ "nonexamples": [
+  "The whole group Z/2 of Q(i)/Q as the inertia group at the prime 3: false, since 3 is unramified, so the inertia group there is trivial.",
+  "The subgroup of order 2 in Gal(Q(ζ_5)/Q) ≅ Z/4 as the inertia group at 5: false, since 5 is totally ramified and the inertia group is all of Z/4.",
+  "The trivial group as the decomposition group of the inert prime 3 in Q(i)/Q: false, since the prime is fixed by all of Z/2."
+ ],
+ "old_notion": "The same subgroups defined only for finite Galois extensions, with no compatible limit over infinite extensions.",
+ "leak": []
+}

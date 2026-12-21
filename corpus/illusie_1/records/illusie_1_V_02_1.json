@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_02#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 283,
+ "term": "homotopie filtrée (resp. graduée)",
+ "move": "Require the witnesses of equality between maps to preserve the same structure as the maps.",
+ "guiding_question": "When I add structure to objects, have I also required it of the maps, the homotopies and every higher witness?",
+ "situation": "Consider complexes of modules over a ring A, each equipped with an increasing sequence of subcomplexes indexed by the integers, so that every term carries a step-by-step structure. Morphisms between such complexes are chain maps that respect this structure. The model example is the ordinary notion of chain homotopy on plain complexes: two chain maps are identified when a map of degree minus one connects them through the differential. One wants to build a derived category DF(A) in which quasi-isomorphisms become invertible through a calculus of fractions, and which carries a triangulated structure inherited from a homotopy category of these objects. The difficulty is that quasi-isomorphisms of these complexes do not admit a calculus of fractions before passing to homotopy, and that the ordinary chain homotopy does not respect the induced maps on the successive pieces. What is missing is a notion P of homotopy between morphisms that keeps every step of the structure stable, and that is imposed consistently on the maps, on the homotopies, and on all higher coherence data. Determine which definition of P makes the localization at P-equivalences well behaved and yields the desired triangulated structure.",
+ "forbidden_terms": [
+  "filtered homotopy",
+  "graded homotopy",
+  "homotopie filtrée",
+  "homotopie graduée",
+  "filtered",
+  "graded"
+ ],
+ "reference": "Let u, v : L -> M be morphisms of filtered complexes, where each filtration is an increasing family of subcomplexes F^p, p in Z. A filtered homotopy from u to v is a chain homotopy h : L^n -> M^(n-1) with u - v = dh + hd such that h(F^p L^n) is contained in F^p M^(n-1) for all p and n. In the graded version, the same condition is imposed on the associated graded pieces: h(gr^p L^n) is contained in gr^p M^(n-1) for all p and n.",
+ "examples": [
+  "u = v: the zero map h = 0 is a filtered homotopy between them.",
+  "Identity and zero on a filtered complex that is the cone of the identity of a filtered object, with the tautological contraction preserving each F^p.",
+  "Two morphisms of a split filtered complex, where the contraction is taken componentwise and so preserves every F^p.",
+  "Graded case: a complex that is a direct sum of pieces with a contraction that is diagonal with respect to the decomposition, hence preserves each gr^p."
+ ],
+ "nonexamples": [
+  "An ordinary chain homotopy h with h(F^p) contained in F^(p+1) for all p: it shifts the step up rather than preserving it.",
+  "A chain homotopy that preserves F^p only for p = 0 but sends F^1 into F^0 for another step.",
+  "An ordinary chain homotopy h with h(F^0) contained in F^(-1): it connects the maps but does not respect the filtration."
+ ],
+ "old_notion": "Ordinary (unfiltered) chain homotopy between morphisms of complexes.",
+ "leak": []
+}

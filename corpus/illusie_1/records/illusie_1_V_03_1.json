@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_03#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 291,
+ "term": "objet de type injectif (gradué)",
+ "move": "For a finite product of independent copies of a theory, define the good objects component by component.",
+ "guiding_question": "Does my new category split into copies of an old one, so that the old good objects can be used componentwise?",
+ "situation": "Let A be an abelian category and CG(A) the category of graded objects of A, with degree-preserving morphisms. Each object of CG(A) is a family of complexes indexed by degrees, and the Hom complex between two such objects is computed degree by degree. The plain Hom complex is not invariant under quasi-isomorphisms when the target is arbitrary, so it does not compute the derived Hom. In the classical setting, bounded-below complexes of objects used to compute Ext and RHom, as in Hartshorne's seminar, provide targets on which Hom is invariant. The goal is to construct a graded and filtered version of RHom and to interpret Hom in the derived category through it. What is missing is a notion P of objects of CG(A) that would make the plain Hom complex invariant under quasi-isomorphisms in the graded setting. Establishing that P is preserved by the relevant operations would also yield the base case of a graded acyclicity lemma, from which the filtered case would follow. The open question is which condition P on a graded object can be checked degree by degree and still give the required invariance.",
+ "forbidden_terms": [
+  "objet de type injectif",
+  "type injectif",
+  "injective type",
+  "of injective type",
+  "injectif",
+  "injective",
+  "injectives"
+ ],
+ "reference": "An object E of CG(A) is of injective type if E, equivalently each graded piece k^i E, is a complex of injective objects of A. The two formulations are equivalent because the condition is imposed degreewise, so E is of injective type exactly when every k^i E is a complex of injectives.",
+ "examples": [
+  "A graded object whose only nonzero piece is the complex 0 -> Q -> Q -> 0 over Z, where Q is the rationals (all terms injective).",
+  "A graded object with k^0 E = (0 -> Q -> Q/Z -> 0) over Z, since Q and Q/Z are divisible and hence injective.",
+  "The zero graded object, whose every degree piece is the zero complex, which is trivially a complex of injectives.",
+  "A graded object with k^n E = (Q -> Q -> 0) for n in Z and all other pieces zero, which is a complex of injectives in each degree."
+ ],
+ "nonexamples": [
+  "A graded object with k^0 E = (0 -> Z -> 0) over Z, since Z is not injective as a Z-module.",
+  "A graded object with k^0 E = (Q -> Q -> 0) and k^1 E = (0 -> Z/2 -> 0) over Z, where one degree piece fails because Z/2 is not injective.",
+  "A graded object whose degree 0 piece is the complex (Z --2--> Z) over Z, whose terms are not injective."
+ ],
+ "old_notion": "",
+ "leak": []
+}

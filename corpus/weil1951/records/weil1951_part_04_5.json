@@ -1,0 +1,33 @@
+{
+ "id": "weil1951_part_04#5",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 29,
+ "term": "groupe de décomposition de la valuation v dans G_{K,k}",
+ "move": "Construct with a choice, prove all choices are conjugate, and define the notion as any member of the conjugacy class, characterized by its image and its intersection.",
+ "guiding_question": "My construction depends on a choice: do all choices differ by a symmetry that my later invariants cannot see?",
+ "situation": "We study a profinite group G_{K,k} that is not the Galois group of any field, so it has no natural action on the valuations of K and no stabilizers to take. Its local structure is partly understood: each valuation v of K has a local group, and the global group maps onto it, in analogy with the classical Galois setting, where a prime of a number field sits inside a Galois group as a subgroup. For each valuation we have already chosen one subgroup of G_{K,k} that records its local behavior, but the chosen subgroup depends on choices of representatives that the stated conditions do not fix. We want to attach to each valuation v a notion P, meaning a canonical object that describes how v sits inside G_{K,k}, so that local invariants can be read off and L-functions can be defined on G_{K,k}. The aim is to show that the choices are harmless: any two admissible choices should yield objects that differ only by a symmetry that the later invariants cannot detect. What is missing is a precise statement of which properties P must have, and a proof that P is unique up to that symmetry.",
+ "forbidden_terms": [
+  "groupe de décomposition",
+  "decomposition group",
+  "décomposition",
+  "decomposition",
+  "inertia",
+  "Frobenius"
+ ],
+ "reference": "Let H_z be the chosen decomposition subgroup of the valuation v in G_{K,k}, and let D_K be the subgroup of G_{K,k} used in the construction. A decomposition group of v in G_{K,k} is any subgroup of the form uH_zu^{-1} with u in D_K. Once H_z is fixed, the inertia group and the Frobenius class of v are determined by it.",
+ "examples": [
+  "H_z itself, the case u = 1 of the chosen subgroup.",
+  "uH_zu^{-1} for a fixed u in D_K, a conjugate of the chosen subgroup by a local element.",
+  "For a finite Galois extension L/k, the decomposition group of a prime of L above p, and its conjugate given by a second prime above p.",
+  "The local group of v, an extension of the local group g_z by the local multiplicative group, realized as the chosen subgroup H_z."
+ ],
+ "nonexamples": [
+  "The inertia subgroup of v alone, a normal subgroup of H_z that is not in general a conjugate of H_z.",
+  "The decomposition group of a valuation w over a different place, whose subgroup is not conjugate to H_z.",
+  "The whole group G_{K,k}, which is a decomposition group of v only when H_z equals G_{K,k}."
+ ],
+ "old_notion": "The stabilizer of a valuation under a Galois action, available only when G_{K,k} is an honest Galois group.",
+ "leak": []
+}

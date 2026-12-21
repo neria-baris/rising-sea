@@ -1,0 +1,33 @@
+{
+ "id": "fga_3part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 17,
+ "term": "morphisme plat",
+ "move": "Locate the exactness property a proof silently gets for free over the classical base, and make it a hypothesis on the base-change map.",
+ "guiding_question": "Which step of my argument is automatic in the classical special case, and what exactly must I assume for it in general?",
+ "situation": "Let S' -> S be a morphism of preschemes, and let F be a quasi-coherent sheaf on S' that we want to descend or transport along this morphism. Classical descent theory handles this comfortably over a field: any field extension makes the relevant constructions well behaved. Serre's pairs of local rings, linking algebraic local rings to analytic or completed ones, give a second model case where the same constructions work. In both cases, one step of the argument, which tracks a short sequence of modules through a change of base, goes through without comment, so the hypothesis it needs never appears. The goal is to isolate hypotheses on the morphism S' -> S alone, with no finiteness, regularity, or other assumptions on the sheaves, under which descent holds for arbitrary quasi-coherent sheaves. Such a result should be stable under composition and base change. What is missing is a notion P of morphisms that captures exactly the property this step needs over general base schemes, together with a proof that P is preserved by composition and base change.",
+ "forbidden_terms": [
+  "morphisme plat",
+  "flat morphism",
+  "flatness",
+  "flat",
+  "plat",
+  "flat module"
+ ],
+ "reference": "A morphism of preschemes f: S' -> S is flat if for every point x' of S', the local ring O_{S',x'} is a flat module over the local ring O_{S,f(x')}, that is, tensoring with O_{S',x'} over O_{S,f(x')} is exact in the module variable. The verbatim start, 'Un morphisme o : S' -> S de pre-schemas est dit plat si pour tout x' in S', O_{S',x'} est un module plat sur l'anneau O_{S,alpha(x')}', is completed from the paraphrase and the standard definition in EGA IV.",
+ "examples": [
+  "Field extension k -> K: every module over a field is flat, so the condition holds automatically.",
+  "Open immersion U -> X: each local ring of U is a localization of a local ring of X, and localizations are flat.",
+  "Spec Z[x] -> Spec Z: Z[x] is free over Z, so its localizations are flat over the corresponding local rings of Z.",
+  "Localization Spec A_f -> Spec A for a ring A and element f: the localized rings are flat over A."
+ ],
+ "nonexamples": [
+  "Closed immersion Spec Z/pZ -> Spec Z: the local ring Z/pZ is torsion, so it is not flat over Z.",
+  "Closed immersion of the origin Spec k -> Spec k[x]: the local ring k is killed by x, so it is not flat over k[x].",
+  "Spec k[x]/(x^2) -> Spec k[x]: the module k[x]/(x^2) is torsion over k[x], so it is not flat."
+ ],
+ "old_notion": "Requiring the sheaves being descended to satisfy an exactness condition under tensoring, placed on the objects rather than on the morphism.",
+ "leak": []
+}

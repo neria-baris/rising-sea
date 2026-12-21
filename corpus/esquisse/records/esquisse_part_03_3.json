@@ -1,0 +1,35 @@
+{
+ "id": "esquisse_part_03#3",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 18,
+ "term": "n-polyèdre épinglé universel",
+ "move": "Rigidify with extra data until there are no automorphisms, then replace the remaining numerical invariants by formal variables to get one universal object.",
+ "guiding_question": "After fixing enough data to remove all ambiguity, what are the free parameters, and is there a single object over them of which all examples are specialisations?",
+ "situation": "Regular polygons admit a clean description: each is determined by a single number a, equal to twice the cosine of the angle at the centre, and the degenerate one-sided polygon appears at a = 2. Platonic solids are the classical examples in dimension three, but no single framework covers both. Regular solids are usually written in explicit coordinates, which introduces arbitrary choices and delicate questions about which coefficients lie in a given field. Each combinatorial type has been handled separately, and each construction is built by hand without a shared set of formulas. The goal is to obtain all regular solids, of every combinatorial type and over every field, from basic principles with minimal machinery. What is missing is a notion P that removes the coordinate ambiguity, identifies the free numerical data, and places every example as a specialisation of one object defined over those data, so that finiteness of the resulting figure reduces to a condition on the data.",
+ "forbidden_terms": [
+  "universal pinned n-polyhedron",
+  "n-polyèdre épinglé universel",
+  "épinglé",
+  "pinned",
+  "universal",
+  "pinning",
+  "indeterminates",
+  "polynomial ring"
+ ],
+ "reference": "A universal pinned n-polyhedron is an object defined canonically over the polynomial ring in n indeterminates a_1, ..., a_n, obtained once a flag is fixed and a canonical basis is chosen in which the reflections have the same formulas for every polyhedron. Its specialisations to arbitrary fields, with prescribed values of a_1, ..., a_n, give the regular polyhedra of the various combinatorial types. Every pinned regular polyhedron arises as such a specialisation.",
+ "examples": [
+  "n = 1, a = 2cos(2π/m) for m ≥ 3: the specialisation gives the regular m-gon.",
+  "n = 1, a = 2: the specialisation gives the degenerate one-sided polygon.",
+  "n = 2, specialised to the values of a Platonic solid such as the tetrahedron or the cube, over Q.",
+  "n = 2, specialised to values in a finite field F_q, giving a regular polyhedron over F_q."
+ ],
+ "nonexamples": [
+  "The icosahedron given by a single fixed set of coordinates involving the golden ratio, with no parameters varying over a family.",
+  "A separate coordinate description of each regular m-gon, with no single object over a common ring from which all of them specialise.",
+  "A regular polygon described only as a set of points in the plane, with no algebraic data that could be specialised to other fields."
+ ],
+ "old_notion": "Separate case-by-case coordinate constructions for each regular polyhedron type over a chosen field, with no single object over a common base ring.",
+ "leak": []
+}

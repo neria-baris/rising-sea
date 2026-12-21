@@ -1,0 +1,32 @@
+{
+ "id": "fga_6part_01#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_6part",
+ "page": 3,
+ "term": "équivalence de faisceaux cohérents (classes de faisceaux)",
+ "move": "Identify objects that become isomorphic after enlarging the ground domain, so that each is counted once, independently of the domain used to present it.",
+ "guiding_question": "When are two presentations of an object over different auxiliary domains the same point of the classification I am after?",
+ "situation": "Let k be a field and X a variety over k. Over Weil's universal domain, subvarieties and sheaves on X are defined over various extensions of k, and one geometric object may appear over many of them. Fix a flat family X → S and consider the coherent sheaves occurring in its fibres, each taken over the residue field of a point of S. These sheaves live over fields that depend on the chosen point and on auxiliary choices, so the collection of all sheaves occurring in the family is not a well-defined set on which operations can act. The goal is to form a collection from all fibres and all field extensions whose elements are determined intrinsically, so that boundedness can be defined for it and tensor products and Tor can be defined on its elements. Known results, such as permanence of boundedness under base change, are stated only for families over a fixed field. What is missing is a notion P that decides when two sheaves, defined over possibly different fields, should count as one element of this collection, namely when they have a shared model. Without P, neither the definition of bounded families nor the operations on them can be stated.",
+ "forbidden_terms": [
+  "équivalence de faisceaux cohérents",
+  "classes de faisceaux",
+  "equivalence of coherent sheaves",
+  "sheaf classes",
+  "equivalent",
+  "equivalence"
+ ],
+ "reference": "Let X be a k-scheme and K, K' extension fields of k. Coherent sheaves F on X_K and F' on X_{K'} are equivalent if there exist k-homomorphisms σ: K → K'' and σ': K' → K'' into a common extension field K'' of k such that the base changes of F and F' to X_{K''} are isomorphic.",
+ "examples": [
+  "The structure sheaf O_{X_K} and its base change O_{X_{K'}} for a field extension K' of K over k.",
+  "A coherent sheaf defined over Q-bar and the same sheaf regarded as defined over C.",
+  "The line bundle O(1) on P^1_k, viewed over k and over k(t) by base change.",
+  "The skyscraper sheaf at a k-rational point, viewed over k and over a finite extension of k."
+ ],
+ "nonexamples": [
+  "The line bundles O(1) and O(2) on P^1_k, which do not become isomorphic after any base change.",
+  "A rank-1 sheaf and a rank-2 sheaf on the same variety, since base change preserves rank."
+ ],
+ "old_notion": "Isomorphism of coherent sheaves on a single fibre X_K over one fixed field K.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "weil1951_part_01#4",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 3,
+ "term": "groupe des classes d'idèles de k (C_k)",
+ "move": "Divide the assembled local data by the image of the global data to obtain one object that records exactly the global constraint.",
+ "guiding_question": "What quotient of the combined local data by the globally coherent data carries every invariant I care about, independently of auxiliary bounds?",
+ "situation": "Class field theory describes abelian extensions of a global field k through congruence class groups, one for each modulus, each a finite quotient depending on a chosen bound. The model examples are the ideal class group of a number field and the divisor classes of a curve over a finite field, where the degree map sends each class to an integer. The aim is to build one canonical object that receives every congruence class group compatibly, so that reciprocity can be stated as a single isomorphism with the Galois group of the maximal abelian extension of k. At present each congruence class group depends on an auxiliary modulus, and these moduli must be removed by a limit. What is missing is a notion P, built from the local completions of k and their global coherence, that carries every invariant of interest independently of any modulus. For a number field, the natural candidate still exceeds the Galois group through a connected component, so the target statement must be refined. One wants to determine exactly which invariants factor through P, and where the reciprocity statement fails.",
+ "forbidden_terms": [
+  "idele class group",
+  "groupe des classes d'idèles",
+  "classes d'idèles",
+  "idèle class",
+  "ideles",
+  "idèles",
+  "C_k",
+  "Grössencharaktere"
+ ],
+ "reference": "For a global field k, let I_k be the restricted product of the multiplicative groups k_v^* over all places v of k, taken relative to the unit groups O_v^* at almost all v, with k^* embedded diagonally. The idele class group C_k = I_k / k^* is the quotient of the ideles by the discrete closed subgroup k^* of principal ideles, and it is a separated locally compact abelian group. For a number field, its continuous characters are the Hecke Grössencharaktere.",
+ "examples": [
+  "k = Q: the quotient of the ideles of Q by Q^*, isomorphic to R_{>0} x (profinite group of units of Zhat).",
+  "k = Q(i): a locally compact group whose identity component is C^* modulo the roots of unity of Q(i).",
+  "k = F_q(t): a locally compact group mapping onto Z by the degree, with compact kernel.",
+  "k = function field of a smooth projective curve over F_q: same shape as the rational case, degree map to Z with compact kernel."
+ ],
+ "nonexamples": [
+  "Cl_K for a number field K: a finite quotient of fractional ideals by principal ideals, with no topology attached.",
+  "I_Q itself: locally compact and separated, but not a quotient by Q^*.",
+  "Pic(C) for a curve C over a finite field: a discrete quotient of divisors by principal divisors, with no completion data."
+ ],
+ "old_notion": "Ray class groups mod m, one finite quotient for each modulus m, compatible only through the moduli.",
+ "leak": []
+}

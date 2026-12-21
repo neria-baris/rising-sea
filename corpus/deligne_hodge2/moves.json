@@ -1,0 +1,202 @@
+{
+ "moves": [
+  {
+   "name": "Layers instead of a splitting",
+   "trigger": "An object is visibly built from simpler pieces, but no canonical way to separate them exists, or the tool that builds it only yields an order of layers. Basis: inferred (the text states only that the result is a successive extension).",
+   "guiding_question": "If my object does not split canonically into pieces, what nested chain of sub-objects is still canonical, and what are its successive quotients?",
+   "template": "A non-canonical or unavailable decomposition -> a canonical nested chain, with the structure read on the successive quotients.",
+   "how": "Filtrations become primary structure in any abelian category (01#1, finiteness in 01#3). The structure on the cohomology of open spaces is then defined as layers of pure structures, with no claim that they split (04#5). Numerical invariants are read layer by layer (04#8). This admits cases that a single pure structure cannot describe.",
+   "modern_lens": "Rees construction: a filtration is an equivariant family over a line whose special fibre is the associated graded. Extension classes between layers are invariants in their own right (Carlson, Beilinson).",
+   "evidence": [
+    "deligne_hodge2_part_01#1",
+    "deligne_hodge2_part_01#3",
+    "deligne_hodge2_part_04#5",
+    "deligne_hodge2_part_04#8"
+   ]
+  },
+  {
+   "name": "Require purity layer by layer",
+   "trigger": "A well-understood pure condition fails for the whole object but holds for each piece of a natural layering. Basis: inferred; the role of the three filtrations is shown.",
+   "guiding_question": "If my object is pure only one layer at a time, what condition on the layers alone, leaving the gluing free, already controls the whole?",
+   "template": "A pure class P + an outer layering -> objects whose k-th layer belongs to P with parameter k, with no condition on the extensions.",
+   "how": "Two transverse filtrations describe one weight (01#9). A third, outer one is added and transversality is imposed only on each of its graded pieces (01#10), also in the increasing-index form (02#2). This composes with 'Layers instead of a splitting' to give mixed structures (04#5) and their rational variant (04#6). A global bigrading then follows instead of being assumed.",
+   "modern_lens": "Resembles a Harder-Narasimhan filtration with semistable graded pieces. Weight structures (Bondarko) take the pure objects as a heart from which everything is assembled.",
+   "evidence": [
+    "deligne_hodge2_part_01#10",
+    "deligne_hodge2_part_02#2",
+    "deligne_hodge2_part_04#5",
+    "deligne_hodge2_part_04#6"
+   ]
+  },
+  {
+   "name": "Trade pieces for transverse chains",
+   "trigger": "A decomposition into pieces is correct pointwise but badly behaved: the pieces are not what constructions produce and do not pass through families or extensions. Basis: inferred.",
+   "guiding_question": "Can my decomposition be recovered from one or two chains that are easier to construct than the pieces, using a symmetry or a general-position condition?",
+   "template": "A direct-sum decomposition -> chains in general position (pieces = intersections); if a symmetry exchanges the two chains, keep only one.",
+   "how": "A bigrading is shown equivalent to two filtrations satisfying a vanishing condition on the double graded object (01#9). With complex conjugation, one filtration and the real structure suffice (03#9). That remaining half can be produced by simply truncating a complex (04#9), so the hard data becomes constructible.",
+   "modern_lens": "Two filtrations give a vector bundle on the projective line, and opposedness is semistability of a given slope (Simpson). p-adic Hodge theory keeps the filtration and replaces conjugation by Frobenius.",
+   "evidence": [
+    "deligne_hodge2_part_01#9",
+    "deligne_hodge2_part_03#9",
+    "deligne_hodge2_part_04#9"
+   ]
+  },
+  {
+   "name": "Absorb carried data into the object",
+   "trigger": "The same auxiliary structure is carried by hand through every construction, and compatibility is rechecked each time. Basis: shown.",
+   "guiding_question": "Which extra data do I keep dragging along, and what happens if it becomes part of the object, with morphisms that must respect it?",
+   "template": "Object + auxiliary data -> a new kind of object, its morphisms (preserving the data) and its operations (sum, dual, tensor, Hom).",
+   "how": "Object and filtration become one filtered object (01#2) with preserving maps (01#4), giving duality that turns each statement about subobjects into one about quotients. A discrete lattice is bundled with continuous data (03#11), so that structure-preserving maps form an explicit subgroup of Hom. The defect of the new category, here non-abelianness, then becomes a visible next problem.",
+   "modern_lens": "Filtered derived categories treat filtered objects as diagrams indexed by the ordered integers. Filtered objects form a quasi-abelian category.",
+   "evidence": [
+    "deligne_hodge2_part_01#2",
+    "deligne_hodge2_part_01#4",
+    "deligne_hodge2_part_03#11"
+   ]
+  },
+  {
+   "name": "Name the well-behaved maps and inherit through them",
+   "trigger": "Structure-preserving maps do not commute with taking pieces or quotients, or a derived object can be reached by two routes that might give it different structures. Basis: shown.",
+   "guiding_question": "When a map lands something at a given level, can I always lift it at the same level? Do both routes to my subquotient give the same structure?",
+   "template": "Maps preserving structure -> the subclass where the two induced structures on the image agree; define inherited structure as the unique one making inclusion or projection belong to it.",
+   "how": "Strictness is isolated as the exact condition for the associated graded to preserve exactness (01#5). It characterises the sub-object (01#6) and quotient (01#7) structures, and a lemma shows the two routes to a subquotient agree (01#8). Degeneration of a spectral sequence then becomes strictness of the differential.",
+   "modern_lens": "These are the admissible morphisms of a quasi-abelian category. On the Rees side, strictness is flatness of the cokernel over the line.",
+   "evidence": [
+    "deligne_hodge2_part_01#5",
+    "deligne_hodge2_part_01#6",
+    "deligne_hodge2_part_01#7",
+    "deligne_hodge2_part_01#8"
+   ]
+  },
+  {
+   "name": "Rigid objects make weak maps good",
+   "trigger": "The category with added structure is only additive, so one cannot take kernels and cokernels safely, yet the maps occurring in practice are checked only for basic compatibility. Basis: shown for the defect, inferred for the expectation that rigidity cures it.",
+   "guiding_question": "What condition on objects would force every map satisfying the visible compatibilities to satisfy the strong ones for free?",
+   "template": "Loose objects with weak maps -> restrict to objects in general position; prove every weak map is strict, so the category is abelian.",
+   "how": "Objects with three opposed filtrations form an abelian category where every map is strict (02#1). Morphisms of mixed structures then require only compatibility with the lattice and two filtrations (04#7), and compatibility with the third follows. Kernels are computed naively and the graded functors are exact. This composes 'Require purity layer by layer' with 'Name the well-behaved maps'.",
+   "modern_lens": "With tensor products this is a Tannakian category, so structures become representations of a group and the graded functor is a fibre functor.",
+   "evidence": [
+    "deligne_hodge2_part_02#1",
+    "deligne_hodge2_part_04#7",
+    "deligne_hodge2_part_01#10"
+   ]
+  },
+  {
+   "name": "Turn labels into symmetries and intrinsic invariants",
+   "trigger": "A grading or index is described with choices or over an enlarged setting, or is read off from how the object was made although it can differ from that source. Basis: stated for the group action, inferred for separating the index from its source.",
+   "guiding_question": "Is my decomposition the eigen-decomposition of a symmetry defined before enlarging scalars, and is my index really a property of the object itself?",
+   "template": "A labelled decomposition -> an action of a symmetry group; an index = how a distinguished subgroup acts, independent of origin.",
+   "how": "A bigrading with conjugation symmetry is recast as a group action on the real space (03#7), so tensor, dual and Hom come from representation theory. Weight is then defined by the action of a subgroup rather than by the degree it came from (03#8). A standard rank-one object of nonzero weight shifts weights (03#12), so pieces from different sources can be compared.",
+   "modern_lens": "Tannakian reconstruction, Mumford-Tate groups and the Deligne torus. Weight structures on motives.",
+   "evidence": [
+    "deligne_hodge2_part_03#7",
+    "deligne_hodge2_part_03#8",
+    "deligne_hodge2_part_03#12"
+   ]
+  },
+  {
+   "name": "Axiomatise the shadow, then dial the data",
+   "trigger": "Arguments use only certain linear or formal features of the examples, not the examples themselves, and different questions need different amounts of that data. Basis: inferred.",
+   "guiding_question": "Which features of my examples do the arguments actually use, and which coefficients or discreteness does each question need?",
+   "template": "Properties observed on geometric or concrete examples -> a standalone definition with adjustable coefficients and axioms (including positivity).",
+   "how": "A positivity relation satisfied by the examples becomes the definition of a polarisation on an abstract structure (03#13). The structure is defined over a chosen coefficient ring (03#10), integrally when discreteness matters (03#11) and rationally when it does not (04#6). The abelian theorem carries over to the variant at no cost.",
+   "modern_lens": "Hodge structures as realisations of motives. Admissibility in p-adic Hodge theory plays a similar role of a condition on linear data.",
+   "evidence": [
+    "deligne_hodge2_part_03#13",
+    "deligne_hodge2_part_03#10",
+    "deligne_hodge2_part_03#11",
+    "deligne_hodge2_part_04#6"
+   ]
+  },
+  {
+   "name": "Lift a pointwise notion to families",
+   "trigger": "A structure is defined on one object at a time, but the statements wanted concern how it varies or how symmetries of the parameter space act on it. Basis: inferred.",
+   "guiding_question": "What must hold at each point, and what coherence must hold across points, for my structure to be a single object over the parameter space?",
+   "template": "Structure on a fibre -> locally constant carrier + that structure at each point + a variation condition; properties (type, polarisation) imposed uniformly.",
+   "how": "Continuous families are defined over integral (05#2) and rational (05#3) coefficients, then weight (05#4) and polarisation (05#5) are imposed at every point. A differential condition on the variation refines the notion (06#2). Sub-objects can then be tested for being globally constant (06#3), which is where semisimplicity statements live.",
+   "modern_lens": "Variations of Hodge structure; Saito's mixed Hodge modules extend the idea to singular variation inside a six-functor formalism.",
+   "evidence": [
+    "deligne_hodge2_part_05#2",
+    "deligne_hodge2_part_05#3",
+    "deligne_hodge2_part_05#4",
+    "deligne_hodge2_part_05#5",
+    "deligne_hodge2_part_06#2",
+    "deligne_hodge2_part_06#3"
+   ]
+  },
+  {
+   "name": "Replace by a computable equivalent and prove independence",
+   "trigger": "An invariant is defined only for ideal or elementary inputs, while the actual object is composite or presented through auxiliary choices. Basis: shown (independence is verified); the need for a weaker test property is inferred.",
+   "guiding_question": "Which replacements of my object are good enough to compute with, and why is the answer the same for all of them?",
+   "template": "Invariant on good inputs -> resolve the general input by an equivalent good one (needing only the vanishing the proof uses), compute, prove independence.",
+   "how": "Test objects are only required to have vanishing higher derived values, a property stable under extensions (02#11). This extends the invariant to complexes (03#1) and then to filtered (03#2) and bifiltered (03#6) ones. The same pattern makes the structure built through a compactification into an invariant of the open space alone (05#1).",
+   "modern_lens": "Total derived functors with adapted classes. Independence of compactification becomes a descent statement (hyperresolutions, motivic realisations).",
+   "evidence": [
+    "deligne_hodge2_part_02#11",
+    "deligne_hodge2_part_03#1",
+    "deligne_hodge2_part_03#2",
+    "deligne_hodge2_part_03#6",
+    "deligne_hodge2_part_05#1"
+   ]
+  },
+  {
+   "name": "Make equivalence preserve the whole computation",
+   "trigger": "The usual notion of 'same' preserves the final answer but not the stepwise approximation used to reach it. Basis: shown.",
+   "guiding_question": "What must an equivalence preserve so that every stage of my computation, not only its result, is well defined?",
+   "template": "Equivalence on totals -> equivalence required on each graded layer (or layer of layers), which induces isomorphisms of all later stages.",
+   "how": "Quasi-isomorphism (02#5) is strengthened to hold on graded pieces (02#6) and on doubly graded pieces (02#7). The spectral sequence of a filtered complex then becomes a functorial invariant (03#3). Choosing a filtration for which the weaker equivalence automatically implies the stronger one removes the extra check (03#4).",
+   "modern_lens": "Filtered and bifiltered derived categories (Illusie); mixed Hodge complexes package the same data.",
+   "evidence": [
+    "deligne_hodge2_part_02#5",
+    "deligne_hodge2_part_02#6",
+    "deligne_hodge2_part_02#7",
+    "deligne_hodge2_part_03#3",
+    "deligne_hodge2_part_03#4"
+   ]
+  },
+  {
+   "name": "Compare rival inherited structures and reindex",
+   "trigger": "A multi-step process gives several natural structures on its intermediate stages that need not agree, or two processes look like the same one with shifted indices. Basis: stated for comparing filtrations; shown for reindexing.",
+   "guiding_question": "What are all the natural ways my structure descends to stage r, when do they coincide, and would a change of indexing turn one stage into an earlier one?",
+   "template": "Ambiguous inheritance -> name each version (direct, dual, recursive), relate them, find the hypothesis making them equal; shift the filtration to move between stages.",
+   "how": "A direct structure (02#8), its dual (02#9) and a recursive one (02#10) are defined on each page, compatibility and inequalities are proved, and then conditions for coincidence are found. A shifted filtration (02#4) relates the first page of the new complex to the original, and a similar shift produces the canonical filtration (03#4).",
+   "modern_lens": "Décalage can be read as a t-structure operation on filtered objects.",
+   "evidence": [
+    "deligne_hodge2_part_02#8",
+    "deligne_hodge2_part_02#9",
+    "deligne_hodge2_part_02#10",
+    "deligne_hodge2_part_02#4",
+    "deligne_hodge2_part_03#4"
+   ]
+  },
+  {
+   "name": "Choose a model whose shape displays the structure",
+   "trigger": "The wanted invariant lives on a bad or non-compact object where no tool applies, although one is free to modify the surroundings and the representative. Basis: inferred.",
+   "guiding_question": "What is the simplest boundary I may assume, what is the mildest singularity I must allow to capture everything, and which visible features of that model grade the answer?",
+   "template": "Intractable object -> complete it with a standard local boundary; take a minimal model with controlled singularities; filter it by visible features (degree, number of singular factors).",
+   "how": "The boundary is taken with normal crossings (04#2) and forms with at most logarithmic poles are used (04#3). Counting poles gives one filtration, whose graded pieces are identified by residues with objects on compact strata (04#4). Truncating by degree gives the other (04#9, 03#5). Both structures are read from one complex, reducing the open case to known pure cases.",
+   "modern_lens": "Logarithmic geometry makes the model intrinsic; Deligne-Illusie show that log poles also give an algebraic reason for degeneration.",
+   "evidence": [
+    "deligne_hodge2_part_04#2",
+    "deligne_hodge2_part_04#3",
+    "deligne_hodge2_part_04#4",
+    "deligne_hodge2_part_04#9",
+    "deligne_hodge2_part_03#5"
+   ]
+  },
+  {
+   "name": "Keep only what the proof uses, closed under its operations",
+   "trigger": "A hypothesis or example class is stronger or narrower than the argument needs, or is not stable under the reductions the argument performs. Basis: shown for the weakening; inferred for the choice of closure.",
+   "guiding_question": "Which single property do my proofs use, and is the class having it stable under the combinations, pieces, extensions and generic restrictions I perform?",
+   "template": "Strong or naive condition -> the weakest property the proof uses, or the smallest class closed under its operations that retains that property.",
+   "how": "Uniform finiteness is weakened to finiteness in each degree (02#3), and injectivity to vanishing of higher values (02#11). Geometric families are closed under direct factors, twists and dense open restriction (06#1), so the theorem covers proper, not only projective, cases. A group-theoretic property is chosen to pass through short exact sequences (06#4), allowing checks on pieces.",
+   "modern_lens": "Objects 'of geometric origin' (BBD): take what the good construction produces, then close under summands, twists and generic extension.",
+   "evidence": [
+    "deligne_hodge2_part_02#3",
+    "deligne_hodge2_part_02#11",
+    "deligne_hodge2_part_06#1",
+    "deligne_hodge2_part_06#4"
+   ]
+  }
+ ]
+}

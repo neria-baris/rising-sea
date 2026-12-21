@@ -1,0 +1,30 @@
+{
+ "id": "sga1_IX_01#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_IX",
+ "page": 195,
+ "term": "universellement submersif",
+ "move": "Force a needed property to be stable under change of context by requiring it after every base change.",
+ "guiding_question": "Over which other bases does my argument silently reuse this property, and should the definition demand it over all of them?",
+ "situation": "Descent arguments for étale schemes must pull a covering of a base scheme S back along many auxiliary maps: to S′′, to S′′′, and to X ×_S Y, where the graphs live. Each step silently reuses a surjectivity-type covering property over a new base. Two good cases are clear. Proper surjective morphisms and faithfully flat quasi-compact morphisms both keep their covering behaviour after any change of base. The goal is a notion P of morphisms, defined once, that guarantees this behaviour over every base, so that openness, closedness, separatedness and properness can be verified after base change to a single scheme S′. What is missing is a hypothesis that is not checked only over S but is required in advance over all bases. At present each argument must reprove the stability by hand, which makes the proof structure fragile.",
+ "forbidden_terms": [
+  "universally submersive",
+  "universellement submersif",
+  "submersive",
+  "submersif",
+  "universal submersion"
+ ],
+ "reference": "A morphism f: X → S is universally submersive if, for every morphism T → S, the base change f′: T′ = S′ ×_S T → T of f is submersive. A morphism is submersive when it is surjective and a subset of its target is open exactly when its preimage is open.",
+ "examples": [
+  "A proper surjective morphism, such as Spec(B) → Spec(A) for a finite faithfully flat ring map A → B.",
+  "A faithfully flat quasi-compact morphism, such as Spec(B) → Spec(A) for a faithfully flat A → B of finite presentation.",
+  "A surjective universally closed morphism, which is universally submersive because it stays surjective and closed after any base change."
+ ],
+ "nonexamples": [
+  "The open immersion of a dense open subscheme U ⊂ S, which is not surjective.",
+  "The closed immersion Spec(k) → A¹_k at the origin, which is not surjective."
+ ],
+ "old_notion": "Submersive morphism: surjective with a coinductive topology, but not required to remain so after base change.",
+ "leak": []
+}

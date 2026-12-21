@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_06#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 318,
+ "term": "flèche de bidualité",
+ "move": "Take a classical canonical map written on elements, check that it respects the extra structure, derive it, and verify that it commutes with passage to the pieces.",
+ "guiding_question": "Which canonical comparison map, defined elementwise in the finite classical case, do I need to survive derivation and extra structure?",
+ "situation": "Let A be a commutative ring and let L be a perfect complex of A-modules. For finite projective modules, a natural comparison from a module to its second Hom-object into A is known to be an isomorphism, and this serves as the model case. The goal is to show that filtered or graded perfect complexes satisfy the same kind of statement, since this is needed before a contraction and a trace can be built on such complexes. The model example is a finite projective module, where the comparison is given by a simple elementwise formula. For complexes, this formula must be justified in several ways: it must respect filtrations, it must pass to derived categories, and it must commute with the associated graded pieces. What is missing is a notion P that meets all three requirements at once, is defined for any target object M in place of A, and specialises to the classical case when M equals A. One must decide which natural comparison, built from the elementwise formula, can survive derivation and the extra structure.",
+ "forbidden_terms": [
+  "bidualité",
+  "biduality",
+  "bidual",
+  "double dual",
+  "flèche de bidualité",
+  "bidualité map",
+  "reflexive"
+ ],
+ "reference": "Let L be a filtered (resp. graded) perfect complex over a ring A. The canonical map (3.5.3) from L to RHom(RHom(L,A),A) is called the bidualité map (biduality map) when A carries the trivial filtration (resp. trivial graduation). It is the derived-category version of the classical comparison from a module to its double dual.",
+ "examples": [
+  "A free module A^n of finite rank with trivial filtration, where the comparison is the classical map to the double dual.",
+  "A finite projective A-module P with trivial graduation, viewed as a perfect complex concentrated in degree 0.",
+  "A bounded complex of finite free A-modules with trivial graduation, to which the map applies termwise and in the derived category.",
+  "A finite projective module over a local ring with trivial filtration, where the map is an isomorphism by the classical argument."
+ ],
+ "nonexamples": [
+  "A filtered perfect complex with a nontrivial filtration, where the comparison exists but is not named by this definition.",
+  "A perfect complex with a graded structure that is nontrivial, where the named map is not the one defined here.",
+  "A comparison taken with a target object M not equal to A, which is the general version rather than the named map."
+ ],
+ "old_notion": "The classical evaluation map from a finite projective module to its double dual, which this notion generalises to complexes.",
+ "leak": []
+}

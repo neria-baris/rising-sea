@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_07#5",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 56,
+ "term": "catégorie dérivée simpliciale D_s(T)",
+ "move": "Declare equivalent all morphisms that induce isomorphisms on local invariants, by formally inverting them, with homotopy as an intermediate quotient that makes fractions computable.",
+ "guiding_question": "Which maps preserve everything my invariants can detect, and what category results if I treat them as isomorphisms?",
+ "situation": "Let T be a site and consider simplicial sheaves on T, meaning functors from the simplicial index category to sheaves of sets. Two classical settings work well. The homotopy category of simplicial sets is obtained by making weak equivalences invertible on the one-point space. Verdier's category of complexes of abelian sheaves makes certain maps of complexes invertible. The goal is a category of simplicial sheaves on T in which objects that agree locally up to homotopy become isomorphic, so that invariants built from resolutions no longer depend on the chosen resolution. The difficulty is that the additive machinery of kernels, cones and enough projectives is unavailable. The objects are sets rather than modules, and a topos need not supply projective resolutions. One must determine which maps should be treated as isomorphisms so that only homotopy sheaves matter. It is also unclear whether a notion P, defined through homotopy sheaves, is enough to make such a construction work.",
+ "forbidden_terms": [
+  "derived category",
+  "catégorie dérivée",
+  "catégorie dérivée simpliciale",
+  "D_s(T)",
+  "localization",
+  "quasi-isomorphism"
+ ],
+ "reference": "D_s(T) is the localization of the category Simpl(T) of simplicial sheaves on T with respect to the class of quasi-isomorphisms, meaning morphisms that induce isomorphisms on all homotopy sheaves π_n at all base sections (equivalently, local weak equivalences). Its morphisms are formal composites of morphisms of Simpl(T) with formal inverses of quasi-isomorphisms.",
+ "examples": [
+  "A simplicial sheaf X viewed as an object of the localized category, with its identity morphism.",
+  "A simplicial sheaf X and its fibrant replacement X → RX, which become isomorphic in the localized category.",
+  "The constant simplicial sheaf on a simplicial set K, viewed as an object of the localized category.",
+  "A complex of abelian sheaves regarded as a simplicial abelian sheaf via Dold–Kan, viewed as an object of the localized category."
+ ],
+ "nonexamples": [
+  "The category Simpl(T) itself, where local weak equivalences are not made into isomorphisms.",
+  "The quotient of Simpl(T) by objectwise weak equivalences only, where locally equivalent sheaves remain distinct.",
+  "Verdier's category of complexes of abelian sheaves, which is defined only for additive objects and cannot hold simplicial sheaves of sets."
+ ],
+ "old_notion": "Verdier's category of complexes of abelian sheaves, which handles only additive objects.",
+ "leak": []
+}

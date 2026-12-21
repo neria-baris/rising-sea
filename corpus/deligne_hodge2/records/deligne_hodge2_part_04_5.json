@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge2_part_04#5",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 27,
+ "term": "structure de Hodge mixte",
+ "move": "Enlarge a class of pure objects to its successive extensions, recording the order of the layers by a filtration.",
+ "guiding_question": "If my object is built from well-understood pure pieces, what structure records the layering without pretending that it splits?",
+ "situation": "Consider a smooth algebraic variety U that is not compact, and its n-th cohomology group H^n(U), a finite-dimensional vector space with an integral form. When U is smooth and projective, this group decomposes into complex pieces indexed by pairs of integers, and the decomposition behaves well under morphisms and products. For a punctured curve, however, the first cohomology does not fit this pattern. It contains a one-dimensional piece coming from loops around the punctures, which sits in a different layer from the piece coming from the compact curve. The model case is the complex plane with the origin removed, whose first cohomology is a rank-one lattice with no symmetric splitting. The goal is to attach to H^n(U) an invariant that is functorial in U, is compatible with resolution of singularities through exact sequences, and lives in an abelian category so that applications can be built on it. What is missing is a notion P that describes H^n(U) as layered, with the layers being the known symmetric pieces, without requiring that the layers split off as a direct sum.",
+ "forbidden_terms": [
+  "mixed Hodge structure",
+  "Hodge mixte",
+  "Hodge structure",
+  "weight filtration",
+  "poids",
+  "Hodge"
+ ],
+ "reference": "A mixed Hodge structure on a vector space H^n consists of a finitely generated Z-module H_Z (the integral lattice), a finite increasing weight filtration W on H_Q = H_Z tensor Q, and a finite decreasing Hodge filtration F on H_C = H_Q tensor C. The filtration F induces a filtration on each graded piece Gr^W_k of W, and the requirement is that each induced filtration defines a pure Hodge structure of weight k. Equivalently, W, F and the complex conjugate of F form three opposed filtrations.",
+ "examples": [
+  "H^1 of a smooth projective curve: pure, concentrated in weight 1.",
+  "H^1 of the punctured plane C*: a rank-one lattice in weight 2 of Tate type.",
+  "H^1 of a projective nodal curve: pieces of weight 0 and weight 1, glued through the node.",
+  "H^n of a smooth projective variety: pure, concentrated in weight n."
+ ],
+ "nonexamples": [
+  "Q^2 with a filtration concentrated in one degree whose induced Hodge numbers are h^{2,0}=1 and h^{0,2}=0: symmetry fails on the graded piece.",
+  "Z^2 with a finite increasing filtration W but no decreasing filtration F on the complexification: the filtration data is incomplete."
+ ],
+ "old_notion": "pure Hodge structure (the cohomology of smooth projective varieties)",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_03#11",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 23,
+ "term": "structure de Hodge H de poids n (réseau entier)",
+ "move": "Pair a discrete arithmetic form of an object with a continuous structure on its extension of scalars.",
+ "guiding_question": "What discrete or rational form underlies my continuous data, and which questions become visible when both are kept?",
+ "situation": "Let X be a smooth projective complex variety. Its cohomology in a fixed degree carries two kinds of data. The first is topological: a finitely generated group of integer classes, whose free part records cycles and periods. The second is analytic: a splitting of the complexified cohomology into pieces indexed by pairs of integers, with complex conjugation exchanging the pieces. The model case is an elliptic curve, where the first cohomology is a discrete rank-two group of integer classes inside a two-dimensional real space, and the analytic data singles out a complex line. One wants a single object that keeps both halves together, so that geometric maps preserving the discrete classes and the analytic splitting become its morphisms, and so that tensor products and duals can be formed. Results such as the fixed part theorem and rigidity of homomorphisms of abelian schemes depend on discreteness that purely continuous data cannot see. What is missing is a notion P that packages the discrete and continuous halves into one object with morphisms and operations, precise enough for these theorems to apply.",
+ "forbidden_terms": [
+  "Hodge structure",
+  "structure de Hodge",
+  "integral Hodge structure",
+  "réseau entier",
+  "integral lattice",
+  "Hodge decomposition"
+ ],
+ "reference": "An integral Hodge structure of weight n is a finitely generated Z-module H_Z together with a real Hodge structure of weight n on H_R = R ⊗ H_Z. Thus it retains the integral lattice H_Z alongside the real Hodge data on its real span.",
+ "examples": [
+  "Z with trivial type (0,0) and weight 0, the unit object.",
+  "H^1(E, Z) for an elliptic curve E over C, with type (1,0) plus (0,1) on its real span.",
+  "H^2(P^1 x P^1, Z) ≅ Z^2 of weight 2, all of type (1,1).",
+  "H^n(X, Z) modulo torsion for a smooth projective complex variety X, with the Hodge splitting of its real span."
+ ],
+ "nonexamples": [
+  "Q with trivial type: rational data, but not a finitely generated Z-module.",
+  "Z with weight 1: no real structure of odd weight exists on a rank-one real space, since conjugate symmetry forces even rank.",
+  "R with trivial type: a real line with no finitely generated integral model."
+ ],
+ "old_notion": "A real Hodge structure, which keeps the analytic splitting on a real vector space but forgets the integral lattice and with it periods and integral cycle classes.",
+ "leak": []
+}

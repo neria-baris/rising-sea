@@ -1,0 +1,34 @@
+{
+ "id": "fga_3part_03#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 17,
+ "term": "morphisme fidèlement plat",
+ "move": "Require a change of context to both preserve and reflect the relevant structure, so that statements can be verified after the change.",
+ "guiding_question": "What must a change of viewpoint preserve and detect so that whatever I prove after it also holds before it?",
+ "situation": "Let S be a scheme and let f: S' → S be a quasi-compact morphism. We want to prove that f is a strict descent morphism for quasi-coherent sheaves: a sequence of quasi-coherent sheaves on S is exact exactly when its pullback along f is exact. Two model examples guide us. Passing to a field extension keeps the base nonzero and preserves all linear algebra, and a scheme split into affine pieces lets us check conditions piece by piece. Both show that a property can be verified after passing to a convenient extension and then brought back down. Not every map works, however. An open immersion preserves exactness on the open set it contains, but it forgets everything outside that set, so pulling back cannot detect failure of exactness elsewhere. We therefore need a notion P of morphisms that base change preserves and reflects, so that exactness on S' implies exactness on S. We are trying to isolate exactly which morphisms have property P and to show that they are strict descent morphisms. What must P require of f so that it both transports and detects exactness?",
+ "forbidden_terms": [
+  "morphisme fidèlement plat",
+  "fidèlement plat",
+  "plat",
+  "faithfully flat",
+  "flat",
+  "flatness",
+  "surjective"
+ ],
+ "reference": "A morphism f: X → S of schemes is faithfully flat if it is flat and surjective, that is, f is flat and its image is all of S. For a ring map A → B, this means B is flat over A and Spec B → Spec A is surjective, equivalently the functor B ⊗_A − is exact and faithful.",
+ "examples": [
+  "k → K for a field extension K/k: every field extension is faithfully flat.",
+  "A → A[t], the polynomial ring over a ring A, is faithfully flat.",
+  "Z → Z[i] is a finite free algebra of rank 2, hence faithfully flat.",
+  "The disjoint union of the affine pieces of an affine open cover of X maps faithfully flatly onto X."
+ ],
+ "nonexamples": [
+  "Z → Z[1/p]: flat, but the prime ideal (p) is not in the image of Spec, so it is not surjective.",
+  "Z → Z/pZ: surjective, but not flat, since p-torsion is killed by the quotient.",
+  "An open immersion U → X: flat, but not surjective unless U = X."
+ ],
+ "old_notion": "",
+ "leak": []
+}

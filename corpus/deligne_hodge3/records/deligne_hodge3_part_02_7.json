@@ -1,0 +1,35 @@
+{
+ "id": "deligne_hodge3_part_02#7",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 12,
+ "term": "hyperrecouvrement k-tronqué",
+ "move": "Allow a fresh refinement at every level of an iterated-overlap construction, requiring only that each level covers the object determined by the previous ones.",
+ "guiding_question": "When iterating a construction takes me outside my good class, can I re-approximate at each step while keeping the global invariant?",
+ "situation": "Let S be a scheme and let X_0 → S be a covering map by a smooth scheme. The classical tool for computing the cohomology of S from such a covering is the Čech nerve: one forms the fibre products of X_0 over S, then fibre products of those, and so on. This works well in the first few levels, but the iterated fibre products are generally singular, so the classical theory of smooth proper varieties cannot be applied to the higher levels. The model example is a Zariski covering of S by smooth opens, where the nerve is simple. What one is trying to build is a simplicial scheme over S whose every term is smooth and projective, with a boundary of normal crossings, and which still computes the cohomology of S. To do this, one needs to choose a new covering at each level of the construction rather than accept the fibre products forced by the lower levels. What is missing is a notion P: a condition on a finite truncation of such an object that is preserved when the next level is replaced by a new choice of covering, so that the global property survives. Without P, one cannot tell at which level the nerve leaves the good class, nor how to re-approximate there.",
+ "forbidden_terms": [
+  "hyperrecouvrement",
+  "hypercover",
+  "hypercovering",
+  "k-truncated",
+  "truncated hypercover",
+  "cohomological descent",
+  "descente cohomologique",
+  "universal descent"
+ ],
+ "reference": "A k-truncated augmented simplicial scheme X. → S is a hypercover of S for the universal cohomological descent topology if, for every n with -1 ≤ n ≤ k, the map X_{n+1} → (cosq_n sq_n X.)_{n+1} is a universal cohomological descent morphism. Here sq_n truncates the simplicial object to degrees at most n and cosq_n is its right adjoint, so the condition compares each level with the level forced by the lower ones.",
+ "examples": [
+  "The Čech nerve of a surjective étale morphism X_0 → S, truncated at any level k.",
+  "The constant simplicial scheme with X_n = S for all n and identity augmentation S → S, for any k.",
+  "The Čech nerve of a proper surjective morphism from a smooth scheme to S (for example a resolution of singularities of S), truncated at level k.",
+  "The Čech nerve of a finite surjective flat morphism X_0 → S, truncated at level k."
+ ],
+ "nonexamples": [
+  "An open dense subscheme U ⊊ S with augmentation U → S: it fails the level -1 condition because U → S is not surjective.",
+  "A surjective étale X_0 → S with X_1 empty: X_1 → X_0 ×_S X_0 is not surjective whenever that fibre product is nonempty.",
+  "A simplicial scheme whose augmentation is a proper closed immersion onto a proper closed subscheme of S, which fails surjectivity at level -1."
+ ],
+ "old_notion": "The Čech nerve of a single covering map, whose higher levels are forced to be iterated fibre products and cannot be re-chosen in higher degrees.",
+ "leak": []
+}

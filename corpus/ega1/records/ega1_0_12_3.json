@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_12#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 100,
+ "term": "schéma local",
+ "move": "Convert a limit-type local invariant into an object of the same category, equipped with a canonical map to the original.",
+ "guiding_question": "Can the germ of my object at a point be made into an object in its own right, so that local questions become global ones on it?",
+ "situation": "We study a variety X over a field and a distinguished point y of X. Our current tools describe X through functions on open neighbourhoods of y, and each neighbourhood carries a ring attached to y. These rings are compatible, so the algebraic invariant at y is well defined, but it is not itself a geometric object. No open subset of X has as its underlying space the set of points that generalize y, so there is no space in which questions about X near y can be posed as questions about a space. Our model case is a curve over a discrete valuation ring, with one closed point and one generic point. We want to build from the ring at y a geometric object that maps to X, whose points are the generizations of y, and onto which morphisms from fields and from similar objects can be classified. Suppose a notion P is available. Then the object attached to the ring at y would have the expected underlying space, and invertible modules on it would be trivial. What is missing is a definition of notion P that singles out exactly these objects.",
+ "forbidden_terms": [
+  "local scheme",
+  "schéma local",
+  "local ring",
+  "anneau local",
+  "local",
+  "Spec",
+  "affine"
+ ],
+ "reference": "A local scheme is an affine scheme Spec(A) whose ring A is a local ring. Equivalently, it is an affine scheme with exactly one closed point, namely the point corresponding to the unique maximal ideal of A.",
+ "examples": [
+  "Spec k for a field k, a single point.",
+  "Spec R for a discrete valuation ring R, with one closed point and one generic point.",
+  "Spec of Z localized at a prime p, that is Z_(p).",
+  "Spec of k[x] localized at the prime ideal (x), for a field k."
+ ],
+ "nonexamples": [
+  "Spec Z, which is affine but has infinitely many closed points.",
+  "Spec(k x k), which is affine with two closed points.",
+  "The affine line over k, which is affine with a closed point for each element of k."
+ ],
+ "old_notion": "The topological germ of a variety at a point, which is not an open subset in the Zariski topology.",
+ "leak": []
+}

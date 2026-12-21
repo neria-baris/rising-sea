@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_V_10#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 352,
+ "term": "connexion partielle sur E|U relativement à M",
+ "move": "Record the reason an obstruction vanishes on part of a space as a splitting, and glue it with the global obstruction into one relative class.",
+ "guiding_question": "When an invariant vanishes outside a bad locus, what datum witnesses the vanishing, and can I build the invariant relative to it so that it localises?",
+ "situation": "Let X be a smooth complex variety with a closed subset Y, and set U = X − Y. A holomorphic foliation has singular set Y, so on U its leaves are regular and the cotangent data decompose into a sub-bundle and a quotient. A vector bundle E on X is given, and one wants characteristic classes of E that vanish on U for degree reasons. Such a vanishing says only that the class comes from cohomology with support in Y. It does not say which lift to choose, and E may be merely a perfect complex on X with no global differential-geometric data. The model case is the foliation example, where the leaf-direction forms on U give a natural quotient of the cotangent sheaf and the normal bundle carries an extra structure along the leaves. The missing ingredient is a notion P: a datum on E|U, relative to a chosen quotient M, that witnesses the vanishing of the relevant class. One wants to know whether, given a notion P, the characteristic classes can be defined on all of X so that they localise to Y, and how the degree of the class interacts with the rank of the kernel. At present the witness exists only on U, and no construction on X is available.",
+ "forbidden_terms": [
+  "partial connection",
+  "connexion partielle",
+  "partial connexion",
+  "principal parts",
+  "parties principales",
+  "splitting"
+ ],
+ "reference": "Let E be a locally free sheaf on a complex manifold X, U an open subset, and M a locally free O_U-module with a surjection v from Omega^1_U onto M. Pushing out the first-order principal parts sequence 0 -> Omega^1 tensor E -> P^1(E) -> E -> 0 along v gives an exact sequence 0 -> M tensor E -> v_*P^1(E)|U -> E|U -> 0 on U. A partial connection on E|U relative to M is an O_U-linear splitting of this pushed-out extension, that is, a section of v_*P^1(E)|U -> E|U.",
+ "examples": [
+  "The trivial bundle O_U^r, with the trivial differential d composed with v, for any quotient M of Omega^1_U.",
+  "Any vector bundle on U that carries a holomorphic connection on U, composed with v, for any choice of M.",
+  "The normal bundle of a regular holomorphic foliation on U, relative to the conormal quotient of Omega^1_U.",
+  "The trivial line bundle on P^1 minus a point, relative to M = Omega^1_U."
+ ],
+ "nonexamples": [
+  "O(1) on P^1 relative to M = Omega^1, since it has no holomorphic connection because its degree is nonzero.",
+  "The tangent bundle of P^2 relative to M = Omega^1, since its Atiyah class is nonzero, so no such splitting exists."
+ ],
+ "old_notion": "A holomorphic connection on E|U, which is the case M = Omega^1_U.",
+ "leak": []
+}

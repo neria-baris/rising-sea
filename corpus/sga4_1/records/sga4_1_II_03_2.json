@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_II_03#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 128,
+ "term": "famille couvrante (de morphismes de Ĉ)",
+ "move": "Encode a family as one morphism from its sum in a completed category and inherit the single-morphism theory.",
+ "guiding_question": "Is there a larger setting in which my many-piece datum is a single object, so that I only prove things once?",
+ "situation": "In the category of presheaves on a fixed site, one works with many-piece data: a collection of morphisms f_i: H_i → K indexed by a set I, all sharing a common target K. Each single morphism is already well understood, and the model example is a collection of open subsets of a space whose union is the whole space, where local information can be glued. The aim is to define, for such a collection, a notion P that transfers well under base change and agrees with the single-morphism results. The difficulty is that the ambient category may not supply one object that gathers the pieces in a controlled way, so the many-piece datum cannot simply be reduced to a one-map statement. Presheaves do admit arbitrary sums, and sheafification preserves them, but it is unclear how to carry the single-morphism notion through this construction without losing information. What is missing is a precise definition of a notion P for families, together with a proof that P is stable under pullback and reduces to the single-morphism notion when the index set has one element.",
+ "forbidden_terms": [
+  "covering family",
+  "famille couvrante",
+  "couvrante",
+  "covering",
+  "jointly surjective",
+  "epimorphic family",
+  "open cover"
+ ],
+ "reference": "A family (f_i: H_i → K)_{i∈I} of morphisms with common codomain K is called covering when the induced morphism ⊔_{i∈I} H_i → K, whose restriction to each summand H_i is f_i, is a covering morphism. Here the coproduct is taken in the presheaf category, and the single-morphism covering property is assumed known.",
+ "examples": [
+  "Two open subsets U_1 and U_2 of a space X with U_1 ∪ U_2 = X, each included in X as a presheaf morphism.",
+  "The identity morphism id_K: K → K, viewed as a one-member family with target K.",
+  "The inclusions of the open intervals (−∞, 1) and (0, ∞) into ℝ, as a two-member family with target ℝ.",
+  "An isomorphism H → K, viewed as a one-member family with target K."
+ ],
+ "nonexamples": [
+  "The inclusion of the open unit disk alone into the plane ℝ², a single morphism that misses points of the target.",
+  "The inclusions of the disjoint open intervals (0,1) and (2,3) into ℝ, a family whose pieces leave a gap in the target.",
+  "The empty family into a nonzero presheaf K, since the empty coproduct is initial and its sheafification is zero."
+ ],
+ "old_notion": "The covering property of a single morphism H → K, applied one map at a time, which does not handle many-piece data directly.",
+ "leak": []
+}

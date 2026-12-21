@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_12#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 102,
+ "term": "préschéma au-dessus d'un préschéma (S-préschéma), préschéma de base, morphisme structural",
+ "move": "Replace a fixed ambient parameter by a structure map to an arbitrary base object, and treat the old setting as the special case of a particular base.",
+ "guiding_question": "What if my fixed constant were allowed to vary, so that I study a family over it instead of a single object?",
+ "situation": "Working in the foundations of algebraic geometry, one has a theory of geometric objects built on a fixed ground: every object is tacitly defined with respect to one predetermined ring of constants, and constructions such as products, restrictions and fibres are only available relative to that ground. Yet the classical examples resist this rigidity. A variety defined over a field is a family of coordinate-type data attached to one coefficient structure. A scheme of arithmetic origin, such as one defined over a Dedekind ring, carries a generic fibre and a special fibre, and statements once attributed to the special fibre are really statements about the whole object. The goal is a framework in which the parameter itself can be any geometric object, so that objects can be compared, pulled back along maps of parameters, and their fibres examined uniformly. What is missing is a notion P that records the parameter of each object in a way compatible with all constructions, and that recovers the absolute theory when the parameter is trivial. Establish notion P, and show that fibre products and changes of parameter are well behaved.",
+ "forbidden_terms": [
+  "préschéma au-dessus",
+  "S-préschéma",
+  "S-prescheme",
+  "prescheme over",
+  "structural morphism",
+  "morphisme structural",
+  "base prescheme"
+ ],
+ "reference": "Given a prescheme S, a prescheme X together with a morphism of preschemes X → S is called a prescheme over S (an S-prescheme). S is called the base, and the morphism X → S is called the structural morphism.",
+ "examples": [
+  "Spec k[t] with the map to Spec k induced by the inclusion k → k[t], for a field k.",
+  "Spec Z[x] with the map to Spec Z induced by the inclusion Z → Z[x].",
+  "A family X → Spec Z[1/N] of varieties, with X → Spec Z[1/N] the structure map.",
+  "The identity morphism Spec A → Spec A, for any ring A, regarded as an object over Spec A."
+ ],
+ "nonexamples": [
+  "Spec Z with no morphism to Spec F_p, since there is no ring map F_p → Z.",
+  "Spec Z[x] with no morphism to Spec Q, since there is no ring map Q → Z[x].",
+  "Two unrelated preschemes X and Y, where no morphism X → Y is specified."
+ ],
+ "old_notion": "A variety over a fixed field, where the ground field is a built-in constant of the theory.",
+ "leak": []
+}

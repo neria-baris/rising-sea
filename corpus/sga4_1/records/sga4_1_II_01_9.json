@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_01#9",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 112,
+ "term": "prétopologie",
+ "move": "Impose on generators just enough closure that the generated structure can be described in one step.",
+ "guiding_question": "What conditions on a generating set make the object it generates computable without iteration?",
+ "situation": "Consider a category C in which one wants to specify, for each object X, which families of morphisms into X are admissible for describing X locally. Known examples include the open subsets of a space whose images exhaust it, where the fibre products of members are again open pieces of the space, and the surjective étale families of morphisms of schemes that Artin used in 1962 to build new sheaf-theoretic frameworks. In each example the admissible families are not arbitrary. The families one actually uses stay useful when one pulls them back along arbitrary maps and when one refines them by further families. The goal is a manageable way to specify the admissible families and to compute with them: decide whether a given sieve on X contains an admissible family, and state precisely what it means for a presheaf to glue along such families. Existing approaches define the admissible collection as the smallest one containing a prescribed set of families. That description is only an intersection of all such collections and yields no explicit test for sieves. What is missing is a notion P that a prescribed set of families must satisfy so that the collection it generates can be described directly, without iterating closure operations.",
+ "forbidden_terms": [
+  "prétopologie",
+  "pretopology",
+  "prétopologies",
+  "pretopologie",
+  "quarrable",
+  "quarrability",
+  "PT0"
+ ],
+ "reference": "A pretopology on a category C assigns to each object X a set Cov(X) of families of morphisms with target X. The axioms are: (PT0) every family in Cov(X) is quarrable, meaning the fibre products of its members over X exist in C; (PT1) for every family {U_i → X} in Cov(X) and every morphism Y → X, the base-changed family {U_i ×_X Y → Y} lies in Cov(Y); (PT2) if {U_i → X} is in Cov(X) and each {V_ij → U_i} is in Cov(U_i), then the composed family {V_ij → X} lies in Cov(X); (PT3) the identity family {X → X} lies in Cov(X).",
+ "examples": [
+  "Open subsets of a topological space whose union is the whole space, with the usual intersections as fibre products.",
+  "Surjective étale families of morphisms of schemes, as in Artin's 1962 framework.",
+  "Finite jointly surjective families of flat morphisms of schemes.",
+  "The single identity morphism X → X in any category."
+ ],
+ "nonexamples": [
+  "On topological spaces, families of open subsets with at least two members that never include the whole space; the identity family is missing, so the identity axiom fails.",
+  "On sets, jointly surjective families of maps; pulling a surjection back along a non-surjective map gives a non-surjective family, so base-change stability fails."
+ ],
+ "old_notion": "A Grothendieck topology, defined directly by a class of covering sieves; a pretopology generates one, but not every Grothendieck topology comes from a pretopology.",
+ "leak": []
+}

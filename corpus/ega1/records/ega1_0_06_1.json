@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_06#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 52,
+ "term": "espace annelé en anneaux locaux",
+ "move": "Replace 'objects are functions' by the single local algebraic property that lets abstract elements behave like functions.",
+ "guiding_question": "Which single property of my concrete examples lets their elements be evaluated and inverted locally, and can I take that property as the definition?",
+ "situation": "We study geometric objects that carry a sheaf of functions: varieties with their regular functions, complex manifolds with their holomorphic functions, and spectra of rings with their structure sheaves. In each case, a function near a point can be evaluated at that point, and one can ask when such a function is a unit on a neighborhood of the point. The goal is a general framework in which points, values, zero sets and invertibility of sections behave as they do in these examples. In particular, the non-vanishing locus of a section of an invertible sheaf should be open. For an arbitrary sheaf of rings on a topological space, however, sections need not be functions, a value at a point may not be defined, and this behaviour fails. We are missing a notion P: a condition on the sheaf of rings, checked at each point, that forces the examples to share the needed behaviour, that holds in them, and that is absent for general sheaves of rings. Which condition P should a general framework impose?",
+ "forbidden_terms": [
+  "ringed space",
+  "espace annelé",
+  "local ring",
+  "anneau local",
+  "anneaux locaux",
+  "local",
+  "ringed"
+ ],
+ "reference": "A ringed space (X, O_X) is called a ringed space in local rings if, for every point x of X, the stalk O_{X,x} is a local ring, that is, a ring with a unique maximal ideal. Such spaces are the most frequent ones in algebraic and complex geometry.",
+ "examples": [
+  "Spec A with its structure sheaf, for a commutative ring A: each stalk is the localization of A at a prime, which is a local ring.",
+  "A complex manifold with its sheaf of holomorphic functions: the germ of a holomorphic function at a point is a local ring.",
+  "A smooth manifold with its sheaf of smooth real-valued functions: each germ at a point forms a local ring.",
+  "An algebraic variety over a field k with its sheaf of regular functions: each stalk at a closed point is a local ring."
+ ],
+ "nonexamples": [
+  "A topological space with the constant sheaf Z: each stalk is Z, which has many nonunit nonzero elements and is not local.",
+  "A one-point space with the sheaf k x k (product of two fields): the stalk has two maximal ideals, so it is not local.",
+  "A one-point space with the sheaf Z/6Z: the ring Z/6Z is isomorphic to Z/2 x Z/3, which has two maximal ideals, so it is not local."
+ ],
+ "old_notion": "",
+ "leak": []
+}

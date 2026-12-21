@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VI_01#10",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 138,
+ "term": "E-homomorphisme",
+ "move": "Require the comparisons between morphisms of families to be vertical, that is, invisible on the base.",
+ "guiding_question": "Which identifications between my constructions remain valid after I restrict to any single parameter value?",
+ "situation": "We work with a category E equipped with a functor to a base category S, and with categories F over the same base. We study functors from F into E that are compatible with the projections to S. Ordinary transformations between two such functors form a category, and one would like to speak of isomorphism and equivalence over the base. Model case: two families of spaces parametrised by a common base, where a comparison between them should be checkable inside each fibre. The difficulty is that ordinary transformations may shift the base point, so an isomorphism between two functors need not restrict to an isomorphism at each parameter value, and the resulting equivalence notion is too weak to be useful. The goal is to find a notion P of morphism between such functors that makes them form a category, is stable under restriction to a single parameter value, and lets one deduce equivalences of the resulting functor categories from a criterion that can be verified fibre by fibre. What is missing is a notion P that satisfies these requirements and is compatible with base change.",
+ "forbidden_terms": [
+  "E-homomorphism",
+  "E-homomorphisme",
+  "homomorphism",
+  "homomorphisme",
+  "homomorphism of E-functors",
+  "homomorphisme de E-foncteurs"
+ ],
+ "reference": "Let p: F → S and q: E → S be the structure functors. A natural transformation u: f → g between E-functors f, g: F → E is an E-homomorphism if, for every object ξ of F, q(u(ξ)) = id_{p(ξ)}, that is, each component u(ξ) lies over the identity of p(ξ). This condition is imposed on the components of u, not on all morphisms in E.",
+ "examples": [
+  "The identity transformation id_f: f → f for any E-functor f, since each component lies over the identity of the base.",
+  "A natural transformation between two E-functors whose components are vertical morphisms in E, meaning they map to identities in S.",
+  "A natural transformation between two E-functors that both factor through the same fibre category over a fixed base object, with components in that fibre.",
+  "The composite of two E-homomorphisms, which is again an E-homomorphism because base components compose to identities."
+ ],
+ "nonexamples": [
+  "A natural transformation whose component at some object ξ lies over a non-identity morphism of S, so it shifts the base point.",
+  "A transformation arising from a base change map S' → S, whose components move the base and therefore fail the identity-over-base condition.",
+  "An isomorphism of E-functors that becomes an isomorphism only after composing with a non-identity reindexing of the base."
+ ],
+ "old_notion": "An ordinary natural transformation between E-functors, whose components may move the base; it is too weak to give a notion of equivalence over E that restricts to each fibre.",
+ "leak": []
+}

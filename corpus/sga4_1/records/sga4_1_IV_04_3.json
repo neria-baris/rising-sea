@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_04#3",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 188,
+ "term": "topos induit E/X",
+ "move": "Let any object, not only a subobject, serve as a local piece by passing to the category of things over it.",
+ "guiding_question": "If my objects themselves played the role of open pieces, would the category of things over one of them be an instance of the whole theory again?",
+ "situation": "Sheaves on an open subset U of a topological space Y form a topos, and restricting sheaves from Y to U gives a way to localize: local arguments are carried out on U with the same machinery as on Y. For a general topos E there are no open subsets to restrict to. The classifying topos BG of a group G, for example, has no nontrivial open pieces at all, yet one wants to reason locally there and to treat a chosen object X of E as if it were a space in its own right. The goal is to construct, from E and X, a notion P that behaves like restriction to an open set, so that sheaves, cohomology, and descent can be applied to the local piece. Known: restriction to opens is one instance of such localization. Also known: for a G-set G/H, sheaves on BG localized at G/H should correspond to sheaves on BH. Missing: a construction on E that depends only on the chosen object, produces a topos, recovers these examples, and comes with a canonical functor back to E.",
+ "forbidden_terms": [
+  "induced topos",
+  "topos induit",
+  "E/X",
+  "slice topos",
+  "induced",
+  "slice"
+ ],
+ "reference": "For a topos E and an object X of E, the category E/X, whose objects are morphisms Y → X in E and whose morphisms are commuting triangles, is again a topos. It is called the topos induced on X, and it comes with a canonical localization functor to E.",
+ "examples": [
+  "E = Sets, X a set: E/X is equivalent to the category of families of sets indexed by X.",
+  "E = Sh(Y) for a space Y, X the representable sheaf of an open U: E/X is equivalent to Sh(U).",
+  "E = BG, the category of G-sets, X = G/H: E/X is equivalent to BH, the category of H-sets.",
+  "E = presheaves on a small category C, X = a representable c: E/X is equivalent to presheaves on C/c."
+ ],
+ "nonexamples": [
+  "The poset of open subsets of a space, which is a frame and not a topos as a category.",
+  "The category Grp of groups sliced over a fixed group G, which is not a topos since Grp is not one.",
+  "The poset of subobjects of a fixed set X, which is a Boolean algebra and not a topos as a category."
+ ],
+ "old_notion": "Restriction of sheaves to an open subset of a topological space.",
+ "leak": []
+}

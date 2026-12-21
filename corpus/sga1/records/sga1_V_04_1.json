@@ -1,0 +1,34 @@
+{
+ "id": "sga1_V_04#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 128,
+ "term": "objet ponctué (d'une catégorie galoisienne)",
+ "move": "Add a marked element to each object to remove the conjugacy ambiguity, so that objects form the lattice of subgroups.",
+ "guiding_question": "What minimal extra marking kills the automorphisms or conjugacy that blur my classification?",
+ "situation": "We study finite covers of a connected space X inside a Galois-type category, where each object carries a continuous action of the fundamental group π. Known results describe connected objects, and the model example is a connected finite cover, whose monodromy subgroup of π is determined only up to conjugacy. The goal is a dictionary: given an exact functor H from this category to finite sets, translate properties of H into properties of the induced homomorphism u : π′ → π, such as whether u is surjective or injective, and whether its image lies in a given open subgroup U. The obstacle is that an unrefined connected object fixes its stabilizer only up to conjugation, and maps between such objects are not unique, so containments of subgroups cannot be read off directly. Closed subgroups are intersections of open ones, so one needs objects matching open subgroups exactly. We therefore seek a notion P, attached to an object, that removes the automorphism and conjugacy ambiguity, so that the classification becomes rigid and H(X) can detect whether U contains the image of u through the existence of a section.",
+ "forbidden_terms": [
+  "pointed object",
+  "objet ponctué",
+  "pointed",
+  "ponctué",
+  "ponctuée",
+  "marked point",
+  "base point"
+ ],
+ "reference": "A pointed object of a Galois category C with fibre functor F is a pair (X, a) consisting of an object X of C and an element a of F(X). Equivalently, it is a finite set with a continuous action of the profinite fundamental group together with a distinguished element, and it is these pairs, rather than bare objects, that correspond exactly to open subgroups.",
+ "examples": [
+  "A connected finite étale cover Y → X together with a chosen point y over a fixed geometric base point of X.",
+  "The finite transitive π-set π/U together with the distinguished coset U.",
+  "A one-element set with its unique element, the trivial object.",
+  "A finite Galois extension L/K together with a chosen embedding of L into the separable closure of K."
+ ],
+ "nonexamples": [
+  "A connected finite étale cover Y → X with no chosen point over the geometric base point, which is determined only up to conjugacy.",
+  "The empty finite set, which has no element to choose.",
+  "A finite Galois extension considered only up to isomorphism, with no embedding into the separable closure."
+ ],
+ "old_notion": "A connected object of the category, determined by its subgroup only up to conjugacy.",
+ "leak": []
+}

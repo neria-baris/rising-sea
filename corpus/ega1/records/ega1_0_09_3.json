@@ -1,0 +1,31 @@
+{
+ "id": "ega1_0_09#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 75,
+ "term": "produit tensoriel complété",
+ "move": "Extend an operation from the discrete case to completed objects by applying it levelwise and taking the limit.",
+ "guiding_question": "Which version of my basic product stays inside the class of complete objects and has the right universal property there?",
+ "situation": "Let A be a commutative ring with a linear topology, and let M and N be modules over A, each carrying a linear topology of its own. A model case is the pair of power series rings k[[x]] and k[[y]] over a field k, whose natural joint object should be k[[x,y]]. However, the naive combination of k[[x]] and k[[y]] built from finite sums of products f(x)g(y) is strictly smaller than k[[x,y]]. For instance, the series obtained by summing x^n y^n over all n is missing. What is wanted is a product operation on such modules that stays inside the same class of objects and serves as the coproduct among the algebras of that class. Each finite stage of the modules is already governed by the usual construction, and these finite stages are compatible under reduction. The open question is how to pass from these finite stages to an object that remains in the class, and what universal property it satisfies there. One is trying to prove that a notion P, which would pick out the right limit of the finite stages, yields an operation with associativity and commutativity that underlies products of formal schemes. What is missing is a precise candidate for P and a verification that it meets the required universal property.",
+ "forbidden_terms": [
+  "produit tensoriel complété",
+  "completed tensor product",
+  "complete tensor product",
+  "completed product",
+  "completion"
+ ],
+ "reference": "For linearly topologized A-modules M and N over a commutative topological ring A, the completed tensor product M ⊗̂_A N is the projective limit of the modules (M/V) ⊗_A (N/W) over open submodules V ⊆ M and W ⊆ N, with transition maps induced by the quotient maps. It is a module over the separated completion Â of A, and it is the universal target for continuous bilinear maps into complete separated modules.",
+ "examples": [
+  "k[[x]] ⊗̂_k k[[y]] = k[[x,y]] for a field k, with x and y independent variables.",
+  "Z_p ⊗̂_Z Z_p = Z_p over Z with the p-adic topology, since each finite level Z/p^n ⊗ Z/p^n equals Z/p^n.",
+  "k[[t]] ⊗̂_{k[t]} k[[t]] = k[[t]] for k[t] with the t-adic topology.",
+  "A ⊗̂_A A = Â for any linearly topologized ring A, since (A/V) ⊗ (A/W) = A/(V+W) in the limit."
+ ],
+ "nonexamples": [
+  "k[[x]] ⊗_k k[[y]] with the naive algebraic product, which is strictly smaller than k[[x,y]].",
+  "Z/p^n ⊗ Z/p^n = Z/p^n, a single finite stage of the limit that does not capture the whole completed object."
+ ],
+ "old_notion": "The ordinary algebraic tensor product of M and N over A, which need not be complete and so fails to be the coproduct among complete algebras.",
+ "leak": []
+}

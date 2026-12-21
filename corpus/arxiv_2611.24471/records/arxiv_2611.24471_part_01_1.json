@@ -1,0 +1,30 @@
+{
+ "id": "arxiv_2611.24471_part_01#1",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 1,
+ "term": "semi-exact functor",
+ "move": "Replace the demand that a map preserve a structure in every instance with the demand that, in each instance, it preserve it entirely or visibly fail at both ends.",
+ "guiding_question": "My operation is not faithful to the structure, but does it fail in a correlated way, so that one visible symptom of failure forces or excludes all the others?",
+ "situation": "Let k be a field and consider the stable module category of a finite group or finite group scheme, whose tensor-triangular spectrum one wants to understand. Known invariants are monoidal functors out of this category. On k[x]/x²-modules, the functor M ↦ ker x / im x kills the free module and retains the trivial summands, and similar behaviour appears for the Duflo–Serganova functors of supergroups and for the semisimplification Rep C_p → Verp. These functors are not exact in the usual sense, yet they still detect structure. The goal is to describe the points of the Balmer spectrum of the stable category as symmetric monoidal functors into a universal target Verp∞. Strict exactness is too restrictive: such a functor kills no projective, so it cannot factor through the stable category or isolate a proper support. Arbitrary monoidal functors are too loose, since their kernels need not respect triangles and semisimplifications destroy finiteness. What is missing is a class of functors lying between these two extremes, governed by a notion P that one must identify and test on the examples above.",
+ "forbidden_terms": [
+  "semi-exact functor",
+  "semi-exact",
+  "semiexact",
+  "semi-exactness",
+  "foncteur semi-exact"
+ ],
+ "reference": "An additive functor φ : A → B between abelian categories is semi-exact if, for every short exact sequence 0 → A → B → C → 0 in A, the following three conditions are equivalent: (i) the image sequence 0 → φ(A) → φ(B) → φ(C) → 0 is short exact; (ii) the map φ(A) → φ(B) is a monomorphism; (iii) the map φ(B) → φ(C) is an epimorphism.",
+ "examples": [
+  "The identity functor on any abelian category, since it sends every short exact sequence to itself.",
+  "The forgetful functor from R-modules to abelian groups, since it is exact and so satisfies all three conditions for every short exact sequence.",
+  "The functor M ↦ ker x / im x on k[x]/x²-modules, which kills the free module and keeps the trivial summands."
+ ],
+ "nonexamples": [
+  "Tensoring with Z/2 on abelian groups: for 0 → Z →(×2) Z → Z/2 → 0, the left map becomes zero while the right map is onto, so (ii) and (iii) disagree.",
+  "Taking G-invariants on Z[G]-modules: it is left exact but not right exact, so the image sequence fails to be short exact even when the right map is onto."
+ ],
+ "old_notion": "An exact functor: a functor that sends every short exact sequence to a short exact sequence.",
+ "leak": []
+}

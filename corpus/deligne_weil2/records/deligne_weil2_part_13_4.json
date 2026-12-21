@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_13#4",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": 99,
+ "term": "Q_ℓ-type d'homotopie A(X)",
+ "move": "Specify a finer invariant by the properties it must have, including agreement with a known theory in the classical case, so that a symmetry acting on the input can act on more than the coarse invariant.",
+ "guiding_question": "Is the invariant on which my symmetry acts only the shadow of a finer object, and what properties would that object need for the symmetry to constrain it?",
+ "situation": "Classical Hodge theory attaches to a complex algebraic variety X(C) a rich rational invariant: its minimal model of differential forms. For compact Kähler manifolds this model is formal, and for smooth varieties it carries a mixed Hodge structure. One would like an analogue for varieties over an algebraically closed field of characteristic p, where no topological space X(C) exists and no differential forms compute ℓ-adic cohomology. The goal is to justify results announced at Vancouver: Frobenius weights should act on this invariant and produce a weight grading on a minimal model that constrains it. Existing invariants, such as the cohomology ring, forget Massey products and the finer structure, so weights can currently be applied only to cohomology groups. What is missing is an object that captures the full structure, is canonically attached to X, and compares correctly with the complex picture. One must identify the properties such an object requires, namely functoriality, invariance up to equivalence, correct cohomology, and correct comparison over C, and then construct a notion P that meets them.",
+ "forbidden_terms": [
+  "Q_ℓ-type d'homotopie",
+  "ℓ-adic homotopy type",
+  "d'homotopie",
+  "ℓ-adic DG algebra",
+  "DG algebra",
+  "quasi-isomorphism"
+ ],
+ "reference": "A(X) is a Q̄_ℓ-differential graded algebra attached functorially to each algebraic variety X over an algebraically closed field k, and it is well defined up to quasi-isomorphism. Its cohomology is naturally isomorphic to H*(X, Q̄_ℓ). (The verbatim start reads Q^-algèbre, which is read here as Q̄_ℓ.)",
+ "examples": [
+  "A(pt) = Q̄_ℓ concentrated in degree 0, for the point over k.",
+  "A(P^1_k) with cohomology Q̄_ℓ in degrees 0 and 2 (twisted by Tate), built as a functorial model of H*(P^1, Q̄_ℓ).",
+  "A(E) for an elliptic curve E over k, a functorial model whose cohomology is the exterior algebra on two degree-one classes with Q̄_ℓ coefficients.",
+  "A(A^1_k) = Q̄_ℓ in degree 0, since A^1_k has the cohomology of a point."
+ ],
+ "nonexamples": [
+  "A cochain algebra with cohomology H*(X, Q_p) instead of H*(X, Q̄_ℓ), i.e. the wrong coefficients.",
+  "A model constructed by choosing a basis or splitting of X, which is functorial only for isomorphisms of X and not for all morphisms.",
+  "A model whose cohomology is correct for proper smooth X but which depends on a choice of compactification, so it is not well defined up to quasi-isomorphism."
+ ],
+ "old_notion": "The cohomology ring H*(X, Q̄_ℓ) regarded as a graded algebra, which forgets Massey products and higher structure.",
+ "leak": []
+}

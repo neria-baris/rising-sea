@@ -1,0 +1,35 @@
+{
+ "id": "deligne_hodge3_part_08#4",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 63,
+ "term": "dual de Cartier d'un i-motif",
+ "move": "Transport a symmetry that is evident on the linear-algebra side back to the geometric side, and realize it there as the object representing pairings with a dualizing object.",
+ "guiding_question": "Which symmetry is obvious in the linearized description of my objects, and what universal property would construct it intrinsically?",
+ "situation": "Let M be an i-motif, a presentation by a lattice, a torus and an abelian part, whose Hodge realization T(M) is a mixed Hodge structure. Over the complex numbers, a partner for M can be obtained through the equivalence with mixed Hodge structures, but that route is transcendental. The Hodge types allowed for M are stable under passing to the Hom into the Tate structure Z(1), so the partner should exist on the algebraic side, with the lattice and torus exchanged. The model example is an abelian variety A with its character-theoretic counterpart: the pair is built from line bundles and carries a canonical pairing into G_m. Separate constructions for the abelian part and for the lattice-torus part do not determine what the partner of an extension of M by G_m, or of a morphism u between such data, should be. The aim is an intrinsic algebraic construction, valid over any algebraically closed field, of a partner M' for M together with a notion P linking M to M' compatibly with extensions and morphisms. What is missing is a precise choice of P and a universal property that would determine both M' and P at once.",
+ "forbidden_terms": [
+  "Cartier dual",
+  "dual de Cartier",
+  "Cartier duality",
+  "biextension",
+  "biextension de Poincaré",
+  "Poincaré",
+  "M*",
+  "dual"
+ ],
+ "reference": "For an i-motif M, its Cartier dual is an i-motif M* = [X' → G'] together with a biextension P of M and M* by G_m. When M has a mixed Hodge realization T(M), M* is the i-motif corresponding to the Hodge structure Hom(T(M), Z(i)).",
+ "examples": [
+  "M = 0, with M* = 0 and the trivial biextension.",
+  "M = [X → 0] for a lattice X in degree zero; M* is the torus Hom(X, G_m) with its evaluation pairing (1-motive analogue).",
+  "M = [0 → A] for an abelian variety A; M* is the dual abelian variety with its Poincaré bundle (1-motive analogue).",
+  "M = G_m as a pure torus with trivial lattice; M* = Z with the standard pairing (1-motive analogue)."
+ ],
+ "nonexamples": [
+  "A bare bilinear pairing X × T → G_m with no extension data attached to either side.",
+  "An i-motif whose Hodge realization lies outside the Hodge types stable under Hom(-, Z(1)), so no partner exists in that class.",
+  "A lattice-to-lattice pairing M = [X → 0], M' = [X' → 0], which does not exchange lattice and torus."
+ ],
+ "old_notion": "Separate Cartier dualities for the abelian part and for the torus-lattice part, glued by hand.",
+ "leak": []
+}

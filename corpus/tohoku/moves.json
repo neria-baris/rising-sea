@@ -1,0 +1,211 @@
+{
+ "moves": [
+  {
+   "name": "Turn the failure into a graded invariant",
+   "trigger": "An operation preserves only part of the structure you care about (one side of a short exact relation, not the other), so information is lost at the far end. Basis: stated for supports (III_01#6); shown for invariants and Ext; inferred for the general definition, whose motivation is not stated.",
+   "guiding_question": "Where does my operation stop preserving exactness, and is there a sequence of higher quantities that records exactly what is lost?",
+   "template": "A half-exact operation F, plus enough test objects on which to evaluate it safely -> a family F^0 = F, F^1, F^2, ... with connecting maps, computed by replacing the input with a resolution by test objects.",
+   "how": "One recipe is defined once (II_01#4, II_01#5) and then reused for sections with supports (III_01#6), group invariants (III_06#2), invariants as a family over the quotient (V_01#6), equivariant Ext (V_03#1) and equivariant sections with supports (V_04#1). Each new theory needs only a choice of category and functor, and inherits long exact sequences and independence of the resolution. It usually comes after 'Absorb the extra structure', which supplies the category.",
+   "modern_lens": "The derived functor can be taken as one object, a complex up to quasi-isomorphism. The individual groups and their spectral sequences are then read off from it.",
+   "evidence": [
+    "tohoku_II_01#4",
+    "tohoku_II_01#5",
+    "tohoku_III_01#6",
+    "tohoku_III_06#2",
+    "tohoku_V_01#6",
+    "tohoku_V_03#1",
+    "tohoku_V_04#1"
+   ]
+  },
+  {
+   "name": "Pin a construction down by a checkable universal property",
+   "trigger": "A construction built through choices must be compared with other constructions or natural maps, and checking compatibility degree by degree is unmanageable. Basis: stated for effaceability and natural maps; inferred for the notion of morphism.",
+   "guiding_question": "What are the morphisms between theories like mine, and what small condition forces a map in the lowest degree to extend in exactly one way?",
+   "template": "A system of operations with connecting data -> a category of such systems, plus a test (higher terms can be killed by embedding the input) that makes the system determined by its lowest term.",
+   "how": "Systems of functors get morphisms (II_01#1), and homological ones are folded into the same case by changing the sign of the degree (II_01#2). Effaceability is checked on monomorphisms without building the whole theory (II_01#3). Maps induced by a change of base are then defined as the unique extension of the degree-zero map, so transitivity comes free (III_01#13). A concrete resolving functor is accepted as computing the derived functors by meeting three listed conditions (II_02#1).",
+   "modern_lens": "Universal delta-functors are an instance of defining a derived construction as a universal extension (a Kan extension). Uniqueness then supplies coherence.",
+   "evidence": [
+    "tohoku_II_01#1",
+    "tohoku_II_01#2",
+    "tohoku_II_01#3",
+    "tohoku_III_01#13",
+    "tohoku_II_02#1"
+   ]
+  },
+  {
+   "name": "Keep only the property the argument uses",
+   "trigger": "The canonical test objects are far stronger than needed and are too hard to construct or to recognise. The proof uses only one vanishing consequence of them. Basis: stated (III_01#7); shown in the other events.",
+   "guiding_question": "Which single consequence of my ideal objects does the computation use, and what else has that consequence?",
+   "template": "A construction defined with special objects S -> the class of objects 'acyclic for F' (the higher terms vanish), any resolution by which gives the same answer.",
+   "how": "Acyclicity relative to a functor (II_02#2, II_02#3) or to a family of supports (III_01#7) replaces injectivity. The definition keeps using injectives, while computation is freed to use whatever resolution is convenient. The notion is relative to the functor, so each problem gets its own larger supply of test objects.",
+   "modern_lens": "An 'adapted class' of objects for a functor. Model categories generalise it as choosing which replacements may be used to compute a derived functor.",
+   "evidence": [
+    "tohoku_II_02#2",
+    "tohoku_II_02#3",
+    "tohoku_III_01#7",
+    "tohoku_II_02#1"
+   ]
+  },
+  {
+   "name": "Supply acyclic objects through an elementary property and a functorial construction",
+   "trigger": "An abstract vanishing condition is useful but cannot be verified directly, and you need both a concrete sufficient criterion and a guarantee that every object maps into one that meets it. Basis: shown; the motivation for some events is only that they make computation possible.",
+   "guiding_question": "What hands-on property (such as 'every partial datum extends to a global one') forces the vanishing, and can I build such an object around any input by one uniform recipe?",
+   "template": "An abstract acyclicity condition -> a set-level extension property implying it, plus a canonical embedding of any object into objects with that property.",
+   "how": "Flasque and soft sheaves turn vanishing into extendability of sections (III_01#8). The property is then tuned to a family of supports (III_01#9, III_01#10). A product over all points gives a canonical flasque resolution that works for every support family at once (III_01#12). A constant sheaf on an irreducible space is immediately of this kind (III_01#11).",
+   "modern_lens": "A functorial cofibrant or fibrant replacement. The product over points is the resolution produced by the adjunction between the space and its set of points.",
+   "evidence": [
+    "tohoku_III_01#8",
+    "tohoku_III_01#9",
+    "tohoku_III_01#10",
+    "tohoku_III_01#11",
+    "tohoku_III_01#12"
+   ]
+  },
+  {
+   "name": "Make the hard-coded choice a parameter",
+   "trigger": "Several parallel theories differ only in which regions, supports or cases they allow, and each would otherwise be redone separately. Basis: stated (one construction covers the different theories); inferred as a general motive.",
+   "guiding_question": "Which choice is silently fixed in my definition, and what closure properties must a family of choices have for every proof to survive?",
+   "template": "A theory with a fixed restriction -> the same theory indexed by an admissible family, defined by closure axioms, with rules for how the family transforms under change of base.",
+   "how": "An antifilter of closed sets replaces 'all sections' or 'compact supports' (III_01#4, with III_01#5 and III_01#6). An extra axiom marks the well-behaved families (III_01#10). The family is transported to subspaces by the induced, not the trace, family so that the formulas stay true (III_02#4). It is matched across maps by 'adapted' families (III_03#5). The equivariant theory reuses the same parameter (V_04#1).",
+   "modern_lens": "Families of supports became part of the data of compactly supported pushforward in six-operation formalisms.",
+   "evidence": [
+    "tohoku_III_01#4",
+    "tohoku_III_01#6",
+    "tohoku_III_01#10",
+    "tohoku_III_02#4",
+    "tohoku_III_03#5",
+    "tohoku_V_04#1"
+   ]
+  },
+  {
+   "name": "Absorb the extra structure into the objects",
+   "trigger": "Objects carry an additional action or module structure that the general machinery does not see, so it seems to need a new theory. Basis: stated that natural examples carry the action and that the new category keeps the formal properties; shown elsewhere.",
+   "guiding_question": "If I declare the decorated things to be the objects, with structure-preserving maps, do they form a category with the properties my machine needs?",
+   "template": "Objects plus an action or coefficients -> a new category (decorated objects, compatible maps), verified to be exact with enough test objects; optionally re-encoded as plain modules over one enlarged ring.",
+   "how": "Modules over a sheaf of rings (III_01#15), then G-sheaves, their maps and G-modules (V_01#1 to V_01#4) are set up so that the derived-functor move applies verbatim. A skew group ring turns equivariant modules into ordinary modules (V_03#4). Torsors are given the same action to interpret the first cohomology (V_03#3).",
+   "modern_lens": "This is working on a quotient stack [X/G]. Two maps out of the stack give the two spectral sequences.",
+   "evidence": [
+    "tohoku_III_01#15",
+    "tohoku_V_01#1",
+    "tohoku_V_01#2",
+    "tohoku_V_01#3",
+    "tohoku_V_01#4",
+    "tohoku_V_03#3",
+    "tohoku_V_03#4"
+   ]
+  },
+  {
+   "name": "Keep the answer as a family over a base",
+   "trigger": "A construction returns one global value, but you need to compare it across a map, inspect it locally, or compute it point by point. Basis: stated for the Leray term and for local Ext; inferred as a general pattern.",
+   "guiding_question": "Can I produce my invariant region by region over some base, so that it is itself an object on which the theory can run again?",
+   "template": "A global operation on X and a map X -> Y -> an operation returning an object over Y (value on U = the old operation on the preimage of U), then derived.",
+   "how": "Direct image with supports (III_03#4) and its derived version (III_03#6), the invariant sheaf on the quotient (V_01#5) and its higher terms (V_01#6), and the local Ext sheaf (III_05#2). Stalks become computable, and the global answer is recovered as a second step, which is what the next move handles.",
+   "modern_lens": "The relative point of view: invariants of a map rather than of a space, with base change as the compatibility to check.",
+   "evidence": [
+    "tohoku_III_03#4",
+    "tohoku_III_03#6",
+    "tohoku_V_01#5",
+    "tohoku_V_01#6",
+    "tohoku_III_05#2"
+   ]
+  },
+  {
+   "name": "Factor the operation and compose the failures",
+   "trigger": "A complicated invariant is the composite of two simpler operations, and separate ad hoc comparison sequences keep appearing. Basis: stated condition for the composite theorem (II_02#2); inferred that the other events are instances of it.",
+   "guiding_question": "Can my operation be written as G after F, possibly in two different orders, and does F send test objects to G-acyclic ones?",
+   "template": "A composite G∘F with F preserving acyclicity -> a spectral sequence from R^pG(R^qF) to R^(p+q)(G∘F); two factorisations give two sequences for one target.",
+   "how": "The general criterion (II_02#2) yields global-from-local relations: cohomology on Y from that on X (III_03#6), and equivariant cohomology from either the invariant sheaves or the group cohomology (V_01#6, V_04#1). A suitable resolution identifies two such sequences (V_02#3). The method composes the moves 'graded invariant', 'keep the property used' and 'family over a base'.",
+   "modern_lens": "R(G∘F) = RG∘RF in derived categories. The spectral sequence is a filtration of that single identity.",
+   "evidence": [
+    "tohoku_II_02#2",
+    "tohoku_III_03#6",
+    "tohoku_V_01#6",
+    "tohoku_V_04#1",
+    "tohoku_V_02#3"
+   ]
+  },
+  {
+   "name": "Raise the input and the output one level",
+   "trigger": "You need to treat a whole complex of inputs, or compare the auxiliary devices attached to inputs, while the theory only speaks of single objects and single results. Basis: stated for comparing spectral sequences functorially and for independence of choices.",
+   "guiding_question": "What if the input is a complex instead of an object, and the output is a whole comparison device that is natural in the input?",
+   "template": "An operation on objects -> an operation on complexes (resolved as double complexes), valued in spectral sequences that form a functor.",
+   "how": "Spectral sequences become values of a functor (II_01#6). A precise notion of injective resolution of a complex (II_02#4) gives hyperhomology independent of choices, with two spectral sequences (II_02#5). The one-object derived functors are recovered as a special case.",
+   "modern_lens": "Derived categories make complexes the basic objects, so hyperhomology is just the derived functor.",
+   "evidence": [
+    "tohoku_II_01#6",
+    "tohoku_II_02#4",
+    "tohoku_II_02#5"
+   ]
+  },
+  {
+   "name": "Represent a part as an object of the whole",
+   "trigger": "Data living on a part (a subregion, a single local section) must enter exact relations or serve as a building block, but it lives in a different world from the global objects. Basis: stated for generators and the limit formula; unstated for extension by zero from a closed part.",
+   "guiding_question": "What global object is zero outside the part and behaves like my data on it, so that maps from it or sequences with it say what I want?",
+   "template": "An object on a part U -> its extension by zero in the ambient category; maps out of the basic ones are elements over U, and together they generate everything.",
+   "how": "O_U makes maps equal to sections over U and provides generators (III_01#16). F^Y gives a short exact sequence and hence relative cohomology (III_02#3). Systems of generators reduce a general object to finitely generated pieces and an induction (III_02#5). A_U expresses sections with supports as a limit (V_04#2).",
+   "modern_lens": "These are the adjoint functors of an open-closed decomposition (recollement). O_U is a representing object, as in the Yoneda lemma.",
+   "evidence": [
+    "tohoku_III_01#16",
+    "tohoku_III_02#3",
+    "tohoku_III_02#5",
+    "tohoku_V_04#2"
+   ]
+  },
+  {
+   "name": "Remove auxiliary choices by passing to the limit",
+   "trigger": "A computable invariant depends on a chosen decomposition or cover, so it is not yet an invariant of the thing itself. Basis: stated for equivariant covers; shown for ordinary Cech cohomology.",
+   "guiding_question": "What did I have to choose, are the choices ordered by refinement, and do the refinement maps depend on anything further?",
+   "template": "An invariant I(U) for each auxiliary choice U, with canonical refinement maps -> the direct limit over choices, plus a comparison map to the intrinsic theory.",
+   "how": "Cech groups are limits over covers (III_03#7) and over equivariant covers (V_03#2), each with a spectral sequence comparing them to derived-functor cohomology. An intersection cover provides one refinement that serves finitely many at once, which drives an induction (III_04#4).",
+   "modern_lens": "Hypercoverings: refining higher overlaps too makes the limit agree with the intrinsic theory in general.",
+   "evidence": [
+    "tohoku_III_03#7",
+    "tohoku_V_03#2",
+    "tohoku_III_04#4"
+   ]
+  },
+  {
+   "name": "Name the exact hypothesis that makes the step work",
+   "trigger": "A canonical comparison map or induction works in familiar cases, but the familiar hypothesis is too strong, fails in the new setting, or is only partly used. Basis: shown for the finiteness conditions; stated for quasi-compactness and Zariski spaces.",
+   "guiding_question": "At which line of the proof is the hypothesis used, and what is the weakest local or combinatorial condition that gives that line?",
+   "template": "A theorem under a strong hypothesis -> a named condition matched to each conclusion (one for injectivity, a stronger one for bijectivity, one for the induction), stated locally and then globalised.",
+   "how": "Finite type gives a monomorphism and a finite presentation gives an isomorphism (III_04#1, III_04#2, III_04#3, III_05#1). Compactness is separated from the Hausdorff condition (III_04#5). A descending chain condition and a chain-length dimension give a vanishing bound by induction (III_03#1, III_03#2, III_03#3). Finite stabilisers with a separating neighbourhood reduce a group action to its local finite model (V_02#1).",
+   "modern_lens": "Finiteness conditions can be phrased intrinsically as compactness of objects: maps out of them commute with filtered colimits.",
+   "evidence": [
+    "tohoku_III_04#1",
+    "tohoku_III_04#2",
+    "tohoku_III_04#3",
+    "tohoku_III_05#1",
+    "tohoku_III_04#5",
+    "tohoku_III_03#1",
+    "tohoku_III_03#2",
+    "tohoku_III_03#3",
+    "tohoku_V_02#1"
+   ]
+  },
+  {
+   "name": "Turn an existence question into an obstruction class",
+   "trigger": "You ask whether a structure lifts or reduces to a more refined one, and checking case by case gives only yes or no, or needs extra hypotheses. Basis: shown; the aim of dropping a hypothesis is stated for the coboundary element.",
+   "guiding_question": "Is there a functorial element, living in a computable group or set, that vanishes exactly when the lift exists?",
+   "template": "An extension or twisted morphism of structures and an object over the quotient -> a class d(E) that is trivial exactly when E lifts or reduces.",
+   "how": "A crossed homomorphism yields a torsor class that measures reduction of the structure group, and in the holomorphic case existence of a connection (III_02#1). A central extension yields a second-degree class that measures liftability, turning surjectivity into a vanishing statement (III_02#2).",
+   "modern_lens": "These are connecting maps in a fibre sequence of classifying objects (gerbes for the second-degree class).",
+   "evidence": [
+    "tohoku_III_02#1",
+    "tohoku_III_02#2"
+   ]
+  },
+  {
+   "name": "Compute up to a class of negligible objects",
+   "trigger": "A statement fails only by error terms of a recognisable kind that you do not care about, and no uniform coefficient assumption removes them. Basis: stated for torsion modulo certain primes; the second event is only indirect support.",
+   "guiding_question": "Is there a class of objects closed under subobjects, quotients and extensions such that my claim is true once they are treated as zero?",
+   "template": "An exact-sequence argument plus a thick class C -> the same conclusions modulo C (isomorphisms up to C, or a proof that a term lies in C).",
+   "how": "Reducing spectral sequences modulo torsion at the primes dividing the stabiliser orders compares equivariant cohomology with that of the quotient, without assuming a coefficient field (V_02#2). Generators and induction show that derived values lie in a thick subcategory, which gives a vanishing result (III_02#5).",
+   "modern_lens": "Quotient (localised) categories make 'isomorphism modulo C' a literal isomorphism.",
+   "evidence": [
+    "tohoku_V_02#2",
+    "tohoku_III_02#5"
+   ]
+  }
+ ]
+}

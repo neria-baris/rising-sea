@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_06#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 46,
+ "term": "filtration de Hodge de H^i(U, C)",
+ "move": "Replace the defining model of a filtration by a filtered-equivalent model whose terms are explicit, then impose vanishing so that filtration levels are read directly on representatives.",
+ "guiding_question": "Is there another model of my object, equivalent to the defining one as a filtered object, in which the filtration level can be read directly from a representative?",
+ "situation": "Let X be a smooth complex projective variety and Y ⊂ X a smooth ample hypersurface, with open complement U = X \\ Y. The cohomology H^i(U, C) is well understood when X is projective space: classes are represented by rational differential forms whose poles lie along Y, and the order of the pole indicates the level of a class. In general, however, the known canonical construction for the pair (X, Y) is defined on hypercohomology of complexes of forms. It assigns a level to each class but does not say which explicit form represents a class of a given level. Pole order produces explicit representatives, yet on its own it does not obviously produce the level. The target is to describe the primitive (vanishing) cohomology of Y in terms of U. What is missing is a notion P: a filtration on the cohomology of U, equivalent to the canonical one as a filtered object, in which the level of a class can be read directly from a representative. Such a notion would decide when a primitive class of Y has a given level, by checking whether it is the residue of a form on U with bounded pole order.",
+ "forbidden_terms": [
+  "Hodge filtration",
+  "filtration de Hodge",
+  "Hodge",
+  "logarithmic",
+  "log poles",
+  "Ω^p(log Y)",
+  "spectral sequence"
+ ],
+ "reference": "For X smooth projective and Y a simple normal crossings divisor with U = X \\ Y, the filtration F^p H^i(U, C) is the abutment of the spectral sequence E_1^{p,q} = H^q(X, Ω^p_X(log Y)) ⇒ H^{p+q}(U, C), induced by the stupid filtration of the logarithmic de Rham complex Ω^•_X(log Y). This spectral sequence degenerates at E_1.",
+ "examples": [
+  "X = P^1, Y = {0, ∞}: U = C^*, where F^1 H^1(U, C) is one-dimensional, spanned by dz/z.",
+  "X = P^1, Y = {0, 1, ∞}: U = P^1 minus three points, where F^1 H^1(U, C) equals all of H^1(U, C), which has dimension 2.",
+  "X = a smooth projective curve E of genus 1, Y = {p}: U = E minus a point, where F^1 H^1(U, C) has dimension 1 and H^1(U, C) has dimension 2.",
+  "X = P^1, Y = ∅: U = P^1, where H^1(U, C) = 0 and there is nothing to filter."
+ ],
+ "nonexamples": [
+  "The trivial filtration on H^1(C^*, C) with F^0 = H^1 and F^1 = 0: F^1 must be one-dimensional, since H^0(P^1, Ω^1(log{0, ∞})) is one-dimensional.",
+  "The filtration on H^1(E minus a point, C) with F^1 = 0: H^0(E, Ω^1(p)) has dimension 1, so F^1 cannot vanish."
+ ],
+ "old_notion": "",
+ "leak": []
+}

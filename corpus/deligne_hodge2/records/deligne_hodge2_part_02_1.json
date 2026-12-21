@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge2_part_02#1",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 9,
+ "term": "catégorie s/' (objets à trois filtrations opposées)",
+ "move": "Restrict to objects whose structures are in general position, so that every structure-preserving map becomes automatically strict and the category abelian.",
+ "guiding_question": "What rigidity condition on objects would make every morphism behave well for free?",
+ "situation": "We study linear-algebra invariants attached to smooth complex varieties: their cohomology groups, and the residue and Gysin maps that geometry induces between them. In the model case these maps are well understood, and their kernels and cokernels behave as expected. The aim is a framework in which such invariants form an abelian category, so that cohomology of complexes and exactness arguments can be carried out inside it, with every morphism strict and the associated graded functors exact. The obstacle is that the natural category of objects carrying the relevant extra structure, with morphisms preserving that structure, is only additive, so kernels and cokernels of its morphisms need not behave as required. One expects that a notion P imposed on the objects would force every morphism to respect the structure automatically. The task is to identify such a notion P, show that it yields the desired abelian structure, and verify exactness of the graded pieces.",
+ "forbidden_terms": [
+  "opposite filtrations",
+  "opposed filtrations",
+  "three filtrations",
+  "triple filtration",
+  "Hodge structure",
+  "s/'",
+  "catégorie s/'"
+ ],
+ "reference": "An object of this category is an object of an abelian category A equipped with three mutually opposite filtrations W, F and F̄, meaning the filtrations are related by the opposition condition of Deligne's splitting theory. A morphism is a morphism of A that is compatible with W, F and F̄ simultaneously.",
+ "examples": [
+  "A pure Hodge structure of weight k, with W concentrated in a single weight and F, F̄ opposed via the Hodge decomposition.",
+  "The cohomology H^n(X) of a smooth complex projective variety X, with its weight filtration, Hodge filtration and conjugate filtration.",
+  "The zero object with all three filtrations equal to zero.",
+  "A direct sum of two objects, each carrying opposed triples of filtrations, with the summed triple."
+ ],
+ "nonexamples": [
+  "A vector space with a single filtration F and no third filtration F̄ (only the filtered data, without the opposition).",
+  "A one-dimensional space with F and F̄ both equal to the full filtration, which is not opposed.",
+  "An object with a weight filtration W and a filtration F that are opposed, but with no filtration F̄ supplied."
+ ],
+ "old_notion": "Bifiltered objects of an abelian category, which form only an additive category in which Gr functors need not be exact.",
+ "leak": []
+}

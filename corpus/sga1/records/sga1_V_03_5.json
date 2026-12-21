@@ -1,0 +1,34 @@
+{
+ "id": "sga1_V_03#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": "120",
+ "term": "groupoïde fondamental",
+ "move": "Instead of choosing one of many non-canonically equivalent data, keep the category of all of them and their isomorphisms.",
+ "guiding_question": "Which part of my construction depends on a choice that is unique only up to non-unique isomorphism, and what happens if I keep all choices at once?",
+ "situation": "Let C be a Galois category of finite covers, as in étale theory. For a topological space, one fixes base points, identifies homotopy classes of paths between them with isomorphisms, and obtains a structure that records every base point at once. For C, we only have a group attached to each choice of base point, and that group depends on the choice. Identifying two such groups requires an isomorphism, which is itself determined only up to inner automorphism, so no canonical comparison exists. The guiding question is which choices enter the construction and what happens when all of them are kept together. One wants a description of C that does not depend on any single choice, and that turns exact functors out of C into maps compatible with composition. What is missing is a notion P that gathers all these choices and their comparison isomorphisms into one object, while still recovering the original group when restricted to a single choice.",
+ "forbidden_terms": [
+  "groupoïde fondamental",
+  "fundamental groupoid",
+  "groupoid",
+  "groupoïde",
+  "fundamental functor",
+  "fibre functor",
+  "groupoïde connexe"
+ ],
+ "reference": "The fundamental groupoid of a Galois category C is the category Γ whose objects are the fundamental functors on C (exact faithful functors from C to the category of finite sets) and whose morphisms are natural isomorphisms between them. It is a connected groupoid, since any two fundamental functors on C are isomorphic.",
+ "examples": [
+  "The Galois category of finite étale covers of a connected scheme X: its fundamental groupoid has automorphism group at a base point equal to the étale fundamental group of X.",
+  "The category of finite sets, a trivial Galois category: its fundamental groupoid has all automorphism groups trivial.",
+  "The category of finite continuous G-sets for a profinite group G: its fundamental groupoid has automorphism group G at any fundamental functor.",
+  "The category of finite covers of a path-connected, locally nice topological space: its fundamental groupoid is the topological fundamental groupoid of that space."
+ ],
+ "nonexamples": [
+  "The automorphism group of a single fundamental functor, with no other fundamental functors and no isomorphisms between them.",
+  "A two-object category with no morphism between its objects, which is not connected.",
+  "The category of finite-dimensional vector spaces over a field, which is not a Galois category, so the construction does not apply to it."
+ ],
+ "old_notion": "The fundamental group π1(C, F) attached to one chosen fundamental functor F, which is well defined only up to inner automorphism.",
+ "leak": []
+}

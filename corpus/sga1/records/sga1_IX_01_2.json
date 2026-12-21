@@ -1,0 +1,35 @@
+{
+ "id": "sga1_IX_01#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_IX",
+ "page": 195,
+ "term": "submersif",
+ "move": "Isolate the single consequence of a strong hypothesis that the proof uses and promote it to the hypothesis.",
+ "guiding_question": "Which one consequence of my hypothesis does the proof really consume, and what larger class of maps has exactly that consequence?",
+ "situation": "Let S be a base scheme and consider étale S-schemes. The aim is to descend morphisms between them along a morphism of base schemes g: S′ → S, as a first step toward exactness properties of the fibred category. The descent results available so far assume that g is faithfully flat and quasi-compact, and these hypotheses are the tools used to glue étale objects over a covering. The model is topological gluing along a map from a source space to a target space. Yet the coverings one needs most, such as normalisations in van Kampen arguments, are proper but not flat, so the flatness hypothesis excludes exactly the cases of interest. For étale objects, flatness appears to be more than the argument requires. Reducing morphisms of étale schemes to open subsets of a fibre product turns descent into a question about open sets alone. One is trying to prove that open subsets of S form an exact diagram with those of S′ and S′′, which would yield descent for flat and proper coverings at once. What is missing is a notion P, weaker than flatness, that the covering g may satisfy so that this gluing of open sets works.",
+ "forbidden_terms": [
+  "submersif",
+  "submersive",
+  "submersion",
+  "quotient topology",
+  "quotient map",
+  "surjective",
+  "surjection",
+  "quotient"
+ ],
+ "reference": "A morphism g: S′ → S is submersive if it is surjective and S carries the quotient topology from S′. Equivalently, a subset U of S is open exactly when its preimage g⁻¹(U) is open in S′.",
+ "examples": [
+  "The identity morphism S → S of any scheme.",
+  "Spec k′ → Spec k for a finite field extension k ⊂ k′, which is surjective and finite.",
+  "A normalisation of a nodal curve, which is proper and surjective.",
+  "The disjoint union of an open cover ⊔ Uᵢ → X, which is surjective and open."
+ ],
+ "nonexamples": [
+  "An open immersion U → X of a proper open subscheme, which is not surjective.",
+  "A closed immersion Spec k → A¹_k of a closed point, which is not surjective.",
+  "Spec K → Spec R for a discrete valuation ring R with fraction field K, whose image is only the generic point."
+ ],
+ "old_notion": "Faithfully flat quasi-compact morphisms, the hypothesis under which the descent results of the earlier exposé were stated.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_20#8",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 167,
+ "term": "structures de Chevalley (axiomes Sch.1-3)",
+ "move": "Axiomatize an older construction using only the properties the new theory can verify, and prove the correspondence both ways.",
+ "guiding_question": "Which minimal axioms on the local data let me rebuild the older objects inside my new framework, and which old hypotheses then turn out unnecessary?",
+ "situation": "A classical construction builds geometric objects from families of local rings lying inside one fixed field of rational functions over a base field. The model example is a family of local rings of an algebraic variety, each local ring sitting in that field and the whole family covered by finitely many affine pieces. The older theory works only in this rigid setting: the field is fixed in advance, the rings are finitely generated over a base field, and the framework cannot accommodate nilpotent elements, reducible objects, or general base rings. The goal is to show that the older theory is exactly the integral, noetherian special case of a broader framework in which the ground field is not fixed. What is missing is a notion P: a property of a family of local subrings of a field that depends only on the local rings themselves, not on any ambient ground field, and that is strong enough to rebuild every older object inside the new framework. One must determine which minimal requirements on the local data suffice, and then check which of the old hypotheses become unnecessary once P is in place.",
+ "forbidden_terms": [
+  "Chevalley structure",
+  "Chevalley structures",
+  "structure de Chevalley",
+  "structures de Chevalley",
+  "Chevalley",
+  "Chevalley's schemes",
+  "Sch.1",
+  "Sch.2"
+ ],
+ "reference": "An abstract Chevalley structure on a set X' of subrings of a field R is a set of local subrings of R satisfying three axioms. (Sch.1) Each member of X' has fraction field R. (Sch.2) X' is covered by finitely many noetherian subrings of R, and any two of them have a finitely generated compositum. (Sch.3) Two elements of X' that are related (each dominating the other, in the sense of the source) are equal. Such a structure determines an integral scheme whose local rings are the elements of X'.",
+ "examples": [
+  "Z_(p) inside Q, as a one-point set X' with fraction field Q, covered by itself, which is noetherian.",
+  "The local rings k[t]_(p) and k[t]_(t-a) inside k(t), for distinct points, covered by finitely many noetherian rings with finitely generated pairwise compositums.",
+  "The local rings of the affine line over a field k inside k(t), with fraction field k(t) at each point.",
+  "The local rings Z_(p) and Z_(q) inside Q, for distinct primes p and q, with finitely generated compositum."
+ ],
+ "nonexamples": [
+  "Z_(p) regarded inside Q(x), since its fraction field Q is a proper subfield of Q(x).",
+  "The family of all valuation rings of k(x,y) containing k, since no finite family of noetherian subrings covers it.",
+  "A set of local subrings whose pairwise compositum is not finitely generated, such as a family of non-noetherian local rings of a surface."
+ ],
+ "old_notion": "The earlier notion of a family of local rings inside a fixed function field, finitely generated over a base field, covered by finitely many affine pieces.",
+ "leak": []
+}

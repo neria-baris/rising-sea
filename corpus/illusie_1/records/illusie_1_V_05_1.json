@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_05#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 309,
+ "term": "flèche de contraction",
+ "move": "Lift every canonical arrow in a construction to the structured category and read its effect on the constituents.",
+ "guiding_question": "Are the canonical maps that define my invariant compatible with the extra structure, and what do they look like piece by piece?",
+ "situation": "Let E be a filtered complex whose graded pieces are perfect, over a base scheme X. One wants an invariant cl(E) in the filtered derived setting that is additive along short exact sequences of filtered complexes, so that cl(E) = cl(E') + cl(E'') when E' and E'' are its subquotients. In the simplest case, a locally free sheaf V paired with its dual, a natural map into the structure sheaf applied to an endomorphism yields the ordinary trace, and this is the model to imitate. The target is to build the analogous trace for filtered complexes and prove additivity. The canonical maps that define cl(E) live in the unfiltered derived category, so applied to E alone they say nothing about E' and E''. One needs a notion P: a rule attaching to two filtered objects a morphism of filtered complexes that respects the filtrations and descends to the filtered derived category. Which maps built from the internal structure of filtered complexes satisfy P, and what do they look like on each graded piece?",
+ "forbidden_terms": [
+  "contraction",
+  "contraction map",
+  "contraction morphism",
+  "flèche de contraction",
+  "evaluation map",
+  "tensor-hom adjunction"
+ ],
+ "reference": "For filtered (or graded) complexes L and M, the map L ⊗ Hom'(L,M) → M sending x ⊗ f to f(x), where Hom' is the internal Hom of filtered (graded) complexes with its induced filtration, is called the filtered (graded) contraction map. It is a morphism of filtered (graded) complexes, and it therefore induces a morphism in the filtered derived category D_F(A) (resp. the graded derived category D_G(A)).",
+ "examples": [
+  "L a filtered complex of finitely generated free modules, M the base ring with the trivial filtration.",
+  "L and M graded complexes with L of finite free modules in each degree, using the graded internal Hom.",
+  "L = M a filtered complex of finite free modules, paired with its identity endomorphism.",
+  "L a filtered complex of finite free modules and M an arbitrary filtered complex."
+ ],
+ "nonexamples": [
+  "Unfiltered complexes L and M, where the map is only defined in the unfiltered derived category.",
+  "A filtered L and M where Hom is taken without the induced filtration, so the map need not respect filtrations.",
+  "A map defined only on the associated graded pieces, not on the filtered complexes themselves."
+ ],
+ "old_notion": "The unfiltered contraction map on the derived category of the base, which ignores filtrations.",
+ "leak": []
+}

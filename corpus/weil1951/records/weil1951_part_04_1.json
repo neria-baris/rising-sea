@@ -1,0 +1,35 @@
+{
+ "id": "weil1951_part_04#1",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 25,
+ "term": "corps d'inertie et corps de décomposition de v dans Ω relativement à k",
+ "move": "Define a global invariant as the intersection of the global object with a canonical local object, so that finiteness is no longer needed.",
+ "guiding_question": "Which of my definitions rest on finiteness, and can they be re-expressed by comparing with a completed local model?",
+ "situation": "Let k be a number field and let Ω/k be a Galois extension, possibly infinite, such as a union of an increasing family of finite abelian extensions. For a finite Galois extension, the behavior of a prime of k in Ω is recorded by the prime ideals of Ω lying over it, their ramification indices, and their residue degrees. These numbers supply the local factors needed to express Hecke L-functions attached to Ω. In an infinite extension these numerical invariants have no direct meaning, since there are typically infinitely many primes of Ω above a given prime, and no finite product of local data is available. What one is trying to build is a way to attach to a fixed place v of k a canonical subfield of Ω that captures how v behaves inside Ω, so that the local Galois group at v can be identified with a subgroup of the global Galois group. The model case is a finite Galois extension of number fields, where the relevant subfields are determined by prime ideal data. What is missing is a notion P that defines these subfields for an arbitrary Galois extension, using only local information at v together with Ω itself, and that reduces to the classical picture when Ω is finite over k.",
+ "forbidden_terms": [
+  "inertia field",
+  "decomposition field",
+  "corps d'inertie",
+  "corps de décomposition",
+  "inertia",
+  "decomposition",
+  "inertie",
+  "décomposition"
+ ],
+ "reference": "Let Ω/k be a Galois extension of a field k (not necessarily finite), let v be a place of k with completion k_v, and let Ω_v be a completion of an algebraic closure of Ω at a place above v, so that k_v lies in Ω_v. The decomposition field of v in Ω/k is Ω ∩ k_v, and the inertia field of v in Ω/k is Ω ∩ k_v^{nr}, where k_v^{nr} is the maximal unramified extension of k_v inside Ω_v.",
+ "examples": [
+  "Q(i)/Q at the prime 3 (inert): the decomposition field is Q and the inertia field is Q(i).",
+  "Q(i)/Q at the prime 2 (totally ramified): both the decomposition field and the inertia field are Q.",
+  "Q(√-7)/Q at the prime 2 (split): both the decomposition field and the inertia field equal Q(√-7).",
+  "Q(ζ_7)/Q at the prime 2 (unramified, decomposition group of order 3): the decomposition field is Q(√-7) and the inertia field is Q(ζ_7)."
+ ],
+ "nonexamples": [
+  "Q(i)/Q at 3, with Q(i) proposed as the decomposition field: Q(i) is the inertia field, while the decomposition field is Q.",
+  "Q(√5)/Q at 5, with Q(√5) proposed as the inertia field: 5 ramifies, so the inertia field is Q.",
+  "The completion Q_3 proposed as a subfield of Ω = Q(i): Q_3 is not contained in the global field Q(i)."
+ ],
+ "old_notion": "Definitions via prime ideals of Ω over v, using ramification indices and residue degrees, which require Ω/k to be finite.",
+ "leak": []
+}

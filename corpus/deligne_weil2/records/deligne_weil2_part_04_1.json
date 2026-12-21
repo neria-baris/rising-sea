@@ -1,0 +1,32 @@
+{
+ "id": "deligne_weil2_part_04#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 30,
+ "term": "filtration M (filtration de monodromie)",
+ "move": "Extract the choice-independent filtration from a non-canonical splitting and characterize it by its properties.",
+ "guiding_question": "My structure splits only after a choice: which coarser filtration is the same for all choices, and what properties determine it?",
+ "situation": "Let V be an object of an abelian category, equipped with an endomorphism N whose iterates eventually vanish. Over a field of characteristic zero, the standard model is a single Jordan block: a vector space on which N moves basis vectors one step down a chain until they die. Lie-theoretic structure also attaches to such an N a grading of V adapted to it, obtained by choosing a compatible triple of operators. However, every such choice is arbitrary. Different choices give different gradings of V, and nothing in the existing setup selects one. In the geometric situation of a degenerating family, the operator N at a puncture records how the fibre degenerates, and one wants to compare this with the weights of Frobenius acting on the cohomology at that puncture. For this comparison one needs a filtration of V that is attached to N alone, depends on no auxiliary data, and interacts predictably with how N moves between its pieces. The problem is to identify a notion P that singles out exactly such a filtration, to prove that it exists and is unique for every pair (V, N), and to show that it is compatible with the strictness of N and with the decomposition of the graded pieces into primitive parts. What is missing is a characterization of P by properties that determine it uniquely, without reference to any choice.",
+ "forbidden_terms": [
+  "monodromy filtration",
+  "filtration de monodromie",
+  "monodromy",
+  "monodromie",
+  "filtration M",
+  "weight filtration"
+ ],
+ "reference": "For a nilpotent endomorphism N of an object V of an abelian category, there exists a unique finite increasing filtration M of V such that N^k maps M_i into M_{i-2k} for all k and i, and N^i induces an isomorphism Gr_i V to Gr_{-i} V for every i ≥ 0, where Gr_i V = M_i / M_{i-1}. The filtration is determined by these two conditions alone, so it is canonical and independent of any choice of sl2-triple.",
+ "examples": [
+  "A two-dimensional vector space with N a single Jordan block of size 2: graded pieces in degrees -1 and 1, each of dimension 1.",
+  "A three-dimensional Jordan block: graded pieces in degrees -2, 0 and 2, each of dimension 1.",
+  "A direct sum of a size-1 zero block and a size-2 Jordan block: graded pieces in degrees -1, 0 and 1, each of dimension 1.",
+  "The zero endomorphism on a nonzero V: the filtration is concentrated in degree 0, so Gr_0 V equals V."
+ ],
+ "nonexamples": [
+  "A size-3 Jordan block with the two-step filtration whose bottom step is ker N and top step is V: N maps the top step V into a space larger than the bottom step ker N.",
+  "A size-2 Jordan block with the one-step filtration M_0 = V: N does not map M_0 into M_{-2} = 0, since N is nonzero."
+ ],
+ "old_notion": "A grading of V by the eigenvalues of h from an sl2-triple, which depends on a choice of triple and is therefore not canonical.",
+ "leak": []
+}

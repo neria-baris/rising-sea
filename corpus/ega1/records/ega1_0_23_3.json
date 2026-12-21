@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_23#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 192,
+ "term": "complété d'un Ο_X-Module cohérent le long d'une partie fermée X'",
+ "move": "Remove the dependence on a choice by taking the limit over all admissible choices, then compute with any cofinal subfamily.",
+ "guiding_question": "Does my construction depend on a representative of a condition? Can I take the limit over all representatives and then show that any one sequence suffices?",
+ "situation": "Let X be a locally noetherian prescheme, X' a closed subset of X, and F' a coherent module on X'. Attached to F' one would like a canonical sheaf on X' that records its behaviour along X' to every finite order at once, depends on no auxiliary choice, and comes with a natural map from F' into it. For a model, take X = Spec A with A noetherian, X' = V(a), and F' given by a finite A-module M. The expansion of M in powers of a, seen as a sheaf on V(a), is the object one wants. The difficulty is that X' is only a closed set. It carries no preferred ideal, and restricting to one fixed scheme structure on X' loses information of higher order, so any answer seems to depend on a chosen ideal. Many ideals cut out X', and they form a filtered family. The open question is how to build a notion P from this family so that it is independent of choices, functorial in F', and still computable in practice. What is missing is a notion P that turns the whole family of defining ideals into one well-defined object, with the expected functoriality and a comparison map back to F' itself.",
+ "forbidden_terms": [
+  "completed",
+  "completion",
+  "complété",
+  "complétion",
+  "formal completion",
+  "inverse limit"
+ ],
+ "reference": "For a closed subset X' of a locally noetherian prescheme X and a coherent module F' on X', the completion of F' along X' is the restriction to X' of the projective limit of the sheaves F' ⊗ (O_X/I), taken over the coherent ideals I of O_X whose support lies in X'. This limit is canonical, additive in F', and comes with a canonical map from F' to it.",
+ "examples": [
+  "O_X on Spec k[t] along V(t): the power-series ring k[[t]], viewed as a module on the closed point.",
+  "A coherent module F' = A/a on X = Spec A along V(a): the completion is A/a itself, since the limit stabilises immediately.",
+  "O_X on Spec Z along V(p): the p-adic integers Z_p, viewed as a module on the closed point Spec F_p.",
+  "A finite A-module M on Spec A along V(a) for A noetherian: the a-adic completion of M, a module over the completion of A."
+ ],
+ "nonexamples": [
+  "The restriction of F to X' for a single fixed ideal I, namely F ⊗ O_X/I: on Spec k[t] along V(t), using I = (t^2), it gives k[t]/(t^2) and loses all higher-order terms.",
+  "The localisation of F at a point of X': it keeps the stalk but does not record the behaviour along the closed set X' to all orders.",
+  "The module F itself on X when X' is a proper closed subset: it does not live on X' and has no comparison with the limit over ideals cutting out X'."
+ ],
+ "old_notion": "The restriction of F to X' using one fixed defining ideal, which depends on the choice of ideal and loses higher-order information.",
+ "leak": []
+}

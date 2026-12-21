@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_V_01#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 278,
+ "term": "DF(A) (catégorie dérivée filtrée)",
+ "move": "Enrich the objects with the extra structure first and only then localize, declaring equivalences to be those seen by the invariants of that structure.",
+ "guiding_question": "If I must pass to a quotient or localization, which structure do I need to add before doing so, so that it is not lost?",
+ "situation": "Consider the ordinary derived category D(A) of an abelian category A, as developed in Verdier's and Hartshorne's seminars. Complexes are identified up to quasi-isomorphism, and derived Hom groups, tensor products and traces are available there. Suppose the objects also carry a finite chain of subcomplexes, and that this chain is data one must keep. Passing to D(A) discards the chain, so a trace argument that depends on it cannot be run, since a diagram of triangles in D(A) records too little. One wants a home for such chained complexes where derived Hom, tensor product and traces exist, and where these operations can be compared with their versions on the successive quotients of the chain. A natural plan is to invert some class of maps and rerun the theory of triangles on the result, but inverting maps naively erases the chain. Everything one must compute, including perfectness and the traces, is determined by the successive quotients. Assume A has enough injectives. What notion P should be attached to the chained objects before one inverts maps or passes to a quotient, so that the chain survives? A candidate must reduce to D(A) after forgetting the chain.",
+ "forbidden_terms": [
+  "DF(A)",
+  "filtered derived category",
+  "catégorie dérivée filtrée",
+  "filtered",
+  "filtration",
+  "localization"
+ ],
+ "reference": "Let A be an abelian category. The filtered derived category DF(A) is the localization of the category of complexes of objects of A equipped with finite filtrations, at the morphisms that induce quasi-isomorphisms on the associated graded complexes.",
+ "examples": [
+  "A finitely filtered complex whose successive quotients are acyclic, which becomes a zero object in DF(A).",
+  "A complex with the trivial one-step filtration, which gives back the ordinary complex in DF(A).",
+  "A short exact sequence of complexes with split graded pieces, viewed as an object of DF(A)."
+ ],
+ "nonexamples": [
+  "The ordinary derived category D(A), which forgets the filtration and cannot see whether a quasi-isomorphism is graded.",
+  "The category of finitely filtered complexes before any inversion, where graded quasi-isomorphisms are not invertible.",
+  "The category obtained by inverting only maps that are quasi-isomorphisms on the underlying complexes, which is too weak to control the graded pieces."
+ ],
+ "old_notion": "The ordinary derived category D(A), which forgets the filtration.",
+ "leak": []
+}

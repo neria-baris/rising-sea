@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.17070_part_02#1",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 9,
+ "term": "minimal relations for A",
+ "move": "Replace a chosen generating set by the set of minimal elements, which is determined by the object itself.",
+ "guiding_question": "Is there a canonical minimal set of generators or obstructions, so that my statements stop depending on a presentation?",
+ "situation": "Let A be a finite-dimensional algebra over a field K, presented as the path algebra of a finite quiver Q modulo a two-sided ideal I that is spanned by paths, so that A is monomial. Consider the model case K[x]/(x^3). Here the ideal contains every power x^m with m at least 3, yet the cube x^3 alone describes it completely. The goal is to describe such a monomial algebra by canonical combinatorial data, so that cycles built from its vanishing paths can be counted and the classification of Lu and Zhu can be stated for it. The obstacle is that an ideal admits many descriptions by chosen sets of paths that generate it, and any condition phrased in terms of one such chosen set depends on that choice. One must therefore find a notion P attached to the path ideal that selects a collection of paths without reference to any chosen presentation, and that reproduces the cube x^3 in the model case. Known results describe the algebra through cycles of such paths, but those statements are currently phrased in terms of a fixed presentation. What is missing is a choice-free way to select the paths that carry the combinatorial content of I.",
+ "forbidden_terms": [
+  "minimal relations",
+  "minimal relation",
+  "relations minimales",
+  "minimal",
+  "subpath order",
+  "minimal generating set"
+ ],
+ "reference": "For a monomial algebra A = KQ/I, a path p is a minimal relation for A if p lies in I and no proper nontrivial subpath of p lies in I. The set R of minimal relations is the unique minimal set of paths generating I, and it does not depend on any choice of generators.",
+ "examples": [
+  "K[x]/(x^3), where I = (x^3) and the path x^3 is the only minimal relation.",
+  "Quiver 1 -a-> 2 -b-> 3 with I = (ab), where the single minimal relation is ab.",
+  "Quiver 1 -a-> 2 -b-> 3 -c-> 4 with I = (ab, bc, abc), where the minimal relations are ab and bc, and abc is excluded because it contains ab.",
+  "One loop x at a vertex with I = (x^2), where the minimal relation is x^2."
+ ],
+ "nonexamples": [
+  "The set {x^3, x^4} in K[x]/(x^3): it generates I, but x^4 has the proper subpath x^3 in I, so it is not minimal.",
+  "The path abc in the quiver 1 -a-> 2 -b-> 3 -c-> 4 with I = (ab, bc): abc lies in I but contains ab, so it is not a minimal relation.",
+  "All paths of length at least 3 in K[x]/(x^3): this set generates I but contains x^4, x^5, and so on, each of which has a proper subpath in I."
+ ],
+ "old_notion": "Any chosen finite set of paths generating I, which is not canonical and whose statements depend on the chosen presentation.",
+ "leak": []
+}

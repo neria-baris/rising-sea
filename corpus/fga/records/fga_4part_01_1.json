@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_01#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 2,
+ "term": "foncteur représentable",
+ "move": "Identify an object with the functor of maps into it, so that constructing the object becomes proving a property of a functor that can be written down in advance.",
+ "guiding_question": "Can the thing I want be specified entirely by how all other objects map to it, so that existence becomes a checkable property of that specification?",
+ "situation": "A classification problem asks for a geometric object X such that, for each test object Y in a fixed category, the maps from Y into X describe the families of the classified objects over Y. Known cases include affine schemes and their coordinate algebras, classical group schemes over an arbitrary base, vector bundles, Grassmannians, and projective bundles. In each of these, the object is understood through its points with values in arbitrary test objects, and structures such as group laws or ring operations are defined pointwise on those values. Outside this list, universal problems have been solved one at a time, by explicit construction. It is unclear which general criterion would tell us when a classification problem of this kind is governed by a single object, or how to study such an object through its points before its existence is established. The goal is a general technique that recognises such objects, decides whether they exist, and treats them through their points. What is missing is a notion P, stated purely in terms of maps into candidate objects, that guarantees the classification problem is governed by one object.",
+ "forbidden_terms": [
+  "représentable",
+  "representable",
+  "representability",
+  "foncteur représentable",
+  "representable functor",
+  "represented functor",
+  "Yoneda"
+ ],
+ "reference": "A functor F from a category C to the category of sets is representable if it is isomorphic to a functor of the form h_X = Hom_C(-, X) for some object X of C. Such an X is determined by F up to a unique isomorphism, and is called a representing object of F.",
+ "examples": [
+  "Y ↦ Hom(Y, A^1) on schemes, represented by the affine line Spec Z[t].",
+  "Y ↦ the set of Y-valued points of projective space P^n over Z, represented by P^n_Z.",
+  "Y ↦ Hom(Y, X) for any set X, which is h_X itself, viewed on the category of sets.",
+  "Y ↦ the set of Y-valued points of the group scheme GL_n over Z, represented by GL_n."
+ ],
+ "nonexamples": [
+  "S ↦ the set of isomorphism classes of line bundles on S, which fails to be represented by a scheme without passing to a sheaf quotient.",
+  "S ↦ the set of isomorphism classes of finite étale covers of S, which is not classified by any single scheme in general."
+ ],
+ "old_notion": "Case-by-case construction of universal objects by explicit coordinates or ad hoc gluing, as in the classical constructions of Grassmannians and Picard-type objects.",
+ "leak": []
+}

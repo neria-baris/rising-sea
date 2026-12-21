@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_07#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 212,
+ "term": "catégorie karoubienne",
+ "move": "Complete an object under the operations that its invariant cannot distinguish.",
+ "guiding_question": "Which different inputs give the same output, and what closure of the input removes that ambiguity?",
+ "situation": "Presheaf toposes are built from a small category C by taking set-valued functors on C^op. Different categories can give equivalent toposes, so the topos alone does not determine C. The model case is module theory, where projective modules sit inside free ones as pieces of a larger object and behave much like free modules. The difficulty is that a representable functor and a piece of it cut out by a self-map of an object of C have much the same behaviour in the topos, yet they are not interchangeable as objects of C. The goal is a notion P of a category, expressed only through its objects and morphisms, such that the presheaf topos recovers C up to the relevant equivalence exactly when C has P. What is missing is a criterion on C that tells, without reference to the topos, which such pieces are genuinely present as objects, and which operations on C preserve this criterion. Establish a two-way correspondence between categories with P and finite toposes, and show that the correspondence is compatible with taking these pieces.",
+ "forbidden_terms": [
+  "karoubienne",
+  "Karoubian",
+  "catégorie karoubienne",
+  "projector",
+  "projecteur",
+  "direct factor",
+  "facteurs directs",
+  "idempotent"
+ ],
+ "reference": "A category C is karoubienne (has direct factors) if every idempotent endomorphism e: X → X of every object X of C admits an image, i.e. there exist an object Y and morphisms i: Y → X and p: X → Y with p∘i = id_Y and i∘p = e. Equivalently, every projector in every object of C admits an image in C.",
+ "examples": [
+  "Mod-R, the category of all left modules over a ring R, where idempotents split via images of projections.",
+  "Vect_k, the category of finite-dimensional vector spaces over a field k.",
+  "Set, the category of sets, where the image of any idempotent map is a retract.",
+  "Any abelian category, since every idempotent has a kernel and cokernel that give its image."
+ ],
+ "nonexamples": [
+  "The one-object category whose endomorphism monoid is {1, e} with e² = e and e ≠ 1, since e cannot be factored through the only object.",
+  "The one-object category with endomorphism ring Z × Z, where the idempotent (1, 0) cuts out Z × 0, which is not isomorphic to the object."
+ ],
+ "old_notion": "",
+ "leak": []
+}

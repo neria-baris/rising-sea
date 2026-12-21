@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_03#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 253,
+ "term": "dual de Cartier D(G)",
+ "move": "Unify several parallel classifications by representing them all as maps from the dual of the coefficient object into one universal object.",
+ "guiding_question": "If I have several case-by-case computations for different coefficients, is there a duality that turns them all into Hom from the dual coefficient into one object?",
+ "situation": "Let k be a field and let G be a finite commutative group scheme over k. The torsors H^1(S, G) are currently computed by separate methods. For μ_p, Kummer theory identifies torsors through the Picard scheme. For Z/p, Artin–Schreier theory identifies them through H^1 of the structure sheaf and the Frobenius. The case α_p needs yet another argument. These computations look unrelated, and it is unclear whether the Z/p-covers, which seem to escape the Picard scheme, belong to the same framework as the μ_p-torsors. The model example is character matching for finite groups of multiplicative and constant type, where a coefficient is replaced by an object of matching type and the computation becomes a Hom-set into one fixed target. What one wants is a notion P attached to each finite commutative group scheme G, such that P(G) turns the case-by-case computations into a single Hom-set from P(G) into one object, and such that the Kummer and Artin–Schreier cases both follow from it. What is missing is a construction of P that is functorial, works uniformly over all finite commutative group schemes, and identifies the abelianized fundamental group with a limit of P applied to the finite quotients.",
+ "forbidden_terms": [
+  "Cartier dual",
+  "dual de Cartier",
+  "D(G)",
+  "Cartier",
+  "Hom(G, Gm)",
+  "Gm"
+ ],
+ "reference": "For a finite commutative group scheme G over a field k, its Cartier dual D(G) is the group scheme over k representing the functor S ↦ Hom_{S-groups}(G_S, G_{m,S}) on k-schemes S. Its coordinate ring is the k-linear dual of the coordinate ring of G, with the dual Hopf structure. The construction is defined only for commutative G, since Hom into G_m is a group only when the source is commutative.",
+ "examples": [
+  "μ_p over a field of characteristic p, whose Cartier dual is the constant group Z/p.",
+  "The constant group Z/n over any k, whose Cartier dual is μ_n.",
+  "α_p over a field of characteristic p, which is isomorphic to its own Cartier dual.",
+  "μ_n over k with n invertible, whose Cartier dual is Z/n."
+ ],
+ "nonexamples": [
+  "G_a, the additive group: it is not finite, so Hom into G_m does not give a finite object.",
+  "The character group of the k-points of α_p, which is trivial and loses the infinitesimal information that the true dual of α_p retains.",
+  "The constant symmetric group S_3: it is not commutative, so Hom into G_m is not a group scheme."
+ ],
+ "old_notion": "The character group of the points G(k̄), which ignores the infinitesimal part of G.",
+ "leak": []
+}

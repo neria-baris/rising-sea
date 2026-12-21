@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_IV_08#20",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 220,
+ "term": "sous-topos",
+ "move": "Replace a family of equivalent embeddings by the essential image they share.",
+ "guiding_question": "What invariant of an embedding forgets the choice of its source?",
+ "situation": "Let E be a topos of sheaves on some site, and consider the sheaves on E that are supported on a part of the underlying space. Each such family looks like a copy of a smaller topos sitting inside E, and one wishes to organize these copies into a poset under inclusion, with meets and joins available. The difficulty is that a smaller topos comes with an embedding into E, and two embeddings with isomorphic sources cannot be compared or intersected directly, because the source is only defined up to equivalence. One would like a canonical representative for each such copy, so that the copies inside E form a small ordered set with all infima and suprema. Known examples include the sheaves on an open part of a space and the sheaves on a closed part. What is missing is a notion P: a property of a subcategory E' of E, expressed through the embedding and its adjoints, that selects exactly the copies that behave like these examples and that can be compared canonically. Find the condition P, verify that it singles out a canonical representative, and show that the resulting copies form a complete lattice.",
+ "forbidden_terms": [
+  "sous-topos",
+  "sub-topos",
+  "sub-topoi",
+  "subtopos",
+  "sous-topoi",
+  "strictly full",
+  "sous-catégorie strictement pleine"
+ ],
+ "reference": "A sub-topos of a topos E is a strictly full subcategory E' of E which is itself a topos, such that the inclusion E' → E is the direct image functor i_* of a geometric morphism i: E' → E. Equivalently, the inclusion functor has a left exact left adjoint.",
+ "examples": [
+  "Sh(U) inside Sh(X) for an open subset U of a topological space X, via extension of sheaves from U to X by direct image.",
+  "Sh(Z) inside Sh(X) for a closed subspace Z of X, via pushforward along the closed embedding of Z.",
+  "Sh(X) inside Sh(X), the identity inclusion of a topos into itself."
+ ],
+ "nonexamples": [
+  "The finite sets inside Sets: a full subcategory, but not a topos, since it lacks infinite colimits.",
+  "The nonempty sets inside Sets: not a topos, since it has no terminal object."
+ ],
+ "old_notion": "",
+ "leak": []
+}

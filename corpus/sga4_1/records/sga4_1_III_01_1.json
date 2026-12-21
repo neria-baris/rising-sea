@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_III_01#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_III",
+ "page": 137,
+ "term": "foncteur continu",
+ "move": "Define compatibility of a map with a structure by requiring that transport along it preserves the objects characterised by that structure, then derive the criteria on generating data as theorems.",
+ "guiding_question": "Which property of a map does my construction actually use, and can I take 'the construction stays well defined' as the definition of an admissible map?",
+ "situation": "Let C and C' be U-sites and u: C → C' a functor between them. Presheaves of sets move along u without difficulty: for any presheaf G on C', precomposition with u gives a presheaf on C, and this construction has adjoints on both sides. The model case is an ordinary map of topological spaces f: Y → X, where pulling open sets back along f gives a functor between the lattices of opens, and direct images of sheaves are built from it. In that case the transported object is again a sheaf. For a general functor u, there is no reason for this to hold. A sheaf on C' may be sent by precomposition to a presheaf on C that fails the gluing conditions. One wants to move sheaves along u, to obtain a left adjoint between the categories of sheaves, and to extend the presheaf results already established. What is missing is a notion P, defined by conditions on u alone, that guarantees the transported object is a sheaf. Such a condition must be checkable from u itself, since sites have no points.",
+ "forbidden_terms": [
+  "foncteur continu",
+  "continuous functor",
+  "continuous",
+  "continu",
+  "continuity",
+  "preserves sheaves"
+ ],
+ "reference": "For a functor u: C → C' between U-sites, u is continuous if for every sheaf of sets F on C', the presheaf X ↦ F(u(X)) on C is a sheaf. Equivalently, precomposition with u sends sheaves of sets on C' to sheaves of sets on C.",
+ "examples": [
+  "The inclusion u: Ouv(Y) → Ouv(X) of an open subset Y ⊂ X, where restricting a sheaf on X to Y gives a sheaf on Y.",
+  "The functor f^{-1}: Ouv(X) → Ouv(Y) for a continuous map f: Y → X, where precomposition gives the direct image f_*F, which is a sheaf.",
+  "The identity functor of any U-site.",
+  "An equivalence of U-sites, whose inverse also transports sheaves to sheaves."
+ ],
+ "nonexamples": [
+  "A functor u that sends some covering sieve of C to a sieve that does not cover in C', so that precomposition can produce a presheaf failing the gluing condition.",
+  "A functor u for which the map u_!R → u(X) is not a monomorphism on covering sieves, so that covering data is not controlled and precomposition need not stay within sheaves."
+ ],
+ "old_notion": "Arbitrary precomposition with a functor between sites, which yields presheaves but need not carry sheaves to sheaves.",
+ "leak": []
+}

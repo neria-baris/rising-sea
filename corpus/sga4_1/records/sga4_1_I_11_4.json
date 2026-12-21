@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_11#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~3",
+ "page": 89,
+ "term": "épimorphique stricte (famille)",
+ "move": "Take the obvious necessary compatibility for data to descend, expressed with arbitrary test objects, and require it to be sufficient.",
+ "guiding_question": "If local data came from a global object, what compatibilities would they automatically satisfy, and for which families is that list also enough to produce the global object?",
+ "situation": "Consider a family of morphisms f_i: A_i → B in an arbitrary category, and a question about maps out of B. When the A_i cover B in the sense of Set, a family of maps g_i: A_i → X that agree on overlaps glues to a unique map g: B → X. The model case is an open covering U_i of a space X: maps on the U_i that agree on the overlaps come from a unique map on X. The aim is a generation theorem for categories of sections, with small generating subcategories whose existence is guaranteed under stated hypotheses, and with generators that reconstruct both objects and their morphisms. The available tool, a family that determines maps out of B by their restrictions, only tells us that such maps are determined; it does not construct one from local data. In general categories this fails: a continuous bijection that is not a homeomorphism, or the inclusion Z → Q in rings, shows that a family can determine maps without being able to rebuild the target. What is missing is a notion P that identifies exactly which families (g_i) arise from a map g on B, so that the existence theorems can conclude that generators rebuild objects. Work out which compatibility conditions local data must satisfy, and decide when those conditions alone suffice to produce the global object.",
+ "forbidden_terms": [
+  "strictly epimorphic family",
+  "épimorphique stricte",
+  "strict epimorphism",
+  "strictly epimorphic",
+  "épimorphique",
+  "epimorphic family"
+ ],
+ "reference": "A family (f_i: A_i → B)_i has property P when, for every object X, the map Hom(B,X) → ∏_i Hom(A_i,X), g ↦ (g∘f_i)_i, is a bijection onto the families (g_i)_i such that g_i∘u = g_j∘v for all objects R and all morphisms u: R → A_i, v: R → A_j with f_i∘u = f_j∘v. Thus the families of maps out of B are exactly the families that are compatible on the pullback-like pairs determined by the f_i.",
+ "examples": [
+  "An open covering {U_i} of a topological space X, with the inclusions U_i → X as the family.",
+  "A jointly surjective family of maps of sets, such as the inclusions of the pieces of a set partitioned into subsets.",
+  "The quotient map G → G/N of groups, a single morphism that is the coequalizer of its kernel pair.",
+  "A coequalizer of two parallel morphisms in any category, viewed as a single morphism to its target."
+ ],
+ "nonexamples": [
+  "The continuous bijection from ℝ with the discrete topology to ℝ with the usual topology, which is not a homeomorphism.",
+  "The inclusion Z → Q in the category of rings, which determines maps out of Q but does not reconstruct Q from Z.",
+  "The inclusion of a single proper open subset U ⊂ X, which does not extend every map on U to X."
+ ],
+ "old_notion": "Epimorphic family: a family whose induced maps out of B are injective, without the requirement that every compatible family of local maps come from a map on B.",
+ "leak": []
+}

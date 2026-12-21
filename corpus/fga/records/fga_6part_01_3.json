@@ -1,0 +1,33 @@
+{
+ "id": "fga_6part_01#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_6part",
+ "page": 6,
+ "term": "polynôme de Hilbert",
+ "move": "Attach to each object an alternating count that is constant in good families, and use it as the discrete label that separates the classification into finite parts.",
+ "guiding_question": "Which computable invariant cannot jump within a family, and does fixing it leave only finitely many parameters?",
+ "situation": "Let K be a field and X_K a projective scheme over K with a fixed very ample line bundle O(1). We study coherent sheaves F on X_K and want to know when a family of such sheaves is bounded, meaning all members lie in finitely many flat families. Degree and dimension, the data behind Chow varieties, control reduced subschemes but are blind to non-reduced and embedded structure. For a smooth curve in projective space, degree and genus together are recorded by a single bookkeeping device built from twists of the structure sheaf, and the question is whether an analogous device exists for arbitrary coherent sheaves. Taking dimensions of global sections after twisting gives counts that stabilize only for large twists, so they are too weak to control families directly. We seek a notion P assigned to each coherent sheaf that is constant in flat families, is computable from cohomology, and whose finitely many possible values would force boundedness. What is missing is a precise candidate for notion P, together with a proof that fixing its value leaves only finitely many parameters.",
+ "forbidden_terms": [
+  "polynôme de Hilbert",
+  "Hilbert polynomial",
+  "Hilbert",
+  "Euler characteristic",
+  "caractéristique d'Euler-Poincaré",
+  "Euler-Poincaré",
+  "P_F"
+ ],
+ "reference": "For a coherent sheaf F on a projective scheme X_K over a field K, with O(1) an ample line bundle, the Hilbert polynomial P_F(n) is the Euler-Poincaré characteristic of F(n) on X_K, namely the alternating sum over i of (-1)^i dim H^i(X_K, F(n)). By Serre vanishing this is a polynomial in n with rational coefficients, and it equals dim H^0(X_K, F(n)) for all sufficiently large n.",
+ "examples": [
+  "O_{P^2} with O(1) the hyperplane bundle: P(n) = (n+1)(n+2)/2.",
+  "The structure sheaf O_C of a smooth plane cubic C (genus 1, degree 3): P(n) = 3n.",
+  "A line L in P^2 viewed as the sheaf O_L: P(n) = n+1.",
+  "A skyscraper sheaf k(p) at a closed point p of a projective variety: P(n) = 1 for every n."
+ ],
+ "nonexamples": [
+  "The direct sum of infinitely many skyscraper sheaves k(p_i) at distinct points of P^1: not coherent, so no finite Euler characteristic is defined.",
+  "The pushforward of the function field K(t) from the generic point of P^1: quasi-coherent but not coherent, with infinite-dimensional global sections."
+ ],
+ "old_notion": "The Hilbert function n -> dim H^0(X_K, F(n)), which agrees with a polynomial only for large n and does not detect non-reduced or embedded structure.",
+ "leak": []
+}

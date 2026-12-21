@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_01#7",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 4,
+ "term": "metric tangent cone",
+ "move": "Reconstruct an infinitesimal linear object intrinsically as the rescaling limit of the structure that is available.",
+ "guiding_question": "If my space lacks the infinitesimal object my formula needs, can I build it from limits of rescaled data I do have?",
+ "situation": "Consider a geodesic metric space X that is far from smooth: it has no charts, no inner product at any point, and no curvature bound to rely on. In the smooth setting, each point carries a linear space recording the directions in which curves leave that point, and two such directions are compared by a Euclidean formula. That structure yields a logarithm map from points near the base point to directions, which is 1-Lipschitz along a single ray and is the natural input to a first-order operator. The aim is to build an analogue of this object at every point of X, using only the distance function, and to prove that the logarithm map is well defined on it. The difficulty is that X may be singular, infinite-dimensional, or both, so the ways curves can pass through a point are not obviously organised into anything carrying a metric. What is missing is a notion P attached to each point of X that is computed from distances alone, agrees with the smooth picture when X is a manifold, and remains meaningful in the singular case.",
+ "forbidden_terms": [
+  "metric tangent cone",
+  "cône tangent métrique",
+  "tangent cone",
+  "cône tangent",
+  "pre-tangent cone",
+  "tangent space"
+ ],
+ "reference": "For a geodesic metric space X and a point x, the pre-tangent cone at x consists of geodesic germs starting at x, and a pseudodistance between two germs is defined as the limit, as t tends to 0, of the distance between their points at parameter t divided by t. The metric tangent cone at x is obtained from the pre-tangent cone by identifying germs at zero pseudodistance, and it carries the metric induced by this pseudodistance.",
+ "examples": [
+  "A Euclidean space R^n at any point, where the result is R^n itself with its usual metric.",
+  "A smooth Riemannian manifold at a point, where the result is the Euclidean space of its tangent vectors with the inner product norm.",
+  "A metric tree at a branch point, where the result is a star of rays with the path metric.",
+  "An Alexandrov space with curvature bounded below at a point, where the result is a Euclidean cone over the space of directions."
+ ],
+ "nonexamples": [
+  "The Cantor set with the Euclidean metric, which is not geodesic, so it has no germs of geodesics at any point.",
+  "The real line with the metric square root of |x-y|, which is not geodesic, so no germs of geodesics exist."
+ ],
+ "old_notion": "The tangent space of a smooth Riemannian manifold, which requires a differentiable structure and an inner product.",
+ "leak": []
+}

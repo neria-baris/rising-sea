@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_05#5",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 36,
+ "term": "filtration de monodromie locale",
+ "move": "Apply an abstract canonical filtration to the local nilpotent operator, recording scaling dependence as a twist.",
+ "guiding_question": "Which structures made from my operator are unchanged when it is rescaled, and how do the others transform?",
+ "situation": "Consider a family of algebraic varieties degenerating over a punctured disc, and let V be the vector space obtained from the cohomology of a nearby fibre, equipped with an operator T that records how the fibres move around the puncture. In the model case of a degenerating elliptic curve, the Tate curve, T is a single Jordan block on a two-dimensional space, and the cohomology carries a natural grading whose two pieces differ by two. One wants to read off the grading of V at the puncture directly from the behaviour of T, so that the degeneration can be classified without computing the geometry of the special fibre. The difficulty is that T is defined only up to the choice of a generator of a rank-one lattice of twists, and any construction that uses T must be checked to be independent of this choice and compatible with the symmetries of the setting. Nothing yet guarantees that a canonical increasing filtration of V, obtained from T alone, has graded pieces that pair off under T in the expected symmetric way. The aim is to find a notion P attached to T that produces such a filtration, is unchanged when T is rescaled, and yields canonical isomorphisms between the graded pieces up to a known twist.",
+ "forbidden_terms": [
+  "local monodromy filtration",
+  "filtration de monodromie",
+  "monodromy filtration",
+  "monodromy",
+  "monodromie",
+  "nilpotent",
+  "weight filtration"
+ ],
+ "reference": "For a nilpotent operator N on V, the local monodromy filtration M of N is the unique increasing filtration with N(M_k) contained in M_{k-2} such that, for every centre c and every j >= 0, N^j induces an isomorphism Gr^M_{c+j} to Gr^M_{c-j}. Relative to a given increasing filtration W on V, the local monodromy filtration of V relative to W is the unique filtration M with the same properties whose restriction to each graded piece of W is the monodromy filtration of the induced operator on that piece.",
+ "examples": [
+  "A two-dimensional space with N a single Jordan block and the filtration centred at 1, with graded pieces in degrees 0 and 2.",
+  "A one-dimensional space with N = 0 and the filtration concentrated in a single degree.",
+  "A Jordan block of size three on a three-dimensional space, with the filtration centred at 2 (the symmetric square of the Tate case).",
+  "A direct sum of the two-dimensional Jordan block and a one-dimensional zero block, with the filtration centred at 1 and graded pieces paired by N."
+ ],
+ "nonexamples": [
+  "The image filtration Im N inside V on a two-dimensional Jordan block, which is not symmetric about any centre.",
+  "The kernel filtration ker N^k on a Jordan block of size three, which fails because N(V) = Im N is not contained in the kernel of N.",
+  "The trivial two-step filtration 0 inside V on a two-dimensional Jordan block, whose graded pieces are not paired by powers of N."
+ ],
+ "old_notion": "The kernel filtration ker N^k of N, which is canonical but not symmetric about a centre and does not take account of W.",
+ "leak": []
+}

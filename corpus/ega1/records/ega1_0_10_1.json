@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_10#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 82,
+ "term": "application associée à l'homomorphisme φ (Spec(φ))",
+ "move": "Define the induced map on points by precomposition, which fixes what a point must be for this to be always possible.",
+ "guiding_question": "Is my construction functorial for all morphisms, and if not, which enlargement of the objects makes it so?",
+ "situation": "Given a ring homomorphism φ: A' → A, one wants to attach to it a map between geometric spaces built from A and A', running in the opposite direction, so that algebraic properties of φ become geometric statements. The model case is a polynomial map of affine varieties: pulling back coordinate functions along it produces a ring homomorphism, and the geometric map should be recoverable from that homomorphism. Points are naturally taken to be maximal ideals, but this choice fails in general. For Z → Q, the preimage of the unique maximal ideal of Q is the zero ideal of Z, which is not maximal, so no induced map on maximal ideals exists. What is missing is a notion P of point-like object that is preserved under pullback along every ring homomorphism, so that the induced assignment is well defined, compatible with composition, and continuous for a natural topology. Determine whether a notion P can be chosen that makes the construction functorial for all ring homomorphisms, and if so, identify which enlargement of the objects achieves this.",
+ "forbidden_terms": [
+  "Spec(φ)",
+  "application associée",
+  "Spec",
+  "spectrum",
+  "spectre",
+  "prime ideal",
+  "idéal premier"
+ ],
+ "reference": "For a ring homomorphism φ: A' → A, the map Spec(φ): Spec(A) → Spec(A') is defined on points by 𝔭 ↦ φ⁻¹(𝔭), where Spec(R) denotes the set of prime ideals of a ring R with the Zariski topology. This is well defined because A'/φ⁻¹(𝔭) embeds injectively into the integral domain A/𝔭, so φ⁻¹(𝔭) is prime.",
+ "examples": [
+  "φ: Z → F_p (reduction mod p): the induced map sends the unique point of Spec(F_p) to the prime ideal (p) of Z.",
+  "φ: k[t] → k[x] with t ↦ x², the induced map on the affine line is x ↦ x².",
+  "φ: Z → Q: the induced map sends the point (0) of Spec(Q) to the point (0) of Spec(Z).",
+  "φ: Z → Z[1/n] (localization): the induced map Spec(Z[1/n]) → Spec(Z) is an open immersion."
+ ],
+ "nonexamples": [
+  "φ: Z → Q, with the assignment on maximal ideals: the maximal ideal (0) of Q pulls back to (0) in Z, which is not maximal, so the assignment does not land in the maximal ideals.",
+  "φ: Z → Q, with the 'extension' assignment 𝔭 ↦ 𝔭Q: this sends (p) to Q, which is not a proper ideal, so it goes the wrong way and fails to define a map of points.",
+  "φ: k[t] → k[x] with t ↦ x², viewed as a map of maximal spectra over an algebraically closed field: it works here, but a map of rings between non-finitely generated algebras need not induce any map of maximal spectra."
+ ],
+ "old_notion": "The assignment of maximal ideals as points of an affine variety, which is well defined only for certain maps between finitely generated algebras over a field.",
+ "leak": []
+}

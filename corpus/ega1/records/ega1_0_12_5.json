@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_12#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 102,
+ "term": "S-morphisme (morphisme au-dessus de S)",
+ "move": "Restrict maps to those commuting with the structure maps, obtaining the category of objects over a base.",
+ "guiding_question": "Which transformations leave the chosen background fixed, and do they form a category that glues?",
+ "situation": "Consider objects that carry a fixed background datum, such as a field of constants or a parameter space, where each object is labeled by its own map to that background. A familiar model is a family of varieties over a fixed field, where the maps we care about are the identity on constants, so the constants never move. Another model is a family of bundles over a common parameter space, where a map should send each fibre to the fibre sitting over the same parameter value. The goal is to build a category from these objects in which products, sections, and points of an object can be defined internally. The difficulty is that arbitrary maps between the objects may act on the background. Complex conjugation on a variety defined over C moves the coefficients and can send fibres to other fibres. One must isolate a notion P of map under which identities have P, composites of P-maps have P, and P can be checked locally. What is missing is a way to select, among all maps between the objects, exactly those that respect the given background datum.",
+ "forbidden_terms": [
+  "S-morphism",
+  "S-morphisme",
+  "over S",
+  "au-dessus",
+  "^-morphism",
+  "structure morphism",
+  "structural morphism"
+ ],
+ "reference": "Given S-preschemes X and Y, with structure morphisms f: X -> S and g: Y -> S, a morphism of preschemes u: X -> Y is an S-morphism when g composed with u equals f, so the triangle commutes. Equivalently, u sends every point lying over a point s of S to a point lying over the same s.",
+ "examples": [
+  "The identity morphism of any S-prescheme X.",
+  "The projection X x_S Y -> X for S-preschemes X and Y.",
+  "The map A^1_k -> A^1_k given by t -> t^2, for a field k, as a morphism of k-schemes.",
+  "The map X -> Y induced by a homomorphism of S-algebras of affine S-schemes."
+ ],
+ "nonexamples": [
+  "Complex conjugation on A^1_C viewed as a map of schemes, which sends the structure map to a different one.",
+  "A map of points that sends a point above s to a point above a different s' of the base, shifting fibres."
+ ],
+ "old_notion": "A plain morphism of preschemes, with no compatibility between the maps and the structure maps to the base.",
+ "leak": []
+}

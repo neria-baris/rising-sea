@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_03#3",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 175,
+ "term": "relation de spécialisation sur un espace (x ≤ y)",
+ "move": "Translate the higher morphisms that appear in the enriched setting back into a hidden order on the classical objects.",
+ "guiding_question": "When the new framework has arrows between my maps, what relation in the classical setting were they detecting?",
+ "situation": "We study the category whose objects are topological spaces and whose morphisms are continuous maps, and we want to understand the morphisms between morphisms. Each continuous map f: X → Y induces a direct image functor on sheaves, and a pair of maps f and g yields a candidate natural transformation between their direct images. Such a transformation exists when preimages of open sets under one map lie inside the preimages under the other, and pointwise this inclusion behaves like an ordering on points of a single space. Model example: in a scheme, two of its points may be linked so that the closed irreducible subsets they generate are nested under inclusion. We aim to prove that the ordered set of continuous maps between two fixed spaces is equivalent to the category of morphisms of topoi between the corresponding sheaf categories, with at most one arrow between any two maps. What is missing is a notion P on pairs of points, compatible with the topology, such that the preimage inclusion holds exactly when P holds, and such that P recovers the nested-subset picture in the scheme example.",
+ "forbidden_terms": [
+  "specialization",
+  "spécialisation",
+  "specializes",
+  "generization",
+  "générisation",
+  "closure",
+  "fermeture",
+  "x ≤ y"
+ ],
+ "reference": "For points x and y of a topological space X, write x ≤ y when x lies in the closure of {y}, equivalently when every open neighbourhood of x contains y. In this case x is called a specialization of y, and y a generization of x.",
+ "examples": [
+  "The Sierpiński space {0,1} with open sets ∅, {1}, {0,1}: 0 ≤ 1, since 0 lies in the closure of {1}.",
+  "The spectrum of a discrete valuation ring: the closed point s satisfies s ≤ η, where η is the generic point.",
+  "The two-point indiscrete space: each point is ≤ the other, since the closure of every point is the whole space."
+ ],
+ "nonexamples": [
+  "Two distinct points of ℝ with the usual topology: neither lies in the closure of the other.",
+  "The two-point discrete space: each point is closed and no distinct pair is related.",
+  "An infinite set with the cofinite topology: points are closed, so distinct points are never related."
+ ],
+ "old_notion": "",
+ "leak": []
+}

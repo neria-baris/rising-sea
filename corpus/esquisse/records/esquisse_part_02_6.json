@@ -1,0 +1,34 @@
+{
+ "id": "esquisse_part_02#6",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 16,
+ "term": "carte régulière",
+ "move": "Define the maximally symmetric objects by simply transitive action on fully decorated configurations, identifying them with normal quotients of a universal group.",
+ "guiding_question": "Which objects in my class are torsors under their own symmetry group, and is every other object a quotient of one of them?",
+ "situation": "A research program aims to list and classify the maps on surfaces, including infinite ones, that look alike from every local viewpoint. The model cases are the five Platonic solids seen as maps on the sphere, and the tilings of the Euclidean and hyperbolic planes by congruent polygons. Classically, this uniformity was described metrically, through congruent faces and equal angles, and that description works only for finite polyhedra. Combinatorial theory needs infinite maps, which arise as universal covers of finite ones, and there metric language gives no help. Uniformity of vertices alone is not enough: some maps have every vertex alike yet mix their faces, so local identity of vertices does not pin down the structure. The goal is to prove that for each pair of integers (p,q) there is a unique simply connected map of this kind, and to realise every such map conformally as a branched cover of a model surface. What is missing is a notion P, stated intrinsically for maps, that captures this uniformity, separates the uniform maps from the rest, and is preserved under passage to covers and quotients.",
+ "forbidden_terms": [
+  "regular",
+  "régulière",
+  "carte régulière",
+  "regular map",
+  "regularity",
+  "flags",
+  "repère"
+ ],
+ "reference": "A map is regular when its automorphism group acts transitively on its set of flags (repères). Since an automorphism fixing a flag is trivial, this action is then simply transitive, so the automorphism group acts simply transitively on flags.",
+ "examples": [
+  "The tetrahedron as a map on the sphere, of type (3,3).",
+  "The cube as a map on the sphere, of type (4,3).",
+  "The tiling of the Euclidean plane by squares, of type (4,4).",
+  "The tiling of the hyperbolic plane by heptagons with three meeting at each vertex, of type (7,3)."
+ ],
+ "nonexamples": [
+  "The cuboctahedron: vertex- and edge-transitive, but its automorphism group has two orbits on flags.",
+  "The rhombic dodecahedron: face-transitive, but its vertices have degrees 3 and 4.",
+  "The triangular prism: its two kinds of faces are not interchanged by any automorphism."
+ ],
+ "old_notion": "Metric regularity of a polyhedron: congruent regular polygonal faces with equal vertex configurations, applicable essentially to finite polyhedra only.",
+ "leak": []
+}

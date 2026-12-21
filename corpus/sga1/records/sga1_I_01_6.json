@@ -1,0 +1,34 @@
+{
+ "id": "sga1_I_01#6",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_I",
+ "page": 21,
+ "term": "revêtement étale (resp. net) de Y",
+ "move": "Add a global compactness condition to a local-equivalence condition, so that the objects become families of the finite objects already understood over a point.",
+ "guiding_question": "Which global condition turns my locally well-behaved maps into objects whose fibres all have the same size and can be compared across the base?",
+ "situation": "We are trying to classify the spaces that lie over a base Y and carry a fundamental group. In topology, a map from a space X to Y is the model: over each point of Y the preimage has the same number of points, and nearby points never collide. Over a normal connected base, such spaces should correspond to extensions of the function field that are well-behaved over Y. The aim is to build a class of Y-schemes X with exactly this behaviour, so that a classification theory can begin. Our current tools give only local control. A map of schemes can be locally well-behaved near each point, and open immersions are allowed, so sheets may vanish over parts of the base. Local behaviour alone does not make the fibres comparable across Y. What is missing is a notion P that is global on X over Y, forcing the fibre sizes to be constant and the fibres to be comparable, while keeping the local condition. We need P to be testable by a discriminant computation, so that we can decide it algebraically.",
+ "forbidden_terms": [
+  "revêtement étale",
+  "revêtement net",
+  "étale covering",
+  "net covering",
+  "étale",
+  "covering",
+  "revêtement",
+  "finite étale"
+ ],
+ "reference": "A finite étale covering of Y is a Y-scheme X that is finite over Y and étale over Y; the net variant replaces étale by net, meaning flat over Y with fibres that are separable algebras. Equivalently, X = Spec B for a coherent O_Y-algebra B that is locally free with separable fibres.",
+ "examples": [
+  "Spec Z[1/2][i] over Spec Z[1/2]: Z[i] has discriminant -4, which is a unit in Z[1/2].",
+  "The trivial double cover Y ⊔ Y → Y, two disjoint copies of Y mapping identically.",
+  "Spec L → Spec k for a finite separable field extension L/k."
+ ],
+ "nonexamples": [
+  "Spec k[ε]/(ε²) → Spec k: finite, but the fibre over the point is non-reduced, so not étale.",
+  "Spec k[t] → Spec k[t²] with char k ≠ 2: finite and flat, but ramified at the origin.",
+  "A¹ minus a point → A¹: étale, but not finite."
+ ],
+ "old_notion": "Topological covering space, defined using evenly covered open neighbourhoods.",
+ "leak": []
+}

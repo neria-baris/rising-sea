@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_02#9",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 13,
+ "term": "extended loop-braid class L_x (the loop l_x of a fixed point x)",
+ "move": "Turn a solution into the loop it traces under a deformation to the identity, move it to a common base point, and keep it up to the resulting conjugacy.",
+ "guiding_question": "Can each solution be encoded by the history it traces under a deformation, as an element of a single group where solutions can be compared?",
+ "situation": "Consider an isotopy h_t of a manifold M starting at the identity, and the map f = h_1, whose fixed points we wish to study. Each fixed point x traces a closed trajectory under the isotopy. When this trajectory is recorded together with the punctures of a configuration of circles C carried along by the isotopy, it forms the model example: a braid on the disc that closes up. Our aim is to attach to every fixed point an element of one common group, so that distinct fixed points can be compared inside that group and the comparison yields the classification theorem. What is missing is a notion P that assigns such an element to x without depending on where the history of x happens to be anchored. The trajectories of different fixed points are based at different configurations, so their fundamental groups have different base points and cannot be compared directly. Moving the anchor along a chosen path changes the answer in a way we must understand and control. The guiding question is whether each solution can be encoded by the history it traces under a deformation, as an element of a single group where solutions can be compared.",
+ "forbidden_terms": [
+  "extended loop-braid class",
+  "loop-braid class",
+  "classe lacet-tresse",
+  "l_x",
+  "L_x",
+  "mixed loop",
+  "loop l_x"
+ ],
+ "reference": "For a fixed point x of f = h_1 in M, let l̂_x be the mixed loop (h_t(C), h_t(x)) based at (C, x), and let Λ_x be a path from (C, *_1) to (C, x). The element l_x of M_{n,1} is Λ_x l̂_x Λ_x^{-1}, which transports the loop l̂_x to the common base point (C, *_1) along Λ_x.",
+ "examples": [
+  "The rotation isotopy of the disc by angle 2πt with f the identity, C a configuration of n circles centred at the origin, x the origin, and Λ_x the constant path, so that the element equals the trajectory itself.",
+  "The same isotopy and configuration with a second fixed point x' and a different path Λ_{x'} to the standard configuration, giving an element that differs from the first only by the change of base path.",
+  "A fixed point x whose trajectory under the isotopy is a closed loop encircling exactly one puncture of C, anchored to the standard configuration by a path Λ_x.",
+  "A fixed point whose trajectory stays stationary during the isotopy, so the transported loop is trivial and the element is the identity of the group."
+ ],
+ "nonexamples": [
+  "The bare trajectory of x based at (C, x), with no path to the standard base point: it lies in a group depending on x and is not an element of the common group.",
+  "The trajectory of a point that is not fixed by f: it does not close up and yields no element at all.",
+  "The history of the circles alone, recorded without the marked point x: it encodes the configuration but not the fixed point."
+ ],
+ "old_notion": "The based trajectory of the fixed point at (C, x), which lies in the fundamental group at that point and so cannot be compared across fixed points.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2610.26196_part_01#1",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 5,
+ "term": "simple-shifted functor",
+ "move": "Relax 'preserves the standard structure' to 'preserves each elementary piece up to its own offset', and record the offsets as data.",
+ "guiding_question": "If my comparison map fails to preserve a grading or normalisation, does it still send each basic building block to a building block with a local offset that I can undo?",
+ "situation": "Let A and B be abelian categories with bounded derived categories Db(A) and Db(B), and let F: Db(A) → Db(B) be a triangulated functor that need not respect the standard hearts. In the semisimple case, Db(A) is just graded objects of the abelian category, its indecomposable objects are elementary objects placed in various degrees, and every equivalence carries elementary objects to elementary objects in possibly different degrees. Comparisons that preserve the standard heart rely on finitely many elementary objects. When that collection is infinite, the arguments comparing bounded t-structures no longer apply. The goal is to recover A, and later its monoidal structure, from F alone. Reconstruction seems to need only partial control of how F acts on the elementary objects, but it is unclear how much control suffices. What is missing is a notion P: a condition on F's action on generators of Db(A), weaker than preserving the standard heart, under which the original functor can still be rebuilt from F.",
+ "forbidden_terms": [
+  "simple-shifted functor",
+  "simple-shifted equivalence",
+  "simple-shifted",
+  "foncteur simple-décalé",
+  "simple-décalé",
+  "shifted simple",
+  "shift",
+  "simple"
+ ],
+ "reference": "A simple-shifted functor from Db(A) to Db(B) is a triple (F, ψ, r), where F: Db(A) → Db(B) is a triangulated functor, ψ: SA → SB is a map of sets from the simple objects of A to those of B, and r: SA → Z is a map of sets, such that F(S) ≅ ψ(S)[r(S)] for every simple object S of A. It is a simple-shifted equivalence when F is a triangulated equivalence.",
+ "examples": [
+  "The identity functor on Db(A) with ψ = identity and r = 0.",
+  "The translation functor X ↦ X[1] on Db(A) with ψ = identity and r = 1.",
+  "An equivalence Db(k^n-mod) → Db(k^n-mod) induced by permuting the n elementary modules, with r = 0.",
+  "The equivalence Db(A) → Db(A^op) induced by duality on a semisimple A, with ψ and r determined by the dual of each elementary object."
+ ],
+ "nonexamples": [
+  "A triangulated functor sending an elementary object S to a two-term complex with two nonzero cohomology objects, so no single elementary object and degree fit.",
+  "A triangulated functor sending an elementary object S to a direct sum of two elementary objects placed in different degrees.",
+  "A triangulated functor sending each elementary object to a non-elementary object, such as a non-split extension of elementary objects."
+ ],
+ "old_notion": "A t-exact (heart-preserving) derived equivalence, which sends the standard heart of Db(A) to the standard heart of Db(B).",
+ "leak": []
+}

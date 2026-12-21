@@ -1,0 +1,34 @@
+{
+ "id": "sga1_VI_01#13",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 141,
+ "term": "foncteur changement de base",
+ "move": "Redefine restriction as fibre product along an arbitrary map to the base.",
+ "guiding_question": "If 'restricting' is pulling back along a map, which maps other than inclusions could I restrict along, and which of my properties survive?",
+ "situation": "Let E be a category of spaces or schemes, and let Cat/E denote the categories equipped with a functor to E. Known: for an open subset of a topological space, restricting a fibred structure to that subset is a standard way to localize, and the model example is a fibre space over X that becomes trivial after passing to the disjoint union of an open cover of X. This localizes the object along a map that is an inclusion. The aim is to localize categories over E along an arbitrary functor λ: E' → E, so that descent statements can be checked on the E'-pieces. One wants a construction that takes a category F over E to a category over E', and that keeps track of how F sits over each object of E'. What is missing is a notion P of a morphism in Cat/E such that P is preserved by this construction and is equivalent to the morphism becoming an equivalence after every such transfer. The open questions are which general functors λ support such a transfer, and which properties of F survive it.",
+ "forbidden_terms": [
+  "base change functor",
+  "base change",
+  "changement de base",
+  "foncteur changement de base",
+  "fibre product",
+  "fiber product",
+  "pullback"
+ ],
+ "reference": "For a functor λ: E′ → E, the functor λ*: Cat/E → Cat/E′ sends a category F over E with structure functor p: F → E to the category F ×_E E′ whose objects are pairs (x, e′) with p(x) = λ(e′) and whose morphisms are pairs (f, g) with p(f) = λ(g), regarded as a category over E′ via the second projection. It is left adjoint to the functor Cat/E′ → Cat/E that composes with λ.",
+ "examples": [
+  "λ the inclusion of an open subset U ⊂ E: λ*F is the restriction of F over U.",
+  "λ the identity of E: λ*F is isomorphic to F.",
+  "λ the inclusion of a single object e into E: λ*F is the fibre of F over e, as a category over a point.",
+  "λ the disjoint union of an open cover {U_i} → E: λ*F is the family of restrictions F|U_i, as a category over the disjoint union."
+ ],
+ "nonexamples": [
+  "Composition with λ, Cat/E′ → Cat/E: the right adjoint, which goes in the opposite direction.",
+  "F ↦ F ×_E E′ with projection to E instead of E′: the wrong target, so the result is not over E′.",
+  "The forgetful functor Cat/E → Cat: it discards the structure over E rather than transporting it."
+ ],
+ "old_notion": "Restriction to open subcategories, which is defined only for inclusions of open subsets.",
+ "leak": []
+}

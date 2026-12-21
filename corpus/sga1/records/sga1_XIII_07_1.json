@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_07#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~2",
+ "page": 325,
+ "term": "π1L(X/S, g, s) (fundamental group of X relative to S, with section g and geometric point s)",
+ "move": "Use a splitting of an extension to turn its kernel into an object with an action of the quotient, then translate that action through an equivalence of categories into a family living over the base.",
+ "guiding_question": "Which invariant that I compute on one fibre carries an action coming from the base, and can the invariant plus its action be made into a single object over the base whose formation commutes with base change?",
+ "situation": "Let f: X → S be a smooth proper morphism over a connected base S, and let L be a set of primes invertible on S. Fix a geometric point a of S and a point of X over a that is rigidified by a chosen section. Each geometric fibre X_s carries a group of finite L-quotients, and as s varies these groups are permuted by the monodromy of the base, which acts on the fibre group. Studying the fibres one at a time discards this variation, since the group of a single fibre says nothing about how the fibres glue over S. The aim is a single object over S whose geometric fibres recover the fibre groups and whose monodromy is the given action. Such an object should classify torsors under finite L-groups on X, rigidified along the section, and it should be compatible with every base change S' → S. The open question is which structure over S can play this role. What is missing is a notion P that turns the fibrewise data, the monodromy action, and the rigidifying point into one object over S with these properties.",
+ "forbidden_terms": [
+  "π1L(X/S,g,s)",
+  "relative L-fundamental group",
+  "groupe fondamental relatif",
+  "relative fundamental group",
+  "π1L",
+  "fundamental group",
+  "projective system"
+ ],
+ "reference": "The relative L-fundamental group π1L(X/S,g,s) is the strict projective system of finite étale group schemes over S that encodes the L-fundamental group π1L(X_s,a) of the fibre together with its π1(S,a)-action. It is determined by the section g and the geometric point s.",
+ "examples": [
+  "The constant family X = S × F with a fixed proper F and the constant section, where the system is the constant group scheme on the pro-L group of F with trivial monodromy.",
+  "An elliptic curve E over S with zero section and L invertible on S, where the L-power torsion schemes E[L^n] form a strict projective system of finite étale S-group schemes.",
+  "A smooth proper curve over a field k with a rational point, viewed over S = Spec k, where the system is the pro-L completion of the étale fundamental group with its Galois action."
+ ],
+ "nonexamples": [
+  "The bare pro-L group of one geometric fibre, with no action of the base and no object over S.",
+  "The étale fundamental group of the total space X, which is one group rather than a system of finite étale group schemes over S.",
+  "A single finite étale S-group scheme of fixed order, which is not a projective system and so loses the pro-L information of the fibres."
+ ],
+ "old_notion": "The pro-L fundamental group π1L(X_s,a) of a single geometric fibre with its base point.",
+ "leak": []
+}

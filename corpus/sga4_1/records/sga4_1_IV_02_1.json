@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_02#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 165,
+ "term": "gros site associé à X",
+ "move": "Enlarge the category of test objects so that the objects you want to manipulate become members of it.",
+ "guiding_question": "What would my domain of test objects need to contain for the thing I care about to become an ordinary object of the theory?",
+ "situation": "Let X be a topological space, and let G be a topological group that is attached to X, so that G acts on spaces mapping to X. One wants a classifying object BG inside a category of sheaves, so that G-torsors and the cohomology of G can be computed as in algebraic geometry, where BG is formed inside a topos. The natural candidate, sheaves on the open subsets of X, is too poor. A topological group that maps to X is not an object of that category, so BG cannot even be formed. The model example is algebraic geometry, where the test objects are wide enough to contain every group that is needed. What is missing is a notion P: a choice of test objects that contains every space required, together with a topology on them, under which these groups become ordinary objects of the category of sheaves. If the sheaves on such an extended category embed the original spaces faithfully, one obtains a topos carrying cohomology and homotopy groups attached to G. The open question is which enlargement of the test category achieves this while keeping the covering families geometrically meaningful.",
+ "forbidden_terms": [
+  "gros site associé à X",
+  "big site associated to X",
+  "gros site",
+  "big site",
+  "Esp/X",
+  "(Esp)/X"
+ ],
+ "reference": "The big site of X is the category of all topological spaces Y equipped with a continuous map Y to X, with morphisms the continuous maps commuting with the structure maps to X. Its coverings are the families {U_i to U} such that each U_i to U is an open immersion and the images cover U, which is the topology induced from the category of all topological spaces via the forgetful functor. This makes it usable as a site for sheaves over X.",
+ "examples": [
+  "The space X itself, with the identity map to X, as an object.",
+  "An open subset U of X with its inclusion into X.",
+  "A topological group G with its structure map G to X, as an object.",
+  "The product X times Z with its projection to X, for a space Z."
+ ],
+ "nonexamples": [
+  "The poset of open subsets of X with inclusions only, which omits most spaces mapping to X.",
+  "A family of open immersions U_i to U whose images miss a point of U, which fails to be a covering.",
+  "A category of spaces mapping to X in which covering families are all jointly surjective continuous maps, since surjections need not be open immersions."
+ ],
+ "old_notion": "The small site of open subsets of X.",
+ "leak": []
+}

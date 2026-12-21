@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_IV_05#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 190,
+ "term": "morphisme de localisation (associé à f)",
+ "move": "Obtain the relative version of a construction by applying the absolute one inside the category over the base.",
+ "guiding_question": "Can the relative case be had for free by running my absolute construction over the base?",
+ "situation": "Let E be a topos, and for each object X of E let E/X be the slice topos of objects over X. Known results give the sheaf categories on a space and their slices. For an open inclusion U ⊂ V the sheaf category on U sits inside the one on V, and for étalé spaces X' → X'' over a space the corresponding continuous local homeomorphism links the two sheaf categories. The model examples are the inclusion of opens U ⊂ V with extension by zero, restriction, and direct image. What one is trying to build is a way to make the assignment X ↦ E/X functorial in X, so that such passages can be composed and compared. The existing construction only relates E/X back to E itself. Arguments with coverings need maps between different local pieces, and their compatibility under composition holds only up to canonical isomorphism. What is missing is a notion P that attaches to each arrow X → Y in E a comparison between E/X and E/Y, with coherent transitivity isomorphisms. The open question is whether notion P can be obtained without new input, by reusing the absolute construction over a different base.",
+ "forbidden_terms": [
+  "morphisme de localisation",
+  "localization morphism",
+  "localisation",
+  "localization",
+  "induced topos",
+  "adjoint triple"
+ ],
+ "reference": "For a morphism f: X → Y in a topos E, the localization morphism f: E/X → E/Y is the canonical morphism of topoi obtained by applying the induced-topos construction to the topos E/Y and the object X → Y of E/Y, instead of E. Its inverse image f^* is pullback along f, its direct image f_* is the Weil restriction, and its left adjoint f_! is composition with f, giving an adjoint triple f_! ⊣ f^* ⊣ f_*.",
+ "examples": [
+  "The identity morphism id_X: X → X gives the identity morphism of E/X.",
+  "For an open inclusion U ⊂ V of spaces, the morphism Sh(U) → Sh(V) comes from the slice Sh(V)/U ≅ Sh(U) over the open V.",
+  "For a continuous map f: X → Y of spaces with étalé spaces E = Sh(Y), the morphism Sh(X) → Sh(Y) is the usual direct image along f.",
+  "For E = Sets and any map of sets f: X → Y, the morphism Sets/X → Sets/Y is given by pullback along f and composition with f."
+ ],
+ "nonexamples": [
+  "Sheafification from presheaves on X to sheaves on X, which is a reflective subcategory and not a morphism between slices of one topos.",
+  "The closed inclusion i: Z → X of a closed subspace, whose direct image is extension by zero, but Sh(Z) is not a slice of Sh(X)."
+ ],
+ "old_notion": "The absolute construction applied to the topos E alone, which relates E/X to E but gives no comparison between different slices E/X and E/Y.",
+ "leak": []
+}

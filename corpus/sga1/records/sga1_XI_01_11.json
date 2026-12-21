@@ -1,0 +1,34 @@
+{
+ "id": "sga1_XI_01#11",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 239,
+ "term": "vrai groupe fondamental d’un schéma algébrique X",
+ "move": "When an invariant jumps in families, enlarge the class of symmetry objects until the invisible part is retained and the size stays constant.",
+ "guiding_question": "When my invariant drops at special parameters, what did it forget that a finer, non-pointwise version of the same object would keep?",
+ "situation": "Fix a field k and a scheme X of finite type over k. A classical invariant of X, built from covers of X by finite symmetric data, captures much of its arithmetic. In a family X_t over a parameter line, however, the classical version can change abruptly at special parameters. The model case is an elliptic curve over a field of characteristic p. For ordinary members the p-part of the étale invariant is large, and at supersingular members it shrinks, so the invariant does not vary regularly. The goal is a single invariant of X that varies uniformly across the family and still determines the characteristic polynomial of Frobenius through a representation of the endomorphism ring. What is missing is a notion P: a way of admitting structure data with scheme-theoretic thickening, so that degenerate fibres keep the piece the classical invariant loses. One must specify which covers are admitted, show that the resulting object exists as a limit, and check compatibility with base change. The task is to pin down the admissible structure data and state the classification theorem.",
+ "forbidden_terms": [
+  "true fundamental group",
+  "vrai groupe fondamental",
+  "pro-group",
+  "torsor",
+  "finite group scheme",
+  "non-reduced",
+  "fundamental group"
+ ],
+ "reference": "For a scheme X over a field k, the true fundamental group is the pro-object of affine k-group schemes that classifies principal G-bundles on X for every finite k-group scheme G, where G need not be étale or reduced. Its fibre functor on finite principal bundles is compatible with base change on k.",
+ "examples": [
+  "Spec k for any field k: only the trivial bundle exists, so the pro-object is trivial.",
+  "An elliptic curve E over F_p, whose finite flat bundles include those with structure group μ_p, which the étale invariant cannot see.",
+  "A supersingular elliptic curve over an algebraically closed field of characteristic p, where the non-étale bundles carry the p-part that the étale invariant loses.",
+  "The base change of a finite flat group scheme G over k to an extension field K, with bundles over Spec K classified by G_K."
+ ],
+ "nonexamples": [
+  "The étale invariant of an elliptic curve in characteristic p, which sees only bundles with separable structure groups and so misses μ_p-bundles.",
+  "The profinite Galois group of k over k, which classifies only étale covers of Spec k and so has no non-reduced structure data.",
+  "The group of a finite étale cover of X alone, which is a single finite object rather than a pro-object classifying all admitted bundles."
+ ],
+ "old_notion": "The étale invariant of X, classifying principal bundles under finite étale (separable) group schemes.",
+ "leak": []
+}

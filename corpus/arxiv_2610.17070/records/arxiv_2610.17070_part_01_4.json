@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2610.17070_part_01#4",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 2,
+ "term": "generically τ-regular irreducible components Irr_τ(A,d)",
+ "move": "Promote an open property of individual objects to a property of the irreducible families on which it holds generically.",
+ "guiding_question": "If my property holds on an open set of parameters, which whole families does it pick out, and can my claim be weakened to those generic members?",
+ "situation": "Let A be a finite-dimensional algebra over an algebraically closed field K, and let mod(A,d) be the affine variety of module structures on K^d. For a hereditary algebra, each mod(A,d) is an affine space and is itself one of the pieces of the decomposition. Over K[x]/(x²) the picture is finer: the one-point variety in dimension one does not have the favoured property, while the orbit closure of the projective module in dimension two does. The aim is to build a module-theoretic symmetry S3 that compares the behaviour on the τ-side and the τ⁻-side, and to use it to test a claim on one piece of mod(A,d) rather than on every module. A notion P is known to hold on an open set of parameters, but it is not yet known which whole pieces of the variety it selects, nor whether a claim about the whole variety can be weakened to a statement about those pieces that satisfy P on a dense set.",
+ "forbidden_terms": [
+  "τ-regular",
+  "τ-regularity",
+  "generically τ-regular",
+  "génériquement τ-régulière",
+  "generically",
+  "generic",
+  "Irr_τ"
+ ],
+ "reference": "An irreducible component C of mod(A,d) is generically τ-regular if the intersection C ∩ U is nonempty, where U is the open subset of τ-regular modules in mod(A,d). Equivalently, C is the Zariski closure of C ∩ U, so the τ-regular modules form a nonempty dense open subset of C.",
+ "examples": [
+  "The whole affine space mod(A,d) for a hereditary algebra A, which is an irreducible component and is itself τ-regular.",
+  "The orbit closure of the projective module of dimension 2 over K[x]/(x²).",
+  "A component of mod(A,d) whose dense orbit consists of τ-regular modules, while non-τ-regular modules form a proper closed subset of it."
+ ],
+ "nonexamples": [
+  "The one-point variety in dimension 1 over K[x]/(x²), whose only module is not τ-regular.",
+  "A component of mod(A,d) in which every module fails τ-regularity, so the intersection with the open set is empty."
+ ],
+ "old_notion": "Pointwise τ-regularity of individual modules, which only sees orbit closures of single modules.",
+ "leak": []
+}

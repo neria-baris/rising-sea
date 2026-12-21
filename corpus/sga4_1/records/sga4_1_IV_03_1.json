@@ -1,0 +1,35 @@
+{
+ "id": "sga4_1_IV_03#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 174,
+ "term": "espace sobre",
+ "move": "Identify the class of objects that are exactly determined by the invariant, by requiring every point visible to the invariant to exist once and only once.",
+ "guiding_question": "Which objects can be rebuilt from my invariant, and what condition says that nothing is duplicated or missing from its point of view?",
+ "situation": "A topological space X determines a topos Sh(X) of sheaves on its open sets, and one wants to know how much of X this topos remembers. Known examples include the underlying spaces of schemes and all Hausdorff spaces, where the points and the topology interact well and the lattice of open sets encodes the space in a satisfying way. The goal is to show that X can be rebuilt from its topos up to homeomorphism for a suitable class of spaces, and that morphisms between such topoi come exactly from continuous maps. The obstacle is that the sheaf category depends only on the lattice of open sets, so two spaces with different point sets but the same lattice yield equivalent topoi, and no reconstruction of the points is possible from the topos alone. To repair this, one must restrict attention to spaces satisfying a notion P, which forces the points to be recoverable from the open sets, with nothing extra and nothing missing. What is missing is a precise formulation of notion P as a property of the topology that can be checked on the lattice of open sets, together with a proof that every space satisfying notion P is reconstructed faithfully. Find the condition on X that makes this reconstruction work.",
+ "forbidden_terms": [
+  "sober",
+  "sobre",
+  "sober space",
+  "espace sobre",
+  "sobriety",
+  "generic point",
+  "point générique",
+  "irreducible closed"
+ ],
+ "reference": "A topological space X is sober if every irreducible closed subset of X has exactly one generic point. Equivalently, every irreducible closed subset is the closure of exactly one point of X.",
+ "examples": [
+  "Spec(Z) with the Zariski topology, where each irreducible closed set is the closure of a unique prime.",
+  "The real line R with its usual topology, where every irreducible closed set is a single point.",
+  "The Sierpinski space {0,1} with open sets emptyset, {1}, and {0,1}.",
+  "Any finite T0 space, such as a finite poset with the Alexandrov topology."
+ ],
+ "nonexamples": [
+  "An infinite set with the cofinite topology, whose whole space is irreducible but has no generic point.",
+  "The two-point indiscrete space {a,b}, whose whole space is irreducible with two generic points.",
+  "A T0 space that has an irreducible closed subset with no generic point, such as a suitable non-sober T0 space."
+ ],
+ "old_notion": "T0 (Kolmogorov) separation: sober spaces are T0, but T0 does not guarantee that irreducible closed sets have unique generic points.",
+ "leak": []
+}

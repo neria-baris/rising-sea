@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_I_07#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 53,
+ "term": "représentation indicielle",
+ "move": "Isolate the form of data in which the computation is trivial, define it as a presentation with a chosen isomorphism, and then ask which objects admit one.",
+ "guiding_question": "Can independently chosen approximations of the parts of a structure be replaced by one simultaneous approximation of the whole?",
+ "situation": "Consider a functor φ from a small category J into an enlargement of a category C, where each value φ(j) is a filtered union of objects of C. A basic case: let C be finite abelian groups, J a finite poset, and φ assign to each j a torsion group that is the union of its finite subgroups, with transition maps that respect these unions. Given such a diagram, one wants to apply constructions defined only on C termwise, for instance to compute a limit or a cohomology group of the whole diagram at once. The difficulty is that the approximations of each φ(j) by objects of C are chosen separately, so there is no single filtered family of J-shaped diagrams in C that reproduces φ. When φ is already given by a two-variable expression, one simultaneous approximation does exist, and it is computed directly. The goal is a notion P that would let every such diagram be approximated by one simultaneous system, compatible with the given identification of φ. What is missing is a precise characterization of when a notion P applies, and a method for building the simultaneous system from the independent data.",
+ "forbidden_terms": [
+  "représentation indicielle",
+  "indexical representation",
+  "indexical",
+  "indicielle",
+  "ind-object"
+ ],
+ "reference": "Let φ: J → Ind(C) be a functor. A representation of φ is a filtered, essentially small category I together with a functor ψ: I → Hom(J, C) such that the colimit of ψ, taken in Hom(J, Ind(C)) along the inclusion Hom(J, C) → Hom(J, Ind(C)), is isomorphic to φ via a given isomorphism. The single filtered index I and the single functor ψ distinguish this from approximating each value φ(j) separately.",
+ "examples": [
+  "J a point, C finite groups, φ the group Q_2/Z_2 presented by the filtered system of cyclic groups Z/2^n with their inclusions.",
+  "J = {a → b}, φ the identity map of Q_2/Z_2, presented by the system n ↦ (Z/2^n → Z/2^n, identity).",
+  "φ constant along J with value a single object X of C, presented by I a point and ψ the constant diagram at X.",
+  "A diagram Φ(j, i) indexed by J × I with I filtered, presented by I and ψ(i) = Φ(−, i)."
+ ],
+ "nonexamples": [
+  "A discrete two-point index set {a, b} with ψ(a) = ψ(b) = Z/2, whose colimit Z/2 ⊕ Z/2 is not a filtered colimit, so the index is not filtered.",
+  "The filtered system Z/2^n with colimit Q_2/Z_2, offered as a presentation of Q_3/Z_3, which is not isomorphic to it."
+ ],
+ "old_notion": "Approximating each value φ(j) by its own filtered system in C, with no common index shared across J.",
+ "leak": []
+}

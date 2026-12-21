@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_18#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 151,
+ "term": "morphisme localement de type fini",
+ "move": "Weaken a global hypothesis to its pointwise-local form and recheck which theorems survive.",
+ "guiding_question": "Does my proof use the global bound, or only what happens near each point?",
+ "situation": "Consider a morphism of schemes f: X → Y and a family of spaces that arise in algebraic geometry: an infinite disjoint union of affine varieties, or a space assembled from infinitely many charts, each cut out by polynomial equations in some coordinates. Known results show that many constructions behave well for such objects: fibre products of suitable schemes remain well-behaved, and statements about local properties carry over. One wants to prove that a class of statements about f holds near every point of X. The proofs given so far only ever examine a single neighbourhood of a point at a time. What is missing is a notion P that a morphism can satisfy at each point without any bound on how many charts or equations are needed globally, so that proofs of the kind already written apply verbatim to infinite objects. The task is to propose the notion P, specify exactly which local conditions it imposes, and show that it is strong enough to make the known local arguments go through.",
+ "forbidden_terms": [
+  "morphisme localement de type fini",
+  "localement de type fini",
+  "de type fini",
+  "locally of finite type",
+  "finite type",
+  "finite-type"
+ ],
+ "reference": "A morphism f: X → Y is locally of finite type if every point x of X has an open neighbourhood U of x and an open neighbourhood V of f(x) with f(U) ⊆ V, such that the restricted morphism f|U: U → V is of finite type. In EGA, U and V are taken to be affine, which gives an equivalent definition.",
+ "examples": [
+  "A countably infinite disjoint union of copies of the affine line over a field k, mapped to Spec k.",
+  "Any open subscheme of a scheme of finite type over k, mapped to Spec k.",
+  "Spec k[x, x^{-1}] mapped to Spec k.",
+  "The blow-up of the affine plane at the origin, mapped to the plane."
+ ],
+ "nonexamples": [
+  "Spec k(t), the field of rational functions in one variable, mapped to Spec k: its only open neighbourhood of the point is itself, and k(t) is not finitely generated over k.",
+  "Spec of Z localized at a prime p, mapped to Spec Z: the only open set containing the generic point is the whole space, which is not of finite type over Z."
+ ],
+ "old_notion": "Morphism of finite type: a single global condition requiring a finite affine cover of the target with finitely generated algebras over each piece.",
+ "leak": []
+}

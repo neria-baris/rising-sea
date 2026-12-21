@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26196_part_02#4",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 10,
+ "term": "invertible object",
+ "move": "Characterise a class of objects purely by the preserved operation, then use a nonnegative additive invariant to pin down their images.",
+ "guiding_question": "Which objects are characterised purely by the structure my map preserves, and what nonnegative additive quantity must therefore vanish on them?",
+ "situation": "Let C be a monoidal category in which every object has a left dual, and consider the objects whose behaviour under the tensor product is most transparent. Among the simplest examples are line bundles on a scheme, which combine under tensor product and return to the unit, and one-dimensional representations of a group, which multiply to a trivial character. One wants to control where a monoidal derived equivalence F from D to D' can send objects, in particular to know in which shift-degree F(S) lies for a simple object S. The hypotheses on F say only that it is a monoidal equivalence and that it respects the cohomological amplitude of complexes. Nothing in these hypotheses forces F(S) into a single degree. What is missing is a notion P, defined purely in terms of tensor products and duality data, which F automatically preserves and which forces a bounded, additive, nonnegative quantity to vanish. Which objects satisfy P, and does P pin down the degree of S? If P can be identified, one would like to show that F sends every P-object to a shifted copy of a P-object.",
+ "forbidden_terms": [
+  "invertible",
+  "invertible object",
+  "inverse",
+  "inversible",
+  "tensor inverse",
+  "evaluation morphism"
+ ],
+ "reference": "An object X of a ring category C with left duals is called invertible if its evaluation morphism evX and its coevaluation morphism coevX are isomorphisms. Equivalently, the canonical maps between X dual tensor X and the unit, and between the unit and X tensor X dual, are both isomorphisms.",
+ "examples": [
+  "A line bundle L on a scheme, in the category of quasi-coherent sheaves under tensor product.",
+  "A one-dimensional representation of a group over a field, in the category of representations under tensor product.",
+  "A one-dimensional vector space in the category of vector spaces over a field.",
+  "The unit object itself, in any ring category with left duals."
+ ],
+ "nonexamples": [
+  "The maximal ideal (x) in k[x], viewed as a module over k[x] under tensor product over k[x]; its evaluation map is not surjective onto the unit.",
+  "A two-dimensional vector space over a field; its evaluation map to the unit is not an isomorphism.",
+  "The free module of rank two over a commutative ring, under tensor product over that ring."
+ ],
+ "old_notion": "",
+ "leak": []
+}

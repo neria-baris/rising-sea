@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_04#4",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 28,
+ "term": "voisinage tubulaire canonique d'un sous-topos",
+ "move": "Translate a geometric construction into the general categorical language shared by both settings, defining it by formal properties, then prove a comparison theorem.",
+ "guiding_question": "My construction works in one world but the structure I need lives in another: what formal properties define it in the language common to both?",
+ "situation": "Let Y be a topos built from an arithmetic base, and let X be a closed piece whose complement is stratified. In the model case, the étale topos of the compactified moduli of stable singular curves over Q is studied near its boundary divisor, and it is compared with the topological picture over C, where a small collar around the boundary makes the boundary behave like a product. The goal is a dévissage at infinity for the profinite Teichmüller groups: a decomposition of the boundary behaviour into simpler pieces that is compatible with the Galois action. In topology this dévissage is transcendental and carries no Galois action, so it cannot be transported to the arithmetic setting. Over Q, no notion P of a local model around the boundary has been constructed, so the required dévissage has no arithmetic counterpart. The task is to find a notion P that yields such a local model functorially with respect to morphisms of topoi, so that stratified dévissage can be carried out inside the topos itself.",
+ "forbidden_terms": [
+  "tubular neighbourhood",
+  "voisinage tubulaire",
+  "tubular",
+  "subtopos",
+  "sous-topos",
+  "canonical neighbourhood"
+ ],
+ "reference": "For a subtopos X of an ambient topos Y, a canonical tubular neighbourhood of X in Y is an open subtopos U of Y containing X, together with a morphism of topoi r: U to X whose restriction to X is the identity. The pair (U, r) is functorial with respect to morphisms of ambient topoi, so that it is compatible with pullback along such morphisms, and it is unique up to unique isomorphism.",
+ "examples": [
+  "The étale topos of a closed subscheme of a noetherian scheme, with U the étale topos of a standard open complement of a larger closed set.",
+  "A closed point inside the Zariski topos of a noetherian scheme, with U the open complement of the closure of a specialization.",
+  "Sheaves on a closed subset of a smooth manifold, with U the open subtopos given by a metric collar and r the nearest-point retraction.",
+  "A closed immersion of noetherian schemes over a fixed base, with U and r built from the base-change of the same open complement."
+ ],
+ "nonexamples": [
+  "Sheaves on a closed subset of a real manifold with no chosen collar, where the retraction r depends on an arbitrary choice and is not functorial.",
+  "A subtopos whose open complement is not stratified, so the compatibility with pullback along morphisms of topoi is ambiguous or fails.",
+  "A closed subset of a non-noetherian scheme where no open subtopos U with a canonical retraction can be constructed uniformly."
+ ],
+ "old_notion": "The topological tubular neighbourhood of a closed submanifold, defined using a Riemannian metric and not compatible with arithmetic or Galois actions.",
+ "leak": []
+}

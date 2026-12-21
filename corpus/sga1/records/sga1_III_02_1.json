@@ -1,0 +1,34 @@
+{
+ "id": "sga1_III_02#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_III",
+ "page": 75,
+ "term": "formellement principal homogène sous G",
+ "move": "Separate the structure on the set of solutions (any two differ by a unique group element) from the question whether a solution exists.",
+ "guiding_question": "What acts on the set of solutions of my problem, freely and transitively whenever solutions exist, and can I establish that before proving existence?",
+ "situation": "A morphism g0 : Y0 → X is given, where Y0 is a closed subscheme of a scheme Y cut out by a square-zero ideal J, and the aim is to find all extensions of g0 to Y. Locally, extensions exist on small open sets, but not always, and any two local extensions differ by a section of a sheaf of derivations with values in J. The difference is therefore measured by a sheaf of groups G that acts on the collection of extensions whether or not any extension exists. The local extensions are not canonical, so they cannot simply be glued, and on some open sets there may be none. The goal is to describe all global extensions and to reduce existence to the vanishing of one class in a cohomology group of G, which holds automatically when Y is affine. What is missing is a notion P for a sheaf of sets carrying an action of G, checkable stalk by stalk, that describes this action exactly wherever solutions exist, without assuming in advance that solutions exist.",
+ "forbidden_terms": [
+  "formally principal homogeneous",
+  "formellement principal homogène",
+  "principal homogène",
+  "principal homogeneous",
+  "homogeneous space",
+  "formally principal",
+  "torsor"
+ ],
+ "reference": "A sheaf of sets P on a site T with a right action of a sheaf of groups G is formally principal homogeneous under G if the morphism G × P → P × P, sending (g, p) to (p·g, p), is an isomorphism. Equivalently, for every point x of T, the stalk P_x is either empty or a principal homogeneous space under the stalk G_x.",
+ "examples": [
+  "The sheaf of groups G itself, viewed as a sheaf of sets with G acting on itself by right multiplication.",
+  "The sheaf Isom_G(G_T, E) of G-equivariant isomorphisms from the trivial G-object to a locally trivial G-object E over T.",
+  "The sheaf of local sections of a locally trivial G-bundle E over T, with G acting fibrewise, when the stalks are nonempty.",
+  "The empty sheaf of sets with any action of any sheaf of groups."
+ ],
+ "nonexamples": [
+  "The constant sheaf with two elements under the trivial group, where the map (g, p) → (p, p) sends two pairs to a set of four pairs, so it is not surjective.",
+  "The constant sheaf with four elements under G = Z/2 acting freely with two orbits, where G × P has eight elements and P × P has sixteen.",
+  "A one-point sheaf with G = Z/2 acting trivially, where G × P has two elements and P × P has one."
+ ],
+ "old_notion": "A principal homogeneous space in the usual sense: a nonempty set with a free and transitive action of a group.",
+ "leak": []
+}

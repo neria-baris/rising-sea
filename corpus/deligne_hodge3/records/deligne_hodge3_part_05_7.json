@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_05#7",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 39,
+ "term": "structure de Hodge mixte de H*(X., Z) (définition 8.3.4)",
+ "move": "After proving independence, promote the constructed structure to an intrinsic, functorial attribute of the object.",
+ "guiding_question": "Have I shown enough independence and functoriality to forget how the object was constructed?",
+ "situation": "One studies the integral cohomology of a simplicial scheme X, separated and of finite type over the complex numbers in each degree. This covers ordinary varieties, viewed as constant simplicial schemes, classifying spaces B_G of algebraic groups, and, through cones, relative groups. For a smooth proper variety, classical theory equips degree n cohomology with a decomposition of pure weight n. For singular, open or simplicial objects, no single weight suffices. One can, however, choose an auxiliary diagram: a simplicial smooth compactification, with normal crossings boundary, whose open part maps to X and satisfies cohomological descent. Logarithmic differential forms and the simplicial degree then produce two filtrations on the cohomology of X, compatible in the expected way. Such diagrams exist but are far from unique. Any two can be dominated by a third, comparison along such a domination leaves the filtrations unchanged, and a morphism of simplicial schemes can be covered by a morphism of suitably chosen diagrams. Later arguments, on classifying spaces and on restrictions imposed on maps between cohomology groups, need to speak of this extra data on X and pull it back along arbitrary morphisms, without naming any resolution each time. What is missing is a notion P, attached to X alone, that these later arguments can use. What should P be, and what must be checked for it to be legitimate?",
+ "forbidden_terms": [
+  "mixed Hodge",
+  "Hodge structure",
+  "Hodge mixte",
+  "structure de Hodge",
+  "mixed structure",
+  "MHS"
+ ],
+ "reference": "For a simplicial scheme X, separated and of finite type over C in each degree, the mixed Hodge structure on H^n(X,Z) consists of that group together with the weight filtration W on H^n(X,Q) and the Hodge filtration F on H^n(X,C) obtained by transport from any simplicial smooth compactification with normal crossings boundary whose open part satisfies cohomological descent over X, using the logarithmic de Rham complexes (with W the appropriately shifted filtration). It is independent of the chosen diagram and functorial in X.",
+ "examples": [
+  "H^1(G_m, Z), which is free of rank one, purely of type (1,1).",
+  "H^2(BG_m, Z), the first Chern class line, of type (1,1), computed from the simplicial scheme BG_m.",
+  "H^1 of a nodal cubic curve, which is free of rank one and has weight 0.",
+  "H^1(P^1 relative to {0, ∞}, Z), a relative group of rank one and weight 0."
+ ],
+ "nonexamples": [
+  "The filtrations built from a simplicial diagram that does not satisfy cohomological descent over X: they live on the cohomology of the diagram, not necessarily that of X.",
+  "Declaring H^n of a singular or open variety to be pure of weight n: for G_m in degree 1 the actual weight is 2.",
+  "Using the unshifted filtration of the total complex as the weight filtration: the graded pieces in degree n then carry the wrong weights."
+ ],
+ "old_notion": "Pure Hodge structure of weight n on the degree n cohomology of a smooth proper variety.",
+ "leak": []
+}

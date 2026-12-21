@@ -1,0 +1,34 @@
+{
+ "id": "fga_2part_01#9",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 4,
+ "term": "schéma formel",
+ "move": "Forget the ambient object used to construct something, axiomatize the structure that remains, and ask afterwards which instances come from the original construction.",
+ "guiding_question": "Do my arguments use only the output of a construction, and if so, what objects have that structure without coming from the construction?",
+ "situation": "Deformation theory of a smooth projective curve inside a surface produces, for each n, an algebraic object over the ring k[t]/(t^(n+1)) that restricts to the previous stage. The model case is the family of thickenings of a fixed curve, each stage defined one order higher than the last, with all the data determined by a fixed topological space and its local rings of functions. The aim is to build sheaves and their cohomology obstructions order by order, then to ask whether the resulting system of local data comes from a single algebraic variety. What is missing is a notion P: a way for this system to exist on its own, without any ambient variety it was cut out from, so that algebraization can be tested afterward. It is not known whether every compatible system of this kind is realized algebraically, and in general no ambient object may exist to start from.",
+ "forbidden_terms": [
+  "formal scheme",
+  "schéma formel",
+  "formal",
+  "formel",
+  "inverse limit",
+  "completion",
+  "completed"
+ ],
+ "reference": "A noetherian formal scheme is a topological space X with a sheaf of topological rings O_X such that X is covered by open subsets U, each carrying a sheaf of rings that is an inverse limit of sheaves of rings O_n, where each (U, O_n restricted to U) is a scheme. The transition maps O_(n+1) to O_n are surjective, and their kernels are coherent ideal sheaves.",
+ "examples": [
+  "Spf k[[t]], the formal spectrum of the power series ring over a field k, with the (t)-adic topology.",
+  "The completion of the affine plane over k along the origin, locally the spectrum of k[[x, y]].",
+  "Any noetherian scheme viewed with its discrete topology, where each truncation is the scheme itself.",
+  "The completion of the projective line along a rational point, locally the spectrum of a power series ring in one variable."
+ ],
+ "nonexamples": [
+  "Spec k[t]/(t^n), a single finite-order scheme with no infinite tower of truncations.",
+  "Spf k[t] with the (t)-adic topology, whose ring is not complete and so has no formal spectrum structure.",
+  "An inverse system of rings k[t]/(t^n) with no underlying topological space or local scheme structure at each stage."
+ ],
+ "old_notion": "The completion of a scheme along a closed subset, which presupposes an ambient scheme.",
+ "leak": []
+}

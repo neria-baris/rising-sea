@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_01#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 169,
+ "term": "morphisme fidèlement plat (d'espaces annelés)",
+ "move": "Define an admissible covering by the one property the proof needs, namely that base change along it preserves and reflects the relevant exactness.",
+ "guiding_question": "Which changes of setting both preserve and detect the property I care about, so that I may first pass to a setting where the problem is trivial?",
+ "situation": "Let S be a ringed space, and consider the problem of descending quasi-coherent modules and morphisms along maps S′ → S that are stable under base change. Open coverings already serve this purpose: a module on S can be recovered from its restrictions to the members of a covering. Descent along field extensions has been handled separately, by Galois theory in one case and an inseparable analogue in another. Two model examples are the disjoint sum of the opens of a covering of S and a finite extension of fields. On affine pieces, the second becomes a ring extension A → A′. The aim is a single class of maps S′ → S, closed under base change, along which descent works uniformly. Such a class should be defined by a notion P that a map may or may not satisfy. Proofs of the basic descent lemmas would then reduce to checking exactness after base change to S′, where a section exists and the claim becomes trivial. What is missing is a condition P on maps S′ → S that is stable under base change, preserves and detects exactness of the relevant sequences of modules, and covers both model examples.",
+ "forbidden_terms": [
+  "faithfully flat",
+  "fidèlement plat",
+  "flat",
+  "plat",
+  "flatness",
+  "faithful",
+  "fidèle"
+ ],
+ "reference": "A morphism f : X → Y of ringed spaces is faithfully flat if, for every point x of X, the stalk O_{X,x} is a flat module over O_{Y,f(x)}, and f is surjective as a map of underlying topological spaces. On affine schemes this is a ring homomorphism A → A′ that makes A′ a flat A-module and induces a surjection on spectra.",
+ "examples": [
+  "The disjoint sum of the opens U_i of an open covering of S, mapped to S.",
+  "Spec L → Spec K for a finite field extension L/K.",
+  "Spec A[x] → Spec A for any ring A, since A[x] is a free A-module with nonzero rank.",
+  "The identity morphism of any ringed space."
+ ],
+ "nonexamples": [
+  "The open immersion U → X of a proper open subspace: flat, but not surjective.",
+  "Spec k[t] ⊔ Spec k[t]/(t) → Spec k[t]: surjective, but the second summand is not flat over k[t] because it is torsion."
+ ],
+ "old_notion": "Open coverings: families of open immersions whose images cover the base space.",
+ "leak": []
+}

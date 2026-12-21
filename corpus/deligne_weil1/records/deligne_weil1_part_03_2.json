@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_03#2",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 17,
+ "term": "cycle évanescent",
+ "move": "Identify the single element that accounts for the whole difference between the generic and the degenerate situation, and express every change in terms of it.",
+ "guiding_question": "When a system degenerates, what is the smallest piece that disappears, and can all other changes be written in terms of it?",
+ "situation": "Consider a proper flat family over a henselian trait whose generic fibre is smooth and whose special fibre has isolated singularities. Over a complex disc with one ordinary quadratic singularity, a single middle-dimensional class is lost in the special fibre, and the monodromy around the singular value acts as a symplectic transvection when the dimension n is odd and as an orthogonal reflection when n is even. In the algebraic setting there is no disc, no loop, and no visible sphere that shrinks. One wants to describe completely the direct image sheaves of the degeneration, including the failure of specialization to be an isomorphism and the action of inertia, using l-adic cohomology. What is missing is a notion P that names a distinguished line in the cohomology of the generic fibre, one that the abstract setting does not supply directly and that governs both the specialization defect and the inertia action. Can such a line be named so that all the other changes are written in terms of it?",
+ "forbidden_terms": [
+  "vanishing cycle",
+  "cycle évanescent",
+  "évanescent",
+  "evanescent cycle",
+  "vanishing class",
+  "vanishing"
+ ],
+ "reference": "A vanishing cycle at a quadratic singular point of a proper flat family X → S over a henselian trait with smooth geometric generic fibre is a class δ in the middle étale cohomology H^n(X_η̄, Q_ℓ(m)) of the geometric generic fibre, well defined up to sign, that spans the line measuring the failure of specialization to be an isomorphism in degrees n and n+1. The local monodromy (inertia action) on H^n fixes the orthogonal complement of δ and acts on δ-direction by a transvection when n is odd and by a reflection when n is even. Its existence and uniqueness up to sign are obtained from the local model of an ordinary quadratic singularity.",
+ "examples": [
+  "A family of plane cubics over a complete discrete valuation ring whose special fibre is a nodal cubic; the class lives in H^1 of the generic fibre (n = 1).",
+  "A one-parameter family of smooth quadric surfaces in P^3 degenerating to a quadric cone with one node; the class lives in H^2 (n = 2) and the monodromy is a reflection.",
+  "A Weierstrass family y^2 = x^3 + x + t over a trait where the discriminant has a simple zero at the special point, giving a nodal special fibre.",
+  "A family of smooth quadric hypersurfaces in P^{n+1} over a trait degenerating to a quadric with a single ordinary double point."
+ ],
+ "nonexamples": [
+  "A family of elliptic curves y^2 = x^3 + t whose special fibre has a cusp; the singularity is not quadratic and the monodromy is not a transvection of this form.",
+  "A smooth proper family with smooth special fibre; there is no singular point and so no class to name.",
+  "A family whose special fibre has an A_2 singularity; the local Milnor lattice has rank two and the structure is not a single line."
+ ],
+ "old_notion": "The topological Lefschetz sphere of complex analytic geometry, defined by a small disc and a loop around the singular value.",
+ "leak": []
+}

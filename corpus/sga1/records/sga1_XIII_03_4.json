@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_03#4",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 293,
+ "term": "modérément ramifié sur X (le long de D) relativement à S (faisceau d'ensembles)",
+ "move": "Replace a global restriction on coefficients by a local condition at the boundary, tested fibrewise at its generic points.",
+ "guiding_question": "When a theorem fails only because of behaviour near a boundary, what local condition at generic boundary points removes the failure while keeping as many global objects as possible?",
+ "situation": "A smooth family of curves over a base S has a relative divisor D, and U is the complement of D in each fibre. Consider a sheaf of sets F on U whose first direct image along the family should satisfy base change, so that its fibrewise values can be compared. The difficulty is that for torsion coefficients whose order may be divisible by the residue characteristics, base change for the first direct image fails, because torsors can vary in continuous families. A model case is a finite étale cover of a smooth curve minus finitely many points, placed in a family over S with the punctures forming the relative divisor. Its local degrees at the punctures are controlled, while its global degree may be divisible by a residue characteristic. Excluding every such order would discard many covers of global interest. The aim is to single out a subclass of sheaves, defined by a notion P of local behaviour at the boundary, for which base change holds without any global prime-to-p hypothesis, and from which a fundamental group can be built. What is missing is a precise formulation of notion P that removes the counterexamples while keeping the global covers.",
+ "forbidden_terms": [
+  "modérément ramifié",
+  "modérément",
+  "moderately ramified",
+  "tamely ramified",
+  "tame",
+  "ramified"
+ ],
+ "reference": "A sheaf of sets F on U is tamely ramified along D relative to S if, for every geometric point s of S and every generic point y of the fibre of D over s, the restriction of F to the fraction field K of the local ring of X_s at y is representable by a tamely ramified étale K-algebra over that local ring. Equivalently, the local extensions involved have ramification indices prime to the residue characteristic.",
+ "examples": [
+  "The constant sheaf of sets on U, whose torsors are trivial and hence unramified along D.",
+  "The Kummer torsor z^m = x over the punctured line, with m invertible in the residue field.",
+  "A connected étale cover of degree 6 of a punctured curve in characteristic 3, with local ramification indices 1 or 2 at each puncture.",
+  "The finite étale cover z^2 = f of U, where f has simple zeros along D in each fibre and 2 is invertible."
+ ],
+ "nonexamples": [
+  "The Artin-Schreier cover y^p - y = 1/x of the punctured affine line over a field of characteristic p, with local index p at the puncture.",
+  "The family of Artin-Schreier covers y^p - y = a x over the parameter line in a, whose behaviour at the boundary changes under base change.",
+  "A cover of the punctured line with local index p at one puncture and index 1 elsewhere, even though its global degree is prime to p."
+ ],
+ "old_notion": "A global hypothesis that the order of the coefficient group is prime to the residue characteristics, which discards every cover whose global degree is divisible by p.",
+ "leak": []
+}

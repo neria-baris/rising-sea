@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_13#7",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 109,
+ "term": "localisation Dmixt(A) de Simplmixt(A)",
+ "move": "Transport a localization across an equivalence of presentations, to the presentation in which the desired operation is defined termwise.",
+ "guiding_question": "Is there an equivalent encoding of my objects in which the operation that is illegal here becomes termwise and automatic?",
+ "situation": "Consider objects that are simplicial in one variable and cosimplicial in the other, over a fixed base category A. These arise from Dold-Puppe constructions applied separately in each variable, and the model example is the second-quadrant bicomplex, where the relevant homological comparisons are classical. For additive invariants, the homotopical picture is well understood, so one can test whether a morphism of such objects is an equivalence. The goal is to build a combinatorial category on which a non-additive functor acts termwise on the objects, so that its derived extension respects a notion P of equivalence between them. The difficulty is that a non-additive functor does not commute with the differential of a bicomplex, so the operation is illegal on the usual presentation. What is missing is a notion P of equivalence that is stable under the termwise action and transports the existing comparison theory without changing the underlying objects. Identify the class of maps that should become invertible, and verify that it matches across the dictionary between presentations.",
+ "forbidden_terms": [
+  "Dmixt(A)",
+  "Simplmixt(A)",
+  "localisation",
+  "localization",
+  "catégorie localisée",
+  "localized category",
+  "vertical cohomology"
+ ],
+ "reference": "Let Simplmixt(A) be the category of objects that are simplicial in one variable and cosimplicial in the other over A. Dmixt(A) is the localization of Simplmixt(A) at the class of morphisms f such that the induced map H^q_vert(f) is a quasi-isomorphism for every integer q, where H^q_vert denotes cohomology taken in the vertical direction. Thus these morphisms become isomorphisms in Dmixt(A), and Dmixt(A) is universal among categories with this property.",
+ "examples": [
+  "The identity morphism of any object of Simplmixt(A), which is trivially inverted.",
+  "A termwise isomorphism between two objects of Simplmixt(A), whose vertical cohomology is an isomorphism in every degree.",
+  "A morphism between second-quadrant bicomplexes whose vertical cohomology is an isomorphism in every degree q, even though it need not be a homotopy equivalence."
+ ],
+ "nonexamples": [
+  "A morphism that is an isomorphism on total cohomology but fails to induce an isomorphism on vertical cohomology in some degree q.",
+  "A morphism inducing an isomorphism on H^0 of the vertical cohomology only, while failing in degree q = 1.",
+  "A morphism whose horizontal cohomology is an isomorphism in every degree, but whose vertical cohomology is not."
+ ],
+ "old_notion": "The unlocalized category Simplmixt(A) of objects simplicial in one variable and cosimplicial in the other, in which such morphisms are not formally inverted.",
+ "leak": []
+}

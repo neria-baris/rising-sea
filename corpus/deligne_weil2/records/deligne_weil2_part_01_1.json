@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_01#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 3,
+ "term": "faisceau mixte",
+ "move": "Close the class of well-behaved pure objects under iterated extension, so that the property survives the operations of the theory.",
+ "guiding_question": "My property holds for the basic objects but my operations glue them together: what is the smallest class closed under that gluing on which I can still state a bound?",
+ "situation": "Over a finite field, one studies ℓ-adic sheaves on varieties and their cohomology under direct images with compact support. For smooth proper morphisms, the stalks carry Frobenius eigenvalues of a single controlled size, so every construction stays under control. Once the morphism is open, singular, or has degenerate fibres, the direct images carry eigenvalues of several sizes at once, and no single-size statement survives. Known examples include the cohomology of an open curve and the direct images of a family with singular fibres, where contributions of different sizes sit side by side. The aim is to find a class of sheaves, containing the proper-smooth case, that is stable under higher direct images with compact support for any morphism of finite type, and that carries a uniform bound on the sizes that occur. What is missing is a notion P that tolerates several sizes while keeping them bounded and that is stable under the operations used to build sheaves. Without it, results cannot be iterated or composed.",
+ "forbidden_terms": [
+  "faisceau mixte",
+  "mixed sheaf",
+  "mixte",
+  "mixed",
+  "weight",
+  "pure",
+  "iterated extension"
+ ],
+ "reference": "A sheaf is mixed if it is an iterated extension of pointwise pure sheaves, meaning it admits a finite filtration whose successive quotients are pointwise pure. Its weights are the weights of those pure pieces, so a mixed sheaf has finitely many weights. This is Deligne's notion from Weil II.",
+ "examples": [
+  "The constant sheaf Q_ℓ on a smooth proper curve over a finite field (a single pure piece).",
+  "j_!Q_ℓ for an open immersion j of a smooth proper curve minus finitely many points.",
+  "Rf_!Q_ℓ for f: G_m → Spec F_q, whose cohomology sheaves are mixed but not pure.",
+  "R^1f_*Q_ℓ for a family of nodal curves over a base, whose stalks mix two sizes of eigenvalues."
+ ],
+ "nonexamples": [
+  "The infinite direct sum ⊕_{n≥0} Q_ℓ(n), whose Frobenius eigenvalues have unbounded absolute values, so it has no finite set of weights.",
+  "A non-constructible sheaf of infinite rank whose stalks are not finite-dimensional, so it cannot be built from finitely many pure pieces."
+ ],
+ "old_notion": "Pointwise purity (pure sheaves), which requires a single weight and is not preserved by Rf_! for non-proper or non-smooth f.",
+ "leak": []
+}

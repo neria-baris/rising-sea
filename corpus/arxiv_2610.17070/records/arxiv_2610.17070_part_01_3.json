@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2610.17070_part_01#3",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 2,
+ "term": "c(M) (orbit-count of a module)",
+ "move": "Measure the actual local number of parameters modulo symmetry, so that it can be compared with the infinitesimal prediction.",
+ "guiding_question": "What is the true local number of degrees of freedom after removing symmetries, and how far is it from the first-order estimate?",
+ "situation": "Let A be a finite-dimensional algebra and fix a dimension vector d. The representations of A with dimension vector d form an affine variety whose points are the modules, and the local shape of this variety near a module records how that module can deform. For the Kronecker algebra with dimension vector (1,1), the variety is a plane, and a nonzero module sits in it as a point whose nearby modules form a one-parameter family over the projective line. This is the model example. Homologically, one computes a number E(M) from extensions, and in many cases E(M) bounds the local behaviour from above. What is missing is a geometric quantity that can be compared with E(M). E(M) is an algebraic first-order estimate and may exceed the number of genuinely distinct directions in which the module moves. The variety can also be reducible and singular, so there is no single ambient dimension in which to measure codimension. One wants to prove an inequality between the geometric quantity and E(M), and to identify when equality holds. Define a notion P that counts the parameters of pairwise non-isomorphic modules near M, and show that it is at most E(M).",
+ "forbidden_terms": [
+  "c(M)",
+  "orbit-count",
+  "orbit",
+  "orbit count",
+  "orbite",
+  "nombre d'orbite"
+ ],
+ "reference": "For a module M in mod(A,d), set c(M) := dim mod_M(A,d) - dim O_M, where mod_M(A,d) is the union of the irreducible components of mod(A,d) that contain M and O_M is the orbit of M under the action of GL(d). Thus c(M) measures the dimension of the local family of modules through M, after subtracting the dimension of the isomorphism class of M.",
+ "examples": [
+  "Kronecker representation (a,b)=(1,0) with dimension vector (1,1): mod is C^2, the orbit has dimension 1, so the value is 1.",
+  "Zero Kronecker representation with dimension vector (1,1): the component is all of C^2 and the orbit is a point, so the value is 2.",
+  "Nonzero representation of the A_2 quiver with dimension vector (1,1): mod is C, the orbit is C minus 0 with dimension 1, so the value is 0.",
+  "The ground field k regarded as an algebra with dimension vector (1): mod is a point, the orbit is a point, so the value is 0."
+ ],
+ "nonexamples": [
+  "A representation of the Kronecker quiver with dimension vector (2,1): it lies outside mod(A,(1,1)), so no value is assigned.",
+  "A representation of the Kronecker quiver with dimension vector (1,2): it also lies outside mod(A,(1,1)), so the definition does not apply."
+ ],
+ "old_notion": "E(M), the homological first-order count of extensions, which is algebraic rather than a count of geometric parameters.",
+ "leak": []
+}

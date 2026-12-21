@@ -1,0 +1,33 @@
+{
+ "id": "weil1951_part_04#8",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 31,
+ "term": "caractère de G_{K,k}",
+ "move": "Take the representations of a single larger group that specializes to each previously separate family.",
+ "guiding_question": "Is there one symmetry object whose representations include all the parameter families I currently treat separately?",
+ "situation": "Two families of L-functions are known. Artin's are attached to finite Galois groups of extensions of a global field, and Hecke's to the idele class group C_k. Each family is indexed by a class of functions on its group and is studied with its own tools. The aim is a single group G_{K,k} whose assigned functions include both families, so that Artin's induction formalism carries over to all of them and, with Brauer's theorem, yields meromorphy of the resulting L-functions. The difficulty is that G_{K,k} is neither finite nor compact, and it is nonabelian, so neither finite Galois data nor one-dimensional Hecke data suffice. What is missing is a notion P: finite-dimensional linear symmetry data of G_{K,k} that generalizes both the finite and the one-dimensional cases, from which scalar functions on the group can be read off, and which is closed under induction. One must show that P recovers exactly the parameters both families already use.",
+ "forbidden_terms": [
+  "character",
+  "caractère",
+  "characters",
+  "trace",
+  "unitary",
+  "irreducible representation"
+ ],
+ "reference": "A character of a topological group G is the function g ↦ tr ρ(g), where ρ: G → GL_n(C) is a finite-dimensional continuous irreducible representation whose image consists of unitary matrices. Here G = G_{K,k}, and the definition is the one used by Deligne for the Weil group and its generalizations. The unitary and irreducibility conditions are what distinguish these functions from arbitrary traces.",
+ "examples": [
+  "The sign homomorphism of S_3 viewed as a one-dimensional unitary representation: its trace is a character of a finite group.",
+  "The map n ↦ z^n on Z with |z| = 1: a one-dimensional unitary representation, giving a character of an infinite abelian group.",
+  "The trace of the standard two-dimensional real rotation representation of the dihedral group D_4, which is irreducible and unitary.",
+  "The trace of the standard two-dimensional representation of SU(2), a character of a compact nonabelian group."
+ ],
+ "nonexamples": [
+  "The map n ↦ 2^n on Z: a one-dimensional homomorphism that is irreducible but not unitary, since its values have modulus not equal to 1.",
+  "The function on Z/2 with value 2 at 0 and 0 at 1: it is the trace of the regular representation, which is reducible, so it is a sum of two characters rather than one.",
+  "The trace of the direct sum of the trivial and sign representations of S_3: a trace of a reducible representation."
+ ],
+ "old_notion": "Artin characters of finite Galois groups and Hecke characters of the idele class group, treated separately.",
+ "leak": []
+}

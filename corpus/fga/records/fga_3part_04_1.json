@@ -1,0 +1,33 @@
+{
+ "id": "fga_3part_04#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 25,
+ "term": "faisceau inversible",
+ "move": "Represent a class by an actual object that can be pulled back and glued, and keep track of its automorphisms.",
+ "guiding_question": "Am I manipulating equivalence classes where I should manipulate the objects themselves together with their symmetries?",
+ "situation": "Over a smooth projective variety X, one works with divisor classes, which are well understood for Weil divisors and for Cartier divisors alike. A divisor class is only a representative up to linear equivalence, and it behaves badly when the base is changed to an extension field or a larger scheme. The aim is to build, for suitable sheaves of modules on a scheme, a criterion that tells when such an object comes from the base and descends along a morphism. Current results rely on classes rather than objects, so the descent theorem cannot be applied directly. What is missing is a notion P on sheaves of modules over X that is stable under base change, ensures that the object is determined by its local trivialisations, and whose automorphisms are controlled by global units of the structure sheaf. With a notion P in hand, one could replace each divisor class by a concrete sheaf of modules, apply the descent theorem to that sheaf, and read off descent of the class from descent of the sheaf. Sorting out which sheaves satisfy P is the open step.",
+ "forbidden_terms": [
+  "invertible sheaf",
+  "faisceau inversible",
+  "locally free",
+  "rank 1",
+  "line bundle",
+  "invertible"
+ ],
+ "reference": "A sheaf F of O_X-modules on a scheme X is invertible if X admits an open cover such that, on each open U of the cover, F restricted to U is isomorphic to O_U as an O_U-module. Equivalently, F is locally free of rank 1. Its automorphisms are the invertible global sections of the structure sheaf O_X.",
+ "examples": [
+  "O_X, the structure sheaf of a scheme X, viewed as a module over itself.",
+  "O(1) on projective space P^n, the twisting sheaf.",
+  "The canonical sheaf of a smooth projective curve C.",
+  "O_X(D) for an effective Cartier divisor D on a smooth variety X."
+ ],
+ "nonexamples": [
+  "O_X direct sum O_X: locally free, but of rank 2.",
+  "The ideal sheaf of a closed point on a smooth surface: torsion-free of rank 1, but not locally free at that point.",
+  "The skyscraper sheaf k(p) at a closed point p: supported on a point, so of rank 0."
+ ],
+ "old_notion": "Divisor classes modulo linear equivalence (Weil or Cartier), which identify objects only up to isomorphism and class.",
+ "leak": []
+}

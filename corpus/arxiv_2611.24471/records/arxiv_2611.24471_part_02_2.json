@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.24471_part_02#2",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 9,
+ "term": "abelian envelope",
+ "move": "Complete a defective quotient into the universal well-behaved object containing it, using a small family of objects as its future projectives.",
+ "guiding_question": "If my quotient is not the kind of object I need, which of its pieces should become the free or projective ones in a universal completion?",
+ "situation": "Let C be an additive monoidal category with a symmetric structure, built from tilting modules of SL2 in positive characteristic, and let P be a closed point realised in it. The quotient of C by the maximal tensor ideal at P isolates this point, but it is only a quotient by a tensor ideal. Its morphisms are defined, yet no test is available there to decide whether short sequences behave as they should, so the behaviour of the functor on P cannot be checked in that setting. The model example is the completion of tilting modules into Verlinde categories, which turns a quotient of this kind into a genuine tensor category. The aim is to build, for each realised closed point P, a functor from C into a finite tensor category that preserves the relevant short sequences. The obstruction is that the quotient contains a minimal tensor ideal J with finitely many indecomposable objects, which behaves like the projective objects of a category that has not yet been constructed. What is missing is a notion P that replaces the quotient by a symmetric tensor category in which these objects are projective and which receives the quotient in a canonical way. Without it, tensoring with the image of P on J cannot be used to split monomorphisms, and the argument that fullness on J forces the sequence-preservation property stalls.",
+ "forbidden_terms": [
+  "abelian envelope",
+  "enveloppe abélienne",
+  "abelian",
+  "envelope",
+  "enveloppe",
+  "exact",
+  "LSM"
+ ],
+ "reference": "An abelian envelope of C/Pmax is a symmetric tensor category D together with a faithful LSM functor C/Pmax → D such that every faithful LSM functor from C/Pmax into another symmetric tensor category D′ factors uniquely through an exact LSM functor D → D′. The envelope is thus the initial target among symmetric tensor categories receiving C/Pmax faithfully, with the factorisation required to be exact.",
+ "examples": [
+  "Rep_k(G) for a finite group G over a field k, with the identity functor from itself as the envelope, when the quotient is already abelian.",
+  "Ver_p, the Verlinde category in characteristic p, receiving the tilting-module quotient of SL2 as in the model example.",
+  "The category of finite-dimensional representations of a finite group scheme over a field, receiving its quotient of tilting-type objects faithfully and LSM."
+ ],
+ "nonexamples": [
+  "The additive category of tilting modules of SL2 with its tensor product, which is not abelian and so cannot receive an exact factorisation.",
+  "The quotient C/Pmax itself, which is only a quotient by a tensor ideal and not a symmetric tensor category.",
+  "A symmetric tensor category receiving C/Pmax faithfully, but through a functor whose factorisation through any exact map is not unique."
+ ],
+ "old_notion": "The quotient of C by the tensor ideal at Pmax, which is additive but not abelian.",
+ "leak": []
+}

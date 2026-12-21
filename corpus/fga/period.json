@@ -1,0 +1,241 @@
+{
+ "dates": [
+  {
+   "item": "The results were found in 'hiver 1955 et hiver 1956'. The phrase most likely means the winters of early 1955 and early 1956, though it could be read as the 1955/56 winter. This is the period when Grothendieck was writing the Tôhoku paper and moving from functional analysis to homological algebra and algebraic geometry.",
+   "source": "cited (text, p.2)"
+  },
+  {
+   "item": "Oral exposé at Séminaire Bourbaki, May 1957, exposé no. 149, 9e année 1956/57.",
+   "source": "cited (text header, p.2)"
+  },
+  {
+   "item": "Printed in Séminaire Bourbaki vol. 4 (1956–1958), pp. 169–193. The NUMDAM scan is dated 1958.",
+   "source": "cited (title page)"
+  },
+  {
+   "item": "The 'Additif' is dated April 1959. It says the difficulties of the remark on p.13 (singular, non-Cohen–Macaulay varieties) are now resolved by duality for arbitrary varieties in the language of schemes. It points to EGA (in preparation) and to the ICM Edinburgh 1958 address.",
+   "source": "cited (Additif, p.26)"
+  },
+  {
+   "item": "The exposé was reprinted as the first item of FGA (Fondements de la Géométrie Algébrique, Secrétariat mathématique, Paris 1962). That collection also contains exposés 182, 190, 195, 212, 221, 232 and 236. The later bibliographies attached to this input (formal geometry, descent, Hilbert and Picard schemes, Borel–Serre, Mumford, Oort, etc.) belong to those later FGA exposés, not to no. 149 proper.",
+   "source": "period knowledge (consistent with the attached bibliographies)"
+  },
+  {
+   "item": "The full theory came later. Grothendieck sketched it at the ICM in 1958. The derived-category version was developed in 1963 notes and written up by Hartshorne as Residues and Duality (LNM 20, 1966). Deligne's appendix to RD and SGA 4 XVIII (1964/73) gave f^! for non-proper maps. Verdier's Bombay paper (1968) treated the base-change and smooth cases.",
+   "source": "later"
+  }
+ ],
+ "available": [
+  {
+   "item": "Serre, FAC (1955). Supplies coherent sheaves on abstract varieties, Čech cohomology, vanishing of H^i on affines, and the cohomology of projective space: H^i(P^r, O(n)), Serre's theorems A and B for O(n), and finiteness. The text says the duality results rest 'très simplement' on these elementary facts about cohomology of projective spaces.",
+   "source": "cited ([3], text p.2)"
+  },
+  {
+   "item": "Serre's 'théorème de dualité algébrique' is the explicit inspiration. It is the duality H^i(X,F)' ≅ H^{n-i}(X, F^∨⊗Ω^n) for locally free F on a smooth projective variety. Serre proved it analytically in 'Un théorème de dualité' (Comment. Math. Helv. 1955) and algebraically in 1955–57 work, with the curve case in Groupes algébriques et corps de classes, using repartitions and residues.",
+   "source": "cited (named in text p.2); exact references period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957). Provides abelian categories, existence of injective resolutions in the category of O-Modules (via the generator ⊕ j_!O_U and AB5), derived functors, and the spectral sequence of a composite functor. These are exactly what §1 needs to define Ext(X;A,B) and the sheaf-Ext, and to get the local-to-global spectral sequence.",
+   "source": "cited ([2], text p.2)"
+  },
+  {
+   "item": "Cartan–Eilenberg, Homological Algebra (1956). Supplies derived functors, Ext and Tor, hypercohomology, spectral sequences of double complexes, and the 'théorème du bicomplexe'. The text cites it as 'l'algèbre homologique de Cartan–Eilenberg, sous la forme [2]', meaning as re-cast in Tôhoku.",
+   "source": "cited (named in text p.2)"
+  },
+  {
+   "item": "Yoneda's composition of Ext (Yoneda 1954, 'On the homology theory of modules') and Cartier's exposé on Ext groups in the Séminaire Grothendieck. Both supply the graded Hom complex Hom(K,L) with differential d(u) = du ± ud, its cohomology as a homotopy invariant, and the associative composition Ext^p(B,C)×Ext^q(A,B)→Ext^{p+q}(A,C).",
+   "source": "cited ([1] Cartier; Yoneda named in text p.4); Yoneda paper period knowledge"
+  },
+  {
+   "item": "Serre, 'Sur la dimension homologique des anneaux et des modules noethériens' (Tokyo–Nikko 1955/56). Proves that a ring is regular iff it has finite global dimension, and contains the Koszul-complex and depth/regular-sequence techniques behind Prop. 4. It is also used to identify regular affine algebras with free modules of differentials.",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "The Koszul complex of a sequence (x_1,…,x_p), with differential the interior product by x. It is acyclic for a regular sequence and gives Ext^p_A(A/J, M) ≅ Hom(∧^p(J/J²), M/JM). This is the engine of §3 and of the 'fundamental class' of a complete-intersection subvariety.",
+   "source": "cited (constructed explicitly in §3); background period knowledge (Koszul 1950, Cartan–Eilenberg)"
+  },
+  {
+   "item": "Kähler differentials Ω^1_{A/k} of affine algebras over a perfect field. For a regular algebra of dimension n, Ω^1 is projective of rank n, and there is a conormal exact sequence J/J² → Ω^1_A⊗A/J → Ω^1_{A/J} → 0 that is exact on the left for smooth pairs. These give det(J/J²)^∨ ≅ Ω^n_A⊗(Ω^{n-p}_{A/J})^∨, the adjunction formula, used in Cor. 1 of Prop. 4.",
+   "source": "cited (used in text p.8); theory period knowledge (Kähler 1953, Cartier's work on differentials)"
+  },
+  {
+   "item": "Sheaf theory: Leray's sheaves and spectral sequences, Cartan seminar 1950–51, and Godement's Topologie algébrique et théorie des faisceaux (1958, in preparation in 1957). Includes cup products in sheaf cohomology and hypercohomology of complexes of sheaves, used in Prop. 3 and §2.",
+   "source": "period knowledge (cup product and hypercohomology used in text)"
+  },
+  {
+   "item": "Serre, GAGA (1956). The comparison of algebraic and analytic coherent cohomology on projective varieties. It lets the algebraic duality be compared with analytic Serre duality.",
+   "source": "cited (Additif bibliography [4])"
+  },
+  {
+   "item": "Cohen–Macaulay local rings (Macaulay 1916; Cohen 1946), and Auslander–Buchsbaum on depth and projective dimension (1955–57). Duality in the form H^i(X,F)' ≅ Ext^{n-i}(X;F,ω) for a single sheaf ω holds precisely when the sheaves Ext^q_P(O_X, Ω_P) vanish for q ≠ r−n. That vanishing is the local Cohen–Macaulay condition, hence the 'difficultés' of the p.13 remark for other singular varieties.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Rosenlicht's regular differentials on singular curves (1952–54). An explicit dualizing sheaf for singular curves, yielding Riemann–Roch on singular curves. It is a precursor of ω_X = Ext^{r-n}(O_X, Ω^r_P).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil's Foundations and Weil/Chevalley/Zariski abstract varieties, and Riemann–Roch on curves via adèles/repartitions and residues of differentials.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Hirzebruch's Riemann–Roch (1954), and Grothendieck's own Riemann–Roch (1956–57), exposed by Borel–Serre in Bull. SMF 1958. Duality and Riemann–Roch were developed in parallel by Grothendieck in this period.",
+   "source": "period knowledge (Borel–Serre appears only in a later FGA bibliography)"
+  },
+  {
+   "item": "Kodaira–Spencer deformation theory and Kodaira's vanishing theorem (1953). These are the analytic context where H^i(X, F) dualities with K_X were routinely used.",
+   "source": "period knowledge (Kodaira 1956 cited only in a later FGA bibliography)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Generalize Serre duality from locally free sheaves on smooth projective varieties to arbitrary coherent sheaves, replacing H^{n-i}(X, F^∨⊗Ω^n) by global Ext^{n-i}(X; F, Ω^n). Ext is the correct dual object when F is not locally free; this is why §1 develops Ext of sheaves of modules.",
+   "source": "cited (text p.2: 'inspirés par le théorème de dualité algébrique de Serre'; §1 structure)"
+  },
+  {
+   "item": "Find a purely algebraic, characteristic-free proof of duality that avoids harmonic theory, analytic Dolbeault methods and Serre's residue/repartition computations. The text proves duality by reduction to projective space via cohomology of O(n) plus formal homological algebra.",
+   "source": "cited (text p.2: 'très simplement à l'aide de résultats assez élémentaires sur la cohomologie des espaces projectifs')"
+  },
+  {
+   "item": "Treat singular varieties: find the right 'dualizing sheaf' ω_X when Ω^n_X is wrong. The p.13 remark records difficulties beyond the Cohen–Macaulay case, and the 1959 Additif resolves them via schemes and EGA.",
+   "source": "cited (Additif p.26)"
+  },
+  {
+   "item": "Riemann–Roch theory and the arithmetic genus. Duality gives χ(F) = (−1)^n χ(F^∨⊗ω) and the symmetry of Hodge-type numbers. It also enables the Grothendieck–Riemann–Roch program, with its push-forward along projective morphisms and duality for f_*.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Relative or functorial duality: duality for a morphism f: X → Y, an adjoint to Rf_*, needed for families and for the later FGA program on Hilbert and Picard schemes and moduli. The text's local-global and 'nature locale' constructions point that way; the Additif and ICM talk announce it.",
+   "source": "cited (Additif; ICM 1958 reference); relative formulation period knowledge"
+  },
+  {
+   "item": "Fundamental classes and the adjunction formula. §3 builds, for a regular embedding Y ⊂ X of codimension p, a canonical class in Ext^p_X(Ω^{n-p}_Y, Ω^n_X), the 'classe fondamentale'. It is needed to compare ω_Y with ω_X (ω_Y = Ext^p(O_Y, ω_X)) and to build Gysin-type maps and intersection theory.",
+   "source": "cited (§3, Cor. 1 of Prop. 4)"
+  },
+  {
+   "item": "The Weil conjectures and a 'cohomology in characteristic p' were the background goal of the community. Grothendieck later wanted an ℓ-adic Poincaré duality modelled on coherent duality, realised in SGA 4 XVIII. In 1957 the direct driver is still Serre's coherent program.",
+   "source": "period knowledge (Serre's Mexico paper on characteristic p appears in a later FGA bibliography)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Serre duality as the coherent analogue of Poincaré duality on a compact oriented manifold. Ω^n plays the role of the orientation sheaf, H^n(X, Ω^n) ≅ k plays the role of H^n(M) ≅ Z via the trace/integral, and the pairing is a cup product.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Fundamental class of a subvariety as an analogue of the Thom class of the normal bundle and of the Gysin map. The Koszul complex of a regular sequence plays the role of the Thom complex, and ∧^p(J/J²)^∨ is the 'normal orientation'.",
+   "source": "period knowledge (construction cited, §3)"
+  },
+  {
+   "item": "Global Ext versus sheaf-Ext, with the spectral sequence H^p(X, Ext^q(A,B)) ⇒ Ext^{p+q}(X;A,B). This is the analogue of the Leray spectral sequence: a 'local-to-global' passage, with Ext computed locally as module Ext (Prop. 2).",
+   "source": "cited (Prop. 1, Prop. 2)"
+  },
+  {
+   "item": "Algebraic versus analytic geometry (GAGA). The same duality holds for compact complex manifolds (Serre 1955) and for projective algebraic varieties, with the algebraic proof transferable.",
+   "source": "cited (Serre GAGA in Additif bibliography); analytic Serre duality period knowledge"
+  },
+  {
+   "item": "Curves: Riemann–Roch with the residue pairing H^1(X, L) × H^0(X, Ω⊗L^{-1}) → H^1(X, Ω) ≅ k. Higher-dimensional duality is the generalization, and the trace H^n(X, Ω^n) → k generalizes the sum of residues.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Homological algebra as an abstract theory in abelian categories, with sheaves of modules on a ringed space treated exactly like modules over a ring. This is the Tôhoku viewpoint, explicit in §§1–2 for non-commutative O, so that the formalism serves both geometry and pure algebra.",
+   "source": "cited (Tôhoku; text p.2 'non nécessairement commutatifs')"
+  },
+  {
+   "item": "Number fields versus function fields. Duality in class field theory (Tate, Poitou, early 1960s) later became explicitly parallel to coherent duality. For 1957 this parallel is weak, and Serre's adelic proof on curves is the main bridge.",
+   "source": "period knowledge (weak for 1957)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived categories and the dualizing complex (Grothendieck–Verdier–Hartshorne, Residues and Duality).",
+   "appeared": "1963 notes; Verdier thesis 1967; Hartshorne LNM 20, 1966",
+   "reveals": "The theorem is an adjunction Rf_* ⊣ f^! in the derived category, with f^!(k) = ω_X^• a complex. Ext^{q}(O_X, Ω_P) is the cohomology of f^! for a closed immersion: i^! = RHom(O_X, −). The Cohen–Macaulay difficulty of p.13 disappears because ω^• need not be concentrated in one degree. Tool: when an object 'should' be a sheaf but only exists in one degree under hypotheses, define it as a complex and characterise it by a universal property (adjoint or representing object)."
+  },
+  {
+   "item": "Neeman's Brown-representability proof of Grothendieck duality.",
+   "appeared": "Neeman, JAMS 1996",
+   "reveals": "f^! exists for purely formal reasons. Rf_* preserves coproducts on compactly generated triangulated categories, so it has a right adjoint. The content of the 1957 approach (embedding in P^r, cohomology of O(n)) lies in computing f^!, not in its existence. Tool: separate existence of an adjoint (formal) from its identification (geometric)."
+  },
+  {
+   "item": "Local cohomology and local duality (SGA 2; Grothendieck's Harvard local cohomology seminar, Hartshorne LNM 41).",
+   "appeared": "1961–62, published 1967–68",
+   "reveals": "Prop. 4 and its corollary are a shadow of local duality, H^i_m(M) dual to Ext^{n-i}(M, ω). The 'fundamental class' is the residue symbol of a regular sequence, made explicit later as the Grothendieck residue symbol. The Koszul computation of Ext^p(A/J, M) is the prototype for computing H^*_J by Koszul or Čech complexes."
+  },
+  {
+   "item": "Canonical modules, Gorenstein rings and Cohen–Macaulay theory.",
+   "appeared": "Bass 'On the ubiquity of Gorenstein rings' 1963; Herzog–Kunz 1971",
+   "reveals": "The dualizing complex is a single module (shifted) iff the variety is Cohen–Macaulay, and an invertible sheaf iff it is Gorenstein. These are exactly the regimes where the 1957 statement with a single sheaf ω works. Tool: concentration of an adjoint-defined complex in one degree is a measurable depth condition."
+  },
+  {
+   "item": "Topological Verdier duality and six-functor formalisms.",
+   "appeared": "Verdier 1965; SGA 4 XVIII (Deligne); Scholze–Clausen six-functor lectures 2022; Mann; Heyer–Mann",
+   "reveals": "The coherent theory is one instance of a general pattern: a pair f_! ⊣ f^! with base change and projection formula. Poincaré duality, ℓ-adic duality and coherent duality are formally identical. The 1957 'local nature' (the sheaf-Ext pairings of §2) is the sheafified form of the adjunction, and the analogy with manifolds becomes a theorem about formalisms."
+  },
+  {
+   "item": "Condensed and solid mathematics (Clausen–Scholze).",
+   "appeared": "2019 onwards",
+   "reveals": "Coherent duality extends to analytic spaces and to a 'solid' quasi-coherent six-functor formalism where f_! exists for non-proper f. Serre's analytic duality and Grothendieck's algebraic duality become two cases of one theory. Compactness or properness is replaced by an internal 'completion' structure. Tool: replace topological finiteness hypotheses by a categorical completion condition."
+  },
+  {
+   "item": "dg-enhancements and the Hom complex of §2.",
+   "appeared": "Bondal–Kapranov 1990; Keller; Toën 2007",
+   "reveals": "The graded complex Hom(K,L) with differential du ± ud, which Grothendieck and Cartier use to define Yoneda products, is exactly the dg-enhancement of the derived category. The 'homotopy invariance' noted in the text is quasi-equivalence invariance. Yoneda composition is the H^0-shadow of a dg or A∞ structure, which carries Massey products and other information lost in Ext."
+  },
+  {
+   "item": "Serre functors and Calabi–Yau categories.",
+   "appeared": "Bondal–Kapranov 1989; Kontsevich (HMS) 1994",
+   "reveals": "Duality says S = −⊗ω_X[n] is a Serre functor on D^b(coh X): Hom(F,G)^∨ ≅ Hom(G, S F). The theorem becomes an intrinsic categorical property, recoverable from D^b(X) alone; Bondal–Orlov reconstruction rests on this. The global-Ext form chosen in 1957 is precisely the form that admits this intrinsic reformulation."
+  },
+  {
+   "item": "Derived algebraic geometry and quasi-smooth derived zero loci.",
+   "appeared": "Kontsevich 1994 virtual classes; Behrend–Fantechi 1997; Lurie DAG; Gaitsgory–Rozenblyum 2017",
+   "reveals": "The Koszul complex in §3 is the structure sheaf of the derived zero locus of (x_1,…,x_p). The regular-sequence hypothesis of Prop. 4 is exactly the condition that the derived zero locus is classical. Without it, the 'fundamental class' still exists as a virtual class with the same Koszul construction. IndCoh and the !-pullback make f^! for closed immersions RHom(O_Y, −) functorial in all generality."
+  },
+  {
+   "item": "Grothendieck–Riemann–Roch and K-theoretic or motivic push-forwards.",
+   "appeared": "SGA 6 1966–67; Fulton–MacPherson bivariant theory 1981; Levine–Morel algebraic cobordism 2007",
+   "reveals": "Fundamental classes and duality are 'orientations'. The Koszul class of a regular embedding gives Gysin maps in K-theory, Chow and cobordism, and Todd classes measure the failure of these orientations to agree. The construction of §3 is the prototype of an orientation of a bivariant theory."
+  },
+  {
+   "item": "Duality on stacks and non-commutative spaces.",
+   "appeared": "Nironi 2008 (DM stacks); Yekutieli–Zhang rigid dualizing complexes 1990s–2000s; Van den Bergh rigid dualizing complexes 1997",
+   "reveals": "Duality survives for stacks and for non-commutative rings, which the text anticipates by allowing non-commutative O in §§1–2. Rigid dualizing complexes give a canonical choice of ω^• without embedding in P^r, removing the dependence on projective space used in 1957."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Serre, Faisceaux algébriques cohérents (Ann. of Math. 1955). The direct foundation for coherent sheaves on varieties and cohomology of projective space.",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku Math. J. 9, 1957). Supplies abelian categories, injectives in O-Modules, and the Grothendieck spectral sequence.",
+   "source": "cited ([2])"
+  },
+  {
+   "item": "Séminaire A. Grothendieck: Algèbre homologique (1957), in particular Cartier's exposé no. 3 on Ext groups and Yoneda products.",
+   "source": "cited ([1])"
+  },
+  {
+   "item": "Serre, 'Sur la dimension homologique des anneaux et des modules noethériens' (Tokyo–Nikko 1955, published 1956).",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "Serre, 'Géométrie algébrique et géométrie analytique' (GAGA, Ann. Inst. Fourier 1955–56).",
+   "source": "cited (Additif bibliography)"
+  },
+  {
+   "item": "Serre, 'Un théorème de dualité' (Comment. Math. Helv. 29, 1955) for analytic duality, and Serre's algebraic duality for curves in Groupes algébriques et corps de classes (lectures 1955–57, published 1959).",
+   "source": "period knowledge (named but not referenced in text)"
+  },
+  {
+   "item": "Grothendieck, 'Sur les faisceaux algébriques et les faisceaux analytiques cohérents' (Séminaire H. Cartan 9, 1956/57), and 'Sur la classification des fibrés holomorphes sur la sphère de Riemann' (Amer. J. Math. 1957). Contemporaneous work of the author using the same techniques.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's Riemann–Roch manuscript (1956–57), exposed by Borel–Serre (Bull. SMF 1958). Developed in parallel with this duality work.",
+   "source": "period knowledge (Borel–Serre cited only in a later FGA bibliography)"
+  }
+ ]
+}

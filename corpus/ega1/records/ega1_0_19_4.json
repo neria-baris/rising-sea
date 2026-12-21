@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_19#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 154,
+ "term": "fonction rationnelle",
+ "move": "Define functions as maps into a universal line, so they inherit the theory of maps.",
+ "guiding_question": "Is there a universal object such that my 'quantities' on X are exactly the maps from X into it?",
+ "situation": "Classical algebraic geometry handles quantities built as quotients of polynomials on an irreducible variety, each defined wherever its denominator does not vanish. A researcher now works with arbitrary preschemes, where rings may have nilpotent elements and the variety picture no longer applies. The goal is a single algebraic object attached to every prescheme X, whose role is to supply the quantities one can compute on X, to reduce to the classical quotients on varieties, and to yield a field when X is integral. Known examples include x/y on the plane minus the line y=0, and 1/2 on the integers with 2 inverted. What is missing is a notion P that makes these quantities into a ring for every prescheme and that can serve as the base for a sheaf of such quantities. Identify the precise notion P that resolves this problem.",
+ "forbidden_terms": [
+  "rational function",
+  "fonction rationnelle",
+  "rational section",
+  "section rationnelle",
+  "rational",
+  "affine line"
+ ],
+ "reference": "A rational function on a prescheme X is a rational section of the affine line over X, namely a section of the projection X ⊗ Z[T] → X defined on a dense open subset of X. Two such sections are identified when they agree on a smaller dense open subset. The affine line here is the X-scheme X ⊗ Z[T] with T an indeterminate.",
+ "examples": [
+  "x/y on the affine plane over a field k, a section over the dense open set {y ≠ 0}.",
+  "1/2 on Spec Z, a section over the dense open Spec Z[1/2].",
+  "Any element of the function field K(X) of an integral prescheme X.",
+  "The quotient P/Q of polynomials on an irreducible variety, restricted to the dense open where Q does not vanish."
+ ],
+ "nonexamples": [
+  "A section of the affine line over a single closed point of the affine line over a field k, since that point is not dense.",
+  "The coordinate x restricted to the closed line {y = 0} in the affine plane over k, since that line is not dense in the plane."
+ ],
+ "old_notion": "Quotients P/Q of polynomials on an irreducible variety, defined on the open set where the denominator is nonzero.",
+ "leak": []
+}

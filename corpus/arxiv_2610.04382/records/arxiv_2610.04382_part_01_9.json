@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_01#9",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 6,
+ "term": "essential Nielsen class and Nielsen number N(f)",
+ "move": "Split a global signed count into contributions from stable classes and count the nonzero contributions.",
+ "guiding_question": "Can my global invariant be split over sectors that deformations cannot mix, so that cancellation between sectors no longer hides anything?",
+ "situation": "Let f be a self-map of a compact polyhedron X. Its fixed points can be sorted into sectors according to which paths they connect to f up to homotopy, and each sector carries local data that can be summed. The sum over all sectors gives a global count tied to the Lefschetz number of f, which is homotopy invariant. For a self-map of the circle of degree d, that number equals 1 - d, so degree one gives zero and carries no information by itself. The model case is the Lefschetz number: a nonzero value forces a fixed point, and this is a lower bound one can rely on. What one is trying to prove is a homotopy-invariant lower bound on the minimal number of fixed points within the homotopy class of f. The obstacle is that a sector whose total contribution is zero may disappear under deformation, so counting all nonempty sectors overcounts in some cases and is not invariant. What is missing is a notion P that identifies which sectors no deformation can destroy, so that cancellation between sectors no longer hides anything. Build P and count only the sectors it selects.",
+ "forbidden_terms": [
+  "Nielsen class",
+  "Nielsen number",
+  "essential Nielsen class",
+  "N(f)",
+  "classe de Nielsen essentielle",
+  "nombre de Nielsen",
+  "essential"
+ ],
+ "reference": "Let f: X -> X be a self-map of a compact polyhedron. Fixed points of f are grouped into Nielsen classes, where two fixed points are equivalent if they are joined by a path that f carries to itself up to homotopy. Each class has a fixed point index, the sum of the local indices of its points. A Nielsen class is essential if its fixed point index is nonzero, and N(f) is the number of essential Nielsen classes of f.",
+ "examples": [
+  "A degree-0 self-map of the circle: its single fixed-point class has nonzero index, so N(f) = 1.",
+  "A degree-3 self-map of the circle: two essential classes, so N(f) = |1 - 3| = 2.",
+  "The constant map of the 2-sphere to one of its points: one class with index 1, so N(f) = 1.",
+  "A degree-2 self-map of the circle: one essential class, so N(f) = |1 - 2| = 1."
+ ],
+ "nonexamples": [
+  "The identity map of the circle: its single class has total index zero, so it is not essential.",
+  "Rotation of the circle by a nonzero angle: it has no fixed points, so there are no classes at all.",
+  "The antipodal map of the 2-sphere: it has no fixed points, so no class is essential."
+ ],
+ "old_notion": "The total number of nonempty fixed-point classes, which is not homotopy invariant.",
+ "leak": []
+}

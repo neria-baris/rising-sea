@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_II_01#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_II",
+ "page": 126,
+ "term": "A-dérivation de B dans M",
+ "move": "Encode an infinitesimal linear datum as an ordinary morphism into a trivial first-order enlargement of the object itself.",
+ "guiding_question": "Can the infinitesimal or linear data I care about be rewritten as ordinary morphisms into a canonical 'thickened' object, so that all the machinery for morphisms applies to them?",
+ "situation": "In commutative algebra over a base ring, one studies linear first-order operators acting on functions of a variety, such as the ordinary differential operator acting on polynomials, which measures how a point moves in a given direction. Over a field, the operator on polynomials in one variable is well understood and is determined by its values on generators. The open problem is to carry this linear data over to a setting where the base is a topos rather than a set-theoretic ring, so that sheaves of algebras and their modules can be handled uniformly. One is trying to build a notion P that captures these linear first-order maps from an algebra into a module, works in any topos, and can later be restated as ordinary morphisms of algebras. What is missing is a formulation that does not depend on elements, since the usual description refers to products of elements and so does not transfer by itself to sheaves. The aim is a single definition that reduces to the classical operator when the topos is the category of sets, and that will support the construction of a derived cotangent object controlling these linear maps.",
+ "forbidden_terms": [
+  "A-derivation",
+  "derivation",
+  "dérivation",
+  "A-dérivation",
+  "Leibniz rule",
+  "Leibniz"
+ ],
+ "reference": "Let T be a topos, A a ring in T, B an A-algebra in T, and M a B-module in T. An A-derivation of B into M is an A-linear morphism d: B → M of sheaves of abelian groups satisfying the Leibniz rule d(xy) = x·dy + y·dx for all local sections x, y of B. The set of such maps forms an abelian group Der_A(B, M), functorial in A, B and M.",
+ "examples": [
+  "d/dx : k[x] → k[x], with A = k, B = k[x], M = B, acting on polynomials.",
+  "f ↦ f'(a) : k[x] → k, with M = k regarded as a k[x]-module via evaluation at a point a, the tangent vector at a.",
+  "The universal map B → Ω_{B/A}, b ↦ db, into the module of Kähler differentials.",
+  "The zero map B → M, which is A-linear and satisfies the rule trivially for any module M."
+ ],
+ "nonexamples": [
+  "f ↦ m·f : k[x] → k[x] for a fixed nonzero m in k[x]; it is A-linear but fails the rule since d(x·x) = 2mx² while x·dx + x·dx = 2mx².",
+  "f ↦ f(a) : k[x] → k, evaluation at a point; it is multiplicative, not additive-linear over the rule, since it sends 1 to 1 rather than 0.",
+  "d²/dx² : k[x] → k[x]; it is k-linear but fails the rule, since d²(x·x) = 2 while x·d²x + x·d²x = 0."
+ ],
+ "old_notion": "The classical derivation of an ordinary commutative ring into a module, which is the special case of the topos of sets.",
+ "leak": []
+}

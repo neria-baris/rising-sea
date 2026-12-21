@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26345_part_01#1",
+ "work": "arxiv_2610.26345",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26345_part",
+ "page": 4,
+ "term": "n-covering",
+ "move": "Replace a local geometric description of a class of objects by the one intrinsic property its classification theorem uses, and let the level of that property become a parameter.",
+ "guiding_question": "Which single property of my objects does the classification theorem really use, and what happens if the level at which that property holds is allowed to vary?",
+ "situation": "Let T be an ∞-topos, a setting where objects need not have points or a basis of opens, so classical point-set arguments are unavailable. In the familiar case of a connected, locally well-behaved space, a class of maps over the base is classified by sets carrying an action of the fundamental group, giving a Galois-type correspondence. The aim is to build the analogous classification for an arbitrary object B of T, with a theorem in which the relevant objects over B become modules over a relative loop object. This requires a notion P of maps over B that is stable under pullback along arbitrary morphisms and can be tested after pulling back along a point-like object over B. A level-dependent family of such classes should exist, with the level allowed to vary: the lowest level should recover the classical set-valued classification, and higher levels should give local systems of groupoids and then higher groupoids. What is missing is a precise choice of P, its level-dependent form, and a verification that it has the stability and testing properties the classification needs.",
+ "forbidden_terms": [
+  "n-covering",
+  "covering",
+  "revêtement",
+  "n-truncated",
+  "truncated",
+  "n-Cov",
+  "discrete fibres"
+ ],
+ "reference": "For an object B of an ∞-topos T and 0 ≤ n ≤ ∞, a morphism E → B is an n-covering of B when it is an n-truncated morphism in T, meaning that its diagonal is (n−1)-truncated, with the convention that (−2)-truncated morphisms are the equivalences. The full subcategory of T/B spanned by the n-coverings of B is denoted n-Cov(B).",
+ "examples": [
+  "The identity morphism of B when B is itself n-truncated.",
+  "The projection X × S → X in spaces, where S is a set, with fibres S (n = 0).",
+  "The map BG → * in spaces for a discrete group G, with fibre BG (n = 1).",
+  "The map K(A, k) → * in spaces for an abelian group A and k ≤ n, since its fibre is n-truncated."
+ ],
+ "nonexamples": [
+  "The map S^1 → * in spaces, which is 1-truncated but not 0-truncated because its fibre has nontrivial π1.",
+  "The map S^2 → * in spaces, which is 2-truncated but not 1-truncated because π2(S^2) is nonzero."
+ ],
+ "old_notion": "Classical covering maps of topological spaces, defined by evenly covered neighbourhoods and discrete fibres (level 0 only).",
+ "leak": []
+}

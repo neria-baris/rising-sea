@@ -1,0 +1,33 @@
+{
+ "id": "fga_5part_02#6",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 12,
+ "term": "pré-relation d’équivalence dans un objet X d’une catégorie",
+ "move": "Drop the requirement that a relation between two things holds in at most one way, keeping the composition and inversion of its witnesses.",
+ "guiding_question": "Which hypothesis does my proof never use, and which natural examples are excluded only by that hypothesis?",
+ "situation": "Let a finite group G act on a scheme X, possibly with fixed points, and let B be a finite algebra over the invariant ring A. The model case is R = G×X with the projection and action maps. The induced map R → X×X need not be injective, so the usual quotient theory for monomorphic pairs does not apply directly. One wants to construct the cokernel of the pair of maps R ⇉ X and to show that X → Spec A is a quotient whose fibres are the orbits. Known arguments show that B is integral over A by writing a characteristic polynomial over each orbit. These arguments use a stable family of identifications between points, closed under chaining and reversal, but never use that a pair of points is determined by its endpoints. A natural strategy is to package this structure as a notion P on X and to prove quotient criteria for finite locally free data under P. What is missing is a precise formulation of notion P that covers both finite locally free relations and finite group actions at once, together with criteria for the existence of the cokernel.",
+ "forbidden_terms": [
+  "pre-equivalence relation",
+  "pré-relation d’équivalence",
+  "groupoid",
+  "groupoïde",
+  "equivalence relation",
+  "relation d’équivalence"
+ ],
+ "reference": "A notion P on an object X of a category C is given by an object R of C with two morphisms s, t: R → X, an identity morphism X → R, a composition R ×_{s,t} R → R, and an inverse morphism R → R, satisfying the associativity, unit, and inverse axioms with s as source and t as target. No condition is imposed on the morphism R → X×X, so it need not be a monomorphism. Equivalently, this is a groupoid object in C whose object of objects is X.",
+ "examples": [
+  "The action groupoid of a finite group G acting on a set X with fixed points, with R = G×X, s the projection and t the action map.",
+  "The pair groupoid X×X over a set X, with R = X×X and s, t the two projections.",
+  "The trivial groupoid on X, with R = X and s = t = identity, whose only arrows are identities.",
+  "The groupoid of isomorphisms between objects of a finite group scheme, with R = Isom, s and t the source and target maps."
+ ],
+ "nonexamples": [
+  "A preorder on a set X, which has identities and composition but no inverses, since arrows are not reversible.",
+  "A symmetric graph on X, such as the path 1–2–3, which has identities and inverses but no composition, since (1,2) and (2,3) do not give (1,3).",
+  "The action of the monoid N on X by a non-invertible endomorphism, such as the successor map, which has composition and identities but no inverses."
+ ],
+ "old_notion": "Equivalence relation on X, requiring R → X×X to be a monomorphism; this is stronger and excludes non-free actions.",
+ "leak": []
+}

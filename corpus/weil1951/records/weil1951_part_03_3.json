@@ -1,0 +1,33 @@
+{
+ "id": "weil1951_part_03#3",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 21,
+ "term": "G_{K,k} (group determined by F_{K,k}(s'))",
+ "move": "When the object that should realize a structure does not exist, construct it abstractly from the extension data it would have to satisfy, fixed by its known shadows.",
+ "guiding_question": "If the object I want existed, what extension or gluing data would it have, and can I build it from that data alone?",
+ "situation": "Let k be a global field, K/k a finite extension, and g = g(K/k) its Galois group. In the function field case, the relevant group C_K is the Galois group of a maximal abelian extension of K, cut out by a finiteness condition on Frobenius powers. The group one wants over k is then a Galois group of k that maps onto g and contains C_K in the expected way. The function field model works cleanly because the required group is realised by a field. For number fields this fails. C_K has a connected component and is not profinite, so no field extension of k realises it. The only Galois quotient available is the quotient by a decomposition-type subgroup D_k. One therefore wants to produce, abstractly and compatibly as K varies, a group with a homomorphism to g that satisfies a family of local and global compatibility requirements. The aim is to attach decomposition groups and Frobenius classes to this group, so that L-functions can be defined on it. What is missing is a notion P: a way of assembling such a group and homomorphism directly from local and global input when no field is available to supply it. Establish a notion P that yields the required group for number fields.",
+ "forbidden_terms": [
+  "G_{K,k}",
+  "G_{R,k}",
+  "F_{K,k}",
+  "factor system",
+  "factor set",
+  "cocycle",
+  "gluing data"
+ ],
+ "reference": "G_{K,k} is the group, and φ: G_{K,k} → g(K/k) the homomorphism, determined by the extension of g(K/k) by C_K associated with a chosen set F_{K,k}(s') of factor systems. The set is constructed so that conditions (A)–(D) of the source hold; those conditions are not reproduced in the excerpt. In the function field case this group is realised as a Galois group over k.",
+ "examples": [
+  "Function field case: the Galois group over k of the maximal abelian extension with integral Frobenius powers, mapping onto g(K/k) with C_K inside.",
+  "The semidirect product C_K ⋊ g(K/k) with the split factor system, if that system satisfies conditions (A)–(D).",
+  "A group built from a chosen s' whose factor system lies in F_{K,k}(s') and meets (A)–(D) for every K in the family."
+ ],
+ "nonexamples": [
+  "The Galois group over k alone, which is only the quotient by D_k and lacks the connected-component part.",
+  "The group C_K by itself, which does not map onto g(K/k) with the required compatibility.",
+  "An arbitrary extension of g(K/k) by C_K whose factor system is not in F_{K,k}(s') and so violates conditions (A)–(D)."
+ ],
+ "old_notion": "The Galois group over k of a maximal abelian extension with the required Frobenius conditions, available only in the function field case.",
+ "leak": []
+}

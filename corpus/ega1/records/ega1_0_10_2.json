@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_10#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 84,
+ "term": "faisceau structural de Spec(A) et faisceau M~",
+ "move": "Prescribe data only on a convenient basis through a universal algebraic construction, verify independence of presentation, and let gluing determine the rest.",
+ "guiding_question": "What must the local data be on the simplest pieces, is it independent of how a piece is described, and does it glue?",
+ "situation": "Let A be a commutative ring with identity, and let X be the set of prime ideals of A with the Zariski topology, whose closed sets are the common zero loci of subsets of A. For each element f of A, the set of primes not containing f is open, and these sets form a basis. Over a field, one studies regular functions on an affine variety: on the open set where a function f is nonzero, a regular function is a quotient g/f^n with g a polynomial. This is the model to follow. The goal is to attach to X a rule that assigns to each open set an algebraic object, so that functions on X are determined by local data, and so that every A-module likewise yields data on every open set. When A has nilpotent elements, functions cannot be treated as maps to a field, and a basic open set does not by itself specify which algebra should be attached to it. What is missing is a notion P that fixes the local object over each basic open set, shows that its value does not depend on how the set is described, and guarantees that the local pieces agree on overlaps and assemble into a global object. Without P, one cannot verify that stalks at points are well defined or that the assignment on modules behaves exactly.",
+ "forbidden_terms": [
+  "structure sheaf",
+  "faisceau structural",
+  "sheaf of rings",
+  "sheaf",
+  "faisceau",
+  "M~",
+  "associated sheaf"
+ ],
+ "reference": "For a commutative ring A with X = Spec(A), the structure sheaf O_X is the sheaf of rings on X whose sections over each basic open D(f) = {p : f not in p} are the localization A_f, with restriction maps induced by localization. For an A-module M, the associated sheaf M~ is the sheaf of O_X-modules whose sections over D(f) are M_f, with restrictions induced by the natural maps.",
+ "examples": [
+  "A = k[x]: on D(x), the sections of O_X are k[x, 1/x].",
+  "A = Z: on D(n), the sections of O_X are Z[1/n].",
+  "A = k[x]/(x^2): X is one point and O_X is A itself, so the nilpotent x is kept.",
+  "M = A/I for an ideal I: the sheaf M~ is supported on the closed set V(I)."
+ ],
+ "nonexamples": [
+  "The constant sheaf with value Frac(A) on every nonempty open set: its restriction maps do not match localization at basic opens.",
+  "Functions from X to a field k(x) at each point on Spec(k[x]/(x^2)): the nilpotent x is invisible, so the nilpotent part is lost.",
+  "The presheaf D(f) to the fraction field of A: it does not assign the correct local rings and fails the stalk condition."
+ ],
+ "old_notion": "Sheaves of regular functions defined as maps to a field, which cannot detect nilpotent elements.",
+ "leak": []
+}

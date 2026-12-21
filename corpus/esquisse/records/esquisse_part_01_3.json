@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_01#3",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 5,
+ "term": "tour de Teichmüller",
+ "move": "Study a hidden symmetry group through its action on a whole interconnected family of objects and the maps between them, not on one object.",
+ "guiding_question": "What other objects and natural operations must my symmetry be compatible with, and does a low level of that system already determine the rest?",
+ "situation": "Consider the family of moduli spaces of marked surfaces, indexed by a genus g and a number v of marked points, each equipped with its fundamental groupoid of paths up to homotopy and its mapping class group acting on it. The model example is the collection of surfaces obtained by cutting and reassembling: the four-punctured sphere, the five-punctured sphere, the once-punctured torus and the twice-punctured torus, related to one another by gluing boundary circles together and by erasing or filling marked points. The aim is to find necessary and sufficient conditions for an outer automorphism of the fundamental group of the thrice-punctured sphere to come from the absolute Galois group of the rationals. Known conditions on that single group are necessary but apparently not sufficient, since a symmetry of one object alone does not reflect all the constraints that Galois elements satisfy. One is trying to prove that a notion P, governing the whole family together with how its members are related, is what the symmetry must respect. What is missing is a precise formulation of P that makes the operations across the family, not only one member, determine the symmetry.",
+ "forbidden_terms": [
+  "tour de Teichmüller",
+  "Teichmüller tower",
+  "tour",
+  "tower",
+  "recollement",
+  "Teichmüller groupoid"
+ ],
+ "reference": "A Teichmüller tower is the family {T_{g,v}} of Teichmüller groupoids, indexed by genus g and number v of marked points, where the morphisms between levels are given by gluing (recollement) pairs of boundary components and by the inverse operations of erasing and filling marked points. The family is regarded as a single structured object whose members are linked by these operations, which must be compatible with one another, rather than as a collection of separate groupoids.",
+ "examples": [
+  "The full family {T_{g,v}} over all (g,v) with 2g-2+v>0, with its gluing and point-forgetting morphisms.",
+  "The subsystem {T_{0,3}, T_{0,4}, T_{0,5}} with forgetful maps and the gluing of T_{0,3} to T_{1,1} as one structured system.",
+  "The genus-0 and genus-1 levels {T_{0,4}, T_{0,5}, T_{1,1}, T_{1,2}} linked by gluing and erasing maps.",
+  "The mapping class groupoids of stable pointed curves over Q, linked by boundary gluing and point forgetting."
+ ],
+ "nonexamples": [
+  "The single groupoid T_{0,4} with no operations connecting it to other levels.",
+  "The mapping class group of the once-punctured torus alone, a group with no linking operations.",
+  "The disjoint union of T_{0,4} and T_{1,1} with no gluing or erasing maps between them."
+ ],
+ "old_notion": "The single Teichmüller groupoid T_{g,v} studied in isolation for one fixed (g,v).",
+ "leak": []
+}

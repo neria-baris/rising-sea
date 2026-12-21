@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge2_part_06#1",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~2",
+ "page": 41,
+ "term": "famille algébrique de structures de Hodge",
+ "move": "Replace 'is produced by the good construction' with 'is, away from a negligible set, a direct summand (up to a standard twist) of something produced by the good construction', so that the class is closed under every operation the argument uses.",
+ "guiding_question": "Which operations does my argument perform on its examples (combining, dualising, taking pieces, discarding a small bad set), and what is the natural class containing the examples that is closed under all of them and still has every property the argument uses?",
+ "situation": "Let S be a smooth connected complex variety. For a smooth projective family of varieties X → S, the relative cohomology sheaves R^k f_*Q form local systems whose fibres carry polarizable integral structures that vary continuously with the base point. The Tate twist Q(−1) is the simplest example. Call the class of such families the naive class. The naive class is closed under disjoint unions and tensor products (via Künneth), but not under passing to direct factors, nor under the Tate twists needed to form duals. The cohomology of a smooth proper family that is not projective does not visibly belong to it either. A projective model exists only over a dense open subset of S, and the original cohomology appears there only as a retract, obtained by pull-back and a Gysin map. The semisimplicity theorem for such systems needs only a short list of formal properties: closure under the operations above, polarizability, an integral lattice, and the theorem of the fixed part. The goal is to find a notion P of geometric family that has all these properties, is closed under every operation the argument performs, and contains the cohomology of every smooth proper family. It is not yet known which class of families has this property, or whether a largest such class is determined by the naive one.",
+ "forbidden_terms": [
+  "algebraic family",
+  "famille algébrique",
+  "algébrique",
+  "algebraic",
+  "Hodge structure",
+  "structures de Hodge"
+ ],
+ "reference": "A continuous family H of Hodge structures on a smooth connected scheme S is called algebraic if there exist a nonempty Zariski open subset U of S, an integer k, and a smooth projective morphism f: X → U such that the restriction of H to U is a direct summand of R^k f_*Q. The condition is checked on some dense open set, not on all of S.",
+ "examples": [
+  "R^k f_*Q for a smooth projective morphism f: X → S over a smooth connected S, with fibres H^k(X_s, Q).",
+  "The constant family Q(−1) on S, a direct summand of R^2 g_*Q for the projective bundle g: P^1 × S → S.",
+  "R^k g_*Q for a smooth proper family g: Y → S that becomes projective over some nonempty open U ⊂ S, restricted to U.",
+  "The tensor product of two such families, such as R^1 f_*Q ⊗ R^1 f_*Q for a smooth projective f."
+ ],
+ "nonexamples": [
+  "The constant family with fibre H^1 of a non-algebraic two-dimensional complex torus, since weight-1 summands of projective cohomology come from abelian varieties.",
+  "A family of pure weight-1 structures with non-polarizable integral lattice, since summands of polarizable cohomology are polarizable."
+ ],
+ "old_notion": "The naive class: families R^k f_*Q for smooth projective f: X → S, without summands, Tate twists, or proper-but-not-projective cases.",
+ "leak": []
+}

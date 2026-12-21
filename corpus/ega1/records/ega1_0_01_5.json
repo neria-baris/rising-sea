@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_01#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 11,
+ "term": "idéal premier",
+ "move": "Take as points all the ways the object can map to the simplest kind of target, identified by their kernels, so that points pull back along every map.",
+ "guiding_question": "What class of elementary observations of my object is stable under every map, so that it can serve as the set of points?",
+ "situation": "Let A be an arbitrary commutative ring with identity. We seek points for A, in a sense that survives every ring homomorphism. The model case is the polynomial ring k[X1,...,Xn] over a field k, where the polynomials vanishing on a classical variety form a well-behaved correspondence with geometric objects, and the quotient by such a set is the coordinate ring of that variety. Over the integers, the analogous sets come from multiplicative structure, but the zero set of the rationals pulls back to a set that is not maximal in the integers, so maximality cannot be the criterion. We aim to identify a class of subsets of A, defined by a single elementary property P relative to multiplication, that (i) is stable under inverse image along arbitrary maps, (ii) recovers the radical of any subset as an intersection of members of this class, and (iii) supports localizations and the support of modules. What is missing is a notion P that is stable under pullback and characterizes the kernels of maps from A into fields. Determine whether a notion P with these properties exists for every commutative ring, and show that the quotient by each such subset carries no nontrivial zero-divisor-type obstruction.",
+ "forbidden_terms": [
+  "prime ideal",
+  "idéal premier",
+  "prime",
+  "premier",
+  "ideal",
+  "idéal",
+  "integral domain",
+  "intègre"
+ ],
+ "reference": "A prime ideal of a commutative ring A is an ideal p of A such that the quotient ring A/p is an integral domain (a nonzero ring with no zero divisors). Equivalently, p ≠ A, and whenever ab ∈ p for a, b in A, then a ∈ p or b ∈ p.",
+ "examples": [
+  "The zero ideal of Z, since Z is an integral domain.",
+  "The ideal (2) in Z, since Z/2Z is a field.",
+  "The ideal (X) in k[X, Y] for a field k, since the quotient is k[Y], an integral domain.",
+  "The ideal (X, Y) in k[X, Y], since the quotient k is a field."
+ ],
+ "nonexamples": [
+  "The whole ring A, excluded because the quotient is the zero ring, which is not an integral domain.",
+  "The ideal (6) in Z, since 2·3 lies in (6) but neither 2 nor 3 does.",
+  "The ideal (X^2) in k[X], since X·X lies in (X^2) but X does not."
+ ],
+ "old_notion": "Maximal ideal (quotient is a field): a stronger condition that is not stable under inverse image.",
+ "leak": []
+}

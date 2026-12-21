@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_10#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 349,
+ "term": "classe de Chern c^Ω(E,X/Y) (Hodge cohomology)",
+ "move": "Recover the classical invariant as the image of the refined one under the truncation map, which preserves the algebraic structure.",
+ "guiding_question": "Which structure-preserving truncation of my refined invariant lands in the classical theory, so that I can check it and use it there?",
+ "situation": "Given a perfect complex E on a scheme X over a base Y, one wants to attach to E a family of cohomology classes in the ordinary Hodge cohomology H^*(X, Ω^*_{X/Y}), in a way that respects the usual calculus. The model example is the Hodge cohomology H^i(X, Ω^i) of a variety, where a line bundle L acquires a degree-one class from its transition data via the logarithmic derivative df/f, lying in H^1(X, Ω^1). This classical construction does not extend directly to complexes of higher rank, because the natural invariant of E lives in a finer cohomology theory attached to the cotangent complex, which is harder to compare with classical theories. What is missing is a notion P: a structure-preserving way to pass from the refined invariant of a perfect complex to ordinary Hodge cohomology, so that additivity on distinguished triangles and compatibility with pullback continue to hold. Any such P should specialize to the line bundle case and be checkable in the classical setting.",
+ "forbidden_terms": [
+  "Chern class",
+  "classe de Chern",
+  "c^Ω",
+  "Hodge Chern",
+  "total Chern",
+  "augmentation",
+  "Ct(E)"
+ ],
+ "reference": "For a perfect complex E on X over Y, c^Ω(E, X/Y) is the image of the total Chern class C̃(E, X/Y), an element of cotangent cohomology, under the augmentation L_{X/Y} → Ω^1_{X/Y} = H_0(L_{X/Y}), where L_{X/Y} is the cotangent complex. This yields classes in Hodge cohomology H^*(X, Ω^*_{X/Y}). Because the augmentation is multiplicative, identities already proved in cotangent cohomology, such as additivity on triangles, pass to the Hodge-cohomology classes.",
+ "examples": [
+  "A line bundle L on a smooth variety X over a field, viewed as a perfect complex in degree 0, whose class is the classical logarithmic-derivative class in H^1(X, Ω^1).",
+  "A locally free sheaf of rank r on a smooth variety, whose class in total Hodge cohomology is determined by its cotangent-valued refinement.",
+  "The pullback along a morphism f: X → Y of a line bundle on Y, whose class is the pullback of the class on Y.",
+  "The shifted complex L[1] of a line bundle L, whose class is the negative of the class of L."
+ ],
+ "nonexamples": [
+  "A skyscraper sheaf k(x) at a closed point of a smooth variety of positive dimension, which is coherent but not perfect, so no class is produced.",
+  "The class of a line bundle in H^1(X, O^*), the multiplicative unit-group cohomology, which is not a Hodge cohomology class before taking the logarithmic derivative.",
+  "The refined class in cotangent cohomology before applying the augmentation, which is not an element of ordinary Hodge cohomology."
+ ],
+ "old_notion": "Classes valued in cotangent cohomology (the finer refined invariant before augmentation to Hodge cohomology).",
+ "leak": []
+}

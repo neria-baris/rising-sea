@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.26345_part_03#2",
+ "work": "arxiv_2610.26345",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26345_part",
+ "page": 18,
+ "term": "pre-A1-n-covering",
+ "move": "Transport a definition unchanged in form to a setting without the suspected obstruction, to see whether the conjectured characterization becomes true.",
+ "guiding_question": "When a conjectured criterion fails, what is the nearest variant of the notion for which it is true, and which single hypothesis separates the two?",
+ "situation": "Consider a map of smooth schemes arising from a question of Morel. Schemes are 0-truncated, so such a map is a natural candidate for the level-zero case of a notion P. One tests it by asking that it lift uniquely along the inclusion U → A1 × U for smooth U. The aim is to restate every relevant condition for presheaves and to prove that a simple criterion, namely orthogonality to the zero sections T → A1 × T, characterizes notion P there. For sheaves this criterion already fails in level zero, so no higher analogue can be obtained by the same route: the sheaf-level condition demands lifts against more maps than the zero sections can account for. What is missing is the right variant of notion P, the nearest one for which the criterion holds, and the single hypothesis that separates it from the sheaf version. Weakening the class of maps against which lifts are required is the natural candidate to try, and one must check whether the criterion survives once that class is changed.",
+ "forbidden_terms": [
+  "pre-A1-n-covering",
+  "pre-A1-covering",
+  "pré-A1-revêtement",
+  "A1-covering",
+  "revêtement",
+  "covering",
+  "n-truncated",
+  "pre-A1-equivalence"
+ ],
+ "reference": "For 0 ≤ n ≤ ∞, a map of presheaves p : E → B is a pre-A1-n-covering if it is n-truncated, meaning its fibres are n-truncated, and it has the right lifting property with respect to every pre-A1-equivalence. Thus the defining conditions are a truncation bound on the fibres together with unique-up-to-homotopy lifting against the pre-A1-equivalences, which are the maps that become equivalences after the pre-A1 localization.",
+ "examples": [
+  "The identity map id_X : X → X of any presheaf X, which is n-truncated for every n and lifts against all maps.",
+  "Any isomorphism of presheaves, which is equivalent to an identity map and so satisfies the lifting condition for every n.",
+  "The projection A1 × X → X... (replace with) a presheaf map that is an isomorphism on every section, which is again an isomorphism and so a trivial instance."
+ ],
+ "nonexamples": [
+  "The map ∅ → pt from the empty presheaf to the point: it is n-truncated, but lifting against the pre-A1-equivalence ∅ → pt fails since a lift pt → ∅ cannot exist.",
+  "The map S¹ → pt of presheaves of spaces: its fibre S¹ is not 0-truncated, so it fails the truncation condition when n = 0.",
+  "A map of sheaves whose fibres are discrete but which fails to lift against some pre-A1-equivalence, showing that the discreteness condition alone is insufficient."
+ ],
+ "old_notion": "The A1-n-covering notion for sheaves, which uses the sheaf-level class of A1-equivalences in place of the presheaf-level class.",
+ "leak": []
+}

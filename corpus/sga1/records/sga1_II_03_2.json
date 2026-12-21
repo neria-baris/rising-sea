@@ -1,0 +1,33 @@
+{
+ "id": "sga1_II_03#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_II",
+ "page": 57,
+ "term": "faisceau des parties principales d'ordre n P^n_{X/S}",
+ "move": "Carry out a pointwise construction once at the universal point, so that every particular instance follows by pullback.",
+ "guiding_question": "Which construction am I repeating at each point or parameter value, and what is its single version over the tautological parameter?",
+ "situation": "Let X -> S be a morphism of schemes. Over a field, the n-th order Taylor expansion of a function at a rational point x is captured by the quotient of the local ring at x by the (n+1)-st power of the maximal ideal, a finite-dimensional algebra. This model example is well understood pointwise, but it is built one point at a time, and it agrees with the relative notion only at rational points over a field. These finite algebras do not assemble into a coherent family over X, and they do not behave well under arbitrary base change. What one wants is a single sheaf of algebras on X that packages all n-th order neighbourhoods of the structure map at once, so that smoothness along sections and differential operators of order n can be stated globally on X. Such an object would let one state smoothness along a section s(S) as a condition on a notion P, with the converse holding for all of X. What is missing is a construction of this sheaf over an arbitrary base S that commutes with base change and is quasi-coherent.",
+ "forbidden_terms": [
+  "principal parts",
+  "parties principales",
+  "P^n_{X/S}",
+  "diagonal",
+  "jet",
+  "formal completion"
+ ],
+ "reference": "P^n_{X/S} is the quasi-coherent sheaf of O_X-algebras O_{X x_S X}/I^{n+1}, where I is the ideal sheaf of the diagonal in X x_S X, regarded as an O_X-algebra via the first projection pr_1. Its projective limit over n is the structure sheaf of the formal completion of X x_S X along the diagonal.",
+ "examples": [
+  "X = S: the sheaf is O_X itself, since the diagonal is all of X x_S X and I = 0.",
+  "X = A^1_k over S = Spec k, n = 1: the sheaf is free of rank 2 over O_X with basis 1 and (y - x).",
+  "X smooth of relative dimension d over S, n = 1: the sheaf is a locally free O_X-module of rank d + 1.",
+  "S = Spec k, X = Spec k[t]/(t^2), n = 0: the sheaf is O_X, since I^1 is killed in the quotient by the diagonal ideal's first power."
+ ],
+ "nonexamples": [
+  "O_X/m_x^{n+1} for a single closed point x: supported only at x, not a sheaf of algebras on all of X.",
+  "The sheaf of relative Kahler differentials Omega^1_{X/S}: only the first graded piece, not the full n-th order algebra.",
+  "O_{X x_S X} itself, with no quotient: it carries no finite-order truncation along the diagonal."
+ ],
+ "old_notion": "Pointwise truncations O_x/m_x^{n+1} at rational points over a field.",
+ "leak": []
+}

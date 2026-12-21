@@ -1,0 +1,32 @@
+{
+ "id": "sga1_XIII_03#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 293,
+ "term": "H^1_t(U, F)",
+ "move": "Cut out a subfunctor of a classifying invariant by imposing the local condition on the classified objects, and verify closure under the operations of the theory.",
+ "guiding_question": "If my invariant is too large to behave well, which of the objects it classifies are well behaved, and do they form a sub-invariant closed under the structural operations?",
+ "situation": "Let X be a regular curve over a henselian discrete valuation ring with closed fibre S, and let U be the complement in X of a finite set of closed points. For a sheaf of groups F on U, the group H^1(U, F) classifies torsors under F, but it is too large to behave well: it contains classes that do not specialize and do not commute with base change. The model case is a finite constant group G acting on a punctured curve, where the relevant torsors correspond to homomorphisms from a fundamental group to G up to conjugacy. What one wants to build is a subfunctor of this cohomology whose stalks can be computed and to which base change applies, even when F is not prime to the residue characteristics. What is missing is a notion P that selects which torsors belong to this subfunctor. Any such P must be stable under contracted products, twisting, and change of group, since non-abelian arguments require these operations. Identify P, and verify that the resulting subset of torsors is closed under these operations.",
+ "forbidden_terms": [
+  "H^1_t",
+  "tamely ramified",
+  "tame",
+  "tamely",
+  "modérément ramifiés",
+  "modérés"
+ ],
+ "reference": "H^1_t(U, F) is the subset of H^1(U, F) consisting of classes of F-torsors on U that are tamely ramified on X relative to S, where F is a tamely ramified sheaf of groups. Equivalently, a torsor lies in this subset when, at each point of X not in U, its ramification relative to S is tame, meaning the torsor is trivialized by a tamely ramified extension at that point.",
+ "examples": [
+  "The trivial torsor, whose class is zero in H^1(U, F).",
+  "An unramified torsor, such as one coming from a finite etale cover of U with group G of order prime to p.",
+  "A Kummer torsor for mu_n on U, given by extracting an n-th root of a unit on U, where n is invertible on S.",
+  "A torsor under a constant group of order prime to p, which is tamely ramified at every point of X not in U."
+ ],
+ "nonexamples": [
+  "The Artin-Schreier torsor y^p - y = 1/t over a punctured disc, which is wildly ramified with break 1.",
+  "A torsor under the constant sheaf Z/p whose Artin-Schreier equation has a pole of order prime to p at a point of X not in U."
+ ],
+ "old_notion": "H^1(U, F), the full first cohomology group, which contains wildly ramified classes that do not specialize or commute with base change.",
+ "leak": []
+}

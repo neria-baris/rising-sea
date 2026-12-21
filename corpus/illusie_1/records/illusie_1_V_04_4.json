@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_04#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 304,
+ "term": "derived internal Hom RHom on D_F(A)",
+ "move": "Derive on the side where good replacements exist, after proving that the operation kills trivial objects into them.",
+ "guiding_question": "On which replacements does my operation become insensitive to the equivalences I inverted, and does it still commute with my decomposition?",
+ "situation": "We work with filtered complexes of sheaves of modules over a filtered ring A, where morphisms are taken modulo the filtered quasi-isomorphisms that are inverted to form the category D_F(A). Given two filtered objects L and M, we want a construction that packages the maps from L into M, varying with a parameter, into a single filtered object of the same category. It should extend the classical case, where a perfect complex E paired with the structure sheaf O gives a computable object. The naive complex of filtered maps from L to M, built term by term from the given complexes, works well for simple cases, but it is not invariant when M is replaced by a filtered quasi-isomorphic object, so the answer depends on the chosen model. What is missing is a notion P: a systematic replacement of the source and target by objects on which the naive construction becomes insensitive to the inverted equivalences, while staying compatible with the associated graded pieces of the filtration. One must check that these replacements form a well-defined system whose limit computes the desired object, and that the construction commutes with the splitting of the filtration into graded pieces. Establishing this would yield filtered Cartan-type isomorphisms and a comparison of graded pieces with the analogous construction on graded objects.",
+ "forbidden_terms": [
+  "derived internal Hom",
+  "Hom interne dérivé",
+  "RHom",
+  "Hom'",
+  "internal Hom",
+  "Hom interne"
+ ],
+ "reference": "The derived internal Hom is the right derived functor, in the sense of the derived-functor formalism for K^+_F(A), of the filtered Hom functor Hom' from K_F(A)^op × K^+_F(A) to K_F(A), computed as an ind-object indexed by quasi-isomorphisms into objects of injective type. It is exact in each variable.",
+ "examples": [
+  "RHom(E, O) for a perfect complex E of filtered modules, the classical model case.",
+  "RHom(O_X, M) for a bounded-below filtered complex M, which recovers M itself.",
+  "RHom(L, M) for L a bounded complex of finite free filtered modules and M in K^+_F(A) of injective type.",
+  "RHom(0, M) = 0 for the zero object, which the construction sends to a zero object."
+ ],
+ "nonexamples": [
+  "The naive filtered Hom complex Hom'(L, M) for an arbitrary target M in K_F(A), which is not invariant under filtered quasi-isomorphisms.",
+  "The naive Hom complex Hom(E, O) for a non-perfect complex E, where the term-by-term construction gives the wrong answer.",
+  "The plain graded Hom sheaf of gr L into gr M, which ignores the filtration and does not commute with the filtered equivalences."
+ ],
+ "old_notion": "The naive filtered Hom complex Hom'(L, M), defined term by term without any replacement of the target.",
+ "leak": []
+}

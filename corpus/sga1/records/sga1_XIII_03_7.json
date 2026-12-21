@@ -1,0 +1,34 @@
+{
+ "id": "sga1_XIII_03#7",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 294,
+ "term": "revêtement universel modérément ramifié (de (U,X) relativement à S, ponctué en a)",
+ "move": "Represent the fibre functor of the restricted category by a formal limit and define the symmetry group as its automorphisms.",
+ "guiding_question": "Is there a universal object for my restricted class, possibly only as a limit of finite approximations, whose automorphisms package all the classification data?",
+ "situation": "Let U be a smooth connected curve over a separably closed field k, with X a proper smooth compactification and S the finite set of points of X not in U, and fix a geometric point a of U. Finite étale covers of U are studied by how they behave over S. A model case: over a strictly henselian discrete valuation ring with uniformizer π, the extensions obtained by adjoining roots of π of orders prime to the residue characteristic form a tower, but no single finite member of that tower dominates all the others. Covers of other kinds also exist, and in positive characteristic they carry most of the difficulty. One wants to package a chosen class of covers, closed under the relevant operations, into a single invariant of (U, X, S, a) whose symmetries classify the covers in that class. Because no finite member of the class dominates all the others, the packaging cannot be a finite object of the class itself and must be a limit of finite approximations. The group of symmetries of that limit should be topologically finitely generated when the curve is proper and smooth with finitely many points removed. Without a notion P that singles out the class and makes its approximating system well behaved, this finiteness statement cannot be established, and it fails for the full étale fundamental group in positive characteristic.",
+ "forbidden_terms": [
+  "tamely ramified",
+  "tame",
+  "modérément ramifié",
+  "universal tamely",
+  "π1t",
+  "tame fundamental group",
+  "fiber functor"
+ ],
+ "reference": "For a smooth curve U with compactification X and S = X minus U, and a geometric point a of U, let C_t be the category of finite étale covers of U that are tamely ramified along S. The tamely ramified universal cover of (U, X) relative to S, pointed at a, is the pro-object representing the fiber functor Γ_t on C_t. The tame fundamental group π1t(U, a) is the opposite of the automorphism group of this pro-object.",
+ "examples": [
+  "Gm over an algebraically closed field of characteristic 0 with S = {0, ∞} and a = 1: the Kummer covers z ↦ z^n for n ≥ 1 give a pro-object whose group is the profinite integers Ẑ.",
+  "Gm over an algebraically closed field of characteristic p with S = {0, ∞}: the Kummer covers z ↦ z^n with p not dividing n give a pro-object whose group is the prime-to-p profinite integers.",
+  "Spec K, where K is the fraction field of a strictly henselian trait with residue characteristic p and uniformizer π: the extensions K(π^(1/n)) with p not dividing n give the tower of covers whose group is the prime-to-p part of the absolute Galois group.",
+  "P^1 minus three points over an algebraically closed field of characteristic 0: the group is the profinite completion of the free group on two generators."
+ ],
+ "nonexamples": [
+  "The single cover z ↦ z^2 of Gm: it is finite and étale, but it does not dominate the covers z ↦ z^3, so it cannot be the universal object.",
+  "The Artin–Schreier cover y^p − y = 1/x of Gm in characteristic p: it is finite and étale but wildly ramified at 0, so it lies outside the class.",
+  "The complete pro-object of all finite étale covers of Gm in characteristic p, including the Artin–Schreier covers: it is strictly larger than the class and does not classify it."
+ ],
+ "old_notion": "The full étale fundamental group π1(U, a), which classifies all finite étale covers including wild ones; it is larger than the restricted notion and fails finite generation in characteristic p.",
+ "leak": []
+}

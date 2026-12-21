@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_10#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 79,
+ "term": "Ext^p(E,F) dans D.(A)",
+ "move": "Define missing negative degrees by applying a fully faithful shift to both arguments until the expression makes sense, and pass to the stable value.",
+ "guiding_question": "If an operation I need to invert is at least fully faithful, can I define its negative powers by shifting both sides of the comparison?",
+ "situation": "Let A be a simplicial ring. Its derived category of simplicial modules is well understood in non-negative homological degrees, where two objects can be compared by maps and their homotopy invariants can be built. Many constructions we need, such as long exact sequences linking invariants of three objects, require the same comparison data in every integer degree, including negative degrees that the current framework does not reach. In topology, an analogous problem is resolved by a classical model in which maps into a target can be re-indexed after a fixed operation is applied to both sides, and the resulting data does not depend on how far one moves. We want an analogous notion P that assigns to a pair of objects and an arbitrary integer a well-defined abelian group. It should agree with the classical answer when A is constant and satisfy the expected identities when the index changes. What is missing is a construction of notion P that works uniformly over a simplicial ring, together with a proof that it is independent of the choices made along the way. The payoff is deformation-theoretic classifications built on long exact sequences.",
+ "forbidden_terms": [
+  "Ext^p(E,F)",
+  "Ext",
+  "lExt",
+  "ExtP",
+  "Ext groups",
+  "hyperext",
+  "Hom"
+ ],
+ "reference": "For objects E and F of the derived category D(A) and an integer p, Ext^p(E,F) is the colimit over n ≥ 0 of Hom in the homotopy category Ho(A) from σ^n E to σ^{n+p} F, where σ denotes the suspension. The transition maps of the colimit are the suspension isomorphisms, so the result is a well-defined abelian group for every integer p.",
+ "examples": [
+  "E = F = A and p = 0: the value is the endomorphism group of A in the derived category.",
+  "A = abelian groups, E = Z/2, F = Z, p = 1: the value is Z/2.",
+  "A a field, E = F = A, p = 2: the value is 0.",
+  "A = abelian groups, E = Z/2, F = Z, p = 0: the value is 0."
+ ],
+ "nonexamples": [
+  "Hom in Ho(A) between E and F at one fixed degree, which changes when both sides are shifted and is therefore not invariant.",
+  "The same colimit formula for negative p taken inside the category of nonnegative complexes, where the required objects do not exist.",
+  "A colimit over degree-zero maps without the suspension identifications, which is not a well-defined system."
+ ],
+ "old_notion": "Hom groups in the derived category of simplicial modules, defined only for non-negative degrees.",
+ "leak": []
+}

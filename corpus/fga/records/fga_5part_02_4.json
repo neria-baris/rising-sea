@@ -1,0 +1,34 @@
+{
+ "id": "fga_5part_02#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 11,
+ "term": "objet simplicial (resp. semi-simplicial) dans une catégorie C",
+ "move": "Replace a list of operations and axioms by a single functor on a category of shapes, with the axioms turned into exactness conditions.",
+ "guiding_question": "Are my many operations and identities just the functoriality of one object indexed by a family of test shapes?",
+ "situation": "Descent theory for a morphism X → Y works with the tower X, X×_Y X, X×_Y X×_Y X of iterated fibre products, and a groupoid can be presented by a few maps together with many commutative diagrams relating its source, target, composition, identities and symmetry. Proofs need the other projections that arise from these higher fibre products, but this bookkeeping is unwieldy: each identity is verified separately and the structure is hidden. The model example is the tower of iterated fibre products itself, along with the data a groupoid carries. What one is trying to build is a way to organise all these operations as the structure of one diagram indexed by a family of finite test shapes, so that the proofs can manipulate them uniformly. What is missing is a notion P: an object of a fixed category, given by values on these finite shapes and compatible with every map between them, from which the required operations and identities follow automatically. With such a notion one could identify categories and groupoids with particular diagrams fully faithfully, and carry this identification into the ambient category.",
+ "forbidden_terms": [
+  "simplicial object",
+  "semi-simplicial object",
+  "objet simplicial",
+  "objet semi-simplicial",
+  "simplicial",
+  "semi-simplicial",
+  "contravariant functor"
+ ],
+ "reference": "A simplicial object K in a category C is a contravariant functor from the category S of the finite ordered sets [n] = {0, …, n} (n ≥ 0) with all maps between them to C, so that K assigns an object K_n to each [n] and a morphism to each map of finite sets. A semi-simplicial object is the same kind of contravariant functor defined on the subcategory Δ of these ordered sets with only the increasing maps.",
+ "examples": [
+  "The nerve of a small category C: the object of n-chains of composable arrows, with face and degeneracy maps given by composition and identities.",
+  "The Čech nerve of a morphism X → Y: X, X×_Y X, X×_Y X×_Y X, with projections and diagonals as structure maps.",
+  "The constant object A of C on every [n], with all structure maps identities.",
+  "The nerve of a group G viewed as a one-object category: G^n in degree n, with the usual face and degeneracy maps."
+ ],
+ "nonexamples": [
+  "A semi-simplicial object (face maps satisfying the identities but no degeneracy maps) when degeneracies are required.",
+  "A covariant functor from S to C, which reverses no arrows and so fails the contravariance that the structure maps need.",
+  "A single sequence of objects with only one face map d_0 and no identities or compatibility relations."
+ ],
+ "old_notion": "A hand-written tower of face maps with commutative diagrams for each identity, rather than one diagram indexed by finite sets.",
+ "leak": []
+}

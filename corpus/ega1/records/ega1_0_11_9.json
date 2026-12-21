@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_11#9",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 97,
+ "term": "morphisme de préschémas",
+ "move": "Promote the criterion characterizing the good maps between models to the definition of maps between glued objects.",
+ "guiding_question": "Which maps between my geometric realisations really come from the underlying data, and what local test detects them?",
+ "situation": "We study spaces built by gluing together pieces, where each piece carries functions defined on its open subsets, and we want to understand how such spaces relate to one another. On each affine piece the natural data are rings, and the structure we want to transport is algebraic: the functions vanishing at a point determine how that point behaves. In the classical setting of varieties over a field, a regular map is automatically compatible with this structure, because every function takes values in one fixed field. If a function vanishes at the image of a point, its pullback vanishes at the point. Over an arbitrary ring this compatibility is no longer automatic. The residue data at different points vary, and functions do not take values in a single set. We therefore want an arrow between such glued spaces, meeting a notion P, that restricts on each affine piece to an algebraic homomorphism of rings and that makes the vanishing of pulled back functions correct at every point. What is missing is a precise condition P that singles out these arrows among all compatible pairs of a continuous point map and a pullback of functions, and that can be checked pointwise.",
+ "forbidden_terms": [
+  "morphisme de préschémas",
+  "morphism of preschemes",
+  "préschéma",
+  "preschema",
+  "morphisme",
+  "morphism",
+  "ringed space",
+  "local homomorphism"
+ ],
+ "reference": "A morphism of preschemes (X, O_X) → (Y, O_Y) is a morphism of ringed spaces (f, f#), where f is a continuous map and f#: O_Y → f_*O_X is a map of sheaves of rings, such that for every x in X the induced map of stalks O_{Y,f(x)} → O_{X,x} is a local homomorphism, meaning it sends the maximal ideal of O_{Y,f(x)} into the maximal ideal of O_{X,x}.",
+ "examples": [
+  "The identity map of any space onto itself.",
+  "The inclusion of an open subspace into the ambient space.",
+  "Spec(φ): Spec B → Spec A for a ring homomorphism φ: A → B.",
+  "The inclusion of the origin Spec k → A^1_k, induced by the surjection k[t] → k with t ↦ 0."
+ ],
+ "nonexamples": [
+  "A one-point space with local ring K mapped to the closed point of Spec R, where R is a discrete valuation ring with fraction field K, and the stalk map is the inclusion R ⊂ K; the maximal ideal of R is not sent into the zero maximal ideal of K.",
+  "A map of ringed spaces between two-point spaces whose stalk map sends a non-unit of the target local ring to a unit of the source local ring."
+ ],
+ "old_notion": "A morphism of ringed spaces: any continuous map with a compatible sheaf map, without the requirement that stalk maps be local.",
+ "leak": []
+}

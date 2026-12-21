@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_14#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 114,
+ "term": "morphisme universellement injectif (morphisme radiciel)",
+ "move": "Replace a property of the underlying points that is unstable by the same property required on points with values in all test fields, making it universal.",
+ "guiding_question": "Does my property survive a change of context, and if not, what is its 'holds after every change' version and can it be checked intrinsically?",
+ "situation": "We study maps of schemes f: X→Y and ask which properties survive changes of base field. Surjectivity on underlying points is known to be stable: if f is surjective, every base change of f is surjective. The model case is the absolute Frobenius of a scheme over a field of characteristic p. It is bijective on points, yet it is not an isomorphism, and it hides infinitesimal structure. A contrasting case is Spec C → Spec R. It is a bijection on points, but after base change to C its fibre over the point acquires two points. The goal is a notion P on morphisms that is preserved under composition and under every base change, that includes the Frobenius and open immersions, and that excludes the field extension above. Ideally P admits an intrinsic check using residue field data and a diagonal-type test, rather than quantifying over all extensions. What is missing is a notion P with exactly this stability, together with a criterion that makes it computable. Establish that P is stable, identify which standard morphisms satisfy it, and state a criterion for it.",
+ "forbidden_terms": [
+  "universally injective",
+  "radicial",
+  "radiciel",
+  "universellement injectif",
+  "universal injectivity",
+  "injective"
+ ],
+ "reference": "A morphism of schemes f: X→Y is universally injective (radicial) if for every field K, the induced map X(K)→Y(K) on K-valued points is injective. Equivalently, the diagonal X→X×_Y X is surjective.",
+ "examples": [
+  "The absolute Frobenius F: X→X of a scheme over F_p, which is a homeomorphism but not an isomorphism in general.",
+  "An open immersion U→X of schemes, since it is a monomorphism.",
+  "The inclusion of fields F_p(t) → F_p(t^(1/p)), which induces a purely inseparable extension and a homeomorphism on spectra.",
+  "A monomorphism of schemes such as Spec k → Spec k[ε]/(ε²) for a field k, which is a closed immersion."
+ ],
+ "nonexamples": [
+  "Spec C → Spec R induced by R ⊂ C, which is bijective on points but has two C-points over one R-point.",
+  "The map A¹→A¹ given by t ↦ t² over a field of characteristic not 2, which identifies a and −a on K-points.",
+  "The normalization of a nodal cubic curve, which identifies two points of the source to one point of the target."
+ ],
+ "old_notion": "Injectivity of the underlying map on points, which is not stable under base change.",
+ "leak": []
+}

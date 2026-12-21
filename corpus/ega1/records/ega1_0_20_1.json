@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_20#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 162,
+ "term": "faisceau de torsion",
+ "move": "Redefine an elementwise condition as the kernel of a canonical map to the generic situation.",
+ "guiding_question": "Can the 'negligible part' of my object be defined as what dies under passage to the generic case?",
+ "situation": "Let X be an integral scheme with structure sheaf O_X, and consider quasi-coherent O_X-modules F. The guiding models are the abelian group Z/nZ regarded as a module over the integers, where every element is annihilated by a nonzero integer, and skyscraper sheaves at closed points of a smooth curve, which carry no information away from a single point. Over a single integral domain, one can already isolate a notion P among the elements of a module by an elementwise test, but that test depends on the chosen ring and does not glue. The problem is to produce, for every quasi-coherent module F on X, a canonical subsheaf attached to F that is independent of the affine open used to compute it and remains quasi-coherent whenever F is. Known facts: sections over each affine open form modules over the coordinate ring, and restriction maps are compatible with the elementwise tests. Missing: a globally defined construction of this subsheaf, and a proof that it is a sub-O_X-module of F with the expected behavior on stalks. One aims to show that a notion P is local and can be detected stalk by stalk.",
+ "forbidden_terms": [
+  "torsion",
+  "faisceau de torsion",
+  "torsion subsheaf",
+  "torsion submodule",
+  "torsion sheaf"
+ ],
+ "reference": "For an integral scheme X and a quasi-coherent O_X-module F, the subsheaf in question is the kernel of the canonical map F -> F ⊗ K(X), where K(X) is the constant sheaf of the function field of X. This kernel is a sub-O_X-module of F, and it is quasi-coherent whenever F is.",
+ "examples": [
+  "Z/nZ as a module over Z = O_X for X = Spec Z: the whole module, since every element is killed by n.",
+  "The skyscraper sheaf at a closed point of a smooth curve: the whole sheaf, since its generic stalk is zero.",
+  "Z/2Z ⊕ Z as a Z-module: the summand Z/2Z, which is the kernel of the map to its tensor product with Q.",
+  "A finite abelian group A viewed as a sheaf on Spec Z: all of A."
+ ],
+ "nonexamples": [
+  "O_X itself on an integral scheme X: the kernel is zero, since O_X embeds in its function field.",
+  "The ideal sheaf of a nonzero effective Cartier divisor on a smooth curve: the kernel is zero, since the ideal embeds in O_X.",
+  "Z as a module over Z: the kernel is zero, though it is a nonzero finitely generated module."
+ ],
+ "old_notion": "Elementwise torsion of a module over a single integral domain: the set of elements killed by some nonzero ring element.",
+ "leak": []
+}

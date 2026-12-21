@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2610.26345_part_01#2",
+ "work": "arxiv_2610.26345",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26345_part",
+ "page": 1,
+ "term": "A1-n-covering",
+ "move": "Split a rigid definition into an invariant lifting condition and a level of complexity, then vary the level and the base independently.",
+ "guiding_question": "Does my definition's 'unique' or 'exactly one' combine an invariance condition with a discreteness condition that I could separate and generalize one at a time?",
+ "situation": "Over a perfect field, a classical construction in motivic homotopy theory attaches a canonical universal object to a smooth scheme. The complement of the origin in affine space of dimension n+1, mapped to projective space P^n, is a Gm-torsor, and its fundamental group in the A^1-homotopy category is Gm. This is the model case one has in mind, and it comes from a theory built inside simplicial sheaves on the site of smooth schemes. The goal is to transport this picture to an arbitrary base scheme S and to obtain higher-dimensional analogues, indexed by a natural number n, that classify the corresponding objects. One also wants the classification to depend only on the motivic homotopy type of the base. Inside an ∞-topos, a ladder of levels already organizes the objects, so the question is how the level-zero construction should extend up that ladder. What is missing is a notion P that singles out the right maps between objects of the ∞-topos, controls their fillers at every level, and reduces to the known construction when n is zero. Without such a notion, one cannot formulate the classification at higher levels or check that it is independent of the base beyond perfect fields.",
+ "forbidden_terms": [
+  "A1-n-covering",
+  "A1-covering",
+  "revêtement A1-n",
+  "covering",
+  "orthogonal",
+  "truncated",
+  "lifting"
+ ],
+ "reference": "A map f: X → Y in an ∞-topos is an A1-n-covering if it is n-truncated and right orthogonal to every A1-equivalence i: A → B. Right orthogonality means that for each such i, the induced map Map(B, X) → Map(A, X) ×_{Map(A, Y)} Map(B, Y) is an equivalence. For n = 0 this says that fillers exist and are unique, which recovers Morel's A1-coverings.",
+ "examples": [
+  "The identity map of an A1-local 1-truncated object, such as the classifying sheaf B(Gm).",
+  "The projection X → * for a homotopy-invariant discrete sheaf of abelian groups X, viewed as a 0-truncated A1-local object.",
+  "The Gm-torsor A^{n+1} \\ 0 → P^n over a perfect field for n ≥ 2, the level-zero model case."
+ ],
+ "nonexamples": [
+  "A^1 → *: an A1-equivalence with non-discrete fibres, so it is not n-truncated for any n.",
+  "S^2 → *: 2-truncated but not 1-truncated, so it fails the condition at n = 1."
+ ],
+ "old_notion": "Morel's A1-coverings: level-zero maps with unique fillers against A1-equivalences, developed over a perfect field of characteristic not 2.",
+ "leak": []
+}

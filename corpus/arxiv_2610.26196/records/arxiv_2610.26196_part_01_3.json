@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.26196_part_01#3",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 4,
+ "term": "monoidal triangulated category",
+ "move": "Combine two structures by asking the product to respect the other structure in each variable separately, without assuming commutativity.",
+ "guiding_question": "When my objects carry two structures, what minimal compatibility lets them be used together, and which symmetry am I assuming out of habit?",
+ "situation": "Let k be a field and consider the stable and derived categories that arise in representation theory and algebraic geometry: perfect complexes on a variety with the derived tensor product, finite spectra with the smash product, stable module categories of finite group schemes, and bounded derived categories of modules over a Hopf algebra. Each of these carries a suspension and a notion of cofiber sequence, and each has a tensor product on objects. The aim is to compare two such categories together with their tensor products, and to reconstruct a category from the behaviour of its tensor product on its spectrum. Existing arguments rely on a symmetry: for any two objects X and Y one identifies X ⊗ Y with Y ⊗ X, and this is used to commute factors in lemmas that transport supports and ideals. For the quantum Borel algebra, however, the tensor product of representations admits no natural isomorphism X ⊗ Y ≅ Y ⊗ X, so these arguments do not apply. One seeks a notion P that restricts how the suspension, the cofiber sequences and the tensor product interact, that is strong enough to make the support-preservation lemma and the reconstruction theorem valid, and that holds in all the model examples without requiring any commutation of factors. It is not yet known which compatibility suffices, or whether left and right versions of the arguments are enough.",
+ "forbidden_terms": [
+  "monoidal triangulated category",
+  "catégorie triangulée monoïdale",
+  "monoidal",
+  "monoïdale",
+  "triangulated",
+  "triangulée",
+  "tensor triangular"
+ ],
+ "reference": "A monoidal triangulated category (T, ⊗, [1], 1_T) over k is a k-linear triangulated category (T, [1]) equipped with a k-bilinear, associative tensor product ⊗ and a unit object 1_T satisfying the unit axioms, such that ⊗ is exact in each variable, meaning that for each fixed object it commutes with the shift and carries distinguished triangles to distinguished triangles in the other variable.",
+ "examples": [
+  "Perfect complexes over a commutative ring with the derived tensor product of complexes.",
+  "Finite spectra in the stable homotopy category with the smash product.",
+  "The stable module category of a finite group over k, with the tensor product of modules using the diagonal action.",
+  "The bounded derived category of finite-dimensional modules over a finite-dimensional Hopf algebra, with the derived tensor product."
+ ],
+ "nonexamples": [
+  "Finite-dimensional modules over a Hopf algebra with the tensor product: monoidal, but with no suspension or triangles.",
+  "Finitely generated projective modules over a commutative ring with the tensor product: monoidal and additive, but not triangulated.",
+  "The bounded derived category of a ring as a plain triangulated category, with no tensor product chosen."
+ ],
+ "old_notion": "Tensor triangular category: a symmetric monoidal triangulated category, which requires a braiding on the tensor product.",
+ "leak": []
+}

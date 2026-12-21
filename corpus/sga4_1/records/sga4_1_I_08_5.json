@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_08#5",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "63",
+ "term": "foncteur pro-représentable",
+ "move": "Weaken representability by one object to representability by a filtered system, and characterise it through the shape of the category of elements.",
+ "guiding_question": "When no single universal object exists, is there a filtered system of approximate ones, and which exactness property guarantees it?",
+ "situation": "Let C be a category of finite or Artinian objects, and consider covariant set-valued functors F: C → Ens. Two basic examples fail to be representable by any single object of C. The first is the fibre functor of finite étale covers of a connected scheme at a geometric point: no finite cover is universal, because every finite Galois cover is only one among many. The second is the deformation functor of a complete local noetherian ring R, sending an Artin local ring A to the local homomorphisms R → A. No Artinian ring is universal here, since R is complete but not Artinian. In both cases, each value F(A) can be approximated by the values of a family of objects that becomes more and more universal along a directed index. The question is whether functors of this approximating shape can be characterised intrinsically. We want to find a notion P that captures functors built this way, together with a test on F that decides whether F has notion P. The test should be checkable from finite products and finite limits in C, and it should reduce to ordinary representability when a single universal object exists. The examples are known individually, but no uniform criterion has been identified, and it is unclear which left-exactness hypothesis is needed. Our aim is to isolate that hypothesis and check it on the examples above.",
+ "forbidden_terms": [
+  "pro-représentable",
+  "pro-representable",
+  "pro-object",
+  "Pro(C)",
+  "filtered colimit",
+  "essential image"
+ ],
+ "reference": "A covariant functor F: C → Ens is pro-representable if there is a small cofiltered system (P_i)_{i∈I} of objects of C such that F is isomorphic to the colimit over i ∈ I of Hom_C(P_i, −), the colimit being taken in Ens. Equivalently, F lies in the essential image of the fully faithful embedding Pro(C) → (functors C → Ens) of (8.10.9) in EGA IV, that is, F is a filtered small colimit of representable functors.",
+ "examples": [
+  "The fibre functor of finite étale covers of a connected scheme at a geometric point, indexed by the Galois covers.",
+  "A ↦ Hom_local(R̂, A) on Artin local rings, for R complete local noetherian with residue field k, indexed by the quotients R/m^n.",
+  "G ↦ Hom_cont(π, G) on finite groups, for a profinite group π, indexed by the open normal subgroups U of π.",
+  "Any representable functor Hom_C(X, −), realised by the constant system with value X."
+ ],
+ "nonexamples": [
+  "The power set functor S ↦ P(S) on finite sets: P(pt × ∅) = P(∅) has 1 element, while P(pt) × P(∅) has 2.",
+  "The functor S ↦ S ⊔ S on finite sets: F(pt × pt) = F(pt) has 2 elements, while F(pt) × F(pt) has 4."
+ ],
+ "old_notion": "Representable: F ≅ Hom_C(P, −) for a single object P of C.",
+ "leak": []
+}

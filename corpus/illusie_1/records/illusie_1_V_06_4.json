@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_06#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 321,
+ "term": "homomorphismes traces",
+ "move": "Replace a formula in coordinates by a composite of canonical maps, leave spectator arguments free, and inherit every compatibility from the factors.",
+ "guiding_question": "Can my invariant be written as a composite of structural maps, so that it accepts parameters and its additivity can be read off a filtration?",
+ "situation": "Let E be a perfect object in a filtered or graded derived setting, and let K and L be further complexes. Given a morphism f: E⊗K → E⊗L, one wants to extract a morphism K → L that depends only on f and on the structure of E. For E finite free, a natural candidate exists: pairing the dual of E with E collapses an endomorphism of E to a scalar, and extending the coefficients turns a matrix whose entries are maps K → L into a single map K → L. Known so far is only the absolute version for endomorphisms E → E, which does not handle twisted endomorphisms E → E⊗M and is not additive on distinguished triangles. The goal is a map RHom(E⊗K, E⊗L) → RHom(K, L), local and global, compatible with the graded pieces, so that it is additive along filtrations and can evaluate powers of the Atiyah class. What is missing is a notion P: a construction of such maps from E, K and L that is functorial in K and L, built from structural pieces, and whose additivity can be read off a filtration.",
+ "forbidden_terms": [
+  "homomorphismes traces",
+  "trace homomorphisms",
+  "trace homomorphism",
+  "trace",
+  "traces",
+  "Cartan isomorphism",
+  "contraction map"
+ ],
+ "reference": "For a fixed perfect object E, the trace homomorphisms are the maps RHom(E⊗K, E⊗L) → RHom(K, L) (and Hom(K, L) in the underlying categories) obtained by composing the Cartan isomorphism, the product map E∨⊗E⊗L ≅ RHom(E, E⊗L), and the contraction map. They are functorial in K and L for fixed E, and they are the maps labelled (3.7.1), (3.7.3) and (3.7.4) in the source.",
+ "examples": [
+  "E = A^n free, K and L arbitrary: a matrix f with entries K → L goes to the sum of its diagonal entries, a map K → L.",
+  "E graded perfect: the homomorphism is the sum of the homomorphisms on the graded components.",
+  "E filtered perfect: the homomorphism is compatible with gr and additive along the filtration.",
+  "E invertible, E∨⊗E identified with A: the homomorphism is the canonical identification RHom(E⊗K, E⊗L) ≅ RHom(K, L)."
+ ],
+ "nonexamples": [
+  "The absolute scalar invariant of an endomorphism E → E, which takes no coefficients K and L and fails on twisted maps E → E⊗M.",
+  "An arbitrary morphism RHom(E⊗K, E⊗L) → RHom(K, L) that is not built from the Cartan isomorphism, the product map and contraction, so it has no reason to be functorial in E-compatible way.",
+  "The derived-category version of the scalar invariant applied to a distinguished triangle, which is not additive because the morphism of triangles does not fix the needed compatibility."
+ ],
+ "old_notion": "The absolute scalar invariant of an endomorphism E → E, without coefficients K and L.",
+ "leak": []
+}

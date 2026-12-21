@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_01#11",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 113,
+ "term": "faisceau",
+ "move": "Restate a local-to-global condition as invariance of maps into the object under a specified class of inclusions.",
+ "guiding_question": "Can my compatibility condition be written as: every map from this smaller object extends uniquely to the larger one?",
+ "situation": "Let C be a small category equipped with a Grothendieck topology described only by a class of sieves, with no fibre products assumed and no chosen family of covering objects. Presheaves of U-sets on C, for a fixed universe U, form a category in which representable presheaves are available. Two cases serve as the model example: a classical construction on a topological space, and discrete Galois modules regarded on the étale site of a field. In both, one has an intuition for which presheaves behave well under localization. The aim is to isolate a full subcategory of presheaves for which the inclusion into all presheaves admits a left adjoint that is left exact, so that closure arguments can be carried out formally. What is missing is a notion P of presheaf that can be stated using only the sieves and the presheaf itself, that matches the model examples, and that is stable under the colimit and base-change arguments the proof requires. One must determine which presheaves satisfy notion P.",
+ "forbidden_terms": [
+  "faisceau",
+  "sheaf",
+  "sheaves",
+  "sheaf condition",
+  "gluing",
+  "covering sieve"
+ ],
+ "reference": "A presheaf F of U-sets on a site C, where the topology is given by covering sieves, is a sheaf if for every object X of C and every covering sieve R of X, the restriction map Hom(X, F) → Hom(R, F) is bijective. Injectivity of this map alone is the weaker notion of a separated presheaf.",
+ "examples": [
+  "U ↦ {continuous real-valued functions on U} on the open-set site of a topological space.",
+  "U ↦ Hom_Top(U, Y) for a fixed topological space Y, on the open-set site of a space.",
+  "U ↦ {holomorphic functions on U} on the open subsets of the complex plane.",
+  "The representable presheaf Hom(-, Y) for a subcanonical topology on C."
+ ],
+ "nonexamples": [
+  "The constant presheaf U ↦ {0, 1} on a space with two disjoint nonempty open sets: the restriction is not bijective for a cover by those two sets.",
+  "U ↦ {constant functions on U} on a space with two disjoint nonempty open sets: local constants cannot be combined into a single global constant, so surjectivity fails.",
+  "U ↦ {bounded real-valued functions on U} on a space that admits an unbounded continuous function: locally bounded pieces need not be globally bounded, so surjectivity fails."
+ ],
+ "old_notion": "Covering-family gluing condition, stated with pairwise intersections and fibre products on a chosen covering.",
+ "leak": []
+}

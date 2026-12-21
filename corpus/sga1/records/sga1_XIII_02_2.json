@@ -1,0 +1,30 @@
+{
+ "id": "sga1_XIII_02#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 284,
+ "term": "diagramme exact (à trois flèches, catégories fibrées)",
+ "move": "Extend the abstract equalizer by one simplicial level, so that compatible objects with a coherent gluing datum, not only compatible morphisms, come from the source.",
+ "guiding_question": "To build an object, not only compare maps, what compatibility data on how many overlap levels must I specify, and can I axiomatize that data independently of where it came from?",
+ "situation": "We study a chain of categories over a base, with functors between consecutive terms and pullback-type maps indexed by a covering. For a covering X′ → X, the categories of objects over X, X′, X′×X′ and X′×X′×X′ are related by pullbacks, and these pullbacks come with coherence isomorphisms. The model example is a gluing datum: an object on X′ together with an isomorphism between its two pullbacks on X′×X′, satisfying a compatibility on the triple product. Such data classically come from objects on X. We want a notion P on such a chain that controls morphisms, so that maps between objects are determined by their images, and also controls objects, so that every gluing datum on the cover is realized by an object on the base. The morphism-level part is already available. The object-level part is missing, because one cannot currently produce an object from local pieces without assuming it is given. We need a notion P that is checkable locally, and that survives pushforward along proper maps and pullback along base changes, so that it can serve as a dévissage tool.",
+ "forbidden_terms": [
+  "diagramme exact",
+  "exact diagram",
+  "exactness",
+  "exact",
+  "exact sequence"
+ ],
+ "reference": "A diagram Φ → Φ1 ⇉ Φ2 ⇉ Φ3 of fibred categories, with compatible isomorphisms a, a1, a2, a3, is exact if (a) morphisms lift uniquely, meaning Φ → Φ1 is fully faithful on morphisms, and (b) for every object x1 of Φ1 and every isomorphism u: p1(x1) → p2(x1) satisfying the cocycle relation p23(u)p31(u) = p12(u)^{-1}, there exist an object x of Φ and an isomorphism p(x) ≅ x1 compatible with u.",
+ "examples": [
+  "Quasi-coherent sheaves on X with pullbacks along a faithfully flat covering X′ → X (fpqc descent of quasi-coherent sheaves).",
+  "Vector bundles on a space X with pullbacks along an open cover {U_i} of X, at the level of the Čech diagram.",
+  "Finite étale covers of X with pullbacks along a finite étale surjection X′ → X."
+ ],
+ "nonexamples": [
+  "Trivial vector bundles on X against trivial vector bundles on X′ along a double cover: morphisms lift, but a nontrivial line bundle built from a nontrivial cocycle does not come from X.",
+  "Sheaves of sets on X against sheaves on a closed point that does not cover X: gluing data on the point need not extend to an object on X."
+ ],
+ "old_notion": "Condition (a) alone: unique lifting of morphisms, with no clause that constructs objects from gluing data.",
+ "leak": []
+}

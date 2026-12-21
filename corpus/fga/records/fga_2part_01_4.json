@@ -1,0 +1,33 @@
+{
+ "id": "fga_2part_01#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 3,
+ "term": "schéma",
+ "move": "Restate a pointwise separation property as a condition on the diagonal map, so that it makes sense relatively in any category with products.",
+ "guiding_question": "Can this property of objects be rewritten as a property of a canonical map, such as the diagonal, so that it survives in settings without points?",
+ "situation": "Affine varieties translate exactly into commutative rings, and one hopes to build more general geometric objects by gluing such pieces together along open overlaps. The affine case is the model: the dictionary between spaces and rings is precise there. The difficulty is that gluing charts gives no control over how they overlap. One can glue two copies of an affine line along the complement of a point and obtain a space that is locally perfect yet has two incompatible origins. The usual Hausdorff condition, the familiar tool for ruling out such doubled points, is useless for the Zariski topology, which is far too coarse. The goal is to single out the well-behaved glued objects and to work only with them, assumed noetherian, so that morphisms and base change behave well. What is missing is a notion P, stated purely in terms of morphisms and products rather than points, which an object satisfies exactly when its gluing is controlled, and which should survive base change so that one condition covers all relative situations.",
+ "forbidden_terms": [
+  "scheme",
+  "schéma",
+  "achéma",
+  "prescheme",
+  "préschéma",
+  "separated",
+  "separation"
+ ],
+ "reference": "A scheme is a prescheme X whose structure morphism X → Spec Z is separated, meaning the diagonal morphism X → X ×_Z X is a closed immersion. Such an X is then separated over any base, since the property is stable under base change.",
+ "examples": [
+  "Spec A for any commutative ring A, such as Spec Z or Spec of a finite field F_q",
+  "Affine n-space over Z, Spec Z[x_1, ..., x_n]",
+  "Projective space P^n over Z, covered by n+1 affine charts that overlap in the expected way",
+  "Spec of a discrete valuation ring, a two-point scheme with one closed and one generic point"
+ ],
+ "nonexamples": [
+  "The affine line over a field k with its origin doubled, glued from two copies of A^1 along the complement of the origin",
+  "Two copies of Spec Z glued along the open subscheme Spec Q, which yields a doubled generic point"
+ ],
+ "old_notion": "Prescheme: a space glued from affine pieces with no separatedness requirement on the gluing (Grothendieck's EGA I term).",
+ "leak": []
+}

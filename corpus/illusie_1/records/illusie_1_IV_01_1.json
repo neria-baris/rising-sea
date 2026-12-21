@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_01#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 238,
+ "term": "graduation (sur un faisceau d'ensembles ou un ℤ-Module)",
+ "move": "Attach distinct weights to the components of a combined object so that every later construction keeps them separable.",
+ "guiding_question": "When I merge two kinds of data into one object to reuse a theory, what label must I carry along so that I can separate them again?",
+ "situation": "Let S be a scheme and consider the sheaf of rings O_S[t, t^{-1}] of Laurent polynomials over its structure sheaf. Its local sections are built from the pieces O_S·t^n, one for each integer n, and each piece is a locally free sub-O_S-module of rank one. This Laurent sheaf is the model example. The goal is a general theory for an arbitrary sheaf of sets or quasi-coherent module X on S. One wants a notion P, imposed on a family of subsheaves X_n indexed by the integers, so that the family accounts for all of X in exactly one way. Filtrations, where the subsheaves are nested and overlap, do not provide this. Known results on the cotangent complex apply to algebras rather than to such families, so they cannot be transferred directly. The task is to identify P, check that the Laurent example satisfies it, and check that a nested family of ideals does not.",
+ "forbidden_terms": [
+  "graduation",
+  "graduated",
+  "gradué",
+  "graded",
+  "grading",
+  "degree",
+  "weight"
+ ],
+ "reference": "A graduation on a sheaf of sets X is a family (X_n) of subsheaves of sets indexed by n in Z such that the X_n are pairwise disjoint and cover X, so that X is the disjoint union of the X_n. For a sheaf of modules X over a sheaf of rings, a graduation is a family (X_n) of sub-modules indexed by Z such that the canonical map from the direct sum of the X_n to X is an isomorphism, so that X is the direct sum of the X_n.",
+ "examples": [
+  "The Laurent sheaf O_S[t, t^{-1}] with sub-modules O_S·t^n for n in Z.",
+  "The constant sheaf Z on a space, with subsheaves X_n = {n} for n in Z.",
+  "The free Z-module Z[t, t^{-1}] with sub-modules Z·t^n for n in Z.",
+  "A disjoint union of sheaves of sets F_n on a space, with X_n equal to the n-th summand."
+ ],
+ "nonexamples": [
+  "The polynomial ring k[x] with the increasing nested subspaces F_n = span{1, x, ..., x^n}, which are not disjoint.",
+  "The sheaf Z/4 with X_0 = {0, 2} and X_1 = Z/4, where the pieces overlap and do not give a unique decomposition.",
+  "The integers Z with X_0 = 2Z and X_1 = 3Z (and X_n = 0 otherwise), where the pieces intersect in 6Z and their sum is Z but not direct."
+ ],
+ "old_notion": "",
+ "leak": []
+}

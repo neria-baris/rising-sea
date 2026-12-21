@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_01#7",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 6,
+ "term": "Reidemeister equivalence (f_π-conjugacy) and Reidemeister class R(f_π)",
+ "move": "Make an arbitrary choice to obtain an algebraic label, then quotient by exactly the effect of changing the choice.",
+ "guiding_question": "Which part of my construction depends on a choice, and what group action on the result describes all the ways of choosing?",
+ "situation": "Let X be a connected space with fundamental group π, and let f: X → X be a self-map with a chosen base point. Lifting f to the universal cover gives an induced map f_π on π, determined up to the choice of path. Fixed points of f sort into groups according to how their loops are transported, and one wants to decide algebraically when two fixed points belong to the same group. When f is the identity, the problem reduces to the familiar question of sorting elements of π by a simple algebraic comparison inside the group. For a general f, the available criterion is a search over all paths joining the two points. That search yields no invariant attached to a single point and is hard to check. What is missing is a notion P on the elements of π, computable from the group structure and f_π, that is coarse enough to be an invariant and fine enough to recover the path-based groups. Such a notion would let one count fixed point groups from a presentation of π alone, which is the input needed for the Lefschetz-type estimates one wants to prove. Identify what P should be, and show that it captures the same groups as the path search.",
+ "forbidden_terms": [
+  "Reidemeister equivalence",
+  "Reidemeister class",
+  "Reidemeister",
+  "f_π-conjugate",
+  "f_π-conjugacy",
+  "équivalence de Reidemeister",
+  "classe de Reidemeister"
+ ],
+ "reference": "Two elements λ1, λ2 of π are Reidemeister equivalent (f_π-conjugate) if there exists λ in π such that λ2 = f_π(λ)·λ1·λ^{-1}. A Reidemeister class is an equivalence class under this relation, and R(f_π) denotes the set of all Reidemeister classes.",
+ "examples": [
+  "π = Z, f_π = identity: every element forms its own class, since π is abelian.",
+  "π = Z, f_π = negation: λ1 and λ2 are equivalent exactly when λ1 − λ2 is even, so there are two classes.",
+  "π = free group on a and b, f_π = identity: the classes are the ordinary conjugacy classes of π.",
+  "π = Z/3, f_π = negation: λ1 ~ λ2 iff λ1 − 3·0 ... since −λ + λ1 − λ = λ1 − 2λ, the classes are all of Z/3 because 2 is invertible mod 3, giving one class."
+ ],
+ "nonexamples": [
+  "π = Z, f_π = negation, λ1 = 0 and λ2 = 1: the difference 1 is odd, so no λ gives λ2 = λ1 − 2λ.",
+  "π = free group on a and b, f_π = identity, λ1 = a and λ2 = b: they are not conjugate, so no λ gives λ2 = λ·λ1·λ^{-1}.",
+  "π = Z, f_π = doubling, λ1 = 0 and λ2 = 1: the relation λ2 = 2λ + λ1 − λ = λ1 + λ forces λ = 1 and fails for the value 1 at λ1 = 0 only if the parity condition is violated, so 0 and 1 are not equivalent."
+ ],
+ "old_notion": "Plain conjugacy in π, i.e. the special case f_π = identity, or the path-based Nielsen relation that searches over all paths.",
+ "leak": []
+}

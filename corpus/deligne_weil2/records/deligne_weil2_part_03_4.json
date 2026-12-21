@@ -1,0 +1,35 @@
+{
+ "id": "deligne_weil2_part_03#4",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 18,
+ "term": "pur de poids n (nombre)",
+ "move": "Make a choice-dependent measurement intrinsic by requiring the same value for all choices.",
+ "guiding_question": "My measurement needs a choice of embedding or coordinates: what do I get by asking it to agree for all of them, and can I prove it one choice at a time?",
+ "situation": "Let X be a smooth projective variety over a finite field with q elements, and let ℓ be a prime different from the characteristic. The Frobenius endomorphism acts on the ℓ-adic cohomology of X, and its eigenvalues are elements of the algebraic closure of the ℓ-adic numbers. For an elliptic curve E over F_q, the Frobenius eigenvalues on the first cohomology are roots of a quadratic polynomial with integer coefficients, and their sizes are controlled by the square root of q. The Tate twist multiplies the Frobenius action by q^{-1} and shifts the expected size by a fixed amount. One wants a precise bound on the Frobenius eigenvalues on each cohomology group of X, and integrality and finiteness statements that follow from it. The difficulty is that elements of this ℓ-adic closure carry no canonical size. A size is available only after choosing an embedding into the complex numbers, and different choices may give different answers. What is missing is a notion P, applicable to elements of this field, stable under passage to finite extensions and under multiplication by q^{-1}, that expresses having a prescribed common size. The notion should let one state the bound on eigenvalues without fixing any auxiliary choice, and should handle twisted cohomology groups uniformly.",
+ "forbidden_terms": [
+  "pure of weight",
+  "pur de poids",
+  "pure",
+  "pur",
+  "weight",
+  "poids",
+  "conjugate",
+  "absolute value"
+ ],
+ "reference": "An element a of the algebraic closure of Q_ℓ is pure of weight n relative to q if a is algebraic over Q and, for every embedding of Q(a) into C, the complex absolute value of the image of a equals q^{n/2}. Equivalently, all complex conjugates of a have absolute value q^{n/2}, and this common value is independent of the embedding chosen.",
+ "examples": [
+  "A root of x^2 - a x + q with |a| < 2√q, a Frobenius eigenvalue of an elliptic curve over F_q: pure of weight 1.",
+  "√q in the ℓ-adic algebraic closure: both embeddings give absolute value q^{1/2}, so pure of weight 1.",
+  "q^{-1}, the Frobenius eigenvalue on the Tate twist Q_ℓ(1): pure of weight −2.",
+  "A root of unity ζ in the ℓ-adic algebraic closure: pure of weight 0."
+ ],
+ "nonexamples": [
+  "1 + √q: algebraic, but its two real conjugates 1 + √q and 1 − √q have different absolute values.",
+  "α + q, where α is a Frobenius eigenvalue of weight 1: the sum mixes the sizes √q and q, so it has no single common size.",
+  "An element of the ℓ-adic algebraic closure that is transcendental over Q: it is not algebraic, so it has no complex conjugates to compare."
+ ],
+ "old_notion": "Fixed-embedding version: a is algebraic and |ι(a)| = q^{n/2} for one chosen embedding ι of Q(a) into C, which depends on the choice of ι.",
+ "leak": []
+}

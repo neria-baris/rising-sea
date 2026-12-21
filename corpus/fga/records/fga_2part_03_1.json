@@ -1,0 +1,33 @@
+{
+ "id": "fga_2part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 17,
+ "term": "schéma formel des modules pour X",
+ "move": "Record all solutions over all small test objects as a functor, and define the parameter space as the object that represents it.",
+ "guiding_question": "Instead of guessing the space of all solutions, what are the solutions over every test object, and what single object would represent them?",
+ "situation": "Let k be a field and let X_0 be a projective scheme over k whose deformations we want to parametrize. Classically, one studies how X_0 varies by deforming it over test algebras: a local Artinian k-algebra A of finite rank, together with a family over A that restricts to X_0 on the closed fiber. The set of all such families gives a functor of A. For smooth curves, Kodaira-Spencer theory identifies the tangent space to this variation with H^1 of the tangent sheaf, and the local parameter space is a smooth germ with a regular parameter ring. This covers the model case of moduli of curves of genus g, but only when the parameter ring is regular. When X_0 has obstructions, or when the parameter space is singular or non-reduced, no regular ring is available and the usual local picture breaks. The goal is to build one local object that records every deformation over every test algebra at once, that is canonical and universal, and that is compatible with algebraization over the integers. What is missing is a notion P that assigns to X_0 such an object, so that all deformation data over all test algebras is captured by a single universal family.",
+ "forbidden_terms": [
+  "schéma formel",
+  "formel des modules",
+  "formal moduli",
+  "formal scheme",
+  "formal spectrum",
+  "complete local ring",
+  "pro-representable"
+ ],
+ "reference": "For a scheme X over k, the formal moduli scheme of X is the formal spectrum of a complete noetherian local k-algebra O such that the functor F, sending each local Artinian k-algebra A of finite rank to the set F(A) of deformations of X over A, is represented by O, i.e. F(A) is isomorphic to Hom_k(O, A) functorially in A. The ring O is unique up to canonical isomorphism and carries a universal formal family of deformations of X.",
+ "examples": [
+  "Spf k for X = P^1 over k: the deformations are trivial, so the representing object is k itself.",
+  "Spf k[[t]] for a smooth elliptic curve over an algebraically closed k: H^1 of the tangent sheaf is one-dimensional and deformations are unobstructed.",
+  "Spf k[[t_1, t_2, t_3]] for a smooth projective curve of genus 2 over an algebraically closed k: the 3g-3 = 3 moduli directions form a regular parameter ring."
+ ],
+ "nonexamples": [
+  "k[t] localized at the origin, k[t]_(t): a noetherian local ring that is not complete, so it cannot represent the functor.",
+  "A functor of deformations with infinite-dimensional tangent space: no complete noetherian local k-algebra represents it, since the tangent space of such a ring is finite-dimensional.",
+  "A complete local ring that sees only reduced test algebras: it misses nilpotent deformations, so Hom(O, A) fails to match F(A) on non-reduced A."
+ ],
+ "old_notion": "The local parameter space of Kodaira-Spencer theory, a smooth germ with a regular parameter ring, which cannot see singular or non-reduced parameter spaces.",
+ "leak": []
+}

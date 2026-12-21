@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_07#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~2",
+ "page": 54,
+ "term": "représentation virtuelle",
+ "move": "Extend an additive invariant from actual objects to their formal integer combinations, so that the test space becomes a group on which positivity can be exploited linearly.",
+ "guiding_question": "Which of my invariants are additive, and what new test elements appear if I let myself subtract objects as well as add them?",
+ "situation": "Let G be a finite group and consider its irreducible complex representations, whose characters are the basic test objects. Each representation determines an Artin L-function, and L converts sums of representations into products, so the local data behave multiplicatively under direct sums. The function-field setting, where Artin L-functions of irreducible representations arise directly, provides the model case. The goal is to show that these L-functions have no zeros on the line Re s = 1, with at most one exception coming from a character of order 2. The standard argument compares orders of zeros and poles of several L-functions at once, with multiplicities. The objects one can actually form, however, are only non-negative combinations of irreducible representations, so the order function has no positivity property on the full set of combinations the argument requires. One would need a notion P: a rule for forming new test objects from representations, closed under the operations used in the argument, for which logarithmic derivatives and pole orders still make sense and stay compatible with those operations. What is missing is an enlargement of the class of test objects that keeps these invariants well defined while allowing the positivity inequality to be applied to every combination needed.",
+ "forbidden_terms": [
+  "virtual representation",
+  "représentation virtuelle",
+  "virtuelle",
+  "virtual",
+  "Grothendieck group",
+  "groupe de Grothendieck",
+  "formal combination"
+ ],
+ "reference": "A virtual representation of a group G is an element of the Grothendieck group of the category of finite-dimensional representations of G, that is, a formal Z-linear combination of isomorphism classes of representations, with addition induced by direct sum. Invariants defined for actual representations, such as traces, characters and L-functions, extend to virtual representations by additivity.",
+ "examples": [
+  "2ρ₁ − ρ₂, for irreducible representations ρ₁ and ρ₂ of a finite group",
+  "ρ − 1, the difference of the standard 2-dimensional representation of S₃ and the trivial representation",
+  "−ρ, the negative of an irreducible representation",
+  "the class of a 2-dimensional representation with two trivial composition factors, which equals 2·1"
+ ],
+ "nonexamples": [
+  "½·ρ for an irreducible representation ρ, since the coefficient is not an integer",
+  "a map g ↦ M(g) into 2×2 matrices that is not a homomorphism, so it is not built from representations at all"
+ ],
+ "old_notion": "Effective representation: a genuine non-negative integer combination of irreducible representations, i.e. an actual direct sum.",
+ "leak": []
+}

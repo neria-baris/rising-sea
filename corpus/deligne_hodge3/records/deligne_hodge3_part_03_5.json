@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge3_part_03#5",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 19,
+ "term": "objet r-simplicial",
+ "move": "Iterate the diagram construction to get several independent directions, with a diagonal that collapses them without changing the invariant.",
+ "guiding_question": "If I must apply my approximation method to something already approximated, how do I keep both directions and then merge them?",
+ "situation": "We work with a category C in which every object admits an approximation by a diagram indexed by a fixed combinatorial shape. Our approximation method takes an object X and produces a coherent family of such diagrams whose terms are themselves approximated. The model example is the product of two such diagrams, where the two indexing directions are independent and their combined data is recovered along a diagonal. We already have the approximation for X itself, which is a diagram of this kind, obtained from a cone or a classifying construction. The goal is to resolve this diagram further, and to compare and multiply such models. Applying the same construction again to an object that is already a diagram forces us to track several independent indexing directions at once. Our current tools record only one direction, so the second direction is lost when we smooth. What is missing is a notion P that carries several coherent indexing directions together, so that the structure can be resolved one direction at a time and the directions merged back into one index. We want to know how to define P so that the Künneth-type comparison holds.",
+ "forbidden_terms": [
+  "r-simplicial object",
+  "objet r-simplicial",
+  "bisimplicial",
+  "multi-simplicial",
+  "simplex category"
+ ],
+ "reference": "An r-simplicial object of a category C is a contravariant functor from the r-fold product Δ^r = Δ × ... × Δ of the simplex category Δ to C. For r = 1 this is an ordinary simplicial object, and for r = 2 it is a bisimplicial object. The variance is contravariant in every one of the r indexing variables simultaneously.",
+ "examples": [
+  "(p, q) ↦ X_p × Y_q for simplicial sets X and Y, a bisimplicial set given by the product of two simplicial sets.",
+  "A constant functor Δ^2 → C sending every pair (p, q) to one fixed object S of C.",
+  "For r = 1, the nerve of a group G, a simplicial set indexed by Δ.",
+  "(p, q) ↦ Hom(A_p, B_q) for fixed simplicial objects A and B in a category with internal homs, contravariant in both indices."
+ ],
+ "nonexamples": [
+  "A covariant functor Δ × Δ → C, which has the wrong variance in each index.",
+  "A functor on the diagonal Δ → C alone, which records only one direction and loses the second index.",
+  "A mixed-variance bifunctor that is contravariant in p but covariant in q."
+ ],
+ "old_notion": "A simplicial object, meaning the single-index case r = 1 of a contravariant functor from Δ to C.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "sga1_V_01#4",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 108,
+ "term": "groupe d’inertie",
+ "move": "Replace a pointwise notion that depends on the field of definition by the ordinary stabilizer of a geometric point.",
+ "guiding_question": "After what change of test objects does my subtle condition become the naive one, such as a free action on a set?",
+ "situation": "Let a finite group G act on a scheme X, and let Y = X/G be the quotient. In the model case of a finite group acting on a Riemann surface, the quotient map is étale away from finitely many branch points, where some group elements fix a point. Over a general base one would like a criterion that decides when the quotient is étale at a point, and that behaves well under extension of the base field. The naive attempt uses the set of elements that fix a given point of the underlying space. This fails over fields that are not algebraically closed: complex conjugation fixes the unique point of Spec C, yet acts freely over Spec R, so the naive count gives the wrong answer after base change. What is missing is a notion P attached to each point of X, defined using the action of G, which is unchanged when the base is enlarged, and which reduces to the naive fixed-point condition over an algebraically closed base. With such a notion P one could prove that étaleness of the quotient is invariant under base change and compute it from the geometry of the action.",
+ "forbidden_terms": [
+  "inertia group",
+  "inertia",
+  "groupe d'inertie",
+  "inertie",
+  "decomposition group"
+ ],
+ "reference": "Let G act on a scheme X and let x be a point of X. The decomposition group D(x) is the set of g in G with g(x) = x, and the inertia group I(x) is the subgroup of D(x) consisting of those g whose induced automorphism of the residue field k(x) is the identity.",
+ "examples": [
+  "Q(i) over Q with the prime (1+i) above 2 (totally ramified): the inertia group is the whole Galois group, of order 2.",
+  "Q(i) over Q with the prime 5, which splits: the inertia group is trivial.",
+  "Z/2 acting on Spec k[x] by x -> -x, with char k not 2, at the point x = 0: the inertia group is all of Z/2.",
+  "Any group G acting trivially on a scheme X: the inertia group of every point is all of G."
+ ],
+ "nonexamples": [
+  "Q(i) over Q with the prime 3, which is inert: the decomposition group is Z/2, but the inertia group is trivial.",
+  "Complex conjugation acting on Spec C over Spec R: it fixes the point, but acts nontrivially on the residue field C, so it is excluded."
+ ],
+ "old_notion": "The set-theoretic stabilizer of a point of the underlying space, i.e. the group elements that fix that point.",
+ "leak": []
+}

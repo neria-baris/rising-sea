@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_03#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 32,
+ "term": "faisceau associé à un préfaisceau",
+ "move": "Obtain the best approximation satisfying an axiom as a special case of an adjoint already built.",
+ "guiding_question": "What is the universal way of forcing my naive construction to satisfy the axiom it violates?",
+ "situation": "Let X be a topological space and let K be the category in which our assignments take values. For each open set U of X we have an assignment F(U) with restriction maps between opens. Natural sectionwise operations, such as images, quotients and tensor products, applied to such assignments produce new assignments. These constructions fail in a specific way: local data that agree on overlaps need not glue to a unique global datum. The model case is the constant assignment with value a fixed set S, which sends every open U to S. Its natural companion, the locally constant functions from X to S, does satisfy the gluing requirement, while the constant assignment does not. We want to repair any such construction by attaching to an arbitrary assignment F a canonical object that satisfies the gluing requirement and is closest to F in a precise sense. Element-based repairs are unavailable because the value category K may have no elements, and the usual germ-by-germ approach therefore does not apply. We are looking for a notion P that is canonically attached to F, is built from the restriction structure alone, and repairs exactly the failure of gluing.",
+ "forbidden_terms": [
+  "sheaf",
+  "sheaves",
+  "presheaf",
+  "faisceau",
+  "préfaisceau",
+  "sheafification",
+  "associated sheaf",
+  "faisceau associé"
+ ],
+ "reference": "For a presheaf F on a space X with values in a category K, the sheaf associated with F is a sheaf F^a on X together with a morphism F to F^a such that every morphism from F to a sheaf factors uniquely through F to F^a. Equivalently, it is the left adjoint of the inclusion of sheaves into presheaves, obtained as the inverse image of F along the identity of X. It exists when the relevant limits and colimits exist in K.",
+ "examples": [
+  "The constant assignment with value a set S on X, whose associated sheaf is the sheaf of locally constant functions from X to S.",
+  "A sheaf F, whose associated sheaf is F itself with the identity morphism.",
+  "The sectionwise image of a morphism of sheaves E to G, whose associated sheaf is the image sheaf of that morphism."
+ ],
+ "nonexamples": [
+  "The zero sheaf receiving a nonzero constant assignment: it receives morphisms, but morphisms into nonzero sheaves do not factor uniquely through it.",
+  "The constant assignment S itself on a disconnected space with two disjoint nonempty opens: it is not a sheaf, and it is not the universal repair.",
+  "The sheaf of all functions from X to S receiving the constant assignment: it is a sheaf, but maps into other sheaves need not factor uniquely through it."
+ ],
+ "old_notion": "The naive sectionwise construction, an assignment over opens that may fail the gluing requirement.",
+ "leak": []
+}

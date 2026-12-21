@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_08#7",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 68,
+ "term": "anneau simplicial",
+ "move": "Obtain the enriched version of a structure by taking the ordinary structure internal to a larger category, so that the general theory applies unchanged.",
+ "guiding_question": "Is there an ambient category in which my complicated family of structures is a single ordinary structure?",
+ "situation": "Consider rings and their modules over a fixed base ring, and the homological tools used to study them: derived tensor products, Ext, and resolutions of algebras. What is known is that the theory of complexes over a fixed ring handles derived functors well. A model example is a free resolution P of a commutative algebra B over a base ring A, in the sense of André and Quillen, whose homotopy recovers B. The aim is to provide base objects over which modules, algebras, resolutions of rings, derived tensor products and Ext can all be handled uniformly. What is missing is a notion P that carries a ring structure through every degree of such a resolution, since a complex of rings built with non-additive constructions does not have one fixed ring at each level. Is there an ambient category in which this family of structures becomes a single ordinary structure, so that Hom, free modules, suspension, cones and triangles are inherited from that setting?",
+ "forbidden_terms": [
+  "simplicial ring",
+  "anneau simplicial",
+  "Anneau simplicial",
+  "simplicial",
+  "ring object",
+  "topos"
+ ],
+ "reference": "A simplicial ring of a site T is a ring object of the topos Simpl(T) of simplicial sheaves on T, that is, a simplicial sheaf equipped with addition, multiplication and unit morphisms satisfying the ring axioms inside Simpl(T). The ring operations are morphisms of simplicial sheaves, so the axioms are imposed on the whole object at once.",
+ "examples": [
+  "The constant simplicial sheaf on a commutative ring R, viewed as a ring object of Simpl(T).",
+  "A free simplicial resolution P of a commutative algebra B over A, whose homotopy is B.",
+  "A sheaf of rings O_X on T, regarded as a discrete simplicial sheaf with ring operations.",
+  "A 0-truncated ring object in Simpl(T), which is just a ring object in the topos of sheaves of sets."
+ ],
+ "nonexamples": [
+  "A simplicial abelian group whose levels carry no multiplication compatible with the face and degeneracy maps.",
+  "A simplicial object whose levels are rings but whose face maps are not ring homomorphisms.",
+  "A differential graded algebra, which has a product and a differential but no simplicial degree structure."
+ ],
+ "old_notion": "Complexes of modules over a fixed base ring, with a multiplicative structure (differential graded algebras).",
+ "leak": []
+}

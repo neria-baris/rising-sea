@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_I_08#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "62",
+ "term": "catégorie des pro-objets Pro(C)",
+ "move": "Keep the approximating system itself as the object, and define its morphisms by the way it acts on test objects.",
+ "guiding_question": "If the limit of my approximations does not exist or forgets too much, can the system of approximations be the object?",
+ "situation": "Let C be a category whose finite objects are well understood. The model case is the ring of integers completed along divisibility: it is a limit of finite cyclic groups Z/nZ, indexed by positive integers ordered by divisibility, and its elements can be recovered from compatible families of finite approximations. For a general category C, one asks whether a diagram of approximations can itself serve as a new kind of object, rather than being replaced by its limit. The limit of such a diagram may not exist in C, or it may forget essential information about the approximations. The goal is to construct a larger category that contains C fully faithfully, in which these diagrams are objects and in which maps between them are determined by how the approximations map to one another. What is missing is a notion P that makes the diagrams objects, allows limits to exist in the larger setting, and reduces to C on constant diagrams.",
+ "forbidden_terms": [
+  "pro-objets",
+  "pro-objects",
+  "pro-object",
+  "Pro(C)",
+  "Pro",
+  "ind-object",
+  "Ind"
+ ],
+ "reference": "For a category C, a pro-object of C is a functor X: I → C, where I is a small cofiltered category, and the pro-category Pro(C) has these functors as objects, with Hom(X, Y) = lim over j of colim over i of Hom_C(X_i, Y_j). Equivalently, Pro(C) is Ind(C^op)^op, where the index category must be cofiltered (the source's paraphrase says filtered, but the dual of the filtered condition is the cofiltered one).",
+ "examples": [
+  "The constant system on an object X of C, indexed by the one-object category, which embeds X fully faithfully.",
+  "The system Z/nZ indexed by positive integers ordered by divisibility, with reduction maps, in finite abelian groups.",
+  "The system Z/p^(n+1)Z → Z/p^nZ indexed by n ≥ 0 for a fixed prime p, in finite abelian groups.",
+  "A system of finite sets indexed by a cofiltered category with maps going to a fixed finite set, viewed in Set."
+ ],
+ "nonexamples": [
+  "A diagram indexed by the two-object discrete category, which is not cofiltered because the two objects have no common lower bound.",
+  "The increasing chain 2^n Z indexed by n in N, which is a direct system of subgroups of Z and not an inverse system.",
+  "A system of nonempty finite sets whose inverse limit is empty, viewed as its limit rather than as the diagram itself."
+ ],
+ "old_notion": "The inverse limit lim X_i of a system of objects in C, taken as an object of C, when that limit exists.",
+ "leak": []
+}

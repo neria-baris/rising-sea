@@ -1,0 +1,35 @@
+{
+ "id": "fga_8part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_8part",
+ "page": 18,
+ "term": "schéma abélien sur S",
+ "move": "Define a family of classical objects by a regularity condition on the map to the parameter space together with a condition on every geometric fibre.",
+ "guiding_question": "What conditions, each stable under change of parameters, say that my classical object is varying in a family, and do they make the family version unique when it exists?",
+ "situation": "Over a field k, the Picard variety of a normal variety X is a classical object: it is a rigid, connected parameter-type object carrying a natural addition, and its standard examples are elliptic curves and Jacobians of curves. Now let S be an arbitrary base and let X → S be a family whose relative Picard functor Pic_{X/S} is representable. The goal is to find inside Pic_{X/S} a subscheme with a prescribed underlying set, so that it forms a family of the classical objects, and from it to construct the dual object and the Albanese torsor with its universal map. Over a field, the identity component can be taken with its reduced structure. Over a general base, however, there is only a set of points, reduced structures do not commute with base change, and non-reduced bases give no information. What is missing is a notion P: a condition on an object parametrized by S that is stable under change of base, holds fibrewise on the classical objects, and is strong enough to make such a family unique when it exists.",
+ "forbidden_terms": [
+  "schéma abélien",
+  "abelian scheme",
+  "abelian",
+  "abelian variety",
+  "group scheme",
+  "proper",
+  "smooth",
+  "geometrically connected"
+ ],
+ "reference": "A group scheme over S that is proper over S and smooth over S (the French 'lisse'), with geometrically connected fibres. Properness, smoothness, and the group structure are required relatively, and geometric connectedness is imposed on the fibres.",
+ "examples": [
+  "An elliptic curve E over a field k, regarded as an object over S = Spec k.",
+  "The Jacobian of a smooth projective curve C → S with geometrically connected fibres, as a family over S.",
+  "The constant family E × S for a fixed elliptic curve E over a field k, base-changed to any S.",
+  "A product of two elliptic curves over S, with the product group structure."
+ ],
+ "nonexamples": [
+  "The split torus G_m over S: it is a smooth group scheme with connected fibres, but it is affine rather than proper.",
+  "The constant group scheme Z/2Z over S: it is proper and smooth, but its fibres are not connected.",
+  "The Néron model of an elliptic curve over a discrete valuation ring: it is a smooth group scheme, but in general it is not proper over the base."
+ ],
+ "old_notion": "The Picard variety over a field, defined as the reduced identity component of the Picard scheme.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_09#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 75,
+ "term": "filtration cardinale",
+ "move": "Axiomatise the properties of a size function that the arguments use, without requiring the size itself.",
+ "guiding_question": "What properties of 'size' does my induction use, and can I axiomatise a filtration having them where no size is defined?",
+ "situation": "Let E be a large category whose objects carry no built-in measure of how many pieces they contain, and which has colimits. In the category of sets, every set can be measured, and each set is assembled from subsets of a bounded magnitude by colimits of bounded length. One wants the same structure on E, so that E splits into full subcategories that are small up to equivalence, and every object is recovered from pieces lying below it. The purpose is to build small generators for sections of a fibred category over E. An inductive argument on these stages needs the pieces to be closed under colimits of controlled length, with every object reached from strictly smaller pieces. What is missing is a notion P that assigns to E an increasing graded family of such pieces, indexed by an ordered family of infinite regular-like thresholds, with these closure and generation properties built in. Given a notion P, one could show that E is equivalent to an ind-category of its smallest pieces, and that accessible functors are determined by their values there. The task is to decide whether a notion P exists for E and to identify the axioms it must satisfy.",
+ "forbidden_terms": [
+  "cardinal filtration",
+  "filtration cardinale",
+  "filtration",
+  "cardinal",
+  "Filt"
+ ],
+ "reference": "A cardinal filtration of E is an increasing family (Filt_Π(E)) indexed by cardinals Π ≥ Π∘ of strictly full subcategories of E, each equivalent to a small category. Each Filt_Π(E) is closed under filtered colimits indexed by sets of cardinality less than Π, and every object of Filt_Π(E) is a colimit of objects of some Filt_Λ(E) with Λ < Π.",
+ "examples": [
+  "Sets, with Filt_Π the sets of cardinality at most Π, for infinite cardinals Π.",
+  "Abelian groups, with Filt_Π the abelian groups of cardinality at most Π.",
+  "Modules over a fixed ring R, with Filt_Π the modules of cardinality at most Π.",
+  "Vector spaces over a fixed field k, with Filt_Π the spaces of dimension at most Π."
+ ],
+ "nonexamples": [
+  "Finite sets, placed in every Filt_Π: infinite sets lie in no piece, so the generation condition fails.",
+  "Finitely generated abelian groups, placed in every Filt_Π: Q is a filtered colimit of cyclic groups but is not finitely generated, so closure under colimits fails.",
+  "All sets, as a single piece: this category is not equivalent to a small category."
+ ],
+ "old_notion": "A fixed regular cardinal κ with κ-filtered colimits and a small set of κ-presentable generators, used for a single accessibility level rather than a graded family.",
+ "leak": []
+}

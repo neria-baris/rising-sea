@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.04382_part_01#4",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 4,
+ "term": "R_n (space of unlinked unordered circle configurations)",
+ "move": "Replace an infinite-dimensional space of objects by a homotopy-equivalent finite-dimensional space of rigid representatives.",
+ "guiding_question": "Is there a rigid, finite-parameter model of my objects that has the same homotopy type and allows explicit constructions?",
+ "situation": "Consider n unordered points in a disc. Their configuration space has fundamental group the braid group, a well-understood object, and this picture is the model one wants to generalise. The aim is to find a base space whose fundamental group is an analogous group of motions for systems of n closed curves in space, such that a forgetful map from configurations carrying extra marked points to this base is locally trivial. Such a fibration would yield a split exact sequence and control the group of motions. The obstacle is that the space of all smooth embedded curves is infinite-dimensional, so it offers no manageable base over which to make continuous local choices, and mapping class descriptions supply no space to fibre over. One must therefore restrict to a notion P, meaning a rigid family of curve systems with finitely many parameters, that has the same homotopy type as the full space. Whether such a family exists, and whether it admits explicit local constructions, is not yet known. Verifying that the restricted family captures the right homotopy type is the missing step.",
+ "forbidden_terms": [
+  "R_n",
+  "Rn",
+  "unlinked",
+  "linked",
+  "enlacés",
+  "non enlacés",
+  "LB_n"
+ ],
+ "reference": "R_n is the space of configurations of n pairwise disjoint, unordered Euclidean circles lying in the interior of the closed unit ball B^3, such that all the circles lie in planes parallel to a fixed plane P_0 and no two of them are linked. The group LB_n is defined as the fundamental group of R_n based at a chosen configuration C.",
+ "examples": [
+  "Three horizontal round circles of different radii, at different heights, centred on a common vertical axis inside the ball.",
+  "Two disjoint horizontal circles of equal radius, lying side by side in the same plane inside the ball.",
+  "A single round circle lying in a horizontal plane near the centre of the ball.",
+  "Two concentric horizontal circles at different heights, neither passing through the disk bounded by the other."
+ ],
+ "nonexamples": [
+  "A horizontal circle and a vertical circle forming a Hopf-linked pair, since their planes are not parallel and one passes through the disk of the other.",
+  "A horizontal circle that touches the boundary sphere of the ball, so it is not contained in the interior.",
+  "A horizontal loop with a knotted, non-planar shape, which is not a circle at all."
+ ],
+ "old_notion": "The space of all unlinked smooth embedded circle systems in the ball, with no planarity restriction, which is infinite-dimensional.",
+ "leak": []
+}

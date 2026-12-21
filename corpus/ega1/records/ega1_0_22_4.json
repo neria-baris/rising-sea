@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_22#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 180,
+ "term": "schéma formel affine",
+ "move": "Build a new class of local models by taking limits of old models and recording the limit topology in the structure.",
+ "guiding_question": "What is the elementary building block of my limit objects, and what structure must it remember so that the block is equivalent to its algebraic data?",
+ "situation": "We study spaces assembled from finite pieces: for a commutative ring A with an ideal a whose powers define a topology on A, one can form a space whose points are the prime ideals containing a, and whose sheaf of functions is built from the quotients A/a^n. A model case is the line over a field k, completed at the origin. Its functions are power series in one variable, convergent for the topology determined by the origin, and its closed fibre is a single point. The aim is to treat this construction as a well-behaved object in its own right. The space should carry a topology that records the ideal, so that continuity of maps between such objects can be stated and restriction to open subsets behaves well. At present, a sheaf of abstract rings on the underlying space discards the topology of A, so limits and continuity cannot be expressed. Restricting to a basic open set should return an object of the same kind, which local arguments require. What is missing is a notion P that a topologically ringed space must satisfy to be identified with the construction on A, and that is stable under restriction to opens. Determine the notion P that makes this identification possible.",
+ "forbidden_terms": [
+  "schéma formel affine",
+  "affine formal scheme",
+  "formal scheme",
+  "Spf",
+  "spectre formel",
+  "formal",
+  "affine"
+ ],
+ "reference": "A topologically ringed space X is an affine formal scheme if it is isomorphic to Spf(A) for some adic ring A with ideal of definition a. Here Spf(A) carries as structure sheaf the projective limit of the pseudo-discrete sheaves of rings A/a^n, which makes it a topologically ringed space.",
+ "examples": [
+  "Spf(Z_p): the p-adic integers with the topology defined by the ideal (p).",
+  "Spf(k[[t]]): the power series ring over a field k with the topology defined by the ideal (t).",
+  "Spf(Z_p[[T]]): power series over Z_p with the topology defined by the ideal (p, T)."
+ ],
+ "nonexamples": [
+  "Spec(k[t]) with its Zariski topology and the sheaf of polynomial functions: an ordinary ring-theoretic space that does not carry the topology of any ideal of definition.",
+  "Spec(k[[t]]) with its Zariski topology: a one-point space whose sheaf of rings does not recover the topology of k[[t]] on the stalk.",
+  "The closed fibre Spec(A/a) alone, viewed as a ringed space: it has the right underlying points but discards the lifted sheaves A/a^n."
+ ],
+ "old_notion": "An ordinary affine ring-theoretic space Spec(A) with a sheaf of rings, which lacks the topology of A and cannot express limits or continuity.",
+ "leak": []
+}

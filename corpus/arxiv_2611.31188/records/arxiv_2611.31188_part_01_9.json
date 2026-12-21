@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.31188_part_01#9",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 2,
+ "term": "locally indicable group",
+ "move": "Characterise the existence of a good auxiliary structure by an intrinsic condition on every finitely generated piece.",
+ "guiding_question": "Can the property that depends on a chosen structure be restated as something every small sub-object must do, so that one counterexample disproves it?",
+ "situation": "A research programme studies which countable groups admit a left order with a Conradian compatibility condition between convex subgroups and the group operation. The model examples are torsion-free abelian groups and free groups, which are known to admit such orders, and the aim is to characterise the class of groups that possess one. The obstacle is that the Conradian condition refers to a chosen order. Disproving it for a given group G would require checking every left order of G, which is infeasible for the groups of interest, including three specific groups whose status is open. A natural strategy is to isolate a notion P that depends only on the group itself, not on any order, and that every group with a Conradian order must satisfy. If such a notion exists and passes to finitely generated subgroups in a controllable way, then one finitely generated subgroup failing P would obstruct every left order on the ambient group at once. What is missing is a precise, order-free formulation of P, a proof that P is necessary for the Conradian property, and a verification that the three groups fail P.",
+ "forbidden_terms": [
+  "locally indicable",
+  "indicable",
+  "localement indicable",
+  "indicability",
+  "real-valued homomorphism",
+  "homomorphism to R"
+ ],
+ "reference": "A group is locally indicable if every nontrivial finitely generated subgroup admits a nontrivial homomorphism into (R, +). Equivalently, every such subgroup has a nontrivial homomorphism to the additive group of real numbers. The property is a condition on the group alone, independent of any chosen order.",
+ "examples": [
+  "Z: the infinite cyclic group, which maps onto itself and hence to R.",
+  "F_2: the free group on two generators, whose finitely generated subgroups are free and have nontrivial abelianisation.",
+  "Q: the additive group of rationals, a torsion-free abelian group.",
+  "Z^2: the free abelian group of rank two."
+ ],
+ "nonexamples": [
+  "Z/3: a finite cyclic group, whose only homomorphism to R is trivial.",
+  "A5: the alternating group on five letters, a finitely generated perfect group with no nontrivial homomorphism to R.",
+  "Z/2 x Z: its finite subgroup Z/2 admits no nontrivial homomorphism to R."
+ ],
+ "old_notion": "",
+ "leak": []
+}

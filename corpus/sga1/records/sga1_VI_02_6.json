@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_02#6",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 147,
+ "term": "foncteur cartésien",
+ "move": "Require morphisms to preserve the universal arrows, which gives compatibility with the operation without choosing it.",
+ "guiding_question": "Which maps between my objects commute with the basic operation, and can I express that without choosing how the operation is performed?",
+ "situation": "We study families of categories indexed over a base category E, where each object carries an assignment of inverse images along the arrows of E. A standard model is the family of module categories over a base of schemes, where tensor operations on modules commute with base change. The aim is to build a category of maps between such families, whose internal Hom and limit constructions should depend only on the families up to equivalence over E. The difficulty is that a map between two families, an E-compatible functor, need not carry the inverse images of one family to those of the other. Requiring equality with the chosen inverse images makes the notion depend on how each operation is performed, which is an arbitrary choice. To fix this, one must single out a notion P of maps that respects the inverse-image structure intrinsically, is stable under isomorphism and composition, and under which equivalences of families belong to P. Identify notion P and verify that the resulting Hom and limit are invariant under equivalence.",
+ "forbidden_terms": [
+  "foncteur cartésien",
+  "cartesian functor",
+  "cartésien",
+  "cartesian",
+  "cartesian morphisms",
+  "morphismes cartésiens"
+ ],
+ "reference": "An E-functor F: 𝔉 → 𝔊 between families over E is cartesian if it sends cartesian morphisms of 𝔉 to cartesian morphisms of 𝔊. Here a cartesian morphism is one that is universal among morphisms lying over a given arrow of E, so the condition requires F to preserve this universal property without choosing any particular inverse-image functors.",
+ "examples": [
+  "The identity E-functor on any family over E.",
+  "An E-equivalence between two families over E, which is automatically cartesian.",
+  "The composite of two cartesian E-functors, which is again cartesian.",
+  "A family-preserving functor that is an isomorphism on each fiber and respects all transition maps, such as a restriction along an isomorphism of base categories."
+ ],
+ "nonexamples": [
+  "An E-functor that multiplies every transition map of a module family by a fixed non-unit scalar, so universal arrows are sent to non-universal ones.",
+  "An E-functor that changes the universal arrows over a single arrow of E while leaving the others unchanged."
+ ],
+ "old_notion": "An E-functor that strictly commutes with chosen inverse-image functors, i.e. f* ∘ F = F ∘ f* as an equality for chosen f*.",
+ "leak": []
+}

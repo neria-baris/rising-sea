@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_12#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~3",
+ "page": 98,
+ "term": "cardinal fortement inaccessible",
+ "move": "Extract from a structure closed under operations the numerical bound it determines, record the closure laws that bound satisfies, and prove that these laws characterise the structure's existence.",
+ "guiding_question": "What single size or numerical invariant does my closed system determine, which closure laws must it obey, and do those laws conversely let me reconstruct such a system?",
+ "situation": "Consider a universe U in the sense of the axiom of universes: a transitive set of sets that contains the subsets, pairs and unions of its members whenever those lie within a fixed size bound. Let c(U) denote the supremum of the cardinalities of the sets in U. Known: the hereditarily finite sets form a small universe, and the empty set matches the trivial case. Open: whether the axiom of universes, which says that every set lies in some universe, is equivalent to a statement about cardinals, namely that every cardinal is strictly bounded by a cardinal having a notion P. Goal: show this equivalence by reading off from c(U) which arithmetic laws its closure forces, and conversely by reconstructing a universe from any cardinal with notion P through transfinite iteration of power sets along a well-ordered index set of suitable size. Missing: a single cardinal-level condition P strong enough to keep every stage of such an iteration small, yet not already implied by the countable case. Determine which numerical invariant a closed system determines, which laws it must obey, and whether those laws suffice to rebuild the system.",
+ "forbidden_terms": [
+  "strongly inaccessible",
+  "fortement inaccessible",
+  "inaccessible",
+  "inaccessibility",
+  "Tarski",
+  "strong limit"
+ ],
+ "reference": "An uncountable cardinal d is strongly inaccessible if it is regular and a strong limit, meaning that 2^c < d for every cardinal c < d. Equivalently, d is uncountable and closed under power sets and under sums Σ_{λ∈I} c_λ over index sets I with card(I) < d and each c_λ < d.",
+ "examples": [
+  "A regular uncountable cardinal κ with ℶ_α < κ for all α < κ, such as a regular fixed point κ = ℶ_κ of the beth function, if such a κ exists.",
+  "The cardinal κ such that V_κ is a universe, when κ is regular, uncountable and closed under the beth function.",
+  "Any uncountable regular cardinal κ satisfying 2^c < κ for every cardinal c < κ, in a model of ZFC where such κ exists."
+ ],
+ "nonexamples": [
+  "ℵ0: it is countable, so it fails the uncountability requirement even though the closure conditions hold for it.",
+  "ℵ1: for c = ℵ0 one has 2^ℵ0 ≥ ℵ1, so 2^c < ℵ1 fails.",
+  "ℵ_ω: the sum over ℵ0 many indices of ℵ_n equals ℵ_ω, so the sum condition fails."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_01#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 277,
+ "term": "propreté cohomologique en dimension −1, 0, 1 (relative à S)",
+ "move": "Turn the conclusion of a theorem into a graded property of the pair (coefficient object, map), quantified over all base changes and expressed one categorical level up so that all degrees become one comparison functor.",
+ "guiding_question": "Which conclusion of my favourite theorem do I really use downstream, and can I define the class of (object, map) pairs by that conclusion, stably under all changes of base, instead of by the theorem's hypotheses?",
+ "situation": "Let f: X → S be a morphism of schemes and let F be a stack on X whose coefficients may be non-commutative. The classical base-change theorem for maps with compact fibres says that sections, torsors and fibres of the direct image are unchanged under any change of base S′ → S. A model case is a finite covering, where each fibre is a finite set and the direct image commutes with pullback. The problem is to control direct images along maps that do not have this form, such as complements of relative normal crossings divisors, where fibres are open curves and the naive comparison fails. One wants to know which comparison maps between pulled-back and pushed-forward stacks behave well under every change of base, and whether the same holds one degree higher for torsors. Hypotheses on the map alone are too strong, and the answer depends on the coefficients. What is missing is a notion P of a pair (F, f) that is defined by the conclusion actually used downstream, that is stable under every change of base, and that transports along composition and along integral morphisms, so that it can be checked by dévissage.",
+ "forbidden_terms": [
+  "cohomologically proper",
+  "cohomological properness",
+  "propreté cohomologique",
+  "cohomologiquement propre",
+  "proper",
+  "faithful",
+  "fully faithful"
+ ],
+ "reference": "A pair (F, f), where F is a stack on X and f: X → S is a morphism, is cohomologically proper relative to S in dimension -1 (resp. 0, resp. 1) if for every S-scheme S′, with g: S′ → S, f′: X′ → S′ and h: X′ → X the base change, the canonical functor g*f_*F → f′_*h*F is faithful (resp. fully faithful, resp. an equivalence). The condition is imposed for all S′ and so is stable under every change of base.",
+ "examples": [
+  "The identity map of S with any stack F on S, which trivially satisfies the condition in all three dimensions.",
+  "A finite étale covering X → S with the constant stack of finite sets on X, where direct image commutes with every base change.",
+  "A smooth proper morphism of curves with coefficients in a finite group, where the base-change comparison is an equivalence.",
+  "A closed immersion Z → S with any stack on Z, since the fibres are either empty or equal to Z and the comparison is an equivalence."
+ ],
+ "nonexamples": [
+  "The inclusion of G_m into A^1 over a base A^1 with the constant sheaf Z/2: the stalk of the direct image at the origin is Z/2, while the direct image on the empty fibre is zero, so the comparison fails already in dimension -1.",
+  "The generic point Spec K → Spec O of a complete discrete valuation ring with constant coefficients Z/2, where the same mismatch between the stalk at the closed point and the empty fibre occurs."
+ ],
+ "old_notion": "Properness of f (the classical proper base-change hypothesis), which gives the conclusion in every dimension for suitable coefficients but is strictly stronger and excludes open maps such as complements of normal crossings divisors.",
+ "leak": []
+}

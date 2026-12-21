@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_08#8",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 216,
+ "term": "relation de nature locale",
+ "move": "Recognise a property closed under restriction and gluing as an object of the sheaf category.",
+ "guiding_question": "Which of my properties can be both restricted and glued, and where does it therefore live?",
+ "situation": "Several properties of morphisms of schemes, such as flatness, smoothness and étaleness, are used constantly in algebraic geometry, yet each has been treated case by case relative to whichever topology happens to be fixed. The model example is flatness for the fpqc topology, which is verified on faithfully flat covers and then reused across many arguments. The goal is to identify the whole class of such properties with a single geometric object of the topos, one that does not depend on the chosen site. At present no such object represents them: a notion P is needed that is defined directly on morphisms, captures every property that behaves in this uniform way, and can be manipulated by intersections and by restriction to subobjects. One must determine which properties of morphisms admit this uniform treatment and show that they form a well-behaved class of subobjects of the final object.",
+ "forbidden_terms": [
+  "nature locale",
+  "local nature",
+  "local",
+  "locale",
+  "descent",
+  "base change",
+  "stable",
+  "relation"
+ ],
+ "reference": "A property T of morphisms of schemes is of local nature (for the fpqc topology) if it is stable under base change: whenever f: X → S has T, every base change X ×_S S' → S' has T. It is also stable under descent: given an fpqc covering {S_i → S} and a morphism f: X → S such that every base change X ×_S S_i → S_i has T, then f has T.",
+ "examples": [
+  "Flat morphisms: flatness is preserved by base change and descends along fpqc coverings.",
+  "Smooth morphisms: smoothness can be checked after an fpqc covering of the base.",
+  "Surjective morphisms: surjectivity is preserved by base change and detected on an fpqc covering.",
+  "Quasi-compact morphisms: quasi-compactness is preserved by base change and descends along fpqc coverings."
+ ],
+ "nonexamples": [
+  "Admitting a section: preserved by base change, but a torsor over a field can acquire a section after an extension without having one itself.",
+  "Having reduced source: not preserved by base change, since a reduced algebra can become nonreduced after an inseparable field extension."
+ ],
+ "old_notion": "A case-by-case property defined separately for each topology, such as flatness checked only in the Zariski or étale setting.",
+ "leak": []
+}

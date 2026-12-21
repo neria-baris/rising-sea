@@ -1,0 +1,35 @@
+{
+ "id": "sga4_1_IV_01#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 158,
+ "term": "𝒰-topos (topos)",
+ "move": "Replace a presentation by the structure it generates, declare presentations equivalent when they generate the same structure, and characterize that structure by intrinsic properties.",
+ "guiding_question": "Which of my data are only a way of generating the object my results depend on, and can that object be characterized without them?",
+ "situation": "Consider the category of set-valued assignments on the open subsets of a topological space that satisfy a gluing condition: local data that agree on overlaps determine a unique global datum. The one-point space gives the category of sets, the simplest case. Cohomology, homotopy and non-abelian invariants of such a category are what one wants to understand. Yet these categories are presented through chosen generating data, and different presentations can be inequivalent while still yielding equivalent categories and identical invariants. Topological spaces are too narrow: they are not stable under gluing or under forming classifying objects of group actions. The étale setting for schemes forces one to go beyond spaces altogether. One wants to isolate the intrinsic structure on which the invariants really depend, independently of any chosen presentation, and to characterize it by properties of the category itself. Can one define a notion P of categories that contains all such categories, is stable under gluing and classifying constructions, and can be verified without exhibiting a presentation?",
+ "forbidden_terms": [
+  "topos",
+  "topoi",
+  "𝒰-topos",
+  "sheaf",
+  "sheaves",
+  "faisceau",
+  "site",
+  "Grothendieck topos"
+ ],
+ "reference": "A 𝒰-topos is a category E that is equivalent to the category C̃ of 𝒰-small set-valued sheaves on some 𝒰-small site C ∈ 𝒰, where 𝒰 is a fixed universe. Such a category is called simply a topos when no confusion with other notions is possible.",
+ "examples": [
+  "The category of sets, the sheaf category of the one-point space.",
+  "The category of set-valued gluing assignments on the open subsets of a topological space.",
+  "The category of G-sets for a group G, the classifying category of G.",
+  "The category of set-valued gluing assignments on the étale site of a scheme."
+ ],
+ "nonexamples": [
+  "The category of topological spaces: it lacks the required exactness and colimit structure.",
+  "The category of finite sets: it lacks infinite colimits and is not equivalent to any such category.",
+  "The category of groups: it is non-abelian in a way that fails to match such categories and has no suitable subobject classifier."
+ ],
+ "old_notion": "Categories of set-valued gluing assignments on a fixed topological space, which are too narrow for the constructions needed.",
+ "leak": []
+}

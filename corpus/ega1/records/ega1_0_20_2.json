@@ -1,0 +1,31 @@
+{
+ "id": "ega1_0_20#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 162,
+ "term": "faisceau sans torsion",
+ "move": "Name the objects on which passage to the generic case loses nothing.",
+ "guiding_question": "Which objects are faithfully represented by their generic behaviour?",
+ "situation": "Let X be an integral scheme with function field R(X). Among coherent sheaves on X, invertible sheaves and vector bundles are well understood, and the ideals and lattices over a Dedekind ring give the model example of the modules one wants. The goal is to realize a wider class of such modules inside vector spaces over R(X), so that each one carries a well-defined rank. The difficulty is that local freeness is too strong a requirement: subsheaves of a vector bundle need not be locally free, and direct images under dominant morphisms need not remain so. One needs a notion P that is weak enough to be stable under subsheaves and direct images, yet strong enough that rank and the vanishing of products of sections can still be controlled. Put differently, the question is which objects are faithfully determined by their behaviour at the generic point, and whether such objects embed into a simple sheaf. What is missing is a precise definition of P, together with a proof that P survives dominant direct image.",
+ "forbidden_terms": [
+  "faisceau sans torsion",
+  "torsion-free sheaf",
+  "sans torsion",
+  "torsion-free",
+  "torsion"
+ ],
+ "reference": "A sheaf F on an integral scheme X is torsion-free if its torsion subsheaf is zero, where the torsion subsheaf consists of local sections s for which f·s = 0 for some nonzero regular function f on an open set. Equivalently, no nonzero local section of F is annihilated by a nonzero regular function.",
+ "examples": [
+  "A nonzero ideal of a Dedekind domain, viewed as a sheaf on its spectrum.",
+  "An invertible sheaf on an integral scheme.",
+  "The ideal sheaf of a closed subscheme of codimension at least one in an integral scheme.",
+  "A subsheaf of a locally free sheaf on an integral scheme."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf k(x) at a closed point x of a curve, whose sections are killed by a local equation of x.",
+  "The quotient O_D of the structure sheaf by the ideal of an effective divisor D, which is killed by the local equation of D."
+ ],
+ "old_notion": "Local freeness (being a vector bundle), which is too strong to be preserved by subsheaves and direct images.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2610.04382_part_01#6",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 5,
+ "term": "Nielsen equivalence of fixed points",
+ "move": "Partition solutions by whether a path between them can be deformed to its own transform, giving classes that persist under perturbation.",
+ "guiding_question": "Which of my solutions could be merged by a small or continuous change of the problem, and what topological obstruction keeps the others apart?",
+ "situation": "Let X be a finite complex and f: X → X a continuous self-map. One wants a lower bound on the number of fixed points of every map homotopic to f. Counting fixed points is not invariant: under a homotopy the fixed point set moves, and points can appear or disappear in pairs. The Lefschetz number records only an algebraic total, so it cannot say which fixed points can be merged and cancelled. Historically, for surface homeomorphisms, one studied fixed points through their lifts to the universal cover, where it becomes visible which points can be pushed into one another. The aim is to split the fixed points of f into groups, each determined by a topological invariant preserved under deformation, so that a group carrying a nontrivial invariant cannot be removed by any homotopy. This would give a bound valid for the whole homotopy class. What is missing is a notion P that, for two fixed points, decides when they lie in the same group, using paths in X and the behaviour of f along those paths.",
+ "forbidden_terms": [
+  "Nielsen equivalence",
+  "Nielsen",
+  "équivalence de Nielsen",
+  "Nielsen equivalent",
+  "Nielsen class",
+  "Nielsen classes"
+ ],
+ "reference": "Fixed points x and y of f are Nielsen equivalent if there exists a path ℓ from x to y such that ℓ and f∘ℓ are homotopic relative to the endpoints x and y. Since f(x) = x and f(y) = y, the path f∘ℓ has the same endpoints as ℓ, so the condition makes sense.",
+ "examples": [
+  "The identity map of the unit interval [0,1], with fixed points 0 and 1: ℓ is the identity path and f∘ℓ = ℓ.",
+  "The squaring map z ↦ z² on the closed unit disk, with fixed points 0 and 1 joined by the segment [0,1]: the segment and its square are homotopic rel endpoints because the disk is simply connected.",
+  "Any self-map of the closed unit disk, with any two of its fixed points: every pair of paths with the same endpoints is homotopic rel endpoints in a simply connected space.",
+  "The identity map of a circle, with two points joined by an arc ℓ: ℓ and f∘ℓ = ℓ coincide."
+ ],
+ "nonexamples": [
+  "The identity map of a disjoint union of two points, with its two fixed points: no path joins them.",
+  "The identity map of a disjoint union of two closed intervals, with one fixed point in each interval: again no path joins the two fixed points."
+ ],
+ "old_notion": "",
+ "leak": []
+}

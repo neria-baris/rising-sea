@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_III_08#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_III~2",
+ "page": 226,
+ "term": "topos de la flèche f (Top(f))",
+ "move": "Turn a relation between two objects into a single object of the same kind, so that the existing absolute theory applies to the relative situation.",
+ "guiding_question": "Can I package my map or diagram as one object in a category where the whole absolute theory already holds?",
+ "situation": "Let f: X → Y be a morphism of topoi. One wants to define relative cohomology RΓ(Y/X; F) for data attached to f, and to treat the morphism, together with its structure rings, as a single geometric object to which the theory of one topos applies. Known cases include a continuous map of spaces and a subspace inclusion, as in relative cohomology. In these cases a sheaf on the pair amounts to a sheaf on each side together with a map from the pulled-back sheaf, as when gluing sheaves along an open and closed decomposition or over a mapping cylinder. The difficulty is that the data live on two different topoi linked by f, so derived functors defined on one topos do not apply to the pair at once. Gluing objects of the two derived categories along the map keeps less coherence than one would like, and the cones involved are not functorial. The aim is to find a notion P that packages the map as one object, in a category where the absolute theory already holds, so that restriction to X and to Y behaves like inverse image functors and preserves limits and colimits. It is not yet known which notion P achieves this.",
+ "forbidden_terms": [
+  "Top(f)",
+  "topos de la flèche",
+  "topos of the arrow",
+  "arrow topos",
+  "triple",
+  "topos of f"
+ ],
+ "reference": "For a morphism of topoi f: X → Y, the topos of f has as objects triples (E, F, u), where E is an object of X, F is an object of Y, and u: f^{-1}(F) → E is a morphism in X. Morphisms are pairs of morphisms E → E' in X and F → F' in Y making the evident square with u and u' commute, and this category is itself a topos.",
+ "examples": [
+  "The identity morphism of X: triples (E, F, u) with u: F → E a morphism of sheaves on X, which recovers the category of arrows in X.",
+  "f: X → pt, where the target is the terminal topos: a triple is a sheaf E on X together with a set F and a map from the constant sheaf on F into E.",
+  "An open inclusion f: U → X: a triple is a sheaf on X, a sheaf on U, and a comparison map from the pulled-back sheaf into the first, as in gluing along an open subset.",
+  "A closed inclusion i: Z → X: a triple packages a sheaf on X, a sheaf on Z, and a map from the restriction of the first to the second, as in relative cohomology of a pair."
+ ],
+ "nonexamples": [
+  "The product topos X × Y: its objects are pairs (E, F) with no comparison map, so it records no link between the two sides.",
+  "The derived category D'(X/Y) of glued complexes: it is triangulated, not a topos, and its cones are not functorial.",
+  "The topos of sheaves on X alone, ignoring f: it is a topos, but it does not carry the second side Y or the map between them."
+ ],
+ "old_notion": "Gluing of the derived categories of X and Y along f, as in D'(X/Y), which is triangulated but not a topos.",
+ "leak": []
+}

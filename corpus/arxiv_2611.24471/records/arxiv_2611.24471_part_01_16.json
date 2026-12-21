@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2611.24471_part_01#16",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 7,
+ "term": "Balmer spectrum Sp C",
+ "move": "Assemble all prime vanishing sets into one space whose closed sets are the supports of objects.",
+ "guiding_question": "Is there a universal space on which every object of my theory has a support, and which probes realise its points?",
+ "situation": "Let C be a rigid tensor triangulated category, such as the perfect complexes over a scheme or the stable module category of a finite group. One expects every object of C to have a support, meaning a description of where it lives on some universal geometric space. In the Tannakian model case this space is the cohomological support variety, identified with Proj of the Ext algebra of the unit object, and an object's support is read off from how it acts on that algebra. For a general C no such algebraic model is available. Existing constructions assign supports through collections of objects that are stable under tensoring with arbitrary objects. These yield a classification but no functors that realize the resulting points. The goal is to build a universal space on which every object has a support, whose points are probed by functors to a fixed target category, and whose closed points correspond to equivalence classes of those functors. What is missing is a notion P that picks out, inside C, the objects that can serve as the points of this space, in a way that is abelian, functorial, and extends beyond the finite case.",
+ "forbidden_terms": [
+  "Balmer spectrum",
+  "Sp C",
+  "spectre de Balmer",
+  "prime ideal",
+  "idéal premier",
+  "thick tensor ideal",
+  "spectrum",
+  "prime"
+ ],
+ "reference": "Let (C, ⊗, 1) be a tensor triangulated category. A thick tensor ideal P ⊊ C is prime if, for objects a and b, a ⊗ b ∈ P implies a ∈ P or b ∈ P. The Balmer spectrum Sp C is the set of prime thick tensor ideals, topologized so that the closed sets are the supports supp(X) = {P : X ∉ P} for objects X.",
+ "examples": [
+  "The zero ideal of D^perf(k) for a field k, which is the only proper thick tensor ideal and is prime because k-vector spaces have no zero divisors.",
+  "For Z, the perfect complexes X with X ⊗ Q ≅ 0, which form a prime ideal corresponding to the generic point of Spec Z.",
+  "For Z and a prime p, the perfect complexes X with X localized at p equal to zero, which form a prime ideal corresponding to the point p.",
+  "The perfect complexes over Z whose rationalization and localizations at all primes other than p vanish are not included here; instead, the prime ideal at p is the perfect complexes whose localization at p is zero."
+ ],
+ "nonexamples": [
+  "The zero ideal of D^perf(k × k): it is proper but not prime, since the idempotents e1 and e2 satisfy e1 ⊗ e2 = 0 with both factors nonzero.",
+  "The whole category C: it is not proper, so it fails the requirement P ≠ C.",
+  "The thick tensor ideal of perfect complexes over Z supported only at p: it is not prime, since Z/q ⊗ Z/r = 0 for distinct primes q and r both different from p, yet neither Z/q nor Z/r lies in the ideal."
+ ],
+ "old_notion": "Thomason's classification of radical thick tensor ideals, which classifies these subcategories but does not give a topology on a set of geometric points realized by functors.",
+ "leak": []
+}

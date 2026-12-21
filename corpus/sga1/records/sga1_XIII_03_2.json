@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_03#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 293,
+ "term": "strictement à croisements normaux relativement à S",
+ "move": "Relativize a local normal form by requiring every stratum of the boundary to be smooth over the base, and then localize the condition in the étale topology.",
+ "guiding_question": "Which form of my 'good boundary' or 'normal form' hypothesis survives every change of parameters, because it is imposed stratum by stratum relative to them?",
+ "situation": "Let S be a base scheme and U → S a non-proper morphism whose fibres one wants to study cohomologically. One seeks a compactification U ⊂ X over S, with X regular, whose boundary D is controlled fibre by fibre. Over the complex numbers the model example is affine space over S with coordinate hyperplanes removed: locally the complement is a product of punctured and unpunctured discs, and for a relative curve it is a smooth curve minus disjoint marked sections. What is known is that a control condition on D imposed absolutely, on X alone, is not preserved under arbitrary change of base S′ → S, yet the base change theorem one wants quantifies over all such S′. What is missing is a notion P of a divisor D on X relative to S that is preserved under every base change, guarantees that each geometric fibre sees the boundary through discrete valuation rings at its generic points, and keeps the local equations coordinates after any change of parameters. Does a condition on the local data of D, imposed stratum by stratum relative to S, achieve this?",
+ "forbidden_terms": [
+  "croisements normaux",
+  "strictement",
+  "strictly normal crossings",
+  "normal crossings",
+  "strict normal crossing",
+  "SNC"
+ ],
+ "reference": "A divisor D on a scheme X is strictly normal crossings relative to S if there is a finite family (f_i)_{i∈I} of global sections of O_X with D = Σ div(f_i), such that for every subset J ⊂ I the closed subscheme of X cut out by the f_i with i ∈ J is smooth over S of codimension |J| (or empty). The smoothness is required over S rather than over a field, so the condition is checked fibre by fibre and is stable under base change.",
+ "examples": [
+  "The coordinate hyperplanes t1⋯tr = 0 in affine space A^n_S with r ≤ n, where each t_i is a coordinate.",
+  "A smooth relative curve over S with a finite disjoint family of smooth sections, each cut out by a single local equation.",
+  "Over a field k, the reduced divisor on a regular surface given by two smooth curves meeting transversally at points.",
+  "A regular S-scheme X with divisor div(t) for a single function t whose zero locus is smooth over S."
+ ],
+ "nonexamples": [
+  "The cuspidal cubic y² = x³ in the plane, whose divisor is singular at the cusp.",
+  "Two smooth curves y = 0 and y = x² meeting tangentially at the origin.",
+  "The divisor div(x²) of a double line, which is non-reduced along its support."
+ ],
+ "old_notion": "An absolute condition on X alone, requiring the components of D to be locally coordinate hyperplanes over the base field, which is not stable under base change S′ → S.",
+ "leak": []
+}

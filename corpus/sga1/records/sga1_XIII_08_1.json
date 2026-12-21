@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_08#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~2",
+ "page": 332,
+ "term": "groupe fondamental modérément ramifié (π1t(U))",
+ "move": "Restrict to the objects whose singular behaviour along the boundary can be removed by a standard explicit family of extensions, and take the symmetry group of that restricted class.",
+ "guiding_question": "Which pathology makes my invariant uncontrollable, and what condition on behaviour at the boundary excludes exactly that pathology while keeping every object the well-understood case would have?",
+ "situation": "Let X be a normal scheme over a field of characteristic p, let D be a normal crossings divisor on X, and let U be its complement. For the complement of coordinate hyperplanes in a small polydisc, or in a strictly henselian regular local ring, the covers of U behave as they do in characteristic zero: they are controlled by the local equations of D, and the group of their symmetries is a product of copies of a procyclic group of roots of unity, one for each coordinate. This model example is the target that the arguments on properness, exact sequences and Künneth formulas for non-proper morphisms require. The obstacle is that the full étale fundamental group of a non-proper U also contains covers that have nothing to do with D. Artin–Schreier covers, for instance, have no characteristic-zero counterpart and fail to be stable under extension of the base field. Discarding every p-power cover is too crude, since some of them do not ramify along D and are harmless. What one is trying to build is a notion P on covers of U, stated as a condition on behaviour at the boundary rather than on the base, which keeps exactly the covers the model example would have and excludes the wild ones. Once P is fixed, one wants to know whether the covers satisfying it form a Galois theory with a computable universal object. Which covers of U become unramified after the boundary equations are adjoined to the function field, and can P be read off from that?",
+ "forbidden_terms": [
+  "tamely ramified",
+  "tame",
+  "modérément ramifié",
+  "π1t",
+  "tame fundamental",
+  "Kummer",
+  "universal tame"
+ ],
+ "reference": "π1t(U) is the profinite group of automorphisms of the universal tamely ramified covering Ũ → U, where f1,…,fr are the local equations of the boundary. This universal cover is the projective limit of the finite covers U[T1,…,Tr]/(T1^n1 − f1, …, Tr^nr − fr) over all families of positive integers ni prime to p.",
+ "examples": [
+  "The complement of the coordinate hyperplanes in a small polydisc over C: its group is a product of r copies of Ẑ(1).",
+  "U = G_m over an algebraically closed field of characteristic p: its group is ∏_{ℓ≠p} Z_ℓ(1).",
+  "The complement of a normal crossings divisor with two components in a strictly henselian regular local scheme of characteristic p: its group is ∏_{ℓ≠p} Z_ℓ(1)^2.",
+  "The complement of a boundary divisor with one component in a strictly henselian DVR of residue characteristic p, with its group the prime-to-p part of the inertia."
+ ],
+ "nonexamples": [
+  "The full étale fundamental group of G_m over an algebraically closed field of characteristic p, which contains Artin–Schreier covers and is strictly larger.",
+  "The Artin–Schreier cover y^p − y = 1/t of G_m in characteristic p, a finite étale cover wildly ramified at the origin that is not dominated by root covers."
+ ],
+ "old_notion": "The full étale fundamental group π1(U) of U, which in characteristic p contains wild covers.",
+ "leak": []
+}

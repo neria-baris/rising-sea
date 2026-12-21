@@ -1,0 +1,32 @@
+{
+ "id": "sga1_III_03#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_III",
+ "page": 82,
+ "term": "classe d'obstruction au prolongement de Xn en un schéma Xn+1 lisse sur Sn+1",
+ "move": "Make all local choices, measure their incompatibility, and quotient by the effect of changing the choices to obtain an invariant of the problem alone.",
+ "guiding_question": "When local solutions exist and are locally equivalent but not canonically so, where does the incompatibility of my choices live, and which part of it survives every change of choice?",
+ "situation": "Let S_{n+1} → S_n be a small extension of base schemes, and let X_n be a smooth scheme over S_n. One wants a smooth scheme over S_{n+1} restricting to X_n, so that iterating such extensions produces smooth formal schemes over a complete base. Over every affine open of X_n, a smooth extension exists. Any two such local extensions agree on overlaps only up to isomorphism, and these isomorphisms are not canonical: they depend on choices and need not be compatible on triple overlaps, so the local extensions do not glue by default. The objects themselves carry automorphisms, so the usual torsor theory for sheaves of solutions does not directly apply. The model case is gluing local charts of a manifold. Known relatives include the second coboundary for non-abelian sheaf extensions and the deformation theory of complex manifolds. What is missing is a notion P attached to a chosen family of local extensions and gluing isomorphisms. It should be independent of those choices and of the affine cover, and it should vanish exactly when a global smooth extension over S_{n+1} exists. One would like to know how the incompatibility of the choices can be measured, and which part of it survives every change of choice.",
+ "forbidden_terms": [
+  "obstruction class",
+  "classe d'obstruction",
+  "obstruction",
+  "obstructions",
+  "obstructs",
+  "obstruction au prolongement"
+ ],
+ "reference": "Given a smooth X_n over S_n, choose an affine open cover of X_n, smooth extensions of each piece over S_{n+1}, and isomorphisms between the extensions on overlaps. The failure of these isomorphisms to satisfy the cocycle condition on triple overlaps is a 2-cocycle with values in the sheaf G of automorphisms. Its class in H²(X_0, G) is independent of the cover and of the choices, and it is called the obstruction to extending X_n to a smooth X_{n+1} over S_{n+1}. It vanishes if and only if such an extension exists.",
+ "examples": [
+  "A smooth X_n over S_n that is the reduction of a given global smooth X_{n+1} over S_{n+1}, so the class is zero because an extension is already known.",
+  "A smooth affine X_n over S_n on which the local extensions glue, so the cocycle is a coboundary and the class vanishes.",
+  "A smooth X_n over S_n admitting local extensions on an affine cover whose class in H²(X_0, G) is nonzero, so no global smooth extension exists."
+ ],
+ "nonexamples": [
+  "A family of local smooth extensions with chosen gluing isomorphisms, before any cocycle is formed: this is data, not a class.",
+  "The torsor of smooth extensions under H¹(X_0, G) when a global extension exists: it classifies extensions but does not decide their existence.",
+  "A class in H¹ of the automorphism sheaf of one fixed extension: it measures ambiguity of choices, not existence."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_16#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 132,
+ "term": "diagonale de X ×_S X",
+ "move": "Replace a set of special pairs by the canonical arrow from an object to its self-product, and derive related constructions as its pullbacks.",
+ "guiding_question": "Which single universal arrow expresses 'two things are equal', so that my statements about equality become pullbacks of it?",
+ "situation": "Over a base preschema S, one works with preschemas X and Y and asks when two points of X coincide. A product of preschemas does not respect underlying spaces, so the set of pairs (x,x) inside X ×_S X has no direct meaning, even though it is the model for coincidence in a product of sets. Known tools are the fibre product X ×_S X, its two projections, and identities valid in any category with products. Graphs of morphisms, sections, base changes from S to T and injectivity all reduce to equalities of this kind, and their properties should follow formally. The goal is to isolate a notion P expressing that two points coincide, so that morphisms, graphs and monomorphisms become pullbacks of one universal object. What is missing is a precise statement of P by a universal property, and a proof that P gives a sub-preschema of X ×_S X, which would let separatedness be formulated.",
+ "forbidden_terms": [
+  "diagonal",
+  "diagonale",
+  "Δ_X",
+  "closed immersion",
+  "diagonal morphism",
+  "sub-preschema associated"
+ ],
+ "reference": "Let X → S be a morphism of preschemas, and let Δ_X: X → X ×_S X be the morphism whose two projections are both the identity of X. Since Δ_X is an immersion, the sub-preschema of X ×_S X associated with this immersion is called the diagonal of X ×_S X.",
+ "examples": [
+  "A^1_k over Spec k: the sub-preschema of A^2_k cut out by t⊗1 − 1⊗t is the diagonal.",
+  "Spec L over Spec K for a finite field extension L/K: the diagonal is the closed sub-preschema of Spec(L⊗_K L) given by the kernel of multiplication.",
+  "Spec k[x]/(x^2) over Spec k: the diagonal is a closed sub-preschema of the product whose ring remembers the nilpotent x.",
+  "Any affine preschema over Spec Z, such as Spec Z[1/2], where the diagonal is closed in the product and computed from the tensor product of rings."
+ ],
+ "nonexamples": [
+  "The set of pairs (x,x) with the subspace topology from the product of underlying spaces, which carries no structure sheaf of its own.",
+  "The reduced sub-preschema of X ×_S X supported on the same points, which differs from the defined object when X has nilpotents such as Spec k[x]/(x^2).",
+  "A closed sub-preschema of X ×_S X cut out by an arbitrary ideal with the same zero set, which need not come from the immersion of X."
+ ],
+ "old_notion": "The set-theoretic coincidence locus of pairs of points, a subset of the underlying topological space of X ×_S X with no scheme structure.",
+ "leak": []
+}

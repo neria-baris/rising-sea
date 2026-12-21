@@ -1,0 +1,35 @@
+{
+ "id": "illusie_1_IV_12#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": "95",
+ "term": "catégories localisées D_v(A) et D^hv(A)",
+ "move": "Introduce an auxiliary direction, localize at equivalences detected one direction at a time, and check that collapsing the two directions respects them.",
+ "guiding_question": "If I compute by adding an auxiliary dimension, which equivalences on the enlarged objects does the collapse back actually respect?",
+ "situation": "A bisimplicial module over an ordinary ring A is a double array of A-modules with compatible face and degeneracy maps in both directions. One wants to compute derived tensor products for simplicial A-modules by resolving each module in an auxiliary direction. The model example is a double complex of A-modules obtained as a resolution of a complex. Collapsing such an object to a single simplicial object, by taking the diagonal or the total complex, should recover the expected derived object. Known results give a theory of derived functors for complexes over the abelian category of A-modules, and the spectral sequence of a bicomplex, together with the Eilenberg-Zilber theorem, controls how the diagonal behaves. What is missing is a home for these bisimplicial objects in which a chosen class of arrows is inverted, so that the inverted arrows are exactly those the collapse respects. One wants a notion P that inverts a class of arrows on bisimplicial A-modules, is preserved by the diagonal, and yields functorial maps on Ext groups. The difficulty is that the class must be large enough to be convenient yet small enough that the collapse back to simplicial modules respects it. Existing constructions invert only the weak equivalences of simplicial modules, which does not match the spectral sequence and gives no clear rule for the bisimplicial situation.",
+ "forbidden_terms": [
+  "localized category",
+  "catégorie localisée",
+  "D_v(A)",
+  "D^hv(A)",
+  "localization",
+  "localisée",
+  "E2-equivalence",
+  "quasi-isomorphism"
+ ],
+ "reference": "For an ordinary ring A, D_v(A) is the localization of the category of bisimplicial A-modules with respect to the morphisms that induce isomorphisms on the homology A-modules. D^hv(A) is the localization of the same category with respect to the morphisms that induce quasi-isomorphisms on the homology complexes.",
+ "examples": [
+  "An identity morphism of any bisimplicial A-module, which is inverted in both D_v(A) and D^hv(A).",
+  "A morphism of bisimplicial A-modules inducing isomorphisms on all homology A-modules, hence inverted in D_v(A).",
+  "A morphism of bicomplexes inducing quasi-isomorphisms on its homology complexes, hence inverted in D^hv(A).",
+  "A morphism of bicomplexes whose homology modules are isomorphisms in both directions, hence inverted in both localizations."
+ ],
+ "nonexamples": [
+  "A morphism of bisimplicial A-modules that is an isomorphism on total homology but not on the homology A-modules.",
+  "A surjection A → A/I placed in a single bisimplicial degree, which changes the homology modules and is inverted in neither.",
+  "A morphism inducing isomorphisms on the row homology modules but not the column homology modules, inverted in neither."
+ ],
+ "old_notion": "Localization of simplicial A-modules at weak equivalences, giving D.(A), which is not the derived category of an abelian category.",
+ "leak": []
+}

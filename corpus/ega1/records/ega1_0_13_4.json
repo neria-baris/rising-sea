@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_13#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 108,
+ "term": "extension du préschéma de base (X_(φ), image réciproque de X par φ)",
+ "move": "Re-read a symmetric product as a functor transporting objects over one base to objects over another.",
+ "guiding_question": "How does my object transform when the background changes, and which of its properties are invariant under that change?",
+ "situation": "Consider a family of geometric objects lying over a base, together with a morphism between bases that varies the background. Several cases are known. A complex variety defined over the rationals is studied after passing to the complex numbers. An integral model of a variety is reduced modulo a prime. A vector bundle on a target is pulled along a map from another space. Each of these operations was handled by its own procedure, with its own hypotheses, and some depended on auxiliary choices or discarded nilpotent structure. The goal is a single construction that takes an object over one base and a morphism to a new base, and returns an object over the new base. It should be canonical and unambiguous, compatible with composing morphisms of bases, and it should preserve properties such as surjectivity, radiciality and immersions. One must find a notion P that does this uniformly across all these cases. What is missing is a definition that is closed under composition, applies to objects that are not affine, and transports the properties one wants to keep.",
+ "forbidden_terms": [
+  "base change",
+  "change of base",
+  "base extension",
+  "extension de base",
+  "image réciproque",
+  "X_(φ)",
+  "pullback",
+  "fibre product"
+ ],
+ "reference": "For an S-prescheme X and a morphism φ: S' → S making S' an S-prescheme, X_(φ) is the fibre product X ×_S S' regarded as an S'-prescheme through the second projection. It is the prescheme obtained from X by extending the base prescheme from S to S' along φ.",
+ "examples": [
+  "Spec C[x,y]/(x²+y²−1) over Spec C, obtained from Spec R[x,y]/(x²+y²−1) over Spec R via Spec C → Spec R.",
+  "A¹ over Spec F_p, obtained from A¹ over Spec Z via Spec F_p → Spec Z.",
+  "Spec Z[1/2] over itself, obtained from X = Spec Z via the open immersion Spec Z[1/2] → Spec Z.",
+  "S' itself as an S'-prescheme, obtained from X = S via φ: S' → S."
+ ],
+ "nonexamples": [
+  "A complex elliptic curve with non-real j-invariant: it has no model over R, so no X over S with this φ gives it.",
+  "The fibre product X ×_S S' regarded as an S-prescheme: it is built the same way but over the wrong base, so it is not an S'-prescheme of the required kind."
+ ],
+ "old_notion": "Tensor-product scalar extension B ⊗_A A' of rings or modules, defined only in the affine case.",
+ "leak": []
+}

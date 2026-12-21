@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_09#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 79,
+ "term": "topologie spectrale",
+ "move": "Transport a topology to an abstract algebraic setting by reinterpreting elements as functions and taking their zero sets as closed.",
+ "guiding_question": "If I treat my abstract elements as functions, what are their zero sets, and do those sets form a topology?",
+ "situation": "Let A be a commutative ring with identity, and let X be its set of prime ideals. For an algebraically closed field k, the points of affine n-space carry the Zariski topology, whose basic objects are common zero loci of families of polynomials. This gives a clean dictionary between such loci and radical ideals, and the regular functions form a sheaf on the space. The difficulty is that a general ring has no coordinates, no ambient affine space, and no points at which its elements can be evaluated. Even so, one wants a topology on X in which the structure sheaf of A lives and in which the correspondence with radical ideals holds. The goal is to build such a topology for every ring and to show that noetherian rings give noetherian spaces. What is missing is a notion P that supplies this topology for an arbitrary ring while keeping the correspondence with radical ideals intact.",
+ "forbidden_terms": [
+  "spectral topology",
+  "topologie spectrale",
+  "spectral",
+  "prime spectrum",
+  "Spec(A)",
+  "V(E)"
+ ],
+ "reference": "Let A be a commutative ring and X = Spec(A) its set of prime ideals. The closed sets of the topology on X are exactly the sets V(E) = {p in X : E is contained in p}, where E ranges over all subsets of A. This topology is called the spectral topology.",
+ "examples": [
+  "A field k: X is a single point; the closed sets are the empty set and the whole space.",
+  "Z: the prime (0) has closure equal to all of Spec Z, and each (p) is a closed point.",
+  "Z/6Z: X has two points, both closed, so the topology is discrete.",
+  "k[x] with k algebraically closed: a generic point (0) whose closure is everything, plus one closed point for each (x - a)."
+ ],
+ "nonexamples": [
+  "Spec Z with the discrete topology: {(0)} would be closed, but it is not, since its closure is all of Spec Z.",
+  "Spec k[x] with the cofinite topology: finite sets are closed, so {(0)} would be closed, which fails for the spectral topology.",
+  "The set of maximal ideals of k[x] with the Zariski topology of points: it omits the generic prime (0), so it is not the set of all primes."
+ ],
+ "old_notion": "The Zariski topology on the points of an affine variety over an algebraically closed field, where points are tuples rather than prime ideals.",
+ "leak": []
+}

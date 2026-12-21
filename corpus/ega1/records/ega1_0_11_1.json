@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_11#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 95,
+ "term": "schéma affine",
+ "move": "Turn the image of a faithful, invertible construction into an intrinsic class of objects, forgetting which input was used.",
+ "guiding_question": "Can I realise my algebraic data as a geometric object from which the data can be fully recovered, and which objects arise that way?",
+ "situation": "Consider the set of common zeros of polynomials over a field, together with the sheaf of regular functions on it, as in Serre's foundational work on algebraic geometry. One wants a geometric object that is determined exactly by a commutative ring, so that it can serve as a local model and be recognised without reference to any chosen presentation. A standard construction assigns to every commutative ring a topological space of its prime ideals, equipped with a sheaf of rings whose global sections return the original ring. Sheaves, modules, and direct and inverse images built on this space are governed entirely by algebra on the ring, and morphisms between such objects correspond to ring homomorphisms. What remains open is which spaces equipped with sheaves of rings arise from this construction. In particular, one needs to know whether there is a notion P, formulated intrinsically for such spaces, that is satisfied exactly by the spaces the construction produces, and for which the original ring can be recovered from the space. Determine a notion P that characterises these spaces.",
+ "forbidden_terms": [
+  "schéma affine",
+  "affine scheme",
+  "affine",
+  "scheme",
+  "schéma",
+  "Spec",
+  "ringed space",
+  "espace annelé"
+ ],
+ "reference": "A ringed space (X, O_X) is an affine scheme if it is isomorphic, as a ringed space, to (Spec(A), O) with its structure sheaf for some commutative ring A. In that case the ring of the affine scheme is A(X) = Γ(X, O_X), and A is recovered from X by taking global sections.",
+ "examples": [
+  "Spec(k[T1,...,Tn]/I) for a field k and an ideal I, the zero locus of I with its regular functions.",
+  "Spec(F_q), a one-point space whose structure sheaf is the finite field F_q.",
+  "Spec(Z_(p)), the local ring of the integers at a prime p, with two points.",
+  "Spec(k[T]) for a field k, the affine line over k."
+ ],
+ "nonexamples": [
+  "The projective line over a field: it is covered by two pieces of the form Spec(k[T]), yet it is not itself isomorphic to any Spec(A).",
+  "The affine line with doubled origin: it is covered by two copies of Spec(k[T]) glued along the complement of the origin, but is not isomorphic to any Spec(A)."
+ ],
+ "old_notion": "Serre's affine algebraic variety over a field: the special case in which the ring is a finitely generated algebra over a field.",
+ "leak": []
+}

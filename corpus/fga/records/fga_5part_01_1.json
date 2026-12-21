@@ -1,0 +1,36 @@
+{
+ "id": "fga_5part_01#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 3,
+ "term": "couple d'équivalence",
+ "move": "Define a set-theoretic structure inside an arbitrary category by requiring it on the sets of maps from every test object.",
+ "guiding_question": "Which notion in my argument is phrased with elements, and what would it say if required of all probes into the object at once?",
+ "situation": "Consider a category C and a fixed object X. Known constructions already treat certain pairs of morphisms R → X as structured relations: a finite group acting on an affine variety gives one, and so does a descent datum. Each such pair is meant to describe when two points of X should be identified. The goal is to form the quotient of X by R, and to know when a given quotient is effective. The aim is a uniform framework that works for preschemes and beyond, so that quotients, effectivity, and the correspondence between effective relations and effective quotients can all be stated in one setting. The obstacle is that the familiar set-theoretic formulation speaks of elements and their pairs, which has no direct meaning for a prescheme, whose underlying space does not consist of pairs of points. What is missing is a notion P: a property of a pair of morphisms that can be checked on every test object at once, and that agrees with the element-wise picture whenever the category is sets.",
+ "forbidden_terms": [
+  "couple d'équivalence",
+  "equivalence couple",
+  "equivalence relation",
+  "équivalence",
+  "bijection",
+  "graph",
+  "reflexive",
+  "symmetric",
+  "transitive"
+ ],
+ "reference": "A pair of morphisms R ⇉ X with common source R and common target X in a category C is called an equivalence couple if, for every object T of C, the induced map R(T) → X(T) × X(T) is injective with image the graph of an equivalence relation on X(T). Equivalently, the induced map on functors of points is a bijection onto the graph of an equivalence relation.",
+ "examples": [
+  "A finite group G acting on an affine variety X, with R = G × X mapping to X × X by the action and projection.",
+  "The pair of projections from the diagonal-type relation X ×_S X ⇉ X for the identity relation, viewed as the trivial equivalence couple.",
+  "A descent datum on a morphism X → S, giving a pair R ⇉ X over S satisfying the cocycle condition.",
+  "The relation on a set given by the graph of an equivalence relation, with its two projections to X (in the category of sets)."
+ ],
+ "nonexamples": [
+  "A pair of morphisms whose induced map on T-points is injective but whose image is not closed under the equivalence axioms for some test object T.",
+  "A pair of morphisms whose induced map on underlying points is an equivalence relation, but which fails on nonreduced or infinitesimal test objects.",
+  "A single morphism R → X × X that is only set-theoretically a relation without the two projections being the given pair."
+ ],
+ "old_notion": "Set-theoretic equivalence relation on the points of a set, which is an element-wise notion and does not apply to preschemes.",
+ "leak": []
+}

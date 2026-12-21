@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.19678_part_01#22",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 7,
+ "term": "Roe algebra",
+ "move": "Complete an algebra of controlled objects so that stable invariants and limit arguments become available.",
+ "guiding_question": "Which completion of my controlled objects has the invariance and limit properties the proof needs, without losing the control?",
+ "situation": "Let X be a proper metric space, and take a finitely generated group G with its word metric as the model example. The natural candidate objects are bounded operators on the Hilbert space attached to X that respect the geometry of X in a quantitative way. These objects form a *-algebra, and the index classes one wants to study arise from functional calculus applied to self-adjoint elements of that algebra. The goal is to construct the right-hand side of a coarse assembly map and to prove that the map is injective. Any such target should carry K-theory: it should be stable under continuous functional calculus, satisfy excision for ideals, and admit Bott periodicity. The algebra of geometrically controlled operators is not closed in operator norm, so the standard C*-machinery does not apply to it directly. What is missing is a notion P, a completion of these controlled objects that keeps the invariance and limit properties the proof needs while preserving the control, so that the resulting invariant depends only on the coarse geometry of X and not on the choice of Hilbert module.",
+ "forbidden_terms": [
+  "Roe algebra",
+  "Roe",
+  "C*(X)",
+  "algèbre de Roe",
+  "algebraic Roe",
+  "finite propagation",
+  "propagation",
+  "locally compact"
+ ],
+ "reference": "Let X be a proper metric space and let H_X = l^2(X) tensor H, with H a separable infinite-dimensional Hilbert space. The algebraic Roe algebra C[X] is the *-algebra of operators T in B(H_X) that have finite propagation, meaning there is R such that <T(delta_y tensor xi), delta_x tensor eta> = 0 whenever d(x,y) > R, and that are locally compact, meaning fT and Tf are compact for every f in C_0(X). The Roe algebra C*(X) is the norm closure of C[X] in B(H_X).",
+ "examples": [
+  "The identity operator on H_X, which has propagation zero and is locally compact.",
+  "Multiplication by any bounded function on X, an operator of propagation zero.",
+  "Left translation by g in G acting on l^2(G), a unitary whose propagation is the word length of g.",
+  "Any finite-rank operator whose matrix entries vanish for pairs (x,y) with d(x,y) larger than some fixed R."
+ ],
+ "nonexamples": [
+  "The operator on l^2(Z) with matrix entries exp(-|x-y|): bounded, but of infinite propagation.",
+  "The Hilbert matrix with entries 1/(x+y+1) on l^2(N): bounded, but of infinite propagation."
+ ],
+ "old_notion": "The algebraic Roe algebra C[X], the *-algebra of finite-propagation locally compact operators, which is not closed in operator norm.",
+ "leak": []
+}

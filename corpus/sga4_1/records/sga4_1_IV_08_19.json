@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_08#19",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 220,
+ "term": "plongement de topos",
+ "move": "Define an inclusion by full faithfulness of the induced extension of objects.",
+ "guiding_question": "How does a sub-thing show up in the category of data carried by it?",
+ "situation": "We work with morphisms between Grothendieck topoi, the categories of sheaves attached to sites or spaces. The model case is the inclusion of a subspace Z into X: restricting sheaves from X to Z returns the sheaves on Z, and sheaves on X are rebuilt from their pieces over an open set and its complement. Our goal is to define sub-objects of a topos, to prepare the gluing of an open part with its complement, and to factor an arbitrary morphism of topoi into simpler pieces. The difficulty is that a topos has no underlying set of points, so the usual subset language is unavailable, and morphisms form a 2-category in which injectivity cannot be tested on elements. We are looking for a notion P of morphisms of topoi that captures the behaviour of subspace inclusions. Determine which morphisms have P, whether P yields a unique factorisation of an arbitrary morphism into a P-morphism followed by a further morphism, and how P interacts with open and closed immersions. Known results on localizations of topoi suggest that the right test is what happens to objects living on the two sides of the morphism.",
+ "forbidden_terms": [
+  "plongement de topos",
+  "embedding",
+  "embedding of topoi",
+  "pleinement fidèle",
+  "fully faithful",
+  "faithful",
+  "direct image",
+  "pushforward"
+ ],
+ "reference": "A morphism of topoi f: F → E is an embedding if its direct image functor f_*: F → E is fully faithful. Equivalently, the adjunction morphism f^*f_* → id_F is an isomorphism, so that F is recovered from its image under f_*.",
+ "examples": [
+  "The open immersion Sh(U) → Sh(X) of an open subspace U of a topological space X.",
+  "The closed immersion Sh(Z) → Sh(X) of a closed subspace Z of X.",
+  "The identity morphism of any topos.",
+  "The inclusion of a subtopos into its ambient topos."
+ ],
+ "nonexamples": [
+  "The morphism Sh(S^1) → Set induced by the constant map to a point, whose direct image is the global sections functor and is not fully faithful.",
+  "The morphism of sheaf topoi induced by the double covering S^1 → S^1, z ↦ z², whose direct image loses the information distinguishing the two sheets."
+ ],
+ "old_notion": "An embedding of topological spaces: a continuous injection that is a homeomorphism onto its image.",
+ "leak": []
+}

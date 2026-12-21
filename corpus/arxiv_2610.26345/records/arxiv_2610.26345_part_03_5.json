@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26345_part_03#5",
+ "work": "arxiv_2610.26345",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26345_part",
+ "page": 19,
+ "term": "SingA1 (A1-singular complex functor)",
+ "move": "Build the universal invariant replacement of an object as the colimit of its values on a standard family of test shapes, so that conditions checked on those shapes pass to the replacement.",
+ "guiding_question": "Is there an explicit formula for the universal invariant version of my object, assembled from the same elementary probes that appear in my hypothesis?",
+ "situation": "Consider presheaves of sets on smooth schemes over a base, and morphisms between them. One knows that lifting a morphism against the zero sections of the affine line carries strong information, but orthogonality to every map in a large class is too unwieldy to verify directly. The model case is classical topology, where a space is tested against standard simplices and the resulting object captures its homotopy-theoretic content. Here the analogous test objects are coordinate spaces of every dimension, and each candidate construction should be a presheaf whose values are determined by its values on these elementary test spaces. The goal is to produce, for an arbitrary presheaf X, a canonical comparison map from X to an invariant version of X, and to show that a notion P of lifting holds for a morphism f exactly when the square comparing f with its invariant version is cartesian. What is missing is an explicit formula for this invariant version, one that is visibly invariant and can be checked from generating geometric maps alone. Such a formula would reduce the orthogonality check to finitely many elementary probes.",
+ "forbidden_terms": [
+  "SingA1",
+  "Sing",
+  "A1-singular complex",
+  "complexe singulier",
+  "singular complex",
+  "singular functor",
+  "geometric realization"
+ ],
+ "reference": "SingA1 is the endofunctor on presheaves of sets on Sm_S sending X to the presheaf U ↦ |[A^•_U, X]|, the geometric realization of the simplicial set whose n-simplices are morphisms of presheaves from A^n × U to X. The natural comparison map id → SingA1 is induced by the inclusion of constant simplicial objects.",
+ "examples": [
+  "A constant presheaf of a set T: its values are unchanged by the construction, so it is already invariant.",
+  "A representable presheaf h_Y for a smooth S-scheme Y, whose simplices are the maps A^n × U → Y.",
+  "The presheaf G_m of invertible functions, whose simplices are the invertible functions on A^n × U."
+ ],
+ "nonexamples": [
+  "The presheaf of sections over a single fixed point, which ignores maps from higher-dimensional coordinate spaces and so is not built from the full simplicial data.",
+  "The presheaf of path components of values on A^1 alone, which collapses the higher simplicial structure.",
+  "The identity functor on presheaves, which omits the realization step and so does not produce the invariant version."
+ ],
+ "old_notion": "The naive A1-homotopy relation on morphisms, identifying two maps only when a single A1-chain joins them.",
+ "leak": []
+}

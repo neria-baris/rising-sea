@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_08#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 213,
+ "term": "point essentiel du topos",
+ "move": "Single out the instances with extra exactness and use them to reconstruct an intrinsic presentation.",
+ "guiding_question": "Which special probes are so well behaved that they are themselves represented by objects of the thing being probed?",
+ "situation": "Let E be a Grothendieck topos. Presheaf topoi Set^{C^op} are the model case: their structure is given by an indexing category C, and each object c of C yields a probe that reads off the value at c and preserves limits. Sheaves on a finite space give further examples where a probe is governed by the smallest open neighbourhood of a location. The aim is to recognise presheaf topoi intrinsically, among all topoi, without mentioning C. One must find inside E a family of distinguished Set-valued probes that are themselves represented by objects of E and that detect whether E is presheaf-like. For this, one needs a notion P of probe that goes beyond merely preserving limits. The notion P should hold for evaluation maps and for stalks over finite spaces, but fail for stalks of sheaves on the real line or on the Cantor set. The missing ingredient is a condition that forces a probe to carry an additional exactness and so to produce a representing object. Roos's criterion characterises presheaf topoi through the conservativity of such probes. What remains open is which probes satisfy notion P in an arbitrary topos, and how to test notion P directly from the geometric morphism.",
+ "forbidden_terms": [
+  "point essentiel",
+  "essential point",
+  "essential",
+  "essentiel",
+  "left adjoint",
+  "inverse image",
+  "point"
+ ],
+ "reference": "A geometric morphism p: Set → E is essential if its inverse image functor p^*: E → Set admits a left adjoint p_!. Equivalently, p^* is representable by an object of E, which is the condition that lets E be recognised as a presheaf topos when such probes are conservative.",
+ "examples": [
+  "Evaluation at an object c of the indexing category of a presheaf topos Set^{C^op}.",
+  "The stalk functor of Sh(X) at a point x when X is a finite topological space, since x then has a smallest open neighbourhood.",
+  "The identity geometric morphism of Set, whose inverse image is the identity functor and so has a left adjoint.",
+  "The stalk at the closed point of Sh(S) for the Sierpinski space S."
+ ],
+ "nonexamples": [
+  "The stalk of sheaves on the real line at 0, which has no smallest open neighbourhood.",
+  "The stalk of sheaves on the Cantor set at any point, since the clopen neighbourhoods shrink without a minimum.",
+  "The stalk of sheaves on the unit interval at an interior point, which again lacks a smallest open neighbourhood."
+ ],
+ "old_notion": "A geometric morphism Set → E with no requirement that its inverse image functor admit a left adjoint.",
+ "leak": []
+}

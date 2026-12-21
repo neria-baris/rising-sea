@@ -1,0 +1,33 @@
+{
+ "id": "fga_8part_02#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_8part",
+ "page": 9,
+ "term": "composante additive",
+ "move": "Trace a hypothesis to the single step that uses it, then restate it as the absence of the one elementary building block that would break that step.",
+ "guiding_question": "Which elementary piece, if present inside my object, would be invisible to the test points my argument relies on?",
+ "situation": "Let G be a commutative group scheme of finite type over a base S, and let G° be its identity component, whose fibres are closed. Openness of G along G° can be propagated from the kernels of multiplication by n, so the argument currently reaches only the closure of the torsion points. The model case is a family of plane cubics degenerating to a singular one: the identity component of the nodal cubic carries many torsion points, while that of the cuspidal cubic has torsion only in positive characteristic. The goal is to prove that G is universally open along G°, so that G° is universally open when closed and the fibre dimension is locally constant. The present method cannot detect any subgroup that torsion of order prime to the characteristic fails to reach. What is missing is a notion P on fibres that guarantees the torsion of each fibre is dense in its identity component. Determine which condition P on a fibre G_s forces this density, and show that it suffices for the openness argument.",
+ "forbidden_terms": [
+  "composante additive",
+  "additive component",
+  "additive",
+  "additive group",
+  "G_a",
+  "unipotent"
+ ],
+ "reference": "A fibre G_s of a group scheme G over S is said to have an additive component if, after extending k(s) to an algebraic closure, the resulting group contains a closed subgroup isomorphic to the additive group G_a. Equivalently, the base change of G_s to the algebraic closure of k(s) has a subgroup isomorphic to the line under addition.",
+ "examples": [
+  "G_a over any field k: the additive group of the line itself.",
+  "The smooth locus of the cuspidal cubic, whose group structure is G_a.",
+  "G_m × G_a over an algebraically closed field: the product contains a copy of G_a.",
+  "The group of upper unitriangular 2×2 matrices over k, which is isomorphic to G_a."
+ ],
+ "nonexamples": [
+  "G_m: the multiplicative group, whose geometric fibre contains no copy of G_a.",
+  "An elliptic curve E: a proper abelian variety, with no subgroup isomorphic to G_a over the algebraic closure.",
+  "The identity component of the nodal cubic, which is G_m and so has no copy of G_a."
+ ],
+ "old_notion": "Density of the torsion points in the identity component of each fibre, which the openness argument currently requires.",
+ "leak": []
+}

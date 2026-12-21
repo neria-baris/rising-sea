@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_12#7",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 103,
+ "term": "produit de S-préschémas (produit fibré)",
+ "move": "Define a construction by the maps into it, and let uniqueness up to unique isomorphism handle gluing.",
+ "guiding_question": "What should this combined object do with respect to every test object, and does an explicit local construction satisfy that?",
+ "situation": "Work over a base scheme S, where objects are S-preschemes and morphisms are S-morphisms. Affine preschemes correspond to rings, and for affine k-varieties with coordinate rings A and B, the ring A ⊗_k B gives a natural candidate for a joint object that carries both. Many constructions need such a joint object: restricting a family to a point, extending the base field, intersecting two subpreschemes of a common ambient prescheme, and taking inverse images along a morphism. On a non-affine prescheme, gluing the affine pieces of such candidates is not yet justified. The set of underlying points of a naive combined space does not reflect the correct structure, especially over non-algebraically closed or imperfect fields, where nilpotent elements appear. One wants a single object Z with maps to X and Y, from which all these constructions arise, and wants to show it is unique up to unique isomorphism. What is missing is a notion P: a characterization by test objects that pins the combined object down independently of its points.",
+ "forbidden_terms": [
+  "product",
+  "produit",
+  "fibre product",
+  "fiber product",
+  "produit fibré",
+  "pullback",
+  "fibre"
+ ],
+ "reference": "For S-preschemes X and Y, a triple (Z, p, q) with Z an S-prescheme and S-morphisms p: Z → X and q: Z → Y is a fiber product of X and Y over S if, for every S-prescheme T, sending an S-morphism f: T → Z to the pair (p∘f, q∘f) is a bijection onto the pairs of S-morphisms T → X and T → Y. Such a triple exists and is unique up to unique isomorphism, and when X, Y, S are affine it is Spec of the tensor product of the coordinate rings.",
+ "examples": [
+  "Spec(A ⊗_k B) with its two projections, for k-algebras A and B.",
+  "X ×_S Spec κ(s) with its projection to X, the fibre of X → S over a point s of S.",
+  "X_{S'} = X ×_S S' with its projections, the base change of X along S' → S.",
+  "Z1 ×_X Z2 with its projections, the intersection of two closed subpreschemes Z1, Z2 of X."
+ ],
+ "nonexamples": [
+  "The point set X × Y with the product topology of the underlying spaces, which fails the universal property for non-reduced test objects.",
+  "The reduction (Spec(A ⊗_k B))_red with its projections, which has the right points but loses maps from nilpotent test objects.",
+  "The disjoint union X ⊔ Y with its two inclusions, which is a coproduct rather than a fiber product."
+ ],
+ "old_notion": "The set-theoretic Cartesian product of the underlying topological spaces, corrected ad hoc by reduction.",
+ "leak": []
+}

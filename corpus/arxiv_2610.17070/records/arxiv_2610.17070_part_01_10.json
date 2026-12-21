@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.17070_part_01#10",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 7,
+ "term": "hereditary algebra",
+ "move": "Feed a universal symmetry the input that kills one side, and read off the structural constraint forced on the other side.",
+ "guiding_question": "Which special inputs make one side of my identity vanish, and what must then be true of the structure for the identity to hold?",
+ "situation": "Let A be a finite-dimensional algebra over an algebraically closed field, with module category mod A. For a pair of modules one studies a two-variable identity E(M,N) relating Ext groups of M and N to Hom spaces after applying the Auslander-Reiten translate. Path algebras of acyclic quivers are the basic model example: there the identity can be checked by hand on indecomposables, and it holds in a strong form quantified over all pairs of modules. The target is to decide when this strong two-variable symmetry holds for a general algebra, and to express it as a theorem about the algebra itself. The difficulty is that the symmetry is quantified over all modules, so it is opaque as a condition on A. What is missing is a notion P on the algebra, a structural property equivalent to strong symmetry and readable from the algebra's ideals or its homological behaviour. One strategy is to test the identity on extreme pairs: choose one module so that one side of the identity vanishes, then examine what the other side forces. The proposed route is to show that strong symmetry holds exactly when A has property P, and that under finite homological dimension the family of symmetry conditions collapses to the same P.",
+ "forbidden_terms": [
+  "hereditary",
+  "héréditaire",
+  "hereditary algebra",
+  "gl. dim",
+  "projective submodules",
+  "global dimension"
+ ],
+ "reference": "A ring A is hereditary if every submodule of a projective left A-module is again projective. Equivalently, the global dimension of A is at most 1, that is, every left ideal of A is projective.",
+ "examples": [
+  "The path algebra kQ of a finite acyclic quiver Q over a field k.",
+  "The algebra of upper triangular 2x2 matrices over a field k.",
+  "A semisimple algebra, such as k^n or a full matrix algebra over a field.",
+  "The integers Z, or any principal ideal domain, viewed as a ring."
+ ],
+ "nonexamples": [
+  "The truncated polynomial ring k[x]/(x^2), whose ideal (x) is simple but not projective.",
+  "The polynomial ring k[x,y] in two variables, whose maximal ideal (x,y) has projective dimension 2.",
+  "The ring Z/4Z, whose ideal 2Z/4Z is not projective."
+ ],
+ "old_notion": "",
+ "leak": []
+}

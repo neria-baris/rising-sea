@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_18#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 147,
+ "term": "K-schéma fini (rang [A : K])",
+ "move": "Replace a naive cardinality by the dimension of the function algebra, which is stable under change of ground, and keep the naive count only after passing to a closed field.",
+ "guiding_question": "What count of my finite object is unchanged when I enlarge the ground I measure it over?",
+ "situation": "A researcher studies zero-dimensional algebraic objects defined over a field K. The model case is the solutions of a polynomial equation, or the points where two plane curves meet, counted with multiplicities. Here Spec K[T]/(P) for a polynomial P is the basic example, and its points over an algebraic closure are the roots. Counting the points of the underlying space gives a number that changes when K is enlarged, because a single closed point can split into several conjugate points over a larger field. That count also ignores nilpotent structure entirely. The aim is to attach to each such object one integer that is unchanged under extension of the base field and behaves well under disjoint unions and products of objects. What is missing is a notion P that isolates the class of objects to which this integer applies and produces the integer from the object's own structure, without passing to points over an extension.",
+ "forbidden_terms": [
+  "finite K-scheme",
+  "schéma fini",
+  "finite scheme",
+  "rank",
+  "finite-dimensional",
+  "dim_K"
+ ],
+ "reference": "An algebraic K-prescheme X is a finite K-scheme if it is isomorphic over K to Spec(A) for some commutative K-algebra A that is finite-dimensional as a K-vector space. Its rank is [A : K] = dim_K A, and this rank is additive over disjoint unions and multiplicative over fibre products.",
+ "examples": [
+  "Spec K, the one-point scheme with rank 1",
+  "Spec L for a field extension L/K with [L:K] = n, of rank n",
+  "Spec K[T]/(T^2), a double point over K with rank 2",
+  "Spec K[T]/(P) for a polynomial P of degree n, of rank n"
+ ],
+ "nonexamples": [
+  "Spec K[T], the affine line, which has infinite-dimensional coordinate ring",
+  "Spec K[x,y]/(x^2+y^2-1), a curve of dimension 1 with no finite K-algebra structure",
+  "Spec K(T), the spectrum of a function field, whose degree over K is infinite"
+ ],
+ "old_notion": "The number of closed points of the underlying topological space, which is not invariant under field extension and ignores nilpotent structure.",
+ "leak": []
+}

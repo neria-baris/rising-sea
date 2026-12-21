@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_01#9",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": "7",
+ "term": "espace topologique simplicial",
+ "move": "Specialize the abstract simplicial object to the category where the invariant being computed actually lives.",
+ "guiding_question": "Which layer of my problem depends only on the underlying shape, so that it can be settled once before adding structure?",
+ "situation": "A topological space X is covered by open sets, and its cohomology is studied through the diagram of finite intersections of members of the covering, with compatible restriction maps between successive stages. The model case is the nerve of an open covering, whose stages record intersections of growing order, and the bar construction that produces a classifying space from a topological group. The aim is to compare the cohomology of X with the total cohomology of the whole diagram, so that a statement proved once for the underlying spaces can be transported to any later structure placed on each stage. At present the comparison is proved only after algebraic or Hodge-theoretic data are attached to every stage, and the argument does not isolate which steps use only continuity and sheaf theory. One wants a notion P of a diagram of spaces under which the descent theorem for cohomology holds with no further input. It is unclear whether P survives passage to products of stages and to relative cohomology, and whether a proof using only P can be carried out before any scheme structure is chosen. Establishing that descent holds for every diagram with property P would settle the comparison in full generality.",
+ "forbidden_terms": [
+  "simplicial topological space",
+  "espace topologique simplicial",
+  "simplicial space",
+  "espace simplicial",
+  "simplicial object",
+  "objet simplicial",
+  "simplicial"
+ ],
+ "reference": "A simplicial topological space is a functor X: Delta^op -> Top from the opposite of the simplex category to the category of topological spaces with continuous maps, that is, a simplicial object in Top. Equivalently, it consists of spaces X_n for n >= 0 together with face maps d_i and degeneracy maps s_j between them satisfying the simplicial identities.",
+ "examples": [
+  "The nerve of an open covering of a space, with X_n the disjoint union of the (n+1)-fold intersections of the covering sets.",
+  "The bar construction of a topological group G, with X_n = G^n and the standard face and degeneracy maps, whose realization is the classifying space BG.",
+  "The constant diagram on a fixed space Y, with X_n = Y for all n and all face and degeneracy maps the identity.",
+  "A simplicial set, regarded as a simplicial space by giving each set the discrete topology."
+ ],
+ "nonexamples": [
+  "A cosimplicial space: the same kind of diagram with the arrows reversed, so the maps go from lower to higher stages.",
+  "A semi-simplicial space: a sequence of spaces with face maps satisfying the identities but no degeneracy maps.",
+  "A simplicial scheme: the same kind of levelwise diagram, but the stages are schemes and morphisms of schemes, not spaces and continuous maps."
+ ],
+ "old_notion": "The Cech nerve of a single fixed covering, which records only one diagram rather than a whole category of diagrams of spaces.",
+ "leak": []
+}

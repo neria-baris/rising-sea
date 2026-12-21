@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_01#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 238,
+ "term": "anneau gradué de T",
+ "move": "Encode an action of one object on another as the multiplication of a single weighted structure.",
+ "guiding_question": "Can a two-sorted structure be rewritten as one familiar structure with a weight that records the sorts?",
+ "situation": "Consider the idealization of a module M over a commutative base ring A_0, namely the direct sum A_0 ⊕ M in which M multiplies itself to zero. The dual numbers are the basic example, and polynomial and symmetric algebras are its classical companions: in each, a single multiplicative structure on a total object is built from pieces that carry an additional integer label. The goal is to handle such objects uniformly inside the topos of sheaves on the site, so that resolutions and deformations of these algebras can be studied with their labels intact. At present the topos handles the underlying family of sheaf-modules well, yet the multiplication is not constrained by the labels at all: nothing currently governs how the product of two pieces relates to the pieces they came from. One wants to isolate a notion P that imposes a compatibility between the multiplication and the labelling of a ring-like object whose underlying module is decomposed into labelled pieces, and then to check that P is stable under the usual constructions such as tensor products, symmetric algebras and free algebras. It is not yet clear whether the right compatibility can be stated without a separate condition on each piece, nor which operations preserve it.",
+ "forbidden_terms": [
+  "anneau gradué",
+  "graded ring",
+  "graded",
+  "gradué",
+  "degree",
+  "weight"
+ ],
+ "reference": "A graded ring of T is a ring object A of T whose underlying module is a direct sum of sub-objects A_i indexed by the integers, so that the decomposition is part of the data. The multiplication must satisfy A_i · A_j ⊂ A_{i+j} for all integers i and j.",
+ "examples": [
+  "k[x], the polynomial ring over a field k, with x^n in piece n",
+  "k[x, x^{-1}], the Laurent polynomial ring, with x^n in piece n for every integer n",
+  "A_0 ⊕ M with A_0 in piece 0, M in piece 1 and M·M = 0 (dual numbers)",
+  "The exterior algebra on a free module, with the i-th exterior power in piece i"
+ ],
+ "nonexamples": [
+  "Z[√2] with Z in piece 0 and Z√2 in piece 1: √2·√2 = 2 lies in piece 0, not piece 2",
+  "2×2 matrices over a field with diagonal matrices in piece 0 and off-diagonal matrices in piece 1: E12·E21 lies in piece 0, not piece 2",
+  "k[x] filtered by polynomials of degree at most n: the filtration pieces are nested, not a direct sum"
+ ],
+ "old_notion": "filtered ring: a ring with an increasing filtration, which does not require the pieces to form a direct sum decomposition of the underlying module.",
+ "leak": []
+}

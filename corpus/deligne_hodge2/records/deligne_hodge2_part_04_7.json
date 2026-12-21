@@ -1,0 +1,35 @@
+{
+ "id": "deligne_hodge2_part_04#7",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 27,
+ "term": "morphisme de structures de Hodge",
+ "move": "Demand of maps only the compatibilities visible in practice and let the objects' rigidity supply the stronger ones.",
+ "guiding_question": "What is the least I must check about a map for the structure theory to force the rest?",
+ "situation": "Let X be a complex algebraic variety. Its cohomology carries an integral lattice, and after extending scalars to the complex numbers it carries two filtrations on a complex vector space. Algebraic maps between varieties induce linear maps on cohomology that respect the lattice. The model example is the family of maps induced on cohomology by algebraic maps of smooth projective curves, which visibly keep the lattice intact. The goal is to define a notion P for maps between such lattice-with-filtrations data, so that for any such map kernels and cokernels can be computed term by term and the graded pieces of the filtrations stay exact. Requiring P to be compatible with a chosen splitting of the filtrations is too strong, since geometry gives no such splitting. What is missing is the least condition P that a map must satisfy so that the rest of the structure theory follows automatically.",
+ "forbidden_terms": [
+  "morphisme de structures de Hodge",
+  "morphism of Hodge structures",
+  "structure de Hodge",
+  "Hodge structure",
+  "mixed Hodge",
+  "Hodge",
+  "morphism",
+  "morphisme"
+ ],
+ "reference": "A morphism f: H → H' of mixed Hodge structures is a homomorphism f_Z: H_Z → H'_Z of integral lattices whose complexification f_C is compatible with both the weight filtration W and the Hodge filtration F, meaning f_C(W_k H_C) ⊂ W_k H'_C and f_C(F^p H_C) ⊂ F^p H'_C for all k and p. Deligne's theory shows that such maps are automatically strict with respect to both filtrations.",
+ "examples": [
+  "The identity endomorphism of any mixed structure.",
+  "The zero map between any two mixed structures.",
+  "The map on H^1 induced by a morphism of smooth projective curves.",
+  "The inclusion of a sublattice stable under both filtrations, such as the weight-zero part."
+ ],
+ "nonexamples": [
+  "Complex conjugation on H^1 of an elliptic curve, which preserves the lattice but moves the Hodge filtration.",
+  "A Z-linear map that swaps two graded pieces of different weight, which preserves F but not W.",
+  "Multiplication by an irrational scalar, which preserves the filtrations but is not a homomorphism of lattices."
+ ],
+ "old_notion": "A map that is additionally compatible with a chosen splitting of the filtrations, which geometry does not visibly provide.",
+ "leak": []
+}

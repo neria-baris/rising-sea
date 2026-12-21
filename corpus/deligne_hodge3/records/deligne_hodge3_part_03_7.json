@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_03#7",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 20,
+ "term": "catégorie dérivée filtrée (bifiltrée)",
+ "move": "Localize at precisely the morphisms that preserve the decorated invariants one intends to use.",
+ "guiding_question": "Which equivalences preserve every piece of structure I rely on, and can I work in the category where exactly those are invertible?",
+ "situation": "Consider the holomorphic de Rham complex of a smooth complex variety, equipped with its stupid truncation sequence of subcomplexes, and the logarithmic de Rham complex carrying two compatible sequences of subcomplexes, one coming from the weight and one from the Hodge decomposition. One wants to compare these algebraic objects with topological resolutions, and to compute the hypercohomology functors RΓ and Ra_* on such data, while the spectral sequences attached to the sequences remain well defined and independent of choices. Ordinary quasi-isomorphisms do not in general preserve the sequences of subcomplexes, so the spectral sequences can change under a comparison that looks harmless from the standpoint of cohomology alone. A notion P is needed: a class of morphisms that preserves every piece of structure used in the spectral sequences, and whose inversion produces a category in which the derived functors of the required kind act. No such class is currently available that handles two sequences at once and remains compatible with the quasi-isomorphisms needed for the comparison. The task is to identify which morphisms preserve exactly the information the spectral sequences use, and to show that the resulting localized category carries well-defined derived functors.",
+ "forbidden_terms": [
+  "filtered derived category",
+  "bifiltered derived category",
+  "catégorie dérivée filtrée",
+  "catégorie dérivée bifiltrée",
+  "filtered",
+  "bifiltered",
+  "filtration"
+ ],
+ "reference": "For a bounded-below filtered complex, a morphism is a filtered quasi-isomorphism when it induces a quasi-isomorphism on every graded piece gr^p of the filtration. The filtered derived category is the localization of the homotopy category of bounded-below filtered complexes at the filtered quasi-isomorphisms, and the bifiltered derived category is obtained in the same way from bounded-below bifiltered complexes by inverting the bifiltered quasi-isomorphisms, those inducing quasi-isomorphisms on all bigraded pieces.",
+ "examples": [
+  "The holomorphic de Rham complex of a smooth variety with its stupid filtration, viewed as an object of the filtered derived category.",
+  "The logarithmic de Rham complex with its weight and Hodge sequences, viewed as an object of the bifiltered derived category.",
+  "A bounded-below filtered complex K and its image under the inclusion into the filtered derived category, which remains distinguishable from its image in the ordinary derived category.",
+  "A filtered quasi-isomorphism between two bounded-below filtered complexes, which becomes an isomorphism in the filtered derived category."
+ ],
+ "nonexamples": [
+  "An ordinary quasi-isomorphism of complexes that does not induce quasi-isomorphisms on graded pieces, which is inverted in the ordinary derived category but not in the filtered one.",
+  "A morphism of filtered complexes that is a quasi-isomorphism on the underlying complexes but fails to be one on some graded piece, so its spectral sequence can differ.",
+  "A map of unbounded filtered complexes, which lies outside the bounded-below domain on which the localization is defined."
+ ],
+ "old_notion": "The ordinary derived category of complexes, which forgets the filtrations and so loses the spectral sequences.",
+ "leak": []
+}

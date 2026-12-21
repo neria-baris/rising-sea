@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_02#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 9,
+ "term": "schéma",
+ "move": "Redefine the base word to the widest class on which the arguments run, with standing hypotheses built in.",
+ "guiding_question": "Which properties of my objects do the proofs really use, and what is the largest class having them?",
+ "situation": "Étale cohomology computes point counts and trace formulas for geometric objects over a finite field. The model cases are ordinary finite-type objects over a finite field, glued from affine pieces, and larger objects such as quotients or moduli spaces, on which the same cohomological machinery works equally well. We want a single blanket setting in which every theorem of the theory holds at once, so that no hypothesis has to be restated in each statement. The current framework is slightly too narrow. The arguments are local only in the étale topology and never require a Zariski covering by affine pieces, yet the standing requirements on the coefficients must be repeated throughout. What is missing is a notion P that carves out exactly the class of objects on which the proofs go through, is closed under the constructions the theory needs, and is stable under passage to quotients. The task is to identify the largest such class that still admits the cohomological formalism, and to state one convention that fixes it.",
+ "forbidden_terms": [
+  "schéma",
+  "schémas",
+  "scheme",
+  "schemes",
+  "algebraic space",
+  "espace algébrique",
+  "noetherian separated"
+ ],
+ "reference": "In this article, a scheme is a noetherian separated algebraic space on which a fixed prime ℓ is invertible. The prime is fixed once for all, so the term is a blanket convention that sets the range of validity of every statement rather than a new geometric notion.",
+ "examples": [
+  "Spec Z[1/ℓ], the spectrum of the ring of integers with ℓ inverted.",
+  "The affine line over Z[1/ℓ].",
+  "A proper smooth curve over F_p with p ≠ ℓ, viewed as a space over F_p where ℓ is invertible.",
+  "The quotient of P^1 over Z[1/ℓ] by a finite group acting freely, which is an algebraic space rather than a scheme."
+ ],
+ "nonexamples": [
+  "Spec Z_(ℓ), the localization at ℓ, because ℓ is not invertible there.",
+  "The affine line with doubled origin over Z[1/ℓ], because it is not separated.",
+  "Spec Z[1/ℓ][x_1, x_2, ...], the polynomial ring in infinitely many variables, because it is not noetherian."
+ ],
+ "old_notion": "Ordinary noetherian separated schemes, without algebraic spaces and without the blanket invertibility of ℓ.",
+ "leak": []
+}

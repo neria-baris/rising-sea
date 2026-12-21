@@ -1,0 +1,35 @@
+{
+ "id": "sga1_XI_02#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 244,
+ "term": "H1(S, G) (classes de fibrés principaux homogènes)",
+ "move": "Take isomorphism classes of locally trivial objects as the first cohomology, and derive its algebraic structure from functoriality and preservation of products.",
+ "guiding_question": "Can the obstruction I need be defined as the set of isomorphism classes of twisted forms, with its structure coming from functoriality alone?",
+ "situation": "Let S be a base scheme and G a group scheme over S. One wants to classify the ways a local model of G can be reshaped over S: given local data glued along a covering, which global objects arise? Two tools are known. The first is the nonabelian Čech-type invariant of a space, which records gluing data modulo changes of local identification. The second is the Galois-type invariant of a field, which plays the same role for a field extension. The goal is an invariant attached to G and S that is functorial in G, becomes a group when G is commutative and affine, and fits into an exact sequence linking it with coherent and Picard cohomology. General derived-functor machinery does not yet apply, because flat localization has not been set up. So a notion P must be defined directly from the local data, and then shown to agree with the Čech invariant whenever descent is effective. Functoriality should come for free: the invariant must transport along homomorphisms G to H and along base changes T to S. What is missing is a precise notion P of the objects to be counted, chosen so that this transport and the group law follow from the construction.",
+ "forbidden_terms": [
+  "H1(S, G)",
+  "H^1(S, G)",
+  "H1",
+  "torsor",
+  "torseur",
+  "fibré principal homogène",
+  "principal homogeneous",
+  "twisted form"
+ ],
+ "reference": "For an S-group scheme G, H^1(S, G) is the set of isomorphism classes of G-torsors over S, that is, principal homogeneous S-schemes under G which are fppf-locally isomorphic to G, pointed by the class of the trivial torsor G_S. It is functorial in G and in S, and it is a group when G is commutative and affine.",
+ "examples": [
+  "The trivial torsor G_S over S, whose class is the base point.",
+  "For G = Z/2 over a field k, the spectrum of k[x]/(x^2 - a) for a non-square a in k, a nontrivial class.",
+  "For G = G_m over S, the torsor of local generators of a line bundle L, which corresponds to L.",
+  "For G = GL_n over S, the frame bundle of a rank n vector bundle on S."
+ ],
+ "nonexamples": [
+  "G/H for a proper closed subgroup H of G: a homogeneous space with nontrivial stabilizer, not acted on freely and transitively.",
+  "G over S disjoint-unioned with a second copy of G: a G-scheme with two orbits, so not transitive.",
+  "A G-equivariant morphism between two torsors that is not an isomorphism: it respects the action but is not invertible."
+ ],
+ "old_notion": "The Čech first cohomology of the sheaf of G-valued functions, which agrees with the set only under effective descent.",
+ "leak": []
+}

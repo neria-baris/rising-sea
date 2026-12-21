@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 235,
+ "term": "variété unirationnelle sur k",
+ "move": "Weaken an isomorphism with a well-understood model to a dominant map from it, and keep the invariant up to a bounded error.",
+ "guiding_question": "If my object is only covered by a well-understood one, not equal to it, which conclusions survive in a weakened (finite, bounded) form?",
+ "situation": "Work over an algebraically closed field k, and consider proper integral varieties X whose étale covers one wants to control. The model case is projective space and the varieties it parametrizes: rational varieties, Grassmannians, and homogeneous spaces G/H. For these, simple connectedness follows from a classical argument based on birational invariance: a finite étale cover of X pulls back to a function field of a simply connected model, and the pullback splits. The aim is to show that a larger class of proper varieties, which contains the rational ones and is reached from projective space by a looser construction, has finite fundamental group. The obstacle is that the target objects are not birational to any standard model, so the birational argument does not transfer directly. What is missing is a notion P: a condition on X, weaker than birationality to a standard model, that still lets one bound the étale covers of X and show they are finite in number.",
+ "forbidden_terms": [
+  "unirational variety",
+  "variété unirationnelle",
+  "unirationnelle",
+  "unirationality",
+  "dominant rational map",
+  "Lüroth problem",
+  "pure transcendental"
+ ],
+ "reference": "A proper integral k-scheme X of dimension r whose function field K is contained in a field K′ that is purely transcendental over k and finite over K, so that K′ has the same transcendence degree as K. Equivalently, there is a dominant rational map from P^r_k to X.",
+ "examples": [
+  "Projective space P^n_k over k (the trivial case, where the map is the identity).",
+  "A smooth cubic surface in P^3 over an algebraically closed field (rational, so also satisfies the condition).",
+  "A smooth cubic threefold in P^4 over C: projection from a point of it gives a dominant map of degree 2 from P^3, though the threefold is not rational."
+ ],
+ "nonexamples": [
+  "A smooth plane quartic curve (genus 3): no dominant rational map from P^1 exists, since a curve dominated by P^1 is rational.",
+  "An elliptic curve: genus 1, so no dominant map from a projective line or projective space exists.",
+  "Affine space A^n_k: it is birational to P^n, but it is not proper, so it fails the properness requirement."
+ ],
+ "old_notion": "Rational variety: a variety birational to P^r_k, a stronger condition that requires birational equivalence rather than a dominant map.",
+ "leak": []
+}

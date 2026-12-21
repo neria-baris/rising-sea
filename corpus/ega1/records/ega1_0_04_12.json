@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_04#12",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 38,
+ "term": "image directe d'un O_X-module",
+ "move": "Transport the underlying object, then use the map's algebraic component to change which structure acts on it.",
+ "guiding_question": "After transporting my object, over which algebra does it naturally live, and what map lets me restrict to the one I want?",
+ "situation": "We study a morphism of ringed spaces f: X → Y, where X and Y carry structure sheaves O_X and O_Y. Given an O_X-module F on the source, we want an object living over the target that retains the algebraic structure of the target. The model cases are a coherent sheaf on a closed subvariety Z ⊂ X, regarded as a sheaf on the ambient space, and a sheaf on the total space of a projection, regarded over the base. In both cases we expect a construction that carries F along f while keeping it a module over the structure sheaf of Y, so that the result inherits the algebra in which the problem is posed. What is missing is a notion P that makes this transport well behaved: it must produce, from F, a module over O_Y with canonical comparison maps for tensor products and internal homomorphisms, so that the construction can later be derived. At present, the transport of underlying sections yields only a module over a larger sheaf of rings, and it is unclear which morphism of sheaves of rings would let us pass to O_Y.",
+ "forbidden_terms": [
+  "direct image",
+  "image directe",
+  "pushforward",
+  "push-forward",
+  "f_*",
+  "restriction of scalars"
+ ],
+ "reference": "For a morphism of ringed spaces f: (X, O_X) → (Y, O_Y), the direct image of an O_X-module F is the O_Y-module f_*F whose sections over an open V ⊂ Y are the sections of F over f^{-1}(V), with O_Y acting through the canonical map O_Y → f_*O_X.",
+ "examples": [
+  "i_*G for a closed immersion i: Z → X and a coherent O_Z-module G, giving an O_X-module supported on Z.",
+  "p_*O_{P^1_Y} for the projection p: P^1_Y → Y, which equals O_Y as a module over itself.",
+  "j_*F for an open immersion j: U → X and an O_U-module F, giving an O_X-module.",
+  "The identity morphism applied to any O_X-module F, which returns F itself."
+ ],
+ "nonexamples": [
+  "f^*G for a sheaf G on Y: it lives on X, not over Y.",
+  "The stalk F_x at a point x: a module over O_{X,x}, not a sheaf.",
+  "Global sections Γ(X, F) for a point target: an abelian group, not a sheaf of O_Y-modules."
+ ],
+ "old_notion": "The topological image of the underlying sheaf of abelian groups, which is only a module over f_*O_X and not over O_Y.",
+ "leak": []
+}

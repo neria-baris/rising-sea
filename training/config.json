@@ -1,0 +1,11 @@
+{
+  "env": {"tinker_key": "TINKER_API_KEY", "jev_key": "JEV_API_KEY", "open_judge_url": "OPENAI_BASE_URL", "open_judge_key": "OPENAI_API_KEY"},
+  "policy": {"base_model": "Qwen/Qwen3.5-9B", "lora_rank": 32, "samples_per_prompt": 4, "max_tokens": 1200, "temperature": 0.9},
+  "verifier": {
+    "v2_backend": "jev", "v2_confidence": 0.8, "escalate_backend": "claude:sonnet",
+    "v3_backend": "claude:sonnet", "weights": {"v2": 0.5, "v3": 0.5}, "pass_threshold": 0.6
+  },
+  "gates": {"leak_free_share": 0.9, "calib_reference_pass": 0.85, "calib_distractor_pass": 0.15},
+  "sft": {"epochs": 2, "lr": 1e-4, "batch_size": 16},
+  "grpo": {"group_size": 4, "steps": 60, "lr": 2e-5, "batch_prompts": 16, "length_penalty": 0.0005}
+}

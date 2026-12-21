@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_06#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 199,
+ "term": "point de E",
+ "move": "Replace membership of an element by a morphism from the terminal test object.",
+ "guiding_question": "Which notion of mine refers to elements, and can it be restated as a map from a simplest object of the same kind?",
+ "situation": "A topos is a category of sheaves, and it need not come from any topological space. Different sites can present the same topos, so it has no underlying set whose elements one can inspect. For a space X, each element x can be recast as a map from a one-element space into X, and pulling back along such a map recovers the stalk of a sheaf at x. Étale theory offers a parallel picture, with stalks taken over separably closed fields. The aim is to recover this fibrewise reasoning for an arbitrary topos: stalk-like functors, tests on fibres, and families that detect isomorphisms of sheaves. What is missing is a notion P that supplies such local probes for a topos E without any set behind it. A natural approach is to ask whether P can be rewritten in terms of the simplest objects of the same kind mapping into E, and then to show that such probes preserve the algebraic structure on sheaves. The problem is to specify P, check that it behaves well under morphisms of topoi, and deduce that a family of such probes is conservative exactly when it detects isomorphisms.",
+ "forbidden_terms": [
+  "point de E",
+  "point of a topos",
+  "punctual topos",
+  "topos ponctuel",
+  "point",
+  "one-point space"
+ ],
+ "reference": "A point of a topos E is a morphism of topoi from the punctual topos P to E, where P is the topos of sets (the topos of sheaves on a one-point space). Equivalently, it is a geometric morphism Set → E, that is, a left exact functor E → Set admitting a right adjoint.",
+ "examples": [
+  "For a topological space X and x in X, the stalk functor Sh(X) → Set, F ↦ F_x, is a point of Sh(X).",
+  "For a small category C, evaluation Set^C → Set at an object c is a point of the presheaf topos.",
+  "For a scheme and a geometric point over a separably closed field, the associated stalk functor on the étale topos is a point.",
+  "The identity morphism of Set, viewed as a morphism from the punctual topos to itself, is a point of Set."
+ ],
+ "nonexamples": [
+  "A morphism from the topos of sheaves on a two-element discrete space into E: its domain is not the punctual topos.",
+  "A geometric morphism Sh(S¹) → Sh(ℝ): its domain is not the punctual topos, so it is not a point of Sh(ℝ).",
+  "A colimit-preserving functor E → Set that fails to preserve finite limits, so it is not the inverse image of any geometric morphism from the punctual topos."
+ ],
+ "old_notion": "An element of the underlying set of a topological space (a classical point of a space).",
+ "leak": []
+}

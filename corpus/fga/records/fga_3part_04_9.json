@@ -1,0 +1,32 @@
+{
+ "id": "fga_3part_04#9",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 28,
+ "term": "isotrivial / strictement isotrivial",
+ "move": "Stratify local triviality by the class of covers allowed, and match the class to the regularity of the structure group.",
+ "guiding_question": "What is the smallest class of local changes after which my twisted object becomes standard, and what property of the symmetry group determines it?",
+ "situation": "Let S be a scheme, G a group scheme over S, and P a G-torsor. Torsors are always locally trivial for the fppf topology, but this says little about how mild a base change can be while still trivialising them. For a finite constant group, or for PGL(n) over a field, the torsors that arise are trivialised by a finite covering with unramified fibres. The model example is Serre's algebraic fibre bundles with finite structure group, which become trivial after an unramified covering of a Zariski open set. The goal is to grade torsors by how mild an extension of the base is needed to trivialise them, so that torsors under different groups can be compared. What is missing is a notion P that sorts torsors into these grades and behaves well under base change. Over a complete local ring, the existing arguments produce a trivialising cover that is finite and flat, and a cover that is unramified when G is smooth. They do not say how small such a cover can be taken, or which property of the symmetry group G controls its size. One would like to know the smallest class of local changes after which a given torsor becomes standard, and what property of G determines that class.",
+ "forbidden_terms": [
+  "isotrivial",
+  "isotriviality",
+  "strictement isotrivial",
+  "strictly isotrivial",
+  "finite faithfully flat",
+  "étale surjective"
+ ],
+ "reference": "For a group scheme G over S and a G-torsor P, P is isotrivial if every point s of S has an open neighbourhood U over which there is a finite faithfully flat morphism U' to U such that the pullback of P to U' is trivial. P is strictly isotrivial if U' can be chosen so that U' to U is étale and surjective. Strict isotriviality implies isotriviality.",
+ "examples": [
+  "A Gamma-torsor for a constant finite étale group Gamma over a connected base, given by a finite étale Galois cover: the cover itself trivialises it, so it is strictly isotrivial.",
+  "A rank n vector bundle viewed as a GL(n)-torsor: it is Zariski-locally trivial, so U' = U works and it is strictly isotrivial.",
+  "A PGL(n)-torsor over a field, i.e. a Brauer-Severi variety of a central simple algebra of degree n: a finite separable splitting field trivialises it, so it is strictly isotrivial.",
+  "A mu_p-torsor given by x^p = u over a local ring of characteristic p with u a unit: the finite free cover adjoining a p-th root of u trivialises it, so it is isotrivial."
+ ],
+ "nonexamples": [
+  "The mu_p-torsor x^p = u over a local ring of characteristic p with u a unit: isotrivial but not strictly isotrivial, since mu_p is not smooth and no étale cover can trivialise it.",
+  "The alpha_p-torsor over a field k of characteristic p with class a in k minus k^p: trivialised by the purely inseparable extension k(a^(1/p)) but by no separable extension, so not strictly isotrivial."
+ ],
+ "old_notion": "Torsors trivial after a faithfully flat quasi-compact base change (fppf-local triviality), or after an étale cover when the group is smooth.",
+ "leak": []
+}

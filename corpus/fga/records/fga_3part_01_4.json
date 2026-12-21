@@ -1,0 +1,32 @@
+{
+ "id": "fga_3part_01#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 6,
+ "term": "morphisme de descente / morphisme de descente strict (descent morphism)",
+ "move": "Turn the conclusion of a classical theorem into the defining property of the maps for which it holds, relative to a chosen class of objects.",
+ "guiding_question": "For which maps of contexts is it true that working upstairs with compatibility data is the same as working downstairs, and for which objects?",
+ "situation": "Two classical facts point the same way. Over a Galois extension of fields, Hilbert 90 says that rank-one modules over the base are determined by their images after extension, and over an open cover, sheaves can be assembled from local pieces that agree on overlaps. Both results are proved for one particular extension or one particular cover, and the methods used do not transfer to other maps of bases or to other categories of objects. The open problem is to isolate a notion P of a map of bases, independent of any chosen fibered category, that controls how much of the structure over the target is recovered from the structure over the source. Such a notion should be checkable on a given map without knowing the category in advance. For a map carrying a section, the situation is already settled, since the base is a retract of the source and constructions can be transported back. The missing piece is a criterion covering the general quasi-compact case, where no section need exist. One would like to know which maps satisfy P, and whether P is strong enough to govern both objects and morphisms.",
+ "forbidden_terms": [
+  "descent morphism",
+  "strict descent morphism",
+  "morphisme de descente",
+  "morphisme de descente strict",
+  "descent",
+  "effective"
+ ],
+ "reference": "A morphism f: S' → S is a descent morphism for a fibered category X over the base when the sequence X(S) → X(S') ⇉ X(S' ×_S S') is an equalizer, equivalently when the pullback functor from objects over S to descent data on S' is fully faithful. It is a strict descent morphism when, in addition, every descent datum on an object over S' is effective, meaning it comes from an object over S.",
+ "examples": [
+  "Galois extension L/K of fields: rank-one modules and vector spaces descend along it (Galois descent).",
+  "Split projection S × T → S with a section: every object and morphism over S is recovered from its pullback.",
+  "Faithfully flat quasi-compact ring map R → R': covered by Theorem 1 for quasi-coherent modules.",
+  "Open covering U_i → X for quasi-coherent sheaves: local sheaves glue along the cover."
+ ],
+ "nonexamples": [
+  "Localization R → R_f with f a nonzero non-unit: flat but not surjective on spectra, and R/(f) becomes zero after localization, so full faithfulness fails.",
+  "Inclusion of an open subset U ⊂ X that misses a point: sheaves supported at that point are invisible on U, so objects are not recovered."
+ ],
+ "old_notion": "Galois descent and gluing of sheaves over open covers, each proved separately for its own extension or cover, with no common name for the property.",
+ "leak": []
+}

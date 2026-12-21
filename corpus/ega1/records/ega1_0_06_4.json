@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_06#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 54,
+ "term": "A-module plat",
+ "move": "Promote the exact property a proof consumes to a named hypothesis, replacing the stronger structural condition that happened to guarantee it.",
+ "guiding_question": "Which operation must preserve my relations when I change context, and what is the weakest condition that guarantees exactly that?",
+ "situation": "We study modules over a commutative ring A and how exact sequences behave when the ring changes. Two basic examples are localizations S⁻¹A at a multiplicative set, and completions of noetherian local rings, in particular the passage from algebraic to analytic local rings used in comparison theorems. In these settings, relations among elements of a sequence can be lost when one passes to the new ring, and the ordinary tensor product does not in general preserve short exact sequences. Freeness would guarantee the behavior we want, but localizations and completions are usually neither free nor projective, so requiring freeness is too strong. The goal is to find a property of a module M, and of morphisms involving M, under which the relations of a sequence survive the change of ring. This property must be globalizable to morphisms of ringed spaces and to base change along them. What is missing is a notion P that a module must satisfy to make the change of ring harmless, weaker than freeness yet sufficient to keep relations intact. A good notion P should also let sums, intersections and ideals commute with the change of ring, and let sheaf Hom on finitely presented modules commute with pullback along the morphism. Find the weakest such notion P and show that it suffices.",
+ "forbidden_terms": [
+  "flat",
+  "plat",
+  "flatness",
+  "Tor",
+  "flatly"
+ ],
+ "reference": "An A-module M is flat if, for every injective homomorphism N' → N of A-modules, the induced map M ⊗_A N' → M ⊗_A N is injective; equivalently, the functor M ⊗_A − is exact. Equivalently, Tor_i^A(M, N) = 0 for all i > 0 and all A-modules N.",
+ "examples": [
+  "A free A-module A^(I) for any index set I, such as A^n.",
+  "The localization S⁻¹A of a commutative ring A at a multiplicative set S.",
+  "The completion Â of a noetherian local ring A at its maximal ideal.",
+  "The Z-module Q, which is torsion-free and a direct limit of free modules."
+ ],
+ "nonexamples": [
+  "Z/2Z as a Z-module: multiplication by 2 kills it, so it has torsion.",
+  "k[x]/(x) as a k[x]-module: multiplication by x kills it, so it has torsion.",
+  "The ideal (2, x) in Z[x]: it is torsion-free but not locally free, so it fails the condition."
+ ],
+ "old_notion": "Free (or projective) module: a direct sum of copies of A, or a direct summand of one. This is a stronger condition that forces exactness under change of ring but excludes localizations and completions.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_II_03#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 128,
+ "term": "morphisme couvrant",
+ "move": "Extend a property from basic objects to all objects by base change, and check it against what a universal functor sees.",
+ "guiding_question": "Which maps become surjective or invertible after completion, and can I recognise them before completing?",
+ "situation": "Let C be a small site and Ĉ the category of presheaves of sets on C, with the sheafification functor a from Ĉ to the category of sheaves. So far the topology of C is described only through distinguished families of arrows into a fixed object of C, which can be read as subobjects of representable presheaves. The aim is to extend this structure to all of Ĉ, so that the behaviour of the sheafification functor can be analysed on arbitrary arrows H → K between presheaves. The model example is the n-th power map on the multiplicative group scheme for the étale topology, with n invertible. It is not surjective on points, yet after passing to a suitable family of étale maps a section lifts. One wants to know which arrows of presheaves a carries to surjections of sheaves, and to recognise such arrows directly, before any completion is performed. The question is whether a notion P on arrows of Ĉ captures exactly these arrows, and whether P allows the topology to be recovered from the left exact reflective subcategory of sheaves, giving a classification of topologies.",
+ "forbidden_terms": [
+  "morphisme couvrant",
+  "covering morphism",
+  "couvrant",
+  "covering",
+  "covering sieve",
+  "epimorphic",
+  "epimorphism"
+ ],
+ "reference": "A morphism f: H → K in the presheaf category Ĉ is covering when, for every object U of C and every arrow U → K, the image of the pullback H ×_K U → U is a covering sieve of U for the given topology. Equivalently, the sheafified arrow a(f) is an epimorphism of sheaves, or Hom(K, F) → Hom(H, F) is injective for every sheaf F.",
+ "examples": [
+  "The identity morphism of any presheaf H.",
+  "A sectionwise surjective morphism of presheaves H → K, whose pullbacks are surjective onto every U.",
+  "The n-th power map G_m → G_m on the étale site, with n invertible.",
+  "The representable map h_V → h_U induced by an étale surjection V → U of schemes."
+ ],
+ "nonexamples": [
+  "The map from the empty presheaf ∅ to a representable presheaf h_U, whose pullbacks have empty image.",
+  "The inclusion of a proper open subscheme U ⊂ X for the Zariski topology, whose pullback along a point outside U has empty image.",
+  "The inclusion of a closed subscheme Z ⊂ X for the Zariski topology, which is a monomorphism whose pullbacks miss the points outside Z."
+ ],
+ "old_notion": "Covering sieve of an object of C, defined only for subobjects of representable presheaves and not for arbitrary arrows of presheaves.",
+ "leak": []
+}

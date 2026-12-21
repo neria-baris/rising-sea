@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_09#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 339,
+ "term": "série L et série caractéristique (classe totale de Chern) d'une flèche f",
+ "move": "When a global invariant is unavailable, define its generating series coefficient by coefficient as traces of derived functorial powers.",
+ "guiding_question": "Can the invariant I cannot construct be expanded as a series whose coefficients use only operations I already have?",
+ "situation": "We work over a commutative ring A and want invariants of a twisted endomorphism f: E → E ⊗ M, where E is a perfect complex and M is a perfect complex that may be shifted. The ambient setting already supplies two tools: traces of endomorphisms with coefficients in a twist, and derived versions of the functors that build new objects from a given one. The model example is the classical case of a single finite projective module with a self-map, where a generating polynomial in a formal variable t, whose coefficients are traces of natural constructions applied to the map, is known to behave well. The goal is to build an analogous generating series attached to f, with values in A[[t]], that remains multiplicative in filtered and graded objects and can be applied to the Atiyah class of a bundle. What is missing is a notion P: no theory of determinants for perfect complexes with twisted coefficients is available, so the generating object cannot be defined as a determinant and must be specified in another way. Propose a notion P that yields such a series, state its coefficients, and indicate how it is shown to be additive on distinguished triangles.",
+ "forbidden_terms": [
+  "série L",
+  "L-series",
+  "série caractéristique",
+  "characteristic series",
+  "L_t(f)",
+  "c_t(f)"
+ ],
+ "reference": "For an endomorphism f: E → E ⊗ M in D(A), with E and M of finite flat and perfect amplitude, the L-series L_t(f) and the characteristic series c_t(f) are defined by traces of derived exterior and symmetric powers of f: L_t(f) = Σₙ Tr(Λⁿf) tⁿ and c_t(f) = Σₙ Tr(Sⁿf) tⁿ, formally corresponding to det(1+tf) and det(1−tf)⁻¹. When M = A and E is locally a direct summand of a finite free module, L_t(f) is the classical L-series of f.",
+ "examples": [
+  "A free of rank r, M = A, f = identity: L_t(f) = (1+t)^r.",
+  "E = A, M = A, f = multiplication by a ∈ A: L_t(f) = 1 + at and c_t(f) = (1 − at)⁻¹.",
+  "E = A², M = A, f = diag(a, b): L_t(f) = (1+at)(1+bt).",
+  "E = A², M = A, f the nilpotent matrix [[0,1],[0,0]]: L_t(f) = 1."
+ ],
+ "nonexamples": [
+  "The trace Tr(f) alone: it gives only one coefficient, not a series in t.",
+  "The determinant det(f) of an endomorphism of a finite projective module: a single element, with no variable t.",
+  "The Euler characteristic of E: an integer that ignores f entirely."
+ ],
+ "old_notion": "The determinant of f, defined only for endomorphisms of finite projective modules and not for twisted perfect complexes.",
+ "leak": []
+}

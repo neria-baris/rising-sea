@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_14#5",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": "108",
+ "term": "mixte (faisceau mixte sur un schéma sur Z)",
+ "move": "Define a property where its defining structure is absent by requiring a model where the structure exists, up to discarding a small bad set.",
+ "guiding_question": "If my object lives where my main tool does not exist, can I spread it out to a family where the tool works at almost every member?",
+ "situation": "Let X be a scheme of finite type over Z, and consider the constructible ℓ-adic sheaves on its generic fibre X_Q. A standard model is the cohomology of a smooth projective family of varieties over Q with integer coefficients. Reductions modulo all but finitely many primes carry arithmetic data with controlled absolute values, and these controls are what make direct images behave well in characteristic p. Over Q itself the generic fibre carries no comparable structure, so the controlling data cannot be read off there directly. The aim is to define a property P for sheaves on X_Q so that P is preserved under direct images along morphisms of finite-type Q-schemes, with a statement matching the characteristic p theorem. What is missing is a precise notion P: a condition on sheaves on X_Q that holds for constant sheaves and for the cohomology sheaves of smooth proper families, that is stable under direct images, and that does not depend on the behaviour at finitely many closed points. Propose P and explain why it has these properties.",
+ "forbidden_terms": [
+  "mixte",
+  "mixed",
+  "faisceau mixte",
+  "mixedness",
+  "pure",
+  "pur",
+  "weight"
+ ],
+ "reference": "Let X be a scheme of finite type over Z and let X_Q be its base change to Q. An ℓ-adic constructible sheaf F on X_Q is called mixed if there exist an integer n and a sheaf G on X[1/n] with F equal to the pullback of G to X_Q, such that for some integer m divisible by n the restriction of G to X[1/nm] is mixed. The defining condition is inherited from the finite-field case, where mixedness is measured by absolute values of Frobenius eigenvalues on stalks.",
+ "examples": [
+  "The constant sheaf Q_ℓ on X_Q, pulled back from the constant sheaf on X[1/n].",
+  "The Tate twist Q_ℓ(k) on X_Q for any integer k, pulled back from Z[1/n].",
+  "The sheaves R^i f_* Q_ℓ for a smooth proper morphism f: Y → X over Z[1/n], restricted to X_Q.",
+  "The Tate module sheaf of an elliptic curve E over Q with good reduction outside a finite set of primes."
+ ],
+ "nonexamples": [
+  "A rank-one ℓ-adic character of Gal(Q̄/Q) whose Frobenius eigenvalue at every good prime p equals 2, since 2 does not have the absolute value required at reductions of every weight.",
+  "A rank-one character whose Frobenius eigenvalue at each good prime p has absolute value p^{1/2+it} with t ≠ 0, so no single weight is attached to the reductions."
+ ],
+ "old_notion": "Mixedness of sheaves over finite fields, defined by absolute values of Frobenius eigenvalues on each geometric stalk.",
+ "leak": []
+}

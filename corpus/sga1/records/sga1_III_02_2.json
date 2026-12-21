@@ -1,0 +1,35 @@
+{
+ "id": "sga1_III_02#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_III",
+ "page": 75,
+ "term": "faisceau principal homogène sous G",
+ "move": "Add local existence to a simply transitive action, so that the obstruction to global existence becomes a cohomology class.",
+ "guiding_question": "If solutions exist locally and differ by a known symmetry group, which invariant records the failure to choose them compatibly?",
+ "situation": "Let G be a sheaf of groups on a site T, and let X be a smooth scheme over the base. A morphism is given, and one studies its extensions to X, which form a sheaf of sets on T with a natural action by G. Over each open of a cover, a local extension is known to exist, and two local extensions that agree on an overlap differ by a unique element of G. One wants to know whether these local solutions assemble into a single global extension. As a model, consider a bundle viewed through its sheaf of sections: it may be locally trivial, yet globally admit no section, and it is classified by 1-cocycles built from differences on overlaps. The goal is to convert the global question into the vanishing of a cohomology class. What is missing is a notion P that applies to the sheaf of extensions and guarantees that the cocycle construction is legitimate at every point of T. Without such a notion P, the cocycle cannot be built, and the classification theorem does not apply. Determine which condition on the sheaf of extensions makes the cocycle construction valid, and then compute the class in H^1(T, G) that governs global existence.",
+ "forbidden_terms": [
+  "faisceau principal homogène",
+  "principal homogeneous sheaf",
+  "principal homogeneous",
+  "principal",
+  "homogeneous",
+  "torsor",
+  "formally principal",
+  "non-empty stalks"
+ ],
+ "reference": "A sheaf P of sets on T with a left action of a sheaf of groups G is principal homogeneous under G if the map G × P → P × P, (g, p) ↦ (gp, p), is an isomorphism, and every stalk P_x is nonempty. The first condition is the formal part, and the second requires that local sections exist at every point.",
+ "examples": [
+  "The constant sheaf G on T, acting on itself by left multiplication.",
+  "The sheaf of continuous local sections of a principal G-bundle over a manifold, viewed as a sheaf of sets with G-action.",
+  "The sheaf of local isomorphisms between two G-objects that are everywhere locally isomorphic, with all stalks nonempty.",
+  "The sheaf of local solutions of an extension problem for a morphism into a smooth variety, when local solutions exist at every point and are unique up to G."
+ ],
+ "nonexamples": [
+  "The empty sheaf: the action axioms hold vacuously, but every stalk is empty.",
+  "The extension by zero j_!G of G from an open U in X, whose stalks are empty outside U.",
+  "The sheaf of local isomorphisms between two G-objects that are not locally isomorphic, whose stalks are empty at some points."
+ ],
+ "old_notion": "The formal condition alone: a sheaf satisfying the isomorphism condition on G × P → P × P, with no requirement that stalks be nonempty.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_01#9",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 6,
+ "term": "filtrations opposées (deux filtrations)",
+ "move": "Trade a decomposition for two filtrations in general position, stated as a vanishing condition on the doubly graded object.",
+ "guiding_question": "Can my decomposition be replaced by two chains, each better behaved than the pieces, whose transversality recovers it?",
+ "situation": "Consider the cohomology H^n of a compact Kähler manifold. It carries a Hodge decomposition into pieces H^{p,q} of total degree n, and these pieces encode the geometry of the manifold. The model example is the filtration F^p, the sum of the pieces H^{p',n-p'} for p' at least p, together with its conjugate filtration. The goal is to encode a bigrading of total degree n by two filtrations in an arbitrary abelian category, with no complex structure assumed. The difficulty is that the individual pieces H^{p,q} do not vary well in families, and under extensions only filtrations propagate, so the bigrading is lost. One hopes to recover the bigrading as the intersections A^{p,q} = F^p ∩ G^q of two such filtrations. What is missing is a notion P on a pair of filtrations that makes these intersections split as a direct sum. Find the notion P that turns two arbitrary filtrations into a bigrading of total degree n.",
+ "forbidden_terms": [
+  "filtrations opposées",
+  "opposite filtrations",
+  "n-opposite",
+  "opposées",
+  "opposite",
+  "opposed"
+ ],
+ "reference": "Two finite filtrations F and G on an object A are n-opposite if the bigraded pieces Gr^p_F Gr^q_G(A) vanish for all pairs (p, q) with p + q different from n. Equivalently, the induced filtrations are transverse in the bidegrees that do not sum to n. The condition is a vanishing condition on the bigraded pieces, not a condition every object satisfies.",
+ "examples": [
+  "A pure Hodge structure of weight n, where F is the Hodge filtration and G is its conjugate, in the appropriate indexing.",
+  "A finite-dimensional vector space V = ⊕ V^{p,q} with p+q = n, with F^p = ⊕_{p'≥p} V^{p',·} and G^q = ⊕_{q'≥q} V^{·,q'}.",
+  "A one-dimensional vector space concentrated in bidegree (a,b) with a+b = n, with the induced filtrations from that bidegree.",
+  "The zero object, for which every bigraded piece vanishes trivially."
+ ],
+ "nonexamples": [
+  "Two distinct lines L and M in a two-dimensional vector space, with F^1 = L, F^0 = V, G^1 = M, G^0 = V, and n = 1: the piece Gr^0_F Gr^0_G is nonzero with 0 ≠ 1.",
+  "Two filtrations with F^1 = G^1 = L in a two-dimensional space and n = 1: the piece Gr^1_F Gr^1_G = L is nonzero with 2 ≠ 1.",
+  "A single filtration F with G chosen so that the bigraded pieces Gr^p_F Gr^q_G are nonzero off the total degree n, as in a generic pair of flags in dimension three."
+ ],
+ "old_notion": "The bigrading H^{p,q} itself via a Hodge decomposition, which needs a complex structure and does not vary well in families.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_03#1",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 20,
+ "term": "pinceau de Lefschetz de sections hyperplanes",
+ "move": "Convert the consequences of 'choose in general position' into an explicit definition listing the mildest degeneracies the argument can handle, then prove that suitable choices exist.",
+ "guiding_question": "If I cannot make my family free of bad members, what is the simplest kind of bad member it must have, and can I arrange that no worse ones occur?",
+ "situation": "Let X be a smooth projective variety of dimension n+1 over an algebraically closed field k, embedded in projective space. Over the complex numbers, a one-parameter family of hyperplane sections of X, indexed by a line in the dual projective space, has well-behaved degenerations: most members are smooth, and the exceptional members have mild singularities. This is the model case for studying the cohomology of X through the family of n-dimensional members over an open curve. The family yields a local system on that curve, and an induction on dimension can then proceed. The goal is to build such a family over k of arbitrary characteristic, with degenerations controlled well enough to analyse the local monodromy. In characteristic p, a general family for a given embedding may fail to have the required degenerations, so one cannot simply take a general member. What is missing is a notion P that a family must satisfy to serve as the basis of the local and global arguments, together with a way to guarantee that families with notion P exist, for instance by changing the embedding of X.",
+ "forbidden_terms": [
+  "pinceau de Lefschetz",
+  "Lefschetz pencil",
+  "Lefschetz",
+  "pinceau",
+  "pencil",
+  "Picard-Lefschetz"
+ ],
+ "reference": "Let X be a smooth projective variety of dimension n+1 over an algebraically closed field, let (X_t) be a family of hyperplane sections indexed by a line D in the dual projective space, and let A be the common codimension-2 linear axis of the hyperplanes. The family is a Lefschetz pencil if A is transverse to X, the singular members lie over a finite set S, and each singular member X_s has exactly one singular point x_s, which is an ordinary quadratic singularity.",
+ "examples": [
+  "A smooth quadric surface in P^3 with the planes through a line disjoint from it: exactly two members are pairs of lines meeting at one node.",
+  "A smooth cubic surface in P^3 with the planes through a general line: twelve members are nodal plane cubics, each with one node.",
+  "A smooth Fermat surface of degree d in P^3, with the planes through a general line: finitely many members, each with one ordinary node.",
+  "A smooth complete intersection of two quadrics in P^4 with a general codimension-2 linear axis: finitely many nodal hyperplane sections."
+ ],
+ "nonexamples": [
+  "A family of planes in P^3 whose axis is a line lying on a smooth quadric surface: the axis is not transverse, since it meets the surface in a curve.",
+  "Plane sections of a smooth cubic surface through an Eckardt point: the singular member is three concurrent lines, with a triple point rather than an ordinary node.",
+  "A family whose singular member has a cusp rather than a node, as occurs for a hyperplane tangent to a surface along a cuspidal curve."
+ ],
+ "old_notion": "A general hyperplane family in characteristic zero, assumed to have good degenerations by Bertini-type genericity without explicit conditions on the singular members.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_07#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 325,
+ "term": "global cup-product (eup-produit global)",
+ "move": "Obtain a global pairing by pushing a local one to the point with adjunction maps, then pair composable objects by tensoring and tracing.",
+ "guiding_question": "Which two kinds of object in my problem compose into an endomorphism, so that a trace turns them into a pairing that I can globalise?",
+ "situation": "Let X be a scheme and let E, F, K1, K2, L1, L2, K and L be bounded complexes of sheaves on X, with E and F perfect. Maps between E and F are understood locally: on an affine open, composing a map in one direction with a map in the other gives an endomorphism of a structure sheaf, and this composition is well behaved. The model example is Serre duality, where composing two extension classes and reading off the result yields a scalar on the base. What one wants is a single construction on the global derived Hom complexes RHom(E⊗K1, F⊗L1) and RHom(F⊗K2, E⊗L2), landing in RHom(K, L). It should be additive for filtrations on the objects and multiplicative for tensor products. At present the local composition is only a map of complexes of sheaves, not a map on global cohomology of the Hom complexes. What is missing is a notion P that turns the local composition into a compatible structure on the global complexes, so that filtrations split additively and twists behave multiplicatively.",
+ "forbidden_terms": [
+  "global cup-product",
+  "eup-produit global",
+  "eup-produit",
+  "cup-product",
+  "cup product",
+  "trace homomorphism"
+ ],
+ "reference": "The global cup-product is a map RHom(E⊗K1, F⊗L1) ⊗ RHom(F⊗K2, E⊗L2) → RHom(K, L), obtained from the local cup-product by composing with the global product arrow (2.3.6.3) and the trace homomorphism (3.7.3), together with the canonical arrow derived from this composite. It is additive for filtrations, Σ⟨gr^n u, gr^n v⟩, and compatible with tensor products (3.8.6–3.8.8).",
+ "examples": [
+  "E = F = O_X on a proper scheme X with K1 = K2 = L1 = L2 = K = L = O_X: the product of two global endomorphisms of O_X in RΓ(X, O_X).",
+  "E and F locally free of finite rank on a smooth projective variety, with trivial twists: the product of Hom(E, F) with Hom(F, E) into RΓ(X, O_X).",
+  "Filtered perfect complexes (E, F) whose graded pieces pair term by term, so that the total product is the sum of the graded products.",
+  "Perfect complexes E, F with twists K_i, L_i by line bundles, where the product is multiplicative in the twists under tensor product."
+ ],
+ "nonexamples": [
+  "A local product of sections over an affine open, which is a map of sheaves of complexes but not a map on global RΓ.",
+  "The composition of a map E → F with a map F → E, which gives an endomorphism of E rather than a map into RHom(K, L) with no trace step.",
+  "A product defined only when the filtrations are trivial, which is not additive for filtrations."
+ ],
+ "old_notion": "The local cup-product on sheaves of Ext groups, which is defined on local sections and is not a global pairing on RΓ.",
+ "leak": []
+}

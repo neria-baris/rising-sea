@@ -1,0 +1,279 @@
+{
+ "moves": [
+  {
+   "name": "Make the output a legal input",
+   "trigger": "A theorem starts from objects with a clean property but returns mixtures or degree-dependent bounds, so it cannot be iterated or composed. Basis: inferred.",
+   "guiding_question": "Does the output of my main operation satisfy my hypothesis? If not, what class and what indexing would make it do so?",
+   "template": "An operation and a property it does not preserve -> the property weakened to a bound, closed under the gluing the operation produces and indexed so that the same number goes in and comes out.",
+   "how": "Purity becomes mixedness (iterated extensions of pure pieces), which survives cutting-and-gluing proofs. For complexes, shifting the bound by cohomological degree turns 'R^i has weight at most n+i' into 'weight at most n is preserved', proved by a short spectral sequence. It composes extension closure with renormalization.",
+   "modern_lens": "Weight structures on triangulated categories (BBD, Bondarko): the class of weight at most w is stable under the relevant functors, and a shift moves w by one.",
+   "evidence": [
+    "deligne_weil2_part_01#1",
+    "deligne_weil2_part_14#1",
+    "deligne_weil2_part_03#6"
+   ]
+  },
+  {
+   "name": "Define by existence of a filtration, earn canonicity later",
+   "trigger": "Composite objects are built from good pieces, and demanding a canonical decomposition up front would make stability hard to prove. Basis: shown (definitions ask only for existence); the motive is inferred.",
+   "guiding_question": "Can membership mean that some filtration with good graded pieces exists, leaving uniqueness to a later theorem?",
+   "template": "Good basic objects -> the class of objects admitting a finite filtration with basic graded pieces; then a theorem producing the canonical filtration.",
+   "how": "Mixed sheaves, and mixed sheaves with unipotent Galois action, are defined this way, so each step of an argument reduces to the pure or unramified case. A canonical weight filtration by smooth subsheaves, with strict compatibility of morphisms, is proved afterwards.",
+   "modern_lens": "Strictness follows from the vanishing of maps between pieces of different weights.",
+   "evidence": [
+    "deligne_weil2_part_03#6",
+    "deligne_weil2_part_14#8",
+    "deligne_weil2_part_09#3"
+   ]
+  },
+  {
+   "name": "Two-sided property as one-sided bounds on object and dual",
+   "trigger": "Operations propagate only an inequality, while the wanted property is an equality that fails to be preserved directly. Basis: inferred from the proof pattern.",
+   "guiding_question": "Is there a duality, commuting with my operation, that turns the reverse inequality into the same kind of inequality?",
+   "template": "A preserved upper bound and a duality -> exact property := the bound holds for X and for its dual.",
+   "how": "A complex is pure when it and its dual both satisfy the weight bound, so proper pushforward preserves purity in one line and the local invariant cycle theorem extends to these complexes. It first requires building the duality so that it commutes with change of space, by mapping into a dualizing object pulled back from the base. (01#6 and 14#2 are the announcement and formal statement of one definition.)",
+   "modern_lens": "BBD and Gabber: pure complexes split geometrically, giving the decomposition theorem. In six-functor formalisms the dualizing object is the exceptional pullback of the unit.",
+   "evidence": [
+    "deligne_weil2_part_01#6",
+    "deligne_weil2_part_14#2",
+    "deligne_weil2_part_14#4",
+    "deligne_weil2_part_14#3"
+   ]
+  },
+  {
+   "name": "Impose the global wish on every local piece",
+   "trigger": "A global property is wanted for a family, but hypotheses exist only for the trivial or constant case. Basis: shown for the gap; the choice of pointwise data is inferred.",
+   "guiding_question": "What condition, checkable on each local piece alone, do I want to reach the global object, and does it survive my algebraic operations automatically?",
+   "template": "A property of individual values or fibres -> a property of families, required at every point (or every boundary component).",
+   "how": "Pointwise purity and mixedness lift a property of numbers to sheaves, so stability under tensor, dual and pullback is linear algebra, and the tensor-power argument can use it. Ramification along a divisor is likewise tested at the generic point of each component.",
+   "modern_lens": "Function-sheaf dictionary: the hypothesis is a bound on trace functions. It plays the role of polarizability in a variation of Hodge structure.",
+   "evidence": [
+    "deligne_weil2_part_01#2",
+    "deligne_weil2_part_03#5",
+    "deligne_weil2_part_05#9"
+   ]
+  },
+  {
+   "name": "Argue for one choice, quantify over all",
+   "trigger": "A measurement needs a choice (embedding, direction of approach) on which the answer might depend. Basis: stated for embeddings; inferred for directions.",
+   "guiding_question": "What do I get if I fix one choice and prove everything there, and what becomes intrinsic when I require agreement across all choices?",
+   "template": "A choice-dependent measurement -> a relative notion for each choice; intrinsic notion := the same answer for every choice in a natural family.",
+   "how": "Weights are studied for one complex embedding at a time, allowing arbitrary real values, and pure weight means all embeddings agree (which forces algebraicity). With several commuting degenerations, one filtration is required to work for every positive combination of the operators, with compatibility between subsets; uniqueness then follows from the one-operator case.",
+   "modern_lens": "Independence of the direction within a positive cone became a structural property of Hodge degenerations (Cattani-Kaplan, Kashiwara).",
+   "evidence": [
+    "deligne_weil2_part_03#4",
+    "deligne_weil2_part_03#8",
+    "deligne_weil2_part_01#3",
+    "deligne_weil2_part_06#2"
+   ]
+  },
+  {
+   "name": "Keep only what the ambiguity cannot change",
+   "trigger": "A needed operator or element is defined only up to an ambiguity, so the old definition does not literally apply. Basis: stated.",
+   "guiding_question": "Which features of my object are the same for every representative, and are those all my argument uses?",
+   "template": "An object defined up to a perturbation -> the invariants blind to the perturbation; define and speak only in terms of these.",
+   "how": "Frobenius lifts differ by inertia, but their weights agree (the discrepancy is by roots of unity). This allows 'eigenvalues of Frobenius' on a ramified representation and transfers purity and mixedness to local representations without choosing a lift.",
+   "modern_lens": "Weil-Deligne representations separate the nilpotent monodromy from the choice of lift.",
+   "evidence": [
+    "deligne_weil2_part_05#4",
+    "deligne_weil2_part_06#3"
+   ]
+  },
+  {
+   "name": "Coarsen a non-canonical splitting to a characterized filtration",
+   "trigger": "A structure splits only after a choice, and the splitting is not preserved by all symmetries. Basis: shown (independence of the choice is what the proofs verify).",
+   "guiding_question": "Do changes of choice move things in one direction only, and which properties determine the resulting filtration uniquely?",
+   "template": "Choice-dependent grading or basis -> the coarser filtration common to all choices, defined by universal properties.",
+   "how": "The monodromy filtration keeps what Jordan bases or sl2-triples share: the operator lowers the index by 2 and its powers are isomorphisms between opposite graded pieces. The weight filtration is independent of the lift because changing lifts is triangular. Uniqueness gives functoriality and duality for free; primitive parts then rebuild the graded pieces. Composed with linearization of monodromy.",
+   "modern_lens": "Canonical filtration but non-canonical splitting, as in Deligne splittings; the same symmetry underlies hard Lefschetz.",
+   "evidence": [
+    "deligne_weil2_part_04#1",
+    "deligne_weil2_part_05#7",
+    "deligne_weil2_part_05#5",
+    "deligne_weil2_part_04#2"
+   ]
+  },
+  {
+   "name": "Linearize to an infinitesimal operator",
+   "trigger": "A group action has no canonical generator and is well behaved only on a small subgroup. Basis: shown.",
+   "guiding_question": "Can I replace the action by its logarithm, and what twist records the remaining dependence on scale?",
+   "template": "Action defined up to finite index and choice of generator -> a canonical nilpotent operator with a recorded scaling twist.",
+   "how": "The logarithm of unipotent local monodromy is an equivariant map N from V(1) to V, to which linear-algebra filtration theory applies and which shifts weights by 2. In several variables there is one such operator per branch.",
+   "modern_lens": "The pair (representation, N), matching limit mixed Hodge structures.",
+   "evidence": [
+    "deligne_weil2_part_05#6",
+    "deligne_weil2_part_05#5",
+    "deligne_weil2_part_06#2"
+   ]
+  },
+  {
+   "name": "Separate and uncomplete the symmetry that carries the invariant",
+   "trigger": "The full symmetry group mixes structural symmetry with a counting direction, or imposes a completion that forbids useful deformations. Basis: shown for the obstruction; the diagnosis is inferred.",
+   "guiding_question": "Which symmetries carry my invariant, which are intrinsic to the object, and have I completed a direction my arguments only use discretely?",
+   "template": "Symmetry group mapping to a completed counter -> intrinsic kernel + preimage of the discrete counter; study the kernel's image and its algebraic closure.",
+   "how": "Weil groups (global, local, tame) keep integer powers of Frobenius, allowing twists by non-units. The geometric monodromy group is the image of the kernel, unchanged by those twists, and its Zariski closure brings in representation theory and leads to semisimplicity.",
+   "modern_lens": "Sheaves with a Frobenius structure (categorical fixed points); Tannakian monodromy groups and Katz's program.",
+   "evidence": [
+    "deligne_weil2_part_03#2",
+    "deligne_weil2_part_05#3",
+    "deligne_weil2_part_05#11",
+    "deligne_weil2_part_03#3"
+   ]
+  },
+  {
+   "name": "Twist to a normal form",
+   "trigger": "Objects differ by a uniform, harmless deformation that shifts their invariants and obscures the essential case. Basis: shown.",
+   "guiding_question": "Which rank-one or scalar deformation changes my invariants predictably, and what normal form can it reach?",
+   "template": "Object and a free one-parameter family of trivial objects -> object = normalized object twisted by a parameter.",
+   "how": "Tensoring with a rank-one sheaf from the base shifts real weights, reducing them to integers and determinants to finite order. In the compact-group setting, twisting by a power of a character makes an irreducible representation unitarisable.",
+   "modern_lens": "Deligne's conjectures and Lafforgue's theorem are stated modulo this twisting.",
+   "evidence": [
+    "deligne_weil2_part_03#9",
+    "deligne_weil2_part_03#10",
+    "deligne_weil2_part_07#3"
+   ]
+  },
+  {
+   "name": "Read an average invariant from a one-dimensional shadow",
+   "trigger": "Individual values in high dimension are inaccessible, while the one-dimensional case is fully understood. Basis: inferred.",
+   "guiding_question": "What average is computable from a determinant or scalar, behaves well under tensor operations, and could later be sharpened to a pointwise bound?",
+   "template": "Irreducible object -> the invariant of its determinant or central scalar, divided by rank; then amplify with tensor powers and positivity.",
+   "how": "Determinantal weights exist without knowing purity, control H^0 and H^2 of tensor constructions, and are upgraded to pointwise weights for real sheaves. (01#5 and 03#15 record the same definition; 07#3 is a second instance, reading a real part from a scalar.)",
+   "modern_lens": "Slope as degree over rank; the central character of the reductive monodromy group.",
+   "evidence": [
+    "deligne_weil2_part_03#15",
+    "deligne_weil2_part_01#5",
+    "deligne_weil2_part_07#3"
+   ]
+  },
+  {
+   "name": "Symmetrize into a self-conjugate object",
+   "trigger": "An argument needs reality or positivity that a general object lacks. Basis: stated or shown.",
+   "guiding_question": "Can my object be a summand of one that equals its own conjugate, so that positivity applies to the larger object?",
+   "template": "General object -> real class defined by real local data; embed the object as a direct summand of a real one, using its dual as conjugate.",
+   "how": "Real and totally real sheaves are defined by their characteristic polynomials. Every pure smooth sheaf is a summand of a totally real one, so purity questions reduce to the real case, where the even tensor power argument works.",
+   "modern_lens": "",
+   "evidence": [
+    "deligne_weil2_part_01#4",
+    "deligne_weil2_part_03#11",
+    "deligne_weil2_part_03#12"
+   ]
+  },
+  {
+   "name": "Put the data where positivity is linear",
+   "trigger": "An argument compares many related quantities through a special inequality, but actual objects allow only non-negative combinations. Basis: shown for the constructions; the gap is inferred.",
+   "guiding_question": "Are my invariants additive, and can they all be read as one positive object paired with varying test elements?",
+   "template": "Family of additive series indexed by objects -> extend to formal differences; express as the transform of a positive measure; test on squares.",
+   "how": "L-functions extend to virtual representations, and the logarithmic derivative is the Fourier transform of a positive measure. Testing on a representation times its conjugate and taking a limit reduces non-vanishing to a lemma about compact groups.",
+   "modern_lens": "Positive-definite functions and Peter-Weyl theory; the same framework gives equidistribution.",
+   "evidence": [
+    "deligne_weil2_part_07#1",
+    "deligne_weil2_part_07#2"
+   ]
+  },
+  {
+   "name": "Require the structure only on a model",
+   "trigger": "The conclusion makes sense in a setting where the hypothesis needed to prove it cannot even be stated. Basis: stated.",
+   "guiding_question": "Can my object be spread out to where my tool exists, and does the conclusion descend from there?",
+   "template": "Property P defined in a rich setting -> object has P potentially if some model over a base has P at almost all, or the relevant, special fibres.",
+   "how": "Weights, which need Frobenius, are extended to schemes over Q and over algebraically closed fields. This yields semisimplicity of higher direct images and a geometric invariant cycle theorem.",
+   "modern_lens": "Spreading out and objects of geometric origin (BBD); later intrinsic structures can replace the model.",
+   "evidence": [
+    "deligne_weil2_part_10#1",
+    "deligne_weil2_part_14#5",
+    "deligne_weil2_part_15#1"
+   ]
+  },
+  {
+   "name": "Rebuild an intuitive notion from probes and exact sequences",
+   "trigger": "A useful picture (point, path, loop) has no literal meaning in the new setting. Basis: inferred.",
+   "guiding_question": "What role did the picture play, and which functor, test object or kernel performs that role here?",
+   "template": "Missing geometric notion -> map from a locally trivial test object, isomorphism of observation functors, or kernel of restriction to the special point.",
+   "how": "Points become maps from algebraically closed fields, paths become isomorphisms of fibre functors, and loops around a puncture become inertia. Stalks, transport and local monodromy are then available in any characteristic.",
+   "modern_lens": "Points of a topos as fibre functors.",
+   "evidence": [
+    "deligne_weil2_part_02#2",
+    "deligne_weil2_part_11#3",
+    "deligne_weil2_part_05#1"
+   ]
+  },
+  {
+   "name": "Import a theory through a classical quotient or image",
+   "trigger": "An object is slightly outside the class where standard notions are defined. Basis: shown; the need is inferred.",
+   "guiding_question": "Through which reduction does my object look classical, and can I define the notion there and pull it back?",
+   "template": "Non-classical object -> its image, quotient or graded pieces in a classical theory -> notions and decompositions transported back.",
+   "how": "Simple and semisimple sheaves come from representation theory. Semisimple and unipotent elements of an extension of Z by an algebraic group are defined modulo the centre. Mixedness under Galois action is defined through pieces on which the action factors.",
+   "modern_lens": "",
+   "evidence": [
+    "deligne_weil2_part_02#7",
+    "deligne_weil2_part_08#2",
+    "deligne_weil2_part_14#7"
+   ]
+  },
+  {
+   "name": "Generate from all choices at once",
+   "trigger": "A construction yields an object only after choosing a sign, path or base point, so no single result is invariant. Basis: shown.",
+   "guiding_question": "What set or subspace do all the results of all choices generate, and is it stable under the symmetries?",
+   "template": "Choice-dependent elements -> the set of all of them -> the invariant subspace they span.",
+   "how": "All vanishing cycles along all paths are collected, shown conjugate up to sign, and span the vanishing part moved by monodromy. Support is narrow: both events concern this one construction.",
+   "modern_lens": "The subrepresentation generated by the images of all (g - 1), orthogonal to the invariants.",
+   "evidence": [
+    "deligne_weil2_part_11#1",
+    "deligne_weil2_part_11#2"
+   ]
+  },
+  {
+   "name": "Isolate the generic regime and name its exceptions",
+   "trigger": "A family behaves uniformly except at a few places or for special positions, which blocks a uniform statement. Basis: shown; partly inferred.",
+   "guiding_question": "Where exactly does uniform behaviour fail, and can I name that locus and treat the rest at once?",
+   "template": "Parametrized family -> dense generic set with uniform behaviour + a small list of exceptional types analysed separately.",
+   "how": "Exceptional points and fibres of a pencil reduce the local computation to finitely many types. General hyperplane sections are those over the open set where direct images are locally constant. Transverse pencils restore the expected conjugacy of vanishing cycles.",
+   "modern_lens": "Stratification of constructible objects.",
+   "evidence": [
+    "deligne_weil2_part_08#3",
+    "deligne_weil2_part_08#4",
+    "deligne_weil2_part_15#2",
+    "deligne_weil2_part_11#4"
+   ]
+  },
+  {
+   "name": "Compress spectral data into a comparable profile",
+   "trigger": "A collection of eigenvalues or symmetry classes is hard to compare or to average item by item. Basis: stated for polygons and Sato-Tate; otherwise inferred.",
+   "guiding_question": "Which coordinate or shape records exactly what I want to compare across points?",
+   "template": "Unordered family of values or classes -> a polygon, angle or space of classes on which inequalities or measures can be stated.",
+   "how": "Newton polygons turn valuation bounds into the statement that the polygon at a degenerate point lies above the generic one with the same endpoints. Frobenius angles and the space of conjugacy classes turn statistics of classes into a measure that can be pushed forward and computed.",
+   "modern_lens": "Semicontinuity of Newton polygons; Katz-Sarnak statistics.",
+   "evidence": [
+    "deligne_weil2_part_06#4",
+    "deligne_weil2_part_06#5",
+    "deligne_weil2_part_10#2",
+    "deligne_weil2_part_08#1"
+   ]
+  },
+  {
+   "name": "Keep only the hypotheses the proof uses",
+   "trigger": "The stated class is narrower than the arguments require: only one consequence of the hypothesis is ever used. Basis: stated for duality; inferred for the base convention.",
+   "guiding_question": "At which single step is my assumption used, and what weaker property supplies that step?",
+   "template": "Theorem under hypothesis H, used only through property Q -> the same theorem for all objects satisfying Q.",
+   "how": "Smoothness enters only through Poincaré duality, so a condition on the dualizing complex extends the results to rational homology manifolds such as finite quotients. Arguments local in the étale topology extend from schemes to algebraic spaces.",
+   "modern_lens": "Descent extends the same statements to stacks.",
+   "evidence": [
+    "deligne_weil2_part_09#2",
+    "deligne_weil2_part_02#1"
+   ]
+  },
+  {
+   "name": "Specify a finer invariant, then adjoin what its construction lacks",
+   "trigger": "A symmetry acts only on a coarse invariant that forgets higher structure, and the classical construction of the finer one needs an operation unavailable here. Basis: stated for the desired properties; the rest is inferred.",
+   "guiding_question": "What finer object should my symmetry act on, what must it satisfy, and which missing operation must I adjoin to build it?",
+   "template": "Desiderata (functorial, recovers the coarse invariant and the classical theory) -> enlarge coefficients formally, track the additions by a grading -> finer model.",
+   "how": "An algebra is asked to compute the cohomology and match the classical rational homotopy model. It is built integrally with divided-power forms and an extra grading, then passed to limits, so that weights act on the homotopy type and not only on cohomology. Support is narrow: all events come from one section.",
+   "modern_lens": "Purity implies formality (Cirici-Horel, Petersen); E-infinity cochains and derived divided-power rings address the same obstruction.",
+   "evidence": [
+    "deligne_weil2_part_13#4",
+    "deligne_weil2_part_13#3",
+    "deligne_weil2_part_13#2"
+   ]
+  }
+ ]
+}

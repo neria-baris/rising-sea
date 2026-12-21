@@ -1,0 +1,340 @@
+{
+ "dates": [
+  {
+   "item": "Spring 1955: the core of Chapters I, II, IV and part of Chapter III was developed for a seminar on homological algebra that Grothendieck gave at the University of Kansas (Lawrence), where he was visiting 1955.",
+   "source": "cited (footnote 1 of the introduction)"
+  },
+  {
+   "item": "1955-1956: the text was reworked and completed in Paris. Contacts with Cartan and Godement shaped it, especially the replacement of fine sheaves by Godement's flasque sheaves. The Grothendieck-Serre letters of 1955-56 discuss the abelian-category framework and the injective-existence criterion as work in progress.",
+   "source": "cited (introduction mentions conversations with Godement and Cartan); letters are period knowledge"
+  },
+  {
+   "item": "Cartan-Eilenberg's Homological Algebra appeared in 1956. Its publication let Grothendieck compress Chapter II, so the final redaction of Chapter II postdates or accompanies its appearance.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Received by the journal March 1, 1957.",
+   "source": "cited (header)"
+  },
+  {
+   "item": "Published as Tohoku Mathematical Journal (2) 9 (1957), 119-221. It was sent to a Japanese journal, reportedly because of its length and the difficulty of placing it quickly elsewhere. It is commonly called 'Tohoku'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Contemporaneous: Godement's Topologie algebrique et theorie des faisceaux (published 1958) was 'en preparation'. Grothendieck's Riemann-Roch work (fall 1957) and his Bourbaki talk on coherent duality (Sem. Bourbaki 149, May 1957) came right after the submission and use the Tohoku formalism.",
+   "source": "cited ([9]) for Godement; period knowledge for the rest"
+  }
+ ],
+ "available": [
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956). Provides derived functors of additive functors on module categories, projective and injective resolutions, satellites, Cartan-Eilenberg resolutions of complexes, hyperhomology, and spectral sequences of composite functors in special cases. Grothendieck transports these techniques 'without change' to abelian categories.",
+   "source": "cited [6]"
+  },
+  {
+   "item": "Cartan's ENS seminars 1950/51 and 1951/52. They give an axiomatic sheaf cohomology on paracompact spaces via fine sheaves and Leray's theory, and coherent analytic sheaves with Theorems A and B on Stein manifolds.",
+   "source": "cited [4], [5]"
+  },
+  {
+   "item": "Cartan-Chevalley seminar 1955/56 on algebraic geometry (Chevalley's schemas, local rings of varieties). This was the abstract algebraic geometry setting where non-separated spaces arise.",
+   "source": "cited [5bis]"
+  },
+  {
+   "item": "Leray's sheaves and spectral sequences (1946-1950), including the Leray spectral sequence of a continuous map. Tohoku re-derives the 'classical Leray spectral sequences' without hypotheses on the spaces.",
+   "source": "period knowledge (named in the introduction; Leray's papers are not in the bibliography)"
+  },
+  {
+   "item": "Serre, Faisceaux algebriques coherents (FAC, 1955). Provides coherent sheaves on varieties with the Zariski topology, cohomology defined by Cech cochains, vanishing on affines, and finiteness and projective results. Its non-Hausdorff spaces are a main target of the 'no restrictive hypotheses' design.",
+   "source": "cited [15]"
+  },
+  {
+   "item": "Serre, GAGA (1955-56): comparison of algebraic and analytic coherent cohomology on projective varieties.",
+   "source": "cited [16]"
+  },
+  {
+   "item": "Serre, Classes de groupes abeliens (1953). Serre classes are arguments 'modulo a class C'. Tohoku generalises this into quotient abelian categories by thick subcategories.",
+   "source": "cited [17]"
+  },
+  {
+   "item": "Serre, Sur la cohomologie des varietes algebriques (1957): cohomological criterion for affineness and comparisons of cohomologies.",
+   "source": "cited [18]"
+  },
+  {
+   "item": "Cartan-Serre finiteness theorem (1953): finiteness of cohomology of coherent analytic sheaves on compact complex manifolds.",
+   "source": "cited [7]"
+  },
+  {
+   "item": "Godement's flasque and soft sheaves and the canonical (Godement) flasque resolution. Flasque sheaves are acyclic on any space, which removes paracompactness assumptions.",
+   "source": "cited (introduction, [9])"
+  },
+  {
+   "item": "Godement, Cohomologie des groupes discontinus (Sem. Bourbaki 1954): cohomology of spaces with a discontinuous group action.",
+   "source": "cited [10]"
+  },
+  {
+   "item": "Buchsbaum, Exact categories and duality (1955): an axiomatisation of abelian-type categories close to Grothendieck's, overlapping only in section 1.4.",
+   "source": "cited [3]"
+  },
+  {
+   "item": "Mac Lane, Duality for groups (1950): the first axiomatics of categories with kernels, cokernels and products ('abelian bicategories'), and the duality principle exchanging injective and projective.",
+   "source": "cited [14]"
+  },
+  {
+   "item": "Eilenberg-Mac Lane, categories, functors and natural transformations (1945); Eilenberg-Steenrod axiomatics (1952).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Baer's criterion and the existence of injective modules (1940); Eckmann-Schopf injective hulls (1953). These are the model for Tohoku's theorem 1.10.1: AB5 plus a generator implies enough injectives.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Yoneda's Ext via extensions (1954) and the representability lemma, used implicitly in the functorial language of sections 1.1-1.3.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Atiyah, Complex analytic connections (1957): Ext and sheaf-cohomology classes as obstructions (Atiyah class). This is an instance of Ext of sheaves of modules.",
+   "source": "cited [1]"
+  },
+  {
+   "item": "Borel, new proof of P. A. Smith's theorem (1955): cohomology of fixed points of p-group actions, the setting for Chapter V on groups with fixed points.",
+   "source": "cited [2]"
+  },
+  {
+   "item": "Hochschild's group extensions of Lie groups (1951) and the Hochschild-Serre spectral sequence (1953). These are models for spectral sequences of composite functors in group cohomology.",
+   "source": "cited [12], [13]; Hochschild-Serre is period knowledge"
+  },
+  {
+   "item": "Shapiro's lemma (1949): cohomology of an induced module equals cohomology of the subgroup.",
+   "source": "cited [19]"
+  },
+  {
+   "item": "Weil, Fibre spaces in algebraic geometry (Chicago notes 1952): locally trivial algebraic fibre bundles. Weil, Generalisation des fonctions abeliennes (1938): matrix divisors, i.e. vector bundles on curves.",
+   "source": "cited [20], [21]"
+  },
+  {
+   "item": "Grothendieck's own Kansas notes, A general theory of fibre spaces with structure sheaf (1955): non-abelian H^1 of sheaves of groups.",
+   "source": "cited [11]"
+  },
+  {
+   "item": "Serre duality for compact complex manifolds (Comment. Math. Helv. 1955) and its algebraic projective analogue in FAC. The introduction reformulates it via Ext^{n-q}(X; A, Omega).",
+   "source": "period knowledge for the analytic paper; algebraic version cited via [15] and the introduction"
+  },
+  {
+   "item": "Steenrod reduced powers (1947-1953) and the cohomology of symmetric products. The introduction proposes H^n(X; G, A) as the vehicle for a sheaf-theoretic Steenrod theory.",
+   "source": "period knowledge (topic named in the introduction)"
+  },
+  {
+   "item": "Hirzebruch's Riemann-Roch theorem (1954) and the Kodaira-Spencer vanishing and sheaf methods in complex geometry.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's own functional-analytic background (topological tensor products, nuclear spaces, 1950-55): a habit of defining objects by universal properties and working with completeness conditions on infinite sums and products.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartier's work, cited as 'reference non parvenue'; it is probably related to sheaf cohomology or descent.",
+   "source": "cited [8] (content uncertain)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Find a common framework for two formally analogous theories: sheaf cohomology with coefficients and derived functors of module functors. This is the stated origin of the work. Hence the definition of abelian categories, and hence the treatment of H^n(X, -) as right derived functors of Gamma on the abelian category of sheaves.",
+   "source": "cited (introduction, section I)"
+  },
+  {
+   "item": "Give handy criteria for the existence of enough injectives or projectives, without which homological techniques cannot apply. The axioms AB3-AB6 and AB3*-AB6* and the generator condition are designed so that sheaf categories satisfy the hypotheses of the injective-existence theorem.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Make sheaf cohomology work on arbitrary, non-separated spaces such as Zariski-topology varieties and 'arithmetic geometry'. FAC had to use Cech cohomology because the fine-sheaf and paracompact theory fails there. Derived-functor cohomology with flasque resolutions removes all hypotheses on the space.",
+   "source": "cited (introduction; [15])"
+  },
+  {
+   "item": "State Serre duality in its most general known form via Ext of sheaves of modules, and relate global and local Ext by a spectral sequence. This is the seed of coherent duality.",
+   "source": "cited (introduction, application a)"
+  },
+  {
+   "item": "Extend Serre's results for projective varieties to complete varieties in abstract algebraic geometry.",
+   "source": "cited (introduction, application b)"
+  },
+  {
+   "item": "Build a definitive 'Cechiste' cohomology of spaces with a non-topological group of operators that may have fixed points. This means two spectral sequences abutting to the new H^n(X; G, A), unifying group cohomology, Godement's discontinuous groups and Smith-Borel fixed-point theory.",
+   "source": "cited (introduction, Chapter V; [2], [10])"
+  },
+  {
+   "item": "Develop Steenrod powers in sheaf cohomology and cohomology of symmetric powers, including in algebraic geometry in characteristic p.",
+   "source": "cited (introduction, application c)"
+  },
+  {
+   "item": "Handle fibre spaces with structure sheaf and non-abelian H^1, from the Kansas fibre-space notes and Weil's algebraic fibre bundles.",
+   "source": "cited ([11], [20], [21])"
+  },
+  {
+   "item": "Produce most known spectral sequences mechanically (Theorem 2.4.1, the Grothendieck spectral sequence of a composite functor). This responds to the proliferation of ad hoc spectral sequences (Leray, Hochschild-Serre, Cartan-Leray).",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Riemann-Roch in algebraic geometry, generalising Hirzebruch. Grothendieck's 1957 GRR uses exactly this formalism for coherent sheaves on non-separated spaces.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The Weil conjectures (1949) and the demand for a cohomology of varieties in characteristic p. This is a background program in the Cartan-Serre-Weil milieu, not stated in Tohoku. Tohoku's site-independent formalism is what later made etale cohomology possible.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Missing theory of multiplicative structures (cup products) in homological algebra with adequate generality. This is an acknowledged gap ('Lacunes').",
+   "source": "cited (introduction, section III)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Sheaf cohomology vs derived functors of module functors. Gamma(X, -) plays the role of Hom(Z, -) or of invariants, and sheaves play the role of modules.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Topology vs abstract algebraic geometry. The Zariski topology lets algebraic varieties be treated as topological spaces with structure sheaves, following FAC. The cost is that the spaces are non-Hausdorff.",
+   "source": "cited ([15], introduction)"
+  },
+  {
+   "item": "Analytic vs algebraic geometry (GAGA). The same coherent-sheaf statements hold on both sides, which encourages a formalism indifferent to the nature of the space.",
+   "source": "cited ([16])"
+  },
+  {
+   "item": "Group cohomology vs equivariant sheaf cohomology. H^n(X; G, A) mixes the invariant functor A -> A^G with Gamma. Shapiro's lemma and Hochschild-Serre are the model results.",
+   "source": "cited ([10], [12], [13], [19], Chapter V)"
+  },
+  {
+   "item": "Mac Lane's duality: projective vs injective, sums vs products, AB_n vs AB_n*. Categorical self-duality suggests stating axioms in dual pairs.",
+   "source": "cited ([14]; AB axioms in Chapter I)"
+  },
+  {
+   "item": "Serre's 'modulo C' theory vs exact arguments. Working up to a class of negligible objects foreshadows quotient categories.",
+   "source": "cited ([17])"
+  },
+  {
+   "item": "Topological fibre bundles vs algebraic fibre bundles with structure sheaf, and non-abelian H^1 as classifying torsors.",
+   "source": "cited ([11], [20])"
+  },
+  {
+   "item": "Number fields vs function fields, and 'geometric arithmetic'. The text explicitly envisages applying the theory to spaces of arithmetic geometry. The Weil analogy between curves over finite fields and number fields was the community background.",
+   "source": "cited (introduction mentions 'Geometrie Arithmetique' [15] [H]; reference [H] is illegible in the source); the Weil analogy itself is period knowledge"
+  },
+  {
+   "item": "Steenrod operations in topology vs a characteristic-p algebraic analogue.",
+   "source": "cited (introduction, application c)"
+  },
+  {
+   "item": "Fine or partition-of-unity sheaves (differential geometry) vs flasque sheaves (pure set-level extension property). Acyclicity comes from extendability of sections, not from analysis.",
+   "source": "cited (introduction, Godement)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived categories and triangulated categories (Grothendieck's idea, Verdier's thesis 1963/1967; Hartshorne, Residues and Duality 1966).",
+   "appeared": "1963-1967",
+   "reveals": "Tohoku's delta-functors, Cartan-Eilenberg resolutions and the composite-functor spectral sequence are shadows of the identity R(G o F) = RG o RF in D(A). The F-acyclicity condition on the image of injectives is exactly what makes this composition valid. Suggested tool: define the derived object first and read the spectral sequences off as filtrations."
+  },
+  {
+   "item": "Grothendieck duality and the six-functor formalism (Hartshorne RD 1966; Deligne's f^!, 1966; Verdier duality 1965; later Lipman, Neeman).",
+   "appeared": "1957-1966 onward",
+   "reveals": "The Ext form of Serre duality in the introduction becomes RHom(F, f^! O). The local-global Ext spectral sequence is the decomposition RHom = RGamma o RHom-sheaf. This explains why Ext of sheaves, not just cohomology, is the right object: duality is a right adjoint, and adjoints are representing objects for Ext."
+  },
+  {
+   "item": "Grothendieck topologies, sites and topoi (SGA 4, 1963-64), Giraud's characterisation, and etale and l-adic cohomology.",
+   "appeared": "1962-1964",
+   "reveals": "Tohoku's choice to define cohomology as derived functors of Gamma on the abelian category of sheaves, with no hypothesis on the space, is exactly what transfers verbatim to sheaves on any site. AB5 plus a generator holds for abelian sheaves on any site, so injectives exist and etale cohomology is defined. Suggested tool: isolate the categorical properties of the coefficient category rather than the geometry of the base."
+  },
+  {
+   "item": "Gabriel's Des categories abeliennes (1962) and the Gabriel-Popescu theorem (1964).",
+   "appeared": "1962-1964",
+   "reveals": "Grothendieck categories (AB5 plus a generator) are precisely localizations of module categories at Gabriel topologies. This explains why the injective-existence proof mirrors Baer's criterion, and why quotient categories by thick subcategories, the descendants of Serre classes, are natural. It also makes the AB5-plus-generator axiom set canonical rather than ad hoc."
+  },
+  {
+   "item": "Freyd-Mitchell embedding theorem (1964) and Freyd's adjoint functor theorem; Kan adjoint functors (1958).",
+   "appeared": "1958-1964",
+   "reveals": "This justifies diagram chasing in any small abelian category. Tohoku's universal constructions (infinite sums and products, generators) are adjoint-functor existence statements in disguise. Suggested tool: express exactness axioms as preservation properties of adjoints (colimits commuting with finite limits = AB5)."
+  },
+  {
+   "item": "Hypercoverings and the Cech-to-derived comparison (Verdier, SGA 4 V; Artin-Mazur 1969).",
+   "appeared": "1964-1969",
+   "reveals": "This explains when Tohoku's 'Cechiste' constructions and FAC's Cech cohomology agree with derived-functor cohomology: Cech coverings must be replaced by hypercoverings in general. Chapter V's spectral sequences are instances of descent along a simplicial resolution."
+  },
+  {
+   "item": "Quotient stacks and equivariant derived categories (Deligne-Mumford 1969, Artin 1974; Bernstein-Lunts 1994).",
+   "appeared": "1969-1994",
+   "reveals": "Tohoku's H^n(X; G, A) is the cohomology of the quotient stack [X/G]. Its two spectral sequences come from the maps [X/G] -> X/G and [X/G] -> BG. This explains why fixed points need no special care: the stack, not the coarse quotient, carries the information. Suggested tool: when a definition mixes invariants and sections, look for the stack whose global sections it computes."
+  },
+  {
+   "item": "Quillen's model categories (1967), Hovey's model structures on complexes in Grothendieck abelian categories (2001), and Spaltenstein's unbounded resolutions (1988).",
+   "appeared": "1967-2001",
+   "reveals": "Tohoku's enough-injectives criterion upgrades to the existence of K-injective resolutions of unbounded complexes in any Grothendieck category. Generator-plus-AB5 is exactly the smallness hypothesis that makes the small-object argument run."
+  },
+  {
+   "item": "Stable infinity-categories and Grothendieck prestable infinity-categories (Lurie, Higher Algebra; Spectral Algebraic Geometry, Appendix C), and dg-enhancements (Bondal-Kapranov 1990).",
+   "appeared": "1990-2018",
+   "reveals": "Grothendieck abelian categories correspond to the hearts of presentable stable infinity-categories with accessible t-structures compatible with filtered colimits. AB5 is the abelian trace of 'filtered colimits are left exact', which is automatic in presentable settings. This explains the success of Tohoku's axioms and gives a homotopy-coherent version without spectral-sequence bookkeeping."
+  },
+  {
+   "item": "t-structures and perverse sheaves (Beilinson-Bernstein-Deligne 1982).",
+   "appeared": "1982",
+   "reveals": "The abelian category of sheaves is only one heart of D(X). Tohoku's choice of heart is natural for Gamma, but other hearts give other well-behaved coefficient theories. Suggested tool: choose the abelian category as the heart in which the functors of interest are exact."
+  },
+  {
+   "item": "Condensed and pyknotic mathematics (Clausen-Scholze 2019 onward; Barwick-Haine).",
+   "appeared": "2019 onward",
+   "reveals": "Condensed abelian groups form an abelian category satisfying AB3, AB4, AB5, AB6, AB3* and AB4*, with compact projective generators. This repairs exactly the failure of topological abelian groups to be abelian. It vindicates Tohoku's method: replace an ill-behaved concrete category by one whose infinite sums and products satisfy the AB axioms, and do homological algebra there."
+  },
+  {
+   "item": "Roos' counterexamples on AB4* in Grothendieck categories, and Neeman's well-generated triangulated categories (2001).",
+   "appeared": "1965-2006",
+   "reveals": "This sharpens which Tohoku axioms (AB4*, AB6) are genuinely independent and when Brown representability holds. It clarifies that the dual axioms are not automatic and why projective generators are rare in sheaf categories."
+  },
+  {
+   "item": "Quillen exact categories (1973) and algebraic K-theory; Grothendieck's K_0 of coherent sheaves (1957, Borel-Serre 1958).",
+   "appeared": "1957-1973",
+   "reveals": "Buchsbaum's 'exact categories' [3] and Tohoku's abelian categories bifurcate into exact categories for K-theory and abelian or derived categories for cohomology. Grothendieck groups are an immediate dividend of treating sheaves as objects of an abelian category."
+  },
+  {
+   "item": "Motives and universal cohomology theories (Grothendieck 1960s; Voevodsky DM 1990s).",
+   "appeared": "1960s-1990s",
+   "reveals": "Tohoku's philosophy, in which cohomology is a derived functor determined by the coefficient category and universal delta-functors are characterised by effaceability, anticipates characterising cohomology theories by universal properties. Motivic categories are the coefficient categories through which all Weil cohomologies factor."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, A general theory of fibre spaces with structure sheaf (Kansas notes 1955): non-abelian H^1 and torsors, from the same Kansas visit.",
+   "source": "cited [11]"
+  },
+  {
+   "item": "Cartan seminars, ENS 1950/51 and 1951/52: the axiomatic sheaf cohomology and coherent analytic sheaves that Tohoku redevelops.",
+   "source": "cited [4], [5]"
+  },
+  {
+   "item": "Cartan-Chevalley seminar 1955/56 on algebraic geometry.",
+   "source": "cited [5bis]"
+  },
+  {
+   "item": "Serre, FAC (1955), GAGA (1956), Sur la cohomologie des varietes algebriques (1957), and Classes de groupes abeliens (1953). Together they are the immediate algebraic-geometric foundation Grothendieck builds on.",
+   "source": "cited [15], [16], [18], [17]"
+  },
+  {
+   "item": "Cartan-Serre finiteness theorem (1953).",
+   "source": "cited [7]"
+  },
+  {
+   "item": "Godement, Theorie des faisceaux (in preparation, published 1958) and Cohomologie des groupes discontinus (Bourbaki 1954): flasque sheaves and equivariant cohomology.",
+   "source": "cited [9], [10]"
+  },
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956): the homological toolkit transported to abelian categories. It came from Cartan's circle, not Grothendieck's school proper.",
+   "source": "cited [6]"
+  },
+  {
+   "item": "Grothendieck-Serre correspondence 1955-1956: drafts of the abelian-category axioms, the injective criterion and the Ext-duality formulation.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's talks in the Seminaire Cartan 1956/57 on algebraic and coherent analytic sheaves. These are approximately contemporaneous with Tohoku's final redaction rather than strictly earlier.",
+   "source": "period knowledge"
+  }
+ ]
+}

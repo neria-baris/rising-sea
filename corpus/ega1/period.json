@@ -1,0 +1,360 @@
+{
+ "dates": [
+  {
+   "item": "Manuscript received by Publ. Math. IHÉS on 17 October 1959. Printed 1960 as Publ. Math. IHÉS no. 4, pp. 5-228; dépôt légal 3rd quarter 1960. Volume contents: Introduction, Chapter 0 §§1-4, Chapter I §§1-10.",
+   "source": "cited"
+  },
+  {
+   "item": "Written up by J. Dieudonné from Grothendieck's notes and lectures, mainly 1958-1959. The authorship line reads 'rédigés avec la collaboration de J. Dieudonné'.",
+   "source": "cited"
+  },
+  {
+   "item": "The scheme concept took shape over 1957-1958. Steps: Grothendieck's work on Riemann-Roch (1957), his correspondence with Serre, and the program announced at the Edinburgh ICM in August 1958 (cited as [7]). Formal geometry was presented at Séminaire Bourbaki exp. 182 in 1958-59 (cited as [8]).",
+   "source": "cited (ICM, Bourbaki 182) / period knowledge (Riemann-Roch, correspondence)"
+  },
+  {
+   "item": "Terminology of the 1960 edition: 'préschéma' means what is now called a scheme; 'schéma' means a separated prescheme (I §5). Modern readers must translate. The 1971 second edition (Springer Grundlehren 166) switched to the modern usage. It also substantially revised the text: general non-noetherian treatment, functorial point of view, and the universal property of Spec among locally ringed spaces.",
+   "source": "period knowledge / later"
+  },
+  {
+   "item": "Planned 13-chapter treatise; only chapters I-IV appeared. EGA II (1961), EGA III (1961, 1963), EGA IV (1964-1967). Much of the planned later material went into SGA 1-7 (1960-1969) and FGA (Bourbaki talks 1959-1962).",
+   "source": "cited (plan in Introduction) / period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Serre, FAC (1955). Coherent algebraic sheaves; the Zariski topology used for Čech cohomology; varieties defined as spaces with a sheaf of functions locally isomorphic to affine models. This is the direct template for preschemes, as the Introduction says.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, 'Sur la cohomologie des variétés algébriques' (1957). Cohomological criterion for affineness. Serre's remark that affine cohomology theory transposes to arbitrary commutative rings.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, GAGA (1955-56). Comparison of algebraic and analytic coherent cohomology. Flatness (introduced there) as the key algebraic property of completion and analytification.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, homological dimension of noetherian rings (Tokyo-Nikko 1955). Homological characterization of regular local rings; stability of regularity under localization.",
+   "source": "cited"
+  },
+  {
+   "item": "H. Cartan's definition of analytic spaces as ringed spaces locally modelled on standard ones. This is the conceptual origin of 'geometric space = topological space + sheaf of rings'.",
+   "source": "cited (footnote, via Serre)"
+  },
+  {
+   "item": "Grauert (1960). Analytic spaces with nilpotent elements in the structure sheaf; moduli of complex structures.",
+   "source": "cited"
+  },
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956). Derived functors, Tor/Ext, spectral sequences.",
+   "source": "cited"
+  },
+  {
+   "item": "Godement, Théorie des faisceaux (1958). Sheaves, flabby resolutions, sheaf cohomology, stalks, the inverse/direct image formalism for ringed spaces.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Tôhoku (1957). Abelian categories, the AB axioms, generators, injective objects in sheaf categories, cohomology as a derived functor, the Grothendieck spectral sequence, functorial language. The Introduction calls it the main source for the functorial language.",
+   "source": "cited"
+  },
+  {
+   "item": "Bourbaki, Algèbre commutative (in preparation; chapters 1-2 on flatness and localization appeared 1961). Localization, the prime spectrum, flat modules.",
+   "source": "cited (as forthcoming)"
+  },
+  {
+   "item": "Zariski-Samuel, Commutative Algebra (1958-60); Samuel, Algèbre locale (1953); Samuel, Cornell notes (1953); Northcott, Ideal Theory (1953). Noetherian rings, primary decomposition, local rings, completions, Krull dimension.",
+   "source": "cited"
+  },
+  {
+   "item": "Zariski, Theory of holomorphic functions (1951). Formal functions along a subvariety and the comparison theorem. Background for I §10 (formal schemes) and for EGA III §§4-5.",
+   "source": "cited"
+  },
+  {
+   "item": "Zariski, new proof of Hilbert's Nullstellensatz (1947). Underlies the Jacobson-ring and closed-point arguments.",
+   "source": "cited"
+  },
+  {
+   "item": "Chevalley, Séminaire Cartan-Chevalley 1955-56. 'Schémas' as sets of local rings in a function field; constructible sets and Chevalley's theorem on images; dimension theory of morphisms; place-theoretic properness. Compared explicitly in I §8.",
+   "source": "cited"
+  },
+  {
+   "item": "Nagata, algebraic geometry over Dedekind domains (1956, 1958). Global geometry over arithmetic bases using Chevalley-style schemes.",
+   "source": "cited"
+  },
+  {
+   "item": "Chow-Igusa, cohomology theory of varieties over rings (1958).",
+   "source": "cited"
+  },
+  {
+   "item": "Kähler, Geometria Arithmetica (1958). An earlier attempt at a unified arithmetic-geometric foundation over general rings.",
+   "source": "cited"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946). Universal domains, generic points, specialization, abstract varieties glued from affine pieces, intersection multiplicities. Scheme points subsume generic points.",
+   "source": "cited"
+  },
+  {
+   "item": "Weil, 'Numbers of solutions of equations in finite fields' (1949): statement of the Weil conjectures.",
+   "source": "cited"
+  },
+  {
+   "item": "Hull-kernel (Jacobson) topology on primitive ideals (1945); Stone's spectrum of Boolean algebras (1937); Gelfand's maximal-ideal space of commutative Banach algebras (1941). Precedents for putting a topology on a set of ideals with basic opens D(f).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Representable functors and the Yoneda lemma (Yoneda 1954); adjoint functors (Kan 1958). Used for defining fibre products by universal property and points with values in a scheme.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Leray's sheaves and spectral sequence (1946-50), known through Godement and Tôhoku.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's Main Theorem (1943/1949) and Zariski's connectedness theorem. Later generalized in EGA III/IV.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Krull: dimension theory, local rings, infinite Galois theory with the Krull topology (1928). The last is relevant to the planned Chapter IX.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chevalley's 1940s notion of local rings of varieties (1943-44).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kodaira-Spencer deformation theory (1958). Infinitesimal deformations as motivation for nilpotents.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, 'Théorie des points proches' (1953). Infinitesimally near points defined via local algebras with nilpotents (Weil algebras).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'A general theory of fibre spaces with structure sheaf' (Kansas 1955). Torsors and nonabelian H^1 for ringed spaces.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958). Local triviality for finite étale covers ('isotriviality'). A precursor of the étale topology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, 'The field of definition of a variety' (1956). Galois descent. A precursor of Chapter VI descent and of FGA exp. 190 (1959-60).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Borel-Serre exposition of Grothendieck-Riemann-Roch (1958). The relative statement for a proper morphism f: X -> Y.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures and the need for a Weil cohomology in characteristic p with a Lefschetz fixed-point formula. Chapter XIII 'Cohomologie de Weil' is in the plan.",
+   "source": "cited (Weil [19]; plan)"
+  },
+  {
+   "item": "Uniform treatment of arithmetic and geometry: varieties over Z, Dedekind domains and arbitrary rings; reduction mod p as a fibre of a morphism. Hence 'arbitrary commutative rings' rather than affine algebras over a field.",
+   "source": "cited (Nagata, Chow-Igusa, Kähler, Serre's remark)"
+  },
+  {
+   "item": "Systematic acceptance of nilpotent elements in local rings, so that fibre products, fibres, intersections and infinitesimal neighbourhoods exist and behave well. As a consequence, rational maps are demoted in favour of morphisms.",
+   "source": "cited (Introduction)"
+  },
+  {
+   "item": "Formal geometry: Zariski's holomorphic functions plus an existence theorem (EGA III §§4-5), used with descent to solve local problems on the base of a proper morphism. Hence formal schemes already in I §10.",
+   "source": "cited (Introduction; Bourbaki 182)"
+  },
+  {
+   "item": "Relative point of view: study a morphism f: X -> Y and its fibres rather than a single variety, as in Grothendieck-Riemann-Roch. Chapter XI is in the plan.",
+   "source": "cited (plan) / period knowledge (GRR 1957)"
+  },
+  {
+   "item": "Fundamental group of schemes, specialization of fundamental groups, an algebraic Riemann existence theorem. Chapter IX; realized in SGA 1.",
+   "source": "cited (plan; Introduction mentions Ch. IX as typical example)"
+  },
+  {
+   "item": "Construction of moduli and parameter spaces: Picard schemes, abelian schemes, group schemes, principal fibre spaces; via representable functors and descent. Chapters VI, VII, XII.",
+   "source": "cited (plan) / period knowledge (FGA 1959-62)"
+  },
+  {
+   "item": "Duality and residues in relative form, generalizing Serre duality. Chapter X.",
+   "source": "cited (plan) / period knowledge (Grothendieck, Bourbaki 149, 1957)"
+  },
+  {
+   "item": "Making commutative algebra geometric: 'interpret in geometric terms the essential notions of commutative algebra and globalize them' through sheaf theory.",
+   "source": "cited (Introduction c))"
+  },
+  {
+   "item": "Providing a formal model for analytic geometry with nilpotents.",
+   "source": "cited (footnote, Grauert)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Algebraic topology applied to algebra: the Zariski topology, despite being non-Hausdorff, supports sheaf cohomology.",
+   "source": "cited (Introduction on FAC)"
+  },
+  {
+   "item": "Algebraic vs. analytic geometry: ringed spaces locally isomorphic to models (Cartan); GAGA; algebraic geometry as a 'formal model' for analytic spaces.",
+   "source": "cited"
+  },
+  {
+   "item": "Number fields vs. function fields, Weil's 'Rosetta stone'. Spec of a Dedekind ring as a curve; primes as points.",
+   "source": "period knowledge (Weil 1940 letter, Kronecker's program); cited indirectly via Nagata, Kähler, Weil [19]"
+  },
+  {
+   "item": "Commutative rings vs. spaces: Gelfand duality for C*-algebras and Stone duality for Boolean algebras. Spec as the 'space of a ring' with elements as functions whose values lie in varying residue fields.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Fibre bundles and families: a morphism as a family of fibres; principal fibre spaces; base change as pullback of bundles.",
+   "source": "cited (plan: 'espaces fibrés principaux', 'espaces fibrés') / period knowledge"
+  },
+  {
+   "item": "Formal neighbourhoods as algebraic tubular neighbourhoods; Zariski's holomorphic functions as analogues of germs of analytic functions along a subvariety.",
+   "source": "cited"
+  },
+  {
+   "item": "Nilpotents as infinitesimals of differential geometry: jets, Weil's points proches, tangent vectors as Spec k[e]/(e^2)-points.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Covering spaces vs. field extensions: the fundamental group as Galois group of the maximal unramified extension.",
+   "source": "period knowledge (planned Ch. IX)"
+  },
+  {
+   "item": "Generic points as Weil's or van der Waerden's 'general points'. Specialization as the closure relation in a topological space.",
+   "source": "cited (Weil Foundations) / period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Functor of points: schemes as Zariski sheaves on (Rings)^op that are locally representable by affine schemes.",
+   "appeared": "Grothendieck in FGA and SGA 3 (1962-64); Demazure-Gabriel, Groupes algébriques (1970); EGA I 2nd ed. (1971)",
+   "reveals": "Locally ringed spaces are one presentation of a sheaf-theoretic gluing of the opposite category of rings. Nilpotents are forced because representable functors must take all rings as test objects. Tool: define a geometric object by the functor it represents and check representability locally."
+  },
+  {
+   "item": "Universal property of Spec: Hom_LRS(X, Spec A) = Hom(A, Γ(X, O_X)).",
+   "appeared": "EGA I 2nd ed. (1971), I.1.6.3; anticipated in EGA II err.",
+   "reveals": "Explains why morphisms must be morphisms of locally ringed spaces, with local homomorphisms on stalks. Without locality, Spec is not right adjoint to Γ and is not fully faithful. Tool: find the adjunction that makes the 'spectrum' construction canonical."
+  },
+  {
+   "item": "Hakim's and Cole's spectra: Spec as the universal locally ringed topos over a ringed topos; spectra for general geometric theories.",
+   "appeared": "M. Hakim, Topos annelés et schémas relatifs (1972); Cole (1970s); Lurie DAG V (2009)",
+   "reveals": "'Local ring' is the geometric theory whose classifying topos gives the Zariski topos. Changing the theory gives strictly Henselian rings and étale spectra, or real-closed rings and real spectra. Tool: choose the class of 'local' objects and admissible maps; the spectrum follows."
+  },
+  {
+   "item": "Hochster's characterization of spectral spaces.",
+   "appeared": "Hochster (1969)",
+   "reveals": "Spec spaces are exactly quasi-compact sober spaces with a basis of quasi-compact opens stable under finite intersection. This explains why sobriety and generic points are built in. They also arise as Stone duals of the distributive lattice of the basic opens D(f)."
+  },
+  {
+   "item": "Joyal's constructive or point-free spectrum: a locale built from the lattice of radicals of finitely generated ideals.",
+   "appeared": "Joyal (1975); Coquand, Lombardi and others (2000s)",
+   "reveals": "The points (prime ideals) are not needed; the basic opens D(f) with the relations D(fg) = D(f)∩D(g) and D(f+g) ⊂ D(f)∪D(g) suffice. Tool: present spectra by generators and relations on 'support' opens."
+  },
+  {
+   "item": "Reconstruction from quasi-coherent sheaves and tensor-triangular spectra.",
+   "appeared": "Gabriel (1962); Thomason (1997); Balmer (2005); Lurie and Bhatt Tannaka duality (2005, 2014)",
+   "reveals": "A scheme is recovered from Qcoh(X) as a tensor category. Morphisms correspond to tensor functors, which justifies quasi-coherent sheaves as the basic objects (I §1, §9). Tool: spectrum = universal support theory for an ideal lattice."
+  },
+  {
+   "item": "Algebraic stacks and algebraic spaces.",
+   "appeared": "Deligne-Mumford (1969); Artin (1969-74); Laumon-Moret-Bailly (2000); Stacks Project (2005-)",
+   "reveals": "The local-model-plus-gluing paradigm of I §2 continues with étale or smooth charts and groupoid-valued gluing. This is needed for the moduli problems of the plan (VI, VII, XII). Separatedness becomes one condition among others on the diagonal."
+  },
+  {
+   "item": "Derived algebraic geometry.",
+   "appeared": "Kontsevich (1990s); Toën-Vezzosi (2004-08); Lurie (2004-)",
+   "reveals": "Nilpotents are the first step toward derived structure. Accepting nilpotents makes fibre products correct set-theoretically; derived rings make them correct homologically (Serre's Tor formula, virtual classes). Tool: when a construction fails to commute with base change or lose information, enlarge the local models."
+  },
+  {
+   "item": "Formal moduli problems and deformation theory.",
+   "appeared": "Schlessinger (1968); Illusie (1971); Lurie and Pridham (2010)",
+   "reveals": "Formal schemes (I §10) and nilpotent thickenings are the domain of infinitesimal deformation functors, which explains their early place in the text. Tool: test functors on Artin local rings."
+  },
+  {
+   "item": "Synthetic differential geometry.",
+   "appeared": "Lawvere (1967); Kock (1981)",
+   "reveals": "Nilpotent infinitesimals as in Weil's points proches, made rigorous in a topos. This explains why tangent spaces and differentials of schemes are representable by Spec k[e]/(e^2)."
+  },
+  {
+   "item": "Non-archimedean and condensed or analytic geometry.",
+   "appeared": "Berkovich (1990); Huber adic spaces (1993-96); Clausen-Scholze condensed and analytic stacks (2019-)",
+   "reveals": "The Cartan-Grauert footnote's program carried out. The ringed-space-plus-module-theory template applies to analytic rings, with categories of complete modules replacing quasi-coherent sheaves. Tool: specify 'local models + a good category of modules + a descent topology'."
+  },
+  {
+   "item": "Relative geometry over other bases: Toën-Vaquié 'Au-dessous de Spec Z', Deitmar monoid schemes, F_1-geometry.",
+   "appeared": "Deitmar (2005); Toën-Vaquié (2009)",
+   "reveals": "The construction of I §§1-2 uses only a symmetric monoidal category, a Zariski-type topology and flat monomorphisms. The commutative-ring setting is one instance."
+  },
+  {
+   "item": "Étale cohomology and motives.",
+   "appeared": "SGA 4-5 (1963-66); Deligne, Weil I-II (1974, 1980); Voevodsky (1990s-2000s)",
+   "reveals": "The planned Chapter XIII, realized through Grothendieck topologies rather than the Zariski topology. This shows the Zariski site of EGA I is too coarse for Weil cohomology and must be replaced by its étale refinement."
+  },
+  {
+   "item": "Deligne's principle 'a good category with bad objects is better than a bad category with good objects'.",
+   "appeared": "Popularized in the 1970s and later",
+   "reveals": "Explains choosing all rings and all preschemes, separated or not and noetherian or not. Closure under fibre products, limits and base change outweighs the pathologies. Tool: define the ambient category first, then single out good objects by properties of morphisms."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "J.-P. Serre, Faisceaux algébriques cohérents (FAC), Ann. of Math. 1955.",
+   "source": "cited"
+  },
+  {
+   "item": "J.-P. Serre, Géométrie algébrique et géométrie analytique (GAGA), 1955-56.",
+   "source": "cited"
+  },
+  {
+   "item": "J.-P. Serre, Sur la cohomologie des variétés algébriques, J. Math. Pures Appl. 1957.",
+   "source": "cited"
+  },
+  {
+   "item": "J.-P. Serre, Sur la dimension homologique des anneaux et des modules noethériens, 1955.",
+   "source": "cited"
+  },
+  {
+   "item": "A. Grothendieck, Sur quelques points d'algèbre homologique (Tôhoku), 1957.",
+   "source": "cited"
+  },
+  {
+   "item": "A. Grothendieck, Cohomology theory of abstract algebraic varieties, ICM Edinburgh 1958.",
+   "source": "cited"
+  },
+  {
+   "item": "A. Grothendieck, Géométrie formelle et géométrie algébrique, Séminaire Bourbaki exp. 182, 1958-59.",
+   "source": "cited"
+  },
+  {
+   "item": "H. Cartan - C. Chevalley, Séminaire ENS 1955-56, Géométrie algébrique.",
+   "source": "cited"
+  },
+  {
+   "item": "R. Godement, Théorie des faisceaux, 1958 (Cartan-school sheaf theory).",
+   "source": "cited"
+  },
+  {
+   "item": "A. Grothendieck, A general theory of fibre spaces with structure sheaf, Univ. of Kansas, 1955.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A. Grothendieck, Théorèmes de dualité pour les faisceaux algébriques cohérents, Séminaire Bourbaki exp. 149, 1957.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A. Borel - J.-P. Serre, Le théorème de Riemann-Roch (d'après Grothendieck), Bull. SMF 1958.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Séminaire C. Chevalley 1958 (Anneaux de Chow; Serre's 'Espaces fibrés algébriques').",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A. Grothendieck, Technique de descente et théorèmes d'existence I (Séminaire Bourbaki exp. 190, Dec. 1959). Contemporaneous with the final text; the start of FGA.",
+   "source": "period knowledge"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "esquisse_part_04#7",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 30,
+ "term": "catégories ∞-isotopiques",
+ "move": "Keep the whole space of morphisms up to homotopy instead of only its set of connected components.",
+ "guiding_question": "Where did I pass to equivalence classes, and what goes wrong if I remember the ways things are equivalent, and the ways between those?",
+ "situation": "Compact surfaces with boundary are compared through the spaces of their self-maps, which are topological groups whose identity components are K(π,1) for small types. The natural symmetries therefore form groupoids of maps rather than sets, and a bicategorical description is needed. For the sphere, the situation is more delicate, because the identifications carry structure that discrete data does not capture. One wishes to prove a principle of harmless choice: any two choices of identification yield canonically equivalent results, and geometric-topological facts can be transported faithfully into an algebraic setting. Existing constructions retain only the set of components of the spaces of identifications. This suffices in favourable cases, but it loses the higher structure that controls gluing and canonicity. What is missing is a notion P that governs how these identifications compose and cohere, so that the principle of harmless choice can be stated and proved. Determine which surfaces require which level of P, and describe the bicategory case algebraically.",
+ "forbidden_terms": [
+  "catégories ∞-isotopiques",
+  "∞-isotopic categories",
+  "oo-isotopiques",
+  "isotopy category",
+  "isotopy",
+  "isotopic",
+  "∞-isotopy"
+ ],
+ "reference": "An ∞-isotopy category of a situation is the (∞,1)-category whose objects are those of the situation and whose morphism ∞-groupoids are the full homotopy types of the spaces of isomorphisms between them, with composition and all higher coherence data retained. The classical isotopy category is recovered by taking π0 of each morphism space, and the passage from the ∞-version to the classical one discards exactly the higher homotopy information.",
+ "examples": [
+  "The ∞-category of spaces, where the morphism ∞-groupoid between two spaces is the homotopy type of the space of homotopy equivalences.",
+  "The homotopy-coherent groupoid of self-homeomorphisms of a compact orientable surface of genus at least 2, with each morphism space kept as a whole space rather than its set of components.",
+  "The ∞-category of chain complexes over a commutative ring, where morphism spaces are the mapping spaces of quasi-isomorphisms.",
+  "The ∞-groupoid of isomorphisms of a locally constant sheaf of sets on a connected space, with its full homotopy type retained."
+ ],
+ "nonexamples": [
+  "The isotopy category of a surface, which records only the set of components of the homeomorphism spaces and so forgets the higher homotopy data.",
+  "The bicategory of groupoids with only 1-morphisms kept, which discards the higher coherence between composites of identifications.",
+  "The category of sets with bijections, whose morphisms are discrete and carry no homotopy information at all."
+ ],
+ "old_notion": "The isotopy category, obtained by taking π0 of each space of isomorphisms.",
+ "leak": []
+}

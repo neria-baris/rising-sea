@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_02#4",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 146,
+ "term": "morphisme cartésien",
+ "move": "Characterize a construction by the universal property of its structure arrow instead of by a recipe for its result.",
+ "guiding_question": "What is the one mapping property of my construction that all later arguments use, and can I define the construction by it?",
+ "situation": "Over a base category E, one works with objects ξ that sit over every object S, and with morphisms that respect these bases. For a morphism f: T → S, one wants to transport an object ξ over S to an object over T. The model case is the projection of a base-changed prescheme back onto the original prescheme. In an abstract category over E there are no points and no explicit constructions, so there is no canonical object to name. Naming one object is a choice, and the choice is determined only up to isomorphism. The arguments that glue these transported objects together depend on one particular relation between the projection and maps arriving from other objects over T, but that relation has not yet been named. The problem is to isolate this relation as a notion P of a morphism α: η → ξ lying over f. With P in hand, the transported object could be characterized so that uniqueness up to unique isomorphism and functoriality follow directly. What is missing is a formulation of P that refers only to morphisms and does not depend on any chosen object.",
+ "forbidden_terms": [
+  "morphisme cartésien",
+  "cartesian morphism",
+  "cartésien",
+  "cartesian",
+  "pullback",
+  "fibre product"
+ ],
+ "reference": "A morphism α: η → ξ lying over f: T → S is cartesian if, for every object η′ over T and every f-morphism u: η′ → ξ, there exists a unique T-morphism u′: η′ → η with u = α ∘ u′. Equivalently, α realizes every such u as a composite through α in exactly one way.",
+ "examples": [
+  "The projection ξ ×_S T → ξ of the base change of a prescheme ξ along f: T → S.",
+  "The identity morphism id_ξ: ξ → ξ, lying over the identity of S.",
+  "Any isomorphism α: η → ξ lying over f: T → S."
+ ],
+ "nonexamples": [
+  "The map {1} → {1,2} over the identity of a point, with η′ = {1,2} and u the identity: no factorization u′ exists.",
+  "The map {a,b} → {c} over the identity of a point, with η′ = {c}: factorizations exist but are not unique.",
+  "The projection X × Y → X over the identity, when Y has at least two points: factorizations exist but are not unique."
+ ],
+ "old_notion": "A chosen fibre product ξ ×_S T in a category with fibre products, defined only up to non-canonical isomorphism.",
+ "leak": []
+}

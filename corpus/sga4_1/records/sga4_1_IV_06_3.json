@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_06#3",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 199,
+ "term": "fibre de E en p",
+ "move": "Define local evaluation as pullback to the test object.",
+ "guiding_question": "Is my local construction a special case of a general change-of-base operation?",
+ "situation": "We work in a topos E of sheaves on a site, whose objects behave like spaces rather than sets. Classically, for a topological space X and a sheaf G on X, the stalk G_x at a point x is computed as a colimit of sections over open neighbourhoods of x, and this stalk is an ordinary set on which arguments can be made. The model example is this stalk, and also the set of geometric points lying over a fixed geometric point for a finite étale covering. In the topos setting, a point of E is given abstractly and carries no obvious system of open neighbourhoods, so there is no direct colimit to write down. The aim is to evaluate any object of E at such a point and obtain an ordinary set, so that equality, monomorphisms, epimorphisms, and initial and final objects can be tested on these sets whenever enough points exist. What is missing is a notion P whose values on objects of E are ordinary sets, which restricts to the classical stalk when E is sheaves on a space, and which is compatible with the structure of E. Determine whether a notion P exists, identify its universal property, and show how it reduces to the stalk in the classical case.",
+ "forbidden_terms": [
+  "fibre",
+  "fiber",
+  "fibre at p",
+  "fibre de E",
+  "inverse image",
+  "F_p"
+ ],
+ "reference": "For a point p : P → E of a topos E, with inverse image functor p^* : E → 𝒰-Ens into the category of 𝒰-small sets, the fibre of an object F of E at p is the set F_p = p^*(F). It is obtained by applying the inverse image functor of the point to F, so it is an ordinary set in the universe 𝒰.",
+ "examples": [
+  "Sheaves on a topological space X with the point given by x in X: the fibre of a sheaf G at x is its stalk G_x.",
+  "Étale sheaves on a scheme with a geometric point s̄: the fibre of a finite étale cover at s̄ is the finite set of its geometric points over s̄.",
+  "G-sets for a group G, the classifying topos BG, with the point given by the forgetful functor: the fibre of a G-set is its underlying set.",
+  "Presheaves on a small category C with the point given by evaluation at an object c: the fibre of a presheaf F is F(c)."
+ ],
+ "nonexamples": [
+  "Global sections Γ(X, G) of a sheaf G on a space X: this is a direct image along the map to a point, not the inverse image of a point.",
+  "The preimage f^{-1}(b) of an element b under a map of sets f: A → B: a fibre of a map, but no point of a topos is involved.",
+  "The value G(U) of a sheaf on an open set U of a space: this is evaluation at an open set, not at a point."
+ ],
+ "old_notion": "The stalk of a sheaf at a point of a topological space, defined as a colimit over open neighbourhoods of the point.",
+ "leak": []
+}

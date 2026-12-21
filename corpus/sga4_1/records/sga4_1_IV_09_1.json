@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_IV_09#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 221,
+ "term": "sous-topos (critère par adjoint exact à gauche)",
+ "move": "Reduce a definition to the one closure condition that implies the rest.",
+ "guiding_question": "Which single property makes the substructure inherit all the structure for free?",
+ "situation": "Let E be a topos of sheaves on a site C. When the topology on C is refined, the sheaves for the finer topology form a full subcategory of E, and this subcategory again behaves as a topos. This is the model case: a full subcategory of a topos can carry the full structure of a topos. The goal is to classify all such full subcategories of E, recognise them from intrinsic data, and compute their intersections and suprema. At present, for each candidate subcategory one must check separately that it is a topos and that its inclusion arises from a geometric morphism, which is cumbersome for classification. One seeks a notion P that a full subcategory of E may satisfy, stated in terms of the inclusion and its adjoint, such that any full subcategory with property P is automatically a topos and the resulting family is closed under intersections. Identify the notion P and show that the family of full subcategories with property P is exactly the family of finer-topology subcategories.",
+ "forbidden_terms": [
+  "sous-topos",
+  "subtopos",
+  "sub-topos",
+  "sub-topoi",
+  "left exact",
+  "reflective"
+ ],
+ "reference": "A strictly full subcategory E′ of a topos E is a subtopos if and only if its inclusion functor E′ → E admits a left adjoint that is left exact. Such an E′ is then itself a topos.",
+ "examples": [
+  "Sheaves on a site C for a finer Grothendieck topology, inside the sheaves for a coarser one, with sheafification as the left adjoint.",
+  "Sheaves on a closed subspace Z of a topological space X, inside Sh(X), with restriction i^* as the left adjoint.",
+  "The full subcategory of objects of E isomorphic to the terminal object, equivalent to Set, with the map X to the terminal object as the left adjoint."
+ ],
+ "nonexamples": [
+  "The full subcategory of finite sets inside Set: it is not a topos and its inclusion has no left adjoint.",
+  "The full subcategory of Set with objects the empty set and the one-point set: it is a preorder, not a topos."
+ ],
+ "old_notion": "A topos E′ together with a geometric morphism E′ → E whose inverse image functor is fully faithful, where being a topos must be checked separately.",
+ "leak": []
+}

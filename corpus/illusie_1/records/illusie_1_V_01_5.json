@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_V_01#5",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 280,
+ "term": "CF(A) (catégorie des complexes filtrés)",
+ "move": "Impose the weakest finiteness condition that the applications tolerate and that lets every proof go by induction on the graded pieces.",
+ "guiding_question": "What is the smallest enlargement of my objects that is closed under the operations I need and still admits induction down to the old case?",
+ "situation": "A known construction attaches to each structured object E a family of complexes of principal parts 0→E⊗Ω¹→P¹(E)→E→0, one for each step of a chain of sub-objects of E. In the model case these are genuine chain complexes. The aim is to fix a chain-level category in which such families can be compared, and from which homotopy and derived categories of the same kind can later be built. That category is not yet in hand. Objects carrying a chain of sub-objects do not form an abelian category, so the usual theory of chain complexes over an abelian category does not apply directly. Letting the chain grow without bound would also raise convergence questions, but only finitely many steps occur here: a sub-object E' of E, and finite tensor and exterior powers of these. What is missing is a notion P: a class of structured complexes, larger than the plain complexes of A, that is closed under the operations needed here and still admits induction on the length of the chain down to the unfiltered case.",
+ "forbidden_terms": [
+  "CF(A)",
+  "filtered complexes",
+  "filtered complex",
+  "complexes filtrés",
+  "filtration",
+  "filtered"
+ ],
+ "reference": "An object is a pair (K, F) where K is a complex in A and F = (F^p K)_p is a decreasing family of subcomplexes of K, with F^p K = K for p sufficiently small and F^p K = 0 for p sufficiently large, so that only finitely many steps are proper. A morphism (K, F) → (K', F') is a morphism of complexes f: K → K' with f(F^p K) ⊂ F^p K' for every p.",
+ "examples": [
+  "K = Z in degree 0 with F^0 K = K and F^1 K = 0 (a one-step filtration).",
+  "A bounded complex K with the stupid filtration F^p K = σ≥p K, which vanishes for p large.",
+  "The two-term complex 0→X→Y→0 in degrees 0 and 1, with F^0 = whole complex and F^1 = (0 in degree 0, Y in degree 1)."
+ ],
+ "nonexamples": [
+  "Z in degree 0 with F^p = 2^p Z for p ≥ 0 and F^p = Z for p < 0: infinitely many nonzero steps, never zero.",
+  "Z --1--> Z in degrees 0 and 1 with F^1 = Z in degree 0 alone: not closed under the differential, so not a subcomplex.",
+  "A plain complex K with no filtration data at all: it is a complex of A but not an object of the enlarged category."
+ ],
+ "old_notion": "The unfiltered category of complexes of A, which carries no filtration data.",
+ "leak": []
+}

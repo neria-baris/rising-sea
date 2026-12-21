@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_01#5",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 6,
+ "term": "foncteur exact à gauche",
+ "move": "Isolate a property that every solution necessarily has, state it in finitely checkable form, and find what must be added to make it sufficient.",
+ "guiding_question": "What does every solution of my problem automatically satisfy, and is that already enough to construct one?",
+ "situation": "We study covariant functors F from a category C with limits to the category of sets. The representable functor Hom(X, -) is the model example: it is the prototype that we would like to recover, and its behaviour under the limit constructions of C is the feature we want to isolate. The target is a converse. Given a covariant functor to sets, we want conditions under which it is strictly pro-representable, that is, a limit of representable functors along an inverse system controlled by the structure of C. A natural first attempt is to check whether every solution has a notion P. Every candidate we construct appears to have it, and this is visibly true in the representable case. But P is a necessary feature, not yet a sufficient one: it does not tell us how to build a minimal pair dominating a given pair of objects. What is missing is a condition that is strong enough to guarantee the construction yet checkable in practice. In artinian categories the domination step becomes automatic, which suggests the right condition should reduce to a simple test on the diagrams that C admits. The problem is to identify which property of representable functors, beyond P, is sufficient for pro-representability.",
+ "forbidden_terms": [
+  "left exact",
+  "left-exact",
+  "left exactness",
+  "exact à gauche",
+  "foncteur exact à gauche",
+  "exact functor",
+  "exactness"
+ ],
+ "reference": "A covariant functor F between categories with finite projective limits is left exact if it commutes with finite projective limits. Equivalently, F commutes with finite products and fibre products, that is, it sends finite products to products and fibre products to fibre products. Equivalently, F commutes with finite products and with exact diagrams, sending each equalizer-type diagram (kernel pair or equalizer of two arrows) to a diagram of the same type in the target.",
+ "examples": [
+  "Hom(X, -): C → Sets for an object X of a category C with finite projective limits (the representable model example).",
+  "The forgetful functor from abelian groups to sets.",
+  "The identity functor of any category with finite projective limits.",
+  "The functor X ↦ S × X from sets to sets, for a fixed set S."
+ ],
+ "nonexamples": [
+  "The functor X ↦ X ⊔ {*} on sets, which fails to commute with binary products.",
+  "The covariant power set functor on sets, which fails to commute with binary products."
+ ],
+ "old_notion": "A left exact additive functor between abelian categories, which preserves kernels.",
+ "leak": []
+}

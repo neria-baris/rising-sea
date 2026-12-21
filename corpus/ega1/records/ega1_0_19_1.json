@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_19#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 154,
+ "term": "application rationnelle",
+ "move": "Define a partially defined map as the germ of honest maps along a filtering family of large subsets.",
+ "guiding_question": "If my object is only defined 'almost everywhere', which family of large subsets, closed under intersection, lets me take germs?",
+ "situation": "A projective variety X is sent to a target Y by projection from a point p that lies on X. The formula is a quotient of forms that is undefined exactly where all the defining forms vanish, a proper closed set that cannot be evaluated. Different expressions for the same transformation can have different domains of definition, and one wants to compare them on a common domain. The classical treatment of such transformations assumes irreducible reduced varieties with a function field, and that assumption fails for schemes that are reducible or carry nilpotent structure. One is trying to build a single object that records the transformation over a whole family of large subsets, and to show that it is determined by its restriction to those subsets. The missing ingredient is a notion P: a rule that decides which subsets of X are large enough to control the transformation, and that is compatible with restriction, so that two descriptions can be compared where both are defined. Without P, the transformation has no canonical representative, and the morphisms cannot be organized into one object that is compatible with the category structure.",
+ "forbidden_terms": [
+  "rational map",
+  "application rationnelle",
+  "rational",
+  "birational",
+  "rational function",
+  "dense open"
+ ],
+ "reference": "A rational map from a prescheme X to a prescheme Y is an equivalence class of pairs (U, f), where U is an open dense subset of X and f: U → Y is a morphism. Two such pairs (U, f) and (V, g) are equivalent when f and g agree on some open dense subset of the intersection U ∩ V.",
+ "examples": [
+  "Projection from a point of a smooth conic in P^2 onto a line, undefined only at the chosen point.",
+  "The map A^2 → A^1 sending (x, y) to y/x, defined on the complement of the line x = 0.",
+  "The Cremona involution (x:y:z) ↦ (yz:xz:xy) of P^2, defined off the three coordinate lines.",
+  "Any morphism X → Y, represented by the pair (X, f) with domain all of X."
+ ],
+ "nonexamples": [
+  "A morphism defined only on the first line minus the origin inside the union of two lines meeting at the origin, whose domain misses the second line.",
+  "A function given only on the closed curve x = 0 in A^2, which is not an open subset and so has no domain of the required kind."
+ ],
+ "old_notion": "A transformation defined by a homomorphism of function fields, usable only for integral varieties.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_03#7",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 22,
+ "term": "structure de Hodge réelle",
+ "move": "Recast a grading with a symmetry as a representation of a group defined over the small field.",
+ "guiding_question": "Is my decomposition the eigenspace decomposition of a symmetry group that is defined before extending scalars?",
+ "situation": "Let X be a smooth projective complex variety. Its singular cohomology with rational coefficients splits into pieces indexed by pairs of integers, and complex conjugation of the coefficients exchanges the pieces. A standard example is the cohomology of a smooth complex curve of genus g, where the middle degree splits into two conjugate summands of equal dimension. One wants a single intrinsic object that records this splitting for vector spaces defined over the real numbers, so that tensor products, duals and internal Hom spaces of such objects can be formed without choosing a basis or extending scalars. The naive approach records the splitting only after complexifying. This gives a notion that depends on a choice of square root of minus one and does not descend to the real space. What is missing is a notion P: a structure on a finite-dimensional real vector space, defined before any extension of scalars, that yields the splitting after complexification, and whose morphisms are the linear maps preserving it. One would like to show that objects with notion P are closed under the usual operations, and that they form an abelian category with a well-behaved tensor product.",
+ "forbidden_terms": [
+  "Hodge structure",
+  "structure de Hodge",
+  "real Hodge structure",
+  "Hodge",
+  "Hodge decomposition",
+  "Deligne torus"
+ ],
+ "reference": "A real Hodge structure is a finite-dimensional real vector space V together with an action of the real algebraic group S = Res_{C/R} G_m, that is, a homomorphism of real algebraic groups from S to GL(V). Equivalently, the action is an algebraic representation of the Deligne torus S over R. Its complexification then splits into eigenspaces for the characters of S_C, and these eigenspaces are interchanged by complex conjugation.",
+ "examples": [
+  "H^n(X, R) for a compact Kähler manifold X, with the action of S determined by the pure weight n Hodge decomposition.",
+  "R(k) for any integer k, the real line on which S acts through the character (z z-bar) raised to the power minus k.",
+  "H^1 of a compact Riemann surface of genus g with real coefficients, of weight 1.",
+  "The real vector space H^1(E, R) of an elliptic curve E over C, where E is defined over R."
+ ],
+ "nonexamples": [
+  "A real vector space with an action of the cyclic group of order 2 by a sign, since a finite group does not carry the data of the torus S.",
+  "The complexification V tensor C with its splitting into pieces interchanged by conjugation, but with no real form V given before extension of scalars.",
+  "A complex vector space of dimension 1, regarded only as a complex space with an action of S over C, since no real structure is specified."
+ ],
+ "old_notion": "A decomposition of the complexification V tensor C into pieces V^{p,q} with V^{q,p} equal to the conjugate of V^{p,q}, which depends on a choice of i and is not an intrinsic structure on the real space.",
+ "leak": []
+}

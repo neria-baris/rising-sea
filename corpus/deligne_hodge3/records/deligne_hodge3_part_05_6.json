@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_05#6",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 38,
+ "term": "structure de Hodge mixte sur H*(X., Z) par transport",
+ "move": "Rerun a transport-and-independence argument at the level of generality its hypotheses already allow.",
+ "guiding_question": "Does my proof for objects work unchanged for diagrams of objects, and what new examples would that capture?",
+ "situation": "For a smooth proper variety with a normal crossings boundary, the cohomology carries a rich filtered structure with weights, and this structure is functorial for maps that respect the chosen model. One wants the same kind of structure on the cohomology of an arbitrary separated object X, which need not be smooth or proper. The model example is the classifying object BG of a linear algebraic group, whose cohomology is the group of interest and which is approximated by a tower of varieties built from a combinatorial presentation. The difficulty is that the known theorem applies only to good smooth proper models with boundary, while any presentation of X depends on a choice of approximation. What is missing is a notion P that assigns to each such presentation a structure on the cohomology, compatible across all presentations, so that the result does not depend on which approximation was chosen. One must check that the argument already used for schemes works unchanged once such presentations exist.",
+ "forbidden_terms": [
+  "mixed Hodge structure",
+  "Hodge mixte",
+  "mixed Hodge",
+  "Hodge structure",
+  "transport",
+  "simplicial"
+ ],
+ "reference": "For a separated simplicial scheme X., the mixed Hodge structure on H*(X.,Z) is defined by transport: choose an admissible diagram Z. (a simplicial smooth proper scheme with normal crossings boundary, together with a map to X. inducing an isomorphism H*(X.,Z) -> H*(Z.,Z)) and transport the mixed Hodge structure already defined on H*(Z.,Z) back along this isomorphism. The resulting structure is independent of the choice of admissible diagram.",
+ "examples": [
+  "A constant simplicial scheme X. with X smooth and proper, where the structure is the one already known on the cohomology of X.",
+  "The Cech nerve of a smooth proper covering of a separated scheme, whose cohomology is computed by a simplicial smooth proper model.",
+  "The approximations B_G^(n) of the classifying object of a linear algebraic group G, with the transported structure on H*(BG).",
+  "A separated scheme X admitting a simplicial smooth proper hypercover with normal crossings boundary, so that the cohomology of X is transported from the hypercover."
+ ],
+ "nonexamples": [
+  "A simplicial scheme whose terms are smooth and proper but whose boundary divisors fail to form a normal crossings divisor, so no admissible diagram exists.",
+  "A simplicial scheme of singular proper varieties with no smooth model supplying the required isomorphism on cohomology.",
+  "A diagram of smooth proper schemes whose maps do not induce an isomorphism on cohomology, so the transport is undefined."
+ ],
+ "old_notion": "The mixed Hodge structure on the cohomology of a single smooth proper variety with normal crossings boundary, applied only to smooth proper models rather than arbitrary separated simplicial schemes.",
+ "leak": []
+}

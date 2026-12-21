@@ -1,0 +1,35 @@
+{
+ "id": "deligne_weil2_part_14#4",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": "112",
+ "term": "foncteur dual D (à valeur dans le complexe dualisant)",
+ "move": "Define the dual by mapping into an object transported canonically from the base, so that duality commutes with change of space.",
+ "guiding_question": "What is the right 'test object' to map into so that taking duals commutes with every operation in my argument?",
+ "situation": "Let X be a scheme of finite type over a field, and let D^b_c(X) be the bounded derived category of constructible complexes. When X is smooth of dimension n, Poincaré's classical theorem relates cohomology in degree i to compactly supported cohomology in degree 2n minus i. For constant or lisse coefficients, this gives a canonical way to turn one complex into another, shifted by 2n and twisted, and the operation is compatible with proper pushforward. Singular schemes and general constructible complexes have no such rule. Taking fibrewise linear inversion of a complex does not commute with direct images, and a naive internal Hom into a constant sheaf fails to behave well along singular loci. The goal is to build an assignment K to K' on D^b_c(X), defined for every X, that reverses the direction of morphisms, commutes with proper pushforward, and exchanges the functors i^* and i^! under closed immersions. Such an assignment must be governed by a notion P that is compatible with all these operations at once. What is missing is a canonical choice of target object that makes the assignment behave correctly on every X.",
+ "forbidden_terms": [
+  "dual",
+  "dualizing",
+  "duality",
+  "Verdier",
+  "RHom",
+  "dualisant",
+  "contravariant",
+  "contragredient"
+ ],
+ "reference": "For X a scheme of finite type over a field k with dualizing complex omega_X, the functor D from D^b_c(X) to itself is defined by D(K) = RHom(K, omega_X). It reverses morphisms, and there is a canonical isomorphism D(D(K)) ≅ K, so D is involutive. This is the Grothendieck-Verdier duality functor, and the source passage introduces D under this name.",
+ "examples": [
+  "The constant sheaf Q_X on a smooth X of dimension n, where D(Q_X) ≅ Q_X[2n](n).",
+  "The skyscraper k on Spec k, where D(k) ≅ k.",
+  "A constructible complex K on a point, where D(K) is the graded linear inverse of K with degrees negated.",
+  "A closed immersion i: Z to X with K on Z, where D_X(i_*K) ≅ i_*D_Z(K)."
+ ],
+ "nonexamples": [
+  "The identity functor K to K, which does not reverse morphisms.",
+  "The naive fibrewise linear inversion K to Hom(K, Q_X) on a singular X, which fails to commute with proper pushforward.",
+  "The internal Hom into a constant sheaf on a cuspidal curve, which does not give the correct shift and twist."
+ ],
+ "old_notion": "Naive fibrewise linear inversion of complexes, or internal Hom into a constant sheaf.",
+ "leak": []
+}

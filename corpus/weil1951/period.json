@@ -1,0 +1,254 @@
+{
+ "dates": [
+  {
+   "item": "Text identified as André Weil, 'Sur la théorie du corps de classes', J. Math. Soc. Japan 3, no. 1 (May 1951), pp. 1–35. The OCR header reads 'Vol. §, No. 1, May, 1981'; this is an OCR error for Vol. 3, 1951. Chevalley's 'Deux théorèmes d'arithmétique' is cited as 'ce vol. p. 36', which places it immediately after this paper in the same issue.",
+   "source": "cited (header and bibliography item 5c), corrected by period knowledge"
+  },
+  {
+   "item": "Written about 1950, while Weil was at the University of Chicago (1947–58). The terminus post quem is the 2nd edition (1951) of Weil's 'L'intégration dans les groupes topologiques', which is cited. Nakayama's 'Idèle-class factor-sets and class-field theory' and Hochschild–Nakayama's 'Cohomology in class-field theory' are cited as 'paraîtra dans Ann. of Math.'. They appeared in Ann. of Math. 55 (1952), so the manuscript predates them and the work is contemporaneous with them.",
+   "source": "cited + period knowledge"
+  },
+  {
+   "item": "Contemporaneous with Artin's Princeton seminar of 1949–50 and the Artin–Tate seminar of 1951–52, which recast class field theory cohomologically. Tate's thesis (1950) and Hochschild's 'Local class field theory' (Ann. of Math. 51, 1950) date from the same period. This is not a Grothendieck-school text in the strict sense: it is Weil and Bourbaki-era arithmetic. It is a foundational source for the Weil group, which the Grothendieck school (SGA 4½, Weil II) later took over.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Takagi–Artin class field theory: the existence theorem, the Artin reciprocity law (1927), and the reduction of the principal ideal theorem to group theory (Artin 1930).",
+   "source": "cited (Artin 1b; text §I)"
+  },
+  {
+   "item": "Chevalley's idèles and idèle classes. Chevalley introduced them in 1936 for infinite extensions and in 1940 for an algebraic, non-analytic proof of class field theory. The text says outright that it restates this framework in 'la forme qui nous parait la plus appropriée', with restricted product topology and C_k = I_k/P_k.",
+   "source": "cited (Chevalley 5a, 5b)"
+  },
+  {
+   "item": "The product formula and the Artin–Whaples axiomatic characterization of global fields. Weil uses it to define valuations uniformly for number and function fields and to normalize them so that Σ v(x) = 0.",
+   "source": "cited (Artin–Whaples 2)"
+  },
+  {
+   "item": "Eilenberg–MacLane cohomology of abstract groups (1947): cocycles of arbitrary dimension, factor sets as 2-cocycles, and H^2 classifying group extensions. This is the language in which W_{K/k} is defined as the extension of g(K/k) by C_K given by a class in H^2(g(K/k), C_K).",
+   "source": "cited (Eilenberg–MacLane 6)"
+  },
+  {
+   "item": "Classical theory of factor systems and of crossed-product algebras (Schur, Noether, Brauer, Hasse). This includes Hasse's local invariants and the Brauer–Hasse–Noether theorem (1932), and it is the background for the 'fundamental class'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Nakayama's and Hochschild–Nakayama's cohomological description of the idèle-class factor set (the fundamental class). The text mentions it in footnote 1 as a different invariant characterization of the same class.",
+   "source": "cited (Nakayama 10a, Hochschild–Nakayama 10b)"
+  },
+  {
+   "item": "Hochschild's cohomological local class field theory (1950) and Artin–Tate's axiomatics in progress, later published as 'class formations'. Tate's higher cohomology groups of class field theory (Ann. of Math. 56, 1952) followed shortly after.",
+   "source": "period knowledge (Tate 1952: later, but almost simultaneous)"
+  },
+  {
+   "item": "The principal ideal theorem and the transfer (Verlagerung) homomorphism, via Furtwängler (1930), Iyanaga (1934) and Artin's reduction. In the theory of the Weil group, the transfer gives the comparison W_{K/k}^{ab} ≅ C_k and the compatibility of the W_{K/k} as K varies.",
+   "source": "cited (Furtwängler 7, Iyanaga 9, Artin 1b)"
+  },
+  {
+   "item": "Finite group theory textbooks covering transfer, group extensions and induced representations.",
+   "source": "cited (Speiser 12, Zassenhaus 14)"
+  },
+  {
+   "item": "Artin L-series for general Galois characters (1923, 1931) and the Artin conductor framework.",
+   "source": "cited (Artin 1a, 1c)"
+  },
+  {
+   "item": "Brauer's theorem (1947) that Artin L-series are meromorphic, proved via characters induced from elementary subgroups. Weil uses it to obtain meromorphy of L-series attached to representations of the new group, which mix Artin and Hecke.",
+   "source": "cited (Brauer 4)"
+  },
+  {
+   "item": "Hecke Grössencharaktere and their L-functions (1918–20). The text identifies them as the characters of C_k.",
+   "source": "cited (Hecke 8; text §I)"
+  },
+  {
+   "item": "F. K. Schmidt's local class field theory ('im Kleinen', 1930).",
+   "source": "cited (Schmidt 11)"
+  },
+  {
+   "item": "Haar measure, integration on locally compact groups, and Pontryagin duality, used as tools for handling the topological groups I_k, C_k and G_k.",
+   "source": "cited (Weil 13)"
+  },
+  {
+   "item": "Bourbaki, Algèbre IV–V (1950): fields and Galois theory, in the Bourbaki style of topological-algebraic definitions.",
+   "source": "cited (Bourbaki 3)"
+  },
+  {
+   "item": "Krull's Galois theory of infinite extensions (1928) with the profinite topology. It is needed to make sense of the 'topologie habituelle' on Gal(A_k/k) and of G_k, G_k^0 and G'_k.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Shafarevich's theorem (1946): the extension class of Gal(K^{ab}/k) over Gal(K/k) by Gal(K^{ab}/K) is the image of the fundamental class under reciprocity. Read this way, W_{K/k} is the idèle-class 'lift' of that Galois extension.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Tate's thesis (1950): Fourier analysis on adèles and idèles, local and global zeta integrals, and the functional equation for Hecke L-functions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil's proof of the Riemann hypothesis for curves over finite fields (Courbes algébriques et variétés abéliennes, 1948) and Foundations of Algebraic Geometry (1946).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Fibre bundle theory: Steenrod, 'Topology of Fibre Bundles' (1951), plus the Chern–Weil and Leray–Cartan sheaf and spectral-sequence work. The text invokes 'espaces fibrés' explicitly as a place to look.",
+   "source": "period knowledge (the allusion itself is in the text)"
+  },
+  {
+   "item": "Hochschild–Serre spectral sequence (1953) and Tate cohomology (1952). These are not used in the text but quickly became the standard tools for the same computations.",
+   "source": "later"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Interpreting the whole idèle class group C_k as a Galois-type group. For function fields, C_k ≅ G_k, the subgroup of Gal(A_k/k) inducing integral powers of Frobenius, with discrete quotient Z. For number fields only C_k/D_k ≅ Gal(A_k/k), because the connected component D_k from the archimedean places is lost. The text calls the search for an interpretation of C_k itself 'l'un des problèmes fondamentaux de la théorie des nombres', and this paper treats a 'question préjudicielle' toward it.",
+   "source": "cited (text §I)"
+  },
+  {
+   "item": "The Riemann hypothesis: 'il se peut qu'une telle interprétation renferme la clef de l'hypothèse de Riemann.'",
+   "source": "cited (text §I)"
+  },
+  {
+   "item": "Making canonical the structure of C_K as a g(K/k)-module together with its fundamental class. Weil turns the 2-cocycle class into an actual group, W_{K/k}, an extension of g(K/k) by C_K. He then shows these groups form a projective system with transfer and norm compatibilities, so one can speak of a group attached to k.",
+   "source": "cited (text §II, footnote 1) + period knowledge of the paper's content"
+  },
+  {
+   "item": "Unifying Hecke L-series (characters of C_k) and Artin L-series (representations of Galois groups) in one family: L-series of representations of the Weil group. Meromorphy is proved via Brauer, with Artin's conjecture on holomorphy in the background.",
+   "source": "cited (Artin 1a, 1c; Brauer 4; Hecke 8) + period knowledge"
+  },
+  {
+   "item": "Recasting class field theory cohomologically, in the program of Artin, Hochschild, Nakayama and Tate, and giving the fundamental class an invariant meaning.",
+   "source": "cited (Nakayama 10a, 10b; Eilenberg–MacLane 6)"
+  },
+  {
+   "item": "The Weil conjectures (1949) and the broader program of transferring function-field techniques to number fields.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Number fields vs. function fields over finite fields. This analogy organizes the whole text. In the function-field case C_k ≅ G_k exactly, with G_k/G_k^0 ≅ Z coming from Frobenius; the number-field case should be 'analogue en quelque manière'. The archimedean places are the obstruction: the Z of degrees becomes R.",
+   "source": "cited (text §I)"
+  },
+  {
+   "item": "Weil's 'Rosetta stone' (letter to his sister, 1940; 'De la métaphysique aux mathématiques', 1960): number fields, function fields over F_q, and Riemann surfaces as three parallel columns.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Topology and fibre spaces vs. arithmetic. Weil suggests the sought interpretation should come from fibre spaces, which already matter in topology, algebraic geometry and Hilbert spaces, 'et bientôt sans doute arithmétique'. Group extensions by C_K are the arithmetic counterpart of principal bundles and gerbes.",
+   "source": "cited (text §I)"
+  },
+  {
+   "item": "Galois groups as fundamental groups, in the line of Riemann's existence theorem and the topological covering-space dictionary. Abelian class field theory plays the role of describing H_1 by 'divisor classes'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Group extensions and factor sets vs. obstruction classes in topology: H^2 classifies extensions just as characteristic classes classify bundles.",
+   "source": "period knowledge (Eilenberg–MacLane cited)"
+  },
+  {
+   "item": "Duality and harmonic analysis on locally compact abelian groups (Pontryagin) as the model for class field theory and for L-functions (Tate's thesis).",
+   "source": "period knowledge (Weil 13 cited)"
+  },
+  {
+   "item": "A Hilbert-space or spectral interpretation of the zeros of zeta functions (Hilbert–Pólya). The text lists 'espaces de Hilbert' among the fields where fibre spaces matter.",
+   "source": "period knowledge (hint in text)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Weil groups as 'absolute' Weil groups W_k and W_{k_v} with local–global compatibility. Systematized in Artin–Tate's class formations and in Tate's 'Number theoretic background' (Corvallis 1979).",
+   "appeared": "Artin–Tate notes 1951–52 (publ. 1968); Tate 1979",
+   "reveals": "The construction works for any class formation (G, A, fundamental classes). The Weil group is the universal extension realizing the fundamental class. Tool: a canonical cohomology class can be turned into a group (an extension) to define objects 'between' a Galois group and its abelianization."
+  },
+  {
+   "item": "Weil–Deligne group, and Deligne's use of Weil groups for local constants (ε-factors) and for the functional equation.",
+   "appeared": "Deligne, 'Les constantes des équations fonctionnelles des fonctions L' (Antwerp II, 1973)",
+   "reveals": "W_k with its Z-grading, rather than the Galois group, is the right object for representations with continuous ℓ-adic or complex coefficients. Its definition, with discrete Frobenius rather than the profinite completion, matches the geometry over F_q exactly, so the function-field model in §I was the correct one."
+  },
+  {
+   "item": "Weil sheaves and the Weil group of a variety over F_q, as π_1 of X ⊗ F̄_q extended by Frobenius powers Z instead of Ẑ.",
+   "appeared": "Deligne, 'La conjecture de Weil II' (1980); SGA 4½",
+   "reveals": "G_k as defined in the text (the Frobenius-integral-power subgroup with discrete quotient Z) is the arithmetic fundamental group 'with Z in place of Ẑ'. This is exactly what is needed for weights and for the Grothendieck–Lefschetz trace formula. Tool: replace profinite completions by their dense discrete-generated subgroups when eigenvalues and weights matter."
+  },
+  {
+   "item": "Langlands program: L-parameters as homomorphisms from W_k or W'_k to the L-group; the conjectural Langlands group L_k extending W_k; local Langlands for GL_n (Harris–Taylor, Henniart).",
+   "appeared": "Langlands 1967–1979; Kottwitz 1984; Harris–Taylor and Henniart 2000–01",
+   "reveals": "Weil's mixed Artin–Hecke L-series are the GL_1-and-finite-image shadow of automorphic L-functions. The 'interpretation of C_k' problem becomes the question of a group whose representations parametrize automorphic forms. The Weil group is the abelian and solvable-finite part of that group."
+  },
+  {
+   "item": "Galois gerbs and the gerbe reading of the Weil group extension: Langlands–Rapoport, Kottwitz's B(G), Kaletha's rigid inner forms.",
+   "appeared": "Langlands–Rapoport 1987; Kottwitz 1985–97; Kaletha 2016",
+   "reveals": "An extension of g(K/k) by C_K given by an H^2 class is a banded gerbe. Weil's construction is an early instance of 'make the cohomology class into a geometric object' (stack or gerbe), which is why the W_{K/k} only assemble up to non-unique isomorphism into a projective limit. Tool: when a family of extensions is canonical only up to inner automorphism, work with the gerbe or 2-categorical limit."
+  },
+  {
+   "item": "Fargues–Fontaine curve and the geometrization of local Langlands: W_{Q_p} ≅ π_1 of Div^1 = Spd(C_p)/φ^Z, and more generally the Weil group as a fundamental group of a perfectoid or diamond 'space'.",
+   "appeared": "Fargues 2016; Scholze 'Lectures on p-adic geometry' (Berkeley 2014, publ. 2020); Fargues–Scholze 2021",
+   "reveals": "This fulfils Weil's 'espaces fibrés' hint locally. The Weil group, not the Galois group, is honestly a geometric fundamental group, and the discrete Z is the quotient by a Frobenius action. Tool: look for a space whose π_1 is the desired group, quotienting by Frobenius as a discrete group action."
+  },
+  {
+   "item": "Lichtenbaum's Weil-étale cohomology and Weil-étale topology, aimed at special values of zeta functions.",
+   "appeared": "Lichtenbaum 2005 (F_q case), 2009 (number rings); Flach–Morin 2018",
+   "reveals": "Replacing Galois groups by Weil groups (Z in place of Ẑ, R for archimedean contributions) makes cohomology finitely generated with the right ranks for special-value formulas. The connected component D_k that Weil could not interpret is exactly what produces regulators and archimedean factors."
+  },
+  {
+   "item": "Deninger's program (foliated dynamical systems with an R-action whose periodic orbits are primes) and Connes' adelic spectral interpretation of zeros, including the arithmetic site of Connes–Consani.",
+   "appeared": "Deninger 1990s–2000s; Connes 1999; Connes–Consani 2014–",
+   "reveals": "These programs take up §I directly. The R ≅ C_k/C_k^0 factor of the number-field case should be a 'flow' analogue of the Frobenius Z. A Hilbert space or spectral realization would make the RH link Weil suggests. Tool: replace discrete Frobenius by a continuous R-flow to accommodate archimedean places."
+  },
+  {
+   "item": "Kucharczyk–Scholze topological realizations of absolute Galois groups.",
+   "appeared": "Kucharczyk–Scholze 2018",
+   "reveals": "Galois groups of fields containing roots of unity can be realized as fundamental groups of compact Hausdorff spaces with matching cohomology. This is a concrete answer in a different direction to the 'topology vs. arithmetic' fibre-space idea."
+  },
+  {
+   "item": "Condensed mathematics: C_k, I_k and W_k as condensed groups, and solid or liquid coefficient theories.",
+   "appeared": "Clausen–Scholze 2019–",
+   "reveals": "This handles uniformly the mix of discrete, profinite and connected-real pieces (U_v, D_k, R vs. Z) that forced Weil's case distinctions. Tool: definitions involving locally compact topological groups of mixed type should be made in a condensed setting, where quotients like C_k/D_k behave well."
+  },
+  {
+   "item": "Motivic Galois groups and Taniyama groups: the connected part of the Weil group of Q (the Serre group) as the motivic group of CM motives.",
+   "appeared": "Serre 1968; Deligne–Milne–Ogus–Shih 1982 (LNM 900); Langlands 1979",
+   "reveals": "Algebraic Hecke characters of the Weil group's abelianization C_k are realized by motives. The non-Galois part of C_k (D_k and the archimedean data) is accounted for by a pro-algebraic group. Tool: describe 'Galois groups with archimedean information' as Tannakian groups of a suitable category."
+  },
+  {
+   "item": "Tate–Poitou duality and Galois cohomology of global fields.",
+   "appeared": "Tate 1962; Poitou 1963",
+   "reveals": "The role of C_K as a dualizing module for global Galois cohomology explains why the fundamental class, and hence W_{K/k}, is the canonical structure attached to C_K."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Chevalley, 'Généralisation de la théorie du corps de classes pour les extensions infinies' (1936) and 'La théorie du corps de classes' (1940): the idèle framework this text restates.",
+   "source": "cited (5a, 5b)"
+  },
+  {
+   "item": "Chevalley, 'Deux théorèmes d'arithmétique' (same volume).",
+   "source": "cited (5c)"
+  },
+  {
+   "item": "Weil, 'L'intégration dans les groupes topologiques et ses applications' (1940; 2e éd. 1951).",
+   "source": "cited (13)"
+  },
+  {
+   "item": "Bourbaki, Algèbre IV–V (1950).",
+   "source": "cited (3)"
+  },
+  {
+   "item": "Weil, 'Sur l'analogie entre les corps de nombres algébriques et les corps de fonctions algébriques' (1939) and the 1940 letter to Simone Weil.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946); 'Sur les courbes algébriques et les variétés qui s'en déduisent' and 'Variétés abéliennes et courbes algébriques' (1948).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, 'Numbers of solutions of equations in finite fields' (Bull. AMS 1949): the Weil conjectures.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, 'Number theory and algebraic geometry', ICM Cambridge MA (1950).",
+   "source": "period knowledge"
+  }
+ ]
+}

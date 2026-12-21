@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_21#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 176,
+ "term": "préschéma image fermée",
+ "move": "Define the image of a map as the smallest admissible subobject through which it factors, computed as the largest set of relations that the map satisfies.",
+ "guiding_question": "Among all the smallest containers that could hold the output of my map, is there a canonical one given by the universal property, and which condition on the map makes it computable locally?",
+ "situation": "Let f: X → Y be a morphism of schemes, and let us try to locate inside the target Y the subscheme that f genuinely lives in. Take an affine map Spec B → Spec A given by a ring map A → B. The points it reaches can fail to form a topologically tidy set: a hyperbola projected onto a line reaches almost every point, yet its boundary contains points that are never hit. Set-theoretic data alone does not settle the question, because many subschemes share the same underlying space once nilpotent thickenings are allowed, and the reduced choice fails to receive f when the source is non-reduced. For reduced varieties, the natural candidate should be the variety cut out by the implicit equations of a parametrisation. What remains unclear is how to attach to an arbitrary f a canonical subscheme of Y with a universal property relative to f, and which hypotheses on f make such an object computable on affine pieces of Y. Such an object should behave well under composition and should detect agreement of maps on dense parts. The gap is a scheme-theoretic answer that does not depend on choosing a presentation. Propose the notion P that fills this gap, and explain why it is canonical.",
+ "forbidden_terms": [
+  "closed image",
+  "image fermée",
+  "préschéma image fermée",
+  "image",
+  "closure",
+  "closed subscheme",
+  "smallest closed subscheme"
+ ],
+ "reference": "For a morphism f: X → Y of schemes, the closed image of f is the smallest closed subscheme Y' of Y such that f factors through the canonical injection Y' → Y, when such a smallest subscheme exists; it is then unique. When f is quasi-compact and quasi-separated, so that f_*O_X is quasi-coherent, the ideal of this subscheme is the kernel of the comparison map O_Y → f_*O_X.",
+ "examples": [
+  "The closed immersion X → Y itself: its closed image is X.",
+  "The projection of the hyperbola xy = 1 onto the x-axis, with ring map k[x] → k[x, 1/x]: the closed image is the whole line, since the kernel is zero.",
+  "The parametrisation A^1 → A^2, t ↦ (t², t³): the closed image is the cuspidal cubic y² = x³.",
+  "The map Spec k[ε]/(ε²) → Spec k: the closed image is Spec k."
+ ],
+ "nonexamples": [
+  "The reduced subscheme Spec k of the double point Spec k[x]/(x²) does not receive the identity map of the double point, so it is not the closed image of that map.",
+  "The open immersion of A^1 minus the origin into A^1 has topological closure all of A^1, but this is not a counterexample to the notion; it is an example where the closed image is A^1 and the kernel is zero, so it is not a near miss for the definition."
+ ],
+ "old_notion": "The reduced Zariski closure of the set-theoretic image, which ignores nilpotent structure and fails to receive f when the source is non-reduced.",
+ "leak": []
+}

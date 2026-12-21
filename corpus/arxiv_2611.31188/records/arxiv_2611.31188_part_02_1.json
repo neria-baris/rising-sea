@@ -1,0 +1,31 @@
+{
+ "id": "arxiv_2611.31188_part_02#1",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 11,
+ "term": "left order determined by sequences of real numbers",
+ "move": "Promote the certificate produced by a construction to the defining property of a subclass of the objects constructed.",
+ "guiding_question": "What data does my existence proof produce on each finite piece, and which subclass of solutions is defined by demanding that data?",
+ "situation": "Let G be a countable group, and let LO(G) denote the space of orderings of G compatible with multiplication, equipped with the product topology, where it is compact and totally disconnected. Each of the groups under study admits such orderings, and existence is usually proved by compactness: one shows that every finite collection of positive elements can be handled consistently, then passes to a limit. The model case is QI(R+). There one chooses points going to infinity along which some elements have unbounded displacement, orders those elements accordingly, and then treats the remaining bounded elements on further choices. This layered bookkeeping recurs across the existence proofs for all three groups. The difficulty is that an ordering produced by compactness records nothing about how it compares elements, so one cannot perturb it within LO(G) to find nearby distinct orderings. The goal is a subset of LO(G) with perfect closure, which would give a second proof that LO(G) is uncountable. One must isolate the class of orderings that carry a notion P, namely the witnesses used to build them, and show that this class is nonempty and rich enough to be perfect.",
+ "forbidden_terms": [
+  "left order determined by sequences of real numbers",
+  "LODS",
+  "ordre à gauche déterminé par des suites",
+  "determined by sequences",
+  "real sequences",
+  "tending to infinity"
+ ],
+ "reference": "A left order ⪯ on G is determined by sequences of real numbers if for every finite family S = {f_1, ..., f_k} of positive elements there are a partition of S into ordered subfamilies S_1, ..., S_m and families of real sequences X_1, ..., X_m, each X_j tending to infinity, such that every element of S_j moves X_i boundedly for i < j and moves X_j to infinity, with the limit conditions specified for the group.",
+ "examples": [
+  "A left order on QI(R+) built by the layered choice of points going to infinity, as in the model proof.",
+  "A left order on QI(R+) obtained by compactness from families with the DS property, where the witnesses for each finite family are retained.",
+  "The standard order on Z, with a single witness sequence chosen for each finite family of positive elements."
+ ],
+ "nonexamples": [
+  "A left order on QI(R+) produced abstractly by Zorn's lemma, with no recorded witnesses for finite families.",
+  "A left order on a torsion-free group in which no finite family of positive elements has any element moving a sequence to infinity."
+ ],
+ "old_notion": "Orderings obtained abstractly by compactness, with no record of the witnesses used to build them.",
+ "leak": []
+}

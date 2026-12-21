@@ -1,0 +1,32 @@
+{
+ "id": "fga_1part_02#5",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_1part",
+ "page": 14,
+ "term": "classe fondamentale de X",
+ "move": "Obtain a canonical normalisation of a space by evaluating a general construction on the simplest sub-object and proving that the result is independent of which sub-object was chosen.",
+ "guiding_question": "My pairing takes values in an abstract one-dimensional object: is there a tautological element in it, built from a choice that I can prove is immaterial?",
+ "situation": "Let X be a nonsingular projective variety of dimension n over an algebraically closed field k. The top cohomology H^n(X, Ω^n) is an abstract one-dimensional space, and the Ext composition pairing used to build a duality morphism lands in it rather than in k. To speak of duality, one needs a canonical identification of this space with k. Model cases guide the search: for a smooth projective curve, the top cohomology is one-dimensional, and residues identify it with k, but that identification uses a chosen local coordinate. One tries to prove that a canonical element P of H^n(X, Ω^n) spans it and normalises it to 1, so that the pairing becomes a morphism to k. The notion P must be built from an auxiliary datum on X, and one must show that varying that datum changes nothing. Once P is available, the duality map can be shown to be an isomorphism, and the cohomology of X becomes a Poincaré algebra. What is missing is a notion P that is intrinsic to X, independent of coordinates or any embedding in projective space, and whose independence can be verified.",
+ "forbidden_terms": [
+  "fundamental class",
+  "classe fondamentale",
+  "fundamental",
+  "point class",
+  "class of a point"
+ ],
+ "reference": "Let X be a nonsingular projective variety of dimension n over an algebraically closed field k. The class in H^n(X, Ω^n_X) of a closed point x of X, obtained from the cycle map, does not depend on the choice of x. This common class is called the fundamental class of X.",
+ "examples": [
+  "A smooth projective curve C over k: every closed point gives the same element of H^1(C, Ω^1), which is identified with k.",
+  "Projective space P^n over k: every closed point gives the same element of H^n(P^n, Ω^n), which is identified with k.",
+  "A smooth projective surface S over k: every closed point gives the same element of H^2(S, Ω^2).",
+  "An abelian variety A of dimension g over k, viewed as a smooth projective variety."
+ ],
+ "nonexamples": [
+  "A nodal cubic curve: it is projective but singular, so the definition does not apply.",
+  "A smooth complex 2-torus that is not projective: it is nonsingular and compact but not projective.",
+  "The affine line A^1: it is nonsingular but not projective, and its top cohomology with coefficients in the canonical sheaf vanishes."
+ ],
+ "old_notion": "A trace on H^n(X, Ω^n) fixed through coordinates or an embedding of X in projective space, which depends on that choice.",
+ "leak": []
+}

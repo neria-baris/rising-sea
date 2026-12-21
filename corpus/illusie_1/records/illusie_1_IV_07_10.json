@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_IV_07#10",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 60,
+ "term": "fibration (morphisme fibrant) de faisceaux simpliciaux",
+ "move": "Replace a global existence condition by the same condition required only locally on a cover.",
+ "guiding_question": "Where does my definition demand that something exist globally, when all I need, and all I can check, is existence after localizing?",
+ "situation": "We work with simplicial sheaves on a site and want to factor an arbitrary morphism as a homotopy equivalence followed by a map of a special kind, so that the objects of interest admit a calculus of right fractions. In simplicial sets there is a classical model for this: a class of maps modelled on the Serre maps of topological spaces, whose defining feature is that partial simplices of a prescribed shape extend to full simplices over the target. Transferring this directly to sheaves fails. Requiring extensions to exist on the nose on every section is too rigid, because sections of a sheaf carry too little information, and the condition is neither stable under sheafification nor under inverse image. At a point, or over the punctual topos, the desired behaviour is already understood and can be read off from stalks. What is missing is a notion P of morphisms of simplicial sheaves that restricts to the known stalkwise behaviour, is formulated without reference to points, and is stable under base change and inverse image. Establishing P would make these stability properties formal and let one pull back the good weak equivalences along such maps. The task is to find the right formulation of P and to check that it yields the required factorization.",
+ "forbidden_terms": [
+  "fibration",
+  "fibrant",
+  "morphisme fibrant",
+  "Kan",
+  "lifting property",
+  "local lifting",
+  "anodyne"
+ ],
+ "reference": "A morphism p of simplicial sheaves is a fibration if it has the local lifting property relative to every strict anodyne extension, equivalently relative to every inclusion V(n,k) → Δ(n). Here 'local' means that lifts exist after refining the base along a covering family, so the condition is checked on stalks or covers rather than sectionwise.",
+ "examples": [
+  "The identity morphism of any simplicial sheaf.",
+  "The morphism of constant simplicial sheaves induced by a Kan fibration of simplicial sets.",
+  "A trivial fibration of simplicial sheaves, which has lifts against all monomorphisms and hence against all horn inclusions."
+ ],
+ "nonexamples": [
+  "The inclusion of the boundary of the 1-simplex into the 1-simplex: a monomorphism, but a lift of the identity of Δ(1) into the boundary cannot exist.",
+  "The inclusion of the horn Λ(2,1) into Δ(2): an anodyne map that is not a fibration."
+ ],
+ "old_notion": "The sectionwise Kan condition, which requires lifts to exist on the nose on every section of the presheaf and is too strong after sheafification.",
+ "leak": []
+}

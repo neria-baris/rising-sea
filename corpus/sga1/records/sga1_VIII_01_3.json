@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_01#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 169,
+ "term": "morphisme quasi-compact",
+ "move": "Add the finiteness condition that lets a global covering be replaced by a single algebraic one, excluding coverings made of infinitely many infinitesimal pieces.",
+ "guiding_question": "Which finiteness lets me trade a local family of data for one global object, and what infinite family would break my statement?",
+ "situation": "We study how a property of a base descends along a faithfully flat morphism f: S′ → S of schemes. Descent along ring maps A → A′ is well understood, so the goal is to reduce the general case to that algebraic setting by replacing S′ with a single affine S1 that still lies over S. The model is a continuous map of topological spaces whose pullbacks of well-behaved subsets remain well-behaved, which is what makes a reduction to local pieces possible. Faithful flatness alone is not enough: the disjoint sum of the spectra of all local rings of S is faithfully flat over S, yet it ignores the topology of S, and several statements fail for it. What is missing is a notion P of morphisms f, guaranteeing that the pullback of each affine piece of S is covered by pieces that can be amalgamated into one affine object. Without P, the covering may require an unbounded family of local pieces, and that is where the argument breaks. We need to determine which condition P delivers this amalgamation, and which infinite family of pieces would defeat it.",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasi-compacte",
+  "quasi-compactness",
+  "compact",
+  "compacte",
+  "quasi-compact morphism",
+  "inverse image"
+ ],
+ "reference": "A morphism f: X → Y of schemes is quasi-compact if the inverse image under f of every quasi-compact subset of Y is quasi-compact. For preschemes, this is equivalent to requiring that the inverse image of every affine open of Y be a finite union of affine opens of X.",
+ "examples": [
+  "Any morphism Spec B → Spec A of affine schemes, since the inverse image of the whole affine base is a single affine piece.",
+  "The inclusion of an affine open subscheme U into any scheme X, since U is quasi-compact.",
+  "Any finite morphism, since its fibres over affine opens are affine and hence quasi-compact.",
+  "Any morphism whose source is a noetherian scheme, since closed subsets of a noetherian space are quasi-compact."
+ ],
+ "nonexamples": [
+  "The structure map from a countably infinite disjoint union of copies of Spec k to Spec k, where the inverse image of the base is not quasi-compact.",
+  "The disjoint sum of the spectra of all local rings of a scheme mapping to that scheme, which is faithfully flat but fails the condition in general."
+ ],
+ "old_notion": "Faithful flatness alone, which is too weak because it does not control the topology of the base.",
+ "leak": []
+}

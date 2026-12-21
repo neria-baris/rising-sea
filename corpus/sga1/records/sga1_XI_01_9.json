@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_01#9",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 238,
+ "term": "module ℓ-adique de Tate de A",
+ "move": "Compute a limit over all test objects by finding an explicit cofinal family and taking the limit of its symmetry groups.",
+ "guiding_question": "Is there a simple cofinal family among all the covers or approximations, whose limit computes the whole invariant concretely?",
+ "situation": "Over the complex numbers an abelian variety A is a complex torus, and for each prime power ℓ^r its torsion points form a finite group that grows with r. Weil's ℓ-adic representation of the fundamental group of A is built by hand from explicit coordinates on these torsion points. Nothing in this construction identifies the representation as the natural action on a canonical object attached to A, so a Lefschetz trace formula cannot be applied to it directly. Over a field of characteristic p there is no topological model to consult, and singular cohomology is unavailable. The goal is to find a notion P: an assignment to each abelian variety that is functorial and additive in A, is defined uniformly in every characteristic, and carries an action of the endomorphisms of A from which the Frobenius and every endomorphism can be read off. Each isogeny onto A should be accounted for by such an object. What is missing is a single construction that produces P from A, is compatible with all isogenies, and recovers Weil's representation as its natural action.",
+ "forbidden_terms": [
+  "Tate module",
+  "module ℓ-adique",
+  "ℓ-adic Tate",
+  "T_ℓ(A)",
+  "Tate",
+  "inverse limit"
+ ],
+ "reference": "For an abelian variety A over a field and a prime ℓ, the ℓ-adic Tate module T_ℓ(A) is the inverse limit over r of the ℓ^r-torsion kernels A[ℓ^r] of multiplication, with transition maps given by multiplication by ℓ. It is a Z_ℓ-module, and it is functorial and additive in A, so each endomorphism of A acts on it.",
+ "examples": [
+  "An elliptic curve E over Q, for any prime ℓ: its ℓ-adic Tate module is a free Z_ℓ-module of rank 2.",
+  "A complex abelian variety C^g/Λ: its ℓ-adic Tate module is Λ ⊗ Z_ℓ.",
+  "An abelian variety over F_q with ℓ different from p: the Frobenius acts on its ℓ-adic Tate module.",
+  "The product E × E' of two elliptic curves: its ℓ-adic Tate module is the direct sum of those of E and E'."
+ ],
+ "nonexamples": [
+  "A single finite kernel A[ℓ^r] for fixed r: it is finite, not an inverse limit over all r.",
+  "The group of rational points A(Q): it is finitely generated and carries no ℓ-adic structure.",
+  "The Prüfer group Q_ℓ/Z_ℓ, which is a direct limit of finite groups rather than an inverse limit of kernels."
+ ],
+ "old_notion": "Weil's ℓ-adic representation, constructed by hand on the torsion points of A without identifying it as an action on a canonical object.",
+ "leak": []
+}

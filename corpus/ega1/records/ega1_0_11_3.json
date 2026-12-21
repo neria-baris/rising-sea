@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_11#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 96,
+ "term": "préschéma",
+ "move": "Define global objects as those locally isomorphic to the most general standard models, imposing no global condition.",
+ "guiding_question": "If my theory works on standard pieces, what is the class of all objects obtained by gluing them, with no extra conditions?",
+ "situation": "Classical algebraic geometry over fields studies varieties, but its definitions carry hypotheses such as finite type, reducedness, or separatedness. Chevalley's framework forces irreducibility and excludes nilpotent elements, so base change to arbitrary rings breaks down. The model case is the projective line, built by gluing two copies of the line along the identification s = 1/t. This space is not itself the spectrum of a single ring. Another model is the spectrum of a Dedekind ring viewed as a curve, together with families of such curves over it. The goal is a global category of geometric objects over arbitrary rings that contains projective and other non-spectral objects and is closed under gluing. The missing ingredient is a notion P that says which spaces equipped with structure sheaves count as geometric objects, stated without any restriction on the base ring.",
+ "forbidden_terms": [
+  "préschéma",
+  "préschémas",
+  "preschema",
+  "preschemes",
+  "ringed space",
+  "affine scheme"
+ ],
+ "reference": "A preschema is a ringed space (X, O_X) in which every point has an open neighbourhood that is an affine scheme. Equivalently, X is covered by open subsets, each isomorphic as a ringed space to Spec of some commutative ring.",
+ "examples": [
+  "The projective line over a field, obtained by gluing two affine lines along s = 1/t.",
+  "Spec of a Dedekind domain, viewed as a one-dimensional space.",
+  "The line with a doubled origin, made from two copies of the affine line glued along the complement of the origin.",
+  "Spec of k[x]/(x^2), a non-reduced object that is itself an affine scheme."
+ ],
+ "nonexamples": [
+  "A complex manifold with its sheaf of holomorphic functions, which has no neighbourhood that is an affine scheme.",
+  "The real line with its sheaf of continuous real-valued functions, which is not a scheme at all."
+ ],
+ "old_notion": "Varieties in the sense of Weil and Serre: defined over a field, locally isomorphic to affine varieties, with finite type or separatedness built in.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_01#6",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 4,
+ "term": "filtration induite sur un sous-objet",
+ "move": "Characterise the structure inherited by a sub-object as the unique one that makes the inclusion strict.",
+ "guiding_question": "If I can obtain this derived object by two routes, do they give it the same structure?",
+ "situation": "We work with a filtered object (A, F) in an abelian category, where F is a decreasing family of subobjects, together with a subobject X of A. The model case is intersection: for a subspace X of a filtered vector space, each step F^n(A) can be cut against X, and for a filtered complex one keeps the cocycles at each level modulo coboundaries. What we want is a well-defined filtration on X and then on its subquotients, in particular on the graded pieces of another filtration and on the cohomology and the terms E_r of the spectral sequence of a filtered complex. The difficulty is that one subquotient can be reached as a quotient of a subobject or as a subobject of a quotient, and nothing yet guarantees that these two routes give the same filtration. With several filtrations or repeated subquotients, the two can disagree. We would like a notion P that singles out one canonical filtration on X, independent of the route by which X is reached, and that is compatible with passing to graded pieces and to cohomology. Without P we cannot say that the E_r terms are intrinsic, nor that the subobjects appearing in later constructions carry a meaningful structure. The question is which condition on the inclusion of X into A forces the filtration on X to be determined by the data of (A, F) alone, and how that condition behaves under quotients and cohomology.",
+ "forbidden_terms": [
+  "induced filtration",
+  "filtration induite",
+  "induite",
+  "induced",
+  "strictly compatible",
+  "strictness"
+ ],
+ "reference": "For a filtered object (A, F) and a subobject j: X → A, the filtration on X is the unique filtration G on X such that j is strict with respect to G and F, namely G^n = X ∩ F^n(A) for every n. Existence and uniqueness hold because the strictness condition forces each G^n to equal this intersection.",
+ "examples": [
+  "A = Q^2 with F^0 = Q^2, F^1 = a line L, F^2 = 0; X a line different from L, so X ∩ F^1 = 0 and X ∩ F^0 = X.",
+  "A = Z with F^n = 2^n Z and X = 3Z, so X ∩ F^n = lcm(3, 2^n) Z.",
+  "A filtered complex with a subcomplex Z; the induced filtration on Z is Z ∩ F^n at each degree, and its cycles carry the corresponding filtration.",
+  "A = Q[t] with F^n = t^n Q[t] and X the polynomials of degree at most 2; X ∩ F^n is spanned by the monomials t^k with n ≤ k ≤ 2."
+ ],
+ "nonexamples": [
+  "The same line X in Q^2 with the filtration G^0 = X, G^1 = X, which keeps X in degree 1 where X ∩ F^1 = 0, so the inclusion is not strict.",
+  "The quotient filtration on A/X, which is a filtration on a quotient rather than on a subobject of A.",
+  "The filtration on X obtained by taking images of F^n(A) under a projection onto X, which is not the intersection with F^n(A)."
+ ],
+ "old_notion": "",
+ "leak": []
+}

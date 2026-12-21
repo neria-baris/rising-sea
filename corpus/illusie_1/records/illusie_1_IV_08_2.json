@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_08#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 63,
+ "term": "D.(T)kan",
+ "move": "Present the same localized category through a smaller class of representatives where its morphisms have explicit formulas.",
+ "guiding_question": "Is there an equivalent model of my abstractly defined category in which morphisms can actually be written down?",
+ "situation": "Let T be a site and consider simplicial sheaves on T, which carry a homotopy theory in which weak equivalences are formally inverted. Taking all such objects and inverting every weak equivalence produces a category whose morphisms are defined only abstractly. From an object X to an object Y, there is no usable description of what a morphism is. Verdier's computation of sheaf cohomology as a limit over hypercoverings is a model example of the kind of concrete presentation one wants, since cohomology there is written as a limit of explicit combinatorial data. The goal is to find a presentation of the abstract category that is equivalent to it yet computable, so that Hom groups, derived pullbacks, and Ext groups can be calculated. The working hypothesis is that one can restrict attention to a notion P of object without losing anything up to equivalence, and that the restricted category has better pullbacks. What is missing is the precise choice of notion P, a proof that every object is replaced functorially by one satisfying P, and a formula for Ext groups generalizing the hypercover theorem.",
+ "forbidden_terms": [
+  "D.(T)kan",
+  "D(T)kan",
+  "Hot.(T)kan",
+  "Kan object",
+  "faisceaux de Kan",
+  "localized category",
+  "quasi-isomorphism",
+  "Ex∞"
+ ],
+ "reference": "Let T be a site and Hot(T) the homotopy category of simplicial sheaves on T. Hot(T)kan is the full subcategory of Hot(T) on the Kan (fibrant) simplicial sheaves, and D(T)kan is the localization of Hot(T)kan at the morphisms that are quasi-isomorphisms, i.e. that induce isomorphisms on sheaves of homotopy groups.",
+ "examples": [
+  "The constant simplicial sheaf on a sheaf of abelian groups A placed in degree zero, which is a discrete Kan object.",
+  "Ex∞ of an arbitrary simplicial sheaf F, a Kan object weakly equivalent to F.",
+  "A bounded complex of abelian sheaves realized as a simplicial sheaf via the Dold–Kan correspondence, which is Kan.",
+  "The simplicial sheaf of singular simplices of a topological space, after fibrant replacement."
+ ],
+ "nonexamples": [
+  "The constant simplicial sheaf on the horn Λ^2_1, which has no filler at the required level and so is not Kan.",
+  "A simplicial presheaf that is objectwise Kan but fails descent, hence is not a stack."
+ ],
+ "old_notion": "The derived category obtained by inverting weak equivalences on all simplicial sheaves on T, without restricting to Kan objects.",
+ "leak": []
+}

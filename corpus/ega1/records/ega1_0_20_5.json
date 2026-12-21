@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_20#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 163,
+ "term": "anneau local dominé (B domine A)",
+ "move": "Refine inclusion by requiring that it respect the distinguished ideal, giving an order that records 'lies over'.",
+ "guiding_question": "Which inclusions preserve the distinguished structure, and what order do they define?",
+ "situation": "Let K be a field and consider its local subrings, each with a distinguished closed point. Given two such rings A ⊂ B, one wants to know when the distinguished point of B lies over the distinguished point of A, so that the points of different models of K can be compared. The model example is a blow-up: a point of the blown-up model sits above a point of the original, and the local ring at the lower point sits inside the local ring at the upper point. Plain containment of local subrings does not settle this, because A ⊂ A_p can hold while the two distinguished points fail to correspond. The aim is to reconstruct Chevalley's theory of places and valuation rings from the relation between local subrings, showing that each local subring of K has a unique centre on any affine model. What is missing is a notion P on pairs of local subrings that singles out which inclusions preserve the distinguished structure and induces an order. Find P, and show that it yields the unique centre and a criterion for related rings.",
+ "forbidden_terms": [
+  "anneau local dominé",
+  "B domine A",
+  "dominated",
+  "dominates",
+  "domination",
+  "dominé",
+  "domine",
+  "local homomorphism"
+ ],
+ "reference": "For local rings A ⊂ B, B dominates A when the maximal ideal of B meets A in the maximal ideal of A, i.e. m(B) ∩ A = m(A). Equivalently, the inclusion A → B is a local homomorphism. On local subrings of a field this relation is an order.",
+ "examples": [
+  "Z_(p) ⊂ Z_p: the ideal pZ_p meets Z_(p) in pZ_(p), the maximal ideal of Z_(p).",
+  "k[x]_(x) ⊂ k[[x]]: the ideal x k[[x]] meets k[x]_(x) in x k[x]_(x).",
+  "k[x]_(x) ⊂ the chart ring k[x, y/x] localized at (x, y/x): the maximal ideal of the chart contains x, which generates the maximal ideal of k[x]_(x)."
+ ],
+ "nonexamples": [
+  "Z_(p) ⊂ Q: the maximal ideal of Q is 0, which meets Z_(p) trivially, not in pZ_(p).",
+  "k[x]_(x) ⊂ k(x): the field k(x) has zero maximal ideal, so the intersection is 0 rather than x k[x]_(x).",
+  "k[x,y]_(x,y) ⊂ k[x,y]_(x): the maximal ideal (x) meets the smaller ring in (x), which is strictly smaller than (x, y)."
+ ],
+ "old_notion": "Plain inclusion of local subrings, which imposes no compatibility between their maximal ideals.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2611.19678_part_01#21",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 7,
+ "term": "algebraic Roe algebra",
+ "move": "Form the algebra of all objects satisfying the closure-stable properties of the error terms you care about.",
+ "guiding_question": "What properties do all my error terms share that are preserved by composition, and what happens if I study every object having them?",
+ "situation": "Consider the matrix model: operators on ℓ²(N)⊗H0 whose entries T(x,y) are finite-rank and vanish once x and y lie far apart. Such matrices are the local pieces of an operator on a noncompact space, and their geometric source is the index problem for elliptic operators on noncompact manifolds. Such an operator need not be Fredholm, so its index is not an integer. One therefore seeks a receptacle, an algebra of band-type operators on the Hilbert space of X, in which a refined index can be recorded. The target is that this receptacle depends only on the large-scale geometry of X, so that coarsely equivalent spaces give the same answer. The obstacle is that the parametrix errors, which must be absorbed into the receptacle, are not obviously closed under composition. One expects that a notion P, satisfied by all these errors and preserved under composition, cuts out exactly the right class of operators. Establishing that this class is closed under products and adjoints, and that the elliptic index lands in its K-theory, is the step currently missing.",
+ "forbidden_terms": [
+  "algebraic Roe algebra",
+  "Roe algebra",
+  "algèbre de Roe",
+  "C[X]",
+  "locally compact",
+  "finite propagation",
+  "propagation",
+  "Roe"
+ ],
+ "reference": "The algebraic Roe algebra C[X] is the set of operators T in B(H_X), where H_X = ℓ²(X)⊗H0, such that T has finite propagation, meaning there is R ≥ 0 with ⟨T(δ_x⊗ξ), δ_y⊗η⟩ = 0 whenever d(x,y) > R, and T is locally compact, meaning fT and Tf are compact for every finitely supported function f on X. It is a *-algebra under composition and adjoint.",
+ "examples": [
+  "Multiplication by a bounded function on a discrete uniformly discrete space X: propagation zero, and local compactness holds since the space is discrete.",
+  "The shift operator on ℓ²(Z): nonzero only between neighbouring points, so propagation 1, and it is locally compact.",
+  "A band matrix on ℓ²(N)⊗H0 with finite-rank entries supported within distance 3 of the diagonal.",
+  "A finite-rank operator whose kernel is supported on a finite set of pairs (x,y)."
+ ],
+ "nonexamples": [
+  "Convolution on ℓ²(Z) by k(n) = (1+|n|)^(-2): nonzero at every distance, so the propagation is infinite.",
+  "The identity on ℓ²(N)⊗H0 when H0 is infinite-dimensional: propagation zero but not locally compact.",
+  "The operator with kernel exp(-d(x,y)^2): nonzero at every distance, so the propagation is infinite."
+ ],
+ "old_notion": "The Roe C*-algebra: the norm closure of this algebra in B(H_X), the stronger analytic version.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 169,
+ "term": "catégorie fibrée des Modules quasi-cohérents sur les préschémas",
+ "move": "Package objects over all bases, with their pullbacks, into one category over the category of bases, and keep the subclass that pullback preserves.",
+ "guiding_question": "Which family of objects varies with a parameter in my problem, and which of its subclasses survives every change of parameter?",
+ "situation": "We have a family of problems in which the same kind of object lives over many bases X, and we need to move it along morphisms X' → X. Known: over an open cover, sheaves can be glued when transition isomorphisms satisfy the cocycle condition. In Galois descent, vector spaces over a field extension are recovered from their base changes together with a semilinear action. The aim is a theorem: a faithfully flat quasi-compact morphism S' → S is of effective descent for a class of objects, meaning that objects over S' equipped with descent data come from S. To state this for an arbitrary morphism of bases, not only for open covers, one needs a single object that records the objects over every base together with all their transports along morphisms. Transports compose only up to canonical isomorphism, and only some classes of objects are stable under the transports involved. The notion P that is missing is the structure on the whole family of bases that makes the descent statement a single sentence. Without it, descent results for modules, homomorphisms, algebras and affine schemes must be proved separately.",
+ "forbidden_terms": [
+  "fibred category",
+  "fibered category",
+  "catégorie fibrée",
+  "fibrée",
+  "quasi-coherent",
+  "quasi-cohérents",
+  "quasi-coherence"
+ ],
+ "reference": "The fibred category over the category of schemes whose objects are pairs (X, F), where X is a scheme and F is a quasi-coherent O_X-module. A morphism (X', F') → (X, F) lying over f: X' → X is an isomorphism of O_X'-modules F' → f^*F, where f^* is the inverse image functor, and the projection to schemes is the fibration structure.",
+ "examples": [
+  "(Spec A, M) for a ring A and an A-module M, with the associated sheaf M~ as the second component.",
+  "(X, O_X) for any scheme X, the structure sheaf viewed as a module over itself.",
+  "(X, I) for an ideal sheaf I of O_X that is quasi-coherent, such as the ideal of a closed subscheme.",
+  "(Spec k, V) for a finite-dimensional vector space V over a field k."
+ ],
+ "nonexamples": [
+  "(X, Z) for the constant sheaf of abelian groups Z on a scheme X, which carries no O_X-module structure.",
+  "(X, F) for an O_X-module F that is not locally of the form M~ on affine opens of X."
+ ],
+ "old_notion": "A quasi-coherent sheaf on one fixed scheme X, with no structure for base change over varying schemes.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.19678_part_03#3",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 20,
+ "term": "twisted Roe algebra C*(X, A(M))",
+ "move": "Relativise a completion over a coefficient algebra by replacing the representation space with a module over it.",
+ "guiding_question": "When scalars become coefficients, what replaces the space on which my objects act so that the norm remains canonical?",
+ "situation": "Consider a discrete metric space X together with coefficient algebras that vary over a parameter space M, so that matrices indexed by X have entries lying in these algebras. In the scalar case, where every coefficient is the complex numbers and M is a single point, the theory is well understood: finite-propagation matrices indexed by X act on a fixed space of square-summable sequences, and the operator norm gives a canonical completion. The goal is to build a target algebra for a Bott map and for a twisted evaluation map, so that both extend from the algebraic level to maps inducing homomorphisms on K-theory. The obstacle is that once the entries are allowed to lie in a general operator algebra, there is no canonical space on which they act. The operator norm then depends on a choice of representation, and the completion is not determined by the entries alone. One needs a notion P that replaces the scalar space by an object carrying the coefficients, so that the finite-propagation matrices act on it and the completion of the algebraic objects is canonical and independent of choices. A notion P of this kind should be compatible with the coefficient structure and should reduce to the scalar space when M is a point. Determining what P must be, and checking that the resulting completion is stable under the relevant maps, is the open problem.",
+ "forbidden_terms": [
+  "twisted Roe algebra",
+  "Roe algebra",
+  "Roe tordue",
+  "twisted Roe",
+  "adjointable",
+  "Hilbert module",
+  "algèbre de Roe"
+ ],
+ "reference": "For a coefficient system (N, M, f), the twisted Roe algebra C*(X, A(M)) is the norm closure of the algebraic twisted Roe algebra C[X, A(M)] inside the C*-algebra of all adjointable module homomorphisms of the Hilbert C*-module E_A(M). Thus it is an operator algebra of bounded adjointable operators on E_A(M), obtained by completing finite-propagation matrices with entries in A(M) for the operator norm.",
+ "examples": [
+  "Trivial coefficients with M a point: the algebra is the ordinary Roe algebra of X acting on square-summable sequences.",
+  "X = N with coefficients C(M) for a compact space M: finite-propagation matrices with continuous entries, completed inside adjointable operators on the standard module over C(M).",
+  "Coefficients M_k(C) constant over M: the ordinary Roe algebra of X tensored with the matrix algebra M_k(C).",
+  "A coefficient system over a finite set M with each A(m) a finite-dimensional algebra: the completion is a finite direct sum of ordinary Roe-type algebras glued along the propagation structure."
+ ],
+ "nonexamples": [
+  "The algebraic module C[X, A(M)] itself: it is not norm closed, so it is not an operator algebra.",
+  "All adjointable operators on E_A(M): this is an operator algebra but contains operators without finite propagation, so it is too large.",
+  "The completion of finite-propagation matrices with entries in A(M) taken in an arbitrarily chosen faithful representation: the norm depends on the choice, so it is not canonical."
+ ],
+ "old_notion": "The untwisted completion with scalar entries acting on a fixed space of square-summable sequences, which fails once the entries lie in a varying operator algebra.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga1_I_03#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_I",
+ "page": 35,
+ "term": "morphisme universellement ouvert",
+ "move": "Replace a strong hypothesis by the one consequence the argument uses, and force that consequence to be stable by requiring it after every change of base.",
+ "guiding_question": "Which single property of my strong hypothesis does the proof use, and what must I quantify over to make that property survive the reductions I perform?",
+ "situation": "We study a finite-type morphism f: X → Y of schemes over a normal base, and want to count points in its fibres, show that the count is semicontinuous, and show that constancy of the count forces finiteness. The model example is a quasi-finite map onto a normal variety in which every component dominates, such as a branched cover of a smooth surface: sheets may meet but do not vanish near a point. Flat maps are the other standard case. The goal is to deduce from this that étale covers are exactly those whose point counts are maximal. The difficulty is that flatness is stronger than the counting argument needs, since non-flat dominant quasi-finite maps over a normal base should also work. Local behaviour of images near points is too weak, because it is not preserved when we replace the base by another scheme, and our reductions do exactly that. What is needed is a notion P that is intrinsic to the map, holds for flat maps and for the normal-base case, and survives every reduction we perform. The proof of semicontinuity uses only that points over a generization specialize into the fibres. We must decide which single property of a candidate P this uses, and over which family of bases P must hold so that it persists through the reductions.",
+ "forbidden_terms": [
+  "universally open",
+  "universellement ouvert",
+  "morphisme universellement ouvert",
+  "universally open morphism",
+  "base change",
+  "open morphism"
+ ],
+ "reference": "A morphism of finite type f: X → Y is universally open if, for every morphism Y' → Y with Y' locally noetherian, the base-changed morphism X' = X ×_Y Y' → Y' is open, meaning it sends open subsets to open subsets. Equivalently, openness of f is preserved under every such base change.",
+ "examples": [
+  "The projection A^n_Y → Y for any locally noetherian Y (flat, hence universally open).",
+  "An étale morphism of finite type, such as Spec of a finite étale k-algebra over a field k.",
+  "The finite flat map Spec Z[x]/(x^2 - d) → Spec Z for a squarefree integer d.",
+  "A smooth morphism of finite type, such as the projection of a smooth curve over a field to that field."
+ ],
+ "nonexamples": [
+  "The normalization of the nodal cubic curve, which is finite and birational but not open near the node, since a neighbourhood of one preimage maps onto only one branch.",
+  "The map A^2 → A^2 given by (x, y) ↦ (x, xy), whose image is not open because it misses the line x = 0 except the origin."
+ ],
+ "old_notion": "Flatness of finite presentation (stronger: flat morphisms are universally open, but not conversely).",
+ "leak": []
+}

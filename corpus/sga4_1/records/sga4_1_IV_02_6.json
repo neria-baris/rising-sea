@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_02#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 166,
+ "term": "topos classifiant d’un pro-groupe 𝒢 (B𝒢)",
+ "move": "Replace a single symmetry object by a compatible system of its quotients, and let each element of a representation live at some finite level of the system.",
+ "guiding_question": "If no single universal object exists, can I work with the directed system of partial ones and require each datum to factor through some stage?",
+ "situation": "A mathematician studies the finite étale covers of a field K and the Galois sets they produce. For a Galois extension, each continuous set of the profinite Galois group is a union of pieces, and each piece is fixed by an open subgroup, so the whole family is controlled by finite quotients. When no single universal cover exists, however, the locally constant objects are trivialized at different finite levels, and no single discrete group captures them all. Taking the limit of the finite quotients as one group discards topological information unless the system stays profinite or a topology is retained. The goal is to build a category that contains these objects, to classify them by one universal construction, and to recover the continuous Galois sets as a special case. What is needed is a notion P that describes each datum through finite stages of a directed family of partial objects, with no limit group required. Such a notion should also yield a fundamental object for a connected, locally connected space of this kind. The obstacle is that existing constructions assume profiniteness, and no general framework yet handles systems of groups whose transition behavior varies.",
+ "forbidden_terms": [
+  "classifying topos",
+  "topos classifiant",
+  "B𝒢",
+  "𝐵𝒢",
+  "𝒰-topos",
+  "pro-group",
+  "classifying"
+ ],
+ "reference": "For a strict projective system 𝒢 = (G_i, φ_ij) of groups indexed by a cofiltered set, the category of 𝒰-sets equipped with an action of 𝒢, i.e. families (X_i) of discrete G_i-sets with transition maps X_j → X_i that are equivariant along φ_ij, is a 𝒰-topos. This topos is denoted B𝒢 and called the classifying topos of 𝒢.",
+ "examples": [
+  "A constant system with all G_i equal to one discrete group G and identity transitions: the category of discrete G-sets.",
+  "The finite quotients G/U of a profinite group G indexed by its open normal subgroups: the continuous G-sets.",
+  "The Galois group of a field's separable closure acting on finite separable extensions: the Galois sets of finite étale covers.",
+  "The system Z/p^n Z for n ≥ 1 with reduction maps: the category of Z_p-sets with continuous action."
+ ],
+ "nonexamples": [
+  "A family of G_i-sets with no compatibility maps between levels: a plain product of categories, with no action of the system.",
+  "A finite set with an action of the limit group that does not factor through any stage of the system.",
+  "A category of compatible families where transition maps are only defined up to inner automorphism, so no single action is determined."
+ ],
+ "old_notion": "Continuous G-sets for a profinite group G, which requires the system to be profinite.",
+ "leak": []
+}

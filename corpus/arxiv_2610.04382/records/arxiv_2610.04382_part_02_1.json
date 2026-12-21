@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2610.04382_part_02#1",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 12,
+ "term": "u-extension of β",
+ "move": "Absorb a twist into a semidirect product by multiplying each element by the twisting operator, so that twisted conjugacy becomes ordinary conjugacy.",
+ "guiding_question": "Is my twisted relation the ordinary relation seen on one coset of a larger group that contains the twisting as an element?",
+ "situation": "Loop braids act on free groups, and braid-like groups of motions of punctured disks act on the same free groups. Each loop braid can be lifted into a larger group of motions in which one additional point is distinguished and kept fixed. A model case is the disc with punctures: a braid of the punctures is lifted by adding one strand that is traced by a fixed point and follows the braid. The goal is to relate two elements of a free group that differ by a twisted action of a loop braid. If that relation could be read as ordinary conjugacy inside one ambient group, standard conjugacy methods would apply and a short computation would yield the structural theorem. What is missing is a notion P that, for each loop braid and each element of the free group, produces one element of the ambient group whose action on the distinguished point reproduces exactly the twisting. One must identify which element of the ambient group records the twisting correctly, and check that the resulting relation is the ordinary one on a suitable quotient or coset of the larger group.",
+ "forbidden_terms": [
+  "u-extension",
+  "extension of β",
+  "extension en u",
+  "β_u",
+  "pure motion",
+  "s*(β)",
+  "α_u",
+  "section image"
+ ],
+ "reference": "For u in F_n and a loop braid β, the u-extension of β is the element β_u = s*(β)α_u of the motion group M_{n,1}, where s*(β) is the image of β under the splitting homomorphism from the loop braid group into M_{n,1} and α_u is the pure motion of the marked point along the loop u. This assigns to each pair (β, u) a single element of M_{n,1}.",
+ "examples": [
+  "β trivial, u = 1: β_1 = identity of M_{n,1}.",
+  "β trivial, u arbitrary: β_u = α_u, the pure motion of the marked point along u.",
+  "β the generator exchanging two adjacent strands, u = 1: β_1 = s*(β), the lifted exchange with the marked point fixed.",
+  "β the generator exchanging two adjacent strands, u = x_1: β_{x_1} = s*(β)α_{x_1}, the lifted exchange followed by a motion of the marked point around x_1."
+ ],
+ "nonexamples": [
+  "The product α_u s*(β) in the reversed order, which is generally not of the form s*(β)α_u and gives different relations.",
+  "A lift of β into M_{n,1} that differs from s*(β) by a pure motion of the marked point not determined by u.",
+  "The bare motion of the marked point along u with the loop braid replaced by a non-loop braid of the punctures, which lies outside the splitting."
+ ],
+ "old_notion": "",
+ "leak": []
+}

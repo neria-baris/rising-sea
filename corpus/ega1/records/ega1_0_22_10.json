@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_22#10",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 184,
+ "term": "morphisme de préschémas formels",
+ "move": "Choose the morphisms so that maps between local models are exactly the structure-preserving maps of their algebraic data.",
+ "guiding_question": "Which conditions must a map between my geometric objects satisfy so that on the models it is the same thing as an algebraic map?",
+ "situation": "Consider complete adic rings such as the power series rings Z_p[[s]] and Z_p[[t]], together with the model map that sends s to a topologically nilpotent series in t. Such ring maps must be continuous for the adic topologies, and one wants geometric objects built from these rings, forming a category whose morphisms into affine objects recover exactly the continuous ring homomorphisms. Taking arbitrary maps between spaces equipped with sheaves of rings is too coarse: such maps need not respect the topology on the rings, and need not arise from any ring map on the model objects. So one must find a notion P that a map between these geometric objects has to satisfy, so that on the model objects it corresponds exactly to an algebraic map of complete rings. The guiding problem is which conditions on the underlying continuous map together with the sheaf maps make the model functor fully faithful. Once such a P is identified, an adjunction with topological global sections should follow by repeating the argument used for schemes. What is missing is the precise statement of P and a proof that it suffices.",
+ "forbidden_terms": [
+  "formal prescheme",
+  "formal preschemes",
+  "préschémas formels",
+  "morphisme formel",
+  "topologically ringed",
+  "local homomorphism",
+  "formal morphism",
+  "Spf"
+ ],
+ "reference": "A morphism of formal preschemes X → Y is a morphism of topologically ringed spaces (f, f^#) such that, for every point x of X, the induced map on stalks of structure sheaves f^#_x : O_{Y,f(x)} → O_{X,x} is a local homomorphism of rings. Thus the map is continuous on the underlying spaces and each stalk map carries the maximal ideal into the maximal ideal.",
+ "examples": [
+  "Spf(Z_p[[t]]) → Spf(Z_p[[s]]) induced by the continuous map s ↦ p·t, a morphism between formal models of complete adic rings.",
+  "The identity morphism of any formal prescheme.",
+  "The closed immersion Spf(A/I) → Spf(A) for an ideal of definition I of a complete adic ring A.",
+  "The projection Spf(A[[t]]) → Spf(A) for a complete adic ring A."
+ ],
+ "nonexamples": [
+  "The map of one-point ringed spaces induced by the inclusion Z_(p) → Q, whose stalk map is not local because it sends a non-unit to a unit.",
+  "A map of topologically ringed spaces whose underlying continuous map is the identity but whose sheaf map is not continuous for the adic topologies on the rings."
+ ],
+ "old_notion": "Arbitrary morphisms of topologically ringed spaces, with no locality condition on the stalk maps.",
+ "leak": []
+}

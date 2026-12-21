@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_10#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 73,
+ "term": "intégrale k-uple",
+ "move": "Restate a classical analytic quantity as a pairing between a cohomology class and a cycle, so that an identity of numbers becomes a morphism of structures.",
+ "guiding_question": "Can a classical numerical identity in my field be rewritten as a pairing, and does it then reveal a structural map that produces it?",
+ "situation": "Picard's classical theory attaches numbers to objects on a smooth projective variety V over the complex numbers. Over cycles that avoid a dense open set, certain differential objects on that open set produce values which Picard identified with periods of simpler objects on curves, and their residues are computed by the same classical expressions. The problem is to explain why these values are periods. This means placing them inside a cohomology group H^k of an open variety U, where a weight-shifted part should behave like H^1 of a curve. Doing so requires a notion P that assigns to each classical object a well-defined class in cohomology, compatible with restriction to the open set and with pairing against cycles. Picard's vocabulary of periods, residues and rationally determined curves does not supply such a class, so the comparison with the construction of a one-motive cannot yet be made. The model case is the affine plane and simple expressions with poles along curves, where residues can be computed by hand. One is trying to find a notion P, defined directly on the classical objects, that yields a cohomology class and then an identity between pairings, together with a map to a one-motive that produces the pairings.",
+ "forbidden_terms": [
+  "k-uple integral",
+  "intégrale k-uple",
+  "k-uple",
+  "closed rational form",
+  "rational k-form",
+  "double integral",
+  "dω = 0"
+ ],
+ "reference": "Let V be a nonsingular projective variety of dimension d over C. A k-uple integral on V is a rational k-form on V, that is, a section of the sheaf of Kähler differentials Ω^k on some dense open subset U of V, which satisfies dω = 0. The condition dω = 0 is the closedness requirement, and it makes the form define a class in the de Rham cohomology of U.",
+ "examples": [
+  "dx∧dy/(xy) on the projective plane, a rational 2-form whose top degree makes dω = 0 automatic.",
+  "d(log f) = df/f for a nonzero rational function f on V, an exact and hence closed rational 1-form.",
+  "x^{-1} dx on the projective line, a rational 1-form on a curve where dω = 0 holds trivially.",
+  "dx∧dy/(x^2 + y^2) on the affine plane, a rational 2-form on a dense open set."
+ ],
+ "nonexamples": [
+  "x dy on the affine plane, a rational 1-form with d(x dy) = dx∧dy ≠ 0.",
+  "x dy∧dz on affine 3-space, a rational 2-form whose exterior derivative dx∧dy∧dz is nonzero.",
+  "exp(x) dx on the affine line, a closed holomorphic 1-form that is not rational."
+ ],
+ "old_notion": "Picard's earlier integrals of rational functions in two variables taken over cycles in the plane, with no global closedness condition imposed on the forms.",
+ "leak": []
+}

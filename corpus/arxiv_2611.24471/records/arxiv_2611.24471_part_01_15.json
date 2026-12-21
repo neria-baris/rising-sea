@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.24471_part_01#15",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 7,
+ "term": "prime thick tensor ideal",
+ "move": "Define a point as any subset having all the closure properties of the set of things that vanish at a point.",
+ "guiding_question": "If I no longer had the points, which properties of 'vanishing at a point' would let me recover them from the algebra alone?",
+ "situation": "Let C be a rigid tensor triangulated category, such as the perfect complexes over a commutative Noetherian ring or the stable module category of a finite group algebra. Its objects can be detected by how they behave at certain 'places'. In the model case the places are points of a space attached to C, and a module whose support variety avoids a given point is invisible there. One wants to show that, for any semi-exact functor F from C to an abelian category, the collection of objects killed by F forms a place of this kind, so that the kernel of F is itself a point. Existing descriptions of such points depend on a presentation of C: they are indexed by a subgroup, or by a parameter v in a chosen coordinate system, and the argument must be redone for each presentation. What is missing is a notion P, defined from the triangulated structure and the tensor product alone, that singles out these vanishing collections intrinsically. Without it, identifying the kernel of F with a point requires an auxiliary choice at every step. The aim is to find the intrinsic properties shared by everything that vanishes at a point, and to check that they recover the point from the algebra alone.",
+ "forbidden_terms": [
+  "thick tensor ideal",
+  "prime thick",
+  "tensor ideal",
+  "prime",
+  "thick",
+  "ideal",
+  "idéal premier",
+  "épais"
+ ],
+ "reference": "A prime thick tensor ideal P in a tensor triangulated category C is a proper full triangulated subcategory that is thick, meaning closed under direct summands, and absorbs tensoring with arbitrary objects, so that X in P and Z in C imply X ⊗ Z in P. It is prime: if X ⊗ Y lies in P, then X lies in P or Y lies in P.",
+ "examples": [
+  "The zero subcategory of perfect complexes over a field k, since X ⊗ Y = 0 forces one factor to vanish.",
+  "Perfect complexes X over a Noetherian ring R whose localization at a fixed point of Spec R is acyclic.",
+  "In the stable module category of a finite group algebra, modules whose support variety avoids a fixed closed point of the projective variety."
+ ],
+ "nonexamples": [
+  "The zero subcategory of perfect complexes over Z: Z/2 ⊗ Z/3 = 0, yet neither factor is zero.",
+  "The zero subcategory of perfect complexes over k × k: (k,0) ⊗ (0,k) = 0, yet neither factor is zero."
+ ],
+ "old_notion": "Points of the space indexed by a chosen subgroup or parameter v, which depend on a presentation of C.",
+ "leak": []
+}

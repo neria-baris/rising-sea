@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.19678_part_02#4",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 9,
+ "term": "semi-spherical metric dPd",
+ "move": "Glue a local and a global metric by taking the largest metric compatible with both.",
+ "guiding_question": "If I need one structure to behave one way locally and another way globally, what is the universal structure bounded by both?",
+ "situation": "Let X be a metric space, and for a scale d consider the Rips complex P_d(X), whose simplices are finite sets of points of X of diameter at most d. This combinatorial object is known to be coarsely equivalent to X at large scales, and its simplicial structure captures local topology. The model example is a discrete group G: one fills in simplices on subsets of diameter at most d and equips each simplex with a geometric shape of diameter one, so that the complex becomes a genuine metric space. The aim is to metrise P_d(X) so that it models the classifying space of G while remaining coarsely equal to X, which would let coarse invariants and localization-type arguments be applied together. Current constructions do not achieve this. A metric placed on the simplices alone ignores the large-scale distances of X and may leave the complex disconnected, so the result is not coarsely equivalent to X. What is missing is a notion P that behaves simplicially at small scales, respects the distances of X at large scales, and is compatible with both structures at once.",
+ "forbidden_terms": [
+  "semi-spherical metric",
+  "dPd",
+  "métrique semi-sphérique",
+  "semi-spherical",
+  "semi-simplicial",
+  "semi-simplicial path"
+ ],
+ "reference": "For a metric space X and a scale d, the semi-spherical metric dPd on P_d(X) is defined by dPd(x, y) = inf{l(δ)}, where the infimum runs over all semi-simplicial paths δ from x to y. A semi-simplicial path is a concatenation of segments each lying in a single simplex of P_d(X), and l(δ) is the sum of the lengths of these segments, measured in the spherical metric on each simplex normalised to have diameter one.",
+ "examples": [
+  "P_1(Z) with the metric dPd, a locally finite complex whose simplices are filled on integer sets of diameter at most 1.",
+  "P_d(Z^2) for a fixed d >= 1 with the metric dPd, where the lattice distance is the ambient metric.",
+  "P_d(F) for a finite metric space F and any d > 0, a compact complex on which dPd is defined.",
+  "P_d(G) for a finitely generated group G with its word metric and d >= 1, the model case for the target construction."
+ ],
+ "nonexamples": [
+  "The one-skeleton of P_d(X) with the combinatorial edge-path metric, which ignores the geometry of the simplices.",
+  "The restriction of d_X to the vertices of P_d(X), which does not extend to the interiors of simplices.",
+  "The Euclidean metric on the geometric realisation of P_d(X) with all simplices flattened to a point, which collapses the local structure."
+ ],
+ "old_notion": "The combinatorial (edge-path) metric on the one-skeleton of P_d(X), which ignores the geometry of the simplices.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_03#1",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 19,
+ "term": "(Roe algebraic) coefficient system for X",
+ "move": "Package the recurring auxiliary choices into a single datum that can be pulled back along equivalences.",
+ "guiding_question": "Which choices does my construction repeatedly depend on, and how do they transform when I change the underlying space?",
+ "situation": "Large-scale operator algebras attached to a proper metric space X encode its coarse geometry, and their K-theoretic behaviour is controlled by how X sits, up to distortion, inside well-understood model spaces. The standard route, due to Yu, twists the construction using a net in X together with an embedding into a Hilbert space. Here the target is a wider class of Banach spaces with a prescribed geometric type, and the aim is to remain under control at infinity. One wants twisted algebras for X and, at each scale d, for every Vietoris-Rips complex P_d(X), all obtained from one construction. The difficulty is that the construction involves several choices, and these must be re-made for each P_d(X) with a different dense set of points, so the dependence on them stays hidden. What is missing is a notion P that packages the fixed data once and for all, so that it can be transported along coarse equivalences between X and P_d(X), and the twisted algebras then follow by composition.",
+ "forbidden_terms": [
+  "coefficient system",
+  "système de coefficients",
+  "Roe algebraic",
+  "coarse embedding",
+  "Busemann space",
+  "admissible"
+ ],
+ "reference": "A coefficient system for a proper metric space X is a triple (N, M, f) consisting of a countable dense subset N of X, an admissible ℓp-Busemann space M, and a coarse embedding f: N → M. The data are required together, and the definition is used to form twisted algebras for X and for its Rips complexes.",
+ "examples": [
+  "X = R, N = Q, M = R with its standard metric, f the inclusion of Q into R (an isometric, hence coarse, embedding).",
+  "X = Z^2 with the word metric, N = Z^2, M = Z^2 with the same metric, f the identity map.",
+  "X a finite-dimensional normed space, N a countable dense subset, M the same space, f the inclusion of N."
+ ],
+ "nonexamples": [
+  "X = R, N = R itself: dense, but uncountable, so the countability requirement fails.",
+  "X = R, N = Q, f a uniformly continuous map Q → M that collapses large distances, so it is not a coarse embedding.",
+  "X = R, N = Q, M a target lacking the admissible ℓp-Busemann structure (for example an ℓ∞-type space), so M is not admissible."
+ ],
+ "old_notion": "Yu's data: a net in X together with a coarse embedding into a Hilbert space, with no ℓp-Busemann target.",
+ "leak": []
+}

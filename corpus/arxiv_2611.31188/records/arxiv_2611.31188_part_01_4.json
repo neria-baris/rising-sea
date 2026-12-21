@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.31188_part_01#4",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 2,
+ "term": "Conradian left order",
+ "move": "Replace a strong hypothesis by the single consequence of it that the structure proof consumes.",
+ "guiding_question": "Which one consequence of my strong hypothesis does the structure theorem actually use?",
+ "situation": "Consider a group Γ equipped with a total order that is compatible with multiplication from one side only, so that positivity is preserved when an element is multiplied on the left. The model case is an Archimedean ordering, such as the additive group of the reals, where any two positive elements compare favourably once one of them is repeated enough times. In the bi-invariant setting, the same comparisons follow from the group operation on both sides. The research problem is to decompose a general one-sidedly ordered group into pieces whose successive quotients embed into the reals, which would give a real-valued structure theory. This decomposition is available only when a notion P holds among the orders under study. The difficulty is that an arbitrary one-sided order need not interact with powers at all: powers of one positive element may fail to dominate another, so the Archimedean argument has no grip. Classical Hölder-type arguments rely on exactly such power comparisons and therefore break down. What is missing is an intrinsic criterion, stated without reference to the structure of the quotients, that singles out the orders for which this decomposition is available and separates them from those for which it is not.",
+ "forbidden_terms": [
+  "Conradian",
+  "conradien",
+  "Conrad",
+  "Conradian left order",
+  "ordre conradien",
+  "convex jump"
+ ],
+ "reference": "A left order ≺ on a group Γ is Conradian if for all elements f and g with f ≻ 1 and g ≻ 1, there exists a natural number n ≥ 1 such that f g^n ≻ g. The condition asks that, for any two positive elements, some positive power of g moves f past g in the order.",
+ "examples": [
+  "(ℝ, +) with its usual order: the order is bi-invariant, so power comparisons always succeed.",
+  "ℤ² with the lexicographic order: an abelian group, so every left order is bi-invariant and therefore Conradian.",
+  "The integer Heisenberg group with a bi-order: nilpotent torsion-free groups carry bi-orders, which are Conradian.",
+  "The free group F₂ with a left order arising from a suitable Conradian action on the line."
+ ],
+ "nonexamples": [
+  "The free group F₂ with a left order from a generic dense action, where some pair of positive elements has no power that moves one past the other.",
+  "ℤ/2ℤ, which admits no left order at all, so the condition is vacuous and uninformative."
+ ],
+ "old_notion": "Bi-invariant orders (positive cones invariant under both left and right multiplication), which form a special case of the notion.",
+ "leak": []
+}

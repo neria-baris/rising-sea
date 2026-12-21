@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_25#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 207,
+ "term": "type fini (morphisme de type fini; préschéma formel de type fini au-dessus de Y)",
+ "move": "Define a property of a limit object through its first reduction, after proving that this controls all levels and a topological presentation.",
+ "guiding_question": "Which property of the simplest layer of my object, together with completeness, already forces the property for the whole?",
+ "situation": "Work over the p-adic integers Z_p. Let A be the ring of restricted power series Z_p{T} in one variable, whose coefficients tend to zero. Its reduction modulo p^n is an algebra over Z/p^n that is built from polynomials, and the p-adic completion of the affine line over Z_p is the formal object with ring A. Consider a morphism of formal schemes f: X → Y over a base Y, where X is adic with respect to an ideal of definition and each reduction X_n → Y_n is an ordinary morphism of schemes. The aim is to build a theory of such morphisms that is stable under composition and base change and that behaves well under completion. Ordinary schemes give the wrong tool: a polynomial ring completed along p becomes an algebra of infinite series, so completions of well-behaved objects no longer have algebras presented by a bounded set of variables. What is missing is a notion P of a morphism f, stated in terms of its reductions or its local presentation, such that P is stable under composition and base change, and such that a formal object satisfies P exactly when its lowest-order approximation has the corresponding property. The task is to identify which property of the first reduction, together with completeness, forces P for the whole morphism, and to verify P for the completion of the affine line.",
+ "forbidden_terms": [
+  "finite type",
+  "finite-type",
+  "type fini",
+  "de type fini",
+  "finitely generated",
+  "finite"
+ ],
+ "reference": "An adic morphism f: X → Y of formal schemes is of finite type when the following equivalent conditions hold: the reduction X_0 → Y_0 is of finite type, every reduction X_n → Y_n is of finite type, or X is locally the spectrum of a formal algebra that is a quotient of a restricted power series algebra in finitely many variables over the corresponding affine piece of Y. In this case X is called a formal Y-scheme of finite type.",
+ "examples": [
+  "Spf Z_p{T}, the p-adic completion of the affine line over Z_p (over Spf Z_p).",
+  "Spf of Z_p{T}/(pT - 1), a quotient of a restricted power series algebra.",
+  "The p-adic completion of Spec Z_p[T]/(T^2 - p), an ordinary finite-type Z_p-scheme completed along p.",
+  "The p-adic completion of a smooth proper Z_p-scheme, viewed as a formal scheme over Spf Z_p."
+ ],
+ "nonexamples": [
+  "Spf Z_p[[T]] over Spf Z_p: its reduction F_p[[T]] is not of finite type over F_p.",
+  "The p-adic completion of the polynomial ring Z_p[T_1, T_2, ...] in infinitely many variables: its reduction mod p is not of finite type.",
+  "The p-adic completion of Z_p[T] viewed over a base where the coefficients are unbounded, so that no finite presentation of the reductions exists."
+ ],
+ "old_notion": "Finite type for ordinary schemes (algebras finitely generated on affine pieces), applied directly to the formal scheme, which fails under completion.",
+ "leak": []
+}

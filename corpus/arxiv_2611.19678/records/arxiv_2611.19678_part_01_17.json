@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.19678_part_01#17",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 6,
+ "term": "coarse embedding",
+ "move": "Retain only two-sided qualitative control at large scales and discard all local information.",
+ "guiding_question": "At what scale does my invariant live, and what is the weakest map that preserves everything visible at that scale?",
+ "situation": "Let X be a countable group equipped with a word metric, and let H be a Hilbert space. Index-theoretic methods applied to X are sensitive only to behaviour at large scales, so one would like a map from X into H that retains information about this large-scale behaviour. Known obstructions show that many natural spaces cannot be mapped into H this way. Expander graphs are the standard example, where the expected properties fail. Isometric or bi-Lipschitz maps are far too rigid, since they force control at every scale and discard the freedom that the index argument never uses. Mapping into H by itself also appears too weak, because it does not guarantee that the assembly map for X remains injective. The task is to propose a notion P of map from X to H that is flexible enough to exist for groups like the model example, yet strong enough to preserve every feature visible at large scales. What is missing is a precise condition P that captures this trade-off, so that the twisted algebra construction can be carried out.",
+ "forbidden_terms": [
+  "coarse embedding",
+  "plongement grossier",
+  "coarse",
+  "embedding",
+  "embeddability",
+  "embeds",
+  "Gromov"
+ ],
+ "reference": "A map f: X → Y between metric spaces is a coarse embedding if there exist functions ρ−, ρ+: [0, ∞) → [0, ∞) with ρ−(t) → ∞ as t → ∞ and ρ+(t) < ∞ for all t, such that ρ−(d(x, x')) ≤ d(f(x), f(x')) ≤ ρ+(d(x, x')) for all x, x' in X. Only the lower control function must tend to infinity; the upper one is merely finite.",
+ "examples": [
+  "The inclusion of the x-axis into the plane, which is an isometric embedding and hence satisfies the condition with ρ− = ρ+ = identity.",
+  "Z² with its word metric mapped by the identity into R², which is isometric and therefore satisfies the condition.",
+  "The free group on two generators with its word metric mapped into Hilbert space, which satisfies the condition via property A.",
+  "The hyperbolic plane mapped into Hilbert space, which satisfies the condition via a property A construction."
+ ],
+ "nonexamples": [
+  "The map Z → R sending n to log(1 + |n|): far points have images arbitrarily close, so the lower control function cannot tend to infinity.",
+  "Any constant map from an unbounded metric space, where far points all have image distance zero.",
+  "A family of expander graphs with the inclusion of their vertex sets into Hilbert space, which admits no such control uniformly across the family."
+ ],
+ "old_notion": "An isometric or bi-Lipschitz embedding, which requires distances to be preserved up to a fixed multiplicative factor at every scale.",
+ "leak": []
+}

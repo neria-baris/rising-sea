@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_03#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 131,
+ "term": "faisceau sur C à valeurs dans D",
+ "move": "Transfer a set-level definition to an arbitrary category by requiring it of the sets of maps from every test object.",
+ "guiding_question": "Can I define this in an abstract setting by asking that every probe into the object see the familiar concrete version?",
+ "situation": "We are given a small category C with a notion of covering families, and a category D that need not resemble sets, such as groups, rings, or modules. We study functors F: C^op → D, which assign an object of D to each object of C and a morphism to each arrow. When D is the category of sets, a functor of this kind may or may not satisfy a notion P, and that case already has a clear meaning in terms of matching families of elements. The model example is an assignment of abelian groups to the open sets of a topological space, where compatibility on overlaps is checked by equalities of elements. For a general D we cannot write those equalities, because objects of D have no elements. Moreover D may lack the products or limits needed to express the required diagram. We want an abstract condition on F that means the same as the concrete one whenever D is familiar. The goal is to show that such functors are exactly those whose probes into every object of D satisfy a notion P. Propose the notion P and the condition on F built from it.",
+ "forbidden_terms": [
+  "faisceau",
+  "faisceau à valeurs",
+  "valeurs dans",
+  "sheaf",
+  "sheaves",
+  "values in",
+  "sheaf with values"
+ ],
+ "reference": "A functor F: C^op → D is a sheaf with values in D if, for every object S of D, the set-valued functor X ↦ Hom_D(S, F(X)) on C is a sheaf of sets. When D is the category of sets, Hom_D(S, F(X)) is the set of maps from a one-point set, so this recovers the usual notion of a sheaf of sets.",
+ "examples": [
+  "Sheaf of abelian groups on a topological space: each open set gets a group, and restriction maps are homomorphisms that glue along open covers.",
+  "Sheaf of rings O_X on a topological space X, such as continuous real-valued functions on the opens of a space.",
+  "Sheaf of sets on a site C, the case D = Set, where the condition reduces to the classical one.",
+  "Sheaf of R-modules on a site C, with values in the category of modules over a fixed ring R."
+ ],
+ "nonexamples": [
+  "Constant assignment U ↦ Z on the opens of a space with F(empty set) = Z, which fails the condition for the empty covering.",
+  "Assignment U ↦ Z on the opens of a space with two disjoint nonempty opens, where F(U ⊔ V) = Z does not map onto Z × Z."
+ ],
+ "old_notion": "Sheaf of sets on C, together with ad hoc sheaves of groups or rings defined by elementwise gluing of sections.",
+ "leak": []
+}

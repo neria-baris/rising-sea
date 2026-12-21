@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_III_07#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_III~2",
+ "page": 217,
+ "term": "complexe de l'Algèbre extérieure (complexe de Koszul) construit sur u",
+ "move": "Replace a construction built from chosen generators by one depending only on a structure map, and exhibit every instance as a pullback of a single universal instance.",
+ "guiding_question": "Is my construction, which seems to depend on chosen data, the pullback of one universal construction whose properties I can prove once?",
+ "situation": "Let A be a commutative ring and T a topos of sheaves of A-modules. For a regular immersion of schemes, the cotangent complex is known to be concentrated in degrees -1 and 0, with the conormal sheaf sitting in degree -1. The model case is a classical construction on a finite sequence of elements of a commutative ring: when the sequence is regular, the resulting finite complex of free modules resolves the quotient ring, and geometrically it describes the zero locus of a section of a vector bundle. The goal is to treat regular immersions and local complete intersection morphisms uniformly, and to prove that their cotangent complex has amplitude in [-1,0]. For this one needs a notion P that depends only on a single module-theoretic datum rather than on a chosen list of generators, makes sense on a topos, and commutes with base change. Such an object would be the pullback, along a canonical algebra map, of one universal case, so that its properties could be proved once and transported. What is missing is a construction of this kind, together with a proof that its exactness condition is stable under Tor-independent base change and yields weak regularity of the associated ideals.",
+ "forbidden_terms": [
+  "Koszul complex",
+  "complexe de Koszul",
+  "Koszul",
+  "exterior algebra",
+  "Algèbre extérieure",
+  "antiderivation"
+ ],
+ "reference": "For an A-linear map u: E → A from a module E to a commutative ring A (on a topos), the Koszul complex K(u) is the complex with K_n(u) = Λ^n E for n ≥ 0 and zero in negative degrees, where Λ^n denotes the n-th exterior power. Its differential is the unique antiderivation of degree -1 of the exterior algebra Λ(E) that restricts to u on E = Λ^1 E. Since u is arbitrary, K(u) is compatible with base change along ring maps.",
+ "examples": [
+  "E = A and u = multiplication by x: the complex A --x--> A in degrees 1 and 0.",
+  "E = A^2 and u = (x, y): the complex A → A^2 → A, with the last map (x, y) and the first map (-y, x).",
+  "E = 0: the complex A in degree 0 only.",
+  "E = A^n with u = 0: all differentials vanish and the terms are the exterior powers Λ^i(A^n)."
+ ],
+ "nonexamples": [
+  "The divided-power analogue with terms Γ^n E and differential induced by u: it uses divided powers rather than exterior powers.",
+  "The Čech complex of a two-set open cover of Spec A: its terms are built from localizations, not exterior powers of a module.",
+  "The de Rham complex of a polynomial ring: its differential is a derivation of degree +1 and is not determined by a linear form."
+ ],
+ "old_notion": "A Koszul complex on a finite list of chosen generators x1,...,xn of a ring, built from a sequence rather than from a map of modules.",
+ "leak": []
+}

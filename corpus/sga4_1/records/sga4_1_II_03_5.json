@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_03#5",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 130,
+ "term": "préfaisceau sur C à valeurs dans D",
+ "move": "Let the value category of a definition be a parameter.",
+ "guiding_question": "Which fixed ingredient of my definition is never really used, and can it become a variable?",
+ "situation": "Set-valued assignments on the open subsets of a topological space are well understood, but the cohomology of ringed spaces requires assignments whose values carry algebraic structure. The model example is the ring of regular functions on each open subset of a scheme, where passing from a larger open set to a smaller one is compatible with the ring operations. The available framework only handles values that are plain sets, so the algebraic structure of the values is lost. One wants to build a notion P that keeps track of an arbitrary target category of values, so that the same bookkeeping works for rings, groups, and modules alike. The goal is to show that a structured object of this kind can be transported to a set-valued one by a limit-preserving change of values, yielding its underlying set-valued object. What is missing is a formulation of P that does not rely on the target being sets, together with an argument that P survives such transport.",
+ "forbidden_terms": [
+  "presheaf",
+  "préfaisceau",
+  "presheaves",
+  "contravariant functor",
+  "contravariant",
+  "functor"
+ ],
+ "reference": "Let C and D be categories. A presheaf on C with values in D is a functor F: C^op → D, that is, an assignment to each object c of C of an object F(c) of D, and to each morphism u: c′ → c of C a morphism F(u): F(c) → F(c′) of D, with F(id) = id and F(v∘u) = F(u)∘F(v).",
+ "examples": [
+  "For a scheme X, U ↦ O_X(U), the ring of regular functions on each open U, with restriction maps, is a presheaf of rings on the open sets of X.",
+  "For a topological space X, U ↦ the set of continuous maps U → ℝ, with restriction of functions, is a presheaf of rings on X.",
+  "For an object c of a category C, the assignment d ↦ Hom_C(d, c) with precomposition is a presheaf of sets on C.",
+  "For a topological space X and an abelian group A, U ↦ the group of locally constant functions U → A, with restriction, is a presheaf of abelian groups on X."
+ ],
+ "nonexamples": [
+  "U ↦ H_0(U), the singular homology of each open set with its maps induced by inclusions, since these maps go from the smaller set to the larger one, so the direction of the assignment is reversed.",
+  "A family of rings indexed by the open sets of a space with restriction maps that fail to compose correctly, so that restricting in two steps differs from restricting in one.",
+  "A family of sets indexed by the open sets of a space with no maps between them at all, so no compatibility of values under inclusion is recorded."
+ ],
+ "old_notion": "The set-valued version from the earlier sections, which is the special case where the target category is Set.",
+ "leak": []
+}

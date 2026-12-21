@@ -1,0 +1,54 @@
+{
+ "moves": [
+  {
+   "name": "Expand a condition into structured modes",
+   "trigger": "You need to count or sum over objects satisfying a condition, but the condition is a yes/no test or an opaque count that cannot be manipulated algebraically. The space it lives on has a symmetry (for example, a group law). Basis: shown for the use of the expansion; the gap itself is inferred.",
+   "guiding_question": "Can I rewrite this indicator or count as a sum of simple functions that respect the underlying structure, so that constraints on several variables turn into products and cancellations?",
+   "template": "An opaque indicator or solution count, on a domain with symmetry -> a sum of multiplicative 'modes' indexed by simple parameters, which can be substituted into the global count and reorganised by orthogonality.",
+   "how": "The count of solutions of a single power equation becomes a sum of characters indexed by rational numbers (#1). Substituting this into the whole equation turns the number of solutions into a main term plus a sum of character products against a constrained sum (#3). The same technique is applied again with a second family, additive characters, to expand the multiplicative ones (#2). It buys a solution count that can be computed and estimated rather than enumerated.",
+   "modern_lens": "This is Fourier analysis, or representation-theoretic decomposition, on a finite group. The general advice is to choose a basis in which the operations appearing in the problem act as simply as possible.",
+   "evidence": [
+    "weil1949_part_01#1",
+    "weil1949_part_01#2",
+    "weil1949_part_01#3"
+   ]
+  },
+  {
+   "name": "Name the residual core and break it into one-variable atoms",
+   "trigger": "After expanding a problem, the same complicated sum or expression keeps appearing. The problem-specific data has separated from it, but it still couples several variables, so its size and behaviour are unclear. Basis: the recurrence is shown; the wish to decouple it is inferred.",
+   "guiding_question": "What is left once the instance-specific coefficients are pulled out, and can that remainder be assembled from simpler objects, each depending on only one parameter?",
+   "template": "An expanded formula with a recurring coupled kernel -> (1) a named object depending only on the essential parameters; (2) a factorisation of it into elementary one-parameter objects with a known identity or size.",
+   "how": "The constrained sum over a hyperplane is isolated as the Jacobi sum j(a), the key quantity in the solution count (#3). Gaussian sums, each pairing one multiplicative character with a fixed additive one, then give j(a) as a product of g's divided by q (#2). With g(χ)g(χ̄)=q this yields |j(a)|² = q^r for generic a, and therefore an error bound of order q^{r/2} on the count (#3). This composes with the expansion move: expand, isolate the kernel, then expand again to factor it.",
+   "modern_lens": "A transform turns a constraint linking several variables (a convolution) into a product of independent factors. The atoms are then where to look for deeper structure.",
+   "evidence": [
+    "weil1949_part_01#3",
+    "weil1949_part_01#2"
+   ]
+  },
+  {
+   "name": "Extend by convention so one formula covers degenerate cases",
+   "trigger": "A definition is valid only for generic parameters, but a general formula also runs over degenerate values (zero, trivial or empty entries), which would otherwise force a split into cases. Basis: shown for the extended symbol; inferred for the value assigned to the character at zero.",
+   "guiding_question": "Which inputs does my formula need that my definition excludes, and what value must I assign there for the generic formula to stay true?",
+   "template": "An object defined on generic inputs, plus a formula ranging over all inputs -> a total definition whose boundary values (including signs) are chosen so that a single expression holds throughout.",
+   "how": "The multiplicative character is given values at the zero element, 1 for the trivial character and 0 otherwise, so that it is defined on the whole field (#1). The Jacobi symbol is extended to index tuples with s zero entries as (−1)^s times the symbol on the remaining entries (#4). This gives one expression for the count of the equation with a constant term, covering all index patterns, and a uniform bound of order q^{(r−1)/2} on the error.",
+   "modern_lens": "Treat degenerate cases as members of the same family and fix their values by what the general identity requires, not by what the original construction happens to give.",
+   "evidence": [
+    "weil1949_part_01#4",
+    "weil1949_part_01#1"
+   ]
+  },
+  {
+   "name": "Carry a known notion into a wider setting",
+   "trigger": "In a new or more general setting, an object appears that plays the same part as, or has the same form as, a notion already understood in a narrower or different theory. Basis: inferred; the events record the older notions but state no reason for the transfer.",
+   "guiding_question": "Which established notion does this quantity look like, and can I take over its name by keeping either its defining formula or its structural role?",
+   "template": "A classical notion in setting A, plus a matching formula or structural slot in setting B -> the notion redefined in B, bringing its expected relations with it as tools or predictions.",
+   "how": "Gaussian sums known over prime fields are defined for the finite field k (#2), as are the sums of power-residue characters studied by Jacobi (#3). In these two cases the formula is kept, and the identities obtained drive the solution count. Betti numbers go further: they are read off as the degrees of the polynomial factors in a conjectured factorisation of a rational function, with the topological notion for complex varieties as the comparison (#5). There the role is kept although the original construction is not used, and the text extract states no simplification.",
+   "modern_lens": "Defining an invariant from the shape of an expected formula, before the theory that would produce it exists, sets a specification: find a construction in the new setting whose dimensions are these numbers. Later cohomological theories for varieties over finite fields can be read as answers to that kind of specification.",
+   "evidence": [
+    "weil1949_part_01#2",
+    "weil1949_part_01#3",
+    "weil1949_part_02#1"
+   ]
+  }
+ ]
+}

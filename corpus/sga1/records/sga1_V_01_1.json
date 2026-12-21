@@ -1,0 +1,32 @@
+{
+ "id": "sga1_V_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 104,
+ "term": "préschéma quotient",
+ "move": "Define the desired object by the maps out of it, as the representative of the functor of invariant maps, and treat its existence as a separate question.",
+ "guiding_question": "Can I say what the object I want does (which maps into or out of it exist) before saying how to build it?",
+ "situation": "Let G be a finite group acting on a preschema X, and take the affine case X = Spec A, where A is a ring with a G-action. The model answer is Spec of the subring of invariant elements, and one expects this object to appear as the natural receptacle for G-action. Classically, for algebraic varieties over a field, the orbit variety of invariant theory is built by covering the space with affine charts and gluing invariant functions chart by chart, as Serre does. For preschemas this route is unavailable: the set of orbits of points does not determine a preschema structure, so no construction yields an obviously canonical answer. The goal is a framework of finite covers in which Galois theory can run with its needed axiom on such objects. The desired object has no established description yet. A notion P is needed that fixes what the object is in terms of the maps attached to it, valid in any category, before any construction is attempted. What is missing is a precise statement of P that identifies the object and characterizes it by its relations to other objects.",
+ "forbidden_terms": [
+  "quotient preschema",
+  "préschéma quotient",
+  "quotient",
+  "quotient scheme",
+  "orbit space",
+  "V/G"
+ ],
+ "reference": "For a finite group G acting on a preschema X, a G-invariant morphism p: X → Y is a quotient preschema of X by G when, for every preschema Z, composition with p gives a bijection Hom(Y, Z) → Hom(X, Z)^G, where Hom(X, Z)^G is the set of G-invariant morphisms X → Z. Such a pair (Y, p) is unique up to unique isomorphism.",
+ "examples": [
+  "Spec k[x,y] with Z/2 acting by sign on both coordinates: quotient Spec k[x²,xy,y²] with the map induced by the invariant subring.",
+  "Spec L with L/K finite Galois and G = Gal(L/K): quotient Spec K, with the structure map.",
+  "A disjoint union of n copies of Spec K with G permuting the copies transitively: quotient Spec K, a single copy.",
+  "Any preschema X with the trivial action of G: quotient is X itself with the identity map."
+ ],
+ "nonexamples": [
+  "Trivial group acting on A¹ with the squaring map x ↦ x²: invariant, but the identity of A¹ does not factor through it, so the bijection fails.",
+  "A¹ with μ₂ acting by sign and the structure map to Spec k: invariant, but it is too coarse, since invariant maps A¹ → A¹ such as x ↦ x² are not recovered from maps to Spec k."
+ ],
+ "old_notion": "The classical orbit variety of invariant theory, built chart by chart from invariant rings and orbit sets, as in Serre's treatment for varieties.",
+ "leak": []
+}

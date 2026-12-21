@@ -1,0 +1,35 @@
+{
+ "id": "sga1_X_01#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_X",
+ "page": 217,
+ "term": "morphisme séparable (X séparable sur Y)",
+ "move": "Turn a property of a single object into a property of a family by asking for flatness plus that property, in its base-change-stable form, on every fibre.",
+ "guiding_question": "What is the weakest condition on a family, checkable member by member together with continuity of variation, that makes the one auxiliary lemma my theorem rests on true and survives the reductions I perform?",
+ "situation": "We study proper morphisms f: X → Y of schemes with f_*O_X = O_Y, and we want an exact sequence of fundamental groups π1(fibre) → π1(X) → π1(Y) → 0 that controls which étale covers of X come from Y. The model is a smooth family of curves, or a nodal degeneration, viewed as the algebraic counterpart of a fibration. There, the Stein factorization of a finite étale cover of X is again étale over Y, and a section on a geometric fibre descends. The bad case is the double cover z^2 = t over the t-line. Its Stein factorization is the cover itself, which is ramified over the origin, so the descent breaks. Properness alone does not rescue the argument, because the Stein factorization of a cover of X can fail to be étale over Y, and then there is no candidate cover of Y to descend to. Smoothness of f is more than the argument needs. What is missing is a notion P of a morphism that can be checked member by member on the fibres, is stable under base change, is inherited by étale covers of X, and forces the Stein factorization of every such cover to be étale over Y. Establishing P would give the exact sequence and its extension to π0, and later the surjectivity of the specialization homomorphism.",
+ "forbidden_terms": [
+  "séparable",
+  "separable",
+  "separability",
+  "plat",
+  "flat",
+  "flatness",
+  "geometrically reduced",
+  "reduced fibre"
+ ],
+ "reference": "A morphism f: X → Y is separable (X is separable over Y) if f is flat and, for every point y ∈ Y, the fibre X ⊗_Y k(y) is separable over the residue field k(y). Equivalently, each such fibre is a separable k(y)-scheme, meaning it is geometrically reduced over k(y). Flatness and fibrewise separability together make the property stable under base change.",
+ "examples": [
+  "A smooth projective morphism such as P^n_Y → Y, whose fibres are smooth over the residue fields.",
+  "An étale morphism, for instance Spec of a finite étale algebra over Y.",
+  "Spec L → Spec K for a finite separable field extension L/K.",
+  "A smooth proper family of curves over a base, with all fibres smooth and hence geometrically reduced."
+ ],
+ "nonexamples": [
+  "The double cover Spec k[t][z]/(z^2 − t) → Spec k[t]: flat, but the fibre over t = 0 is non-reduced.",
+  "Spec K(t^{1/p}) → Spec K for a purely inseparable extension: flat, but the fibre is not separable.",
+  "The blow-up of the affine plane at the origin, mapping to the plane: not flat, since the fibre dimension jumps over the origin."
+ ],
+ "old_notion": "Smoothness of f, a stronger condition; every smooth morphism satisfies the property but not conversely.",
+ "leak": []
+}

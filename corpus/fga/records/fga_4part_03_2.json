@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_03#2",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 18,
+ "term": "schéma formel des modules pour X",
+ "move": "Solve the classification problem first in a formal neighbourhood of one object and treat the result as the germ of the global solution.",
+ "guiding_question": "If the global classification is out of reach, what can I construct completely around one given instance?",
+ "situation": "Let X0 be a smooth proper curve of genus at least 2 over an algebraically closed field k. Its small deformations form a rigid neighbourhood of X0 with 3g−3 independent directions, and this neighbourhood can be described by coordinates. Classical constructions yield this description for one curve at a time, and no global object is needed for that purpose. The problem is to pass from this single neighbourhood to a structure that records every infinitesimal family of X0 over artinian test algebras with residue field k, and then to show that this structure is noetherian, smooth, and of dimension 3g−3. When a global classification of such curves is out of reach, one still wants an object that controls the deformation problem completely around X0. A notion P would be such an object: it would carry the universal infinitesimal family, and its coordinate ring would be determined by the deformation theory of X0 alone. What is missing is a precise candidate for P, together with a proof that it has the expected finiteness and smoothness properties, and an argument that existence results for every smooth proper curve follow from it.",
+ "forbidden_terms": [
+  "formal moduli scheme",
+  "schéma formel des modules",
+  "formal moduli",
+  "moduli scheme",
+  "formal spectrum",
+  "complete local"
+ ],
+ "reference": "For a functor of modules over complete local Λ-algebras with residue field k, if the functor is representable by a complete local topological Λ-algebra Θ with residue field k, then the formal spectrum of Θ is called the formal moduli scheme for X. Equivalently, the formal moduli scheme is Spf(Θ), where Θ represents the moduli functor of X.",
+ "examples": [
+  "Spf of the power series ring over Λ in 3g−3 variables, the formal germ of the moduli of smooth curves of genus g at a fixed curve.",
+  "The formal completion at a point of a fine moduli scheme of principally polarized abelian varieties with level structure.",
+  "The formal completion at a subscheme Z of the Hilbert scheme of points, which represents the local Hilbert functor.",
+  "Spf of Λ[[t1,...,tn]] for the deformation functor of a smooth projective variety with unobstructed deformations."
+ ],
+ "nonexamples": [
+  "The spectrum of a local ring that is not complete, such as the local ring of a smooth point of a variety.",
+  "Spf of a complete local Λ-algebra whose residue field is not k, so the base is wrong.",
+  "A formal scheme attached to a functor with infinite-dimensional tangent space, which admits no complete local hull."
+ ],
+ "old_notion": "A hull (a versal family for the deformation functor that need not be universal), which controls the local deformation problem but does not represent the functor.",
+ "leak": []
+}

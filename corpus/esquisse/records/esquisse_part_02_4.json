@@ -1,0 +1,32 @@
+{
+ "id": "esquisse_part_02#4",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 13,
+ "term": "anabélien (groupe fondamental / courbe anabélienne)",
+ "move": "Name and study the extreme regime opposite to the tractable linear one, on the expectation that its complexity makes the invariant determine the object.",
+ "guiding_question": "What happens in the regime my field avoids as too non-linear: does it become so rigid that the invariant reconstructs the object?",
+ "situation": "Let k be a finitely generated field of characteristic zero, with absolute Galois group G_k. For a geometric object X over k, the étale fundamental group of X, together with the action of G_k on it, carries arithmetic information about X. The classical theory studied only the linear shadow of this group: Tate modules, Jacobians and l-adic representations. These capture a small part of the Galois action and discard the rest. A model case is the projective line minus three points over Q, whose geometric étale fundamental group is the free profinite group on two generators. Its closely related partner is the profinite completion of SL(2,Z). The aim is to show that for certain such objects the Galois action on the full, unlinearised fundamental group is rigid enough to determine X up to isomorphism, and to build a general theory of such reconstruction. What is missing is a notion P, attached to a variety, that singles out exactly the geometric objects whose full étale fundamental group already encodes their geometry, so that the Galois action on it becomes a complete invariant.",
+ "forbidden_terms": [
+  "anabelian",
+  "anabélien",
+  "anabelian variety",
+  "anabelian curve",
+  "far from abelian",
+  "non-abelian"
+ ],
+ "reference": "A variety X over a field is called anabelian when its étale fundamental group lies very far from abelian groups, meaning it is so strongly non-commutative that the group, together with its Galois action, carries the geometry of X rather than only its linear shadow. Typical cases are hyperbolic curves over fields finitely generated over Q.",
+ "examples": [
+  "A smooth projective curve of genus at least 2 over a number field: its geometric fundamental group is a highly non-commutative surface group.",
+  "The projective line minus three points over Q: its geometric fundamental group is the free profinite group on two generators.",
+  "The projective line minus four points over a number field: a hyperbolic curve whose fundamental group is free profinite on three generators."
+ ],
+ "nonexamples": [
+  "The projective line over Q: its geometric fundamental group is trivial, so it carries no rigidity.",
+  "An elliptic curve over Q: its geometric fundamental group is the commutative group of rank two, a linear shadow only.",
+  "The multiplicative group G_m over Q: its geometric fundamental group is commutative, given by Z-hat(1)."
+ ],
+ "old_notion": "The linear theory: reconstructing a variety from its abelianised étale fundamental group via Tate modules, Jacobians and l-adic representations.",
+ "leak": []
+}

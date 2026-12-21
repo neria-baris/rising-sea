@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_03#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 174,
+ "term": "sobrification X_sob",
+ "move": "Build a universal completion that adds exactly the elements the invariant already sees, leaving the invariant unchanged.",
+ "guiding_question": "What is the canonical object that my invariant actually determines, and is there a universal map to it from the original one?",
+ "situation": "A reconstruction problem starts from a topological space, and the only data available is its lattice of open sets. Two different spaces can have the same open sets, so the open sets alone cannot pin down the space. In classical algebraic geometry a variety is described by its closed points, but a richer scheme-theoretic picture also records a point for each subvariety, which witnesses that subvariety as an irreducible piece. The model is that passage from closed points to these additional points. For an arbitrary space, one wants a canonical companion space with exactly the same open sets, built from the points it already has together with the missing representative points. One also wants a universal map from the original space to this companion, that is best possible among maps into spaces satisfying a notion P. Many spaces do not satisfy notion P, because some of their subsets of a certain kind lack a representative point. The missing ingredient is a construction that adds precisely these representative points, leaves the open sets unchanged, and is universal among such maps.",
+ "forbidden_terms": [
+  "sobrification",
+  "sober",
+  "sobre",
+  "sobrifié",
+  "X_sob",
+  "generic point"
+ ],
+ "reference": "For a topological space X, the sobrification X_sob has as points the irreducible closed subsets of X, and its open sets are the sets U' = {F irreducible closed in X : F meets U} for U open in X. The map φ: X → X_sob sends a point x to the closure of {x}, and X_sob is left adjoint to the inclusion of sober spaces into topological spaces, so φ is universal among continuous maps from X to sober spaces.",
+ "examples": [
+  "An infinite set with the cofinite topology: its sobrification adds exactly one point, corresponding to the whole space.",
+  "The two-point indiscrete space: its sobrification is a one-point space.",
+  "The Hausdorff plane R^2: it is already sober, so its sobrification is itself up to homeomorphism.",
+  "A classical variety regarded as a space of closed points: its sobrification adds a point for each irreducible subvariety."
+ ],
+ "nonexamples": [
+  "The original non-sober space itself, which lacks a point for some irreducible closed subset and so is not its own sobrification.",
+  "The Kolmogorov quotient of the indiscrete two-point space, which identifies points instead of adding them.",
+  "The space of closed points of a variety alone, which omits points for irreducible subvarieties."
+ ],
+ "old_notion": "The Kolmogorov (T0) quotient, or the closed-point-only space of a classical variety.",
+ "leak": []
+}

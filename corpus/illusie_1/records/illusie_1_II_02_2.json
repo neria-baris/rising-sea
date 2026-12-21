@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_II_02#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_II",
+ "page": 138,
+ "term": "complexe cotangent simplicial L_{B/A} (anneaux simpliciaux)",
+ "move": "Extend a construction to resolved objects by rereading them as ordinary objects in a larger ambient category and then collapsing the extra direction.",
+ "guiding_question": "Is my construction defined on the objects that its own proofs produce, and can I get that extension for free by changing the ambient universe rather than redoing the construction?",
+ "situation": "Given a ring map A → B of ordinary rings, one has a module of first-order differentials and a way to base change it along maps out of B. The model example is a resolution of B over A by free algebras, built stage by stage: each stage is a polynomial A-algebra mapping onto an approximation of B, and the whole tower is the object the resolution produces. Constant towers recover the classical module of differentials. The goal is an invariant of the pair (A, B) that is defined on the towers the resolution generates, is unchanged when a tower is replaced by one quasi-isomorphic to it, and is compatible with composites A → B → C. What is missing is a notion P: a way to take the stage-wise objects and assemble them into one object of the same kind, stable under weak equivalence, so that transitivity and adjunction statements can be proved about it. The naive construction works only for ordinary rings, and the comparison arguments need to resolve B over a base that is itself a tower, which the naive construction cannot accommodate.",
+ "forbidden_terms": [
+  "cotangent complex",
+  "complexe cotangent",
+  "cotangent",
+  "L_{B/A}",
+  "simplicial",
+  "diagonal"
+ ],
+ "reference": "For a morphism A → B of simplicial commutative rings, L_{B/A} is the diagonal of the bisimplicial B-module obtained by applying the module of Kähler differentials levelwise to a simplicial resolution P_A(B) of B by polynomial A-algebras and tensoring with B. It is a flat B-module, well defined up to quasi-isomorphism of the input rings, and when A → B comes from a morphism of ordinary rings it agrees with the classical cotangent complex.",
+ "examples": [
+  "k → k[x] for a field k: the object is the free rank-one module k[x]dx in degree zero.",
+  "Z → F_p: the object is F_p shifted to degree one, coming from the ideal (p)/(p^2).",
+  "A → A/(f) with f a nonzerodivisor: the object is (f)/(f^2) shifted to degree one.",
+  "A → B smooth over A: the object is concentrated in degree zero and equals the module of differentials of B over A."
+ ],
+ "nonexamples": [
+  "Z → F_p with only the module of differentials, which is zero and loses the shifted class.",
+  "The module of differentials of a single resolution stage without taking the diagonal, which depends on the chosen resolution.",
+  "The constant tower on Ω_{B/A} for a non-smooth map, which is not invariant under quasi-isomorphism of the base."
+ ],
+ "old_notion": "The module of Kähler differentials Ω_{B/A} for ordinary rings, which is not invariant under quasi-isomorphism and does not capture the shifted contributions.",
+ "leak": []
+}

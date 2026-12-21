@@ -1,0 +1,33 @@
+{
+ "id": "sga1_V_02#4",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 117,
+ "term": "groupe fondamental (de C muni de F)",
+ "move": "Define the group of a theory as the automorphisms of the functor that observes its objects.",
+ "guiding_question": "What is the group of all transformations of my observations that commute with every map between the observed objects, and do my objects amount to its representations?",
+ "situation": "We are given a category C of finite covers of a connected space, together with a functor F from C to finite sets that records the fibre over a chosen base point. In the topological case, the symmetries of the universal cover act on every fibre compatibly with all maps between covers, and this symmetry group controls the whole category. The aim is to build an analogous group for an arbitrary category C equipped with F, without assuming that a universal object exists among the objects of C, since in algebraic settings no such cover is available. One expects that the missing ingredient is a notion P, a limit-type object built from the category, such that F is recovered by mapping into P. Any group obtained this way should act continuously on each F(X) and should be a limit of finite groups. The open problem is to show that this group determines C: the functor should give an equivalence between C and finite sets with continuous action of the group. What is still missing is a precise construction of the notion P from C and F alone, together with a proof that the construction is canonical.",
+ "forbidden_terms": [
+  "fundamental group",
+  "groupe fondamental",
+  "pro-object",
+  "opposite group",
+  "automorphism group",
+  "projective limit",
+  "representing object"
+ ],
+ "reference": "Let F be a functor from a category C to finite sets that is representable by a pro-object P of C, meaning F(X) is naturally isomorphic to Hom(P, X). The fundamental group π of (C, F) is the opposite of the automorphism group of P. It acts continuously on each F(X) through the natural action of Aut(P) on Hom(P, X), and it is a projective limit of finite groups.",
+ "examples": [
+  "Finite étale covers of a connected, locally simply connected space with the fibre functor at a base point: π is the profinite completion of the topological fundamental group.",
+  "Finite transitive G-sets for a finite group G with the forgetful functor to sets: π is isomorphic to G.",
+  "Finite étale algebras over a field k with the fibre functor at a separable closure of k: π is the absolute Galois group of k.",
+  "Finite sets with the identity functor: P is a single point, so π is trivial."
+ ],
+ "nonexamples": [
+  "Finite covers of a connected space with the number-of-sheets functor: its values are integers rather than finite sets with an action, so no group acts on the fibres.",
+  "All sets (not necessarily finite) with the identity functor: no pro-object of finite sets represents it, so the resulting group is not a projective limit of finite groups."
+ ],
+ "old_notion": "The universal covering group, defined only when a universal (simply connected) cover exists among the covers under consideration.",
+ "leak": []
+}

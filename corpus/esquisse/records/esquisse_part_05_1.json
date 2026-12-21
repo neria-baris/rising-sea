@@ -1,0 +1,35 @@
+{
+ "id": "esquisse_part_05#1",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 34,
+ "term": "champ en ∞-groupoïdes (champ)",
+ "move": "Relax strict identities to coherent higher equivalences until the algebraic notion captures all the geometric phenomena it is meant to model.",
+ "guiding_question": "Which known examples does my strict definition fail to model, and which equations should become data satisfying further coherences?",
+ "situation": "Cohomology with coefficients in abelian sheaves is well understood, and Giraud's theory extends it to non-commutative coefficients up to level one, using classifying objects built from categories. Higher-dimensional analogues would need coefficients that carry homotopical information, and the natural test case is the homotopy type of a space, which should be recovered as the coefficients over a point. Attempts that model coefficients by strict algebraic structures, where composition and identities satisfy equations on the nose, produce useful intuitions from algebraic geometry but fail a basic test: they cannot realise every homotopy type. The problem is to build coefficients for a non-commutative cohomological formalism over the point that realise all homotopy types and support a programme of test objects and models. Partial objects of this kind exist, such as spaces and their fundamental data, but no framework yet yields a complete theory. What is missing is a notion P of coefficients, specifying which equations are relaxed to data and which coherence conditions those data must satisfy, sufficient to recover every homotopy type.",
+ "forbidden_terms": [
+  "champ en ∞-groupoïdes",
+  "champ",
+  "stack",
+  "∞-groupoid",
+  "oo-groupoid",
+  "ω-groupoid",
+  "groupoid",
+  "Pursuing Stacks"
+ ],
+ "reference": "A champ over the point is a presheaf of sets on a test category of globular pasting shapes, all of whose cells are invertible. Composition and identities are not strict equations but coherent data: higher cells witness the unit and associativity laws, and these witnesses satisfy further coherence conditions. Strict ∞-groupoids are the special case in which the witnesses are identities.",
+ "examples": [
+  "The singular ∞-groupoid of a topological space, whose cells are singular simplices, realising its homotopy type.",
+  "The classifying object BG of a discrete group G, with a single object and all higher cells invertible.",
+  "A Kan complex, viewed as an ∞-groupoid whose horn fillers give the coherent data.",
+  "The point, a single object with only identity cells, which is trivially a champ."
+ ],
+ "nonexamples": [
+  "The free globular object on one non-invertible 1-cell, since its generating cell has no inverse.",
+  "The monoid of natural numbers under addition, viewed as a one-object structure, since its nonzero elements lack inverses.",
+  "A strict ω-category with a non-invertible 2-cell between parallel 1-cells, since the 2-cell is not invertible."
+ ],
+ "old_notion": "Strict ∞-groupoids in the sense of Brown and his students, whose composition and identity laws hold on the nose and which realise too few homotopy types.",
+ "leak": []
+}

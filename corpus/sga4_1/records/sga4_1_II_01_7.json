@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_II_01#7",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 112,
+ "term": "famille couvrante",
+ "move": "Define a property of a presentation by testing the intrinsic object that the presentation generates.",
+ "guiding_question": "After making the definition intrinsic, how do I recognise it from the finite or concrete data I actually have?",
+ "situation": "We work in a category C whose objects play the role of spaces, and we want local data over each object to be organised uniformly. A basic model is a topological space X with a collection of open subsets U_i whose union is all of X, along which local sections can be glued. A second model is a scheme X with a family of étale morphisms U_i → X that are jointly surjective on points. In both cases one holds a finite or concrete list of maps into X, not the full collection of all maps into X that factor through the list. The aim is to build a Grothendieck-style topology on C from such lists, so that sheaf conditions can be stated in one uniform way. This requires a notion P of families of morphisms with target X that determines which families may serve as local data over X. At present it is unclear which property of a family should suffice. One needs a criterion P, intrinsic to the target and to the family, that recovers the examples above. The task is to establish P, show that it is stable under base change, and show that it can be tested on the induced map of sheaves.",
+ "forbidden_terms": [
+  "famille couvrante",
+  "covering family",
+  "covering",
+  "sieve",
+  "crible couvrant",
+  "crible",
+  "cover"
+ ],
+ "reference": "A family of morphisms (f_α : X_α → X), α ∈ A, with common target X is covering if the sieve it generates on X, namely the collection of all morphisms Y → X that factor through some f_α, is a covering sieve of X for the given Grothendieck topology. Equivalently, the family is covering precisely when the generated sieve belongs to the covering sieves of X.",
+ "examples": [
+  "A family of open inclusions U_i ⊂ X of a topological space whose union is X.",
+  "A family of étale morphisms U_i → X of schemes that is jointly surjective on points, in the étale topology.",
+  "A single faithfully flat morphism Spec B → Spec A in the fpqc topology.",
+  "The one-element family id_X : X → X."
+ ],
+ "nonexamples": [
+  "A single open inclusion U ⊊ X of a topological space that misses some point of X.",
+  "The empty family of morphisms into a nonempty object X, which generates the empty sieve.",
+  "A family of étale maps into X whose images are disjoint and do not together exhaust X."
+ ],
+ "old_notion": "A jointly surjective family of maps into X, the naive notion used before sieves were made primary.",
+ "leak": []
+}

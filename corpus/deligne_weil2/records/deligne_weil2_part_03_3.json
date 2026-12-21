@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_03#3",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 18,
+ "term": "groupe de monodromie géométrique",
+ "move": "Restrict a representation to the subgroup unaffected by the trivial deformations and study the group it generates.",
+ "guiding_question": "After discarding what a harmless rescaling can change, what group of symmetries remains, and what is its algebraic closure?",
+ "situation": "Let X_0 be a smooth variety over a finite field, and let F_0 be a smooth, pointwise pure Weil sheaf on X_0. Known results control determinantal weights under tensor operations, and they yield semisimplicity once a suitable group of symmetries of the fibres is available. The model example is the cohomology of a family over a punctured complex curve, such as a Lefschetz pencil: going around a branch point transforms the fibre cohomology by automorphisms that permute vanishing cycles. The aim is to prove that smooth pointwise pure sheaves on normal schemes are semisimple, and to obtain equidistribution and the Lefschetz pencil description as consequences. The difficulty is that the arithmetic symmetry group, obtained from the Frobenius action, mixes genuine symmetries with scalar twists by Frobenius eigenvalues, so it is not an invariant of the underlying geometry. In rank one the relevant symmetry group is finite, so the sheaf is a twist of a finite-order character. This suggests passing to higher rank, where representation theory applies. What is missing is a notion P that isolates the symmetries of the fibres after discarding harmless rescalings, together with its algebraic closure, which carries the representation theory needed for the proof.",
+ "forbidden_terms": [
+  "geometric monodromy group",
+  "groupe de monodromie",
+  "monodromie géométrique",
+  "monodromy group",
+  "monodromy",
+  "geometric fundamental group",
+  "image of π_1"
+ ],
+ "reference": "For a smooth Weil sheaf F_0 on a scheme X_0 over a finite field, fix a geometric point x of X = X_0 ⊗ F̄_q and the fibre F of F_0 at x. The group is the image of the geometric fundamental group π_1(X, x) acting on F, viewed as a subgroup of GL(F).",
+ "examples": [
+  "Constant sheaf Q_ℓ on a connected smooth variety: the group is trivial.",
+  "Kummer sheaf of a character of order 3 on G_m over a field: the group is cyclic of order 3.",
+  "R^1 of the Legendre family over P^1 minus three points: the group is Zariski dense in SL_2.",
+  "Tate twist Q_ℓ(1) on a curve over a finite field: the group is trivial, although Frobenius acts by q."
+ ],
+ "nonexamples": [
+  "Arithmetic image of a Kummer sheaf over F_q: it contains Frobenius scalars, so it is larger than the group defined over the algebraic closure.",
+  "Image of the fundamental group of a finite étale subcover of X: it is computed for a smaller fundamental group, not for π_1(X, x).",
+  "Image of a non-smooth extension j_! of a local system: the sheaf is not smooth on X_0, so the setting does not apply."
+ ],
+ "old_notion": "",
+ "leak": []
+}

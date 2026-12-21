@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_03#4",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 18,
+ "term": "cohomologie relative H^n(X mod Y, F mod G)",
+ "move": "Realize a relative invariant as the absolute invariant of a constructed object, using only operations available in the category.",
+ "guiding_question": "Can my relative or derived invariant be the ordinary invariant of an object I can build inside my category, so that all theorems apply to it?",
+ "situation": "Mixed Hodge structures are known to exist on the cohomology of smooth varieties and on the classical invariants of a pair of spaces, and the long exact sequence of a pair is a standing tool. The model example is the classical construction for a pair, where a closed subspace is set aside and the resulting sequence of groups is exact. The goal is to attach the same kind of structure to a broader setting: a map between simplicial spaces together with a morphism of sheaves, where neither source nor target has a clean subobject structure. A topological model of the construction does not automatically carry compatible weight and Hodge filtrations, so the naive extension fails. What is missing is a notion P: a single construction, internal to the category of spaces with sheaves, whose ordinary cohomology reproduces these groups, so that the established theorems apply without a separate theory. Can one find such an object that carries the structure and yields the long exact sequence?",
+ "forbidden_terms": [
+  "relative cohomology",
+  "cohomologie relative",
+  "relative",
+  "mapping cone",
+  "cône",
+  "cone",
+  "mod"
+ ],
+ "reference": "For a morphism u: Y. → X. of topological simplicial spaces and a morphism of sheaves f: G → F, the groups H^n(X. mod Y., F mod G) are defined as the cohomology groups H^n of the cone complex C(f), which is a sheaf of abelian groups on the cone space G(u). The cone complex is a single object on G(u) whose ordinary sheaf cohomology gives the groups, so all theorems for ordinary cohomology apply to them.",
+ "examples": [
+  "Y. empty and G = 0: the groups reduce to the ordinary sheaf cohomology of X. with coefficients in F.",
+  "u and f both identities: the cone is acyclic, so all groups vanish.",
+  "A closed inclusion of spaces Y ⊂ X with F constant and G = F restricted to Y: the groups agree with the classical invariants of the pair for good pairs.",
+  "f an isomorphism of sheaves: the cone complex is exact, so all groups vanish."
+ ],
+ "nonexamples": [
+  "The ordinary cohomology of X. alone, ignoring Y. and G, since it does not involve the map u or the morphism f.",
+  "The cokernel sheaf of f in degree zero, which records only H^0 of one term and forgets the shift by n.",
+  "The sheaf cohomology of the fibre of u over a point, which uses no sheaf morphism and does not see the full cone structure."
+ ],
+ "old_notion": "The classical relative cohomology of a pair of topological spaces with constant coefficients, which handles only a single space and a closed subspace and does not involve simplicial spaces or sheaf morphisms.",
+ "leak": []
+}

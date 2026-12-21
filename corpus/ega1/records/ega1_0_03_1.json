@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_03#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 26,
+ "term": "faisceau sur la base 𝔅",
+ "move": "Specify an object only on a generating family where it is computable, and recover the rest by limits.",
+ "guiding_question": "On which small generating family can I compute my object, and does a compatibility axiom then determine it everywhere?",
+ "situation": "Let X = Spec A be an affine scheme. Its ring of regular functions is known explicitly on each principal open D(f), where it equals the localization A_f, and the restriction maps between these principal opens are the evident localization maps. The target is an assignment that, for every open subset of X including non-principal ones, produces a ring of data coherent with restriction. At present there is no direct formula for the value on a general open U, because U is only a union of principal opens and its ring cannot be written down by inspection. What is missing is a notion P that would let one extend data given on a small family of opens to all of X without losing consistency. The guiding question is: on which small generating family can the object be computed, and does a compatibility requirement checked only there determine the assignment everywhere? Prove that the extension built this way restricts correctly to every open subset and recovers the given values on the principal opens. Decide whether the answer depends on the choice of generating family.",
+ "forbidden_terms": [
+  "faisceau sur la base 𝔅",
+  "sheaf on the base",
+  "base-sheaf",
+  "faisceau",
+  "sheaf",
+  "axiom (F)"
+ ],
+ "reference": "Let 𝔅 be a base of the topology of X. A presheaf F with values in K on 𝔅 is a sheaf on the base 𝔅 when, for every U in 𝔅 and every covering (U_i) of U by members of 𝔅, the map F(U) → ∏ F(U_i) is injective with image the families (s_i) that agree on every member V of 𝔅 contained in U_i ∩ U_j. By abuse of language, this base-sheaf is identified with the sheaf it generates on X.",
+ "examples": [
+  "U ↦ C(U), continuous real functions, restricted to the base of open balls in R^n.",
+  "D(f) ↦ A_f on the principal opens of Spec A, with the localization restriction maps.",
+  "The restriction to the base of open discs in C of the sheaf of holomorphic functions.",
+  "The restriction to any base of X of a genuine sheaf on X, such as the sheaf of locally constant K-valued functions."
+ ],
+ "nonexamples": [
+  "On the two-point discrete space, U ↦ R for nonempty U with identity restrictions: the value on the whole space is not the product of the values on the points.",
+  "On the two-point discrete space, U ↦ 0 for proper opens and X ↦ R with zero restrictions: the whole space is not recovered from its point covering."
+ ],
+ "old_notion": "The ordinary sheaf on X, which requires values and gluing on every open subset of X rather than only on members of a base.",
+ "leak": []
+}

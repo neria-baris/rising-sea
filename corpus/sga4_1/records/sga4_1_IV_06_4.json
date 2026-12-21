@@ -1,0 +1,30 @@
+{
+ "id": "sga4_1_IV_06#4",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 199,
+ "term": "foncteur-fibre du topos E",
+ "move": "Characterise an object by the exactness properties of the one functor through which it is used.",
+ "guiding_question": "What minimal properties must a measurement satisfy to come from an actual point?",
+ "situation": "Let E be a Grothendieck topos over a universe U, and let Ens_U denote the category of U-small sets. Some functors out of E into Ens_U already behave like measurements of E. The forgetful functor on finite G-sets records the underlying set of an object, and the stalk of a sheaf at a point of a space records the value the sheaf takes there. The aim is to describe the points of E through one intrinsic notion P imposed on a single functor from E to Ens_U, so that such functors can be constructed directly from the topos and compared with one another. At present a point of E is given as a morphism of topoi, that is, a pair of adjoint functors. This is more data than the situation needs, and its direction is opposite to the direction in which one actually computes with E. What is missing is an identification of the properties a single functor must have so that it carries all the information of a morphism of topoi, together with a proof that every functor with those properties arises from a point of E. Work with a notion P, the property to be found, and test it on the examples above, determining the minimal conditions a measurement of E must satisfy in order to come from an actual point.",
+ "forbidden_terms": [
+  "fibre functor",
+  "foncteur-fibre",
+  "fiber functor",
+  "fibre"
+ ],
+ "reference": "A fibre functor on a U-topos E is a functor φ: E → Ens_U, where Ens_U is the category of U-small sets, that commutes with U-small inductive limits (small colimits) and is left exact (preserves finite limits). Equivalently, it is a functor from E to U-small sets that preserves small colimits and finite limits.",
+ "examples": [
+  "The forgetful functor from the topos of G-sets (for a group G) to Ens_U, sending a G-set to its underlying set.",
+  "The identity functor Ens_U → Ens_U on the topos of U-small sets.",
+  "The stalk functor Sh(X) → Ens_U, sending a sheaf F on a topological space X to its stalk F_x at a point x.",
+  "The functor from the topos of étale sheaves on a connected scheme with a geometric point, sending a sheaf to its value (stalk) at that geometric point."
+ ],
+ "nonexamples": [
+  "The global sections functor Sh(X) → Ens_U, F ↦ Γ(X, F), on a noncompact space X, which is left exact but does not commute with filtered colimits in general.",
+  "The functor Ens_U → Ens_U sending a set X to X × X, which does not commute with coproducts, since (X ⊔ Y)² is not X² ⊔ Y²."
+ ],
+ "old_notion": "A point of E defined as a morphism of topoi from Ens_U to E, i.e. a pair of adjoint functors.",
+ "leak": []
+}

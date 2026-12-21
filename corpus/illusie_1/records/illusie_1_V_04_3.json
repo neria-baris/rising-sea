@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_04#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 300,
+ "term": "derived tensor product ⊗^L on D_F(A)",
+ "move": "Derive an operation by resolving with objects whose constituents are acyclic for it, so that the derived operation commutes with decomposition.",
+ "guiding_question": "Which resolutions make my operation both invariant and compatible with the decomposition I want to compute with?",
+ "situation": "We work with filtered complexes of modules over a fixed ring A, considered up to filtered quasi-isomorphism. Given two such objects L and M, we want a bifunctor on this category that is compatible with the associated graded decomposition, so that its graded pieces come from those of L and M by the usual construction on each piece. The model case is the classical computation for ordinary modules, where one tensors graded pieces and combines degrees by total index, as for filtered complexes in topology. The naive operation on filtered complexes fails here. It does not respect filtered quasi-isomorphisms, and when the graded pieces are poorly behaved, the tensor of two filtrations need not be a filtration with the expected associated graded. What is missing is a notion P attached to an object L, with a comparison map to L, such that the operation applied to P and M gives an answer independent of choices. The goal is to show that such P exist in sufficient supply and that the resulting operation, viewed as a single object, commutes with the graded construction, so that adjunctions and traces can be computed piece by piece.",
+ "forbidden_terms": [
+  "derived tensor product",
+  "⊗^L",
+  "produit tensoriel dérivé",
+  "left derived functor",
+  "flat resolution",
+  "pro-object",
+  "tensor product"
+ ],
+ "reference": "For L, M in D_F(A), the derived tensor product L ⊗^L M is the pro-object whose constant value is P ⊗ M, where P → L is a filtered quasi-isomorphism with P having each graded piece flat over A. It is the left derived functor of the tensor product ⊗ on K_F(A), exact in each variable (taken from the paraphrase, since the verbatim start is cut off).",
+ "examples": [
+  "L a filtered complex whose graded pieces are already flat over A, so that L can serve as its own P",
+  "L equal to the unit object A with trivial filtration, giving L ⊗^L M ≅ M for every M",
+  "L a bounded filtered complex with a filtered quasi-isomorphism from a complex of flat graded pieces, where P is that complex",
+  "M and L both with flat graded pieces, where the constant pro-object is just the ordinary filtered tensor product"
+ ],
+ "nonexamples": [
+  "the naive filtered tensor product L ⊗ M for L with non-flat graded pieces, which fails to preserve filtered quasi-isomorphisms",
+  "a filtered complex P → L that is a quasi-isomorphism but whose graded pieces are not flat, so P is not admissible",
+  "the pro-object obtained by tensoring with an injective resolution of L, which is not the left derived construction"
+ ],
+ "old_notion": "The naive (underived) tensor product of filtered complexes, valid only when one factor already has flat graded pieces.",
+ "leak": []
+}

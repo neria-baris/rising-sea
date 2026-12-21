@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_01#7",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 174,
+ "term": "algèbre quasi-cohérente",
+ "move": "Encode a geometric object as a linear object plus operations that commute with the transport, so the linear theorem applies to it.",
+ "guiding_question": "Can my hard objects be written as easy objects plus structure maps that are preserved by the operation I already control?",
+ "situation": "Descent theory asks when geometric objects defined over a covering of a base can be glued back to the base. For linear objects the answer is known: modules satisfy descent along faithfully flat quasi-compact morphisms. The goal is descent for affine schemes over the base, which are spaces rather than linear objects, so the linear result does not apply directly. A model example is the coordinate data of an affine variety over a base, spread out over the base as a sheaf of sections from which the affine scheme can be recovered. Pullback commutes with tensor products, so any structure expressed through maps between tensor powers, and any identity among those maps, survives pullback. The plan is to write each space as a linear object equipped with extra structure of this kind, so that descent for the linear objects transports to the spaces. What is known: the spaces are not yet expressed as linear objects, and the linear objects carry no such extra structure. What is missing: a notion P that packages this structure, is preserved by pullback, and recovers the affine space when it is applied to the base.",
+ "forbidden_terms": [
+  "algèbre quasi-cohérente",
+  "quasi-coherent algebra",
+  "quasi-cohérente",
+  "quasi-coherent",
+  "algebra",
+  "algèbre"
+ ],
+ "reference": "A quasi-coherent algebra on S is a quasi-coherent O_S-module A equipped with an O_S-linear multiplication A ⊗ A → A that is associative and commutative, together with a unit section O_S → A. The verbatim start of the source is cut off, but the completion 'associative, commutative, with unit section' matches the paraphrase.",
+ "examples": [
+  "O_S itself, the structure sheaf of S, with its identity multiplication and unit given by the identity.",
+  "For an affine S-scheme X = Spec(B), the sheaf on S corresponding to the ring B, with multiplication induced by that of B.",
+  "For an affine morphism f: X → S, the direct image f_*O_X, which is quasi-coherent with multiplication from the structure sheaf of X.",
+  "The direct image of O_X along a finite étale cover X → S, a locally free sheaf of commutative unital algebras."
+ ],
+ "nonexamples": [
+  "An ideal sheaf I ⊂ O_S: quasi-coherent with a multiplication, but it contains no unit section.",
+  "The sheaf of differential 1-forms on a smooth variety: quasi-coherent, but it has no unital multiplication.",
+  "The O_S-module of quaternion-valued sections over a base field, e.g. the Hamilton quaternions over R: associative and unital, but not commutative."
+ ],
+ "old_notion": "",
+ "leak": []
+}

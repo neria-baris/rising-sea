@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_01#2",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 3,
+ "term": "faisceau ponctuellement pur de poids n",
+ "move": "Impose the desired global property separately on every local fibre and take that as the hypothesis on the family.",
+ "guiding_question": "What condition, checkable on each local piece alone, do I want to propagate to the global object?",
+ "situation": "Consider a smooth family of curves over a finite field and the locally constant ℓ-adic coefficient sheaves attached to it, such as the cohomology of the fibres of a smooth proper morphism. The model example is the sheaf built from the Tate module of a family of elliptic curves, whose stalks at closed points carry Frobenius actions of controlled size. Weil I settles the case of the constant sheaf, where every fibre has trivial Frobenius action and global cohomology can be bounded directly. For a general coefficient sheaf, however, no comparable hypothesis is available. One knows the sheaf only through its Frobenius at closed points, since those alone enter the Euler product of its L-function. The goal is to build a notion P of a sheaf on a curve, checked separately at each closed point, that forces the cohomology groups H^i of the extension j_* to have a sharp size determined by i and the degree of the sheaf. One wants a theorem saying these groups are of the expected size, and the proof must pass from local data to the global object. What is missing is a precise local condition that is checkable on stalks and strong enough to propagate to global cohomology.",
+ "forbidden_terms": [
+  "ponctuellement pur de poids",
+  "ponctuellement pur",
+  "pointwise pure of weight",
+  "pointwise pure",
+  "pure of weight",
+  "pointwise",
+  "weight"
+ ],
+ "reference": "A lisse ℓ-adic sheaf F on a scheme X over a finite field F_q is pointwise pure of weight n if, for every closed point x of X, all eigenvalues of the geometric Frobenius at x acting on the stalk of F at x are algebraic numbers whose complex conjugates all have absolute value N(x)^{n/2}, where N(x) is the cardinality of the residue field at x. The condition is checked one stalk at a time and is the local hypothesis of Deligne's Weil II.",
+ "examples": [
+  "The constant sheaf Q_ℓ(-m) on a variety over F_q, with Frobenius eigenvalue N(x)^m at every closed point x, pointwise pure of weight 2m.",
+  "The lisse sheaf R^1 f_* Q_ℓ for a smooth projective family of elliptic curves f: E → S over F_q, pointwise pure of weight 1.",
+  "The constant sheaf Q_ℓ on a variety over F_q, pointwise pure of weight 0, whose Frobenius eigenvalues are all 1.",
+  "The sheaf R^2 f_* Q_ℓ for a smooth projective morphism f over F_q whose fibres are curves, pointwise pure of weight 2 at every closed point."
+ ],
+ "nonexamples": [
+  "The direct sum Q_ℓ ⊕ Q_ℓ(-1) on a curve over F_q: the stalk at each point has Frobenius eigenvalues of absolute values 1 and N(x), so no single n works.",
+  "A rank-one lisse sheaf whose Frobenius at one closed point x of norm 3 has eigenvalue 2: this is algebraic, but 2 is not N(x)^{n/2} in absolute value for any integer n."
+ ],
+ "old_notion": "Constant-sheaf purity from Weil I, where only the constant sheaf and its Tate twists have eigenvalues that are powers of q times roots of unity.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga4_1_IV_02#7",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 168,
+ "term": "morphisme de topos (application continue de topos)",
+ "move": "Define a map between objects by the structure-preserving transport it induces in the opposite direction on their associated categories.",
+ "guiding_question": "What does a classical map do to the structure built on its target, and which preservation properties of that action can be taken as the definition?",
+ "situation": "Sheaf categories are known for many spaces and sites, and each carries cohomology, yet no structure relates one such category to another in a way that transports cohomology between them. A basic test case is a continuous function f: X → Y between topological spaces, which moves sheaves in both directions: it pulls sheaves back along f and transports sheaves from X to Y. A second case is the restriction of group actions from BH to BG, where classifying categories of two groups are compared. One wants a notion P of comparison between such categories that is functorial, so that cohomology can be pulled back along any comparison, and that recovers the continuous function when the categories come from spaces. The difficulty is that a sheaf category has no points, so a comparison cannot be a function between underlying sets. A functor between sites depends on the chosen presentation and need not induce any compatible pair of functors on the sheaf categories. The task is to identify which data on a pair of functors between sheaf categories must be retained, and which properties of their interaction are needed, so that comparisons compose and remain well behaved under the transport of sheaves.",
+ "forbidden_terms": [
+  "morphism of topoi",
+  "morphisme de topos",
+  "application continue de topos",
+  "geometric morphism",
+  "adjoint pair",
+  "left exact",
+  "inverse image",
+  "direct image"
+ ],
+ "reference": "A morphism of topoi u: E → E' consists of a pair of functors u^*: E' → E and u_*: E → E' together with an adjunction isomorphism φ between them, so that u^* is left adjoint to u_*. The functor u^* must be left exact, meaning it commutes with finite projective limits.",
+ "examples": [
+  "The identity functor triple (id, id, identity) on any topos E.",
+  "For a continuous function f: X → Y between spaces, the pair of sheaf functors f^{-1} and f_* on the categories of sheaves on X and Y.",
+  "The inclusion of an open subset U ⊆ X, giving restriction of sheaves from Sh(X) to Sh(U).",
+  "The unique comparison from the category of sheaves on X to the point topos, with constant sheaves and global sections."
+ ],
+ "nonexamples": [
+  "A functor between sites that induces no adjunction between the corresponding sheaf categories.",
+  "An adjunction between sheaf categories whose left adjoint preserves colimits but not finite limits.",
+  "A functor between sheaf categories that belongs to no adjoint pair at all."
+ ],
+ "old_notion": "A continuous map of topological spaces, i.e. a continuous function f: X → Y, which is the classical notion this replaces.",
+ "leak": []
+}

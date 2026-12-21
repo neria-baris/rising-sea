@@ -1,0 +1,366 @@
+{
+ "dates": [
+  {
+   "item": "Seminar: SGA 4, Séminaire de Géométrie Algébrique du Bois-Marie, IHÉS, 1963–64. Exposés I–IV (préfaisceaux, topologies et faisceaux, fonctorialité, topos) were led by Grothendieck and Verdier. Verdier's role is especially central in II–III (sites, sheafification, comparison lemma). M. Artin co-directed the seminar as a whole, mainly the étale exposés. The Bourbaki universes appendix is a pseudonymous text circulated in the seminar.",
+   "source": "cited (title page and author list) + period knowledge"
+  },
+  {
+   "item": "Multigraphed IHÉS notes circulated 1964. Exposés I–IV were substantially rewritten and expanded for publication. Exposé IV cites works dated 1967–1971 (Hakim 1967, Gabriel–Zisman 1967, Crystals and Chern classes in Dix exposés 1968/69, Deligne–Mumford 1969, Giraud 1971). So the published text of IV dates from about 1968–71, not 1964.",
+   "source": "cited (dates of references in Exp. IV bibliography) + period knowledge"
+  },
+  {
+   "item": "Publication: Springer Lecture Notes in Mathematics 269 (Tome 1, Exposés I–IV, 1972). Tome 2 is LNM 270 (1972) and Tome 3 is LNM 305 (1973).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The edition used here is a modern community re-typesetting (version 71766d9, 2024-07-30). Its Exp. IV bibliography adds post-publication items (Johnstone 1977, Borceux–Van den Bossche 1984, Lurie 2009). These are editorial additions, not sources the authors knew.",
+   "source": "cited (version string; anachronistic bibliography entries)"
+  },
+  {
+   "item": "Parallel developments: Artin's Harvard seminar 'Grothendieck topologies' (spring 1962) and Artin's étale cohomology work 1962–63 predate the seminar. Giraud's Bourbaki talk 'Analysis situs' (1962/63) and his thesis on descent/non-abelian cohomology (1964–66, published 1971) run alongside it.",
+   "source": "cited (Artin [1], Giraud [3]) + period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Tôhoku paper (Grothendieck 1957). It supplies abelian categories, axioms AB3–AB6, generators, existence of enough injectives in AB5 categories with a generator, and derived functors of sheaf cohomology on spaces. Exp. II's proof that abelian sheaves on a site form a Grothendieck category with enough injectives is the Tôhoku argument transported.",
+   "source": "cited"
+  },
+  {
+   "item": "Godement, Théorie des faisceaux (1958). It supplies sheaves on spaces, flasque resolutions, the Godement resolution, and stalks and étalé spaces. It is the model for points/fibre functors (IV.6), direct and inverse images, and localization.",
+   "source": "cited"
+  },
+  {
+   "item": "Mitchell, Theory of Categories (1965). It is the general category-theory reference: limits, adjoints, embedding theorems.",
+   "source": "cited"
+  },
+  {
+   "item": "Artin, 'Grothendieck topologies' (Harvard notes 1962). This is the first written axiomatization of topologies via covering families on a category, and the source of the prétopologie point of view in II.1.",
+   "source": "cited"
+  },
+  {
+   "item": "Demazure, SGA 3 Exp. IV. It covers representable functors, the canonical topology, effective epimorphisms, and fpqc/fppf topologies. It is the model for the canonical/subcanonical topology and for sheaf conditions phrased through effective epimorphic families.",
+   "source": "cited"
+  },
+  {
+   "item": "J.-E. Roos, CRAS 1964 notes on distributivity of lim over colim in topoi (AB6-type exactness). They are used for exactness properties of sheaf categories and for characterizing topoi among categories.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, FGA (Bourbaki talks 1957–62). It supplies descent theory ('Technique de descente'), pro-representable functors, and representability criteria. These are the origin of pro-objects/ind-objects (I.8) and of sieves as the descent-relevant data.",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, Algèbre homologique non commutative (1971) and the earlier descent memoir (1964). They cover fibered categories, stacks (champs), gerbes, and the 2-categorical descent behind sheaves of categories (II.6) and IV.10.",
+   "source": "cited (1971 book) + period knowledge (1964 memoir)"
+  },
+  {
+   "item": "Gabriel–Zisman, Calculus of fractions and homotopy theory (1967). It covers localization of categories and simplicial methods; relevant to IV's localization and to Artin–Mazur homotopy.",
+   "source": "cited"
+  },
+  {
+   "item": "Hakim, Topos annelés et schémas relatifs (thesis 1967). It treats ringed and locally ringed topoi and schemes over a topos; it is the direct background of IV.11–13.",
+   "source": "cited"
+  },
+  {
+   "item": "Artin–Mazur, étale homotopy (Driebergen 1966; LNM 100, 1969). It uses topoi/sites as input to pro-homotopy types; relevant to points, fibre functors and hypercoverings.",
+   "source": "cited"
+  },
+  {
+   "item": "Mumford, 'Picard groups of moduli problems' (1965), and Deligne–Mumford (1969). They supply moduli functors and stacks, and the topos of a moduli problem. They are examples motivating topoi not of the form Sh(X).",
+   "source": "cited"
+  },
+  {
+   "item": "Nguyen Dinh Ngoc, thesis (Paris 1963). It is cited in Exp. IV as background on sheaf-theoretic and categorical constructions.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Crystals and De Rham cohomology (1966 lectures, publ. 1968), and Classes de Chern des représentations linéaires des groupes discrets (Dix exposés). They supply the crystalline site/topos and the classifying topos BG, the motivating examples of exotic topoi.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956). They provide coherent sheaf cohomology on Zariski spaces. The Zariski topology gives trivial cohomology for constant coefficients on irreducible schemes, which motivates a finer topology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958). It introduces local isotriviality, i.e. triviality after étale/finite covers. This is the germ of the idea that 'open sets' should be replaced by étale maps.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA I–IV (1960–67) and SGA 1 (1960–61). They supply schemes, étale morphisms, descent, the étale fundamental group via Galois categories, and fibre functors. The fibre functor of SGA 1 is the prototype of points of a topos (IV.6).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Galois theory of infinite extensions (Krull) and Galois cohomology (Tate, Serre's Cohomologie galoisienne, 1964). The topos of continuous G-sets for profinite G is a key example (IV.2), and étale cohomology of a field is Galois cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kan, adjoint functors (1958), Kan extensions, and the Yoneda lemma. They underlie the functoriality of presheaf categories (I.5: f_!, f^*, f_*) and the definition of morphisms of topoi as adjoint pairs.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Gabriel, Des catégories abéliennes (thesis 1962), and Gabriel–Popescu (1964). They cover localization of Grothendieck abelian categories and the description of such categories as localizations of module categories. This is the abelian analogue of Giraud's theorem.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Verdier's work on derived and triangulated categories (1963 notes, thesis 1967) and his Bourbaki-era work on duality. They form the background for cohomological use of sites, and Verdier is co-author of I–IV.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Set theory: Tarski's axiom of strongly inaccessible cardinals (1938). It justifies the axiom of universes in the Bourbaki appendix (Grothendieck–Tarski universes) and resolves size issues of presheaf categories.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lattice-theoretic 'spaces without points': Ehresmann (1957), Papert–Papert (1958), Stone duality. They anticipate the view that a space is determined by its lattice of opens, generalized here by the category of sheaves.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lazard's theorem (flat modules are filtered colimits of free modules, 1964) and the general use of filtered colimits. Relevant to ind-objects and to the flatness/left-exactness criteria for morphisms of topoi.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Gabriel–Ulmer, Lokal präsentierbare Kategorien (LNM 221, 1971). It is roughly contemporary with the final writing of I.9 on accessible functors and cardinal filtrations; parallel rather than cited.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lawvere's elementary topoi (Lawvere–Tierney 1969–70). They are contemporary with the final writing of Exp. IV but are not used in it.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures: the need for a Weil cohomology with ℓ-adic coefficients for varieties in characteristic p, carrying a Lefschetz trace formula, Poincaré duality and Künneth.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski cohomology fails for constant/torsion coefficients. A topology made of étale maps rather than open subsets is needed, so the notion of 'topology' must be liberated from subsets of a space. This is the raison d'être of sites (II).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Comparison with classical topology (Riemann existence theorem, Artin's comparison theorem in SGA 4 XI/XVI). The new cohomology must agree with singular cohomology over ℂ, which motivates functoriality between sites and topoi (III, IV.3–4).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Site-independence: many sites (small/big étale, various prétopologies) give the same sheaf category and cohomology. The topos, not the site, is the invariant (comparison lemma III.4; definition of topos in IV.1).",
+   "source": "cited (structure of Exp. III–IV) + period knowledge"
+  },
+  {
+   "item": "Descent theory and representability (FGA, SGA 1, SGA 3): sheaves for fpqc/fppf/étale topologies as functors of points, and effective epimorphisms. This drives the canonical topology and the sheaf condition via sieves.",
+   "source": "cited"
+  },
+  {
+   "item": "Group cohomology and characteristic classes. The classifying topos BG of a discrete or profinite group makes group cohomology into sheaf cohomology (Chern classes of discrete groups).",
+   "source": "cited"
+  },
+  {
+   "item": "Crystalline cohomology for p-torsion and p-adic coefficients, where the étale topos is inadequate. The crystalline topos is not the topos of a site of open subsets in any naive sense.",
+   "source": "cited"
+  },
+  {
+   "item": "Non-abelian cohomology: H^1 with non-abelian coefficients, gerbes, H^2 (Giraud). This requires sheaves of categories and stacks (II.6, IV.10).",
+   "source": "cited"
+  },
+  {
+   "item": "Moduli problems: the moduli 'space' of curves is better treated as a topos/stack (Mumford's Picard groups of moduli problems; Deligne–Mumford).",
+   "source": "cited"
+  },
+  {
+   "item": "Étale homotopy theory: extract a pro-homotopy type from a scheme via its topos (Artin–Mazur).",
+   "source": "cited"
+  },
+  {
+   "item": "Size and foundations: presheaf categories on large categories, sheafification over big sites, and categories of all topoi require a controlled set theory. Hence universes (I.0, Bourbaki appendix) and accessibility arguments for small generating subcategories (I.9).",
+   "source": "cited (Exp. I §0, §9, appendix)"
+  },
+  {
+   "item": "Grothendieck's six-operations program (SGA 4 later exposés, SGA 5): base change theorems, cohomological dimension, duality. This requires a robust formalism of morphisms of ringed topoi and module operations (IV.11–14).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Gluing (recollement) of a topos from an open subtopos and its closed complement. It is needed for cohomology with supports, excision and the open/closed decompositions used in proper base change (IV.9, IV.14).",
+   "source": "cited (Exp. IV §9, §14) + period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topology vs algebra: étale morphisms as local homeomorphisms, finite étale covers as covering spaces, and the étale fundamental group as a profinite completion of π1 (SGA 1, Riemann existence).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Galois theory ↔ covering space theory: Galois categories with fibre functors (SGA 1). Points of a topos and fibre functors (IV.6) generalize both stalks at points and geometric points/separable closures.",
+   "source": "cited (IV.6–7 terminology) + period knowledge"
+  },
+  {
+   "item": "A space is its category of sheaves: Grothendieck's idea that the topos, not the set of points, is the real geometric object. Hence 'ouverts d'un topos' (IV.8) are subobjects of the final object, and subtopoi (IV.9) are generalized subspaces.",
+   "source": "cited (Exp. IV structure) + period knowledge"
+  },
+  {
+   "item": "Number fields vs function fields: étale cohomology of Spec of a ring of integers as an arithmetic analogue of a 3-manifold or curve. Artin–Verdier duality was announced in this period.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Group cohomology ↔ cohomology of a classifying space: the topos BG makes this literal.",
+   "source": "cited (Chern classes reference) + period knowledge"
+  },
+  {
+   "item": "Abelian categories ↔ topoi: Grothendieck abelian categories (Tôhoku, Gabriel) are to modules as topoi are to sets. Giraud's characterization of topoi parallels Gabriel–Popescu.",
+   "source": "cited (Tôhoku) + period knowledge"
+  },
+  {
+   "item": "Representable functors as 'points' of moduli: the functor-of-points view of schemes (FGA, EGA I). Sites and sheaves for a topology generalize 'functors that are locally representable'.",
+   "source": "cited (FGA, SGA 3)"
+  },
+  {
+   "item": "Commutative algebra ↔ topoi: open subtopoi as localizations (IV.8), mirroring localization of rings and the Zariski topology; ringed topoi (IV.11) mirroring ringed spaces.",
+   "source": "cited (Exp. IV structure) + period knowledge"
+  },
+  {
+   "item": "Formal infinite limits: ind- and pro-objects as formal colimits/limits, analogous to completions and pro-representable deformation functors (FGA, later Schlessinger 1968).",
+   "source": "cited (FGA) + period knowledge"
+  },
+  {
+   "item": "Spaces as lattices of opens (Stone, Ehresmann, Papert–Papert): locales and topoi without enough points.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Elementary topoi and Lawvere–Tierney topologies",
+   "appeared": "Lawvere–Tierney 1969–71; Johnstone, Topos Theory 1977 (added to the modern bibliography) and Sketches of an Elephant 2002",
+   "reveals": "A Grothendieck topology on C is exactly a Lawvere–Tierney operator j: Ω→Ω on the presheaf topos, i.e. a universal closure operation on subobjects. This explains why the canonical definition in II.1 uses sieves (subobjects of representables) rather than covering families: sieves are intrinsic, prétopologies are presentations. Tool: define a topology by its closure operator or its dense monos, then read off covering sieves."
+  },
+  {
+   "item": "Giraud's theorem as the definition of 'generalized space'",
+   "appeared": "already in IV.1; refined by Johnstone (1977) and Makkai–Paré (1989)",
+   "reveals": "A topos is a category with small colimits that are universal and disjoint, effective equivalence relations, and a small generating set. Each axiom isolates an exactness property of Set that sheafification preserves. Tool: to decide whether a construction yields a topos, check the Giraud axioms rather than search for a site."
+  },
+  {
+   "item": "Sites as presentations; comparison lemma as Morita theory",
+   "appeared": "Joyal–Tierney 1984; Caramello, 'toposes as bridges' (2010s); Lurie HTT 2009 for the ∞-version",
+   "reveals": "Different sites with the same topos are different presentations, like generators and relations for a group. The comparison lemma (III.4) says a dense subsite gives the same topos. Tool: choose the site that makes the needed property visible (e.g. affine étale schemes, w-contractibles), and transfer invariants through the topos."
+  },
+  {
+   "item": "Classifying topoi and geometric logic",
+   "appeared": "Joyal, Reyes, Makkai–Reyes 1977; Hakim's Zariski/étale topoi; Johnstone's Elephant",
+   "reveals": "Every Grothendieck topos classifies a geometric theory, and points (IV.6) are models in Set. Deligne's theorem (SGA 4 VI) that coherent topoi have enough points is the Gödel completeness theorem. This explains why points are defined as left-exact cocontinuous functors to Set: they are models. Tool: define a topos by the theory its objects should classify (e.g. local rings give the Zariski topos)."
+  },
+  {
+   "item": "Localic groupoids and descent representation",
+   "appeared": "Joyal–Tierney, 'An extension of the Galois theory of Grothendieck' 1984",
+   "reveals": "Every topos is equivalent to equivariant sheaves on a localic groupoid. This generalizes the SGA 1 Galois equivalence and the topos of G-sets (IV.2), and explains why topoi without enough points still behave like spaces with symmetry. Tool: present a topos via a covering and its descent groupoid."
+  },
+  {
+   "item": "Stacks and fibered topoi (2-categorical geometry)",
+   "appeared": "Giraud 1971 (cited); Deligne–Mumford 1969 (cited); Laumon–Moret-Bailly 2000; Stacks Project",
+   "reveals": "Sheaves of categories (II.6) and descent for categories are the 2-dimensional sheaf condition. A topos is the 1-truncated shadow of the stack of its sheaves (U ↦ Sh(U) is itself a stack). Tool: when a sheaf-theoretic definition fails to glue, replace sheaves by stacks."
+  },
+  {
+   "item": "Higher topoi",
+   "appeared": "Joyal, Rezk, Toën–Vezzosi (2000s); Lurie, Higher Topos Theory 2009 (added to the modern bibliography)",
+   "reveals": "Giraud's axioms have ∞-analogues, and sheaf cohomology is π0 of maps into Eilenberg–MacLane objects. Hypercompleteness explains when hypercovers are needed. Artin–Mazur étale homotopy is the shape of the étale ∞-topos. This explains why topoi, not sites, carry homotopy invariants. Tool: compute cohomology and homotopy type via the shape of the associated ∞-topos."
+  },
+  {
+   "item": "Accessible and locally presentable categories",
+   "appeared": "Gabriel–Ulmer 1971; Makkai–Paré 1989; Adámek–Rosický 1994; Lurie HTT ch. 5",
+   "reveals": "I.9 (accessible functors, cardinal filtrations, construction of small generating subcategories) is the seed of the theory of κ-accessible categories. Topoi are exactly locally presentable categories with Giraud exactness. Tool: replace universe arguments by κ-smallness and accessibility, and use the adjoint functor theorem for presentable categories."
+  },
+  {
+   "item": "Ind- and pro-objects in modern form",
+   "appeared": "Artin–Mazur 1969; Isaksen and pro-homotopy theory; Lurie's Ind/Pro in HTT and SAG; condensed and pro-étale settings",
+   "reveals": "Ind(C) is the free cocompletion under filtered colimits. Exp. I §8's characterization of Ind(C) by universal properties (8.7) is the template for compactly generated categories. Tool: present large categories as Ind of small subcategories of compact objects; pro-objects encode étale homotopy types and profinite structures."
+  },
+  {
+   "item": "Condensed and pyknotic mathematics",
+   "appeared": "Clausen–Scholze 2019 onward; Barwick–Haine (pyknotic, using SGA 4 universes) 2019",
+   "reveals": "Sheaves on profinite sets with finite jointly surjective covers form a site of exactly the SGA 4 type. Size issues are handled either by universes (as in the Bourbaki appendix) or by κ-small cutoffs and colimits over κ. Condensed sets fail to be a Grothendieck topos for lack of a small generating set, showing why that clause of Giraud's theorem matters. Tool: choose between universes and accessible colimit cutoffs according to whether a genuine topos is needed."
+  },
+  {
+   "item": "Pro-étale topology and replete topoi",
+   "appeared": "Bhatt–Scholze, 'The pro-étale topology for schemes' 2015",
+   "reveals": "Topos-level properties (replete, enough w-contractible objects) can be engineered by changing the site while keeping the same cohomology for many coefficients. This illustrates the SGA 4 philosophy that topology is a tool chosen for exactness properties. Tool: refine the site until the desired limits (e.g. ℓ-adic) become exact."
+  },
+  {
+   "item": "Motivic homotopy theory and cd-structures",
+   "appeared": "Morel–Voevodsky 1999; Voevodsky, cd-structures 2010",
+   "reveals": "Topologies such as Nisnevich or cdh are determined by excision squares. This gives a sharper criterion for the sheaf condition than covering families: the sheaf condition is checked on distinguished squares. Tool: present a topology by generating squares rather than sieves."
+  },
+  {
+   "item": "Recollement and gluing of t-structures",
+   "appeared": "Beilinson–Bernstein–Deligne, Faisceaux pervers 1982",
+   "reveals": "IV.9 and IV.14 (sub-topoi and gluing a topos from an open and its closed complement) linearize to the recollement of derived categories, the basis of perverse sheaves. Tool: describe sheaves on X via (open part, closed part, gluing functor) and transport t-structures."
+  },
+  {
+   "item": "Lattice of subtopoi and topologies on a topos",
+   "appeared": "Johnstone; Borceux–Van den Bossche 1984 (added to the modern bibliography)",
+   "reveals": "Subtopoi of E correspond to topologies on E and form a coframe, the generalized lattice of closed sets. This explains why open and closed subtopoi (IV.8–9) behave like complementary subspaces even without points. Tool: study a topos via its lattice of subtopoi (Zariski-like spectra of topoi)."
+  },
+  {
+   "item": "Structured spaces and spectral algebraic geometry",
+   "appeared": "Hakim 1972 (thesis cited); Lurie DAG V, Spectral Algebraic Geometry (2010s)",
+   "reveals": "Schemes are locally ringed topoi satisfying a local affineness condition, so ringed topoi (IV.11–13) are the right ambient category for gluing geometries. Tool: define new geometries (derived, spectral, log) as structured topoi locally equivalent to spectra of a chosen class of algebras."
+  },
+  {
+   "item": "Six-functor formalisms via ∞-categories",
+   "appeared": "Liu–Zheng 2012–; Scholze, six-functor formalisms lectures 2022; Mann",
+   "reveals": "The module operations and morphisms of ringed topoi (IV.12–13) are the 1-categorical shadow of six-functor formalisms on ∞-categories of sheaves. Tool: define cohomology theories by specifying sheaf categories functorially and extending to correspondences."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957)",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Fondements de la Géométrie Algébrique (FGA, Bourbaki talks 1957–62): descent, Hilbert and Picard schemes, pro-representable functors",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I–IV (Grothendieck–Dieudonné 1960–67): schemes, étale and smooth morphisms, functor-of-points language",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 1 (1960–61): Revêtements étales et groupe fondamental — Galois categories, fibre functors, descent",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 2 (1962): local cohomology and Lefschetz theorems",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 3 (1962–64), especially Demazure Exp. IV: topologies and sheaves on categories, canonical topology, effective epimorphisms",
+   "source": "cited"
+  },
+  {
+   "item": "Artin, 'Grothendieck topologies' (Harvard notes 1962)",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, 'Analysis situs' (Séminaire Bourbaki 1962/63) and 'Méthode de la descente' (Mém. SMF 1964); Algèbre homologique non commutative (1971)",
+   "source": "cited (1971) + period knowledge (1962–64)"
+  },
+  {
+   "item": "Verdier, derived and triangulated categories (notes 1963, thesis 1967)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Roos, CRAS notes on lim/colim distributivity in topoi (1964)",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Dix exposés sur la cohomologie des schémas (1968): Crystals and De Rham cohomology; Classes de Chern des représentations des groupes discrets; Le groupe de Brauer I–III",
+   "source": "cited (Crystals, Chern classes) + period knowledge (Brauer)"
+  },
+  {
+   "item": "Hakim, Topos annelés et schémas relatifs (thesis 1967; Ergebnisse 1972)",
+   "source": "cited"
+  },
+  {
+   "item": "Gabriel, Des catégories abéliennes (1962); Gabriel–Zisman (1967)",
+   "source": "cited (Gabriel–Zisman) + period knowledge (Gabriel thesis)"
+  },
+  {
+   "item": "N. Bourbaki, Théorie des ensembles: the framework the universes appendix extends, with references to its 'savant ouvrage'",
+   "source": "cited"
+  }
+ ]
+}

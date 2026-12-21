@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_11#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 93,
+ "term": "catégorie des vrais triangles VT.(A)",
+ "move": "Replace a lossy quotient notion by the localization of the concrete diagrams that present it, inverting only the maps that are equivalences on every term.",
+ "guiding_question": "Which data did I throw away by passing to equivalence classes that a later construction needs, and can I localize the richer diagrams instead?",
+ "situation": "Let A be an ordinary ring and D(A) its derived category of complexes of A-modules. Every distinguished triangle in D(A) arises from a short exact sequence 0 → X' → X → X'' → 0 of complexes. The model example is a sequence coming from a subcomplex: each such sequence yields a triangle, but the triangle forgets part of the sequence. Two sequences related by a termwise quasi-isomorphism give isomorphic triangles, so the triangle records only a class of the sequence up to homotopy-theoretic equivalence. A morphism between triangles need not lift to a morphism between the underlying sequences, and the third objects are not functorially determined by a morphism in D(A). The aim is a category whose objects are the sequences themselves, with a functor to the distinguished triangles of D(A), so that constructions such as tensor products can be carried out on the diagrams. What is missing is a notion P that keeps the sequences as data and discards only what is irrelevant to D(A), together with a verification that the resulting category is well behaved enough to support these constructions.",
+ "forbidden_terms": [
+  "true triangle",
+  "true triangles",
+  "vrai triangle",
+  "vrais triangles",
+  "VT.(A)",
+  "VT"
+ ],
+ "reference": "VT.(A) is the category obtained from the category of short exact sequences of complexes of A-modules by formally inverting the morphisms that are termwise quasi-isomorphisms, meaning morphisms of sequences that are quasi-isomorphisms on each of the three terms. Its objects are the short exact sequences themselves, not their images in D(A). The construction is a localization of the category of such sequences at the class of termwise quasi-isomorphisms.",
+ "examples": [
+  "0 → K → X → X/K → 0, for a subcomplex K of a complex X of A-modules.",
+  "0 → X → X ⊕ Y → Y → 0, the split sequence of two complexes of A-modules.",
+  "0 → τ≤0 X → X → τ>0 X → 0, the truncation sequence of a complex X.",
+  "0 → M → M → 0 → 0 with identity map, a sequence of modules regarded as complexes concentrated in degree 0."
+ ],
+ "nonexamples": [
+  "A bare complex X of A-modules, which is not a short exact sequence.",
+  "An arbitrary triangle X → Y → Z → X[1] in D(A) with no chosen underlying short exact sequence.",
+  "A pair of complexes X → Y → Z that is composable but has nonzero homology at Y, so the sequence is not exact."
+ ],
+ "old_notion": "The distinguished triangles of the derived category D(A).",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_10#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 83,
+ "term": "triangle distingué dans D.(A)",
+ "move": "Define the good sequences as those isomorphic to the standard model built from a single map, choosing the model that agrees with the classical case.",
+ "guiding_question": "When two dual constructions could serve as the standard model, which one reduces to the established notion in the known case?",
+ "situation": "Let A be a simplicial ring and D(A) its derived category of modules, built from complexes with quasi-isomorphisms inverted. When A is constant, the classical derived category of an abelian category carries a well-understood family of chains of objects and maps L→M→N→ΣL. These chains organize long exact homology sequences and behave well under shifting. The goal is to give D(A) an analogous long exact structure, so that the same bookkeeping of homology works over a simplicial base, and so that it agrees with the classical picture whenever A is constant. The obstacle is that the suspension Σ on D(A) is fully faithful but not invertible. Two dual constructions attached to a single map then produce different chains, and they no longer coincide. One must decide which construction serves as the standard model. Test cases in the constant situation are the natural way to decide between them. What is missing is a notion P that selects, from these chains L→M→N→ΣL, exactly those that the classical theory recognizes, and that yields a computable criterion after applying the forgetful functor to underlying complexes of simplicial modules.",
+ "forbidden_terms": [
+  "distinguished triangle",
+  "triangle distingué",
+  "distinguished",
+  "triangle",
+  "cofibrant",
+  "cofibration sequence",
+  "triangulated"
+ ],
+ "reference": "A sequence L→M→N→ΣL in D(A) is distinguished if it is isomorphic to a sequence of the form L→M→C(f)→ΣL, where f: L→M is a morphism and C(f) is its mapping cone with the canonical maps into and out of it. This is the cone construction, as opposed to the dual fiber construction.",
+ "examples": [
+  "L→L→0→ΣL with identity on L, since the cone of an isomorphism is zero.",
+  "X→0→ΣX→ΣX for any X, since the cone of the zero map X→0 is ΣX.",
+  "Z→Z→Z/2→ΣZ in the classical derived category of Z, the cone of multiplication by 2.",
+  "A chain L→M→C(f)→ΣL built from any morphism f in the constant case of D(A) with A = Z."
+ ],
+ "nonexamples": [
+  "Z→Z→Z→ΣZ with the first map the identity and the other two maps zero, since the cone of the identity is zero, not Z.",
+  "Z→Z→0→ΣZ with the first map multiplication by 2, since the cone of multiplication by 2 is Z/2, not zero."
+ ],
+ "old_notion": "",
+ "leak": []
+}

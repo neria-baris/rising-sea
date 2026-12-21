@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_18#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 146,
+ "term": "K-préschéma algébrique",
+ "move": "Recover the classical objects by specializing the general relative notion to the simplest base, then translate their old features.",
+ "guiding_question": "Does my general framework return the classical objects when its parameters are set to the classical values, and what do the new elements correspond to there?",
+ "situation": "Over a field K, classical geometry studies the common zero sets of polynomial equations, with the affine line and affine plane over K as model examples. We want a general framework in which these objects appear as special cases, while also admitting pieces that are reducible and non-reduced. The natural strategy is to build objects from spectra of commutative rings, glued along open covers. The obstacle is that prime spectra contain many non-closed points whose residue fields vary, so it is unclear which points should count as the classical ones. We aim to show that, when the parameters are set to their classical values, the construction returns the classical objects and that its closed points are the solutions one expects, including over extension fields. To do this we need a notion P that singles out which objects of the framework are governed by rings of controlled size over the base field, and that determines the closed points through their residue fields. At present no such notion is available. The construction admits objects whose coordinate rings are too large to be generated over K, and objects whose base is not a field at all, so the comparison with classical geometry cannot be completed.",
+ "forbidden_terms": [
+  "algebraic",
+  "algebraic K-prescheme",
+  "algebraic K-scheme",
+  "préschéma algébrique",
+  "prescheme",
+  "finite type",
+  "type fini"
+ ],
+ "reference": "Let K be a field. A prescheme X is called an algebraic K-prescheme when it comes with a structure morphism X → Spec K that is of finite type, meaning X is quasi-compact and admits a covering by finitely many affine opens Spec A with each A a finitely generated K-algebra. The field K is then called the base field of X, and if X is moreover a scheme, X is called an algebraic K-scheme.",
+ "examples": [
+  "Spec K[x,y]/(xy): a reducible affine K-prescheme made of two crossing lines.",
+  "Spec K[x]/(x^2): a non-reduced affine K-prescheme.",
+  "P^1_K, glued from two copies of the affine line over K.",
+  "Spec L for a finite field extension L/K, viewed as a K-prescheme."
+ ],
+ "nonexamples": [
+  "Spec K[[t]]: a local K-prescheme whose coordinate ring is not finitely generated over K.",
+  "Spec of an infinite product of copies of K, or affine space over K in infinitely many variables.",
+  "Spec Z: a prescheme with no structure morphism to Spec K, so it is not a K-prescheme at all."
+ ],
+ "old_notion": "Classical variety over an algebraically closed field: a reduced, irreducible, separated scheme of finite type over that field, identified with its closed points.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_01#1",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 2,
+ "term": "fonction zêta de Hasse-Weil",
+ "move": "Re-express a classical invariant using only the intrinsic local atoms of an object and one numerical size for each, so that it makes sense for every object of a much larger class.",
+ "guiding_question": "Which classical formula only uses a list of indivisible local pieces and a size for each, and what are those pieces in my setting?",
+ "situation": "Let X be a scheme of finite type over the integers. For Spec(Z), each prime p contributes one indivisible local piece, and the pieces are weighted by the size of a residue field, which here equals p itself. Over a finite field F_q, the residue fields of all points are powers of q, and counting rational points over the extensions F_{q^n} yields a power series in t = q^(-s). The aim is to attach to an arbitrary X over Z a single object P that packages the point-counting data over every finite extension of the residue fields, without choosing coordinates or a base field. Known results bound the eigenvalues of Frobenius acting on cohomology, but those bounds are stated only for a notion P that has so far been available over finite fields. What is missing is a construction of P that is intrinsic to X over Z and compatible with base change to finite fields, so that its logarithmic behaviour recovers the counts that the bounds require.",
+ "forbidden_terms": [
+  "zeta function",
+  "fonction zêta",
+  "zêta de Hasse-Weil",
+  "Hasse-Weil",
+  "Euler product",
+  "Weil zeta"
+ ],
+ "reference": "For a scheme X of finite type over Z, the Hasse-Weil zeta function is Z(X, s) = ∏_x (1 − N(x)^(−s))^(−1), where the product runs over all closed points x of X and N(x) is the number of elements of the residue field k(x). The factors are well defined because every closed point of a finite-type scheme over Z has a finite residue field.",
+ "examples": [
+  "Spec(Z): the product over primes p of (1 − p^(−s))^(−1), which is the Riemann zeta function.",
+  "Spec(F_q): one closed point with residue field F_q, giving (1 − q^(−s))^(−1).",
+  "Spec(O_K) for a number field K: the product over nonzero prime ideals, which is the Dedekind zeta function of K.",
+  "A^1 over F_q: the closed points are the monic irreducible polynomials, giving 1/(1 − q^(1−s))."
+ ],
+ "nonexamples": [
+  "Spec(Q): the unique point is closed with residue field Q, which is infinite, so N(x) is undefined and no product can be formed.",
+  "Spec(Z) with the generic point included: the generic point has residue field Q, again infinite, so the factor is undefined.",
+  "The generating series ∑_{n≥1} #X(F_{q^n}) t^n for a variety over F_q: it encodes the same counts but is a sum, not a product over closed points of local factors."
+ ],
+ "old_notion": "Weil's zeta function of a variety over a finite field, defined through point counts over its finite extensions, which applies only to schemes over finite fields.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_12#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~3",
+ "page": 94,
+ "term": "univers",
+ "move": "Turn the informal totality of all objects into an ordinary object closed under the operations used, and postulate that any given object lies in such a closed totality.",
+ "guiding_question": "Which operations does my argument perform on its objects, and can I work inside one domain closed under exactly those, treating that domain as an object at the next level?",
+ "situation": "We work in ordinary set theory and study categories of sets, groups, and sheaves. Consider the collection of finite sets. It is stable under the elementary finite constructions, so one can carry out many arguments inside it, but it contains no infinite set such as the natural numbers, so it is too small for everyday mathematics. We want a much larger yet still manageable stock of sets, large enough to contain the sets we actually use. Within it, the category of sets, or the presheaves on a small category, should themselves be sets on which further constructions can act. At present the collection of all sets is not itself a set, so presheaf categories on large categories cannot be formed, and the word 'small' has no stable meaning across successive constructions. The goal is to show that every category of interest lies inside some collection of the kind P, and that this collection can be enlarged when a bigger stage is needed. What is missing is a precise choice of the notion P, specifying which sets are admissible.",
+ "forbidden_terms": [
+  "univers",
+  "universe",
+  "universes",
+  "Grothendieck universe",
+  "univers de Grothendieck",
+  "inaccessible cardinal",
+  "Grothendieck"
+ ],
+ "reference": "A Grothendieck universe is a set U such that: if x is in U and y is an element of x, then y is in U; if x and y are in U, then the pair {x, y} is in U; if x is in U, then its power set P(x) is in U; and if I is in U and (x_i) is a family of elements of U indexed by I, then the union of the x_i is in U. Equivalently, U is transitive and closed under pairing, power sets, and unions indexed by its own members.",
+ "examples": [
+  "V_κ (the sets of rank below κ) for a strongly inaccessible cardinal κ.",
+  "V_ω, the hereditarily finite sets.",
+  "The empty set ∅, which satisfies the conditions vacuously."
+ ],
+ "nonexamples": [
+  "ω, the set of natural numbers, which fails the pairing condition since {0, 2} is not a natural number.",
+  "{∅, {∅}}, which is transitive but whose power set contains {{∅}} and {∅, {∅}}, which are not in it.",
+  "V_{ω+1}, which contains ω but not its power set P(ω)."
+ ],
+ "old_notion": "",
+ "leak": []
+}

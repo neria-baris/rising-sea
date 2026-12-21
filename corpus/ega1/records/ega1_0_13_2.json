@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_13#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 110,
+ "term": "points de X à valeurs dans T (X(T))",
+ "move": "Treat maps from arbitrary test objects as generalized elements, and view an object as the resulting functor.",
+ "guiding_question": "If my object has too few or badly behaved elements, what are its elements 'with values in' an arbitrary probe, and do they determine it?",
+ "situation": "Consider schemes over a base. The underlying topological space has long been the usual carrier of geometric intuition, but it does not behave like a set of solutions. Classical varieties are cut out by polynomial equations, and one wants to count and manipulate their solutions over fields, rings and finite fields. A basic obstacle is that the underlying space of a fiber product is not the product of the underlying spaces, and a prime ideal has no coordinates in any fixed field. Yet many constructions, including products, sections, graphs and the universal property of fiber products, are maps from test objects, and one would like to phrase them as statements about sets. Radicial morphisms need to be defined and their stability proved, surjectivity should admit a criterion checked on fields, and a product should be verifiable by comparing sets built from it. What is missing is a notion P that assigns to each object a family of sets indexed by probe objects, behaves well under products and base change, and determines the object. Which notion P makes these constructions literal set-theoretic identities, and does it capture the object fully?",
+ "forbidden_terms": [
+  "points",
+  "T-valued",
+  "X(T)",
+  "Hom(T, X)",
+  "with values in",
+  "à valeurs dans",
+  "functor of points"
+ ],
+ "reference": "For a scheme (prescheme) T, the T-valued points of a scheme X are the elements of X(T) = Hom(T, X), the set of morphisms T -> X. Assigning X(T) to T gives a contravariant functor, and a morphism g: X -> Y induces maps X(T) -> Y(T) by composition with g.",
+ "examples": [
+  "X = Spec k[x] and T = Spec K: X(T) is the underlying set of K, since a ring map k[x] -> K is determined by the image of x.",
+  "X = Spec A and T = Spec B: X(T) is the set of ring homomorphisms A -> B.",
+  "X = a variety over F_q with T = Spec F_q: X(T) is its set of F_q-rational solutions.",
+  "X = the affine line over Z with T = Spec Z: X(T) = Z, the integral points."
+ ],
+ "nonexamples": [
+  "The underlying set of the topological space |X| alone: a prime ideal records no map from any test scheme into X.",
+  "A global function on X, i.e. a morphism X -> A^1: this is a map out of X, not a map from a test object into X.",
+  "A bijection of underlying spaces that is not induced by any morphism of schemes."
+ ],
+ "old_notion": "The set of points of the underlying topological space |X| (closed points or prime ideals), which loses the scheme structure.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_15#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 127,
+ "term": "préschéma réduit associé à X (X_red)",
+ "move": "Quotient out the part invisible to points, obtaining the canonical minimal structure with the same underlying space, functorially.",
+ "guiding_question": "What remains of my object when all information invisible to its points is removed, and is that operation functorial?",
+ "situation": "Consider a scheme-like object X whose local rings may contain nilpotent elements, so that a single underlying topological space can carry many distinct structures of this kind. Take a simple illustration: the ring k[x]/(x^2) describes a point with a first-order thickening, and a double line is the line with multiplicity attached. The question is whether one can strip away the infinitesimal information and retain a canonical structure living on the same space, one that depends only on the points and not on how they are thickened. Such a structure would let topological statements be separated from infinitesimal ones, which is what is currently missing: the existing framework offers many incomparable structures over the same space and no privileged one among them. Working locally, one would expect the relevant nilpotent data to form a well-behaved object that can be attached to each open set compatibly with restriction and localization. The aim is to show that this extracted structure is unique, that it varies functorially with the original object, and that it can be recognized by a simple test on affine pieces. What is needed is a notion P that singles out, for each X, one distinguished structure on its underlying space with no hidden multiplicities, and that behaves well under morphisms.",
+ "forbidden_terms": [
+  "préschéma réduit",
+  "reduced prescheme",
+  "X_red",
+  "reduced",
+  "réduit",
+  "reduced structure",
+  "sub-prescheme",
+  "subprescheme"
+ ],
+ "reference": "For a prescheme X, the reduced prescheme associated with X, denoted X_red, is the unique reduced closed sub-prescheme of X having the same underlying topological space as X. Here a prescheme is reduced when all its local rings have no nonzero nilpotent elements, and existence and uniqueness of such a closed subprescheme is given by the quasi-coherent ideal of locally nilpotent sections (nilradical).",
+ "examples": [
+  "Spec k[x]/(x^2) has X_red equal to Spec k, the single point with residue field k.",
+  "A double line Spec k[x,y]/(y^2) has X_red equal to the affine line Spec k[x].",
+  "Spec k[x] itself is reduced, so X_red equals X.",
+  "Spec of a field k with any nilpotent-free ring is its own reduced structure."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^3): the point Spec k is the reduced structure, but this scheme itself is not reduced, so it is not its own X_red.",
+  "The closed subscheme Spec k[x]/(x^2) of the affine line is not reduced, so it cannot serve as X_red even though it shares the same underlying space as the point Spec k under some embeddings.",
+  "Spec k[x,y]/(xy) is reduced, so it is its own X_red, and it is not a nonreduced thickening of a smaller space."
+ ],
+ "old_notion": "Nilradical-based thickening over a fixed underlying space; the reduced structure replaces the choice among many structures sharing a topological space with a single canonical one.",
+ "leak": []
+}

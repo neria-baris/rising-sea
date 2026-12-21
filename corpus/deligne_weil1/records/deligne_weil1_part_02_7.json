@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil1_part_02#7",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 10,
+ "term": "faisceau d'orientation ℓ-adique",
+ "move": "Show that a structure attached to each object actually comes from one universal piece of the base, then transport only that piece to the new setting.",
+ "guiding_question": "Which part of this structure really depends on my object, and which part is a universal constant that I can construct separately?",
+ "situation": "Let X be a smooth algebraic variety of pure dimension n over a field k, and let E be a field of characteristic zero used as coefficients for étale cohomology. Compactly supported cohomology of X has a top-degree group H^{2n}_c(X, E) that, for a proper connected X, should be identified with E through a canonical trace map. In the classical setting of a smooth complex variety, duality works because the local coefficient data on the underlying real manifold is trivial once a choice of local sign is fixed, so the top cohomology is a fixed object built from the complex plane. Over a general base k there are no charts and no real-analytic local data, so this identification must be built algebraically. The goal is to attach to X a canonical object of rank one, with a trivialization of its top compactly supported cohomology, that can serve as the target of the trace and allow Poincaré duality to be stated for X. What is missing is a notion P: an algebraically defined rank-one coefficient object on X, independent of any charts, that supplies this target.",
+ "forbidden_terms": [
+  "faisceau d'orientation ℓ-adique",
+  "ℓ-adic orientation sheaf",
+  "orientation sheaf",
+  "orientation",
+  "Tate twist",
+  "Q_ℓ(n)"
+ ],
+ "reference": "For a smooth pure n-dimensional algebraic variety X over k, the ℓ-adic orientation sheaf of X is the constant Q_ℓ-sheaf Q_ℓ(n), that is, the constant sheaf Q_ℓ twisted n times by the Tate twist. This is the algebraic substitute for the orientation of the underlying real manifold, and it is the coefficient object whose top compactly supported cohomology receives the trace map. (The extracted 'Q_ℓ(1)' appears to be an OCR loss of the exponent n.)",
+ "examples": [
+  "A point Spec(k), of dimension 0, where the sheaf is the constant sheaf Q_ℓ(0) = Q_ℓ.",
+  "The affine line A^1_k, a smooth variety of pure dimension 1, where the sheaf is Q_ℓ(1).",
+  "The projective space P^n_k, a smooth variety of pure dimension n, where the sheaf is Q_ℓ(n).",
+  "A smooth projective curve C of genus g over k, a smooth variety of pure dimension 1, where the sheaf is Q_ℓ(1)."
+ ],
+ "nonexamples": [
+  "A nodal cubic curve over k, which is pure of dimension 1 but not smooth, so the sheaf is not defined by this construction.",
+  "The disjoint union of a smooth curve and a smooth surface over k, which is smooth but not of pure dimension.",
+  "A smooth real-analytic manifold such as the sphere S^2, which is not an algebraic variety over k, so it has no algebraic sheaf of this kind."
+ ],
+ "old_notion": "The orientation of the underlying real manifold, which exists only for complex varieties and gives no algebraic object over a general field k.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XIII_02#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 284,
+ "term": "diagramme exact (à deux flèches, catégories fibrées)",
+ "move": "Abstract the descent equalizer away from any particular covering, keeping the comparison isomorphism as data and asking only for unique lifting of compatible morphisms.",
+ "guiding_question": "Which exactness property of my gluing diagram does the argument use, and is it preserved by all the functors I need to apply to that diagram?",
+ "situation": "We are given fibred categories Φ, Φ1 and Φ2 over a base E, a comparison functor p from Φ to Φ1, two functors p1 and p2 from Φ1 to Φ2, and a natural isomorphism between the composites p1∘p and p2∘p. Base change statements are known for Φ1 and Φ2 separately, and we want to transfer them to Φ at the levels of faithfulness and full faithfulness. The model case is descent of étale covers along a surjective map: a morphism between descended objects is a morphism upstairs whose two pullbacks agree. The two composites are not literally equal, only isomorphic, so the isomorphism must be carried along whenever one compares images of morphisms. What is missing is a notion P that a diagram of this shape can satisfy, controlling how morphisms of Φ relate to their images in Φ1 and Φ2 under the given natural isomorphism, and strong enough to make the transfer argument work. We aim to show that P holds for the diagram arising from the sheaf-theoretic construction and that P survives direct and inverse images of stacks.",
+ "forbidden_terms": [
+  "diagramme exact",
+  "exact diagram",
+  "exact",
+  "exactness",
+  "exactitude",
+  "equalizer"
+ ],
+ "reference": "A diagram Φ →p Φ1 ⇉ Φ2 (maps p1, p2) of fibred categories over E, with a natural isomorphism a: p1∘p ≅ p2∘p, satisfies the condition that for every pair of objects x, y of Φ and every morphism f: p(x) → p(y) in Φ1 with a_y∘p1(f) = p2(f)∘a_x, there is a unique morphism g: x → y in Φ with p(g) = f. This is the condition of exactness of the diagram in Giraud's sense, as in SGA1 Exp. VIII.",
+ "examples": [
+  "The identity diagram: Φ = Φ1 = Φ2, p and p1 = p2 the identity functors, a the identity isomorphism.",
+  "A fully faithful functor p: Φ → Φ1 with p1 = p2 the identity of Φ1 and a the identity isomorphism.",
+  "Descent of sheaves of sets along a covering U → X: p the pullback to U, p1 and p2 the two pullbacks to U×X U, with the canonical isomorphism a.",
+  "A fibred category of sets over a point with p1 = p2 = identity and p an equivalence of categories."
+ ],
+ "nonexamples": [
+  "p the inclusion of the invertible morphisms of Set into Set, with p1 = p2 = identity: a non-invertible compatible f has no lift.",
+  "Φ = Z/2 viewed as a one-object category mapping to the trivial group: the lift of the identity exists but is not unique.",
+  "Φ the discrete category on two objects x, y mapping to an arrow p(x) → p(y) with p1 = p2 = identity: the compatible arrow f has no lift."
+ ],
+ "old_notion": "Requiring p to be an equivalence of fibred categories, which is strictly stronger than the condition above.",
+ "leak": []
+}

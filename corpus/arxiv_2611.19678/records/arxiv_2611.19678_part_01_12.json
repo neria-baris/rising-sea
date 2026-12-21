@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_01#12",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 5,
+ "term": "admissible ℓp-Busemann space",
+ "move": "Impose an exhaustion by compatible tractable pieces so that the general case follows from the tractable case by a limit.",
+ "guiding_question": "On which subobjects do I already have the theorem, and what compatibility lets a dense increasing union of them carry it to the whole?",
+ "situation": "A research program asks whether Bott periodicity passes to a class of metric spaces modeled on a separable Hilbert space, which serves as the model example. For such a model, the Bott homomorphism into the algebra of continuous functions on the space is injective on K-theory, and the theorem is known on finite-dimensional pieces. The target is to prove that the same injectivity holds for arbitrary spaces in the class, including infinite-dimensional and singular ones. Direct approaches fail: a general member has no periodicity theorem of its own, so injectivity cannot be checked on it. The available tools are that K-theory commutes with direct limits, that periodicity is known for manifold pieces, and that logarithms of pieces agree with that of the whole. What is missing is a notion P describing which subobjects of a space carry the theorem and how they must sit inside it so that the result propagates to the entire space.",
+ "forbidden_terms": [
+  "admissible ℓp-Busemann space",
+  "admissible",
+  "Busemann admissible",
+  "ℓp-Busemann",
+  "Busemann",
+  "Finsler-Busemann"
+ ],
+ "reference": "A separable ℓp-Busemann space M is admissible if there exists an increasing sequence of subspaces {M_n} of M such that each M_n is closed and convex and isometric to a finite-dimensional ℓp-Finsler-Busemann manifold. Admissibility further requires that the union of the M_n be dense in M.",
+ "examples": [
+  "Separable Hilbert space ℓ2 with the exhaustion by spans of the first n basis vectors.",
+  "A finite-dimensional ℓp-normed space M, with the constant sequence M_n = M.",
+  "A real separable ℓp space for 1 < p < ∞ with the exhaustion by its first-n coordinate subspaces."
+ ],
+ "nonexamples": [
+  "c0, the separable space of null sequences: it has a dense exhaustion by finite-dimensional pieces but is not of ℓp type.",
+  "A nonseparable Hilbert space of continuum dimension: no countable exhaustion can be dense in it.",
+  "A separable infinite-dimensional space with a dense exhaustion by finite-dimensional normed pieces whose unit balls are not ℓp-type."
+ ],
+ "old_notion": "Finite-dimensional ℓp-Finsler-Busemann manifolds alone, which admit the Bott theorem but do not cover infinite-dimensional spaces.",
+ "leak": []
+}

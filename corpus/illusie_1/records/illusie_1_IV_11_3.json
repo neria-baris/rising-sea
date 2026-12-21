@@ -1,0 +1,32 @@
+{
+ "id": "illusie_1_IV_11#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 89,
+ "term": "triangle distingué associé à une suite exacte, ∂(X)",
+ "move": "Turn an exactness datum in the underlying category into a morphism of the localized category by inverting the comparison map from the canonical construction to the quotient.",
+ "guiding_question": "Can every abstract class in my derived invariant be realized by a concrete object, once I am allowed to replace the inputs by equivalent ones?",
+ "situation": "Let A be a simplicial commutative ring and D(A) its derived category, in which Ext groups are defined as morphisms into shifts of objects. For ordinary modules over A, extensions are classical: a sequence of modules 0→E→F→G→0 with exact rows is the basic datum, and the equivalence classes of such sequences form Yoneda Ext^1 over the module category. The model case is the split extension, whose class is zero, and the non-split extensions of Z/2 by Z/4 over Z, which give nonzero classes. What is wanted is a way to convert each such module-level datum into a morphism of D(A) from the right-hand term to a shift of the left-hand term, so that the classes of genuine extensions exhaust Ext^1 in D(A), possibly after replacing one endpoint by a quasi-isomorphic object. At present nothing links the two sides: morphisms in D(A) are not yet visibly induced by module extensions, and it is unclear whether a notion P of compatibility with pullback and pushout holds. One must determine which notion P makes the assignment well-defined and natural, and then show that it induces an isomorphism from Yoneda Ext^1 onto Ext^1 in D(A).",
+ "forbidden_terms": [
+  "distinguished triangle",
+  "triangle distingué",
+  "∂(X)",
+  "connecting map",
+  "cone",
+  "suspension"
+ ],
+ "reference": "Given a short exact sequence X: 0→E→F→G→0 of A-modules, ∂(X) is the distinguished triangle E→F→G→E[1] in D(A) obtained from a commutative diagram with exact rows, in which the morphism C(E→F)→G is a quasi-isomorphism s and the third morphism G→E[1] is the composite of s^(-1) with the projection of C(E→F) onto E[1]. The first two morphisms are the given maps of the sequence.",
+ "examples": [
+  "The split sequence 0→A→A⊕A→A→0, whose associated morphism G→E[1] is zero.",
+  "The sequence 0→2Z→Z→Z/2→0 of Z-modules, giving a nonzero class in Ext^1 over Z.",
+  "The sequence 0→k→k[x]/(x^2)→k→0 over the ring k[x]/(x^2), with k a field.",
+  "The sequence 0→I→R→R/I→0 for an ideal I of a commutative ring R."
+ ],
+ "nonexamples": [
+  "The two-term map 0→Z→(×2)Z→0, which is not short exact because its cokernel Z/2 is nonzero.",
+  "The complex Z→(×0)Z→(×0)Z, which is not exact and so is not a short exact sequence."
+ ],
+ "old_notion": "Yoneda extensions of A-modules, taken as equivalence classes of module-level sequences without an attached object of D(A).",
+ "leak": []
+}

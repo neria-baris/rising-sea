@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_01#6",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 11,
+ "term": "anneau local",
+ "move": "Turn a property that held automatically in the concrete model into an explicit condition on abstract objects and on their maps.",
+ "guiding_question": "Which property did my maps have for free in the concrete model that I must now require by hand?",
+ "situation": "We want to attach to each point of a space a ring of functions defined near that point, and to each map between spaces a family of ring homomorphisms linking these rings. The model case is the ring of rational functions regular at a chosen point of an algebraic variety, and the ring of germs of holomorphic functions at a point of complex space. In both, the behaviour of a function at the chosen point is controlled by its value there, and this controls which functions can be used as denominators. Our goal is to show that the induced maps respect this control, so that pulling back a function from the target point yields a function controlled at the source point. Arbitrary ring homomorphisms between such rings have no reason to do this. We want to isolate a notion P of a ring that forces every homomorphism between rings with notion P to carry the relevant elements to the relevant elements, and then to prove that this gives well-behaved point-wise constructions and a Nakayama-type support formula for tensor products. What is missing is a precise axiom on the ring itself that does this work.",
+ "forbidden_terms": [
+  "anneau local",
+  "local ring",
+  "local",
+  "maximal ideal",
+  "idéal maximal",
+  "localization"
+ ],
+ "reference": "A local ring is a commutative ring with exactly one maximal ideal. Equivalently, the non-invertible elements form an ideal, which is then the unique maximal ideal and contains every proper ideal.",
+ "examples": [
+  "Z_(p), the rationals whose denominators are prime to p, with unique maximal ideal pZ_(p).",
+  "k[[t]], the formal power series ring over a field k, with maximal ideal (t).",
+  "The ring of germs at 0 of holomorphic functions on a neighbourhood of 0 in C.",
+  "k[x]_(x), the rational functions whose denominators do not vanish at 0, with maximal ideal (x)."
+ ],
+ "nonexamples": [
+  "Z, which has a maximal ideal pZ for every prime p.",
+  "k x k, the product of two fields, which has two maximal ideals.",
+  "k[x,y]/(xy), which has two maximal ideals (x) and (y) corresponding to the two coordinate axes."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_08#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 68,
+ "term": "séries formelles restreintes",
+ "move": "Define the free object in a completed category as the limit of the free objects at every finite stage.",
+ "guiding_question": "What is the analogue of the free or polynomial object once I require completeness?",
+ "situation": "Let A be a complete, separated ring whose topology comes from a fundamental system of neighbourhoods of zero, such as the p-adic integers Z_p with the p-adic topology. The model case is the ring of functions on the closed unit disc: the p-adic completion of Z_p[T], whose elements are the one-variable expressions that converge on that disc. One wants a ring of topological polynomials over A in r variables: a complete ring B containing A[T_1,...,T_r] as a dense subring, serving as the coordinate ring of an affine space in the topological category, and constructed without reference to the particular neighbourhoods that define the topology. The naive candidate, the polynomial ring A[T], is not complete, so it cannot serve. The T-adic completion of A[T] is complete, but it is governed by a different topology, in which the variables are controlled by degree rather than by the topology of A. Neither ring arises as an inverse limit of polynomial rings over the discrete quotients A/V, since those quotients do not recover the elements one needs. What is missing is a notion P of element of a complete ring, one that selects a subring of the T-adic completion closed under adjoining variables and free among complete rings on the variables. One must show that this subring is canonical and that adjoining variables iteratively behaves as it does for polynomials.",
+ "forbidden_terms": [
+  "séries formelles restreintes",
+  "séries formelles",
+  "restricted formal power series",
+  "restricted series",
+  "restricted",
+  "formal power series",
+  "formal"
+ ],
+ "reference": "Let A be a linearly topologized separated complete ring. An element sum_alpha c_alpha T^alpha of A[[T_1,...,T_r]] is called restricted if, for every neighbourhood V of 0 in A, only finitely many coefficients c_alpha lie outside V; equivalently, the coefficients tend to 0 along the cofinite filter.",
+ "examples": [
+  "Any polynomial in A[T_1,...,T_r], since only finitely many coefficients are nonzero.",
+  "sum_{n>=0} p^n T^n in Z_p[[T]], whose coefficients tend to 0 p-adically.",
+  "sum_{n>=0} n! T^n in Z_p[[T]], whose coefficients n! have p-adic valuation tending to infinity.",
+  "sum_{n>=0} p^n T_1^n T_2^n in Z_p[[T_1,T_2]], whose coefficients tend to 0."
+ ],
+ "nonexamples": [
+  "sum_{n>=0} T^n in Z_p[[T]], since the coefficients all equal 1 and do not tend to 0.",
+  "sum_{n>=0} n T^n in Z_p[[T]], since the integers n do not have valuation tending to infinity.",
+  "sum_{n>=0} T^{p^n} in Z_p[[T]], since the nonzero coefficients 1 do not tend to 0 along the filter."
+ ],
+ "old_notion": "Polynomials A[T_1,...,T_r] (finitely supported coefficient families), which are not complete and form a strictly smaller class.",
+ "leak": []
+}

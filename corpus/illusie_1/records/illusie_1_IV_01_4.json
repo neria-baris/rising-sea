@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_01#4",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 238,
+ "term": "A-Algèbre graduée",
+ "move": "Check that the enriched category still has a free-forgetful adjunction, which regenerates the canonical resolutions.",
+ "guiding_question": "Which minimal formal property made my construction work, and does the new setting have it?",
+ "situation": "We work with commutative rings equipped with a decomposition into pieces indexed by the integers, and we study deformations of algebraic objects over a base that may itself change. The model example is the ring B ⊕ M and the polynomial rings A[X] over a base A, where the extra structure remains visible at every stage. We are trying to build a cotangent-type complex that serves as an invariant of such objects relative to a base, to prove that it is functorial, and to show that sequences A → B → B ⊕ M are compatible with transitivity. The standard construction in the unstructured setting uses free objects on sets together with an adjunction with a forgetful functor. What is missing is a notion P: a property of the objects we consider, compatible with base change, that makes free objects and the corresponding adjunction available in our category. Without a notion P, the free objects needed to build the resolutions P_A(B) are not known to exist, and the transitivity sequences cannot be shown to be compatible with the relative complex. We would like to determine which minimal formal property of the standard construction is actually used, and whether the category of our objects satisfies it.",
+ "forbidden_terms": [
+  "graded A-algebra",
+  "A-Algèbre graduée",
+  "Algèbre graduée",
+  "graded algebra",
+  "graded ring",
+  "graded"
+ ],
+ "reference": "A graded A-algebra is a graded ring B = ⊕_n B_n together with a homomorphism of graded rings φ: A → B, where A is itself a graded ring. Concretely, φ is a ring homomorphism satisfying φ(A_n) ⊆ B_n for every integer n, so it respects the gradings degreewise.",
+ "examples": [
+  "k[X] with k in degree 0 and X in degree 1, viewed as an algebra over k in degree 0.",
+  "Z[t, t^{-1}] with t in degree 1, receiving the degree-0 ring Z.",
+  "B ⊕ M for a B-module M placed in degree 1, with B in degree 0 (the trivial square-zero extension).",
+  "k[X] with X in degree 2, containing k in degree 0."
+ ],
+ "nonexamples": [
+  "k[t] with t in degree 1 mapped to k[s] with s in degree 0 by t ↦ s: the ring map exists but sends a degree-1 element to degree 0.",
+  "An ordinary commutative ring with a ring map from k, where no decomposition by degree is given.",
+  "A graded abelian group with no multiplication, so it carries no ring structure at all."
+ ],
+ "old_notion": "The ungraded A-algebra: a commutative ring B with a ring homomorphism from A, ignoring any decomposition into degrees.",
+ "leak": []
+}

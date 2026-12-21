@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_03#2",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 19,
+ "term": "algebraic twisted Roe algebra C[X, A(M)]",
+ "move": "Enlarge coefficients and tie them to position, so that a global problem acquires local coordinates that can be cut apart.",
+ "guiding_question": "Can I attach to each piece of my global object a local label from an auxiliary space so that the labelled version decomposes, while a periodicity map lets me return?",
+ "situation": "Coarse geometry studies a discrete space X through operators whose large-scale behaviour is controlled by distance, and index theory asks how such operators carry topological invariants. For a space embedded in Hilbert space there is a model case: a construction with position-dependent labels that already produces the desired kind of operator algebra and serves as a guide. The goal is a new algebra that receives a periodicity-type map from the coarse algebra of X, on which an assembly map from a homology theory is an isomorphism. The obstacle is that the untwisted coarse algebra does not split into independent local pieces, since points of X that are far apart cannot be separated in a way assembly can exploit. One is therefore led to attach to each operator a label recording position in a target manifold, and to find a notion P that makes the labelled operators decompose locally while still allowing a return to the original algebra. What is missing is a precise family of labelled operators that is closed under the relevant products, has uniform control of supports around the embedding, and whose localization errors become negligible at large scales.",
+ "forbidden_terms": [
+  "Roe",
+  "Roe algebra",
+  "twisted Roe",
+  "algèbre de Roe",
+  "C[X, A(M)]"
+ ],
+ "reference": "C[X, A(M)] is the set of all bounded functions T on N × N such that T(x,y) lies in K(H_0) ⊗ A(M) for all x and y. T vanishes outside a neighbourhood of the graph of f, meaning there is R with T(x,y) = 0 whenever d(y, f(x)) > R, has finite propagation, and is locally finite, with a uniform bound on the number of nonzero entries in each row and column. It is an algebra under matrix multiplication over N.",
+ "examples": [
+  "The zero function T = 0, which satisfies every condition trivially.",
+  "For f(x) = x, the function with T(x,x) = e ⊗ 1 for a rank-one projection e in K(H_0) and T(x,y) = 0 for y ≠ x.",
+  "A function with T(x,y) = e ⊗ a(x) when d(y, f(x)) ≤ 1 and T(x,y) = 0 otherwise, where a(x) ∈ A(M) has uniformly bounded norm.",
+  "A function with a single nonzero entry at (x, y) where d(y, f(x)) ≤ R, with that entry a rank-one operator in K(H_0) ⊗ A(M)."
+ ],
+ "nonexamples": [
+  "A bounded function whose entries are in K(H_0) ⊗ A(M) but whose nonzero entries lie at distance from f(x) that grows without bound, so no R exists.",
+  "A function with infinitely many nonzero entries in one row, which fails local finiteness and the uniform bound on entries per row.",
+  "A function with entries in K(H_0) ⊗ B, where B strictly contains A(M) and the entries are not in A(M), so the coefficient condition fails."
+ ],
+ "old_notion": "The untwisted algebraic Roe algebra of bounded finite-propagation matrices over K(H_0), without position-dependent coefficients from A(M).",
+ "leak": []
+}

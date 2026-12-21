@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_07#6",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~2",
+ "page": 59,
+ "term": "idéal de définition",
+ "move": "Replace a chosen generator of a structure by the class of all choices that induce it, defined by their two functional properties.",
+ "guiding_question": "Which part of my argument depends on a choice I could let vary, and what property characterizes all acceptable choices?",
+ "situation": "Let A be a ring with a linear topology, in which neighborhoods of zero are governed by ideals. Known: in the p-adic integers Z_p, the ideal pZ_p controls the topology, and in the formal power series ring k[[x_1,...,x_n]] the ideal (x_1,...,x_n) does the same job. In both cases one fixed ideal and its powers seem to carry all the information. The goal is to show that topological nilpotence and invertibility of elements in completions and formal schemes can be tested modulo any suitable choice of ideal, not one canonical generator. The obstacle appears in completed tensor products, completed fractions and non-noetherian limits: for a given ideal, its powers need not form a neighborhood basis of zero, and no particular ideal is singled out. We need a notion P that characterizes exactly which ideals of A can serve as controlling ideals for the topology, so that arguments run for any admissible choice give choice-independent results. Identify the step of the completion argument that uses only the property of the chosen ideal that we need, and determine which other ideals share that property.",
+ "forbidden_terms": [
+  "definition ideal",
+  "idéal de définition",
+  "ideal of definition",
+  "open ideal",
+  "definition",
+  "idéal ouvert"
+ ],
+ "reference": "Let A be a linearly topologized ring. An ideal I of A is a definition ideal if I is open in A and, for every neighborhood V of 0 in A, there exists n ≥ 0 such that I^n ⊂ V, so that the powers of I tend to 0.",
+ "examples": [
+  "pZ_p in the p-adic integers Z_p, with the p-adic topology.",
+  "(p^2) in Z_p, which is open and whose powers shrink to 0, giving the same topology as pZ_p.",
+  "(x_1,...,x_n) in the power series ring k[[x_1,...,x_n]], with the adic topology.",
+  "The zero ideal of a discrete ring A: it is open because every subset is open, and I^n = 0 lies in every neighborhood of 0."
+ ],
+ "nonexamples": [
+  "The unit ideal A of any nonzero discrete ring: it is open, but A^n = A is not contained in the neighborhood {0}.",
+  "(x) in k[x] with the discrete topology: it is open, but (x)^n is not contained in {0}.",
+  "The zero ideal of Q_p: its powers shrink to 0, but {0} is not open in Q_p."
+ ],
+ "old_notion": "An ideal I whose powers I^n form a fundamental system of neighborhoods of 0 (the I-adic topology), which fixes one canonical ideal rather than allowing any admissible choice.",
+ "leak": []
+}

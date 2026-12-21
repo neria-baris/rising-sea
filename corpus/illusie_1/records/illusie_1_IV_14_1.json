@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_14#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 111,
+ "term": "T-système inductif local d'objets de C indexé par I",
+ "move": "Let the indexing category of a limit vary over the base, so that a pointwise approximation theorem holds when choices exist only locally.",
+ "guiding_question": "My approximation argument chooses things that exist only locally: can the index of the approximation itself be made a sheaf of categories?",
+ "situation": "Lazard's theorem over an ordinary ring shows that every flat module is a filtered colimit of finite free modules. Over a topos, one wants the analogous approximation for flat objects, because the derived functors under study must be computed on flat resolutions. The obstacle is that free approximations exist only over members of a covering, so no single global colimit is available, and the topos has too few projectives for the module-theoretic argument to apply directly. One is trying to prove that applying a non-additive functor to a bounded-above acyclic flat complex gives an invariant answer, reducing the statement to the contractible case. What is missing is a notion P that lets the indexing shape of the approximation vary with the base, so that each local map from a finitely presented object into a flat object factors through a finite free one. Once a notion P of this kind is available, the approximation argument should yield the invariance statement in the topos setting, and the computation can proceed as in the module case.",
+ "forbidden_terms": [
+  "inductive local system",
+  "système inductif local",
+  "local system",
+  "locally filtrant",
+  "catégorie localement filtrante",
+  "T_0-functor"
+ ],
+ "reference": "For a topos T, a locally filtrant T-category I and a category C over T, a T-inductive local system indexed by I is a T_0-functor from I to C, that is, a functor compatible with the structure of both categories over T. Here 'locally filtrant' means that the filtrant conditions hold locally on T, not globally.",
+ "examples": [
+  "A filtrant poset of finite subsets of a set, regarded as a constant T-category, with a directed system of abelian sheaves on T as the functor to C.",
+  "A T-category indexed by a covering of T, with each index sent to a finite free sheaf over the corresponding member of the covering.",
+  "The Čech-type T-category of local sections of a sheaf, mapped to the category of abelian sheaves on T.",
+  "An inductive system of sheaves on T whose index is filtrant over each member of a covering, with a structure functor compatible with the maps over T."
+ ],
+ "nonexamples": [
+  "A span diagram (two arrows out of one object with no common target) in the category of sheaves: the index is not filtrant on any member of a covering.",
+  "A filtrant poset mapped to a category over T by a functor that does not respect the structure over T, so it fails the T_0 compatibility.",
+  "A filtrant poset whose filtrant condition fails on every member of a covering, so it is not locally filtrant over T."
+ ],
+ "old_notion": "An ordinary filtrant diagram in C indexed by a filtrant category, with no dependence on the base topos.",
+ "leak": []
+}

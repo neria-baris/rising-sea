@@ -1,0 +1,316 @@
+{
+ "dates": [
+  {
+   "item": "Hodge I (the 'yoga' of weights and mixed Hodge structures) was presented at the ICM in Nice, September 1970, and published in the Actes in 1971.",
+   "source": "cited"
+  },
+  {
+   "item": "Hodge II (mixed Hodge theory of smooth, not necessarily complete varieties; §§1-4, whose numbering III continues) appeared in Publ. Math. IHES 40, 1971.",
+   "source": "cited"
+  },
+  {
+   "item": "Hodge III was developed c. 1970-1971, right after II. The manuscript was received 2 March 1972 and published in Publ. Math. IHES 44, 1974, pp. 5-77.",
+   "source": "cited"
+  },
+  {
+   "item": "The underlying cohomological-descent machinery goes back to the hypercoverings of SGA 4 (Bois-Marie seminar 1963-64). SGA 4 V bis was written by B. Saint-Donat from Deligne's notes c. 1970-72 and announced as 'à paraître' in LNM; SGA 4 vol. 2 appeared as LNM 270 in 1972.",
+   "source": "cited (SGA 4 V bis) / period knowledge (dates)"
+  },
+  {
+   "item": "The simplicial background is drawn from the Strasbourg homotopy seminar 1963/64 and from Gabriel-Zisman (1967).",
+   "source": "cited (in text)"
+  },
+  {
+   "item": "Contemporaneous work: Deligne's 'La conjecture de Weil I' (Publ. IHES 43, 1974, written 1973) came just after the submission of III. The weight philosophy shared by both was already formulated by 1970.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Hodge II: the definition of mixed Hodge structure (2.3.1), with W increasing and defined over Q and F decreasing over C. Also the abelianness of the category and the strict compatibility of morphisms with W and F (2.3.5), the logarithmic de Rham complex Ω_X(log D) with its weight filtration (§3), and the lemma of the two filtrations (§1.3). III re-proves that lemma more simply in §7.2.",
+   "source": "cited"
+  },
+  {
+   "item": "Deligne 1968, 'Théorème de Lefschetz et critères de dégénérescence de suites spectrales': degeneration of spectral sequences via Hodge/Lefschetz arguments and the décalage/filtration formalism used in degeneration proofs.",
+   "source": "cited"
+  },
+  {
+   "item": "Classical Hodge theory of compact Kähler and smooth projective varieties: harmonic forms, the Hodge decomposition, and E1-degeneration of the Hodge-to-de Rham spectral sequence. This is the input applied to each X_n of a simplicial resolution.",
+   "source": "period knowledge (assumed throughout; the text says 'théorie de Hodge classique')"
+  },
+  {
+   "item": "Serre's GAGA: comparison of algebraic and analytic coherent cohomology, needed to put the Hodge filtration on algebraic de Rham complexes of proper schemes.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'On the de Rham cohomology of algebraic varieties' (1966): algebraic de Rham cohomology computes H*(X^an, C) for smooth X, via meromorphic forms and log poles.",
+   "source": "cited"
+  },
+  {
+   "item": "Bloom-Herrera (1969): de Rham cohomology of singular analytic spaces. This is a pre-simplicial attempt at a de Rham model for singular spaces.",
+   "source": "cited"
+  },
+  {
+   "item": "Hironaka's resolution of singularities in characteristic 0 (1964), including embedded resolution and normal-crossings compactification. It is what allows building proper smooth simplicial hypercoverings with normal-crossings boundary.",
+   "source": "period knowledge (used explicitly in the introduction but not in the bibliography)"
+  },
+  {
+   "item": "Hypercoverings and cohomological descent: Verdier's hypercoverings (SGA 4 V) and the theory of cohomological descent for proper hypercoverings in topoi (SGA 4 V bis, Saint-Donat after Deligne). §§5-6 summarize this without proofs.",
+   "source": "cited"
+  },
+  {
+   "item": "Simplicial homotopy theory: the simplicial category Δ, simplicial spaces and their geometric realizations, from Gabriel-Zisman and the Strasbourg seminar 63/64.",
+   "source": "cited (in text)"
+  },
+  {
+   "item": "Segal, 'Classifying spaces and spectral sequences' (1968): the simplicial space model of BG as the nerve of a group or topological category, with the associated spectral sequences. It underlies §6.1 and §9.1.",
+   "source": "cited"
+  },
+  {
+   "item": "Quillen, 'Notes on the homology of commutative rings' (MIT 1968): simplicial resolutions, Dold-Kan, and homotopical algebra used to manipulate simplicial objects.",
+   "source": "cited"
+  },
+  {
+   "item": "Verdier's derived categories and triangulated categories (thesis 1963/67; SGA 4½ C.D. later), with spectral sequences in the Cartan-Eilenberg/Godement style.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Illusie's filtered derived categories (Complexe cotangent et déformations I, LNM 239, 1971). §7.1 recasts earlier results in this language.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Leray spectral sequences and sheaf cohomology on simplicial spaces; Godement's resolutions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Blanchard (1956): Kähler fibrations and holomorphic group actions, including degeneration of the Leray spectral sequence. It is compared with the weight-theoretic factorization H*(X) → H*(X)⊗H°(G) proved in §9.1.",
+   "source": "cited"
+  },
+  {
+   "item": "Griffiths' theory of periods and variations of Hodge structure (Bull. AMS 1970), including the notion of polarizable VHS used in the closing conjecture.",
+   "source": "cited"
+  },
+  {
+   "item": "Griffiths, 'On the periods of certain rational integrals' (Annals 1969): Hodge filtration of smooth hypersurfaces via pole order. It is reworked in §9.2.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Le groupe de Brauer III': cohomology with supports, purity and comparison facts from Dix exposés. Its precise use is not visible in the opening pages.",
+   "source": "cited"
+  },
+  {
+   "item": "Biextensions (Grothendieck, SGA 7 I, exposés VII-VIII), used in §10.2 to relate 1-motives to biextensions.",
+   "source": "cited (SGA 7 I in the Sigles) / period knowledge (exposé numbers)"
+  },
+  {
+   "item": "Generalized Jacobians and Albanese/Picard varieties of non-complete or singular curves (Rosenlicht; Serre, 'Groupes algébriques et corps de classes'). Semi-abelian varieties and Chevalley's structure theorem also belong here. This is the algebraic side of §10.3.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lefschetz, L'analysis situs (1924), and Picard-Simart (1895-1906): classical topology of algebraic surfaces and Picard's theorem on integrals of the second kind, 'translated' in §10.4.",
+   "source": "cited"
+  },
+  {
+   "item": "Katz's interpretation of the complete/smooth Hodge-number duality via Alexander duality for a complete subscheme of a smooth complete scheme.",
+   "source": "cited (in text, attributed to N. Katz)"
+  },
+  {
+   "item": "Cohomology of compact Lie groups and of BG: Hopf's theorem, Borel's computations, Chern-Weil theory. It is used in §9.1 to compute the MHS of BG and G for G linear.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's theory of motives and the standard conjectures, as the conceptual horizon behind 'yoga' and the term '1-motif'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Mumford's and Raynaud's work on degenerating abelian varieties (c. 1970-72), in which semi-abelian varieties and lattice data appear, close in spirit to 1-motives.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Extending Hodge theory from smooth complete varieties (classical) and smooth non-complete ones (Hodge II) to arbitrary separated schemes of finite type over C, including singular and open ones.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "The weight yoga of Hodge I: the cohomology of any variety should carry a weight filtration mirroring Frobenius weights in l-adic cohomology, as predicted by the Weil conjectures. The constraints on Hodge numbers in §8.2 are the Hodge analogue of Weil-type weight bounds.",
+   "source": "cited (Hodge I) / period knowledge (Weil-conjecture link)"
+  },
+  {
+   "item": "Grothendieck's program of motives, extended to mixed motives: a mixed Hodge structure is a candidate realization of a mixed motive. 1-motives (§10) are the first concrete instance of mixed motives, made from lattices, tori and abelian varieties.",
+   "source": "period knowledge (the term '1-motif' signals it)"
+  },
+  {
+   "item": "Obtaining topological consequences independent of Hodge theory, such as corollaries (8.2.5)-(8.2.8) and the factorization theorem for actions of linear groups, from functoriality and strictness of weights.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Making relative cohomology and cohomology of classifying spaces BG accessible to Hodge theory, by treating them as cohomology of simplicial schemes.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Understanding H^1 of singular or open curves algebraically, through generalized Jacobians and 1-motives, and recovering classical results of Picard.",
+   "source": "cited (§10 headings)"
+  },
+  {
+   "item": "The relative theory (Rf_*) and non-constant coefficients: the conjecture that cohomology with values in a polarizable VHS carries a natural MHS, proved by Deligne only for X complete.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Griffiths' program on periods and VHS, and Lefschetz-style topology of algebraic varieties, including local and global invariant cycle questions.",
+   "source": "cited (Griffiths) / period knowledge (invariant cycles)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Hodge weights versus Frobenius weights. The MHS on complex varieties is the analogue of the weight filtration on l-adic cohomology over finite fields, the two being realizations of the same motivic weights.",
+   "source": "cited (Hodge I yoga) / period knowledge"
+  },
+  {
+   "item": "Resolution versus Mayer-Vietoris and Čech. Replacing a singular X by a proper hypercovering of smooth projective schemes is the algebraic analogue of computing cohomology by Čech/Mayer-Vietoris over a cover, with proper surjections playing the role of open covers.",
+   "source": "cited (§§5-6, SGA 4 V bis) / period knowledge (framing)"
+  },
+  {
+   "item": "Simplicial spaces versus topological spaces. A simplicial scheme is a 'space' through its geometric realization, as in Segal's classifying spaces. BG of a Lie group is the realization of the nerve of an algebraic group.",
+   "source": "cited (Segal, Strasbourg seminar)"
+  },
+  {
+   "item": "Complete versus smooth duality. The Hodge-number bounds p+q ≤ n for complete and p+q ≥ n for smooth are exchanged by Alexander/Poincaré duality, following Katz.",
+   "source": "cited (in text)"
+  },
+  {
+   "item": "Algebraic versus analytic de Rham (GAGA, Grothendieck 1966). Holomorphic forms with log poles compute the topology of open varieties.",
+   "source": "cited"
+  },
+  {
+   "item": "Abelian varieties versus Hodge structures of type {(-1,0),(0,-1)}, extended to 1-motives versus MHS of type {(-1,-1),(-1,0),(0,-1),(0,0)}. The Riemann-style equivalence between polarizable weight -1 HS and abelian varieties is extended to the mixed setting.",
+   "source": "cited (§10, III.0.5) / period knowledge (Riemann's theorem)"
+  },
+  {
+   "item": "Number fields versus function fields, and l-adic versus Hodge realizations: one 'motivic' object with several realizations, the theme of Grothendieck's motives.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Classical integrals of the second kind and periods (Picard, Lefschetz) versus modern Hodge filtration and extensions.",
+   "source": "cited"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Cubical hyperresolutions and the extension criterion (Guillén, Navarro Aznar, Pascual, Puerta).",
+   "appeared": "1988 (LNM 1335) and Navarro-Guillén 2002 (Publ. IHES 95)",
+   "reveals": "Why simplicial resolutions give well-defined, functorial MHS: any functor on smooth projective varieties satisfying descent for blow-up (acyclic) squares extends uniquely to all varieties. Deligne's construction becomes a universal descent/extension tool, also applied to weight complexes, K-theory and Chow motives."
+  },
+  {
+   "item": "Voevodsky's h-topology and cdh-descent; cohomology as a sheaf on the h-site.",
+   "appeared": "1996 (Selecta), and later Bhatt-Scholze-style descent",
+   "reveals": "Proper hypercoverings work because Betti and de Rham cohomology satisfy descent for the h-topology, generated by proper surjections and open covers. Resolution then shows smooth projective schemes generate the h-site. Tool: define an invariant on smooth projective varieties and extend it by h-sheafification or Kan extension."
+  },
+  {
+   "item": "Gillet-Soulé weight complexes; Bondarko's weight structures.",
+   "appeared": "1996 (Crelle); 2010 onward",
+   "reveals": "W is the shadow of a canonical 'weight complex' of Chow motives attached to any variety. W exists because the category of varieties is generated by smooth projective ones up to descent, and weights are the t-structure-like data (weight structure) on motives."
+  },
+  {
+   "item": "Beilinson: D^b(MHS) equals the derived category of mixed Hodge complexes; absolute Hodge cohomology and Deligne cohomology.",
+   "appeared": "1986 ('Notes on absolute Hodge cohomology')",
+   "reveals": "Mixed Hodge complexes (§8.1) are exactly objects of the derived category of MHS. Strictness (2.3.5) and the two-filtrations lemma are what make this derived category behave well. Ext groups of MHS become regulator targets."
+  },
+  {
+   "item": "M. Saito's mixed Hodge modules.",
+   "appeared": "1988-1990 (Publ. RIMS)",
+   "reveals": "Proves the closing conjecture of III, giving MHS on cohomology with VHS coefficients, and the full relative theory with six functors. It shows the absolute constant-coefficient theory is the pushforward to a point of a sheaf-theoretic weight theory analogous to BBD's l-adic perverse weights."
+  },
+  {
+   "item": "Beilinson-Bernstein-Deligne-Gabber, perverse sheaves and the decomposition theorem.",
+   "appeared": "1982 (Astérisque 100); Hodge-theoretic proof by de Cataldo-Migliorini 2005",
+   "reveals": "Weights explain the purity and decomposition phenomena hinted at by the corollaries (8.2.5)-(8.2.8). The bound 'smooth ⇒ weights ≥ n, complete ⇒ weights ≤ n' is the absolute shadow of how f_! and f_* shift weights."
+  },
+  {
+   "item": "Filtered derived categories as quasi-coherent sheaves on A^1/G_m (Rees construction); Hodge stacks and the filtered circle (Simpson; Moulinos-Robalo-Toën; Bhatt-Lurie).",
+   "appeared": "1990s-2020s",
+   "reveals": "Filtrations W and F are G_m-equivariant deformations. Strictness corresponds to flatness over A^1/G_m, and Deligne's décalage and two-filtrations lemma are base-change statements. Tool: define a filtration by finding the correct degeneration (to the normal cone, or to graded)."
+  },
+  {
+   "item": "Tannakian formalism for MHS: the Mumford-Tate group and the motivic Galois group; Nori motives and Hodge realization (Huber, Müller-Stach).",
+   "appeared": "Deligne-Milne 1982; Nori c. 2000; Huber-Müller-Stach 2017",
+   "reveals": "Functoriality plus strictness makes MHS a neutral Tannakian category, the expected Hodge realization of mixed motives. Deligne's construction is the realization of Nori or Voevodsky motives of arbitrary varieties."
+  },
+  {
+   "item": "1-motives and their Hodge/l-adic/de Rham realizations; Deligne's conjecture that all MHS of level ≤ 1 in H^n come from 1-motives (Barbieri-Viale, Rosenschon, Saito); Laumon's generalized 1-motives; Barbieri-Viale-Kahn derived Albanese.",
+   "appeared": "2003 (Annals), 1996, 2016",
+   "reveals": "§10 is the first full case of mixed motives, a fully faithful 'Riemann theorem' for level ≤ 1. Biextensions (§10.2) are the motivic incarnation of the bilinear Ext data in MHS. Tool: describe a mixed category through its graded pieces and extension data."
+  },
+  {
+   "item": "Stacks and equivariant Hodge theory: cohomology of BG as the cohomology of the quotient stack; MHS on Artin stacks via simplicial presentations (Totaro, Joshua; motivic BG).",
+   "appeared": "1990s-2010s",
+   "reveals": "Deligne's use of simplicial schemes for BG is precisely a presentation of the stack BG. Simplicial schemes with descent are stacks avant la lettre, so the MHS on H*(BG) is the MHS of a stack."
+  },
+  {
+   "item": "Morgan, Hain, Navarro Aznar: mixed Hodge structures on rational homotopy types; Simpson's nonabelian Hodge theory.",
+   "appeared": "1978 (Publ. IHES 48); 1987; 1992",
+   "reveals": "Mixed Hodge complexes can be upgraded to mixed Hodge diagrams of cdgas, because the simplicial construction works at the cochain level. This gives formality and weight constraints on π_1 and homotopy groups, and shows the method is cochain-level rather than merely cohomological."
+  },
+  {
+   "item": "Carlson's extensions of MHS, normal functions and Deligne cohomology.",
+   "appeared": "1980",
+   "reveals": "Ext^1 in MHS is a generalized intermediate Jacobian, explaining why level ≤ 1 MHS correspond to geometric objects (1-motives). Extension classes are a reusable source of algebraic invariants."
+  },
+  {
+   "item": "Limit and logarithmic MHS (Steenbrink, Schmid, Kato-Nakayama log geometry, Kato-Usui).",
+   "appeared": "1973-76; 1999; 2009",
+   "reveals": "The log de Rham complex with weight filtration from Hodge II, together with simplicial normal-crossing data, extends to degenerations. Log structures encode the 'missing boundary', so normal crossings are the right local model for weights."
+  },
+  {
+   "item": "p-adic Hodge theory and Hyodo-Kato/rigid cohomology weight filtrations; condensed and analytic stack approaches to de Rham and Betti realizations.",
+   "appeared": "1980s-2020s",
+   "reveals": "The weight formalism of III is realization-independent. Proper descent plus a pure theory on smooth projective varieties produces mixed theories in any cohomology satisfying h-descent, now including p-adic and condensed settings."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Deligne, Théorie de Hodge I (ICM Nice 1970): the yoga of weights.",
+   "source": "cited"
+  },
+  {
+   "item": "Deligne, Théorie de Hodge II (Publ. IHES 40, 1971): §§1-4, MHS, the log complex and the two-filtrations lemma, all used essentially from §7 on.",
+   "source": "cited"
+  },
+  {
+   "item": "Deligne, Théorème de Lefschetz et critères de dégénérescence de suites spectrales (Publ. IHES 35, 1968).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4 (Artin-Grothendieck-Verdier, 1963-64): topoi, hypercoverings (exp. V), and V bis on cohomological descent (Saint-Donat after Deligne).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 7 I (Grothendieck, 1967-69): biextensions and monodromy.",
+   "source": "cited (Sigles)"
+  },
+  {
+   "item": "SGA 1, 3, 6 and SGA 2, as listed in the Sigles as background references.",
+   "source": "cited (Sigles)"
+  },
+  {
+   "item": "Grothendieck, On the de Rham cohomology of algebraic varieties (Publ. IHES 29, 1966).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Le groupe de Brauer III, in Dix exposés sur la cohomologie des schémas (1968).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA (schemes of finite type, proper morphisms, constructibility).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Verdier's derived categories (thesis), and Illusie's filtered derived categories in Complexe cotangent et déformations I (LNM 239, 1971).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's unpublished program of motives and the standard conjectures (c. 1964-69).",
+   "source": "period knowledge"
+  }
+ ]
+}

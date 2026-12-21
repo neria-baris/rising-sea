@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.17070_part_02#2",
+ "work": "arxiv_2610.17070",
+ "author": "grothendieck",
+ "group": "arxiv_2610.17070_part",
+ "page": 9,
+ "term": "relation cycle",
+ "move": "Group local constraints into maximal symmetric blocks on disjoint pieces, each described by a few numerical parameters.",
+ "guiding_question": "Do my constraints assemble into independent, rotation-symmetric blocks whose few parameters decide the property I care about?",
+ "situation": "Monomial algebras, presented by a quiver together with a set of paths declared to be zero, are well understood when the zero relations are few and local. Their global shape, however, is hard to read off from a list of forbidden paths. We study the monomial 1-Iwanaga-Gorenstein algebras. The selfinjective Nakayama algebras serve as a model example: each vertex lies on a single oriented cycle, and the vanishing paths have a fixed length along that cycle. The goal is to describe all monomial algebras of this homological type, meaning the normal form forced by the Gorenstein condition, before deciding which of them enjoy a symmetry property. What is missing is a notion P that partitions the zero relations into independent pieces supported on disjoint sets of arrows, each piece self-similar under going around its cycle, so that the whole algebra is determined by finitely many parameters attached to these pieces. Existing descriptions treat examples one at a time, and no systematic invariant of this kind is available. One aims to show that the Gorenstein property is equivalent to a condition on each piece of such a decomposition, and to identify the extra constraint on the parameters that the symmetry property requires.",
+ "forbidden_terms": [
+  "relation cycle",
+  "cycle de relations",
+  "relation length",
+  "relation set",
+  "rotation-invariant",
+  "rotation orbit"
+ ],
+ "reference": "A cycle C = a_m ... a_1 of length m >= 1 whose arrows a_1, ..., a_m are pairwise different is a relation cycle of relation length r if every subpath of length r of C^r, the r-fold concatenation of C, lies in the minimal relation set R of the bound quiver. Here C^r is read as a path, and its length-r subpaths are the consecutive windows of that path.",
+ "examples": [
+  "A loop h with relation h^r in R: m = 1, and the only length-r subpath of C^r = h^r is h^r itself.",
+  "Two arrows a: 1 to 2 and b: 2 to 1 with ab = ba = 0 in R: m = 2, r = 2, and every length-2 window of abab lies in R.",
+  "An oriented 3-cycle with all length-2 paths zero: m = 3, r = 2, and every length-2 window of C^2 is a path of length 2 around the cycle, all of which lie in R.",
+  "A loop h with h^2 = 0 as the only relation, with r = 2 and m = 1: its single arrow is distinct, and h^2 lies in R."
+ ],
+ "nonexamples": [
+  "The two-cycle a, b with ab = 0 in R but ba not in R: the length-2 window ba of C^2 is missing from R.",
+  "The sequence h, h of a single loop repeated twice with h^2 = 0 in R: the arrows are not pairwise different, so condition (i) fails.",
+  "An oriented 3-cycle with only one of its three length-2 paths zero: two length-2 windows of C^2 are not in R."
+ ],
+ "old_notion": "",
+ "leak": []
+}

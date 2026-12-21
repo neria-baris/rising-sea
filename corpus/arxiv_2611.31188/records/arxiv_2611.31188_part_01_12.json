@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.31188_part_01#12",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 8,
+ "term": "crossing and reinforced crossing for a left order",
+ "move": "Recast the failure of a property as an explicit finite configuration that can be iterated.",
+ "guiding_question": "When my good property fails, what concrete configuration witnesses the failure, and what can I build by repeating it?",
+ "situation": "Let (Γ, ⪯) be a left-ordered group, acting on the real line by order-preserving maps in the standard way. It is known that Conrad's condition separates the Conradian left orders from the non-Conradian ones, and that failing it is witnessed by an infinite family of inequalities for a single pair of elements, which carries no geometric content. The model example is ping-pong: two increasing maps f and g whose attracting behaviour on an interval (u,v) is such that high powers of f and of g carry (u,v) into two disjoint subintervals, which is the standard source of free subsemigroups. The goal is to convert a failure of the order-theoretic property into a configuration in the action that can be repeated, and from it to extract free subsemigroups whose generators have prescribed positions relative to a chosen point w in (u,v). Concretely, one wants a notion P on tuples of elements of Γ together with points u, v, w such that P holds in the non-Conradian situation, that P is strong enough that high powers of the generators keep the orbit of w inside (u,v), and that P is checkable from the order alone. What is missing is a precise formulation of P that (i) is implied by the failure of Conrad's condition after an adjustment, (ii) carries the attracting and repelling information needed for ping-pong, and (iii) supplies the inequalities that place the powers of the generators.",
+ "forbidden_terms": [
+  "crossing",
+  "reinforced crossing",
+  "croisement",
+  "croisement renforcé",
+  "crossing for a left order"
+ ],
+ "reference": "A 5-tuple (f, g, u, v, w) of elements of a left-ordered group (Γ, ⪯) is a crossing for (Γ, ⪯) if u ≺ w ≺ v, g^n u ≺ v and f^n v ≻ u for all natural n, and there exist natural numbers M, N with f^N v ≺ w ≺ g^M u. It is a reinforced crossing if, in addition, f u ≻ u and g v ≺ v.",
+ "examples": [
+  "A free group F_2 with a left order realised by a ping-pong action on R, with f and g chosen so that high powers of f and g send an interval (u,v) into disjoint subintervals, and w taken in the middle of (u,v).",
+  "A left-ordered group containing two elements whose attracting fixed points interlace with the repelling fixed points of the other, with u, v, w placed in the overlap region so that all the inequalities hold for every n.",
+  "A reinforced example: the same configuration as above with additionally f u ≻ u and g v ≺ v, which holds when u and v are chosen strictly inside the region moved by f and g respectively.",
+  "A non-Conradian left order on a finitely generated group in which a single pair of elements witnesses the failure, with the inequalities for all n satisfied after the powers N and M are fixed large enough."
+ ],
+ "nonexamples": [
+  "Any tuple in a Conradian left-ordered group: such orders admit no such 5-tuple, so the condition fails for every choice of u, v, w.",
+  "A tuple satisfying u ≺ w ≺ v and the iterated inequalities, but for which no pair of natural numbers M, N gives f^N v ≺ w ≺ g^M u.",
+  "A tuple where the iterated inequalities hold but f u ≻ u fails; it is a crossing candidate that fails the reinforced requirement."
+ ],
+ "old_notion": "Conrad's condition: the order is Conradian, meaning no pair of elements violates the Conrad inequality for all n, which is an infinite family of inequalities for a single pair with no geometric interpretation.",
+ "leak": []
+}

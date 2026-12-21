@@ -1,0 +1,35 @@
+{
+ "id": "ega1_0_24#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 194,
+ "term": "complété de X le long de X' (préschéma formel X/X')",
+ "move": "Replace a neighbourhood that does not exist in the topology by a new space on the same subset whose functions record all orders of approximation.",
+ "guiding_question": "When the topology is too coarse to give small neighbourhoods, can the neighbourhood be encoded in the functions, and do statements about it descend to the original object?",
+ "situation": "Let X be a locally noetherian scheme and X' a closed subset of it, with an ideal J describing the thickening of X' inside X. For each n, the closed subscheme of X defined by the n-th power of J is a finite-order thickening of X', and its coherent sheaves are well understood. Zariski open neighbourhoods of X' are far too large to control the behaviour of coherent sheaves near X', while any single thickening carries only finitely much information. The model case is a variety with a rational point: the local ring at that point records the germ of the variety, and its expansions in local coordinates record the behaviour of functions to every order of vanishing. What one wants is a single object built from X and X' that records all the finite-order thickenings simultaneously, so that the behaviour of the whole neighbourhood can be read from it. A notion P would supply such an object, a canonical comparison morphism to X, and a way to transport coherent data and morphisms back to X. The open question is whether statements proved for P descend to X.",
+ "forbidden_terms": [
+  "completion",
+  "completed",
+  "complété",
+  "complétion",
+  "formal scheme",
+  "préschéma formel",
+  "Spf",
+  "adic"
+ ],
+ "reference": "Let X be a locally noetherian scheme and X' a closed subset with ideal of definition J. The completion of X along X' is the ringed space (X', lim O_X/J^n), with the topology given by the J-adic filtration, and is a formal scheme. When X = Spec A and X' = V(a), it is locally Spf of the a-adic completion of A.",
+ "examples": [
+  "Spec Z along V(p): Spf Z_p, the formal scheme of the p-adic integers.",
+  "Spec k[x] along V(x): Spf k[[x]], with the power series ring as its ring of functions.",
+  "The projective line P^1_k along a rational point: a formal scheme whose local ring is k[[t]] for a local coordinate t.",
+  "A proper scheme over Z_p along its special fibre: the system of its reductions modulo p^n, assembled into one object."
+ ],
+ "nonexamples": [
+  "A Zariski open subscheme U of Spec k[x] containing V(x): an ordinary scheme, with no passage to a limit over thickenings.",
+  "The thickening V(x^2) in Spec k[x]: a single finite-order neighbourhood, with no system over all n.",
+  "The localization k[x]_(x) at the origin: a local scheme whose ring is not complete for the ideal (x)."
+ ],
+ "old_notion": "Zariski's formal functions: compatible systems of coherent data on the thickenings of X', without a formal scheme structure on the limit.",
+ "leak": []
+}

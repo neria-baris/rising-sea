@@ -1,0 +1,192 @@
+{
+ "moves": [
+  {
+   "name": "Keep the equivalences as data",
+   "trigger": "A simplification that identified equivalent things, truncated to classes or imposed strict equalities now gives wrong answers, or cannot model known examples. The discarded self-symmetries or higher comparisons are what the argument needs. Basis: stated for the loss of automorphisms and of higher homotopy; inferred for weakening strict identities.",
+   "guiding_question": "Where did I pass to equivalence classes or demand strict equality, and does my argument need exactly what that threw away?",
+   "template": "A quotient, truncation or strict structure that loses information -> an object that retains the identifications, the identifications between them, and so on as far as the known examples require.",
+   "how": "Coarse moduli destroy automorphism groups that belong to the fundamental group, so the multiplicity keeps them. Isotopy categories keep only connected components, so the infinity-isotopic version keeps the whole homotopy type. Strict higher groupoids model too few homotopy types, which motivates a broader notion. This puts the missing structure inside the object. The higher-groupoid case was a programme, not a finished theory.",
+   "modern_lens": "Higher category theory and higher stacks: classifying objects take values in spaces rather than sets, and strict laws become coherent data (Toën-Vezzosi, Lurie).",
+   "evidence": [
+    "esquisse_part_01#1",
+    "esquisse_part_04#7",
+    "esquisse_part_05#1"
+   ]
+  },
+  {
+   "name": "Invert the invisible differences",
+   "trigger": "A construction is not well defined, or an invariant cannot recover its object, because the chosen notion of sameness is finer than what the construction or invariant can detect. Basis: stated for isotopy categories and localisation; shown for compactification pairs.",
+   "guiding_question": "Which differences between my objects or maps can my construction not see, and what happens if I declare them equalities or isomorphisms?",
+   "template": "A category with choice-dependent constructions -> the same data with deformations identified, or a specified class of maps made invertible, so the construction becomes canonical.",
+   "how": "Deformation-equivalent maps are identified, so tubular-neighbourhood choices become harmless. Compactification pairs related by suitable maps define one space. Universal homeomorphisms are inverted so that a scheme can be hoped to be reconstructed from its topos. This pulls against 'Keep the equivalences as data'. The audit of the space of choices says when coarsening is safe.",
+   "modern_lens": "Localisation of categories and passage to the homotopy category. The higher version inverts maps without collapsing the space of morphisms.",
+   "evidence": [
+    "esquisse_part_03#5",
+    "esquisse_part_04#5",
+    "esquisse_part_06#1"
+   ]
+  },
+  {
+   "name": "Audit the space of choices",
+   "trigger": "A construction depends on auxiliary choices and it is unclear whether the dependence is harmful. A plain canonical/non-canonical dichotomy misclassifies cases. Basis: the principle is stated; the inadequacy of the dichotomy is inferred.",
+   "guiding_question": "What is the space of all the choices I made: is it contractible, and if not, at which level does it have nontrivial structure?",
+   "template": "A choice-dependent construction -> the homotopy type of its choice space -> either effective uniqueness or the exact level of higher data that must be carried.",
+   "how": "Contractible choice spaces make the apparent defect of canonicity harmless. This decides, case by case, whether connected components suffice or a two-level or higher structure is needed. It arbitrates between coarsening sameness and retaining equivalences, so work is spent only where ambiguity is real.",
+   "modern_lens": "In infinity-category theory, uniqueness means a contractible space of choices, which underlies universal properties and coherence.",
+   "evidence": [
+    "esquisse_part_04#6",
+    "esquisse_part_04#7",
+    "esquisse_part_03#5"
+   ]
+  },
+  {
+   "name": "Symmetric package instead of one choice",
+   "trigger": "An invariant requires picking one point or presentation that the relevant symmetries and operations do not preserve, so their action is defined only up to ambiguity and cannot be read off. Basis: stated for the base-point package; inferred for the reconstruction of why the tower needs it.",
+   "guiding_question": "Which arbitrary choice in my invariant is moved by the symmetries I care about, and can I keep a whole invariant set of choices at once?",
+   "template": "An invariant based at one chosen point -> an invariant based on a symmetry-stable set of points, with the comparison paths between them.",
+   "how": "Single-base-point groups become groupoids on a package of points. Surfaces with holes supply pieces with a symmetry-stable cell decomposition, hence concrete base points and elementary paths. Gluing statements become more elegant and the Galois action is meant to become legible on generators and relations.",
+   "modern_lens": "Tangential base points at the boundary of a compactification (Deligne 1989) provide Galois-stable choices. Parenthesised base points make these groupoids an operad.",
+   "evidence": [
+    "esquisse_part_01#2",
+    "esquisse_part_01#6",
+    "esquisse_part_01#5"
+   ]
+  },
+  {
+   "name": "Constrain through the whole tower",
+   "trigger": "A hidden symmetry group is studied through its action on one object, and the known conditions on that action are necessary but probably not sufficient. Related objects with natural operations between them are available. Basis: shown for the system and its operations; inferred that one object gives too few constraints.",
+   "guiding_question": "What other objects and natural operations must my symmetry respect, how are they graded by complexity, and do the lowest levels generate all the constraints?",
+   "template": "One object with a symmetry action -> a graded family with gluing and forgetting maps; the symmetry is what preserves all of it, checked on low levels.",
+   "how": "The moduli spaces are linked by operations reflecting cutting and gluing of surfaces. Grading by modular dimension leads to the expectation that the first two floors determine everything, with pieces assembled like building blocks into presentations. This turns an unbounded set of conditions into a finite-looking core. In the text it is an expectation, not a theorem. It composes with 'Symmetric package instead of one choice'.",
+   "modern_lens": "The Grothendieck-Teichmüller group (Drinfeld, Ihara) makes this precise through low-level relations; operadically it is the automorphism group of a completed little-disks operad (Horel; Boavida-Horel-Robertson).",
+   "evidence": [
+    "esquisse_part_01#3",
+    "esquisse_part_01#4",
+    "esquisse_part_01#5",
+    "esquisse_part_01#2"
+   ]
+  },
+  {
+   "name": "Pieces plus explicit gluing data",
+   "trigger": "A stratified or composite object is too entangled to treat whole, and listing its parts with an order or pairwise relations does not allow it to be rebuilt. Basis: stated or shown for the gluing data; the insufficiency of pairwise data is stated for the junction spaces.",
+   "guiding_question": "What exactly do I need to reassemble my object from its simple parts, on pairs of parts and then on triples?",
+   "template": "A composite object -> simple pieces, boundary or link objects with maps to them, and composition data on higher overlaps, such that the whole is their amalgam.",
+   "how": "A pair (space, subspace) is replaced by (complement, subspace, boundary fibration) and recovered by gluing. Gluing fibres record how two strata attach. Junction spaces supply triple-overlap data, and the whole is then organised as a category-like structure with composition in place of a mere order. The same dévissage is transported to topoi.",
+   "modern_lens": "",
+   "evidence": [
+    "esquisse_part_03#6",
+    "esquisse_part_06#3",
+    "esquisse_part_06#4",
+    "esquisse_part_06#5",
+    "esquisse_part_04#4"
+   ]
+  },
+  {
+   "name": "Universal operator group",
+   "trigger": "Each object of a class carries its own incidence or local description, yet the same elementary moves with the same relations act on all of them. Basis: stated that a precise dictionary was missing; inferred for how the universal group was found.",
+   "guiding_question": "Which elementary moves act on every object of my class, what universal group do they generate, and which objects are its most symmetric quotients?",
+   "template": "A class of geometric or structured objects -> sets with an action of one universal group; symmetry types become normal quotients and imposed relations.",
+   "how": "First specialise to objects whose complementary pieces are trivial, so only finite incidence data remain. Flags then form a set acted on by the cartographic group. Regular maps are those corresponding to Galois coverings, and fixing vertex and face orders (p,q) gives a unique simply connected regular map. Classification becomes algebra of one group.",
+   "modern_lens": "Reconstruction as a category of G-sets in the style of Galois categories; dessins d'enfants and normal subgroups of triangle groups.",
+   "evidence": [
+    "esquisse_part_02#1",
+    "esquisse_part_02#2",
+    "esquisse_part_02#6",
+    "esquisse_part_02#7"
+   ]
+  },
+  {
+   "name": "Construct the universal specimen",
+   "trigger": "Examples are treated type by type and case by case, with coordinate choices and delicate side questions, although their formulas or constructions share one shape. Basis: stated that rigidification removes the rationality questions; inferred for the route to the universal formulas.",
+   "guiding_question": "After fixing enough data to remove all ambiguity, what parameters or constraints remain, and is there one object from which every example is a specialisation or quotient?",
+   "template": "A family of examples -> rigidify with a marking, turn the remaining invariants into parameters (or impose no extra relations) -> one universal object; examples arise by specialisation.",
+   "how": "Pinning a flag gives universal reflection formulas in n numbers, which become indeterminates. Allowing pseudo-reflections and one more invariant per generator absorbs the complex polyhedra into the same construction. For maps, a universal oriented map and the simply connected maps of each type play the same role on the discrete side. Questions about all examples become questions about one object.",
+   "modern_lens": "Representability of a rigidified moduli problem with a universal family; universal covers.",
+   "evidence": [
+    "esquisse_part_03#3",
+    "esquisse_part_03#4",
+    "esquisse_part_02#3",
+    "esquisse_part_02#7"
+   ]
+  },
+  {
+   "name": "Exact dictionary to import structure",
+   "trigger": "The structure or theory needed lives in one world while the objects of interest, or the working construction, live in another, and only a vague or one-context correspondence links them. Basis: stated for tubular neighbourhoods and the map dictionary.",
+   "guiding_question": "What common language or exact equivalence would let my objects inherit the tools or symmetries of another field?",
+   "template": "Objects in world A and structure in world B -> an intermediate formal description valid in both -> equivalence or comparison -> B's structure now acts on A's objects.",
+   "how": "Maps become sets with a group action, the group is recognised as a quotient of a fundamental group, and finite oriented maps become curves over algebraic numbers on which Galois acts. A topological dévissage with no Galois action is restated for topoi so that it applies arithmetically. The reconstruction of schemes from topoi is posed in the same spirit. It composes with 'Universal operator group'. The topos foundations were left to be done.",
+   "modern_lens": "Belyi's theorem and dessins d'enfants (Shabat-Voevodsky); oriented fibre products of topoi for tubular neighbourhoods.",
+   "evidence": [
+    "esquisse_part_02#2",
+    "esquisse_part_02#3",
+    "esquisse_part_04#4",
+    "esquisse_part_06#1"
+   ]
+  },
+  {
+   "name": "Free the pattern from its coefficients",
+   "trigger": "A classical object is defined inside one fixed ground domain, although its defining properties use only relations that make sense much more generally. Basis: shown for the use of incidence only; inferred that the classical theory could not change base.",
+   "guiding_question": "Which features of my object survive if I replace the ambient numbers or universe, and what new examples or degeneracies appear when I do?",
+   "template": "An object tied to one ambient domain -> an abstract combinatorial pattern plus its realisations over a variable base.",
+   "how": "Vertices, edges and faces become points, lines and planes over a general ring, so an icosahedron can be specialised to finite fields. Universal parameters supply the realisations, and projective and affine descriptions are related so that exceptional characteristics are treated uniformly. It composes with 'Construct the universal specimen'.",
+   "modern_lens": "Realisation spaces or representation varieties viewed as functors on rings.",
+   "evidence": [
+    "esquisse_part_03#1",
+    "esquisse_part_03#3",
+    "esquisse_part_03#4",
+    "esquisse_part_03#2"
+   ]
+  },
+  {
+   "name": "Record what happens at infinity",
+   "trigger": "An open or affine description loses behaviour at the boundary, so wild or exceptional cases break uniform statements. Basis: stated for both events.",
+   "guiding_question": "What escapes to the edge of my object, and what completion or boundary datum, taken up to natural equivalence, would keep track of it?",
+   "template": "An open object with uncontrolled behaviour -> the object together with a completion class or distinguished boundary datum.",
+   "how": "A globally tame space is a compact pair up to equivalence, which strengthens local triviality and reaches non-proper maps. A projective polyhedron carries a canonical hyperplane at infinity, which makes affine and projective pictures interchangeable even where the centre moves to infinity.",
+   "modern_lens": "Definable spaces and definable analytic geometry in o-minimal settings encode global tameness.",
+   "evidence": [
+    "esquisse_part_04#5",
+    "esquisse_part_03#2"
+   ]
+  },
+  {
+   "name": "Axiomatise by closure properties",
+   "trigger": "The ambient category is so general that wanted statements fail through pathologies, or the neighbouring categories are too rigid; or an informal class such as 'elementary' has no stable definition. Basis: stated for tame spaces; inferred for the gap around elementary functions.",
+   "guiding_question": "Which closure properties of my well-behaved examples do the proofs actually use, and what is the smallest system with those properties containing my basic examples?",
+   "template": "Good examples plus desired operations -> stability axioms -> a variable family of theories, including the smallest one generated by any chosen set.",
+   "how": "Tame spaces keep the properties of semianalytic sets and exclude wild ones. Manifolds are parametrised by a class of admissible functions with more or fewer axioms. Because all axioms are stability conditions, a smallest theory exists for given generators, which defines 'elementary'. Pathologies vanish by construction, although the dévissage theorems were only announced.",
+   "modern_lens": "o-minimal structures (van den Dries and others) and expansions such as the real exponential field (Wilkie).",
+   "evidence": [
+    "esquisse_part_03#7",
+    "esquisse_part_04#8",
+    "esquisse_part_04#9"
+   ]
+  },
+  {
+   "name": "Regrow classical invariants inside the new theory",
+   "trigger": "A newly axiomatised theory with a variable base has no counterpart yet of the basic invariants that a mature neighbouring theory attaches to points and constants. Basis: inferred; the definitions are given with little stated motivation.",
+   "guiding_question": "What does my theory itself count as a constant, and what invariants of a point or element follow relative to that?",
+   "template": "A theory of admissible objects -> its intrinsic base (the admissible points) -> relative invariants of each point, modelled on an established field.",
+   "how": "Admissible points define a subfield of constants. Over it each point gets a residue field and a transcendence degree, and functions of no variables give elementary constants. This carries arithmetic-style invariants into differential geometry by following an existing template. It composes with 'Axiomatise by closure properties'.",
+   "modern_lens": "Periods and exponential periods (Kontsevich-Zagier) as a related study of which constants a given class of operations produces.",
+   "evidence": [
+    "esquisse_part_04#1",
+    "esquisse_part_04#2",
+    "esquisse_part_04#3",
+    "esquisse_part_04#10"
+   ]
+  },
+  {
+   "name": "Go to the rigid non-linear regime",
+   "trigger": "A field studies the tractable, nearly commutative shadow of an invariant, while there are signs that the full invariant in the opposite regime acts faithfully and may determine the object. Basis: stated for the break with tradition; inferred for why complexity gives rigidity.",
+   "guiding_question": "What is the regime my field avoids as too complicated, what criterion delimits it, and does the invariant there become rich enough to reconstruct the object?",
+   "template": "An invariant studied through its linear part -> isolate the class where it is far from linear by an explicit criterion -> ask for faithfulness and reconstruction.",
+   "how": "Fundamental groups far from abelian are named anabelian, with the numerical criterion 2g + v > 3 as defined in the source event. In that class the outer Galois action is faithful and a curve is conjectured to be known from its arithmetic fundamental group. The gain is a much stronger invariant; reconstruction was conjectural in the text.",
+   "modern_lens": "Anabelian results for hyperbolic curves (Tamagawa, Mochizuki, Pop).",
+   "evidence": [
+    "esquisse_part_02#4",
+    "esquisse_part_02#5"
+   ]
+  }
+ ]
+}

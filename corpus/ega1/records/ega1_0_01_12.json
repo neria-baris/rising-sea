@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_01#12",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 12,
+ "term": "partie multiplicative",
+ "move": "Keep only the closure properties that a construction actually uses, and let the input range over everything that has them.",
+ "guiding_question": "What is the least the input of my construction must satisfy for every formula in it to make sense?",
+ "situation": "Let A be a commutative ring with identity. Two constructions of rings of fractions are familiar. For an element f of A, the ring A_f is obtained by inverting every power of f, and it describes functions defined on the basic open set where f does not vanish. For a prime ideal p, the ring A_p inverts every element outside p, and it describes functions regular near the point p. Each construction forms formal fractions a/s with numerators in A and denominators drawn from a chosen collection of elements. It identifies a/s with b/t when some admissible element annihilates tа minus sb, and it defines addition and multiplication by the usual rules. The goal is to treat both constructions in one framework, so that the universal property and exactness of localization are established once rather than separately. The standard theory of fractions handles only an integral domain with all nonzero elements as denominators, which fails here because A may have zero divisors. One must therefore determine what a notion P of the chosen denominator collection requires, beyond what the fraction operations already use, so that every formula in the construction is well defined. Find the minimal requirement that makes A_f and A_p two instances of one theory.",
+ "forbidden_terms": [
+  "multiplicative",
+  "multiplicatif",
+  "multiplicative subset",
+  "partie multiplicative",
+  "multiplicative set",
+  "multiplicatively closed"
+ ],
+ "reference": "A subset S of a commutative ring A is multiplicative if 1 belongs to S and the product of any two elements of S belongs to S. The empty set fails the first condition, so the definition is not satisfied by every subset.",
+ "examples": [
+  "The set {1, f, f^2, f^3, ...} of powers of a fixed element f of A.",
+  "The complement A \\ p of a prime ideal p of a ring A.",
+  "The whole ring A, which contains 1 and is closed under product.",
+  "The set {1, -1} in the integers Z."
+ ],
+ "nonexamples": [
+  "The empty subset of any ring, because it does not contain 1.",
+  "The even integers 2Z, which are closed under product but do not contain 1.",
+  "The set {1, 2} in Z, which contains 1 but lacks 4 = 2 * 2."
+ ],
+ "old_notion": "The set of nonzero elements of an integral domain, used to form its fraction field.",
+ "leak": []
+}

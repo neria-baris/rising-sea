@@ -1,0 +1,33 @@
+{
+ "id": "fga_5part_02#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 9,
+ "term": "groupoïde (catégorie dont toute flèche est inversible)",
+ "move": "Recast an elementwise existence axiom as a uniquely determined structure map, so that it can be expressed by diagrams and transported.",
+ "guiding_question": "Is the witness my axiom asserts unique, and if so, can I promote it to a structure map that behaves well under change of context?",
+ "situation": "Let X and R be objects of a category of preschemes with fibre products, equipped with two morphisms s, t: R → X. In the set-theoretic model, R is a set of arrows over a set X of objects, where an arrow x → y is a pair (g, x) with g·x = y for a group G acting on X, or simply a relation on X. Both cases fit one pattern: arrows lie over objects, and a composition is defined whenever source and target match. The quotient problem for such data is known to be well posed using only the two maps s and t, and its statement needs nothing more. What is missing is a notion P on the pair (X, R) that unifies relations and group actions as one structure, keeps the operations needed in the proofs about quotients, and remains valid after any change of base. One must decide whether P can be imposed on the pair so that it is preserved by every functor that preserves fibre products. The target is to show that the two model cases are instances of a single P-structure, and to test whether P is stable under base change.",
+ "forbidden_terms": [
+  "groupoid",
+  "groupoïde",
+  "groupoids",
+  "inverse",
+  "inversible",
+  "invertible"
+ ],
+ "reference": "A groupoid object in a category with fibre products is a pair of morphisms s, t: R → X, an identity morphism Δ: X → R, a composition m: R ×_{s,X,t} R → R, and a symmetry i: R → R, satisfying s∘i = t and t∘i = s. The associativity, unit, and inverse axioms are required to hold as commutative diagrams built from these maps, and the symmetry i is the unique morphism making the inverse diagrams commute.",
+ "examples": [
+  "The pair groupoid X × X ⇉ X, with both projections and the diagonal as identity.",
+  "An equivalence relation R ⊂ X × X, viewed as a pair of projections with identity the diagonal.",
+  "The action groupoid X × G ⇉ X of a group G acting on X, with arrows (g, x) from x to g·x.",
+  "A group G regarded as a groupoid over a single point."
+ ],
+ "nonexamples": [
+  "The monoid (ℕ, +) viewed as a one-object category, where no nonzero arrow has an inverse.",
+  "The preorder (ℕ, ≤) viewed as a category, where the arrow n → m with n < m has no reverse arrow.",
+  "The category of finite sets with all maps, where a surjection has no inverse arrow."
+ ],
+ "old_notion": "Equivalence relation, a special case with at most one arrow between any two objects, which this notion generalizes.",
+ "leak": []
+}

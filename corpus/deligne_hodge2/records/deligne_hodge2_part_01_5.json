@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_01#5",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 4,
+ "term": "morphisme strict (strictement compatible aux filtrations)",
+ "move": "Isolate, by a name, exactly the maps for which the natural comparison between the two induced structures is an isomorphism.",
+ "guiding_question": "When a map lands something at a given level, can I always choose a preimage at the same level, and what would follow if I could?",
+ "situation": "Consider a linear map f between two objects, each equipped with a decreasing filtration by subobjects, where f is known to send each filtered piece of the source into the corresponding piece of the target. The model example is a map of modules where an element of the target lying in level n can be traced back to an element at level n of the source. In Hodge theory, maps of Hodge structures behave this way because they respect the (p,q) splitting. The aim is to decide when passing to the associated graded objects preserves exactness, so that facts proved about graded pieces, such as those from pure Hodge theory, can be lifted back to the filtered object, and eventually to decide when the spectral sequence of a filtered complex degenerates. What is missing is a notion P that f satisfies exactly when an element landing at a given level admits a preimage at that same level. Establishing P for a given map would show that the graded pieces compute the filtered cohomology. The hypothesis that f merely preserves the filtrations does not supply P.",
+ "forbidden_terms": [
+  "strict",
+  "strictly compatible",
+  "strictement compatible",
+  "morphisme strict",
+  "strict morphism",
+  "coimage",
+  "image"
+ ],
+ "reference": "A morphism f: (A, F) → (B, F) of filtered objects is strict if the canonical map from its coimage to its image, each endowed with the induced filtration, is an isomorphism of filtered objects. Equivalently, f(F^p A) = f(A) ∩ F^p B for every p, so the filtration on the image is the one induced from the target.",
+ "examples": [
+  "The identity map of any filtered object.",
+  "The inclusion of a filtered submodule into a module, where the submodule carries the induced filtration.",
+  "A surjective map of filtered vector spaces whose target filtration is the pushforward of the source filtration.",
+  "A morphism of mixed Hodge structures."
+ ],
+ "nonexamples": [
+  "The map k → k^2, x ↦ x·e1, where k has F^1 = 0 and k^2 has F^1 = span(e1): the map preserves filtrations, but the image line carries F^1 = span(e1) while the source pushes forward to 0.",
+  "A filtration-preserving map whose source filtration is strictly coarser than the filtration induced on its image by the target."
+ ],
+ "old_notion": "A morphism that merely preserves the filtrations, meaning f(F^p A) ⊂ F^p B for all p.",
+ "leak": []
+}

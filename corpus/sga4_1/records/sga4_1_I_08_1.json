@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_08#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "62",
+ "term": "pro-objet de C",
+ "move": "Obtain a new notion by applying an established theory to the opposite structure, orienting it so that the original objects still embed covariantly.",
+ "guiding_question": "What does my theory say on the opposite side, and which classical objects already live there?",
+ "situation": "Consider a category C in which the natural objects so far are finite-type building blocks and their formal colimits. Several basic objects in arithmetic geometry resist this description: the profinite Galois group of a field, the family of Galois covers that represents the fibre functor of SGA 1, and the formal deformations of a scheme given by compatible families of Artin rings in FGA. In each case one has a family of finite approximations, indexed by a directed collection of stages, and the object of interest is the limit of these approximations rather than any colimit. The aim is to build a theory in which such limit-type objects live inside C in a controlled way, so that results proved for formal colimits can be transported to them. The natural first attempt, dualising the existing theory, reverses arrows incorrectly and fails to embed C covariantly. What is missing is a notion P that makes these limits into objects of C, fixes its terminology and notation, and specifies when a P is representable. Find the definition of P that resolves this.",
+ "forbidden_terms": [
+  "pro-object",
+  "pro-objet",
+  "pro-representable",
+  "inverse system",
+  "cofiltered category"
+ ],
+ "reference": "A pro-object of C is a functor φ: I^op → C, where I is an essentially small filtered category called the index category and I^op is its opposite. Morphisms of pro-objects are given by Hom(φ, ψ) = lim over the target index of colim over the source index of Hom_C(φ_i, ψ_s), so pro-objects of C form the opposite of the ind-category of C^op.",
+ "examples": [
+  "Ẑ as the pro-object (Z/n)_n indexed by the positive integers ordered by divisibility, with transition maps reduction.",
+  "The profinite group Gal(k^sep/k) as the pro-object of finite Galois groups Gal(L/k) over finite Galois extensions L/k.",
+  "The complete local ring of a point as the pro-object (R/m^(n+1))_n of Artin quotients of a Noetherian local ring R.",
+  "The universal Galois cover of a connected scheme as a pro-object of finite étale covers representing the fibre functor."
+ ],
+ "nonexamples": [
+  "The rational numbers as the filtered union of the chain (1/n!)Z, which is a colimit and not an inverse limit of finite pieces.",
+  "A diagram of finite groups indexed by a category with two objects and no morphisms between them, which is not filtered.",
+  "The constant diagram on a single finite set, which has no nontrivial limit structure and is not a genuine indexed family."
+ ],
+ "old_notion": "No older notion is replaced; the closest is the ind-object, the dual notion for formal colimits.",
+ "leak": []
+}

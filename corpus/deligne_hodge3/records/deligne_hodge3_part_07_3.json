@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_07#3",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 56,
+ "term": "réalisations de Hodge, f-adique et de De Rham du i-motif",
+ "move": "For each analytically defined invariant, find a construction of it by a universal property or finite-level data that exists in every context, then prove it agrees with the original where both exist.",
+ "guiding_question": "Which of my invariant's features can be reconstructed by means that survive when my special tool (analysis, coordinates, a base point) is taken away?",
+ "situation": "Consider an algebraic object M attached to a base S, for which one wants to assemble three cohomological invariants into one package: a lattice-type invariant carrying a filtration, a torsion invariant indexed by a prime, and an algebraic invariant over the base. The model case is an abelian variety A, with its integral first homology and filtration, its Tate module, and its algebraic first homology, which is the Lie algebra of the universal vectorial extension. For the multiplicative group these collapse to the Tate object. The aim is to attach all three invariants to M, each with a weight filtration, together with comparison isomorphisms between them, uniformly over a general base rather than only over the complex numbers. The obstacle is that the lattice-type invariant is built with the exponential map, which exists only over the complex numbers. Over other fields or bases, the lattice, its filtrations, and hence the content of any equivalence are unavailable unless algebraic substitutes are found. One would like to know which part of the package can be rebuilt by means that survive when analysis, coordinates, and base points are removed, and whether a notion P, identified in this way, is enough to define the three invariants intrinsically.",
+ "forbidden_terms": [
+  "i-motif",
+  "i-motifs",
+  "realization",
+  "realizations",
+  "réalisation",
+  "motif"
+ ],
+ "reference": "For an i-motif M, the Hodge realization T(M), the l-adic realization T_l(M), and the de Rham realization T_DR(M) are the three associated invariants obtained by applying the respective realization functors to M. Each carries weight and filtration data, and the three are related by comparison isomorphisms.",
+ "examples": [
+  "An abelian variety over the complex numbers, with its integral homology lattice and Hodge filtration, its Tate module, and its de Rham first homology.",
+  "The Tate object attached to the multiplicative group G_m, viewed through its three incarnations.",
+  "The i-motif attached to an elliptic curve over a number field, whose three invariants carry weight and filtration data compatible with comparison.",
+  "A pure i-motif of weight zero whose three invariants are compared through the same isomorphisms as those of the abelian variety in the model example."
+ ],
+ "nonexamples": [
+  "A bare integral lattice with no filtration, which carries no Hodge-type or de Rham-type data.",
+  "A Tate module alone, lacking the lattice-type and algebraic components needed for a full package.",
+  "An abelian variety over a non-complex field, where the lattice-type invariant cannot be formed by the analytic construction."
+ ],
+ "old_notion": "",
+ "leak": []
+}

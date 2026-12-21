@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2611.19678_part_02#7",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 10,
+ "term": "Mazur map ψ",
+ "move": "Transport a problem to a structured model along a nonlinear map that preserves only the properties the argument uses.",
+ "guiding_question": "Do I need a linear or isomorphic comparison with the nice model, or would a uniformly continuous one that preserves size and symmetry do?",
+ "situation": "Let B be the sequence space ℓp for some 1<p<∞, and let H be the Hilbert space ℓ2. The unit sphere of H carries an inner product, so Clifford-type operators can act on vectors there, while the unit sphere of B carries no such structure when p≠2. One wants those operators to act on tangent vectors of B. The model case is H itself, where the desired transfer is the identity. A linear isomorphism between B and H would solve the problem, but none exists when p≠2. The question is whether a comparison between the two unit spheres that is far from linear could still suffice. One expects that the comparison must be continuous, must respect the size of vectors and the antipodal symmetry of the sphere, and must be uniformly continuous in both directions so that it extends to the balls. What is missing is a notion P that such a comparison has, which would make the transfer of operators rigorous and the construction complete.",
+ "forbidden_terms": [
+  "Mazur map",
+  "Mazur",
+  "application de Mazur",
+  "ψ",
+  "coordinatewise power",
+  "sign-power map",
+  "exponent p/2"
+ ],
+ "reference": "For 1<p<∞, let B = ℓp and H = ℓ2. The Mazur map ψ: S(B) → S(H) sends a unit vector (a_n) of B to (sgn(a_n)|a_n|^{p/2}), which is a unit vector of H because Σ|a_n|^p = 1. It is a bijection of the unit spheres that is odd, and both ψ and its inverse are uniformly continuous.",
+ "examples": [
+  "ψ sends (1, 0, 0, ...) in S(ℓp) to (1, 0, 0, ...) in S(ℓ2).",
+  "ψ sends (2^{-1/p}, 2^{-1/p}, 0, ...) to (2^{-1/2}, 2^{-1/2}, 0, ...).",
+  "ψ sends (-2^{-1/p}, 2^{-1/p}, 0, ...) to (-2^{-1/2}, 2^{-1/2}, 0, ...), keeping signs.",
+  "ψ sends a finitely supported unit vector of ℓp to the ℓ2 unit vector with coordinates sgn(a_n)|a_n|^{p/2}."
+ ],
+ "nonexamples": [
+  "The coordinate identity (a_n) ↦ (a_n) on S(ℓp), which leaves S(ℓ2) when p≠2, since (2^{-1/p}, 2^{-1/p}) has ℓ2 norm 2^{1/2-1/p}.",
+  "The map (a_n) ↦ (|a_n|^{p/2}), which lands in S(ℓ2) but is not odd, because it discards signs.",
+  "The map (a_n) ↦ (sgn(a_n)|a_n|^p), which does not land in S(ℓ2) in general."
+ ],
+ "old_notion": "A linear isomorphism between ℓp and ℓ2, which does not exist when p≠2.",
+ "leak": []
+}

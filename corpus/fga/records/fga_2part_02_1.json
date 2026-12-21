@@ -1,0 +1,33 @@
+{
+ "id": "fga_2part_02#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_2part",
+ "page": 12,
+ "term": "schéma simple sur k (absolument simple)",
+ "move": "Impose the condition under which the local problem has exactly one solution up to isomorphism, so that all global difficulty lies in gluing.",
+ "guiding_question": "For which building blocks is the extension problem locally trivial, so that the obstruction to a global solution is purely one of gluing?",
+ "situation": "Let k be a field and let X_0 be a scheme of finite type over k. Deformation theory asks for schemes flat over an Artinian local ring A with residue field k that reduce to X_0. When X_0 is a nonsingular curve such as the elliptic curve y^2 = x^3 + x + 1 over Q, local deformations are rigid: any two local solutions are isomorphic, so local choices can be glued into a global solution. For a singular X_0, such as the nodal cubic y^2 = x^2(x+1) over Q, local deformations need not be unique, and local choices cannot be compared. The goal is to identify a notion P on finite-type k-schemes such that P-objects have rigid local deformation problems, and to build the corresponding global solutions from the local ones. Ordinary regularity of local rings is not enough: over an imperfect field, a scheme can be regular while losing that property after extending scalars. What is missing is a notion P that is preserved under every extension of the ground field, together with a proof that P forces the local deformation problem to be rigid.",
+ "forbidden_terms": [
+  "simple",
+  "absolutely simple",
+  "schéma simple",
+  "absolument simple",
+  "smooth",
+  "geometrically regular"
+ ],
+ "reference": "A scheme X of finite type over a field k is simple over k in the absolute sense when X ⊗_k K is regular for every field extension K of k, equivalently when X ⊗_k k̄ is regular over an algebraic closure k̄ of k. Regularity of X itself only asks that its local rings be regular; the absolute version requires this to persist under all extensions of the base field.",
+ "examples": [
+  "The affine line A^1_k over any field k.",
+  "The elliptic curve y^2 = x^3 + x + 1 over Q.",
+  "Spec L for a finite separable field extension L of k.",
+  "The projective plane P^2_k over any field k."
+ ],
+ "nonexamples": [
+  "The nodal cubic y^2 = x^2(x+1) over Q, which is singular at the origin.",
+  "Spec k(t^(1/p)) over k = F_p(t): regular as a field, but after base change it becomes non-reduced.",
+  "Spec k[x]/(x^2) over any field k: not reduced, hence not regular."
+ ],
+ "old_notion": "Regularity of the local rings of X, which is not stable under extension of the base field.",
+ "leak": []
+}

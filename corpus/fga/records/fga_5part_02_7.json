@@ -1,0 +1,31 @@
+{
+ "id": "fga_5part_02#7",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_5part",
+ "page": 14,
+ "term": "pré-relation d’équivalence admissible",
+ "move": "Extract from the solved local case the local property that characterises the solution, define the good global case by it, and then determine when the pieces glue.",
+ "guiding_question": "What local property of my explicit solution implies all its good features, so that I can define success by it and reduce the global case to gluing?",
+ "situation": "Let X be a prescheme on which a finite group G acts, and consider how to form a quotient of X by G that behaves well. For a quasi-projective variety whose orbits each lie in an affine open subset, the quotient can be assembled from spectra of rings of fixed elements, and the resulting map has finiteness and topological properties that can be checked locally. Cartier's descent for purely inseparable extensions is a further instance of the same phenomenon. Outside the affine setting there is no single ring to take, and a bare categorical quotient does not guarantee the topological and finiteness behaviour needed. One wants to characterise exactly when a well-behaved quotient exists on an arbitrary prescheme, and to reduce the global question to gluing local solutions. What is missing is a notion P that a given explicit relation on X can be tested against, one that forces the desired conclusions and turns the global problem into a local one.",
+ "forbidden_terms": [
+  "pré-relation d’équivalence admissible",
+  "pre-equivalence relation",
+  "pré-relation",
+  "admissible",
+  "admissibility",
+  "equivalence relation"
+ ],
+ "reference": "A pre-equivalence relation R on X, whose first projection p1: R → X is finite and locally free, is admissible when there exist a scheme Y and a morphism f: X → Y with f∘p1 = f∘p2 such that the sequence 0 → O_Y → f_*O_X → f_*O_R is exact, where the second map is p1* − p2*. Equivalently, O_Y is the sheaf of functions on X that agree under the two projections of R.",
+ "examples": [
+  "A finite group G acting on an affine scheme Spec A, with R = G × X, Y = Spec A^G, and f induced by the inclusion A^G → A.",
+  "The diagonal Δ ⊂ X × X on any prescheme X, with Y = X and f = identity, where the first projection is an isomorphism.",
+  "R = X ×_Y X for a finite flat purely inseparable morphism f: X → Y in characteristic p, as in Cartier's inseparable descent."
+ ],
+ "nonexamples": [
+  "On A¹ = Spec k[x], the graph of x ↦ −x with Y = A¹ and f = identity: the two projections are not compatible under f.",
+  "The full product X × X over X = A¹, where the first projection is not finite."
+ ],
+ "old_notion": "A bare categorical quotient: a universal morphism to Y constant on the relation, which need not have the topological and finiteness properties needed.",
+ "leak": []
+}

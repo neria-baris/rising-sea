@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_07#1",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~2",
+ "page": 50,
+ "term": "i-motif sur un corps algébriquement clos k",
+ "move": "Encode a mixed object by one algebraic object for each graded piece plus one datum for each gluing, packaged as a two-term complex.",
+ "guiding_question": "If my invariant has a canonical filtration, which concrete objects realize each graded piece, and what minimal extra maps record how they are glued?",
+ "situation": "Let k be an algebraically closed field. For a curve C that may be singular or non-complete, the first cohomology H^1 carries a weight filtration whose graded pieces are visible in a model case. For a smooth projective curve, one piece is the Jacobian. Singularities of crossing type contribute an additional torus to the degree zero Picard group, and removing points contributes a lattice of divisors that maps into the Picard group. Over the complex numbers this whole structure is packaged as a mixed Hodge structure, but that packaging is transcendental data defined only through complex analysis. The problem is to find an algebraic category, meaningful over any field, whose objects are equivalent to torsion-free mixed structures with weights zero, minus one and minus two, where the weight minus one part is polarizable. Abelian varieties capture only the pure weight minus one part, and semi-abelian varieties add a torus but not the lattice or the gluing data. One seeks a notion P that records the lattice, the abelian part, the torus, and how they are glued together, so that the resulting theory yields ell-adic and de Rham realizations, a duality, and an algebraic description of H^1 of curves. What is missing is a concrete choice of objects for each graded piece, together with minimal extra maps that record how they are glued.",
+ "forbidden_terms": [
+  "i-motif",
+  "î-motif",
+  "i-motifs",
+  "1-motif",
+  "motif",
+  "motive",
+  "i-motive"
+ ],
+ "reference": "An i-motif over an algebraically closed field k is a tuple consisting of a finitely generated free abelian group X, an abelian variety A, a torus T, and a commutative algebraic group G fitting into an extension 0 → T → G → A → 0. It also includes a homomorphism u: X → G(k).",
+ "examples": [
+  "X = Z, A = 0, T = G_m, G = G_m, u(1) = 2 in G_m(k).",
+  "X = Z, A = E an elliptic curve, T = 0, G = E, u(1) = a point of E(k).",
+  "X = Z^2, A = 0, T = G_m, G = G_m, u sends the basis vectors to two chosen elements of k^*.",
+  "X = 0, T = 0, A = Jac(C) for a smooth projective curve C, G = A, with the trivial homomorphism u."
+ ],
+ "nonexamples": [
+  "X = Z, G = G_a over a field of characteristic zero, u(1) = 1: G is unipotent, so it is not an extension of an abelian variety by a torus.",
+  "X = Q, A = E an elliptic curve, T = 0, u: Q → E(k) any homomorphism: X is not finitely generated free.",
+  "X = Z, G = an extension of E by G_a, u(1) = a point: the kernel of the extension is unipotent, not a torus."
+ ],
+ "old_notion": "Mixed Hodge structures of the target types over C: transcendental data defined only over the complex numbers.",
+ "leak": []
+}

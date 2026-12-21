@@ -1,0 +1,33 @@
+{
+ "id": "sga1_II_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_II",
+ "page": 41,
+ "term": "morphisme lisse (lisse en x, lisse sur Y en x)",
+ "move": "Define the general good map as locally the composite of the already understood local isomorphism and the simplest model projection.",
+ "guiding_question": "What is the simplest model family, and can I define the good objects as those locally equivalent to it up to the notion of local isomorphism I already control?",
+ "situation": "Over a field k, a point x of a variety X is called simple when its local ring is regular. In the model case, n local parameters at x give a local model over affine n-space, so the variety is locally described by coordinates near x. This is a statement about one variety over one field. Now let f: X → Y be a morphism of schemes with Y arbitrary, and ask for a fibrewise, local analogue of this condition. Regularity of local rings is not stable under extension of the base field, and absolute differentials measure the wrong thing, so neither classical criterion survives over an arbitrary base. One would like a notion P of morphisms, defined pointwise on X, that reduces to the simple-point condition over a field, is stable under base change and composition, gives an open condition on the source, and can be checked by a flatness-plus-fibre criterion. Results about local isomorphisms and their permanence properties are available, but no class of morphisms built from them yet isolates the required family. The task is to find the definition of a notion P that has these properties.",
+ "forbidden_terms": [
+  "smooth",
+  "smoothness",
+  "smoothly",
+  "lisse",
+  "morphisme lisse",
+  "étale"
+ ],
+ "reference": "A morphism f: X → Y is smooth at a point x of X if there exist an integer n ≥ 0, an open neighbourhood U of x in X, and a Y-morphism from U to Y[t_1,…,t_n] that is étale. The morphism f is smooth if it is smooth at every point of X.",
+ "examples": [
+  "The identity morphism of any scheme over itself (take n = 0 and U the whole space).",
+  "The projection Y[t_1,…,t_n] → Y for any scheme Y and any n ≥ 0.",
+  "Any étale morphism X → Y (take n = 0).",
+  "The conic Spec k[x,y]/(x²+y²−1) → Spec k over a field k of characteristic not 2."
+ ],
+ "nonexamples": [
+  "Spec k[x,y]/(y²−x³) → Spec k: the cusp, which has no étale local model over affine n-space at the origin.",
+  "Spec k[x,y]/(xy) → Spec k: the node, singular at the origin.",
+  "Spec K → Spec k for a finite purely inseparable field extension K/k of degree p > 1: finite, but K is not separable over k, so no étale chart exists."
+ ],
+ "old_notion": "The classical simple (regular) point of a variety over a field, i.e. regularity of local rings, which is absolute and not stable under extension of the base field.",
+ "leak": []
+}

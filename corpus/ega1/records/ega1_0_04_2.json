@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_04#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 35,
+ "term": "espace annelé",
+ "move": "Separate the underlying support from its algebra of observables, and let the latter be abstract data.",
+ "guiding_question": "If I treat the measurable quantities on my object as given data rather than as functions on its points, what still works?",
+ "situation": "A geometer studies spaces in which each open region carries a family of quantities that can be added and multiplied, and whose behaviour under shrinking regions and under gluing is controlled. The model cases are a complex analytic space, where each open set carries its holomorphic functions, and an algebraic variety, where each open set carries its regular functions. For varieties over an algebraically closed field, these quantities can be recovered from their values at points, and the classical theory is built on that fact. The goal is an ambient category in which schemes, including those with nilpotent elements, and formal schemes can be singled out as objects locally modelled on simpler ones. Over a general base, however, nilpotent quantities take value zero at every point and are invisible to pointwise evaluation, so the picture of quantities as functions on points fails. One must find a notion P that keeps the quantities as given data, specifies how they restrict to smaller open sets, and admits gluing, without assuming that any quantity is determined by its values. Determine what P must include, and show that restriction, gluing, and modules over the data can be defined uniformly.",
+ "forbidden_terms": [
+  "espace annelé",
+  "annelé",
+  "ringed space",
+  "ringed",
+  "sheaf of rings",
+  "faisceau d'anneaux",
+  "topologically ringed"
+ ],
+ "reference": "A ringed space is a pair (X, O_X) consisting of a topological space X and a sheaf O_X of not necessarily commutative rings on X. It is called topologically ringed when O_X is a sheaf of topological rings.",
+ "examples": [
+  "A complex analytic space with its sheaf of holomorphic functions.",
+  "Spec A for a commutative ring A, with its structure sheaf.",
+  "A smooth real manifold with its sheaf of smooth real-valued functions.",
+  "An algebraic variety over a field with its sheaf of regular functions."
+ ],
+ "nonexamples": [
+  "A topological space with a presheaf of rings that fails the gluing axiom.",
+  "A topological space with a sheaf of sets that carries no ring structure.",
+  "A topological space with a sheaf of abelian groups that has no multiplication."
+ ],
+ "old_notion": "Serre's variety: a topological space with a sheaf of germs of field-valued functions, which cannot represent nilpotent quantities.",
+ "leak": []
+}

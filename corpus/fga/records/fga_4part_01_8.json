@@ -1,0 +1,32 @@
+{
+ "id": "fga_4part_01#8",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 8,
+ "term": "variété formelle (algèbre topologique de type pro-artinien)",
+ "move": "Realise an abstract limit object as a concrete topological one, then recover its geometric invariants from the functor it represents.",
+ "guiding_question": "What concrete object is my formal system of approximations, and which finite test detects whether it is of manageable size?",
+ "situation": "Consider complete noetherian local rings, such as the power series ring over a field or the completed local ring of a variety at a point. Each such ring is determined by its quotients by powers of the maximal ideal, which are small rings of finite length. One would like a geometric setting in which these approximations are treated as points of a single space, so that deformation problems can be studied as functors on that space. The difficulty is that a system of approximating algebras, linked by surjections, carries no evident points, no local pieces and no finiteness control. Whether a given limit of such approximations is of manageable size cannot be read off from the system itself. One is trying to build a notion P for such limits: a class of objects, each realised as an inverse system of finite-length rings, that has enough points and local components to serve as a parameter space. The aim is then to show that the noetherian property of the parameter space can be tested by a finite check, such as evaluating the functor on dual numbers over the base. What is missing is a precise class of limits that admits points, has local components, and can be recognised by this test.",
+ "forbidden_terms": [
+  "formal variety",
+  "variété formelle",
+  "pro-artinian",
+  "artinian",
+  "projective limit",
+  "limite projective"
+ ],
+ "reference": "A formal variety over a noetherian ring Λ is a topological Λ-algebra A isomorphic to a topological projective limit of artinian Λ-algebras, whose topology is linear, separated and complete, and such that the quotient A/J is artinian for every open ideal J of A.",
+ "examples": [
+  "k[[t]] over a field k, the power series ring, realised as the limit of the algebras k[t]/(t^n).",
+  "Z_p, the p-adic integers over Z, realised as the limit of the rings Z/p^n Z.",
+  "k[[x,y]] over a field k, realised as the limit of the algebras k[x,y]/(x,y)^n."
+ ],
+ "nonexamples": [
+  "k[x] with the (x)-adic topology: separated and linear, but not complete, since its completion is k[[x]].",
+  "k[[x]] with the discrete topology: the quotient by the zero ideal is k[[x]] itself, which is not artinian.",
+  "k[x,y] with the (x,y)-adic topology: every quotient by a power of the ideal is artinian, but the topology is not complete."
+ ],
+ "old_notion": "Complete noetherian local rings, which are determined by a single countable system of quotients and lack the extra structure of a parameter space.",
+ "leak": []
+}

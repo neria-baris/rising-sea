@@ -1,0 +1,35 @@
+{
+ "id": "deligne_weil2_part_14#1",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~3",
+ "page": "112",
+ "term": "mixte (complexe de poids ≤ n)",
+ "move": "Renormalize a graded bound by the degree so that the main estimate becomes invariance of a single index.",
+ "guiding_question": "Can I reindex my bounds so that the operation I care about preserves them exactly, and can then be composed without bookkeeping?",
+ "situation": "Consider a derived category of sheaves on a variety over a field, equipped with an operation f_! that pushes sheaves forward along a proper or compactly supported map. Known examples come from the cohomology of varieties over finite fields, where each cohomology group carries a sense of how its eigenvalues of Frobenius grow, and where the degree of a class tends to fix that size. The aim is to state a result saying that f_! keeps a size-type bound in place: if the input object satisfies a bound with a fixed number n, then so does the output, so that the statement can be applied again to a complex without tracking each cohomology sheaf separately. At present the usual form of the theorem begins with one sheaf of bounded size and returns a family of sheaves R^i f_! whose bounds shift with i, so the output does not have the same shape as the input. What is missing is a property P of complexes, stated with a single number n, that is preserved by f_!, stable under composition, and whose dual can be taken to define a companion property. One needs P to be a condition on the whole complex rather than on each cohomology sheaf separately.",
+ "forbidden_terms": [
+  "mixte",
+  "mixed",
+  "poids",
+  "weight",
+  "weight ≤ n",
+  "i+n",
+  "stalkwise",
+  "poids ponctuels"
+ ],
+ "reference": "A complex K is said to be of notion P of bound n if, for every integer i, the i-th cohomology sheaf H^i(K) is a sheaf whose stalks have weights at most i + n. Equivalently, the weight bound on each cohomology sheaf is shifted by its degree i, so the condition depends on the total degree rather than on the sheaf alone. This is the bound used in Deligne's Weil II and is the notion behind the statement that Rf_! preserves the bound.",
+ "examples": [
+  "The constant sheaf Q_l on a smooth proper variety over a finite field, viewed as a complex concentrated in degree 0.",
+  "The complex R f_* Q_l for f a proper morphism from a smooth projective variety over a finite field to a point.",
+  "A shifted pure sheaf K[m] where K is pure of weight n, since its cohomology lies in degree -m and has weight n - m.",
+  "The dualizing complex of a smooth variety over a finite field, with its Tate twist normalization."
+ ],
+ "nonexamples": [
+  "A sheaf whose stalks have weight n + 1 at every point, which fails the bound in every degree.",
+  "A complex whose cohomology sheaf in degree i has weight i + n + 2, which exceeds the bound by a fixed margin.",
+  "A non-proper pushforward R^i f_! of a constant sheaf in a single degree i, whose weight can exceed i + n."
+ ],
+ "old_notion": "A sheaf of stalkwise bounded weight in each fixed degree, with bounds that depend on the degree separately and are not preserved as a single bound on complexes.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_05#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 44,
+ "term": "faisceau quasi-cohérent",
+ "move": "Keep the local presentability of a finite notion and drop the finiteness.",
+ "guiding_question": "Which objects are locally built from the basic one by generators and relations, with no bound on their number?",
+ "situation": "Let X be a scheme, and consider sheaves of O_X-modules on it. For an affine variety X = Spec A, the sheaf attached to an arbitrary A-module M is the model example: it is built from algebra, and its behaviour under restriction is controlled by the module. One would like a class of O_X-modules that behaves like these. It should consist of sheaves that arise locally from algebra, be stable under pull-back along any morphism of schemes, and be closed under direct sums. Arbitrary O_X-modules fail this. They need not be determined by their local sections, and the finiteness conditions that would single out a good class break under direct sums, infinite limits, and over rings that are not noetherian. The task is to find a notion P of O_X-module that is local on X, holds for the sheaves attached to all modules over affine opens, and is preserved by inverse image. Given a candidate sheaf F, one must decide whether F has property P, using only what can be checked on small open neighbourhoods of each point. The difficulty is to keep enough local structure to make pull-back immediate, without bounding the size of any index set.",
+ "forbidden_terms": [
+  "quasi-coherent",
+  "quasi-cohérent",
+  "faisceau quasi-cohérent",
+  "quasi-coherence",
+  "coherent",
+  "cohérent",
+  "quasicoherent"
+ ],
+ "reference": "A sheaf F of O_X-modules is quasi-coherent if every point of X has an open neighbourhood U such that F restricted to U is isomorphic to the cokernel of a morphism between free O_U-modules. The free modules may have arbitrary, possibly infinite, index sets. The verbatim start of the source is cut off, so this completes it from the paraphrase and the standard EGA I formulation.",
+ "examples": [
+  "O_X itself, the cokernel of the zero map from the zero module to O_X.",
+  "The sheaf attached to any A-module M on an affine scheme Spec A.",
+  "An infinite direct sum of copies of O_X, indexed by an infinite set.",
+  "The ideal sheaf of a closed subscheme, locally the kernel of O_X to O_Z, hence a cokernel of free modules."
+ ],
+ "nonexamples": [
+  "The extension by zero j_!O_U of the structure sheaf of U = A^1 minus a closed point; its support is the open set U, which is not closed.",
+  "A sheaf of O_X-modules whose support is an open, non-closed subset of an affine line, such as the extension by zero of O on an open subset."
+ ],
+ "old_notion": "Coherent sheaves: quasi-coherent sheaves of finite type with finitely presented local pieces, a stronger finiteness condition that fails for infinite direct sums and over non-noetherian rings.",
+ "leak": []
+}

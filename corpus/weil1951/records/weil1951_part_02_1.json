@@ -1,0 +1,33 @@
+{
+ "id": "weil1951_part_02#1",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 9,
+ "term": "unique divisibilité (propriété d'unique divisibilité)",
+ "move": "Replace the description of a complicated piece by the one algebraic property that makes it invisible to the obstructions at hand.",
+ "guiding_question": "Is there a simple property of the part I cannot describe that guarantees it contributes nothing to my obstructions?",
+ "situation": "We study a connected topological abelian group D_k that arises as a component of an idèle-type group attached to a global field k. Its structure is intricate: it carries a solenoidal piece coming from the closure of the units, and its cohomology cannot be computed directly. The model case is a real vector group, or a Q-vector space, set against the circle, which contains elements of finite order and obstructs the splitting we need. Our goal is to show that the quotient of D_k by the image D'_k of a compact torus is a notion P, so that this part can be discarded in an extension problem. We do not need the explicit structure of D_k. We need a property that forces the cohomology of the finite group g acting on it to vanish. Later steps require solving coboundary equations and splitting off factors equivariantly, as in the decomposition C_k = X × C_k^0, and they require a related cohomology group in D_k to be trivial so that decomposition groups are conjugate. What is missing is a simple property P of the quotient, checkable from the group law alone, that every obstruction with values in it respects. Identify the notion P that makes all such obstructions vanish.",
+ "forbidden_terms": [
+  "unique divisibility",
+  "uniquely divisible",
+  "unique divisibilité",
+  "divisibilité",
+  "divisible",
+  "divisibility"
+ ],
+ "reference": "An abelian group G, written multiplicatively, is uniquely divisible if for every nonzero integer n the map x ↦ x^n is an automorphism of G. Equivalently, G admits exactly one n-th root of each element, for every nonzero integer n. The condition is about the power maps alone and says nothing about the internal structure of G.",
+ "examples": [
+  "(R, +) or (R_{>0}, ·): the real line and the positive reals, where every n-th root exists and is unique.",
+  "(Q, +): the rationals, where dividing by any nonzero integer is always possible and unambiguous.",
+  "Any Q-vector space, such as Q^(I) for an arbitrary index set I.",
+  "R^n as a real vector group, a connected group with no torsion."
+ ],
+ "nonexamples": [
+  "Z: the map x ↦ x^2 is injective but not surjective, since 2 has no square root.",
+  "The circle T = R/Z: the map x ↦ x^2 is surjective but not injective, since -1 and 1 have the same square.",
+  "Q/Z: every element is torsion, so x ↦ x^n has nontrivial kernel for suitable n."
+ ],
+ "old_notion": "",
+ "leak": []
+}

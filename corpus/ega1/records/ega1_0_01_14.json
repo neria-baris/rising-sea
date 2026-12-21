@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_01#14",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 12,
+ "term": "module des fractions S^{-1}M",
+ "move": "Extend a construction from an object to everything the object acts on, and check that it preserves exactness.",
+ "guiding_question": "Does my construction on the base object extend to everything it acts on, and can global statements then be checked after applying it?",
+ "situation": "Let A be a commutative ring and M an A-module. Over the coordinate ring of a variety, one attaches to a module a sheaf whose germs at a point are controlled by algebra alone, as in the model of germs at a point of a sheaf attached to a module. The aim is to build, for every A-module M and every subset T of A that is closed under products and contains 1, an A-module-type object built from M and T, whose elements are controlled by both. Vanishing of this object should detect the support of M, and the construction should be exact on short exact sequences of A-modules. We want to show that a notion P, defined on all modules, is functorial, commutes with direct sums and tensor products, and can be checked prime by prime. What is missing is a construction that acts on M itself rather than only on A. The ring-level operation exists, but no module-level version that preserves exactness is available yet, so global statements about M cannot be verified through local data.",
+ "forbidden_terms": [
+  "localization",
+  "localisation",
+  "localize",
+  "module des fractions",
+  "fractions",
+  "S^{-1}M",
+  "denominators",
+  "multiplicative"
+ ],
+ "reference": "For a commutative ring A, a multiplicative subset S of A, and an A-module M, the module S^{-1}M is the S^{-1}A-module whose elements are classes m/s with m in M and s in S. Two classes satisfy m/s = m'/s' exactly when there exists t in S with t(s'm - sm') = 0 in M. Addition is (m/s) + (m'/s') = (s'm + sm')/(ss'), and the action is (a/t)(m/s) = am/(ts).",
+ "examples": [
+  "A = Z, S = {2^n}, M = Z: S^{-1}M is Z[1/2].",
+  "A = Z, S = {2^n}, M = Z/6: S^{-1}M is Z/2, since 2 acts invertibly on the 2-part only.",
+  "A = Z, S = {2^n}, M = Z/3: S^{-1}M is 0, because 2 acts invertibly on Z/3 and every class is killed by some power of 2 times 3.",
+  "A = k[x], S = {x^n}, M = k[x]/(x-1): S^{-1}M equals M, since x already acts invertibly on M."
+ ],
+ "nonexamples": [
+  "Z as a candidate for S^{-1}Z with S = {2^n}: it lacks 1/2, so the natural map Z → Z[1/2] is not surjective.",
+  "Z/3 as a candidate for S^{-1}(Z/6) with S = {2^n}: the correct answer is Z/2, not Z/3."
+ ],
+ "old_notion": "Localization of the ring A alone, giving S^{-1}A, which does not act on modules.",
+ "leak": []
+}

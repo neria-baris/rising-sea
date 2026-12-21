@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_02#1",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 10,
+ "term": "carte (2-dimensionnelle)",
+ "move": "Isolate the special case in which the local pieces are trivial, so that the whole geometric object is determined by finite gluing data.",
+ "guiding_question": "In which special case do the continuous or group-valued invariants become trivial, leaving a finite combinatorial object?",
+ "situation": "Isotopy classes of finite graphs embedded in compact surfaces are classically hard to describe. For an arbitrary embedding, the invariant that classifies the pair up to isotopy is a collection of fundamental groupoids attached to the complementary pieces. This data is infinite and not elementary. A model example comes from a study of graphs on closed surfaces in which every piece of the complement is simple, and there the classification reduces to a handful of combinatorial data. The goal is an algebraic description of the isotopy category of surfaces with an embedded graph that works uniformly and reduces to finite sets with operators whenever the complement is as simple as possible. The payoff would be a dictionary between such finite objects and branched covers of the sphere over three points, so that known classification results for those covers could be transported. What is missing is a notion P: a condition on an embedded graph and its complement that is weak enough to include the model example, strong enough to force the complementary invariants to become trivial, and whose satisfaction leaves a finite combinatorial object. Without P, the isotopy category does not reduce to elementary data, and the equivalence with covers cannot be stated.",
+ "forbidden_terms": [
+  "carte",
+  "carte (2-dimensionnelle)",
+  "map",
+  "maps",
+  "2-dimensional map",
+  "cellular",
+  "2-cells"
+ ],
+ "reference": "A 2-dimensional map is a pair consisting of a compact connected surface X and a finite embedded 1-complex K in X, together with a finite vertex set S in K, such that every connected component of X minus K is an open 2-cell (homeomorphic to an open disc). Equivalently, K minus S is a disjoint union of open 1-cells, and the complementary components of K are open discs.",
+ "examples": [
+  "The tetrahedral graph embedded in the 2-sphere, with four triangular disc faces.",
+  "A single vertex with two loops forming the standard square grid on the torus, with one open square as the complement.",
+  "A projective line (one-sided loop) in the real projective plane, whose complement is an open disc.",
+  "The cube graph embedded in the 2-sphere, with six open quadrilateral faces."
+ ],
+ "nonexamples": [
+  "A single meridian circle on the torus, whose complement is an open annulus rather than a disc.",
+  "Two disjoint circles on the 2-sphere, whose complement contains an open annulus as well as two discs."
+ ],
+ "old_notion": "Arbitrary embedded graphs on surfaces, classified by fundamental groupoids of the complementary pieces, with no finite combinatorial reduction.",
+ "leak": []
+}

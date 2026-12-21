@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_15#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~3",
+ "page": 119,
+ "term": "A-dérivation de bidegré (p,q)",
+ "move": "Specify an operator by its interaction with multiplication and its values on generators, with the sign rule tied to the grading that actually anticommutes.",
+ "guiding_question": "Can I pin down my operator by a product rule and its values on generators, instead of by formulas on every element?",
+ "situation": "Let A be a commutative ring. We work with A-algebras B carrying two independent integer gradings. Homogeneous elements commute up to a sign that depends only on their second indices, so the first grading never contributes a sign. The main cases are tensor products of an exterior algebra with a symmetric algebra, or of a divided power algebra with an exterior algebra. The model example is the Koszul differential, along with the exterior differential on polynomial differential forms: each lowers one index and raises the other, and each is determined by what it does to the generating modules. We want to construct such differentials on both families by a single statement of existence and uniqueness, then show that they square to zero and behave well under direct sums of modules. Writing explicit formulas on all elements forces a separate compatibility check in each case, especially with divided powers. The familiar notion for singly graded algebras does not say which of the two indices should control signs, nor how an operator shifting both should interact with multiplication. We need a notion P, for A-linear operators with a prescribed shift in both indices, under which values on generators settle everything.",
+ "forbidden_terms": [
+  "derivation",
+  "dérivation",
+  "bidegree",
+  "bidegré",
+  "Leibniz",
+  "antiderivation",
+  "product rule"
+ ],
+ "reference": "Let B be a bigraded A-algebra whose sign conventions are governed by the second degree. An A-derivation of bidegree (p,q) of B is an endomorphism d of the underlying bigraded A-module, homogeneous of bidegree (p,q), such that d(xx') = (dx)x' + (-1)^{qn'} x(dx') for all x homogeneous of bidegree (m',n') and all x' in B.",
+ "examples": [
+  "The exterior differential on Sym(E) ⊗ Λ(E), sending x⊗1 to 1⊗x and 1⊗y to 0, of bidegree (-1,1).",
+  "The Koszul differential on Sym(F) ⊗ Λ(E) induced by a linear map u: E → F, sending 1⊗e to u(e)⊗1 and f⊗1 to 0, of bidegree (1,-1).",
+  "The operator on B multiplying each element of bidegree (m,n) by m, of bidegree (0,0).",
+  "The zero endomorphism, regarded as having any prescribed bidegree (p,q)."
+ ],
+ "nonexamples": [
+  "The operator multiplying each element of bidegree (m,n) by m²: it preserves both degrees but fails on a product of two generators of first degree 1 when 2 is nonzero in B.",
+  "Left multiplication by a nonzero homogeneous element b: it is homogeneous and A-linear, but sends 1 to b, whereas the rule forces d(1)=0.",
+  "For q odd, a nonzero operator obeying the rule with the sign omitted, in place of (-1)^{qn'}: on factors of odd second degree this is in general a different condition."
+ ],
+ "old_notion": "A-derivation (or graded antiderivation) of a commutative or singly graded anticommutative A-algebra.",
+ "leak": []
+}

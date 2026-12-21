@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_01#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 236,
+ "term": "variété rationnellement connexe",
+ "move": "Replace a global parametrization by the existence of enough small probes joining general points.",
+ "guiding_question": "Does my argument need a global parametrization, or only that any two general points are joined by a simple probe that can be deformed?",
+ "situation": "Let k be a field and consider normal projective varieties over k whose algebraic fundamental group is trivial. Projective space is the model case: its geometry is governed by a dense family of embedded lines, one through each pair of general points. Corollary 1.3 currently applies only to a narrow class, and the goal is to enlarge its scope to varieties that are nearly of this type, with trivial algebraic fundamental group, in characteristic p where inseparable maps behave badly. Two natural candidates fail. Requiring a global parametrization by projective space is too strong and hard to decide, since there exist unirational threefolds that are not rational. Requiring only weak unirationality is too weak in characteristic p, where the fundamental group can remain nontrivial. Unirationality, a global condition on the function field, is also difficult to verify and to preserve under deformation. What is missing is a notion P that captures the local abundance of such curves through general points, remains stable under deformation, and forces the algebraic fundamental group to vanish in the separable setting. One must identify which consequence of the abundance is actually used in the arguments and check that it survives deformations. Settling this would sharpen the finiteness results currently available.",
+ "forbidden_terms": [
+  "rationally connected",
+  "rational connectedness",
+  "rationnellement connexe",
+  "rationnellement",
+  "connexe",
+  "rationally connected variety"
+ ],
+ "reference": "A normal integral projective variety V over a field k is rationally connected if there exist an integral finite-type k-scheme T and a k-morphism F: T × P^1 → V such that the map T × P^1 × P^1 → V × V, (t,u,u′) ↦ (F(t,u), F(t,u′)), is dominant. In other words, a general pair of points of V is joined by a member of a family of rational curves parametrized by T.",
+ "examples": [
+  "Projective space P^n over k, for any n ≥ 1.",
+  "A smooth quadric hypersurface in P^n over k, of dimension at least 2.",
+  "A smooth cubic threefold over an algebraically closed field: unirational and Fano, but not rational.",
+  "A smooth cubic surface in P^3 over an algebraically closed field."
+ ],
+ "nonexamples": [
+  "A smooth elliptic curve: genus 1, so it admits no nonconstant map from P^1.",
+  "A K3 surface: trivial canonical bundle, with no rational curves through a general point.",
+  "A nodal plane cubic: its normalization is P^1, but the curve is not normal, so the normality requirement excludes it."
+ ],
+ "old_notion": "Rational: birational to projective space; a strictly stronger condition that fails for many varieties of this type, such as smooth cubic threefolds.",
+ "leak": []
+}

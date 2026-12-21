@@ -1,0 +1,35 @@
+{
+ "id": "illusie_1_IV_08#8",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 68,
+ "term": "A-Module simplicial et A-Algèbre simpliciale",
+ "move": "Embed the constant case into the varying case as the trivial family and derive its notions by specialization.",
+ "guiding_question": "Can the classical objects be seen as the constant case of a more flexible family, so that both are handled at once?",
+ "situation": "Over a commutative ring A, the homotopy theory of modules is well understood through complexes of A-modules concentrated in non-negative degrees. Quasi-isomorphisms, homotopy and the derived category all arise from this picture. Free resolutions of algebras, however, leave the world of A-linear complexes, because the multiplication of an algebra is not additive degree by degree and cannot be encoded by a chain complex alone. One wants a single homotopical framework in which modules, algebras, and algebras over a further base B are treated uniformly, with homotopy, fibrations and quasi-isomorphisms defined once for all. The task is to build such a framework so that the classical statement for complexes is recovered as one special case. A natural candidate is a notion P of object over A, which should contain ordinary A-modules and A-algebras as a rigid special case of a more flexible family, while allowing resolutions to stay inside that family. What is missing is a precise choice of the base object over which these objects are formed, such that the rigid case reproduces the classical derived category.",
+ "forbidden_terms": [
+  "simplicial",
+  "simplicial module",
+  "simplicial algebra",
+  "A-Module simplicial",
+  "A-Algèbre simpliciale",
+  "Module simplicial",
+  "trivial simplicial ring",
+  "simplicial ring"
+ ],
+ "reference": "For a ring A, an A-module simplicial (resp. A-algebra simplicial) is a module (resp. algebra) over A regarded as the trivial simplicial ring, namely the simplicial ring with A in every degree and identity face and degeneracy maps. Concretely, it is a simplicial abelian group (resp. simplicial ring) whose every term is an A-module (resp. A-algebra) and whose face and degeneracy maps are A-linear (resp. A-algebra maps). The category of such objects is denoted A-Mods (resp. A-Algs).",
+ "examples": [
+  "The constant simplicial A-module M, with M in every degree and identity face and degeneracy maps, for any A-module M.",
+  "The free simplicial A-module A[X], with A[X]_n the free A-module on the set X_n, for a simplicial set X.",
+  "The constant simplicial A-algebra B, with B in every degree and identity structure maps, for any A-algebra B.",
+  "A simplicial A-module whose terms are free A-modules and whose face maps are A-linear, such as a levelwise free resolution of a simplicial object."
+ ],
+ "nonexamples": [
+  "A chain complex of A-modules with a differential but no face or degeneracy maps and no simplicial identities.",
+  "A simplicial abelian group over Z in which a acts by a in degree 0 but by a^2 in degree 1, so the face maps are not A-linear.",
+  "A simplicial set with no module structure, such as the simplicial circle, which carries no A-action at all."
+ ],
+ "old_notion": "Chain complexes of A-modules in non-negative degrees, together with their derived category.",
+ "leak": []
+}

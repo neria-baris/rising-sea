@@ -1,0 +1,35 @@
+{
+ "id": "deligne_weil2_part_05#4",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 36,
+ "term": "représentation pure, mixte, i-pure, poids d'une représentation",
+ "move": "Transfer a definition to a setting with an ambiguous generator after checking that the invariant ignores the ambiguity.",
+ "guiding_question": "My definition needs an element that is only defined up to ambiguity: is the quantity I extract blind to that ambiguity?",
+ "situation": "Consider a degenerating family of varieties over a local field with finite residue field, and the local Weil group acting on the cohomology of its special fiber through the nearby cycles. Over a finite field, the Frobenius acts on cohomology and its eigenvalues carry strong arithmetic constraints, and one wants an analogous control in the local setting. The model example is the inertia invariants of the nearby cycles, on which a lift of Frobenius acts with several distinct sizes of eigenvalues. The target is a family of representations of the local Weil group, where one would like to attach to each representation a numerical datum behaving like the Frobenius eigenvalues over a finite field. The obstacle is that there is no single Frobenius element: two lifts of Frobenius differ by an element of inertia, so the eigenvalues of a chosen lift are not intrinsic. One must find a notion P, attached to a representation and an integer index, that does not depend on the choice of lift, and show that it organizes the representation into a filtration whose pieces are controlled. The goal is to prove that the inertia action on representations satisfying notion P is finite, and to state a filtration theorem for arbitrary representations in terms of notion P. What is missing is a precise invariant that survives the change of lift and is compatible with the filtration.",
+ "forbidden_terms": [
+  "pure",
+  "mixed",
+  "i-pure",
+  "weight",
+  "poids",
+  "mixte",
+  "représentation pure",
+  "représentation mixte"
+ ],
+ "reference": "A representation V of the local Weil group is i-pure of weight w if, for some (equivalently every) lift F of Frobenius, the eigenvalues of F on the i-th graded piece of the inertia-invariant filtration all have absolute value q^(w/2), where q is the residue cardinality. A representation is mixed if it admits a filtration by Weil-group-stable subspaces whose graded pieces are pure, and the weights of V are the values w for which such graded pieces are nonzero. The i-weight is well defined because two lifts of Frobenius differ by inertia, and the resulting eigenvalues differ only by roots of unity, which have absolute value 1.",
+ "examples": [
+  "The trivial representation of the Weil group, which is pure of weight 0.",
+  "The character Q_l(1) of the Weil group, restricted from the Tate twist, which is pure of weight -2.",
+  "An unramified character sending Frobenius to an element of absolute value q^(w/2), which is pure of weight w.",
+  "A direct sum of an unramified character with Frobenius of absolute value 1 and one with absolute value q, which is mixed with two weights."
+ ],
+ "nonexamples": [
+  "The Steinberg representation (two-dimensional with nonzero monodromy), which is mixed but not pure, since its graded pieces have different weights.",
+  "An unramified character whose Frobenius eigenvalue is 2 when q = 3, since |2| is not a power of q^(1/2).",
+  "A two-dimensional representation whose Frobenius eigenvalues have absolute values 1 and q with no invariant filtration by Weil-group-stable subspaces."
+ ],
+ "old_notion": "Purity of the Frobenius eigenvalues on the unramified quotient for a fixed chosen lift of Frobenius.",
+ "leak": []
+}

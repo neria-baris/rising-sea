@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_14#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 121,
+ "term": "immersion (immersion ouverte, immersion fermée)",
+ "move": "Turn a class of concrete subobjects into an isomorphism-invariant property of maps with a local recognition criterion.",
+ "guiding_question": "Can I express 'is a part of' as a property of maps that survives isomorphism and change of context?",
+ "situation": "Let X be a scheme over a base, and consider a morphism f: Y -> X that arises from a fibre product or from the spectrum of a quotient ring. In practice f is only isomorphic to a literal inclusion of a sub-object of X: after relabelling the source, Y sits inside X with a chosen structure sheaf. The model cases are an open chart of a variety, a hypersurface in projective space, and a quasi-projective variety embedded in projective space. The aim is to propose a notion P of morphism that holds in these cases, depends only on the isomorphism class of the source, and can be checked locally on X. A good notion P should be stable under products and base change, so that inverse images of the objects it describes are again of the same kind. What is missing is a property of morphisms that expresses 'Y is a part of X' without fixing a literal sub-object, and that can be detected on stalks or on local charts.",
+ "forbidden_terms": [
+  "immersion",
+  "immersion ouverte",
+  "immersion fermée",
+  "open immersion",
+  "closed immersion",
+  "subprescheme",
+  "subscheme"
+ ],
+ "reference": "A morphism f: Y -> X is an immersion if it factors as Y -> Z -> X where Y -> Z is an isomorphism and Z -> X is a subprescheme injection. It is a closed immersion when Z is a closed subprescheme of X and an open immersion when Z is an open subprescheme of X. Equivalently, f is an immersion exactly when it is a closed immersion followed by an open immersion, up to isomorphism of the source.",
+ "examples": [
+  "The inclusion of an open subscheme U of X, such as an affine open chart of a variety.",
+  "The closed immersion Spec(k[x]/(x^2)) -> Spec k[x] of a nonreduced point.",
+  "The inclusion of a hypersurface in projective space defined by one homogeneous equation.",
+  "The inclusion of a quasi-projective variety, viewed as a locally closed subscheme of projective space."
+ ],
+ "nonexamples": [
+  "The normalization A^1 -> cusp curve, which is finite and not injective on points, so it is not an isomorphism onto a locally closed piece.",
+  "The generic point Spec k(t) -> A^1_k, whose image is not locally closed.",
+  "The absolute Frobenius of A^1 over F_p, which is bijective on points but not an isomorphism onto its image."
+ ],
+ "old_notion": "A literal inclusion of a closed or open subscheme given as a fixed subobject of X, without the freedom to relabel the source.",
+ "leak": []
+}

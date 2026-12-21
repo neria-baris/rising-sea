@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_04#8",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 31,
+ "term": "A-variété",
+ "move": "Parametrise a theory by its class of admissible functions, required only to satisfy the closure axioms the desired constructions use.",
+ "guiding_question": "What closure properties of my functions does each theorem use, and what is the theory of an arbitrary class having just those?",
+ "situation": "Smooth manifolds, real analytic manifolds and Nash manifolds are each built by gluing local charts along transition maps of one fixed type: all smooth maps, all convergent power series, or all algebraic maps. The differential calculus on each of these manifolds, including the inverse and implicit function theorems and the integration of differential forms, has been developed separately for each choice. The theorems in this calculus each invoke a particular closure property of the functions involved, such as preparation by polynomials, continuation along paths, or stability under integration of Pfaffian systems. One wants a single framework in which the class of admissible functions is a free parameter and the theory is indexed by the properties actually used. Such a framework would allow manifolds to be defined over small constant fields and would attach to each point an arithmetic residue field. Nothing yet provides a notion P that organises these classes of functions so that the differential calculus depends only on the closure properties it uses and the arithmetic of the resulting manifolds can be read off.",
+ "forbidden_terms": [
+  "A-variété",
+  "A-variety",
+  "A-variétés",
+  "A-varieties",
+  "system of subrings",
+  "subring system"
+ ],
+ "reference": "Fix, for each n, a subring A_n of the ring of real analytic germs at the origin of R^n, and write A = (A_n). An A-variety is a topological space with an atlas whose charts are homeomorphisms onto open subsets of R^n and whose transition maps are germs of functions lying in the corresponding A_n. The definition is completed from the paraphrase of the source, since the verbatim start is cut off.",
+ "examples": [
+  "A_n = all real analytic germs at 0: the real analytic manifolds.",
+  "A_n = Nash germs (algebraic functions): the Nash manifolds.",
+  "A_n = polynomial germs: manifolds whose charts are glued by polynomial maps.",
+  "A_n = convergent real power series with rational coefficients: a manifold defined over the rationals."
+ ],
+ "nonexamples": [
+  "A smooth manifold whose transition maps include a flat non-analytic function such as exp(-1/x^2), which is not an analytic germ.",
+  "A topological manifold whose transition maps are merely continuous.",
+  "A real analytic manifold with polynomial A_n whose transition maps include exp(x), which is analytic but not in the polynomial subring."
+ ],
+ "old_notion": "Manifolds with transition maps fixed in advance to be smooth, analytic or Nash, each treated as a separate theory.",
+ "leak": []
+}

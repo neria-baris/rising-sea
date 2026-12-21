@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_IV_01#2",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 238,
+ "term": "faisceau (resp. ℤ-Module) gradué",
+ "move": "Repackage a decorated object as an ordinary object over an enlarged base, so that general theorems apply componentwise.",
+ "guiding_question": "Can extra structure on my objects be absorbed into the choice of base, so that I inherit the theory instead of rewriting it?",
+ "situation": "Let T be a topos equipped with a sheaf of rings O. The theory of sheaves of abelian groups and of O-modules on T is already available, together with its homological machinery: resolutions, derived functors and cotangent complexes. We wish to study a family of objects that the existing chapters do not cover. A model example is the object formed by the structure sheaf O and a module M_0 that appears in the description of the dual numbers, where the two pieces carry distinct integer labels. The target is to build the derived theory for such objects over T, in the same generality as before and without repeating the arguments. What is missing is a notion P that places these objects in a category where the standard constructions apply. Without P, one cannot yet form resolutions or verify that the category has enough injectives. One suspects that an object with this extra structure might be an ordinary object over some other base topos, so that the existing theory is inherited. Determine a notion P for sheaves and O-modules over T that makes the derived constructions available.",
+ "forbidden_terms": [
+  "graded",
+  "graded sheaf",
+  "graded module",
+  "graduation",
+  "gradué",
+  "faisceau gradué",
+  "grading"
+ ],
+ "reference": "A graded sheaf of abelian groups (resp. graded O-module) on a topos T is a sheaf (resp. O-module) F together with a family of subobjects F_n, n in the integers, such that each F_n is an O-submodule in the module case and F is the direct sum of the F_n in the category of sheaves (resp. O-modules). Equivalently, the structure is a decomposition F = direct sum over n in Z of F_n into direct summands indexed by the integers.",
+ "examples": [
+  "The constant sheaf Z_X placed entirely in integer 0, with F_0 = Z_X and F_n = 0 for n not equal to 0.",
+  "The direct sum over n in Z of copies of Z_X, with the n-th copy taken as F_n.",
+  "The O-module O + M_0 in which O sits in integer 0 and M_0 sits in integer 1, as in the dual numbers.",
+  "An ordinary module M over a point, decomposed as the direct sum over n of a given family of abelian groups M_n."
+ ],
+ "nonexamples": [
+  "A sheaf with an increasing filtration by subsheaves whose successive quotients do not split as a direct sum.",
+  "The product sheaf of Z_X over all integers, which is not the direct sum of its integer-indexed subsheaves.",
+  "An O-module with a family of submodules whose sum is a proper submodule, so that the whole object is not decomposed."
+ ],
+ "old_notion": "The ungraded sheaf or module, that is, the plain object with no integer-indexed decomposition.",
+ "leak": []
+}

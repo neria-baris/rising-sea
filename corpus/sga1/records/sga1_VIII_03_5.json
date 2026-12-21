@@ -1,0 +1,34 @@
+{
+ "id": "sga1_VIII_03#5",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 188,
+ "term": "morphisme de descente effective",
+ "move": "Name the situations in which every consistent family of local data is realised by a global object, and measure how far the known coverings are from it.",
+ "guiding_question": "For which coverings and which classes of objects does every compatible local datum come from a global object, and what is the exact obstruction otherwise?",
+ "situation": "A morphism of base schemes S' → S is given, and for each scheme X' over S' one has a family of local objects on the pieces of an fpqc cover of S', together with transition isomorphisms that satisfy the cocycle condition. The model case is Weil's Galois construction: a variety over a finite extension field, equipped with transition isomorphisms obeying the cocycle condition, arises from a variety over the base field. Cartier's construction over inseparable extensions does the same for modules and affine schemes. One wants to know along which morphisms every such system of compatible local objects is realized by a global object over S. Full faithfulness of the pullback functor already gives uniqueness of the realizing object and of morphisms between such objects, but not existence. Faithful flatness combined with quasi-compactness is insufficient for existence on arbitrary schemes. Existence holds for modules and affine schemes, so the property must depend on the pair consisting of the morphism and the class of objects considered. The open question is which morphisms make a notion P automatic: for which coverings does every compatible local system come from a global object, and what is the exact obstruction when it does not?",
+ "forbidden_terms": [
+  "effective descent",
+  "descente effective",
+  "effective descent morphism",
+  "descent datum",
+  "descent",
+  "descente",
+  "effective"
+ ],
+ "reference": "A morphism g: S' → S is of effective descent if for every S'-scheme X', every descent datum on X' relative to g is effective, meaning it is isomorphic to the datum arising from some S-scheme X together with an isomorphism X ×_S S' ≅ X' compatible with the data. Equivalently, the pullback functor from S-schemes to descent data on S'-schemes is essentially surjective for every S'-scheme X'.",
+ "examples": [
+  "The identity morphism S → S, trivially, since every datum is already defined over S.",
+  "A Zariski open covering S' = ⊔ U_i → S, where local schemes glue along the cocycle condition.",
+  "A finite Galois covering Spec L → Spec K of fields, for objects that are quasi-projective over Spec L.",
+  "A finite locally free morphism S' → S, for quasi-projective X' over S' with an orbit condition on the data."
+ ],
+ "nonexamples": [
+  "A faithfully flat quasi-compact morphism of rings that is not finite locally free, for which some non-quasi-projective scheme carries a datum that does not come from S (Raynaud-type counterexample).",
+  "A purely inseparable field extension K ⊂ L of degree p, where existence fails for general schemes even though it holds for modules.",
+  "A morphism that is only fully faithful on objects, such as a radicial morphism that is not an isomorphism, where uniqueness holds but existence can fail."
+ ],
+ "old_notion": "Full faithfulness of the pullback functor on S-schemes (uniqueness of descended objects and morphisms), which gives no existence statement.",
+ "leak": []
+}

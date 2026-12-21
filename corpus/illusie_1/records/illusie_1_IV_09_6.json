@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_09#6",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~2",
+ "page": 76,
+ "term": "foncteur cône et suspension",
+ "move": "Construct an operation once on a universal small object and transport it to all objects by tensoring.",
+ "guiding_question": "Is my operation the product of a fixed universal gadget with the object, so that it can be defined in any setting acted on by that gadget?",
+ "situation": "Over a simplicial ring A, the category of simplicial A-modules is to be equipped with a derived category D(A) carrying structure: a way to move between degrees, distinguished triangles, and Ext groups. A model case is a pointed space, whose reduced construction on the simplicial interval and on the simplicial circle shows how such operations should behave. For ordinary chain complexes, the required degree-moving operation is available by tensoring with the chains of a circle. The obstacle is that simplicial modules have no such built-in operation, and over a non-constant A one cannot reduce to complexes through the normalization N. The goal is to find a notion P: an operation defined uniformly for every simplicial A-module, functorial in it, and producing exact sequences, so that adjunctions and full faithfulness can be proved and Ext can then be defined. What is missing is a single construction that works over every base at once.",
+ "forbidden_terms": [
+  "cone",
+  "suspension",
+  "cône",
+  "cone functor",
+  "suspension functor",
+  "foncteur cône"
+ ],
+ "reference": "For a simplicial A-module E, the cone functor sends E to γE = γ ⊗_Z E, and the suspension functor sends E to σE = σ ⊗_Z E, where γ and σ are the simplicial Z-modules of the universal exact sequence 0 → Z → γ → σ → 0. Tensoring this sequence with E gives the natural exact sequence 0 → E → γE → σE → 0, which splits degreewise.",
+ "examples": [
+  "E = Z (constant simplicial module): its cone is γ and its suspension is σ.",
+  "E = 0 (zero module): both its cone and its suspension are 0.",
+  "E = A (the simplicial ring as a module over itself): its cone is γ ⊗ A and its suspension is σ ⊗ A.",
+  "E = Z^n (direct sum of n copies of Z): its cone is γ^n and its suspension is σ^n."
+ ],
+ "nonexamples": [
+  "E ↦ E ⊗ S, where S is a sequence depending on A rather than on Z, so it is not defined uniformly over all bases.",
+  "E ↦ E ⊗ σ alone, which drops the middle term and does not produce a short exact sequence 0 → E → X → Y → 0.",
+  "E ↦ E, the identity functor, which has no quotient term and therefore no exact sequence of the required form."
+ ],
+ "old_notion": "The degree-moving operation on chain complexes, obtained by tensoring with the chains of a circle and available only after passing to complexes via N.",
+ "leak": []
+}

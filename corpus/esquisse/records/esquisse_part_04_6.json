@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_04#6",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 30,
+ "term": "principe des choix anodins",
+ "move": "Measure the non-canonicity of a construction by the homotopy type of its space of choices, and treat contractibility as uniqueness.",
+ "guiding_question": "What is the space of all the choices I made, and which of its homotopy groups is nonzero?",
+ "situation": "Many constructions in topology and geometry require auxiliary selections, such as a metric, a section, a frame, or a decomposition of a surface. The outputs are usually determined only up to some equivalence, and the standard practice is to check that they agree up to isotopy. For tubular neighbourhoods of a submanifold, the resulting embedding is determined up to isotopy. For surfaces of type (g,v), the mapping class description records a similar ambiguity, and the identity component of the automorphism group behaves differently across the anabelian range. Strict independence of the selections fails almost everywhere, so one cannot simply assert that the output is unchanged by a different choice. The open problem is to decide, for a given construction, how much ambiguity remains and at what level of higher coherence one must work to make the construction usable. No single notion P currently separates the situations where an arbitrary selection is harmless from those where it leaves a genuine obstruction. Build such a notion P, and show which level of coherence it requires in each case.",
+ "forbidden_terms": [
+  "choix anodins",
+  "anodin",
+  "innocent",
+  "innocent choice",
+  "contractible",
+  "canonical"
+ ],
+ "reference": "Suppose a construction depends on arbitrary choices, and let the space of all admissible choices be the parameter space. The output is canonical up to a defect that is genuine when some choice is made in a space with nontrivial homotopy, and the defect is only apparent when every choice is made in a contractible space.",
+ "examples": [
+  "Choosing a Riemannian metric on a smooth manifold: the space of metrics is convex, hence contractible.",
+  "Choosing a connection on a vector bundle: the space of connections is affine, hence contractible.",
+  "Choosing a partition of unity subordinate to an open cover: the space of such partitions is convex.",
+  "Choosing a tubular neighbourhood of a closed submanifold: the space of such structures is contractible up to the relevant isotopy."
+ ],
+ "nonexamples": [
+  "Choosing a basepoint in a circle: the space of choices is the circle, which has nontrivial fundamental group.",
+  "Choosing a trivialisation of a line bundle over a circle: the space of trivialisations has components indexed by the integers.",
+  "Choosing a homeomorphism of a surface with a standard model: the space of such choices has components given by the mapping class group."
+ ],
+ "old_notion": "Strict independence: the output of the construction is literally unchanged under every change of the choices made.",
+ "leak": []
+}

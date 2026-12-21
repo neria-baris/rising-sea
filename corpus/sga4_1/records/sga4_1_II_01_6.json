@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_II_01#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_II",
+ "page": 112,
+ "term": "site",
+ "move": "Drop the underlying object and keep only the interface that the theory actually consumes, as a structure on an abstract category.",
+ "guiding_question": "What does my theory really ask of the underlying object, and can anything that answers those requests take its place?",
+ "situation": "We want one framework in which sheaf theory can be developed once and then applied to very different settings. The basic model example is the family of open subsets of a space, ordered by inclusion, where sheaves and their cohomology are well understood. A second example is the étale structure on a scheme, whose admissible maps between schemes are not subsets of any underlying space. A third is the category of G-sets for a group G, where the relevant local pieces are not inclusions at all. The goal is to prove one theorem: the inclusion of sheaves into presheaves has a left exact left adjoint, from which the limit and colimit properties of sheaf categories follow. For the Zariski case on an irreducible scheme, constant coefficients give only trivial cohomology, which shows that subsets alone are too little. What is missing is a notion P that attaches to an ordinary category enough extra structure to make sheaves and this adjunction meaningful, without requiring points or subsets as the basic data.",
+ "forbidden_terms": [
+  "site",
+  "sites",
+  "topology",
+  "topologie",
+  "topological",
+  "Grothendieck topology"
+ ],
+ "reference": "A site is a category C equipped with a Grothendieck topology: for each object U of C, a collection of families of morphisms {U_i → U}, called covering families, is specified. These collections must be stable under base change along arbitrary morphisms, and they must satisfy the local character axiom, so that a family is covering when it becomes covering after pulling back along each member of a covering family.",
+ "examples": [
+  "The open subsets of a topological space, ordered by inclusion, with open covers as the covering families.",
+  "The small étale site of a scheme X: étale X-schemes, with jointly surjective étale families as covers.",
+  "The category of finite G-sets for a finite group G, with jointly surjective families as covers.",
+  "The category of fields finite over a given field k, with jointly surjective families of field homomorphisms as covers."
+ ],
+ "nonexamples": [
+  "A bare category with no assigned covering families: the covering data that sheaf conditions consume is missing.",
+  "A family of open covers of a space that is not stable under restriction to smaller open sets: it fails base change.",
+  "A category in which only some objects carry covering families and the identity family is not covering: the maximal-sieve condition fails."
+ ],
+ "old_notion": "A topological space, in which the only admissible opens are subsets of the space and sheaves are defined on those subsets.",
+ "leak": []
+}

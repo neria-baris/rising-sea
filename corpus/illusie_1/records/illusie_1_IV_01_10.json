@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_01#10",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 244,
+ "term": "catégorie dérivée graduée D.(T)gr",
+ "move": "Invert the equivalences in the enriched category and record how the result decomposes.",
+ "guiding_question": "In which category are my choices irrelevant and my invariants composable, and can I still project onto the piece I care about there?",
+ "situation": "Let T be a site and consider graded objects in simplicial sheaves on T, with one simplicial sheaf per weight and morphisms that respect weights. Over a point, the expected model is a product, one factor per weight, of the ordinary homotopy-theoretic setting, where each factor carries sequences of simplicial sets up to weak equivalence. The aim is a setting in which the graded cotangent complex of a morphism of algebras has a well-defined meaning, and in which connecting maps of triangles, which have degree one or two, can be composed and read one weight at a time. The difficulty is that resolutions of a given object are unique only up to weak equivalence, so the obstruction classes one wants are not visible as honest maps between actual objects. A first guess is that the weights decouple once such identifications are made. This holds for bare sheaves but seems to fail once a multiplication links the weights. One would like to know whether there is a category in which my choices become irrelevant, my invariants compose, and the weight-one component can still be recovered by a projection. A notion P would supply that setting, and its absence is the obstacle.",
+ "forbidden_terms": [
+  "catégorie dérivée graduée",
+  "D.(T)gr",
+  "graded derived category",
+  "derived category",
+  "dérivée graduée",
+  "localization"
+ ],
+ "reference": "The graded derived category of a site T is the category obtained from graded simplicial sheaves on T by formally inverting the morphisms that are quasi-isomorphisms in each weight. Its objects are the graded simplicial sheaves, and its morphisms are formal composites of morphisms and inverses of weightwise quasi-isomorphisms, taken modulo the relations that these composites impose.",
+ "examples": [
+  "Over a point, the product over weights n of the ordinary derived category of simplicial sets, one factor per weight.",
+  "A graded simplicial sheaf concentrated in weight 0, viewed as an object of the graded derived category, with its identity morphism.",
+  "Two different weightwise cofibrant resolutions of the same graded algebra, which become isomorphic after the inversion.",
+  "The weight-n extraction functor applied to graded simplicial sheaves, passed to the graded derived category, which sends weightwise quasi-isomorphisms to isomorphisms."
+ ],
+ "nonexamples": [
+  "The category of graded simplicial sheaves itself, where a weightwise quasi-isomorphism is not invertible.",
+  "The ungraded derived category of simplicial sheaves on T, which forgets the weight decomposition entirely.",
+  "The homotopy category of graded simplicial sheaves modulo homotopy classes of maps, which does not invert weightwise quasi-isomorphisms, so unrelated resolutions can remain distinct."
+ ],
+ "old_notion": "The category of graded simplicial sheaves itself, with no inversion of weightwise quasi-isomorphisms.",
+ "leak": []
+}

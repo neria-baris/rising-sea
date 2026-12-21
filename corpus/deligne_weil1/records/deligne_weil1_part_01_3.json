@@ -1,0 +1,35 @@
+{
+ "id": "deligne_weil1_part_01#3",
+ "work": "deligne_weil1",
+ "author": "deligne",
+ "group": "deligne_weil1_part",
+ "page": 3,
+ "term": "morphisme de Frobenius",
+ "move": "Turn the condition that singles out the objects to be counted into the fixed-point condition of a structure-preserving self-map, so that trace methods apply.",
+ "guiding_question": "Can the set I want to count or describe be written as the fixed points of a self-map that acts on some linear invariant?",
+ "situation": "Let X be a variety given by polynomial equations over a finite field k with q elements. Counting its points over the finite extensions of k is a basic problem, and the model example is the affine line, whose points over each extension are easy to list. The target is to package all these counts into a single formula: the number of points over the n-th extension should equal an alternating sum of traces of an operator acting on a cohomology space attached to X. Such a formula would turn the arithmetic count into linear algebra and make the eigenvalues of that operator the objects of study. The obstacle is that the natural arithmetic symmetry, the substitution of Galois automorphisms into coordinates, permutes the points but is only a symmetry of the base field, not a self-map of the variety over the algebraic closure, so it does not act on cohomology in the way a fixed-point theorem requires. What is missing is a notion P: an endomorphism of X over the algebraic closure, geometric in nature, whose fixed points recover exactly the points defined over k, and whose induced action on cohomology gives the trace identity. Find a notion P that fits, and explain why the counting formula follows.",
+ "forbidden_terms": [
+  "Frobenius",
+  "morphisme de Frobenius",
+  "Frobenius morphism",
+  "absolute Frobenius",
+  "relative Frobenius",
+  "Frobenius endomorphism",
+  "p-th power",
+  "q-th power"
+ ],
+ "reference": "For a scheme X over a finite field F_q, where q is a power of a prime p, the Frobenius morphism F: X -> X is the endomorphism of X over F_q that is the identity on the underlying topological space and sends each regular function to its q-th power. In affine coordinates, it sends a point with coordinates x to the point with coordinates x^q.",
+ "examples": [
+  "The affine line A^1 over F_q, a scheme of characteristic p with q a power of p.",
+  "The projective line P^1 over F_q.",
+  "The spectrum of the finite field F_(q^n), viewed as an F_q-scheme.",
+  "An elliptic curve over F_q given by a Weierstrass equation with coefficients in F_q."
+ ],
+ "nonexamples": [
+  "The affine line over Q, which has characteristic zero, so no prime p is available.",
+  "Complex conjugation on the affine line over C: a semilinear automorphism that is not a morphism over C and is not defined in characteristic p.",
+  "The map x -> x^(q+1) on the affine line over F_q: a polynomial endomorphism whose fixed points are not the F_q-rational points."
+ ],
+ "old_notion": "The Galois substitution acting on coordinates: a semilinear symmetry of the base field that permutes points but is not a morphism of the variety over the algebraic closure.",
+ "leak": []
+}

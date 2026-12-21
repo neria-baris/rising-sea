@@ -1,0 +1,34 @@
+{
+ "id": "weil1951_part_04#10",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 31,
+ "term": "fonction L(s, φ; K/k) d'une fonction φ invariante",
+ "move": "Keep the shape of a known formula, define it linearly on all invariant functions, and replace finite averaging by invariant integration.",
+ "guiding_question": "Which ingredients does my formula actually consume, and in what larger setting do all of them still exist?",
+ "situation": "Consider a Galois extension K/k of a number field and the arithmetic data attached to it. The model example is the zeta function of k, together with its twists by characters of the idele class group, which encode how primes of k behave. The goal is to build generating series of this kind for arbitrary invariant functions, and to factor them over the primes of k in a way that contains a known factorization for finite Galois extensions as a special case. The finite-group construction works because the Frobenius element of each prime is a single element of a finite group, so averages over Frobenius classes are finite sums. In the infinite profinite setting of the absolute Galois group relative to k, the Frobenius at a prime is determined only up to a compact inertia subgroup, so it is a coset rather than an element. What is missing is a notion P that assigns a number to each invariant function at each prime by replacing finite averages with normalized Haar-type averages over these cosets, while remaining compatible with inflation and induction. One must decide which features of the finite-group construction survive in this setting, and whether the notion P exists there.",
+ "forbidden_terms": [
+  "L-function",
+  "fonction L",
+  "L(s, φ; K/k)",
+  "log L",
+  "Artin L-function",
+  "Hecke L-function",
+  "Euler product"
+ ],
+ "reference": "For a Galois extension K/k with group G, and a function φ invariant under conjugation on G, one defines L(s, φ; K/k) by log L(s, φ; K/k) = Σ over primes 𝔭 of k and integers n > 0 of M(φ, 𝔭^n) / (n (N𝔭)^{ns}), where M(φ, 𝔭^n) is the normalized average of φ over the Frobenius coset of 𝔭^n (a finite average when G is finite, and a Haar average over the coset of an inertia group in general). The logarithm of L is therefore a sum over prime powers of k, and L is determined by φ through this sum.",
+ "examples": [
+  "φ ≡ 1 on the group, for any Galois extension K/k: the result is the zeta function of k.",
+  "K/k abelian and φ a character of its Galois group: the result is a Hecke-type function attached to a Grössencharacter.",
+  "K/k finite Galois with group G and φ the character of an irreducible two-dimensional representation of G: the result is the classical finite-group object of Artin.",
+  "K/k with abelian Galois group and φ a class function taking the value 1 on the identity and 0 elsewhere: the result is the zeta function of k with its factors at ramified primes modified by the inertia average."
+ ],
+ "nonexamples": [
+  "A function φ that is not invariant under conjugation, so that M(φ, 𝔭^n) depends on the chosen representative of the Frobenius coset.",
+  "The bare series Σ M(φ, 𝔭^n) / (N𝔭)^{ns} without the 1/n weights; its logarithm is not the sum defining the object.",
+  "The zeta function of K itself, summed over primes of K rather than over primes of k."
+ ],
+ "old_notion": "Artin's L-function, defined for a finite Galois group by averaging a class function over Frobenius classes.",
+ "leak": []
+}

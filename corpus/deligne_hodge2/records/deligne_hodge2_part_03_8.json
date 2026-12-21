@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_03#8",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 22,
+ "term": "poids n d'une structure de Hodge réelle",
+ "move": "Detach a numerical invariant from the source that used to determine it and define it from the object's own symmetry.",
+ "guiding_question": "Which index that I read off from the construction is really an intrinsic property that could differ from it?",
+ "situation": "Let X be a compact Kähler manifold. Its cohomology in a fixed degree n is well behaved: the pieces coming from the geometry all sit at the same level, so the cohomology in degree n can be handled as a single uniform object. Open varieties break this uniformity. The cohomology of a smooth open variety in one degree is assembled from several pieces that cannot be separated by degree alone, and no invariant yet sorts them cleanly. The aim is to build a class of elementary building blocks: objects with a clean internal grading, defined over the reals and intrinsic to the structure rather than to the geometry that produced it. A general object carrying a filtration should then be assembled from these blocks. The strategy is to find the stable part of the grading that survives the passage to open varieties, to show that it is compatible with the natural filtration on the general objects, and to check that the resulting blocks are rigid under complex conjugation. What is missing is a notion P that isolates these blocks from the general case and can be read off from the real scalar action alone.",
+ "forbidden_terms": [
+  "weight",
+  "poids",
+  "pure",
+  "réelle",
+  "real Hodge structure",
+  "structure de Hodge réelle"
+ ],
+ "reference": "A real Hodge structure V has weight n if its complexification decomposes as a direct sum of pieces V^{p,q} with V^{p,q} = 0 unless p + q = n. Equivalently, the real scalars R^× acting through the Deligne torus S act on V by the n-th power of the identity, that is, the central action is multiplication by x^n.",
+ "examples": [
+  "H^n(X, R) for a compact Kähler manifold X of dimension d in degree n: all types satisfy p + q = n.",
+  "H^1 of a complex elliptic curve: types (1,0) and (0,1), total degree 1.",
+  "H^2 of a K3 surface: types (2,0), (1,1), (0,2), total degree 2.",
+  "The Tate structure Q(-1) of rank one with type (1,1), which has the property at n = 2."
+ ],
+ "nonexamples": [
+  "H^1 of the multiplicative group G_m over C: a rank-one structure of type (1,1), which satisfies the condition at n = 2 but not at n = 1.",
+  "H^1 of a complex curve with two or more punctures removed: it has a piece of total degree 1 and a piece of total degree 2, so no single n works.",
+  "H^2 of the complement of a smooth hyperplane arrangement: pieces of several total degrees appear together, so the condition fails for every n."
+ ],
+ "old_notion": "",
+ "leak": []
+}

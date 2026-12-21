@@ -1,0 +1,32 @@
+{
+ "id": "arxiv_2611.19678_part_01#4",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 3,
+ "term": "Busemann convex (Busemann nonpositive curvature)",
+ "move": "Weaken a structural hypothesis to the one consequence the argument actually uses, so that the intended example is admitted.",
+ "guiding_question": "Which consequences of my strong hypothesis does the argument use, and is there a weaker, already named condition that yields exactly those and includes the example I want?",
+ "situation": "A geodesic metric space is given, in which any two geodesic segments define a time-indexed family of pairs of points. The model example is the sequence space ℓ^p with 1<p<∞ and its straight segments, where the distance between two constant-speed segments is the norm of an affine function of the parameter. Trees, the hyperbolic plane, and CAT(0) spaces are also known to share the relevant behaviour. One wants to build, on a class of targets that contains ℓ^p, a logarithm map that does not increase distances, tangent cones, and from these a Bott-type construction whose elements depend continuously on the base point. The available theory assumes a Euclidean-type triangle comparison, which excludes ℓ^p for p≠2, so its hypothesis is too strong. What is missing is a notion P that yields unique geodesics and a non-expanding logarithm, is satisfied by ℓ^p for every 1<p<∞, and is weaker than the CAT(0) condition.",
+ "forbidden_terms": [
+  "Busemann convex",
+  "Busemann",
+  "convex",
+  "convexity",
+  "nonpositive curvature",
+  "convexe"
+ ],
+ "reference": "A geodesic metric space X is Busemann convex if for any two geodesics γ1, γ2: [0,1] → X, the function t ↦ d(γ1(t), γ2(t)) is convex on [0,1]. Thus the distance between pairs of geodesics, parametrised proportionally to arc length, never bulges upward between its endpoint values.",
+ "examples": [
+  "ℓ^p with 1<p<∞ and its straight segments (Busemann convex but not CAT(0) when p≠2)",
+  "R^2 with the ℓ^1 norm and its straight segments",
+  "An R-tree, where geodesics between points are unique arcs",
+  "The hyperbolic plane with its Riemannian metric (CAT(-1), hence Busemann convex)"
+ ],
+ "nonexamples": [
+  "The round 2-sphere: two meridians from one pole to the other give a distance that rises and then falls",
+  "The circle of length 2π with its arc metric: two geodesics moving in opposite directions give a distance with an interior peak"
+ ],
+ "old_notion": "CAT(0) (Alexandrov nonpositive curvature), which additionally requires comparison with Euclidean triangles and is therefore strictly stronger.",
+ "leak": []
+}

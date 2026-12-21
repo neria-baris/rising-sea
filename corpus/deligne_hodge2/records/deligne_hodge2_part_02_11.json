@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge2_part_02#11",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 14,
+ "term": "acyclique pour T",
+ "move": "Replace a strong existence property by the one vanishing consequence that the computations actually use.",
+ "guiding_question": "Which single property of my ideal test objects do the proofs use, and which more convenient objects also have it?",
+ "situation": "Let T be a left exact additive functor between abelian categories, and let K^+ denote bounded-below complexes. Its right derived functors exist once enough resolutions are available, but computing them from injective resolutions is too rigid for concrete geometric settings. One familiar model example is the global sections functor on sheaves: certain sheaves, such as soft and fine ones, can be used to compute its derived functors because they are easy to handle and interact well with taking sections. The problem is to compute derived functors of filtered objects, where each graded piece is a resolution that behaves well with respect to T. The goal is a statement that T commutes with taking graded pieces on such objects. What is missing is a notion P of object that is preserved under passage to filtrations, that is weaker than injectivity, and that suffices for the proofs. Current arguments use only a property of the resolving objects, not injectivity itself. The task is to identify P, show that it passes through filtrations, and verify that convenient test objects satisfy it.",
+ "forbidden_terms": [
+  "acyclic",
+  "acyclique",
+  "T-acyclic",
+  "T-acyclique",
+  "vanishing",
+  "R^i T"
+ ],
+ "reference": "An object A is T-acyclic if its higher right derived functors R^i T(A) vanish for all i > 0. Equivalently, the derived functors of T can be computed on A without higher-degree contributions.",
+ "examples": [
+  "Injective objects of the abelian category, for any left exact functor T.",
+  "Flasque sheaves on a topological space, for the global sections functor.",
+  "Soft sheaves on a paracompact Hausdorff space, for the global sections functor.",
+  "Fine sheaves of modules over a paracompact space, for the global sections functor."
+ ],
+ "nonexamples": [
+  "The constant sheaf Z on the circle S^1, since H^1(S^1, Z) is nonzero.",
+  "The constant sheaf Z/2 on the circle S^1, since its H^1 is nonzero."
+ ],
+ "old_notion": "Injective objects, a stronger notion since every injective object satisfies the condition for any left exact functor.",
+ "leak": []
+}

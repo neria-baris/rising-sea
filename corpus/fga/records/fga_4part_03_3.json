@@ -1,0 +1,33 @@
+{
+ "id": "fga_4part_03#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 20,
+ "term": "revêtement plat",
+ "move": "Impose local freeness and generic non-ramification so that objects become rigid and their local classifications glue.",
+ "guiding_question": "Under what condition do my objects become rigid, so that a global classification can be assembled from independent local ones?",
+ "situation": "Consider a formal prescheme X with a dense open U on which a reduction is already given. Over U, the relevant objects are unramified sheet-counting maps, and their classification is well understood: they lift uniquely along thickenings. The model example lives over a Riemann surface, where ramified multi-sheeted maps branched along a divisor deform in families. The target is to classify the ramified maps that extend the given reduction from U to all of X, and to reduce this global question to local questions over complete local rings. The obstacle is that ramified maps can deform and can carry automorphisms that fix their restriction to U, so local solutions do not glue. One seeks a notion P of such maps that behaves well in families and rigidifies them, so that local classes assemble into a sheaf G whose stalks are computed over complete local rings. Maps between two such objects that agree over a sufficiently large open set are determined by that restriction, so descent is available. What is missing is a precise condition P that makes these objects rigid enough for local classes to form a sheaf.",
+ "forbidden_terms": [
+  "flat covering",
+  "revêtement plat",
+  "flat",
+  "covering",
+  "locally free",
+  "finite flat"
+ ],
+ "reference": "A flat covering of a formal prescheme X is a prescheme X' over X defined by a sheaf of O_X-algebras that is coherent and locally free as a sheaf of O_X-modules. Equivalently, X' is affine over X and corresponds to a finite locally free algebra over O_X.",
+ "examples": [
+  "Spec k[[t]][y]/(y^2 - t) over k[[t]]: a free algebra of rank 2, ramified at the closed point.",
+  "Spec k[[t]][y]/(y^3 - t) over k[[t]]: a free algebra of rank 3.",
+  "The disjoint union of n copies of X, corresponding to the algebra O_X^n.",
+  "Spec Z_p[sqrt(p)] over Z_p: a free rank-2 algebra over a ramified prime."
+ ],
+ "nonexamples": [
+  "Spec k over Spec k[[t]] (closed immersion): finite and coherent, but k is not locally free over k[[t]].",
+  "Spec k[[t]][y]/(y^2, ty) over k[[t]]: finite and coherent, but the nilpotent y is torsion, so the algebra is not locally free.",
+  "Spec k[[t]][x] over k[[t]]: locally free of infinite rank, so it is not coherent and not finite."
+ ],
+ "old_notion": "Étale covering (unramified finite morphism), which is stronger because it excludes ramification.",
+ "leak": []
+}

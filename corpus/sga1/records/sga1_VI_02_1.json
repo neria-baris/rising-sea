@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_02#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 144,
+ "term": "catégorie-fibre de F en S",
+ "move": "Recover the individual member of a family as the pullback of the total object to a point of the base.",
+ "guiding_question": "Which statements about the whole family can be checked at each point, and what extra condition makes the pointwise checks sufficient?",
+ "situation": "We study categories F equipped with a functor p to a base category E, where the objects of F are grouped by the object of E they lie over. The model case is a collection of spaces E_i, each lying over its own base X_i, compared by maps that respect the projections and act as identities on the base. Two such families are called E-equivalent when a functor between their total categories admits a quasi-inverse that respects the bases. Checking this globally is hard. The total categories may be equivalent while an object of one family is matched with an object lying over a different base, so the global statement says too little about the base-by-base structure. We want a criterion for E-equivalence that can be verified one base object at a time, by inspecting a single parameter S in E. What is missing is a notion P, attached to a functor over E, which when satisfied lets one build the quasi-inverse by choosing lifts base by base. We aim to show that a functor with property P is an E-equivalence, and to determine which statements about the whole family can be checked pointwise, and which extra condition makes pointwise checks sufficient.",
+ "forbidden_terms": [
+  "fibre category",
+  "catégorie-fibre",
+  "fibre",
+  "fiber",
+  "point category",
+  "preimage",
+  "S-morphisms"
+ ],
+ "reference": "Given a functor p: F -> E and an object S of E, the fibre category F_S over S has as objects the ξ of F with p(ξ) = S and as morphisms the u of F with p(u) = id_S. Equivalently, it is the full preimage of the point category {S} under p. It records the structure of F lying over S without any change of base.",
+ "examples": [
+  "The identity functor of E at an object S: the category with the single object S and only its identity morphism.",
+  "The projection C x D -> C at an object c: the category D, with objects (c, d) and morphisms (id_c, g).",
+  "The codomain functor Arr(E) -> E at an object S: the slice category E/S."
+ ],
+ "nonexamples": [
+  "The total category F itself when E has at least two objects, since its objects lie over many different bases.",
+  "The full subcategory of Arr(E) on arrows with codomain S, whose morphisms are all commutative squares rather than only those projecting to identity_S, so base change is allowed."
+ ],
+ "old_notion": "Global equivalence of total categories, which may match objects lying over different bases.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "weil1951_part_01#1",
+ "work": "weil1951",
+ "author": "weil1951",
+ "group": "weil1951_part",
+ "page": 1,
+ "term": "valuation (of k)",
+ "move": "Define the local points of an object by the single property the arguments use, up to the irrelevant rescaling, and fix the scaling globally so that a conservation law holds.",
+ "guiding_question": "Which properties of my basic 'places' or probes do the arguments really use, and do the exceptional ones also have them after a suitable normalization?",
+ "situation": "Class field theory over a global field k is known in its Takagi-Artin form, stated with ideal classes and norm groups. Two kinds of global field are treated: number fields, and function fields of one variable over a finite field. For a number field, one works with prime ideals of the ring of integers together with the archimedean completions. For a function field, one works with closed points of a smooth projective curve and their completions, which are fields of power series. The aim is to restate the theory in Chevalley's idelic form, uniformly for both kinds of field, as the base for a new construction. The arguments use only two features of each probe at which k is completed: the completion is locally compact, and the probes together satisfy a product identity. Whether the exceptional probes, such as the archimedean ones, also carry these features after a suitable rescaling is not yet settled. What is missing is a notion P attached to each probe of k that covers all probes at once, does not depend on a choice of ring of integers, and turns the product identity into a single additive relation.",
+ "forbidden_terms": [
+  "valuation",
+  "valuations",
+  "valuation of k",
+  "absolute value",
+  "place",
+  "logarithmic"
+ ],
+ "reference": "A valuation of a field k is a homomorphism v from the multiplicative group k* to the additive group of real numbers, with image not equal to {0}, such that for some sufficiently small lambda > 0 the function f with f(x) = exp(-lambda v(x)) for x in k* and f(0) = 0 satisfies the triangle inequality. Two valuations that differ by a positive constant factor are identified.",
+ "examples": [
+  "v_p on Q: v_p(x) is the exponent of p in x for nonzero rational x (lambda = log p)",
+  "v(x) = -log|x| on Q*, the usual archimedean one (lambda = 1)",
+  "t-adic order on F_q(t): v(f) is the exponent of t in a nonzero rational function f",
+  "order at t on F_q((t)): v(sum a_n t^n) is the least n with a_n nonzero"
+ ],
+ "nonexamples": [
+  "x -> log|x| on Q*: additive, but exp(-lambda log|x|) = |x|^(-lambda) violates the triangle inequality for every lambda > 0",
+  "the zero homomorphism x -> 0, whose image is {0}"
+ ],
+ "old_notion": "Prime ideals of the ring of integers together with archimedean places, i.e. equivalence classes of absolute values, treated separately for number fields and function fields.",
+ "leak": []
+}

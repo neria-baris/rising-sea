@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_03#1",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 17,
+ "term": "réalisation géométrique d'une carte combinatoire",
+ "move": "Split an object into an abstract combinatorial pattern and its realisations, and let the coefficient ring of the realisations vary.",
+ "guiding_question": "Which features of my object use only relations that make sense in any coefficient system, and what appears when I change that system?",
+ "situation": "Regular polyhedra in three-dimensional space have been studied classically only over the real or complex numbers, and the existing theory binds together two things that should be separable: the abstract face-vertex-edge pattern of a solid and the particular coordinates in which it sits. The cube and the icosahedron are the model cases, each with a symmetry group acting transitively on flags. The aim is a framework for such configurations over arbitrary fields and rings, so that a polyhedron can change base or be reduced modulo a prime while its structure persists. What is missing is a notion P that separates the underlying incidence pattern from any particular coordinates, together with a criterion for when P survives a change of coefficients. Without P one cannot state, for instance, that the icosahedron over a finite field keeps its combinatorics and a group of order 60. The problem is to isolate P, prove that it is preserved under base change, and show that the projective version yields a duality.",
+ "forbidden_terms": [
+  "réalisation géométrique",
+  "realisation",
+  "realization",
+  "combinatorial map",
+  "carte combinatoire",
+  "geometric realisation",
+  "realised"
+ ],
+ "reference": "Over a commutative ring k, a realisation of a combinatorial map in three-dimensional affine space over k assigns a point to each vertex, a line to each edge and a plane to each face, such that every incidence of the map holds: each vertex lies on the line of every edge it bounds, and the line of each edge lies in the plane of every face it bounds. The notion is defined for an arbitrary base field or ring, and the same combinatorial map may admit different realisations over different coefficient rings.",
+ "examples": [
+  "The cube in affine 3-space over Q, with vertices at (±1, ±1, ±1), twelve edges and six square faces.",
+  "The regular tetrahedron over any field, with vertices (1,1,1), (1,-1,-1), (-1,1,-1), (-1,-1,1).",
+  "The icosahedron with vertices (0, ±1, ±φ) and their cyclic permutations, over the ring Z[φ].",
+  "The octahedron over F_p for an odd prime p, with vertices at ±e_i."
+ ],
+ "nonexamples": [
+  "A cube whose edge line is assigned so that one of its endpoints does not lie on it, so an incidence fails.",
+  "A quadrilateral face whose four assigned points are not coplanar, since no plane can contain that face."
+ ],
+ "old_notion": "Regular polyhedra over R or C, where the abstract configuration is identified with a specific Euclidean embedding.",
+ "leak": []
+}

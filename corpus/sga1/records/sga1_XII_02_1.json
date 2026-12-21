@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XII_02#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XII",
+ "page": 267,
+ "term": "revêtement fini de X (espace analytique)",
+ "move": "Isolate, between the too rigid class and the too broad class, the objects with no part hidden over the locus one intends to discard, so that they are controlled by their generic behaviour.",
+ "guiding_question": "If I want to extend an object from a dense open part to the whole, what condition rules out extensions that differ only by material concentrated on the missing part?",
+ "situation": "Let X be a complex analytic space, possibly non-compact, with a dense open subset U on which a well-behaved map Y → U is already understood. Over U, Y is locally a branched n-sheeted map such as z ↦ z^n on a disc, and no piece of Y lies entirely over the thin set where the map degenerates. The goal is to extend such a map over the boundary of X, so that the extended object still determines the original on U and so that the non-compact case of a classification theorem reduces to a compact one. Naive extension fails in two directions. Requiring the map to be unramified everywhere is too strict, since extensions across a boundary typically branch there. Requiring only properness and discrete fibers is too loose, since one can attach an isolated point or a whole boundary divisor as an extra piece over the boundary, and such additions are invisible on U. One must isolate a notion P on maps Y → X that forbids these extra pieces while still allowing ramification. Determine P, and test it on the model example and on the attached-point counterexample.",
+ "forbidden_terms": [
+  "finite covering",
+  "revêtement fini",
+  "revêtement",
+  "finite cover",
+  "dominates",
+  "irreducible component"
+ ],
+ "reference": "A finite morphism X′ → X of analytic spaces is a finite covering of X if every irreducible component of X′ dominates some irreducible component of X, meaning its image is dense in that component. Finiteness gives properness and discrete fibers, and the component condition excludes extra pieces lying entirely over a proper closed subset.",
+ "examples": [
+  "z ↦ z^n from the unit disc to itself: a single component that dominates the disc, ramified at 0.",
+  "The disjoint union X ⊔ X mapping to X by the identity on each copy: each component dominates X.",
+  "The normalization of a nodal plane cubic: each component maps onto the cubic.",
+  "z ↦ z^2 from C* to C*: étale, and each component dominates C*."
+ ],
+ "nonexamples": [
+  "X ⊔ {p} → X, where the extra point p maps into X: the isolated point component does not dominate any component of X.",
+  "X ∪ D → X, where D is a boundary divisor added as an extra component: D maps into a proper closed subset and dominates nothing.",
+  "The inclusion of a proper closed subspace Z ⊂ X: the components of Z have smaller dimension and do not dominate components of X."
+ ],
+ "old_notion": "A finite morphism, which is too weak because it admits extra components lying over a thin set.",
+ "leak": []
+}

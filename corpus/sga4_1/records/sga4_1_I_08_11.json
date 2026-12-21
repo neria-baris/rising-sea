@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_08#11",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": "64",
+ "term": "ind-adjoint",
+ "move": "Take the adjoint that exists in a very large completion and ask that it land in a much smaller controlled completion.",
+ "guiding_question": "The formal solution always exists in a huge completion: when does it lie in the completion by filtered approximations?",
+ "situation": "Let f: C → C′ be a functor between small categories. Composing with f transports presheaves of sets on C′ to presheaves of sets on C, and this transport always exists at the level of formal presheaf categories. The model example is restriction of coherent sheaves to an open subset of a noetherian scheme. The direct image of a coherent sheaf under the open inclusion is generally not coherent, yet it is the filtered union of its coherent subsheaves, so the naive candidate leaves the category of coherent objects. One wants to build a candidate going back along f that works after enlarging both categories by filtered approximations, and to relate its existence to exactness of the induced functor on the completions and to preservation of colimits. What is missing is a notion P of the functor f such that the formal candidate, which always exists in a huge completion, lands in the completion by filtered approximations precisely when P holds. Without P one cannot decide whether limits are preserved, nor identify the candidate with a genuine functor between the completions.",
+ "forbidden_terms": [
+  "ind-adjoint",
+  "ind-adjoints",
+  "adjoint",
+  "right adjoint",
+  "ind-representable",
+  "foncteur ind-adjoint",
+  "representable",
+  "Ind(f)"
+ ],
+ "reference": "A functor f: C → C′ between small categories admits an ind-adjoint if the functor f^*: Ĉ′ → Ĉ, given by composition with f on presheaves, sends ind-representable functors to ind-representable functors. Equivalently, there exists a functor g: Ind(C′) → Ind(C) together with a bifunctorial isomorphism Hom(X, g(Y′)) ≃ Hom(f(X), Y′) for X in C and Y′ in Ind(C′).",
+ "examples": [
+  "The identity functor of any small category, whose ind-adjoint is the identity of the ind-category.",
+  "The inclusion of a reflective full subcategory, which has an ordinary right adjoint and hence an ind-adjoint given by extending that right adjoint.",
+  "An equivalence of small categories, whose quasi-inverse serves as the ind-adjoint."
+ ],
+ "nonexamples": [
+  "A functor f whose composition with f on presheaves sends some representable presheaf to a presheaf that is not a filtered colimit of representables, so the required approximation fails.",
+  "A right exact functor between small categories whose formal candidate on presheaves exists but does not preserve the ind-representable presheaves."
+ ],
+ "old_notion": "A right adjoint g: C′ → C in the original category C′ → C itself, which must exist before passing to ind-categories.",
+ "leak": []
+}

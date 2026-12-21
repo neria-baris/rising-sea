@@ -1,0 +1,30 @@
+{
+ "id": "fga_8part_02#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_8part",
+ "page": 9,
+ "term": "universellement ouvert",
+ "move": "Weaken a structural regularity condition to the bare lifting property actually used, require it to survive every change of base, and localize it to the subset where it holds.",
+ "guiding_question": "What is the weakest form of 'varies continuously' my conclusion needs, and does it survive every change of parameters and make sense on just the part I care about?",
+ "situation": "Let S be a base scheme and X → S a family of proper varieties whose fibres are smooth over a field. Consider the relative Picard functor, with G the subgroup of components and G° its identity component, which is only a set. For the fibre square of the modular family of elliptic curves, the Néron–Severi rank jumps at complex-multiplication points, so the Picard scheme acquires extra components lying entirely over single points of S. Hence neither flatness nor smoothness holds for the whole Picard scheme, even for very good families. The aim is to show that the good parts G° and G^τ deform: every point of a special fibre should come from points of nearby fibres, and the fibre dimension should be locally constant. For this one needs a notion P of a morphism X → S, attached to points or subsets rather than to the whole morphism, which guarantees this specialization property and persists under every change of parameters. It can be tested over discrete valuation rings by asking whether every point of the special fibre comes from the generic fibre after any trait parameter change. What is missing is a notion P strong enough to make G° smooth over a reduced base, yet weak enough to hold for the relevant families.",
+ "forbidden_terms": [
+  "universally open",
+  "universellement ouvert",
+  "universal openness",
+  "open morphism",
+  "base changes"
+ ],
+ "reference": "A morphism f: X → S is universally open if, for every morphism S' → S, the base change X ×_S S' → S' is an open map, meaning it sends every open subset to an open subset. Equivalently, f remains an open morphism after every change of base.",
+ "examples": [
+  "The identity morphism of any scheme.",
+  "The projection S × A^n → S for any scheme S.",
+  "A smooth morphism, such as the structure map of an abelian scheme over a base."
+ ],
+ "nonexamples": [
+  "The inclusion Spec K → Spec R of the generic point of a discrete valuation ring R with fraction field K, whose image is not open.",
+  "The inclusion Spec k → Spec R of the closed point of a discrete valuation ring R, whose image is a closed point and not open."
+ ],
+ "old_notion": "Open morphism: sends open subsets to open subsets, with no requirement that this survive change of base.",
+ "leak": []
+}

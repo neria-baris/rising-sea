@@ -1,0 +1,33 @@
+{
+ "id": "sga1_XI_02#8",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XI",
+ "page": 250,
+ "term": "groupe de Kummer de rang n; revêtement principal kummérien de rang n",
+ "move": "Replace a constant object, identified with the natural one only by a choice under special hypotheses, by the natural object itself.",
+ "guiding_question": "Which of my hypotheses exist only to identify the object that naturally appears with a more familiar one, and can I work with the natural object instead?",
+ "situation": "Let S be an arbitrary base scheme, with no assumption that the integer n is invertible on S, that S contains the n-th roots of unity, or that a primitive root has been chosen. Over a field where these hypotheses hold, the classical theory of cyclic extensions obtained by adjoining n-th roots of an element identifies such extensions with the units of the field modulo their n-th powers. The goal is to describe covers of S of this type through line bundles, units modulo n-th powers, and the Picard scheme, so as to relate the fundamental group of S to the torsion points of Pic. What is missing is a notion P: a group object over S, defined without any choice, whose torsors would play the role of these covers over a general base. Existing constructions depend on identifying an auxiliary group with the integers modulo n, which requires the extra hypotheses. The problem is to find the natural group over S that makes the power sequence exact over every base, and to show that its torsors give the desired description.",
+ "forbidden_terms": [
+  "Kummer",
+  "kummérien",
+  "μn",
+  "groupe de Kummer",
+  "Kummer group",
+  "revêtement principal kummérien"
+ ],
+ "reference": "Let n be a positive integer and S a scheme. The group μn over S, called the Kummer group of rank n, is the kernel of the n-th power endomorphism of the multiplicative group Gm over S, a finite flat commutative group scheme over S. A Kummer principal homogeneous bundle of rank n over S is a principal homogeneous bundle (torsor) over S under μn.",
+ "examples": [
+  "μn over S itself, regarded as a torsor under itself, which is trivial and so the basic case.",
+  "The trivial torsor over S, given by the identity section of a split μn-torsor.",
+  "Over a field K containing a primitive n-th root of unity, Spec K[x]/(x^n - a) for a in K* with the induced μn-action.",
+  "For S over Z[1/n] containing the n-th roots of unity, the μn-torsor of n-th roots of a unit a of O_S, with its natural action."
+ ],
+ "nonexamples": [
+  "The constant group Z/nZ viewed as a torsor over S when S contains no primitive n-th root of unity, since Z/nZ is not isomorphic to μn over such a base.",
+  "A torsor under the full multiplicative group Gm over S, which is a different group object and does not have the required n-torsion structure.",
+  "A finite étale Z/nZ-torsor over a base where n is not invertible, which fails to be a μn-torsor because the two group schemes differ there."
+ ],
+ "old_notion": "The classical Kummer covering of rank n, defined only when n is invertible and the base contains the n-th roots of unity, using a chosen primitive root to identify the group with Z/nZ.",
+ "leak": []
+}

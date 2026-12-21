@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_06#3",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~2",
+ "page": 47,
+ "term": "valeurs propres de F sur une représentation",
+ "move": "Attach to an operator defined only up to an ambiguity those of its quantities that the ambiguity leaves unchanged, and use the language only for those.",
+ "guiding_question": "My object is only defined up to a choice: which of its numerical features are the same for every choice, and are those all my argument needs?",
+ "situation": "Let K be a local field with finite residue field, and let rho be a continuous representation of its Galois-type group on a finite-dimensional ℓ-adic vector space V. Over a curve over a finite field, one wants absolute-value bounds on certain numerical invariants attached to rho at every closed point, knowing bounds at all points of the open curve. At an unramified point, a distinguished element of the group acts canonically on V, and the numbers it produces can be controlled. At a ramified point, that element is determined only up to inertia: different choices differ by an element which, after a finite extension, acts through an exponential of a nilpotent operator. The numbers therefore depend on a choice that is not canonical. The part of V fixed by inertia carries a canonical action, but it sees only a portion of the representation, while the theorem concerns all of V. The bound for all of V cannot be read off from any single chosen element. What is missing is a notion P attached to rho that is intrinsic, can be evaluated on the whole space V, and is sufficient to state and prove the bound at every point, including ramified ones.",
+ "forbidden_terms": [
+  "valeurs propres",
+  "eigenvalues",
+  "eigenvalue",
+  "Frobenius",
+  "Frobenius eigenvalues",
+  "Weil group",
+  "lift"
+ ],
+ "reference": "Let rho be a representation of the Weil group W(eta/eta-bar) of a local field eta with finite residue field, on a finite-dimensional ℓ-adic vector space V. The eigenvalues of Frobenius on rho are the eigenvalues of rho(F-tilde), where F-tilde in W(eta/eta-bar) is a lift of the arithmetic Frobenius F, acting on V. The terminology is used only when these eigenvalues do not depend on the choice of lift.",
+ "examples": [
+  "An unramified character chi of W(eta/eta-bar): inertia acts trivially, so every lift gives the same value chi(F-tilde).",
+  "The Tate twist Q_ℓ(n) of the trivial representation, a one-dimensional representation on which inertia acts trivially.",
+  "A direct sum of unramified characters of W(eta/eta-bar), on which every lift acts by the same matrix.",
+  "A three-dimensional unramified representation rho, where rho(I) is trivial and rho(F-tilde) is the same matrix for every lift."
+ ],
+ "nonexamples": [
+  "A ramified quadratic character chi of W(eta/eta-bar): changing the lift by an inertia element sigma with chi(sigma) = -1 changes the value from chi(F-tilde) to -chi(F-tilde).",
+  "A two-dimensional tamely ramified representation whose inertia acts through a finite-order matrix that does not commute with the lift, so the eigenvalues of rho(F-tilde) vary with the lift.",
+  "The restriction of rho to the subspace of V fixed by inertia: the induced action is canonical, but it does not describe the action on all of V."
+ ],
+ "old_notion": "Eigenvalues of rho(F-tilde) on the inertia-invariant subspace V^I, which is canonical but ignores the part of V where inertia acts nontrivially.",
+ "leak": []
+}

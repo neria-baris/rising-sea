@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge3_part_04#5",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 28,
+ "term": "A-complexe de Hodge mixte DG (et cosimplicial)",
+ "move": "Keep a system of structured objects with its extra index, then totalize with filtrations reindexed by that index.",
+ "guiding_question": "When I glue a family of structured pieces, how must the grading of the structure shift with the gluing degree for the whole to satisfy the same axioms?",
+ "situation": "Take a simplicial resolution of a variety by smooth varieties with normal crossing boundary. At each level, the cohomology of the pair carries two filtrations, one decreasing and one increasing, together with a compatibility between them, and this levelwise object is well behaved. Stacking these objects over the simplicial index gives a family indexed by that index, and one wants to collapse it into a single complex by summing over both degrees. The target is to show that this single total complex again has the well-behaved structure of each level, so that the cohomology of the simplicial scheme inherits it and a theorem about total complexes can be applied. The obstacle is that a class in cohomological degree q at level p moves to total degree p+q while keeping its original index q, so the level filtration does not descend to the total object unchanged. One must decide how the indices should shift with the simplicial degree, and what bookkeeping keeps both degrees visible. What is missing is a notion P specifying which levelwise compatibilities a family needs in order to glue well.",
+ "forbidden_terms": [
+  "mixed Hodge",
+  "Hodge complex",
+  "Hodge mixte",
+  "complexe de Hodge",
+  "DG complex",
+  "cosimplicial",
+  "A-complexe"
+ ],
+ "reference": "A complex K of A-modules with a second, DG grading is called an A-mixed Hodge complex of DG type when, for each second degree n, the component (K_n, F, W) is an A-mixed Hodge complex. Such a K is then filtered by the second degree and carries a shifted weight filtration Dec_W.",
+ "examples": [
+  "A single A-mixed Hodge complex placed in DG degree 0, with zero components in all other degrees.",
+  "A finite direct sum of A-mixed Hodge complexes placed in distinct DG degrees, with zero differential between the summands.",
+  "The levelwise family n ↦ RΓ(X_n, D_n) for a simplicial resolution, regarded in the second grading, once each level is a mixed Hodge complex.",
+  "A double complex whose columns are A-mixed Hodge complexes and whose horizontal differentials are strict morphisms for the weight filtration."
+ ],
+ "nonexamples": [
+  "A filtered complex of A-modules with only a decreasing filtration F and no weight filtration W.",
+  "A double complex whose columns carry only a weight filtration W and no decreasing filtration F.",
+  "A levelwise family whose components are mixed Hodge complexes but whose horizontal maps are not strict with respect to the weight filtration."
+ ],
+ "old_notion": "A single A-mixed Hodge complex, without the second DG grading.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.19678_part_02#8",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 10,
+ "term": "p/2-Hölder extension ϕ of the Mazur map",
+ "move": "Extend a map from normalised objects to all objects by imposing the homogeneity that makes norms transform simply.",
+ "guiding_question": "Which homogeneity should my extension have so that the size of the output is an explicit function of the size of the input?",
+ "situation": "Let X be the real sequence space ℓp for a fixed exponent 1 < p < ∞, with unit sphere S and closed unit ball B. A map ψ is known on S, sending it into a Hilbert space H, and its values track the geometry of S in a controlled way. The model case is the coordinatewise odd power on ℓp, which is the identity when p = 2 and suggests what the general behaviour should be. The goal is to build a map on all of B that agrees with ψ on the sphere, sends zero to zero, and preserves enough size information that the norm of the output can be computed exactly from the norm of the input. At present ψ is only defined on S, while the vectors one needs to transport have arbitrary length, including zero. What is missing is a notion P that tells one how to scale a point of B back onto S while recording its magnitude, and that stays continuous at the origin. Without such a notion, a continuity estimate for the associated Clifford operator cannot be closed with an explicit constant.",
+ "forbidden_terms": [
+  "p/2-Hölder extension",
+  "Hölder extension",
+  "p/2-Hölder",
+  "Mazur map",
+  "extension de Hölder",
+  "application de Mazur"
+ ],
+ "reference": "Let B be the unit ball of ℓp and let ψ : S → H be a given map from the unit sphere S of ℓp into a Hilbert space H. The p/2-Hölder extension ϕ : B → H of ψ is the map with ϕ(0) = 0 and ϕ(x) = ‖x‖_p^{p/2} ψ(‖x‖_p^{-1} x) for x ≠ 0, so that ‖ϕ(x)‖ is an explicit function of ‖x‖_p.",
+ "examples": [
+  "p = 2, ψ the identity on the unit sphere of ℓ2 into ℓ2: then ϕ is the identity map on ℓ2.",
+  "p = 4, ψ(u) = (sgn(u_i)|u_i|^{2})_i on the unit sphere of ℓ4 into ℓ2: then ϕ(x) = (sgn(x_i)|x_i|^{2})_i coordinatewise.",
+  "p = 1 (in the limit form), ψ(u) = (sgn(u_i)|u_i|^{1/2})_i into ℓ2: then ϕ(x) = (sgn(x_i)|x_i|^{1/2})_i coordinatewise, with ϕ(0) = 0.",
+  "Any p, with ψ ≡ e constant on S for a fixed unit vector e in H: then ϕ(x) = ‖x‖_p^{p/2} e for x ≠ 0 and ϕ(0) = 0."
+ ],
+ "nonexamples": [
+  "The radial map ϕ(x) = ψ(‖x‖_p^{-1} x) for x ≠ 0 with ϕ(0) = 0: it discards the length of x, so ‖ϕ(x)‖ is not an explicit function of ‖x‖_p.",
+  "The map ϕ(x) = ‖x‖_p ψ(‖x‖_p^{-1} x) for x ≠ 0 with ϕ(0) = 0: it is homogeneous of the wrong degree, so its norm is ‖x‖_p rather than the required power, which fails for p ≠ 2.",
+  "The map ϕ(x) = ‖x‖_p^{p/2} ψ(‖x‖_p^{-1} x) for x ≠ 0 with ϕ(0) = e for some fixed unit vector e: it is discontinuous at the origin, since ϕ(0) does not match the limit."
+ ],
+ "old_notion": "The unextended map ψ, defined only on the unit sphere of ℓp and carrying no length information.",
+ "leak": []
+}

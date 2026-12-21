@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_IV_02#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_IV~1",
+ "page": 248,
+ "term": "complexe cotangent gradué L_{B/A}^gr",
+ "move": "Run a canonical construction on a weighted input so that the output inherits the weights, then project onto the relevant weight.",
+ "guiding_question": "If my construction is functorial, what symmetry or grading of the input does it carry to the output, and which isotypic piece answers my question?",
+ "situation": "Let A be a commutative ring and let B be an A-algebra that carries a decomposition into weights, compatible with multiplication, with the weight-zero part receiving the structure map from A. A basic example is the idealization C = B ⊕ M, where a B-module M sits in weight one. The known ungraded invariant of an algebra over A classifies all algebra extensions, but on C it mixes every weight at once, so its Ext groups count extensions that weight-one data alone should control. One wants a weight-refined object attached to A → B that records how the weights interact. In the idealization example, the weight-one part of this object should be M itself, and comparing it with a base change of the weight-zero piece should produce a class built only from M and the structure map. The task is to construct such an object canonically, so that a weight structure on B transfers to it, and then to extract from it an invariant depending only on A → B and M. What is missing is a notion P that isolates the weight-one component of the algebra-theoretic invariant and respects the symmetry of its input.",
+ "forbidden_terms": [
+  "cotangent complex",
+  "complexe cotangent gradué",
+  "graded cotangent complex",
+  "cotangent",
+  "Kähler differentials",
+  "standard resolution"
+ ],
+ "reference": "For a weight-decomposed A-algebra B, the graded cotangent complex is the simplicial B-module obtained by applying the Kähler differential functor Ω to the graded standard free simplicial resolution P_A(B)^gr of B over A and then tensoring with B. The result is a simplicial graded B-module with free components. Its weight decomposition is inherited from that of P_A(B)^gr.",
+ "examples": [
+  "B = A[x] with x in weight 1: a polynomial algebra whose weight-one part is free of rank one.",
+  "B = A ⊕ M, the idealization with M in weight one: its weight-one part recovers M.",
+  "B = A[x]/(x^2) with x in weight 1: a weight-graded quotient with nontrivial weight-one contribution.",
+  "B = A with everything in weight zero: the invariant is zero in every positive weight."
+ ],
+ "nonexamples": [
+  "The ungraded cotangent complex of A[x] with x unweighted: it forgets the weight decomposition entirely.",
+  "The ungraded cotangent complex of the idealization B ⊕ M: it mixes all weights, so it does not isolate weight one.",
+  "The module of Kähler differentials Ω_{B/A} taken in weight zero only: it is a single module, not a complex with free components."
+ ],
+ "old_notion": "The ungraded cotangent complex L_{B/A}, which mixes all weights and classifies all algebra extensions.",
+ "leak": []
+}

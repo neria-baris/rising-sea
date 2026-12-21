@@ -1,0 +1,33 @@
+{
+ "id": "ega1_0_03#2",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 28,
+ "term": "image directe d'un préfaisceau",
+ "move": "Transport a structure along a map by evaluating it on preimages of test objects.",
+ "guiding_question": "Given a map between bases, what structure on the source can be read off on the target by asking questions there and answering them upstairs?",
+ "situation": "We are studying how data attached to a space X can be read on a second space Y, where the two are linked by a continuous map f from X to Y. Known: a presheaf F on X assigns a group of sections to each open set of X, and these groups are compatible under restriction. The model case is a function defined on X and viewed over Y: for each open set U of Y we would like to collect the values of the function that correspond to the region of X lying over U, and these collections should fit together as U shrinks. What is missing is a notion P that turns an object on X into an object on Y using only the topology that f provides, so that questions asked on Y are answered by sections upstairs. We want P to involve no arbitrary choices, and we want the gluing condition to survive the transfer. Without P, we cannot state a morphism of geometric objects that links two spaces, nor compare sheaves living on different bases.",
+ "forbidden_terms": [
+  "image directe",
+  "direct image",
+  "pushforward",
+  "push-forward",
+  "f_*",
+  "f_*F"
+ ],
+ "reference": "For a continuous map f: X -> Y and a presheaf F on X, the direct image f_*F is the presheaf on Y assigning to each open U of Y the group F(f^{-1}(U)). Restriction maps for opens V contained in U of Y are induced by the restriction maps of F along the inclusion f^{-1}(V) contained in f^{-1}(U).",
+ "examples": [
+  "For the identity map id: X -> X, the direct image of F is F itself, since f^{-1}(U) = U.",
+  "For the map X -> point, the direct image of F is the presheaf on a point whose value is F(X), the global sections.",
+  "For a constant presheaf A on X and any continuous f: X -> Y, the direct image is the constant presheaf A on Y.",
+  "For the projection X x Y -> Y and a presheaf F on X x Y, the value over an open U of Y is F evaluated on the open set of X x Y lying over U."
+ ],
+ "nonexamples": [
+  "The assignment U -> F(f(U)) for U open in Y, which is undefined because f(U) lies in Y rather than X and need not be open in X.",
+  "The stalk F_x of F at a point x of X, which is a group rather than a presheaf on Y.",
+  "The pullback of a presheaf G on Y to X, which goes from Y to X rather than from X to Y."
+ ],
+ "old_notion": "",
+ "leak": []
+}

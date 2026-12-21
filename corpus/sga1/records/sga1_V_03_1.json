@@ -1,0 +1,33 @@
+{
+ "id": "sga1_V_03#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": "120",
+ "term": "catégorie galoisienne",
+ "move": "Turn a recognition theorem into a definition of a class of categories, with the auxiliary observation functor required to exist but not chosen.",
+ "guiding_question": "Which finitely many properties of my examples suffice to reconstruct the whole structure, and which piece of data in them only needs to exist?",
+ "situation": "We study a category C whose objects are finite sets, each carrying a compatible action of a fixed topological group by permutations that vary continuously. The model case is the category of finite sets with continuous action of the absolute group of a field, and finite covers of a well-behaved space form a second instance. Earlier work fixed a pair (C, F), consisting of C together with a chosen functor F to finite sets, and proved a classification theorem: exact functors from C into finite sets correspond to homomorphisms between groups determined by F. That theorem depends on the choice of F, so its conclusions are not intrinsic to C. The goal is to isolate a property of the category C alone that guarantees such a correspondence without reference to any functor, and to show that this property survives passing to slices. What is missing is a notion P that a category must satisfy so that all its fibre functors are isomorphic and its exact functors become group homomorphisms. Find the minimal finite list of features of the model examples that imply P, and identify which datum in them need only exist rather than be specified.",
+ "forbidden_terms": [
+  "Galois category",
+  "catégorie galoisienne",
+  "Galois",
+  "galoisienne",
+  "profinite",
+  "projective limit",
+  "totally disconnected"
+ ],
+ "reference": "A Galois category is a category equivalent to C(π) for some compact group π that is a projective limit of finite groups, where C(π) is the category of finite sets with continuous π-action. Equivalently, π may be taken to be a totally disconnected compact group. The definition asks only for the existence of such a π, not for a chosen fibre functor.",
+ "examples": [
+  "Finite sets with continuous action of the absolute Galois group of a field (the model example C(π)).",
+  "Finite sets with continuous action of the profinite completion of the integers, which is the category of finite Z-sets.",
+  "Finite sets with continuous action of the p-adic integers for a prime p.",
+  "Finite covers of a connected, locally nice topological space, equivalent to finite sets with action of its fundamental group."
+ ],
+ "nonexamples": [
+  "All sets (not necessarily finite) with continuous action of a profinite group: the finiteness of objects fails.",
+  "Finite-dimensional vector spaces over a field: they have fibre functors to vector spaces, but their objects are not finite sets and the category is not equivalent to any C(π)."
+ ],
+ "old_notion": "A pair (C, F) of a category with a chosen fibre functor F to finite sets satisfying a fixed list of axioms.",
+ "leak": []
+}

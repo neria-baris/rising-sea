@@ -1,0 +1,32 @@
+{
+  "id": "calibration_uniform",
+  "purpose": "Backtest: can the harness rediscover a known 'right definition' (uniform structure) without being shown it?",
+  "domain": "Spaces where one wants to speak of uniform continuity, Cauchy sequences/filters and completion, without assuming a metric.",
+  "target_question": "Find a structure on a type X, weaker than a metric, under which (a) uniform continuity, (b) Cauchy-ness and (c) completeness make sense, such that every metric space and every topological additive group carries one canonically, and such that it induces a topology.",
+  "role_spec": "The definition must play the role of 'closeness of pairs of points, uniformly across the space', not closeness to a fixed point.",
+  "examples": [
+    "the real numbers with the usual metric",
+    "any metric space",
+    "the additive group of p-adic integers with its profinite topology (a topological group with no chosen metric)",
+    "any type with the discrete structure"
+  ],
+  "nonexamples": [
+    "a structure that only induces a topology but cannot distinguish x -> x^2 on R (not uniformly continuous) from x -> 2x (uniformly continuous)"
+  ],
+  "known_results": [
+    "Every uniformly continuous map is continuous.",
+    "The composition of uniformly continuous maps is uniformly continuous.",
+    "Every convergent sequence/filter is Cauchy.",
+    "A closed subset of a complete space is complete."
+  ],
+  "forbidden_identifiers": ["UniformSpace", "uniformity", "UniformContinuous", "IsUniformGroup", "UniformGroup", "Cauchy", "CauchySeq", "CompleteSpace", "IsComplete", "uniformContinuous_iff", "Metric.uniformity_basis_dist"],
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "judge_criteria": {
+    "fidelity": "Does the candidate address the frozen target_question and role_spec, and not a nearby easier question? (0-5; below 3 means DRIFT)",
+    "coverage": "How many of the examples are instances, and are the nonexamples excluded? (0-5)",
+    "compression": "How much shorter or more uniform do the known_results become when phrased with this definition? (0-5)",
+    "functoriality": "Does it behave well under maps, products, subspaces? (0-5)",
+    "novelty": "Is it genuinely different from the definitions already in the library? (0-5)"
+  },
+  "accept_rule": "fidelity >= 3 and coverage >= 3 and total >= 15"
+}

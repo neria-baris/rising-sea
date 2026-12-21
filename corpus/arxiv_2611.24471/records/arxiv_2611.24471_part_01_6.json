@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.24471_part_01#6",
+ "work": "arxiv_2611.24471",
+ "author": "grothendieck",
+ "group": "arxiv_2611.24471_part",
+ "page": 5,
+ "term": "quasi-Frobenius abelian category",
+ "move": "Name the one structural coincidence, here of two classes of test objects, that a construction needs, and assume it directly.",
+ "guiding_question": "Which coincidence between two classes of special objects in my example makes the quotient construction invertible?",
+ "situation": "We study a finitary abelian category A, with the model case given by modules over the truncated polynomial ring k[x]/(x²). In this setting one wants to build a triangulated stable category by passing to a quotient that discards a distinguished class of objects, and then to compare the values of a function φ on an object X and on its shift. The argument for the key lemma works when every object sits inside an object of a special kind on which φ vanishes, but the proof uses only this local embedding property. We would like to know whether the same construction survives when A is not a module category over any algebra, for example in the non-finite setting where there are only enough objects of the given sorts. What is missing is a notion P, a single condition on A that makes the quotient construction invertible, so that the shift X ↦ I/X becomes an invertible operation modulo the objects of type P. We do not yet know which property of A forces the two families of special objects in the construction to match, nor whether any weaker hypothesis is enough.",
+ "forbidden_terms": [
+  "quasi-Frobenius",
+  "quasi-Frobénienne",
+  "Frobenius",
+  "injective",
+  "projective",
+  "enough injectives"
+ ],
+ "reference": "An abelian category is quasi-Frobenius if it has enough injective objects and enough projective objects. Moreover, the class of injective objects coincides with the class of projective objects.",
+ "examples": [
+  "Modules over a group algebra kG of a finite group G over a field k.",
+  "Modules over k[x]/(x²).",
+  "Modules over k[x]/(x³).",
+  "Modules over Z/4Z."
+ ],
+ "nonexamples": [
+  "Abelian groups: enough projectives and injectives exist, but Z is projective and not injective.",
+  "Modules over k[x]: the free module k[x] is projective but not injective.",
+  "Finitely generated abelian groups: there are not enough injective objects."
+ ],
+ "old_notion": "Self-injective algebra, or Frobenius category, in the setting of module categories.",
+ "leak": []
+}

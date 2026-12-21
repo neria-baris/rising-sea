@@ -1,0 +1,32 @@
+{
+ "id": "sga1_VI_01#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 136,
+ "term": "Univers",
+ "move": "Replace an illegitimate totality by a set large enough to be closed under every operation you intend to perform, and postulate that one can always be found above any given object.",
+ "guiding_question": "Which closure properties must my ambient collection have so that no construction I plan can take me outside it?",
+ "situation": "We have the category of sets and the category of categories, and we want to treat each of these as a single object. The plan is to form functor categories into them, take slices over objects, and form limits indexed by such categories, all inside one ambient world where these operations can be iterated without leaving it. The obstacle is that the collection of all sets cannot itself be handled as a set, so these objects cannot be placed inside a category of their own. What is known: each individual construction works when its inputs are small. What is missing is a notion P that picks out, among the collections inside the class of all sets, those in which every construction we plan stays inside the collection. Showing that such collections exist, and that every set belongs to one, would let the proposed category of categories be built legitimately. Determine what property P must have so that no construction we need can leave the collection, and check that the category of categories built from it is an honest category.",
+ "forbidden_terms": [
+  "universe",
+  "univers",
+  "Universe",
+  "Grothendieck",
+  "inaccessible",
+  "axiom of universes"
+ ],
+ "reference": "A Grothendieck universe is a set U such that: if x is in U and y is in x, then y is in U; if x and y are in U, then the pair {x, y} is in U; if x is in U, then its power set is in U; and for any family of sets indexed by an element of U whose members lie in U, the union of the family lies in U. The axiom of universes asserts that every set belongs to some universe.",
+ "examples": [
+  "V_κ for κ a strongly inaccessible cardinal, the collection of all sets of rank less than κ.",
+  "V_κ' for κ' the second strongly inaccessible cardinal, a larger collection that also satisfies the closure conditions.",
+  "V_ω, the hereditarily finite sets, which satisfy the closure conditions though they contain no infinite set."
+ ],
+ "nonexamples": [
+  "ω, the set of natural numbers: the power set of ω is not an element of ω.",
+  "{∅}: the power set of the element ∅ is {∅}, which is not an element of {∅}.",
+  "The class of all sets, which satisfies the closure conditions but is not a set."
+ ],
+ "old_notion": "The class of all sets, which is not a set and so cannot serve as an object of a category.",
+ "leak": []
+}

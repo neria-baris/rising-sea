@@ -1,0 +1,33 @@
+{
+ "id": "fga_6part_01#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_6part",
+ "page": 4,
+ "term": "limitée (famille limitée de classes de faisceaux)",
+ "move": "Define finiteness of a collection of objects as its being covered by a single family over a finite-size parameter space, without requiring that the family list each object once or nothing else.",
+ "guiding_question": "What finiteness can I state and prove about my objects before I have constructed the space of all of them?",
+ "situation": "Let X be a projective morphism over a base S, and consider the set of isomorphism classes of coherent sheaves on the fibres of X over S that have prescribed invariants, such as a fixed Hilbert polynomial. No Quot or Hilbert scheme parametrising these sheaves has been constructed yet, but one wants to assert that the set is of finite type in a precise sense. The model example is the collection of subvarieties of projective space P^r of fixed dimension and degree, which Chow coordinates parametrise by a scheme of finite type. Many such sets should be stable under finite unions, base change, tensor products and direct images, and one hopes to establish this stability before any representing scheme exists. What is missing is a notion P that a set of isomorphism classes of sheaves can satisfy without reference to a representing object, and that is inherited by the operations just listed. With such a notion one could prove a criterion for the existence of Quot schemes and show quasi-compactness of the relevant parameter space. The difficulty is that the objects live on different fibres over different base fields, so no single space carries a topology against which finiteness can be tested. Establishing notion P, together with its permanence under Tor, Hom, Ext and direct images, is the central problem.",
+ "forbidden_terms": [
+  "bounded",
+  "limitée",
+  "boundedness",
+  "bounded family",
+  "limited",
+  "bornée"
+ ],
+ "reference": "A set E of isomorphism classes of coherent sheaves on the fibres of X/S is bounded (limitée) if there exist a scheme S' of finite type over S and a coherent sheaf F' on X' = X ×_S S' such that every class in E is the class of the restriction of F' to some fibre of X'/S'. Equivalently, E is contained in the set of classes of sheaves on the fibres defined by F'.",
+ "examples": [
+  "Line bundles of degree d on the fibres of a smooth projective curve over S: take S' = S and F' a Poincaré-type sheaf.",
+  "Any finite set of coherent sheaves on a fixed scheme: take S' the disjoint union of finitely many copies of S and F' the direct sum of the given sheaves.",
+  "Coherent sheaves O_Z of subschemes Z of P^2 of fixed degree over a field: take S' a parameter scheme of finite type carrying the universal subscheme.",
+  "Ideal sheaves of length-n subschemes of A^1 for a fixed n: take S' the finite-type scheme of monic polynomials of degree n with F' the universal quotient."
+ ],
+ "nonexamples": [
+  "Line bundles O(n) on P^1 over an algebraically closed field for all integers n: the degrees are unbounded, so no single F' can contain them all.",
+  "Quotients O/I of the polynomial ring k[t] by ideals of all finite lengths: the lengths are unbounded across the set.",
+  "Rank one torsion-free sheaves of all degrees on a fixed smooth projective curve of positive genus: restricting to all degrees makes the set too large for any single parameter scheme."
+ ],
+ "old_notion": "Finiteness of the set of isomorphism classes itself, which holds only for finite sets and fails for the families of interest.",
+ "leak": []
+}

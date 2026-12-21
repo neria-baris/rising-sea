@@ -1,0 +1,298 @@
+{
+ "dates": [
+  {
+   "item": "Publication: Lecture Notes in Mathematics 239, Springer, 1971 (title page and copyright). This is volume I. Volume II followed as LNM 283 in 1972.",
+   "source": "cited (title page); vol. II is period knowledge"
+  },
+  {
+   "item": "The text is Illusie's thèse d'État, prepared under Grothendieck's direction. It was developed roughly 1967–1970 and defended around 1970–71 (exact defense date not certain).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Immediate trigger: Grothendieck's 'Catégories cofibrées additives et complexe cotangent relatif' (LNM 79, 1968). It built only a truncated cotangent complex, in degrees [-1,0]. In the same years, André (LNM 32, 1967) and Quillen (MIT notes 1968; AMS Proc. Symp. XVII, 1970) built the full simplicial version for rings. Illusie's work is contemporaneous with Quillen's and globalizes it to ringed topoi.",
+   "source": "cited ([1],[2],[17],[24],[25]) plus period knowledge for the chronology"
+  },
+  {
+   "item": "Cited works marked 'à paraître' fix the writing to before their publication: SGA 4 (seminar 1963–64, published as LNM 269/270/305 in 1972–73), SGA 6 (seminar 1966–67, LNM 225, 1971; the bibliography says 1965–66), Verdier's thesis, Giraud's Cohomologie non abélienne (1971) and Hakim's Topos annelés et schémas relatifs (1972). The latest cited item is from 1970 (André's Battelle report; Quillen's PSPM paper), so the manuscript was essentially finished in 1970.",
+   "source": "cited, with publication dates as period knowledge"
+  },
+  {
+   "item": "Some results may have been announced earlier in Comptes Rendus notes around 1969–70. Not verified.",
+   "source": "period knowledge (uncertain)"
+  }
+ ],
+ "available": [
+  {
+   "item": "Simplicial homotopy theory: Kan's c.s.s. complexes, homotopy groups, Kan fibrations, and May's 'Simplicial objects in algebraic topology'. Ch. I.1 recalls simplicial objects and homotopies.",
+   "source": "cited ([20],[22])"
+  },
+  {
+   "item": "Eilenberg–Zilber theorem and the Dold–Kan/Dold–Puppe correspondence between simplicial abelian objects and chain complexes. Also Dold–Puppe's derived functors of non-additive functors (Sym, Λ, Γ), which is the basis for Ch. I §4 on derived symmetric and exterior powers.",
+   "source": "cited ([10]; Ch. I 1.2–1.3)"
+  },
+  {
+   "item": "Quillen's Homotopical Algebra: model categories, the homotopy category, cofibrant replacement, and the simplicial model structure on simplicial commutative rings.",
+   "source": "cited ([23])"
+  },
+  {
+   "item": "André's simplicial method and André–Quillen homology of commutative rings, built from simplicial free resolutions. Quillen's fundamental spectral sequence and the transitivity sequence.",
+   "source": "cited ([1],[2],[24],[25])"
+  },
+  {
+   "item": "Gabriel–Zisman calculus of fractions and localization of categories, used to define derived categories of simplicial sheaves (Ch. I 1.4, 2.3).",
+   "source": "cited ([11])"
+  },
+  {
+   "item": "Verdier's derived and triangulated categories: distinguished triangles, Ext in D(A) (Ch. I 3.2), derived tensor products (Ch. I 3.3).",
+   "source": "cited ([27])"
+  },
+  {
+   "item": "Topos theory from SGA 4: sites, topoi, points, stalks, morphisms of ringed topoi. This is the setting chosen in place of schemes.",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "Giraud's descent and non-abelian cohomology (gerbes, H^2 with band). These are relevant to classifying deformations and obstructions without a global choice.",
+   "source": "cited ([12],[13])"
+  },
+  {
+   "item": "Hakim's relative schemes over ringed topoi, giving a geometry over arbitrary ringed topoi.",
+   "source": "cited ([18])"
+  },
+  {
+   "item": "Standard (comonad/triple) resolutions: Huber's homotopy theory in general categories, Deligne's unpublished notes on standard resolutions, and Bourbaki's 'papiers secrets' on categories. These give the canonical, functorial, local free resolution P_A(B) that works in any topos, where enough projectives fail.",
+   "source": "cited ([5],[8],[19]; Ch. I 1.5)"
+  },
+  {
+   "item": "Demazure's simplicial Hurewicz and Whitehead theorems, used for homotopy sheaves and Whitehead's theorem for simplicial sheaves (Ch. I 2.2).",
+   "source": "cited ([9])"
+  },
+  {
+   "item": "Cartan's divided powers (Séminaire Cartan 1954–55) and Roby's polynomial laws and divided-power algebras Γ. These enter the Koszul décalage formulas LΛ^i(M[1]) ≃ LΓ^i(M)[i] and LSym^i(M[1]) ≃ LΛ^i(M)[i] (Ch. I 4.3).",
+   "source": "cited ([6],[26])"
+  },
+  {
+   "item": "Cartan–Eilenberg and Mac Lane's Homology (classical homological algebra), and Godement's sheaf theory (flasque resolutions, sheaf cohomology).",
+   "source": "cited ([7],[14],[21])"
+  },
+  {
+   "item": "EGA, especially 0_IV §§18–22 (Exalcomm, formal smoothness, Ω^1, Jacobian criteria) and IV §§16–17 (differential invariants, smooth/étale/unramified morphisms, complete intersections). Grothendieck's 1960–61 Séminaire Cartan exposé on infinitesimal calculus in analytic geometry is also relevant.",
+   "source": "cited ([15],[16])"
+  },
+  {
+   "item": "Grothendieck's LNM 79: additive cofibered categories and the truncated relative cotangent complex, with Exal and Picard stacks. It is the immediate predecessor that Illusie extends to an untruncated object.",
+   "source": "cited ([17])"
+  },
+  {
+   "item": "SGA 6: perfect complexes, pseudo-coherence, Tor-dimension, local complete intersection morphisms and virtual normal bundles, λ-operations in K-theory. Derived exterior powers of the cotangent complex feed this.",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "Atiyah's analytic connections on fibre bundles: the Atiyah class as the obstruction to a holomorphic connection. It is the model for the Atiyah class of a module or complex used in the deformation chapters.",
+   "source": "cited ([28], bibliography for Ch. IV–V)"
+  },
+  {
+   "item": "Lichtenbaum–Schlessinger cotangent functors T^0, T^1, T^2 (1967) and Schlessinger's 'Functors of Artin rings' (1968): explicit low-degree deformation and obstruction groups for singular algebras.",
+   "source": "period knowledge (very likely in the Ch. IV–V bibliography, not visible in the excerpt)"
+  },
+  {
+   "item": "Gerstenhaber's deformation theory of associative algebras via Hochschild cohomology (1964 onward). Kodaira–Spencer–Kuranishi deformation theory of complex manifolds (H^1(T) for deformations, H^2(T) for obstructions).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Infinitesimal theory in SGA 1 Exp. III: lifting étale and smooth morphisms, obstructions in H^2 and torsors under H^1. Also FGA's infinitesimal study of Hilbert and Picard schemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Artin's algebraization and approximation theorems (1969), which make obstruction theories usable for constructing moduli.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Quillen's rational homotopy theory (1969): dg Lie algebras and cocommutative coalgebras modeling spaces.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Remove Grothendieck's truncation in LNM 79. The [-1,0] complex classifies Exal and gives obstructions in only a limited range. It lacks a good transitivity triangle beyond low degrees, base change, and spectral sequences. A full complex L_{B/A} is wanted so that Exal_A(B,I) = Ext^1(L_{B/A},I) and obstructions live in Ext^2(L_{B/A},I) in complete generality.",
+   "source": "cited ([17]); motivation as period knowledge"
+  },
+  {
+   "item": "Globalize André–Quillen homology from rings to morphisms of ringed topoi, so that it applies to schemes, formal and analytic spaces, algebraic spaces, and equivariant or relative settings alike. This forces a local, functorial resolution (the standard resolution) rather than a choice of projectives.",
+   "source": "cited ([1],[3],[18],[24],[25]); interpretation as period knowledge"
+  },
+  {
+   "item": "A uniform deformation theory for schemes and morphisms, modules and complexes, and later group schemes and Barsotti–Tate groups (vol. II). For each, obstruction, torsor of liftings, and automorphisms are read off a single Ext against L or an Atiyah class.",
+   "source": "cited (Ch. IV–V; [28]); scope of vol. II as period knowledge"
+  },
+  {
+   "item": "Riemann–Roch and intersection theory of SGA 6. Local complete intersection morphisms need an intrinsic conormal object: L_{X/Y} ≃ N[1] for regular immersions. Derived exterior powers of L feed λ-operations and Koszul resolutions.",
+   "source": "cited ([4]; Ch. I §4)"
+  },
+  {
+   "item": "Characterize smoothness, étaleness, flatness and complete intersections homologically, for example via the vanishing of H_i(L_{B/A}). Quillen's conjecture that L of finite type with finite flat dimension forces lci was settled by Avramov in 1999.",
+   "source": "cited ([24],[25]) for the program; Avramov is later"
+  },
+  {
+   "item": "Infinitesimal and crystalline methods in characteristic p: Grothendieck's 'Crystals and the de Rham cohomology of schemes' (1966/68) and Berthelot's crystalline program. These need deformation and lifting control and lead to the derived de Rham complex (vol. II, Ch. VIII).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deformations of p-divisible (Barsotti–Tate) groups and abelian schemes, from Grothendieck's 1970 ICM program and Messing's thesis. The cotangent complex of group schemes treats these.",
+   "source": "period knowledge (developed in vol. II)"
+  },
+  {
+   "item": "Moduli construction through obstruction theory, following Schlessinger and Artin.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Rings as spaces (Quillen). Simplicial commutative rings form a homotopy theory. The cotangent complex is the 'homology' (abelianization) of an algebra, just as singular homology is the abelianization of a space (Dold–Thom/Hurewicz). Ω^1 is the abelianization functor, so its left derived functor is the natural homology theory.",
+   "source": "cited ([23],[25])"
+  },
+  {
+   "item": "Topological homotopy theory transplanted to topoi. Homotopy sheaves of simplicial sheaves, Whitehead's theorem and Hurewicz carry over to sheaves on a site, treating a topos as a generalized space.",
+   "source": "cited ([3],[9]; Ch. I §2)"
+  },
+  {
+   "item": "Abelian vs non-abelian derived functors. Dold–Puppe's derived functors of Sym, Λ, Γ parallel the homology of Eilenberg–MacLane spaces. Koszul décalage parallels suspension isomorphisms.",
+   "source": "cited ([10])"
+  },
+  {
+   "item": "Differential geometry vs algebra. Tangent and normal bundles of an embedding correspond to Ω and the conormal sheaf. The exact sequence of an immersion corresponds to the transitivity triangle. Atiyah's analytic obstruction to connections corresponds to the algebraic Atiyah class.",
+   "source": "cited ([28]) and period knowledge"
+  },
+  {
+   "item": "Complex-analytic deformation theory (Kodaira–Spencer: H^1(T) and H^2(T)) vs algebraic deformations of possibly singular schemes. In the algebraic case the tangent sheaf is replaced by the dual of the cotangent complex.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Gerstenhaber/Hochschild deformations of associative algebras vs commutative (Harrison/André–Quillen) deformations: the controlling complex depends on the 'type' of algebra.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Square-zero extensions as 'tangent vectors' and torsors. Exal is a Picard category, analogous to extensions of groups classified by H^2 and to gerbes in Giraud's non-abelian cohomology.",
+   "source": "cited ([12],[13],[17])"
+  },
+  {
+   "item": "Number fields vs function fields and characteristic 0 vs p. Divided powers and Witt-type phenomena make char p differ (LΛ vs LΓ). This motivates the crystalline analogy with de Rham.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived algebraic geometry: Toën–Vezzosi HAG II and Lurie's DAG/SAG.",
+   "appeared": "c. 2004–2018",
+   "reveals": "L_{B/A} corepresents derivations into modules on the ∞-category of simplicial (animated) commutative rings: Map(L_{B/A}, M) ≃ Map_{/B}(B, B⊕M). Square-zero extensions are classified by derivations into M[1]. This explains why obstructions sit in Ext^2 and liftings form an Ext^1-torsor: the obstruction is the point of Map(L, I[2]) classifying a derived extension. Illusie's resolutions are exactly the cofibrant replacements needed to compute this derived functor. General tool: define the controlling object of any deformation problem as the cotangent complex of the corresponding derived moduli functor."
+  },
+  {
+   "item": "Stabilization / Goodwillie calculus (Lurie, Higher Algebra 7.3; Quillen's Beck modules; Basterra's TAQ).",
+   "appeared": "Basterra 1999; Lurie 2007–2017",
+   "reveals": "The cotangent complex is the stabilization (first Goodwillie derivative) of the identity on the over-category of B. Its Spectrum objects are B-modules. This is why it exists for any algebraic theory (E_∞ rings, operads, Lie algebras, schemes, stacks). Recipe: to find the right 'differentials' of a new category, take abelian group objects or spectra in its slice."
+  },
+  {
+   "item": "Formal moduli problems and dg Lie algebras (Deligne's 1986 letter, Goldman–Millson, Kontsevich, Manetti, Pridham, Lurie DAG X).",
+   "appeared": "1986–2011",
+   "reveals": "In characteristic 0, every formal deformation problem is controlled by a dg Lie algebra whose underlying complex is the shifted tangent complex T[-1] = RHom(L, O)[1]. Illusie's Ext^1/Ext^2 statements are the shadow of this Lie structure. Tool: build the dgla (e.g. via Atiyah classes) and read off obstructions from the Maurer–Cartan equation."
+  },
+  {
+   "item": "Kapranov's Lie structure on T_X[-1] given by the Atiyah class; Markarian; Calaque–Căldăraru–Tu; Huybrechts–Thomas on deformations of complexes.",
+   "appeared": "1999–2010",
+   "reveals": "The Atiyah class at_E ∈ Ext^1(E, E⊗L_X) is the universal first-order obstruction to deforming E along a thickening. It is the bracket of a Lie algebra object in D(X), which explains why Illusie's Atiyah class governs deformations of modules. Tool: obstruction for objects = Atiyah class composed with the Kodaira–Spencer class of the thickening."
+  },
+  {
+   "item": "Perfect obstruction theories and virtual fundamental classes (Behrend–Fantechi, Li–Tian); quasi-smooth derived schemes.",
+   "appeared": "1997 onward",
+   "reveals": "The truncation τ_{≥-1}L, which is Grothendieck's LNM 79 object, is exactly what is needed for virtual classes, so the truncation is natural there. The full complex, however, records the derived structure. Quasi-smooth means L is perfect of amplitude [-1,0], generalizing lci."
+  },
+  {
+   "item": "Cotangent complex of algebraic stacks (Laumon–Moret-Bailly; Olsson's corrected functoriality using lisse-étale topoi).",
+   "appeared": "2000; 2007",
+   "reveals": "Illusie's insistence on arbitrary ringed topoi pays off: stacks need a non-standard site, and the topos-theoretic formulation is what extends, after repairs to functoriality. For stacks, L lives in amplitude [-1, ∞) because automorphisms contribute in positive cohomological degree."
+  },
+  {
+   "item": "Simplicial presheaf homotopy theory (Joyal's letter 1984, Jardine 1987, Brown–Gersten) and ∞-topoi (Lurie HTT).",
+   "appeared": "1973–2009",
+   "reveals": "Illusie's derived category of simplicial sheaves (Ch. I §2, defined via homotopy sheaves and local Whitehead) is an early form of the local model structure and of hypercomplete ∞-topoi. Why stalkwise or homotopy-sheaf equivalences are the right weak equivalences: they are the local weak equivalences. Standard comonadic resolutions give functorial cofibrant replacements in a topos without enough projectives."
+  },
+  {
+   "item": "Animated rings and non-abelian derived functors (Česnavičius–Scholze; Lurie's left Kan extension from polynomial rings).",
+   "appeared": "2019–2024",
+   "reveals": "L_{B/A} and LΛ^i L are the left Kan extensions from polynomial algebras of Ω^1 and Λ^iΩ^1, so Illusie's Dold–Puppe extension is canonical. Tool: define a derived invariant on smooth or polynomial objects, then left Kan extend (sifted-colimit-preserving extension)."
+  },
+  {
+   "item": "Derived de Rham cohomology and prismatic and syntomic theory (Illusie vol. II Ch. VIII; Bhatt 2012; Bhatt–Morrow–Scholze; Bhatt–Scholze).",
+   "appeared": "1972; 2012–2022",
+   "reveals": "The derived exterior powers built in Ch. I §4 assemble into derived de Rham complexes whose Hodge-completed graded pieces are LΛ^i L. Koszul décalage controls conjugate filtrations. L vanishes for perfect F_p-algebras and for perfectoid rings p-adically, which explains their rigidity under deformation. The décalage formulas become tools in prismatic computations."
+  },
+  {
+   "item": "Almost mathematics (Gabber–Ramero) and the use of L in p-adic Hodge theory (Faltings, Fontaine on L_{O_Cp/Z_p}).",
+   "appeared": "1980s–2003",
+   "reveals": "Smallness of H_0(L) and the vanishing of H_1(L) almost measure 'almost étaleness' and ramification (Fontaine's differents). The cotangent complex is a sharp ramification invariant."
+  },
+  {
+   "item": "Avramov's solution of Quillen's lci conjecture.",
+   "appeared": "1999",
+   "reveals": "Finite flat dimension of L (essentially of finite type, Noetherian case) characterizes lci. This confirms the cotangent complex as an exact detector of singularity type, sharper than Ω^1."
+  },
+  {
+   "item": "Condensed and analytic geometry (Clausen–Scholze): cotangent complexes for analytic rings; also Lurie's cotangent complex for E_∞ and spectral schemes.",
+   "appeared": "2019 onward",
+   "reveals": "The adjunction construction L = derived abelianization works in any presentable setting with a good notion of modules. Tool: once a category of 'rings' and its module categories are fixed, the deformation theory follows formally."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA (Grothendieck–Dieudonné), especially 0_IV §§18–22 (Exalcomm, formal smoothness) and IV §§16–19 (differentials, smooth and étale morphisms, regular immersions and complete intersections).",
+   "source": "cited ([15])"
+  },
+  {
+   "item": "Grothendieck, Catégories cofibrées additives et complexe cotangent relatif, LNM 79 (1968): the truncated cotangent complex and Picard stacks.",
+   "source": "cited ([17])"
+  },
+  {
+   "item": "Grothendieck, Séminaire Cartan 1960–61, 'Techniques de construction en géométrie analytique VII': infinitesimal calculus and local study of morphisms.",
+   "source": "cited ([16])"
+  },
+  {
+   "item": "SGA 4 (Artin–Grothendieck–Verdier): topoi, ringed topoi, points and stalks.",
+   "source": "cited ([3])"
+  },
+  {
+   "item": "SGA 6 (Berthelot–Grothendieck–Illusie): perfect complexes, lci morphisms, Riemann–Roch, λ-structures, including Illusie's own exposés on perfect complexes.",
+   "source": "cited ([4])"
+  },
+  {
+   "item": "Giraud, Méthode de la descente (1964) and Cohomologie non abélienne (thesis): descent, stacks, gerbes.",
+   "source": "cited ([12],[13])"
+  },
+  {
+   "item": "Verdier, Catégories dérivées (thesis): derived and triangulated categories.",
+   "source": "cited ([27])"
+  },
+  {
+   "item": "Hakim, Schémas relatifs / Topos annelés et schémas relatifs (thesis).",
+   "source": "cited ([18])"
+  },
+  {
+   "item": "Deligne's notes on standard resolutions.",
+   "source": "cited ([8])"
+  },
+  {
+   "item": "SGA 1 Exp. III (infinitesimal lifting of étale and smooth morphisms) and FGA (formal geometry, Hilbert and Picard schemes, infinitesimal study).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 3 (Demazure–Grothendieck): infinitesimal deformations and rigidity of group schemes, tori and reductive groups, the prelude to the group-scheme chapters of vol. II.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Crystals and the de Rham cohomology of schemes' (Dix exposés, 1968): infinitesimal and crystalline sites, a motivation for derived de Rham.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 7 I (Grothendieck, 1967–69): deformation and monodromy techniques contemporary with this work.",
+   "source": "period knowledge"
+  }
+ ]
+}

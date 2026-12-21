@@ -1,0 +1,32 @@
+{
+ "id": "deligne_weil2_part_01#6",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 8,
+ "term": "complexe pur",
+ "move": "Define an exact property as a one-sided bound holding both for the object and for its dual.",
+ "guiding_question": "If my operations preserve a one-sided estimate and commute with a duality, what class do I get by demanding the estimate on both sides?",
+ "situation": "Let X be a scheme of finite type over a finite field, and consider ell-adic sheaves on X. Smooth sheaves on a smooth scheme, with eigenvalue control at every closed point, form a well-understood class, and the basic model is a smooth sheaf that behaves uniformly at each point. Pushing such a sheaf forward along a proper map with singular fibres does not produce a single smooth sheaf. The result is a bounded complex whose cohomology sheaves can be singular, and its behaviour along the singular locus is unclear. Pointwise estimates on the individual cohomology sheaves give only one-sided control: they bound where the cohomology can live but give no matching lower bounds. The goal is to build a class of complexes, a notion P, that is stable under proper direct image and that carries the local and global invariant cycle theorems together with hard Lefschetz. Such a notion should be defined for complexes in the derived category rather than for single sheaves, and it should specialise to the familiar smooth case. What is missing is a condition on complexes, formulated in the derived category, that is preserved by the operations one needs and that reduces to the smooth case on smooth schemes.",
+ "forbidden_terms": [
+  "complexe pur",
+  "pure complex",
+  "pure",
+  "purity",
+  "weight",
+  "pointwise pure"
+ ],
+ "reference": "A bounded complex K of ell-adic sheaves on a scheme X of finite type over a finite field is pure of weight w if K has weight at most w and its Verdier dual DK has weight at most -w. Here 'weight at most w' means that for each i the cohomology sheaf H^i(K) has geometric Frobenius eigenvalues of absolute value at most q^((w+i)/2) at every closed point, after base change to a finite extension, in Deligne's sense from Weil II. Taking both conditions together makes the notion self-dual, and it reduces to pointwise purity of lisse sheaves on smooth schemes.",
+ "examples": [
+  "Q_l[d] on a smooth projective variety of dimension d over a finite field.",
+  "The intersection complex IC of a projective variety over a finite field.",
+  "Rf_* Q_l for a smooth projective morphism f, which is a direct sum of shifted lisse sheaves.",
+  "The pushforward of Q_l along a finite etale cover of a smooth projective curve."
+ ],
+ "nonexamples": [
+  "Rj_* Q_l for j: G_m into P^1, whose H^1 is Q_l(-1), of the wrong weight for degree 1.",
+  "j_! Q_l for j: G_m into P^1, which has H^1_c and H^2_c of mismatched weights."
+ ],
+ "old_notion": "Smooth sheaves with pointwise eigenvalue bounds on a smooth scheme, which are not stable under proper direct image.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "illusie_1_V_08#1",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~2",
+ "page": 332,
+ "term": "filtration (resp. graduation) de T^nL",
+ "move": "Give a non-additive construction on an extension the convolution filtration, so that its associated graded is the construction applied to the split object.",
+ "guiding_question": "If my construction is not additive, what filtration on its value on an extension has the split-case formula as associated graded?",
+ "situation": "One works with complexes of modules over a ringed topos and wants derived versions of the n-th tensor power, and afterwards of the symmetric and exterior powers, that can be computed on extensions. The obstacle is that the n-th tensor power is not additive. It does not send a short exact sequence, or a distinguished triangle, to another one, so a triangle 0 → L' → L → L'' → 0 viewed only in the derived category gives no relation between the power of L and the powers of L' and L''. The model case is that of free modules. When L = L' ⊕ L'', expanding the n-th tensor power gives a binomial formula: it splits into summands sorted by the number p of factors coming from L' and the number q coming from L'', with p + q = n. When the extension does not split, this direct sum decomposition is no longer available, yet the same count of factors seems to persist in a weaker form. One needs a notion P, a structure carried by the n-th power of a complex that is itself equipped with suitable extra data such as a subcomplex, which recovers the split expansion from the successive pieces. It should be functorial, make sense for longer chains of extensions, and allow the derived power of L to be studied through the derived powers of its simpler constituents.",
+ "forbidden_terms": [
+  "filtration",
+  "filtered",
+  "graduation",
+  "graded",
+  "product filtration",
+  "Koszul filtration",
+  "associated graded"
+ ],
+ "reference": "Let L be a complex with a decreasing filtration F (resp. a graduation L = ⊕ L^p). The filtration on T^nL = L^{⊗n} is given by F^k(T^nL) = Σ_{p_1+…+p_n=k} Im(F^{p_1}L ⊗ … ⊗ F^{p_n}L → L^{⊗n}) (resp. the graduation by (T^nL)^k = ⊕_{p_1+…+p_n=k} L^{p_1} ⊗ … ⊗ L^{p_n}). With these structures T^n is an endofunctor of the category of filtered complexes C-F(A) (resp. of graded complexes C-G(A)).",
+ "examples": [
+  "For L' ⊂ L with F^0 = L, F^1 = L', F^2 = 0 and n = 2: F^0 = L⊗L, F^1 = Im(L'⊗L) + Im(L⊗L'), F^2 = Im(L'⊗L'), F^3 = 0.",
+  "For L = L^0 ⊕ L^1 graded and n = 2: the pieces of weight 0, 1, 2 are L^0⊗L^0, (L^1⊗L^0) ⊕ (L^0⊗L^1), and L^1⊗L^1.",
+  "For the trivial filtration F^0 = L, F^1 = 0, one gets F^0(T^nL) = T^nL and F^1(T^nL) = 0.",
+  "For a split short exact sequence of free modules, the k-th successive quotient of T^nL is the sum of the binomial(n,k) tensor words with k factors from L' and n−k from L''."
+ ],
+ "nonexamples": [
+  "Setting F^k(T^nL) = Im((F^kL)^{⊗n} → T^nL) requires all factors to lie in F^k, so it loses the mixed terms and does not add the indices.",
+  "Setting F^k(T^nL) = Im(F^kL ⊗ L^{⊗(n−1)} → T^nL) looks only at the first factor, so it is not symmetric in the factors and does not recover the binomial expansion.",
+  "The filtration of T^nL by the cohomological truncations of the complex T^nL ignores the given structure on L and does not separate factors from L' and L''."
+ ],
+ "old_notion": "The binomial decomposition of the tensor power of a direct sum, valid only for split extensions.",
+ "leak": []
+}

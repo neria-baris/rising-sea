@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_03#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 187,
+ "term": "donnée de descente stable (sous-préschéma stable par une donnée de descente)",
+ "move": "Restrict to the subobjects that inherit the extra structure, so that a local theorem can be applied piece by piece.",
+ "guiding_question": "Which local pieces are closed under the symmetry or gluing data, so that I can solve the problem on each of them separately?",
+ "situation": "Let g: S′ → S be a faithfully flat, quasi-compact morphism of preschemes, with S′′ = S′ ×_S S′. An S′-prescheme X′ is given together with gluing data: an isomorphism over S′′ between its two pullbacks, satisfying the cocycle condition on the triple product. The question is when X′, with these data, is isomorphic to X ×_S S′ for some S-prescheme X. The model case is a finite Galois extension of fields k′/k and a variety over k′ equipped with a compatible semilinear action of the Galois group, from which one wants to recover a variety over k. The answer is known to be positive when X′ is affine over S′, since quasi-coherent algebras with such data come from S. For an arbitrary X′ there is no general criterion. X′ is covered by affine open sets, and one would like to apply the affine theorem to each and glue the results. However, an affine open chosen at random inherits no gluing data of its own: the given isomorphism may carry points lying over it to points lying outside it. What is missing is a notion P identifying which pieces of X′ allow the problem to be solved on each of them separately.",
+ "forbidden_terms": [
+  "descent",
+  "descente",
+  "stable",
+  "stability",
+  "saturated",
+  "invariant"
+ ],
+ "reference": "Let X′ be an S′-prescheme with a descent datum relative to g: S′ → S. A subprescheme U′ of X′ is stable by the descent datum if there exists on U′ a descent datum relative to g for which the immersion U′ → X′ is compatible with the data. Equivalently, the inverse images of U′ in X′′ under the two morphisms q1, q2 : X′′ → X′ defined by the datum coincide as subpreschemes.",
+ "examples": [
+  "An open subscheme of a variety over a finite Galois extension k′ that is mapped to itself by every element of the semilinear Galois action.",
+  "The inverse image in X ×_S S′ of any subprescheme of an S-prescheme X, with the canonical datum.",
+  "When g is radicial (e.g. a purely inseparable field extension), every open subscheme of X′.",
+  "For a Zariski covering S′ = ⊔ S_i of S, a family of opens U_i ⊂ X_i that correspond to one another under the transition isomorphisms on the overlaps."
+ ],
+ "nonexamples": [
+  "In Spec(C ⊗_R C[t]) viewed over C with the conjugation action, the open complement of the point t = i, since conjugation sends it to the complement of t = −i.",
+  "For X′ = Spec(C) ⊔ Spec(C) over C with the real structure that swaps the two factors, a single one of the two components.",
+  "For a Zariski covering of S by S_1 and S_2, opens U_i ⊂ X_i whose restrictions over S_1 ∩ S_2 do not match under the transition isomorphism."
+ ],
+ "old_notion": "A subset of a variety mapped into itself by a group action, or saturated for an equivalence relation.",
+ "leak": []
+}

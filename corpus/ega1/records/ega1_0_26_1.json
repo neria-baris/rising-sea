@@ -1,0 +1,31 @@
+{
+ "id": "ega1_0_26#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~6",
+ "page": 211,
+ "term": "morphisme séparé (X séparé sur S, S-schéma formel)",
+ "move": "To extend a property to objects with extra infinitesimal structure, state it through the part of the old condition that depends only on the underlying skeleton, and recover the stronger formulation where the extra structure is under control.",
+ "guiding_question": "When I carry a property over to a richer kind of object, which clause of the old definition does the real work, and can that clause be checked on a simpler shadow of the object where the theory already exists?",
+ "situation": "A theory of usual preschemes provides, for each morphism f: X → S, a property P of f that behaves well under composition, base change and products. One wants to give formal preschemes the same theory of P: stability under composition, products and base change, closedness of graph morphisms, and compatibility with closed immersions and completion. The results should be deduced from the usual case rather than proved again. The model case is the class of affine formal schemes Spf(A) with A noetherian, where P reduces to the corresponding property of an ordinary affine scheme. Completions of usual preschemes along closed subsets form a second model, where P holds exactly when the supporting closed subscheme has it. The difficulty is that the natural formulation of P for usual preschemes is phrased through closed immersions, which have so far been studied only under locally noetherian hypotheses. Products of formal preschemes need not be locally noetherian, so that formulation cannot be transported directly. The underlying space of a formal prescheme equals that of its closed fibre, and the infinitesimal thickenings in the limit should not change anything topological. What is missing is a notion P defined for arbitrary formal preschemes that agrees with the usual one and can be checked on a simpler shadow of the object.",
+ "forbidden_terms": [
+  "separated",
+  "séparé",
+  "separatedness",
+  "separation",
+  "separated morphism",
+  "diagonal"
+ ],
+ "reference": "A morphism f: X → S of formal preschemes is separated when the image of the underlying space of X under the diagonal morphism Δ: X → X ×_S X is a closed subset of the underlying space of X ×_S X. An S-formal scheme X is called separated when its structure morphism is separated.",
+ "examples": [
+  "The identity morphism of any formal prescheme X → X, since the diagonal of X over X is the identity and its image is the whole space.",
+  "A closed immersion Spf(A/I) → Spf(A) of affine formal schemes with A noetherian.",
+  "The formal completion of a usual prescheme that is separated over S, taken along a closed subset, over the same base S."
+ ],
+ "nonexamples": [
+  "The affine line over a field k with doubled origin, two copies of A^1 glued along the complement of the origin, viewed over k.",
+  "Spec R with R a discrete valuation ring, with two copies of Spec R glued along the generic point Spec K, so that the closed point is doubled."
+ ],
+ "old_notion": "The stronger requirement that the diagonal be a closed immersion, defined only for locally noetherian formal preschemes.",
+ "leak": []
+}

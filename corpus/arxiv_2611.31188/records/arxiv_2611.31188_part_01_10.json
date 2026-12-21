@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2611.31188_part_01#10",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 3,
+ "term": "specification of signs for a subset",
+ "move": "Add prescribed boundary data to an existence criterion and carry it through the same compactness proof.",
+ "guiding_question": "Can my existence theorem be made relative, so that I fix in advance the finitely many values that encode the property I want?",
+ "situation": "Let G be a countable group and let L be the set of left orders on G, where a left order is a strict total order invariant under left multiplication. A classical criterion decides when L is nonempty by checking finite configurations of group elements, and a compactness argument shows that every finite consistent configuration extends to a full order. We want to build left orders with a chosen behaviour, specifically n pairwise distinct left orders that are not Conradian. A concrete finite obstruction is the tuple f, g, g^{-2}f^{-1}g: if the order must place all three of these elements on a fixed side of the identity, the resulting order is forced to be non-Conradian and to exhibit a crossing. What is missing is a notion P, attached to a finite family of elements, that lets us fix in advance which elements of the family lie on which side of the identity, so that the compactness argument can be run relative to those choices. Without such a notion, the existence criterion tells us only that some left order exists and says nothing about which elements it places where, so distinct orders with a given pattern cannot be read off from it.",
+ "forbidden_terms": [
+  "specification of signs",
+  "signs",
+  "sign",
+  "specification",
+  "spécification des signes",
+  "signe",
+  "positive",
+  "negative"
+ ],
+ "reference": "A specification of signs (S) for the elements of a subset {f_i} indexed by i in I of a group is a function from {f_i} to {+, −}, that is, an assignment of either + or − to each f_i. It is a total function on the given subset, and it is used to prescribe the side on which each listed element is placed.",
+ "examples": [
+  "The constant assignment + on the subset {f, g, g^{-2}f^{-1}g} of a group, which is a total function to {+, −}.",
+  "The assignment f ↦ +, g ↦ − on the subset {f, g} of a group, where the two values differ.",
+  "The assignment f ↦ − on the one-element subset {f}, which is a valid function to {+, −}.",
+  "The assignment f ↦ +, f^{-1} ↦ − on the subset {f, f^{-1}}, which is valid because the two listed elements are distinct."
+ ],
+ "nonexamples": [
+  "A map f ↦ 0 on {f}, which takes a value outside {+, −}.",
+  "A partial map defined on only some elements of the subset, which does not assign a value to every listed element.",
+  "A rule assigning to each f_i a set of values {+, −} rather than a single value, which is not a function to {+, −}."
+ ],
+ "old_notion": "",
+ "leak": []
+}

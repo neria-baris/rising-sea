@@ -1,0 +1,34 @@
+{
+ "id": "arxiv_2610.26196_part_02#1",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 9,
+ "term": "simple-shifted monoidal derived equivalence",
+ "move": "Impose the preservation of the operation on the offset-tolerant equivalence, and show that the offsets are additive and can therefore be untwisted.",
+ "guiding_question": "If my map is correct only up to local corrections, do the corrections compose additively, so that they form a grading I can factor out?",
+ "situation": "Let C and D be tensor categories whose objects have finite length, and let F: Db(C) → Db(D) be a triangulated equivalence of their bounded derived categories, equipped with isomorphisms F(X⊗Y) ≅ F(X)⊗F(Y) compatible with associativity and units. The goal is to decide when such data force C and D to be equivalent as tensor categories. The difficulty is that F need not preserve the standard hearts, so reconstruction methods for t-exact functors do not apply directly. A basic model is a Z-graded tensor category, such as Z-graded vector spaces or representations of G×Gm, with the autoequivalence that regrades an object of internal degree n by applying [n]. It respects tensor products but moves the heart, although the underlying category has plainly not changed. One can try to assemble an abelian equivalence from cohomology objects of the images under F, but a choice of cohomological degrees made object by object carries no evident compatibility with ⊗. What is missing is a notion P: a condition on F, satisfied by the model, that controls how far F is from preserving hearts and lets these discrepancies be removed coherently, yielding a tensor equivalence C ≅ D.",
+ "forbidden_terms": [
+  "simple-shifted",
+  "derived equivalence",
+  "shifted simple",
+  "simple objects",
+  "décalage des simples",
+  "simple-décalée",
+  "équivalence dérivée"
+ ],
+ "reference": "Let F: Db(C) → Db(D) be an equivalence with a monoidal structure J, so that (F, J) is a monoidal equivalence of the monoidal derived categories. It is a simple-shifted monoidal derived equivalence if there are a bijection ψ from the isomorphism classes of simple objects of C to those of D and a function r from the simple objects of C to Z such that F(S) ≅ ψ(S)[r(S)] for every simple object S of C.",
+ "examples": [
+  "The functor on Db(C) induced by any tensor equivalence C ≅ D, with r = 0.",
+  "The regrading autoequivalence of Db of finite-dimensional Z-graded vector spaces sending k in degree n to itself shifted by [n], with a suitable sign-corrected tensor structure.",
+  "The analogous regrading on Db(Rep(G×Gm)), where a simple of Gm-weight n is sent to its shift by [n].",
+  "The regrading of Z-graded vector spaces by [2n] on the degree n component, which needs no Koszul sign correction."
+ ],
+ "nonexamples": [
+  "The translation [1] on Db(C) for nonzero C: it moves every simple to a shifted simple but is not monoidal, since the unit 1 goes to 1[1].",
+  "A monoidal equivalence of derived categories sending some simple object to a complex with nonzero cohomology in two degrees, or to a shifted non-simple object.",
+  "The functor on Z-graded vector spaces applying [n²] in degree n: it shifts each simple but is not monoidal, since the offsets are not additive under ⊗."
+ ],
+ "old_notion": "A monoidal equivalence of derived categories that is t-exact for the standard t-structures (all offsets r equal to zero).",
+ "leak": []
+}

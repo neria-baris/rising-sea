@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_I_10#2",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 79,
+ "term": "Filt_Π(E) (version de l'exercice)",
+ "move": "Measure the size of an object by the number of standard building blocks needed to cover it.",
+ "guiding_question": "Can I define the size of a general object as the number of elementary pieces needed to cover it?",
+ "situation": "Let E be a Grothendieck topos, given as sheaves on a site, and let C be a small full subcategory of E that generates E under colimits. For each cardinal Π in a fixed universe, one asks which objects of E have bounded size. The model case is sheaves on a site with a small generating subcategory, where an object is small when it is built from a bounded number of generators. Known results describe E as a category of ind-objects only when the objects of bounded size are essentially small. The accessible objects of E are natural candidates for this role, but their essential smallness is unclear. The goal is to construct, for each Π, a full subcategory of E of bounded-size objects that sits between the Π-small objects and the objects accessible at a slightly larger cardinal, and to show that this subcategory recovers E as an ind-category when the universe is enlarged. What is missing is a notion P of size, defined for an arbitrary object of E from its generators, that behaves well under the relevant colimits and yields the required sandwich.",
+ "forbidden_terms": [
+  "Filt_Π(E)",
+  "filtration",
+  "Filt",
+  "strict epimorphic family",
+  "epimorphic family",
+  "strictly full subcategory"
+ ],
+ "reference": "For a cardinal Π ≥ Π∘ in the universe 𝒰, Filt_Π(E) is the strictly full subcategory of E whose objects X admit a strict epimorphic family (X_i → X) indexed by a set I with card I ≤ Π, where each X_i lies in Ob C. Here C is a small full subcategory of E that generates E.",
+ "examples": [
+  "Any object of C itself, covered by the family consisting of the identity on that object (I a singleton).",
+  "A quotient of an object of C by an equivalence relation in E, covered by the single canonical map from that generator.",
+  "A finite coproduct of objects of C in E, when Π is at least the number of summands.",
+  "The coequalizer of two parallel maps between objects of C, covered by the canonical map from the source object."
+ ],
+ "nonexamples": [
+  "In Set, with the one-point set as generator, a set of cardinality Π⁺ needs more than Π points to cover it.",
+  "In Set, the coproduct of Π⁺ copies of the one-point set, which requires more than Π indices in any covering family by generators.",
+  "In a topos of sheaves on a site whose generating subcategory is not small, an object whose covers by generators require more than Π indices."
+ ],
+ "old_notion": "The accessible objects of E, namely the filtered colimits of small presentable objects, whose essential smallness is not obvious.",
+ "leak": []
+}

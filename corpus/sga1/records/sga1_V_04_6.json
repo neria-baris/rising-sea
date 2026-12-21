@@ -1,0 +1,35 @@
+{
+ "id": "sga1_V_04#6",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 131,
+ "term": "groupe fondamental π1(S, a)",
+ "move": "Define the invariant of a space as the symmetry group of fibres of its covering objects, by verifying the axioms of the abstract theory.",
+ "guiding_question": "Where my classical invariant relies on a construction that does not exist here (paths), which category of objects did it classify, and does that category satisfy the same axioms?",
+ "situation": "Consider a connected base scheme S and the collection of all covers of S that are finite and locally trivial, in the sense that after a suitable refinement each one becomes a disjoint union of copies of S. For a field k, the finite Galois extensions of k form such covers, and their symmetries are classically organized by one group. For a compact Riemann surface, the finite covering spaces play a similar role, and their symmetries are organized by a group built from loops. Both cases suggest that a single invariant of S should record every such cover at once, with the symmetries of all covers assembled into one object. Over arbitrary bases, including schemes of mixed characteristic and bases where no point is fixed in advance, the loops used in the topological case are unavailable, and the older algebraic route through function fields of normal varieties does not reach arbitrary base schemes. What is missing is a notion P: a construction that assigns to each pointed connected base a group which classifies its covers, behaves well under change of point, and matches the known examples.",
+ "forbidden_terms": [
+  "fundamental group",
+  "groupe fondamental",
+  "π1(S, a)",
+  "π1",
+  "fibre functor",
+  "étale covers",
+  "profinite completion"
+ ],
+ "reference": "For a connected locally noetherian scheme S and a geometric point a of S, the fundamental group π1(S, a) is the topological group Aut(F) of automorphisms of the fibre functor F, which sends a finite étale cover of S to its fibre over a, with the topology of pointwise convergence. Equivalently, π1(S, a) = Aut_0 P, where P is the pro-object representing F.",
+ "examples": [
+  "S = Spec k for a field k: π1 is the absolute Galois group Gal(k^sep/k) with the Krull topology.",
+  "S a connected complex variety: π1 is the profinite completion of the topological fundamental group of S(C).",
+  "S = Spec Z: π1 is trivial, since Z has no nontrivial connected finite étale covers.",
+  "S a connected complex elliptic curve E: π1 is isomorphic to Ẑ².",
+  "S = Spec k with fixed separable closure: the Galois group of k^sep/k is an example, but its classification of covers of Spec k alone is not a full invariant of arbitrary bases."
+ ],
+ "nonexamples": [
+  "The Galois group of one fixed finite Galois extension of k: finite, and it classifies only that one cover, not all covers of S.",
+  "The group of deck transformations of the trivial cover of S: trivial, so it records no covers at all.",
+  "The discrete topological fundamental group of a complex variety, without profinite completion: it does not classify the finite covers, and it is not defined over arbitrary base schemes."
+ ],
+ "old_notion": "The Galois group of the function field of a normal variety, from the earlier algebraic approach, which works only over fields and normal varieties.",
+ "leak": []
+}

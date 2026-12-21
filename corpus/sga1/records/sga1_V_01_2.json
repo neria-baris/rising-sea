@@ -1,0 +1,33 @@
+{
+ "id": "sga1_V_01#2",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 106,
+ "term": "G opère de façon admissible",
+ "move": "Isolate the exact properties of the local model that the proofs use, and call the actions that admit such a model good ones.",
+ "guiding_question": "Which properties of the easy local case do my later arguments actually use, and what is the condition under which a global object has all of them?",
+ "situation": "Let a finite group G act on a scheme X, which is quasi-projective over a base. A standard model is a quasi-projective variety with a finite group action in which every orbit lies in an affine open subset. In that case one can glue the rings of invariant functions on G-stable affine opens into a scheme Y whose points correspond to orbits. Serre's construction of such a Y is the model case. For a general finite action, however, no scheme with these good properties need exist. Even when Y is written down using only a universal property, one cannot read off integrality, orbits as fibres, the topology of Y, or localization on Y. The aim is to identify, among finite actions, the class for which the construction of Y works with all of these properties, and which is also stable under passage to subgroups H of G. The missing notion is a notion P. One must decide which local hypothesis on the action is actually used in the proofs of the basic properties, and then show that a global action satisfying it has all of them. Find the notion P.",
+ "forbidden_terms": [
+  "admissible",
+  "admissibly",
+  "opère de façon admissible",
+  "G opère de façon admissible",
+  "admissible action",
+  "quotient",
+  "X/G"
+ ],
+ "reference": "A finite group G acts admissibly on a scheme X if there exists a G-invariant affine morphism p: X -> Y such that O_Y is the sheaf of G-invariants of p_*O_X, i.e. O_Y = (p_*O_X)^G. Under this condition Y is the quotient X/G, with the expected properties: orbits are the fibres of p, Y carries the quotient topology, and localization on Y is compatible with the construction.",
+ "examples": [
+  "Spec A with a finite group G acting on the ring A: p is the map to Spec(A^G), which is affine and invariant with O = (p_*O)^G.",
+  "A^2 over a field k with the swap action of Z/2 (coordinates x, y): the map to Spec k[x+y, xy] is affine, with invariant sheaf of the expected form.",
+  "Spec L with the Galois group Gal(L/K) acting on L, where L/K is finite Galois: the map to Spec K is affine and L^G = K.",
+  "P^1 minus a point, i.e. A^1, with Z/2 acting by z -> -z: the action is admissible because the affine line is affine and the invariant ring is k[z^2]."
+ ],
+ "nonexamples": [
+  "P^1 over a field with the trivial action of Z/2: an affine invariant p onto a suitable Y would be finite and birational onto a normal target, hence an isomorphism, which is impossible since P^1 is not affine.",
+  "A projective curve with a nontrivial finite group action that has no affine G-invariant map to any scheme Y with the invariant sheaf property, because the orbits do not lie in affine opens."
+ ],
+ "old_notion": "Serre's construction for quasi-projective varieties in which every orbit lies in an affine open subset.",
+ "leak": []
+}

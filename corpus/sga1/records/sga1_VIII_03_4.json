@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VIII_03#4",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 187,
+ "term": "relation d'équivalence effective",
+ "move": "Recast gluing data as an equivalence relation and ask for a quotient that remembers exactly that relation.",
+ "guiding_question": "Can my gluing problem be restated as forming a quotient, and does the quotient lose any of the identifications I started with?",
+ "situation": "A descent datum on a scheme X′ is given by an isomorphism between two pullbacks of data over an overlap X′′, satisfying a cocycle condition. One knows what this datum encodes: a family of identifications among the points of X′ that is coherent across triple overlaps. The model example is an orbit space. A finite group acts on a variety, and points are merged exactly when they lie in the same orbit, with the merged object carrying the original structure back. Here one wants to build, from the datum alone, a space on which the identifications appear as a single object, and to show that those identifications are exactly the ones one started with. The obstruction is that the datum is only an isomorphism with a condition. It does not name the object sought, and in the category of schemes no such object is guaranteed to exist. Even where a plausible candidate can be built, its overlaps may fail to return the original identifications, so extra points or extra identifications could appear. What is missing is a notion P: a property of the pair of arrows X′′ ⇉ X′ that guarantees an object with the right universal behaviour exists and recovers the pairs one began with. With this notion, effectivity of the datum would reduce to a statement about X′ alone.",
+ "forbidden_terms": [
+  "effective",
+  "relation d'équivalence effective",
+  "effective equivalence relation",
+  "equivalence relation",
+  "quotient",
+  "fibre product",
+  "carré fibré"
+ ],
+ "reference": "An equivalence relation R = (q1, q2) on X′ is effective if there is a quotient X′/R, meaning a morphism h: X′ → X′/R with h∘q1 = h∘q2 that is universal for this property, such that X′′ is the fibre product of X′ over X′/R, i.e. the square formed by q1, q2 and h is cartesian. Equivalently, the pairs of points of X′ identified by h are exactly those in R.",
+ "examples": [
+  "The group Z/2 acting on the complex line by z ↦ −z, where the identified pairs are exactly those with equal square.",
+  "The diagonal relation on any scheme X′, where the quotient is X′ itself with the identity map.",
+  "The fibres of a morphism f: X′ → S with f surjective onto S, where the pairs with equal image under f are exactly R.",
+  "The orbit relation of a finite group acting freely on an affine scheme, whose quotient is again affine."
+ ],
+ "nonexamples": [
+  "Two copies of the affine line glued along the complement of the origin: the naive gluing produces the line with doubled origin, and its fibre product over the candidate object is strictly larger than the relation.",
+  "A relation whose candidate object is only a stack rather than a scheme, such as a weighted multiplicative action on the affine plane where the fixed point is not separated from its orbit."
+ ],
+ "old_notion": "A descent datum: an isomorphism between pullbacks over X′′ satisfying the cocycle condition, with no object named as its solution.",
+ "leak": []
+}

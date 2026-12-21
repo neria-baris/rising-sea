@@ -1,0 +1,35 @@
+{
+ "id": "sga1_XII_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XII",
+ "page": 255,
+ "term": "espace analytique associé à X (Xan)",
+ "move": "Define the translation of an object into another world as the universal object of that world equipped with a map to the original, computed in a larger ambient category containing both, and then construct it by closure properties from a basic case.",
+ "guiding_question": "Instead of building the counterpart of my object by choosing coordinates, can I say what a map into it from the objects of the target world is, and ask that this functor be representable?",
+ "situation": "A research program needs, for every scheme of finite type over the complex numbers, a counterpart living in the world of complex-analytic geometry, so that properties, coherent sheaves and their cohomology can be compared across the two worlds. The simplest case is the affine line: the complex numbers equipped with their sheaf of holomorphic functions, whose maps from any analytic space are precisely global holomorphic functions there. Closed subspaces of affine space behave similarly, becoming zero loci of the same polynomials carrying the structure sheaf they generate. For varieties, classical comparison results are obtained by choosing affine charts and embeddings and then checking that nothing depends on those choices. However, the objects of interest may be arbitrary schemes, possibly with nilpotent elements, non-separated or non-proper, so charts are not available as a uniform tool. What is missing is an object that is canonical by construction, compatible with fibre products and gluing, and equipped with a map of ringed spaces back to the original scheme along which modules can be pulled back. Establishing such an object would allow exactness and conservativity of the transfer functor and would feed into comparison theorems for proper schemes and for finite étale covers.",
+ "forbidden_terms": [
+  "analytic space associated",
+  "Xan",
+  "X an",
+  "analytic counterpart",
+  "espace analytique associé",
+  "GAGA analytic",
+  "analytification",
+  "analytic functor"
+ ],
+ "reference": "For a C-scheme X locally of finite type, the analytic space Xan associated to X is the analytic space representing the functor that sends an analytic space Y to Hom_C(Y, X), equipped with a canonical morphism of ringed spaces phi: Xan -> X. The functor is representable, so such a pair (Xan, phi) exists and is unique up to unique isomorphism. Its underlying set is X(C).",
+ "examples": [
+  "The affine line A^1 over C, whose analytification is the complex plane C with its sheaf of holomorphic functions.",
+  "A projective variety such as the Riemann sphere P^1, whose analytification is the complex projective line with its holomorphic structure.",
+  "A closed subscheme Spec C[x]/(x^2 - 1) of the affine line, whose analytification is the two-point discrete analytic space {1, -1}.",
+  "The multiplicative group G_m over C, whose analytification is C^* with its holomorphic structure."
+ ],
+ "nonexamples": [
+  "The complex points X(C) alone as a plain topological space, which forgets the sheaf of holomorphic functions and so does not represent the functor.",
+  "The reduced variety of a non-reduced scheme such as Spec C[x]/(x^2), which loses the nilpotent structure that the analytic counterpart must keep.",
+  "A complex manifold obtained by gluing charts chosen arbitrarily without checking independence of the choice, which need not be canonical or functorial."
+ ],
+ "old_notion": "Analytic spaces attached to varieties via a choice of affine charts and embeddings, verified to be independent of those choices, valid only for varieties rather than arbitrary schemes locally of finite type.",
+ "leak": []
+}

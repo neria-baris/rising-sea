@@ -1,0 +1,33 @@
+{
+ "id": "deligne_weil2_part_02#2",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 9,
+ "term": "point géométrique",
+ "move": "Replace an intrinsic point by a probe from a test object simple enough to trivialize local structure.",
+ "guiding_question": "Which test objects, mapped into my object, make its local structure trivial and behave well under maps?",
+ "situation": "We study how the local behaviour of a variety over a finite field F_q can be read off at a chosen point and transported along morphisms. The model case is a closed point of the variety, where the stalk is a vector space on which Frobenius acts, and this action records the local arithmetic. The difficulty is that most points of interest are not closed. A point of a scheme may have a residue field far from the field we want, so its stalk is not a plain fibre but a representation of a Galois group. Current constructions repeatedly move between one fixed extension of the base field and a larger field, and each switch forces a choice that is not natural. We want a notion P that attaches to every point of a scheme a canonical local object, stable under composition of morphisms and reducible to a minimal case where the local structure becomes trivial. Such a notion would give uniform definitions of stalks, specialization maps and base points for fundamental groups. What is missing is a way to pass a point through morphisms without fixing an extension in advance, together with a family of test objects whose maps into the scheme trivialize its local structure.",
+ "forbidden_terms": [
+  "geometric point",
+  "point géométrique",
+  "geometric",
+  "algebraically closed",
+  "algebraic closure",
+  "Spec k"
+ ],
+ "reference": "A geometric point of a scheme X is a morphism Spec k → X from the spectrum of an algebraically closed field k, usually written k(x) when it is taken over a point x of X. Equivalently, it is a point x of X together with a field homomorphism from the residue field of x into an algebraically closed field k. Two such morphisms are regarded as defining the same geometric point when they are related by an isomorphism of the target fields over the residue field.",
+ "examples": [
+  "Spec of the algebraic closure of F_q mapped to Spec F_q, the canonical geometric point over a finite field.",
+  "Spec C mapped to a complex variety, giving a complex-valued point of the variety.",
+  "Spec of the algebraic closure of Q mapped to Spec Z through the inclusion Z to Q-bar, lying over the generic point.",
+  "Spec of the algebraic closure of F_p mapped to the affine line over F_p at a point with coordinate 0."
+ ],
+ "nonexamples": [
+  "Spec F_q mapped to Spec F_q, a point whose field is finite and so not algebraically closed.",
+  "Spec of the separable closure of F_q(t) mapped to Spec F_q(t), a separably closed but not algebraically closed field.",
+  "Spec F_{q^2} mapped to a closed point of a variety over F_q with residue field F_{q^2}, which is not algebraically closed."
+ ],
+ "old_notion": "Points with values in a fixed algebraic closure of the base field, which depend on that choice of closure.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "deligne_hodge2_part_04#2",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 28,
+ "term": "croisements normaux (diviseur à)",
+ "move": "Use the freedom to modify the boundary to reduce to a single standard local model.",
+ "guiding_question": "If I may replace my setting by an equivalent one, what is the simplest local form I can demand at the bad locus?",
+ "situation": "Consider a smooth complex variety X and a closed subset Y which is a divisor. One wants to compute the cohomology of a local system or of a sheaf of forms with poles along Y, and to know that the cohomology near the boundary is computable from local data. Classical tools such as the de Rham complex with logarithmic poles already work well when the boundary is simple, but for an arbitrary boundary Y the singularities of Y have no usable local model, so the local contributions near Y cannot be read off. The model example is a plane curve with a node: its branches are not separate smooth components, and this shows that a naive description of the boundary fails. What is missing is a notion P that describes the boundary locally, with each branch smooth and transverse to the others, so that the intersections normalise to smooth varieties and the residues can be indexed. Using a resolution of singularities, one may replace X by an equivalent setting; the question is what the simplest local form at the bad locus can be demanded to be, and whether this form can be achieved while keeping the computation meaningful.",
+ "forbidden_terms": [
+  "normal crossings",
+  "croisements normaux",
+  "normal crossing",
+  "crossings normaux",
+  "simple normal crossing",
+  "snc",
+  "transverse coordinate hyperplanes"
+ ],
+ "reference": "A divisor Y in a smooth complex analytic variety X has normal crossings if, locally on X, the pair (X, Y) is isomorphic to the pair (C^n, union of coordinate hyperplanes z_1...z_k = 0) for some k at most n. Equivalently, each local irreducible component of Y is smooth and the components meet transversally, so that their local defining equations form part of a coordinate system.",
+ "examples": [
+  "The divisor z1*z2 = 0 in C^2, a union of two transverse coordinate lines.",
+  "The divisor z1*z2*z3 = 0 in C^3, three coordinate planes meeting along a line.",
+  "A smooth divisor, such as z1 = 0 in C^n, viewed as the case k = 1.",
+  "The boundary of a compactified product of two smooth projective curves, locally a union of two transverse coordinate hyperplanes."
+ ],
+ "nonexamples": [
+  "The nodal plane cubic y^2 = x^2(x+1), whose singular point has two branches that are not separated by smooth transverse coordinate hyperplanes.",
+  "The cuspidal curve y^2 = x^3 in C^2, a divisor with a singular point that admits no coordinate-hyperplane model.",
+  "Two smooth curves tangent at a point, such as y = 0 and y = x^2 in C^2, whose intersection is not transverse."
+ ],
+ "old_notion": "Divisors with simple (smooth, reduced) components, a weaker condition that does not require transversality of the components.",
+ "leak": []
+}

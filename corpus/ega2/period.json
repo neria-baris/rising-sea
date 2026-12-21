@@ -1,0 +1,242 @@
+{
+ "dates": [
+  {
+   "item": "Publication: Publ. Math. IHÉS tome 8 (1961), pp. 5-222, as the second installment of EGA after EGA I (tome 4, 1960). Pages 5-222 of tome 8.",
+   "source": "cited"
+  },
+  {
+   "item": "Manuscript received 22 July 1960 ('Reçu le 22 juillet 1960'), so the text was essentially complete by mid-1960. It contains an 'Errata et addenda (Liste I)' to EGA I, which shows it was written right after EGA I appeared.",
+   "source": "cited"
+  },
+  {
+   "item": "Development 1958-1960. The material on Proj, P(E), ampleness, proper and projective morphisms was worked out alongside Grothendieck's Riemann-Roch work (1957), the Edinburgh ICM address (August 1958), and the FGA Bourbaki talks (1957-1962) on descent, formal geometry and Hilbert/Picard schemes. Writing (by Dieudonné, from Grothendieck's notes and plans) ran in 1959-60. SGA 1 (1960-61) and EGA III part 1 (1961) were contemporaneous.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Within the EGA plan (announced in EGA I's introduction), II is the 'global elementary' chapter. It treats affine morphisms (Spec of quasi-coherent algebras), Proj of graded algebras, P(E), ample and very ample sheaves, quasi-projective, projective and proper morphisms, Chow's lemma, integral, finite and quasi-finite morphisms, norms, valuative criteria, curves and function fields of dimension 1, and blow-ups, cones and projective closures. Cohomology is deliberately postponed to EGA III.",
+   "source": "cited (index of notations: Spec(B) 1.3.1, V(E) 1.7.8, Proj 2.3.1/3.1.3, P(E) 4.1.1, Segre morphism 4.3.1, characteristic polynomial/det 6.4.1) + period knowledge for section titles"
+  }
+ ],
+ "available": [
+  {
+   "item": "Chevalley, Introduction to the theory of algebraic functions of one variable (1951). Gives the function-field and valuation approach to curves, which EGA II 7.4 recasts: a complete nonsingular curve is the scheme of valuation rings of a function field of dimension 1.",
+   "source": "cited ([23])"
+  },
+  {
+   "item": "Jaffard, Les systèmes d'idéaux (1960). Valuation and ideal-system theory (Krull/Prüfer style), relevant to the valuative criteria and to valuation rings dominating local rings.",
+   "source": "cited ([24])"
+  },
+  {
+   "item": "Nagata, On the derived normal rings of Noetherian integral domains (1955). Finiteness of integral closure, Krull-Akizuki type results and the pathologies that make finiteness of normalization a hypothesis (later 'Japanese/Nagata rings'). Used for normalization and finiteness of integral morphisms.",
+   "source": "cited ([25])"
+  },
+  {
+   "item": "Nagata, Existence theorems for non projective complete algebraic varieties (1958). Shows that complete (proper) is strictly weaker than projective. This is the reason EGA defines properness intrinsically and needs Chow's lemma as a bridge.",
+   "source": "cited ([26])"
+  },
+  {
+   "item": "EGA I (1960): schemes and preschemes, quasi-coherent sheaves, the anti-equivalence of affine schemes with rings, fibred products, separated morphisms, morphisms of finite type, rational maps, and the functor-of-points/representability viewpoint (Ch. 0 and I).",
+   "source": "cited (EGA II continues EGA I's bibliography and errata)"
+  },
+  {
+   "item": "Serre, FAC (1955): coherent sheaves on projective varieties via graded modules, the M ↦ M~ and Γ_* correspondence, twisting O(n), Serre's theorems A/B, and cohomological characterization of affineness. EGA II §2-3 is a scheme-theoretic, non-finitely-generated generalization of FAC's graded-module dictionary.",
+   "source": "cited in EGA bibliography [1]-[22] (recalled; not in supplied excerpt) / period knowledge"
+  },
+  {
+   "item": "Serre, GAGA (1956): comparison of projective algebraic and analytic geometry. Motivates the emphasis on projective morphisms and ample sheaves as the algebraic substitute for compact Kähler and Kodaira-embedding methods.",
+   "source": "period knowledge (likely cited in EGA I bibliography)"
+  },
+  {
+   "item": "Grothendieck, Tôhoku (1957), Godement (1958), Cartan-Eilenberg (1956): abelian categories and sheaf cohomology, background for Serre's affineness criterion (EGA II 5.2) and for the cohomological sequel EGA III.",
+   "source": "period knowledge (Tôhoku and Godement cited in EGA I bibliography)"
+  },
+  {
+   "item": "Bourbaki, Algèbre commutative (chapters on localization, integral dependence, valuations, appearing 1961-64; drafts circulating earlier) and Algèbre (graded algebras, symmetric algebras S(E), determinants). Used for S(E), T(E), characteristic polynomials and norms (§6.4-6.6).",
+   "source": "period knowledge (Bourbaki cited throughout EGA)"
+  },
+  {
+   "item": "Zariski-Samuel, Commutative Algebra I-II (1958-60), and Nagata's local-ring theory: integral closure, valuation rings, Zariski-Riemann manifold of valuations, and the 'complete' and 'normal' varieties of Zariski.",
+   "source": "period knowledge (Zariski-Samuel cited in EGA I)"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946) and Chevalley's schemes (Séminaire Cartan-Chevalley 1955-56). Abstract varieties, completeness, Chow's lemma in Chevalley-Nagata form (Chow 1956 'On compact complex analytic varieties').",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chow's lemma and Chow coordinates (Chow 1956), and Zariski's main theorem / connectedness (1943-1951) in variety form. ZMT is treated in EGA III/IV, not here.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Hopf/Zariski blow-up ('σ-process', monoidal transformations) and quadratic transformations, the classical predecessors of §8 'Éclatements'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chevalley's theorem on norms and affineness (if X → Y finite surjective with X affine then Y affine, in the noetherian case), proved via norms of sections. Known in Chevalley's seminars and reproved in EGA II 6.7.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's Chern classes via the projective bundle P(E) and the relation in its cohomology ('La théorie des classes de Chern', 1958). Explains why P(E) is set up functorially with O(1) as universal quotient.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Weil conjectures and the need for a Weil cohomology in characteristic p. Long term, EGA is the foundation for étale cohomology (SGA 4-5). Properness is the hypothesis for proper base change and for f_! in SGA 4 XVII.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck-Riemann-Roch (1957; Borel-Serre 1958). It needs projective morphisms factored as closed immersion into P(E) followed by projection, plus line bundles on P(E). Hence the careful functorial theory of P(E), O(1) and the Segre morphism.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA program: construction of Hilbert, Quot and Picard schemes and of quotients (Bourbaki 1959-62). It requires relative projective geometry over arbitrary bases, relative very ample sheaves, the representability of P(E), and descent of quasi-coherent algebras (affine morphisms ↔ quasi-coherent O_Y-algebras).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Comparison and existence theorems (GAGA, formal functions, Grothendieck existence). These need properness and projectivity relative to a base, and Chow's lemma to reduce proper to projective (used in EGA III).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Fundamental group and Riemann existence theorem (SGA 1, 1960-61). These need finite morphisms and their correspondence with coherent algebras, normalization in a function field, and integral morphisms.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Need to replace Weil/Zariski's 'complete variety' by an intrinsic relative notion that works over Z and nonreduced bases. This led to 'universally closed' and to valuative criteria, with Nagata's non-projective complete varieties ([26]) showing that projective embeddings cannot be the definition.",
+   "source": "cited ([26]) + period knowledge"
+  },
+  {
+   "item": "Arithmetic geometry over Dedekind rings and Z: unify curves over fields (Chevalley [23]) with arithmetic schemes. This is behind 7.4 (curves and function fields of dimension 1) and behind avoiding finite-generation and field hypotheses throughout.",
+   "source": "cited ([23]) + period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Proper ↔ compact (Hausdorff). Separated ↔ Hausdorff, universally closed ↔ proper map of spaces. Valuative criterion ↔ sequential compactness: limits of 'curves' (Spec K → X) exist and are unique.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Affine ↔ Stein; Serre's cohomological criterion for affineness ↔ Cartan's Theorem B characterizing Stein spaces.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Ample line bundle ↔ positive line bundle (Kodaira embedding, Kodaira vanishing). Very ample ↔ embedding by sections. Ampleness defined by affine X_f mirrors 'complements of hyperplane sections are Stein'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "P(E) ↔ projective bundle of a topological vector bundle. Its tautological line bundle generates the cohomology over the base, as used to define Chern classes (Grothendieck 1958). Grothendieck's convention P(E) = Proj S(E) parametrizes hyperplanes, i.e. rank-1 quotients.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Proj ↔ quotient of the cone minus the vertex by the multiplicative group (C^{n+1}\\{0} / C* = P^n). Graded modules ↔ G_m-equivariant sheaves.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Finite morphisms ↔ branched coverings. Normalization ↔ Riemann surface of an algebraic function. Integral closure ↔ completing a covering over its branch locus.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Number fields ↔ function fields. Dedekind rings and curves over a field are treated uniformly, and complete curves ↔ function fields of dimension 1 (Chevalley's book).",
+   "source": "cited ([23]) + period knowledge"
+  },
+  {
+   "item": "Norm of a finite flat algebra ↔ transfer/trace in topology and Galois norm in number theory, used to push line bundles and sections down along finite maps.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Blow-up ↔ Hopf σ-process in complex geometry: replace a subvariety by the projectivized normal cone.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Functor-of-points and representability: P(E) represents invertible quotients of E, and morphisms to P(E) are given by line bundles with generating sections (EGA II 4.2).",
+   "appeared": "already implicit in EGA II 4.2; systematized in FGA (1960-62), Demazure-Gabriel (1970), Stacks Project",
+   "reveals": "Explains Grothendieck's convention P(E)=Proj S(E) (quotients, not lines): it makes P contravariant-functorial in E, base-change compatible, and defined by a universal property rather than coordinates. Tool: define an object by what maps into it classify, then check representability."
+  },
+  {
+   "item": "Proj as a quotient stack [(Spec S \\ V(S_+)) / G_m], and weighted projective stacks.",
+   "appeared": "Artin stacks (Artin 1974; Laumon-Moret-Bailly 2000); weighted projective stacks and stacky Proj (2000s, e.g. Abramovich-Hassett, Olsson)",
+   "reveals": "Explains why O(n) is invertible and O(1)^{⊗n} ≅ O(n) only when S is generated in degree 1, and why Proj(S) ≅ Proj(S^{(d)}) (Veronese) while the stack changes. Proj is the coarse space of a G_m-quotient stack. Tool: when a construction loses information, look for the stack whose coarse space it is."
+  },
+  {
+   "item": "Relative Spec as an anti-equivalence between affine Y-schemes and quasi-coherent O_Y-algebras, and Tannakian reconstruction of schemes from QCoh.",
+   "appeared": "EGA II 1.2-1.3; Lurie 'Tannaka duality for geometric stacks' (2004), Brandenburg-Chirvasitu (2014), spectral affine morphisms (Lurie SAG)",
+   "reveals": "Affine = whatever is determined by its pushforward algebra. The definition is the relativization of Spec of a ring and is local on the base, which is exactly what descent needs. Tool: define relative objects by sheaves of algebras on the base, then glue."
+  },
+  {
+   "item": "Cohomological and numerical criteria for ampleness: Serre vanishing (EGA III 2.6), Nakai-Moishezon, Kleiman's criterion and ample cone, Lazarsfeld's positivity theory. Also 'L ample iff the complement of the zero section in the total space of L^{-1} is quasi-affine' (contractibility of the zero section, Grauert).",
+   "appeared": "EGA III (1961); Kleiman 1966; Grauert 1962; Lazarsfeld 2004",
+   "reveals": "The EGA II definition (the X_f for f ∈ Γ(L^{⊗n}) are affine and form a basis) is the 'Stein complement' characterization. It works over any quasi-compact base without noetherian or cohomological hypotheses, and the other criteria follow from it. Tool: define positivity by affineness of complements of zero loci of sections."
+  },
+  {
+   "item": "Valuative criteria as lifting properties (orthogonality) and Zariski-Riemann spaces. In adic and perfectoid geometry: partially proper morphisms, diamonds, v-topology, and properness checked on rank-1/2 valuation rings.",
+   "appeared": "Huber (1993-96), Temkin (2011, relative Riemann-Zariski spaces), Scholze 'Étale cohomology of diamonds' (2017)",
+   "reveals": "'Universally closed' is a closure property of maps against all valuation rings; separatedness is the uniqueness half. This is why the intrinsic definition beats embedding definitions. Tool: express topological properties of maps as unique lifting against a test class of 'points with specialization'."
+  },
+  {
+   "item": "Nagata compactification: every separated finite-type morphism of qcqs schemes factors as an open immersion followed by a proper morphism. Proper is the right class, not projective.",
+   "appeared": "Nagata 1962-63; Deligne, Conrad (2007), Lütkebohmert (1993), Temkin",
+   "reveals": "Explains why EGA II defines proper intrinsically and stresses Chow's lemma rather than demanding projectivity. Exceptional pushforward f_! = (proper)_* ∘ (open)_! (SGA 4 XVII) rests on this. Tool: classes of maps closed under composition and base change, with factorization systems."
+  },
+  {
+   "item": "Chow's lemma → Raynaud-Gruson flattening by blow-ups, Hironaka resolution, and blow-up squares as coverings in the h, cdh and rh topologies. Blow-up characterized by the universal property of making an ideal invertible.",
+   "appeared": "Hironaka 1964; Raynaud-Gruson 1971; Voevodsky 1996, Suslin-Voevodsky; Khan-Rydh derived blow-ups (2018)",
+   "reveals": "The §8 blow-up Proj(⊕ I^n) is the universal way to turn a closed subscheme into a Cartier divisor. This is why it converts proper to projective (Chow) and is the basic 'modification' move. Derived blow-ups give the universal virtual Cartier divisor. Tool: define a modification by the universal property 'make X invertible' and realize it as Proj of a Rees-type algebra."
+  },
+  {
+   "item": "Integral ⇔ affine + universally closed. Henselian pairs and the integral/finite dichotomy in the pro-étale and v-topologies.",
+   "appeared": "EGA IV (1964-67), Stacks Project; Bhatt-Scholze pro-étale (2015)",
+   "reveals": "Integral morphisms are the 'proper affine' maps, which explains their stability properties and their role in normalization. Tool: decompose properties as (affine) ∧ (topological closure)."
+  },
+  {
+   "item": "Norms of line bundles along finite flat maps, Deligne's norm of torsors, determinant functor, Weil restriction, and norms in motivic homotopy theory. Descent of affineness and ampleness along finite surjective maps (Chevalley-type theorems for algebraic spaces).",
+   "appeared": "SGA 4 XVII 6.3 (Deligne 1973); Knudsen-Mumford 1976; Rydh (2010s); Bachmann-Hoyois 'Norms in motivic homotopy theory' (2017)",
+   "reveals": "The characteristic-polynomial and norm machinery of EGA II §6.4-6.7 is a multiplicative transfer, and Chevalley's theorem follows because norms of sections preserve the X_f-affine criterion. Tool: transfer properties downward along finite maps with multiplicative pushforwards."
+  },
+  {
+   "item": "Proj without finite-generation hypotheses: GIT quotients Proj(S^G), Proj of section and canonical rings in birational geometry (finite generation, BCHM 2010), Mori dream spaces and Cox rings.",
+   "appeared": "Mumford GIT 1965; Hu-Keel 2000; Birkar-Cascini-Hacon-McKernan 2010",
+   "reveals": "Treating arbitrary graded quasi-coherent algebras and the Veronese invariance makes Proj the natural target for 'models from section rings'. Finite generation is then the only extra input. Tool: build the model as Proj of the ring of all sections of all powers."
+  },
+  {
+   "item": "Algebraic spaces and Moishezon spaces: proper non-projective objects (Hironaka's example, Nagata [26]) and failure of quasi-projectivity to be local on the base.",
+   "appeared": "Artin 1969-71, Knutson 1971; Hironaka 1960-62",
+   "reveals": "Explains why EGA's projective morphism is defined via closed immersions into P(E) with E quasi-coherent of finite type (more local and functorial than Hartshorne's P^n_Y), yet still not local on the base. Tool: watch which properties are local on the base and use relative ampleness to control gluing."
+  },
+  {
+   "item": "Condensed and analytic geometry (Clausen-Scholze): proper maps as those with f_! = f_* in six-functor formalisms, and 'compact' maps in solid and analytic stacks.",
+   "appeared": "Clausen-Scholze 2019-2024; Mann 2022",
+   "reveals": "Properness is the condition under which pushforward is self-dual, which is the real reason it is the key hypothesis for cohomology. Tool: characterize classes of maps by six-functor behaviour."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA I, Le langage des schémas (Publ. IHÉS 4, 1960, with Dieudonné). EGA II continues its bibliography, numbering and errata.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957). Sheaf cohomology framework underlying Serre's affineness criterion used here.",
+   "source": "period knowledge (cited in EGA I)"
+  },
+  {
+   "item": "Grothendieck, 'La théorie des classes de Chern' (Bull. SMF 1958), and Borel-Serre, 'Le théorème de Riemann-Roch' (1958). Projective bundles and factorization of projective morphisms.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, ICM Edinburgh address 'The cohomology theory of abstract algebraic varieties' (1958, publ. 1960). Announces the scheme program and proper/projective morphisms over general bases.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA Bourbaki talks: 'Géométrie formelle et géométrie algébrique' (exp. 182, 1959), 'Technique de descente et théorèmes d'existence I-II' (exp. 190, 195, 1959-60), later Hilbert/Picard talks (1960-62).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques propriétés fondamentales en théorie des intersections' (Séminaire Chevalley 1958, Anneaux de Chow).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956), and Séminaire Cartan-Chevalley 1955-56 (Chevalley's schemes). Precursors that EGA II generalizes, not strictly of the school.",
+   "source": "period knowledge (FAC and GAGA cited in EGA bibliography)"
+  }
+ ]
+}

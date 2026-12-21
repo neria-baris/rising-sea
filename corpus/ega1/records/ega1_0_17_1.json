@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_17#1",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 139,
+ "term": "préschéma noethérien (resp. localement noethérien)",
+ "move": "Globalize an algebraic finiteness condition by asking it on an open cover, then prove independence of the cover.",
+ "guiding_question": "Which finiteness hypothesis from the local theory do my global arguments need, and is it local enough to be tested on any cover?",
+ "situation": "Consider a prescheme X, a locally ringed space that admits an open cover by affine schemes, with no finiteness assumption on the rings involved. Over a field, a variety is covered by finitely many spectra of finitely generated algebras, and the spectrum of a Dedekind ring is a curve on which the local theory behaves well. When arbitrary rings are admitted, the global arguments break down: a space may have infinitely many irreducible components, and its closed sets need not satisfy a descending chain condition. The aim is to recover these properties by imposing a notion P on X. The notion must be local, so that it can be checked on the affine pieces of any cover, and it must not depend on which cover is chosen. Quasi-coherent submodules and quotients of coherent modules should remain coherent, and the space should have finitely many components under the right hypothesis. Which finiteness hypothesis from the local theory do the global arguments need, and can it be verified on an arbitrary affine cover? Show that P holds for varieties and for spectra of Dedekind rings, and that P is stable under the operations used in the global theory.",
+ "forbidden_terms": [
+  "noethérien",
+  "noetherian",
+  "préschéma noethérien",
+  "localement noethérien",
+  "locally noetherian",
+  "noetherian scheme",
+  "Noether"
+ ],
+ "reference": "A prescheme X is noetherian if it is a finite union of open affine subschemes V_i such that, for each i, the ring of the induced subscheme on V_i is a noetherian ring, meaning every ideal is finitely generated (equivalently, every ascending chain of ideals stabilizes). It is locally noetherian if it is a union, not necessarily finite, of open affine subschemes whose rings are noetherian.",
+ "examples": [
+  "Spec Z, the spectrum of the integers, which is a noetherian scheme.",
+  "Affine space A^n over a field k, that is, Spec k[x_1, ..., x_n], which is noetherian.",
+  "A projective variety over a field k, covered by finitely many affine charts with noetherian coordinate rings.",
+  "Spec of a discrete valuation ring, which is locally noetherian."
+ ],
+ "nonexamples": [
+  "Spec of the polynomial ring k[x_1, x_2, ...] in infinitely many variables, which is affine but whose ring fails the condition.",
+  "An infinite disjoint union of copies of Spec k, which is locally of the required form but is not a finite union, so it is not noetherian.",
+  "Spec of a valuation ring of rank two, a local ring with a non-finitely-generated ideal."
+ ],
+ "old_notion": "Scheme of finite type over a field: a stronger notion that requires the cover to consist of spectra of finitely generated algebras.",
+ "leak": []
+}

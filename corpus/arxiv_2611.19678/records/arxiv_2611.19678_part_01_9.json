@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.19678_part_01#9",
+ "work": "arxiv_2611.19678",
+ "author": "grothendieck",
+ "group": "arxiv_2611.19678_part",
+ "page": 5,
+ "term": "ℓp-Busemann space",
+ "move": "Replace an exact model condition by a uniformly controlled comparison, keeping only the symmetries the construction uses.",
+ "guiding_question": "Does my argument need the local structure to equal the model, or only to map to it with constants uniform in the parameters?",
+ "situation": "Nonpositively curved geodesic spaces have a well-developed theory when their infinitesimal structure is Hilbertian: at each point one can attach a linear model and transport constructions from one point to another. The model examples in view are the sequence space ℓp itself for 1 < p < ∞, and finite-dimensional smooth Finsler manifolds whose norms approximate an ℓp norm while keeping nonpositive flag curvature. The goal is to extend an existing argument, which uses an isometric identification of the local tangent data with a Hilbert space, to tangent data of p-type, so that a Mazur-map technique can be applied at each base point. The obstacle is that exact p-type norms are not smooth, and smoothing destroys isometry. The identifications one can actually build are therefore controlled only up to multiplicative constants. What is missing is a notion P that describes such a local model with distortion bounded uniformly over base points, while still giving continuity in the base point of the operators built from it. Current arguments break exactly where one needs those continuity estimates.",
+ "forbidden_terms": [
+  "ℓp-Busemann space",
+  "ℓp-Busemann",
+  "Busemann convex",
+  "Busemann",
+  "espace ℓp-Busemann",
+  "espace de Busemann"
+ ],
+ "reference": "A metric space X is ℓp-Busemann if it is complete, Busemann convex, and geodesic, and there exist a constant C ≥ 1 and, for each x in X, a map Jx from the tangent cone at x into ℓp(N,R) that is homogeneous (Jx(0)=0 and Jx(λv)=λJx(v) for λ ≥ 0) and C-bi-Lipschitz. The constant C is uniform over all base points x.",
+ "examples": [
+  "ℓp itself, the Banach space of p-summable real sequences, for 1 < p < ∞.",
+  "Finite-dimensional normed spaces, such as R^2 with the max norm, since linear maps into ℓp give uniform homogeneous bi-Lipschitz embeddings.",
+  "The hyperbolic plane with its Riemannian metric, whose tangent cones are Euclidean planes and embed uniformly into ℓp.",
+  "A smooth Finsler manifold with nonpositive flag curvature whose tangent norms are uniformly biLipschitz to an ℓp norm."
+ ],
+ "nonexamples": [
+  "The round unit sphere S^2 with its geodesic metric: positive curvature, and distances along meridians are not convex.",
+  "The Heisenberg group with its Carnot–Carathéodory metric: distances between geodesics fail convexity, so Busemann convexity is lost.",
+  "A geodesic space whose tangent cones are uniformly bi-Lipschitz to a Hilbert space but which is not Busemann convex, such as the sphere above."
+ ],
+ "old_notion": "Busemann convex spaces whose tangent cones are isometric to Hilbert space, with isometric homogeneous tangent embeddings (the Hilbert-tangent setting of the Gong–Wu–Yu method).",
+ "leak": []
+}

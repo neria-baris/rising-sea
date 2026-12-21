@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_03#5",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 18,
+ "term": "ponctuellement pur de poids n",
+ "move": "Lift a property of numbers to families by requiring it at every closed point.",
+ "guiding_question": "Which operations must my hypothesis survive, and does a pointwise formulation give them all for free?",
+ "situation": "We work with ℓ-adic sheaves on schemes of finite type over Z. Over a finite field, the Frobenius at a point acts on the stalk of a sheaf, and the numerical size of this action is well understood for a single algebraic number, which has a definite absolute value under every complex embedding. The model case is the Tate twist Q_ℓ(1) over a point, where Frobenius acts by a fixed rational power of the field size. Our goal is a family of stability results: a hypothesis on a sheaf over a base should be preserved under pullback, tensor product and duality, and should be strong enough to feed the main comparison theorem. We are trying to build a condition on sheaves over an arbitrary base, not merely over a point, that captures the arithmetic of the Frobenius action at all closed points at once. Currently we have only the statement for a single finite field, which says nothing about how a family of stalks varies from point to point. A notion P is needed that transfers from the fibres to the total space and is compatible with the three operations used in the squaring argument. Without it, the hypothesis of the main theorem cannot be verified for the sheaves we care about, and the stability lemmas remain unproved.",
+ "forbidden_terms": [
+  "pointwise pure",
+  "ponctuellement pur",
+  "pointwise",
+  "pure",
+  "weight",
+  "poids",
+  "ponctuellement"
+ ],
+ "reference": "A sheaf F of Q_ℓ-vector spaces on a scheme X of finite type over Z is pointwise pure of weight n, for some integer n, if for every closed point x of X with residue field of cardinality q(x), every eigenvalue α of geometric Frobenius at x acting on the stalk F_x̄ satisfies |ι(α)| = q(x)^{n/2} for every embedding ι: Q̄_ℓ → C. Equivalently, all Frobenius eigenvalues at every closed point have the same archimedean absolute value under every embedding, namely a fixed power of the residue field size determined by n.",
+ "examples": [
+  "Q_ℓ on a scheme of finite type over Z: Frobenius acts trivially on every stalk, so all eigenvalues are 1 and the condition holds with n = 0.",
+  "Q_ℓ(1) over a finite field: Frobenius acts by q^(-1) on the stalk, so the condition holds with n = -2.",
+  "R^2 f_* Q_ℓ for a smooth projective family of curves f: X → S: fibrewise Frobenius eigenvalues have absolute value q(x), so the condition holds with n = 2.",
+  "H^1 of an elliptic curve E over a finite field F_q, viewed as a sheaf on the point: its Frobenius eigenvalues have absolute value q^(1/2), so the condition holds with n = 1."
+ ],
+ "nonexamples": [
+  "Q_ℓ ⊕ Q_ℓ(1) over a finite field: Frobenius eigenvalues 1 and q^(-1) have different absolute values, so no single n works.",
+  "A non-split extension 0 → Q_ℓ(1) → E → Q_ℓ → 0 over a finite field: the eigenvalues are again 1 and q^(-1), so the condition fails despite the sheaf being non-semisimple.",
+  "A rank one sheaf over F_3 on which Frobenius acts by 2: since |2| is not a power of 3^(1/2) with integer exponent, no integer n works."
+ ],
+ "old_notion": "Purity of Frobenius eigenvalues on a single finite field, i.e. a condition on one stalk over a point, which says nothing about how stalks vary over a base.",
+ "leak": []
+}

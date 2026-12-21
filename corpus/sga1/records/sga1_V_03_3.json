@@ -1,0 +1,33 @@
+{
+ "id": "sga1_V_03#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": "120",
+ "term": "pro-objet fondamental",
+ "move": "Complete the category by formal limits so that the observation functor becomes an object, and transfer its properties to that object.",
+ "guiding_question": "If the universal object I want does not exist, is there a compatible system of approximations that represents the same functor?",
+ "situation": "Consider a category C with finite limits and a functor F from C to sets that one wants to represent. A standard example is the universal cover of a connected, locally nice space. Its fibre functor is not representable by any object of C, because the universal cover is infinite. The separable closure of a field plays the same role when it is viewed as the system of its finite subextensions. One aims to determine which systems of approximating objects represent such functors, and to use them to compare functors with one another. The goal is to find a notion P, attached to a system X of objects of C, such that the functor represented by X has a particular property. That property should transport back to X, where it can be tested by a connectedness condition. If this holds, any two such notions P should be isomorphic, which would give independence of the base point. What is missing is an intrinsic criterion on the representing system itself that guarantees these properties. The question is this: if the universal object does not exist, is there a compatible system of approximations that represents the same functor, and which property of that system ensures independence?",
+ "forbidden_terms": [
+  "pro-objet fondamental",
+  "fundamental pro-object",
+  "pro-objet",
+  "fondamental",
+  "fundamental functor",
+  "fundamental"
+ ],
+ "reference": "A pro-object P of a category C is fundamental if its associated functor Hom(P, -) from C to sets is a fundamental functor. A functor from C to sets is fundamental in the sense of Grothendieck (SGA 1, Exp. I, §5) when it is left exact and compatible with the connectedness conditions of the framework. This property is then tested on the pro-object P itself.",
+ "examples": [
+  "The universal cover of a connected, locally simply connected space, viewed as the pro-system of its finite connected covers.",
+  "The separable closure of a field, viewed as the pro-system of its finite Galois subextensions.",
+  "A single point of Set, whose Hom functor is the identity forgetful functor.",
+  "The pro-system of connected finite Galois covers of a connected pointed scheme, indexed by finite subcovers."
+ ],
+ "nonexamples": [
+  "A pro-object whose index system is disconnected, such as the disjoint union of two nonempty finite covers; its Hom functor splits, so connectedness fails.",
+  "A single representable object X of C whose Hom functor fails to be conservative on a nontrivial morphism.",
+  "A finite cover that is not the full system of finite covers of a connected space; its Hom functor does not recover the fibre functor."
+ ],
+ "old_notion": "A functor representable by a single object (the fibre functor when the universal object exists).",
+ "leak": []
+}

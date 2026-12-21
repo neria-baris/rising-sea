@@ -1,0 +1,31 @@
+{
+ "id": "ega1_0_17#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 143,
+ "term": "morphisme de type fini",
+ "move": "Turn a finiteness property of objects over a fixed ground into a property of maps, verified locally on the target and shown independent of the cover.",
+ "guiding_question": "Is the finiteness I assume really about the object, or about the object relative to what it is built over?",
+ "situation": "Consider schemes over an arbitrary base scheme and morphisms between them. Over a field k, varieties behave well: Nullstellensatz arguments identify closed points and let one test properties pointwise. The model case is a family of varieties over a base S, where each piece is cut out by polynomial equations in a bounded number of variables with coefficients in the structure ring of S. The aim is to single out, among all morphisms of schemes, those that look like such geometric families: a condition on a morphism that is preserved under composition and under base change, and that can be checked on a sufficiently fine open cover. Currently the property is stated only for varieties over a field, where the base is a field and the arguments do not use that. What is missing is a notion P that applies to an arbitrary morphism of schemes, does not depend on any choice of cover, and yields the stability results needed to show that surjectivity can be tested on points with values in algebraically closed fields. Determine what P should be, and check it on the model cases over fields and over general bases.",
+ "forbidden_terms": [
+  "finite type",
+  "type fini",
+  "de type fini",
+  "finitely generated",
+  "finite"
+ ],
+ "reference": "A morphism f: X → Y of schemes is of finite type if Y admits a covering by affine open subsets V_j such that, for each j, f^{-1}(V_j) is a finite union of affine open subsets U whose rings A(U) are finitely generated algebras over A(V_j). This is the relative condition in EGA I, 6.3.1.",
+ "examples": [
+  "Spec k[x_1,...,x_n] → Spec k, affine space over a field k",
+  "Spec k[x, x^{-1}] → Spec k, the punctured affine line",
+  "Spec Z[1/p] → Spec Z, an open immersion of schemes",
+  "Spec Z[t] → Spec Z, the affine line over the integers"
+ ],
+ "nonexamples": [
+  "Spec k[x_1, x_2, ...] → Spec k, polynomial ring in infinitely many variables",
+  "Spec k(t_1, t_2, ...) → Spec k, field with an infinite transcendence basis"
+ ],
+ "old_notion": "Variety over a field: a morphism whose target is a field and whose source is a finitely generated algebra over that field; it does not apply to families over an arbitrary base.",
+ "leak": []
+}

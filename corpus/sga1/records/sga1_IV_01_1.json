@@ -1,0 +1,33 @@
+{
+ "id": "sga1_IV_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_IV",
+ "page": 88,
+ "term": "module plat (A-plat)",
+ "move": "Take the one property of well-behaved objects that the arguments use, exactness of an operation built from the object, and define the class of all objects that have it.",
+ "guiding_question": "Which property of my nicest objects (free, split, trivial) does the argument actually use, and what is the whole class of objects that has it?",
+ "situation": "Let A be a commutative ring and let M be an A-module that one wants to use as a model for a family of objects. Several cases are well understood. When M is free, or a direct summand of a free module, the operation N ↦ M ⊗_A N preserves every injection, so base change and passage to fibres behave well. The same preservation holds, without freeness, for localizations S^{-1}A and for torsion-free modules over a principal ideal domain. Behind these examples lies a geometric picture: a coherent sheaf F on a scheme X over a base Y whose fibres should vary in a controlled way, as in comparison theorems relating analytic and algebraic local rings. The goal is a tool that handles families of modules over arbitrary rings, without noetherian hypotheses by default, and that can be checked on fibres over closed points. What is missing is a notion P, defined for a module relative to its ring, which (i) holds for free modules and for the examples above, (ii) is stable under base change and composition, and (iii) can be verified by a test on finitely generated ideals. It is not yet clear which property of free modules the arguments on étale and smooth morphisms actually use, or which class of modules has that property.",
+ "forbidden_terms": [
+  "flat",
+  "flatness",
+  "plat",
+  "platitude",
+  "Tor",
+  "exact"
+ ],
+ "reference": "A module M over a ring A is flat if for every injective A-module homomorphism N' → N, the induced map M ⊗_A N' → M ⊗_A N is injective; equivalently, the functor N ↦ M ⊗_A N is exact. Equivalently, Tor_1^A(M, N) = 0 for all A-modules N, and it suffices to check Tor_1^A(M, A/I) = 0 for every finitely generated ideal I of A.",
+ "examples": [
+  "A^n, a free A-module of finite rank: tensoring with it is just a direct sum of copies of the identity.",
+  "S^{-1}A, the localization of A at a multiplicative set S: tensoring with it inverts the elements of S and preserves injections.",
+  "Q as a Z-module: a torsion-free module over a principal ideal domain, not free.",
+  "The m-adic completion of a noetherian local ring A, viewed as an A-module: a standard flat, non-free example."
+ ],
+ "nonexamples": [
+  "Z/2Z over Z: multiplication by 2 on Z is injective, but after tensoring with Z/2Z it becomes the zero map on Z/2Z.",
+  "k = A/m over A = k[x]/(x^2): the inclusion of the ideal (x) ≅ k stops being injective after tensoring with k, since Tor_1 is nonzero.",
+  "The maximal ideal (x, y) of k[x, y]: torsion-free, but not flat, because it is not locally free at the origin."
+ ],
+ "old_notion": "Free (or projective) module: the stronger condition that M be a direct summand of a free module, which only covers part of the examples above.",
+ "leak": []
+}

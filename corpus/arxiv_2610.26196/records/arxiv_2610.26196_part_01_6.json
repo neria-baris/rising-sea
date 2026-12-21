@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2610.26196_part_01#6",
+ "work": "arxiv_2610.26196",
+ "author": "grothendieck",
+ "group": "arxiv_2610.26196_part",
+ "page": 5,
+ "term": "monoidal derived equivalence",
+ "move": "Strengthen the notion of sameness to preserve an additional operation, then test whether the flexibility of the weaker notion disappears.",
+ "guiding_question": "Which extra structure, if I require my equivalence to preserve it, rules out the exotic equivalences?",
+ "situation": "Let C and D be multiring categories, and consider their bounded derived categories Db(C) and Db(D). Each carries a triangulated structure and, from the multiring data, a tensor product. Known results show that triangulated equivalences between derived categories can relate algebras or varieties that are far from equivalent. Tilting theory produces such equivalences between inequivalent abelian categories, and Mukai's example relates an abelian variety to its dual. These equivalences generally ignore the tensor product, so the derived categories alone do not determine the tensor structure of the underlying categories. The goal is to decide whether a notion P imposed on an equivalence Db(C) ≃ Db(D) forces C and D to be equivalent as tensor categories. What is missing is a precise formulation of P that is strong enough to rule out the exotic equivalences, yet natural enough to survive composition and to be checkable on the unit and on duals.",
+ "forbidden_terms": [
+  "monoidal derived equivalence",
+  "monoidal",
+  "derived equivalence",
+  "équivalence dérivée monoïdale",
+  "monoïdale",
+  "monoidal triangulated"
+ ],
+ "reference": "A monoidal derived equivalence is a monoidal triangulated equivalence F: Db(C) → Db(D) between the bounded derived categories of multiring categories C and D. Here F is a triangulated equivalence together with coherent isomorphisms F(X ⊗ Y) ≅ F(X) ⊗ F(Y) and an isomorphism F(1) ≅ 1 compatible with the monoidal structure. Following [34, Remark 2.5], such equivalences are the ones considered throughout.",
+ "examples": [
+  "The identity functor on Db(C) for any multiring category C, with its canonical monoidal structure.",
+  "The equivalence Db(Vec_G) ≃ Db(Vec_G) induced by a tensor autoequivalence of the category of G-graded vector spaces.",
+  "The equivalence Db(Rep H) ≃ Db(Rep H') induced by a monoidal equivalence Rep H ≃ Rep H' of representation categories of finite-dimensional Hopf algebras.",
+  "The derived equivalence between Db(Coh X) and Db(Coh Y) induced by an isomorphism X ≅ Y of varieties, with its natural tensor structure."
+ ],
+ "nonexamples": [
+  "The Fourier–Mukai equivalence between an abelian variety and its dual, which is triangulated but does not respect the ordinary tensor product.",
+  "A tilting equivalence Db(A) ≃ Db(B) between finite-dimensional algebras A and B that are not tensor-equivalent, which is triangulated but has no compatible monoidal structure.",
+  "A triangulated equivalence between derived categories of pointed categories that sends the unit to a non-invertible object, so it cannot preserve duals."
+ ],
+ "old_notion": "A derived equivalence: a triangulated equivalence between Db(C) and Db(D), with no compatibility with the tensor structure.",
+ "leak": []
+}

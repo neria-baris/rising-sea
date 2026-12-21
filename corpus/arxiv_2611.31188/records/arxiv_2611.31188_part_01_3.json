@@ -1,0 +1,33 @@
+{
+ "id": "arxiv_2611.31188_part_01#3",
+ "work": "arxiv_2611.31188",
+ "author": "grothendieck",
+ "group": "arxiv_2611.31188_part",
+ "page": 2,
+ "term": "left-orderable group",
+ "move": "Turn the existence of an auxiliary structure into a property of the underlying object, and test it on finite pieces.",
+ "guiding_question": "Do my conclusions depend on which structure I chose, or only on the fact that one exists, and can existence be checked locally?",
+ "situation": "We study a class of groups for which a notion P may or may not hold. The model examples are groups of orientation-preserving homeomorphisms of the real line and torsion-free abelian groups. In this work the cases in view are QI(R+), QI(R+)/H and G∞. The target is to decide which groups possess a notion P, and for the groups listed here to go beyond mere existence to the full family of witnesses to P. Exhibiting a single witness by hand is impractical for a large group, since the construction must handle every element at once. What is missing is a property of the group itself that can be verified on finitely many elements at a time, and that persists when finitely many prescribed sign conditions are imposed. Many of our theorems use only the fact that some witness to P exists, never which one, which suggests that existence is the real invariant. We ask whether the conclusions depend on the particular choice of witness or only on the fact that one exists, and whether that existence can be checked locally.",
+ "forbidden_terms": [
+  "left-orderable group",
+  "left-orderable",
+  "left order",
+  "orderable",
+  "groupe ordonnable à gauche",
+  "ordre à gauche"
+ ],
+ "reference": "A group G is left-orderable if there exists a strict total order < on G that is left-invariant, meaning that g < h implies kg < kh for all k, g, h in G. Equivalently, G admits a left order, that is, a total order whose translates by left multiplication preserve it.",
+ "examples": [
+  "Z, the integers under addition, with the usual order.",
+  "The free group on two generators, with a left-invariant order obtained from a suitable lexicographic construction.",
+  "Homeo+(R), the group of orientation-preserving homeomorphisms of the real line under composition.",
+  "Z^2, the free abelian group of rank two, with the lexicographic order."
+ ],
+ "nonexamples": [
+  "Z/2Z, a finite group containing a nontrivial element of order two, which cannot admit such a total order.",
+  "The Klein four-group, a finite group in which every nontrivial element has order two.",
+  "Promislow's two-generator torsion-free group, which is torsion-free but admits no left-invariant total order."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "fga_3part_04#8",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 28,
+ "term": "fibré principal homogène sous G",
+ "move": "Define a twisted object as one that becomes the trivial one after an allowable cover, with the object itself able to serve as that cover.",
+ "guiding_question": "What are the objects that look like the standard one after enlarging the context, and which enlargements should count?",
+ "situation": "A group scheme G acts on a scheme P over a base S, and the action is an isomorphism in a formal sense: the map P × G → P × P built from the action and the projection is an isomorphism. This condition is well behaved but too weak. P may be empty, or may cover only part of S, so it does not describe a genuine family of copies of G. The model example is Serre's algebraic fibre space, together with the Galois-cohomology objects that classify forms of an algebraic group over a field, which may admit no rational point. One wants to prove that these objects are locally trivial in a sense strong enough to identify them with GL(n)-bundles, equivalently with locally free sheaves of rank n, and to descend them when G is affine. The missing ingredient is a notion P that lies between the empty degeneration and Zariski local triviality. It must hold for the Galois-cohomology objects that have no rational point, and it must be a property of the structure map P → S that can be checked after base change. Which enlargements of the base context should count?",
+ "forbidden_terms": [
+  "principal homogeneous bundle",
+  "fibré principal homogène",
+  "torsor",
+  "torseur",
+  "faithfully flat",
+  "fidèlement plat",
+  "formally principal"
+ ],
+ "reference": "A principal homogeneous bundle under G over S is a formally principal homogeneous bundle P over S, meaning a G-action on P such that P × G → P × P is an isomorphism, for which the structure morphism P → S is faithfully flat and quasi-compact. Equivalently, P → S is fppf-locally trivial with respect to G, and P is nonempty and surjective onto S.",
+ "examples": [
+  "The trivial bundle G × S → S, with G acting by translation.",
+  "Spec L → Spec K for a finite Galois extension L/K with group G = Gal(L/K) acting on L, a finite étale torsor with no rational point when L/K has no fixed-point subfield issues.",
+  "The frame bundle Isom(O_S^n, E) → S for a locally free sheaf E of rank n, a GL(n)-bundle.",
+  "Spec K[x]/(x^2 - a) → Spec K as a μ_2-bundle when char K ≠ 2 and a is not a square in K."
+ ],
+ "nonexamples": [
+  "The empty scheme over S: the isomorphism condition holds vacuously, but P → S is not surjective, so it is not faithfully flat.",
+  "G × U → S for a nonempty proper open subscheme U of S: the isomorphism condition holds, but the map is not surjective onto S.",
+  "A closed subscheme of G × S that is a single section {e} × S when G is nontrivial: it is not stable under the G-action, so the isomorphism condition fails."
+ ],
+ "old_notion": "Zariski-locally trivial principal bundle, which is stronger and excludes torsors without a rational point; the formally principal condition alone is weaker and admits the empty object.",
+ "leak": []
+}

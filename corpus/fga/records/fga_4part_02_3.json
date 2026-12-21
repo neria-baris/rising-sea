@@ -1,0 +1,34 @@
+{
+ "id": "fga_4part_02#3",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 12,
+ "term": "localement de type fini sur S (pré-schéma)",
+ "move": "Weaken a global finiteness condition to a local one so that the natural solutions stay inside the category.",
+ "guiding_question": "Is a finiteness assumption I impose by habit excluding the natural solution, and can it be asked only locally, with global bounds proved separately?",
+ "situation": "Let S be a base pre-scheme and consider a moduli functor F on pre-schemes over S, whose values are isomorphism classes of families of geometric objects. The problem is to decide in which category of pre-schemes over S the functor should be representable. A model case is the Picard functor of a smooth projective curve C over a field: its representing object has a underlying space that is a union of infinitely many connected components, one for each degree of line bundle, and only the neutral component is the classical Picard variety of C. Classical varieties satisfy a rigid property that makes them easy to handle, and one is tempted to impose it on every representing object. The aim is to construct a representing object for F inside a class of pre-schemes over S that contains such disconnected, non-quasi-compact solutions, and to prove that it represents F. What is missing is a notion P of a pre-scheme over S that can be checked on small pieces of the source lying over small pieces of the base, that survives the gluing of those pieces, and that the Picard pre-scheme satisfies. Boundedness of the discrete invariants is a separate question, to be handled by fixing invariants and is not to be solved by P itself.",
+ "forbidden_terms": [
+  "localement de type fini",
+  "de type fini",
+  "type fini",
+  "locally of finite type",
+  "locally finite type",
+  "finite type",
+  "finitely generated"
+ ],
+ "reference": "A morphism of pre-schemes f: X -> S, or a pre-scheme X over S, is locally of finite type over S if for every point x of X with y = f(x) in S, there exist an affine open neighbourhood V = Spec A of y in S and an affine open neighbourhood U = Spec B of x in f^{-1}(V) such that B is a finitely generated A-algebra. The condition asks only for one such pair of affine charts around each point, not for finitely many charts covering X, so it is a local condition on the source (as in EGA I).",
+ "examples": [
+  "The affine line Spec k[t] over a field k, with B = k[t] finitely generated over A = k.",
+  "An infinite disjoint union of copies of Spec k over k, which is not quasi-compact but is locally of this type.",
+  "The open subscheme Spec k[t, t^{-1}] of the affine line over k.",
+  "Spec A[1/f] for a finitely generated k-algebra A and an element f of A, over Spec k."
+ ],
+ "nonexamples": [
+  "Spec k[x_1, x_2, ...], the polynomial ring in countably many variables over k, since no affine chart is a finitely generated k-algebra.",
+  "Spec Z_(p) over Spec Z, since the local ring Z_(p) is not a finitely generated Z-algebra.",
+  "Spec k(t) over Spec k, since the field k(t) is not a finitely generated k-algebra."
+ ],
+ "old_notion": "Morphism of finite type: locally of finite type and quasi-compact, i.e. covered by finitely many affine charts, which excludes the infinitely many components of the Picard pre-scheme.",
+ "leak": []
+}

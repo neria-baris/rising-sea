@@ -1,0 +1,31 @@
+{
+ "id": "sga4_1_IV_06#8",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~2",
+ "page": 200,
+ "term": "topos ayant suffisamment de points",
+ "move": "Turn a property shared by all familiar examples into a named hypothesis, and test its independence with a counterexample.",
+ "guiding_question": "What do all my examples satisfy that my axioms do not promise?",
+ "situation": "Let E be a topos, a category of sheaves that behaves like a generalized space. Several familiar examples support arguments that reduce a statement about morphisms to a check on individual elementary observations. These include categories of sheaves on ordinary topological spaces, categories of G-sets for a finite group G, and the étale topos of a quasi-compact scheme. The measure-algebra topos that Deligne builds from Lebesgue measure is nonempty, yet it resists every such reduction, because nothing in its construction supports the check. One wants to delimit exactly which topoi admit this reduction, so that the classical methods can be trusted in those cases. The axioms of a topos say nothing about the reduction, so the general theory cannot separate the good cases from the bad. What is missing is a notion P, attached to a topos, that is strong enough to make the reduction valid, that holds in the familiar examples, that fails for the measure-algebra topos, and that is verified in the algebro-geometric cases by a theorem of Deligne. Determine a notion P with these properties and show that it yields the reduction.",
+ "forbidden_terms": [
+  "enough points",
+  "suffisamment de points",
+  "conservative family",
+  "points",
+  "pointwise"
+ ],
+ "reference": "A topos E has enough points if it admits a conservative family of points, meaning a family of points of E (geometric morphisms from Set to E) such that a morphism f of E is an isomorphism exactly when every inverse image of f along a member of the family is a bijection. Equivalently, the family of all points of E jointly separates morphisms of E.",
+ "examples": [
+  "Sh(X) for a topological space X, with the stalk functors at x in X as the points.",
+  "Presheaf topos Set^C for a small category C, with the evaluation-type points.",
+  "G-sets for a finite group G, where the forgetful functor to Set is a conservative point.",
+  "The étale topos of a quasi-compact quasi-separated scheme, by Deligne's theorem (SGA 4, VI 9)."
+ ],
+ "nonexamples": [
+  "The measure-algebra topos of Deligne with Lebesgue measure: nonempty, but with no points at all.",
+  "Sheaves on a non-spatial locale: the points of the locale fail to separate its opens, so the family of points is not conservative."
+ ],
+ "old_notion": "A spatial topos, meaning a topos equivalent to the category of sheaves on a topological space; this is a stronger requirement that excludes the étale topos.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "illusie_1_V_01#3",
+ "work": "illusie_1",
+ "author": "illusie",
+ "group": "illusie_1_V~1",
+ "page": 278,
+ "term": "complexe filtré (substitut du vrai triangle)",
+ "move": "Replace a consequence relation between three objects by one object carrying the structure, and do all constructions on it so that the parts are recovered by a functor that commutes with them.",
+ "guiding_question": "Is my additivity or gluing statement failing because I kept only the shadow of a structure, and can I carry the structure itself through every construction?",
+ "situation": "Consider perfect complexes of modules over a commutative ring, each equipped with a class cl(E) defined through its trace. Given a short exact sequence 0 -> E' -> E -> E'' -> 0 of perfect complexes, the goal is to prove cl(E) = cl(E') + cl(E'') and deduce the Whitney formula for perfect complexes. The model case is linear algebra: when an endomorphism respects a sub-object E' of E, its matrix is block triangular and its trace splits as the sum of the traces of the diagonal blocks. In the derived setting, the endomorphism is replaced by a degree-shifting arrow arising from principal parts sequences. The naive attempt fails because this arrow is a global extension class, so local arguments that localize and proceed by dévissage cannot reassemble the splitting. An older framework handles additivity but depends on a rigid structure. What is missing is a notion P that remembers more structure than the bare complex, and that is compatible with tensor products, exterior powers and Hom. With notion P in hand, one could build traces and prove additivity directly on the structure. Which category makes the arrow an honest morphism, and how should notion P be defined so that the trace is additive?",
+ "forbidden_terms": [
+  "filtered complex",
+  "complexe filtré",
+  "filtration",
+  "subcomplex",
+  "vrai triangle",
+  "true triangle"
+ ],
+ "reference": "A filtered complex is a pair (K, F) consisting of a complex K with differential d and a decreasing family of subcomplexes F^p K, indexed by integers p, satisfying F^{p+1} K contained in F^p K and d(F^p K) contained in F^p K for every p. The filtration F is part of the data, not a property of K.",
+ "examples": [
+  "A complex K with the trivial filtration F^0 K = K and F^1 K = 0.",
+  "The brutal truncation filtration F^p K = sigma_{>=p} K of any complex K of modules.",
+  "The de Rham complex Omega^. of a smooth variety with the stupid filtration F^p = Omega^{>=p}.",
+  "A two-term complex A -> B with F^0 = the whole complex and F^1 = the subcomplex consisting of the degree-one term B."
+ ],
+ "nonexamples": [
+  "A bare morphism of complexes E' -> E with no chosen family of subcomplexes attached to it.",
+  "A complex K together with a chain of graded submodules that the differential moves out of, so the chain is not closed under d.",
+  "A complex with a family of subobjects where the subobjects are closed under d only after a degree shift."
+ ],
+ "old_notion": "Deligne's true triangles, a richer structure with distinguished triangles, from which the filtered version is meant to be a more flexible substitute.",
+ "leak": []
+}

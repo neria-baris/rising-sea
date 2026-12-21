@@ -1,0 +1,271 @@
+{
+ "dates": [
+  {
+   "item": "Written January 1984 as Grothendieck's application for a CNRS research position (directeur de recherche). It was addressed to the Comité National and to a few colleagues and former students. The opening says it would accompany a reproduction of his 1972 'Titres et Travaux'.",
+   "source": "cited (text: preface section 1; date: period knowledge)"
+  },
+  {
+   "item": "Covers reflections from about 1972 to 1984. Surface geometry has been the main theme since about 1975. Links between surfaces and algebraic curves over C, R and finitely generated extensions of Q date from 1977. The fascination with the Mumford-Deligne moduli stacks M_{g,nu} dates from about 1981-1982 ('quelques deux ou trois années').",
+   "source": "cited (text, section 2)"
+  },
+  {
+   "item": "Related manuscripts include 'La Longue Marche à travers la théorie de Galois' (1981, about 1600 pp.), the letter to Faltings on anabelian geometry (27 June 1983), and 'À la Poursuite des Champs' (Pursuing Stacks, begun Feb 1983 as a letter to Quillen, about 600 pp., 1983-1984). The 'Réflexions Mathématiques' mentioned in the text, begun February 1983, are this complex of writings.",
+   "source": "cited (Réflexions Mathématiques, Feb 1983; Pursuing Stacks as section 7 title); exact dates and titles: period knowledge"
+  },
+  {
+   "item": "He stopped publishing scientific articles in 1970. The numbered end-notes were added later, still in 1984.",
+   "source": "cited (text)"
+  },
+  {
+   "item": "Circulated as a photocopy samizdat from 1984. First printed in 1997 in 'Geometric Galois Actions 1' (LMS Lecture Note Series 242, eds. L. Schneps and P. Lochak), with the English translation 'Sketch of a Programme' by Schneps and Lochak.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "SGA1: étale (profinite) fundamental group, Galois categories, descent, and the comparison with the topological pi_1 via Riemann existence (GAGA). This gives pi_1(P^1_Qbar - {0,1,inf}) as the free profinite group on two generators, and the outer action of Gal(Qbar/Q) on it. It is the basic engine of the whole Galois-Teichmüller programme.",
+   "source": "period knowledge (author's own work; the text uses profinite pi_1 and étale cohomology freely)"
+  },
+  {
+   "item": "Homotopy exact sequence 1 -> pi_1(X_Qbar) -> pi_1(X) -> Gal(Qbar/K) -> 1 for geometrically connected K-varieties. It produces the outer Galois representation Gal -> Out(pi_1^geom).",
+   "source": "period knowledge (SGA1 IX)"
+  },
+  {
+   "item": "Tame fundamental group and specialization theorems (SGA1 XIII; Grothendieck-Murre, LNM 208, 1971). These describe pi_1 of punctured curves and allow passage between characteristics.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne-Mumford (1969) stable curves and the moduli stack M_g-bar as an algebraic stack ('multiplicité'), irreducible in every characteristic. Knudsen (1983) built M_{g,n}-bar and the clutching/forgetful morphisms.",
+   "source": "cited (Mumford-Deligne named in text); Knudsen: period knowledge"
+  },
+  {
+   "item": "Teichmüller theory: Teichmüller spaces, mapping class groups as orbifold fundamental groups of M_{g,n}, and braid groups for g=0 (Artin, Birman's 'Braids, links and mapping class groups', 1974).",
+   "source": "cited (Teichmüller groupoids, braid groups named in text); references: period knowledge"
+  },
+  {
+   "item": "Presentations of mapping class groups: Hatcher-Thurston (1980), Wajnryb (1983). Grothendieck judged the existing presentations unsuited because they lack symmetry and use a single base point.",
+   "source": "cited (text criticises known generators and relations); names: period knowledge"
+  },
+  {
+   "item": "Van Kampen theorems and fundamental groupoids with several base points (R. Brown, 'Elements of modern topology' 1968; Brown's groupoid van Kampen).",
+   "source": "cited (Van Kampen and groupoids named in text); Brown: period knowledge"
+  },
+  {
+   "item": "Belyi's theorem (1979, Izv. 1980): a curve over C is defined over Qbar iff it admits a map to P^1 ramified only over 0, 1, inf. This makes the dessins d'enfants correspondence and the faithfulness of Gal(Qbar/Q) on pi_1(P^1 - 3 pts) immediate.",
+   "source": "period knowledge (Belyi is credited in later sections of the Esquisse)"
+  },
+  {
+   "item": "Combinatorial maps and hypermaps on surfaces: Jones-Singerman 'Theory of maps on orientable surfaces' (1978); Coxeter-Moser on regular maps and polyhedra.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Rigidity method in inverse Galois theory: Belyi, Matzat, Thompson (1984), Fried (1977). Its key ingredient is Galois descent of covers of P^1 minus three or few points.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Nash manifolds and Nash functions (Nash 1952; Artin-Mazur 1965), semi-algebraic geometry, Tarski-Seidenberg, Hironaka/Lojasiewicz subanalytic sets, Whitney/Thom-Mather stratifications.",
+   "source": "cited (Nash named in section 6 title); others: period knowledge"
+  },
+  {
+   "item": "Topos theory and étale cohomology (SGA4), with Giraud's 'Cohomologie non abélienne' (1971) on gerbes and champs (stacks).",
+   "source": "cited ('topos annelés' and étale cohomology mentioned in text); Giraud: period knowledge"
+  },
+  {
+   "item": "Quillen's homotopical algebra (1967) and model categories. Also simplicial homotopy theory, and Kan's and Thomason's results relating categories, groupoids and homotopy types. These are the background of section 7, Pursuing Stacks.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Theory of algebraic groups: SL(2) over Z, Q, R, C, finite fields, and general reductive groups (SGA3, Chevalley). Section 4, on regular polyhedra over finite fields, relies on this.",
+   "source": "cited (SL(2), reductive groups named in text)"
+  },
+  {
+   "item": "Weil conjectures (proved by Deligne 1974), l-adic cohomology and the yoga of weights and motives. This background feeds the Galois-action heuristics (weights on pro-l pi_1, Tate twists).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Infinite Galois theory, profinite groups, the Shafarevich conjecture on freeness of Gal(Qbar/Q^ab), and Neukirch-Uchida (1969-1976) anabelian results for number fields.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Describe Gal(Qbar/Q) 'purely algebraically' as a subgroup of Out of the free profinite group pi_{0,3}, via its faithful action on the Teichmüller tower. The text asks for necessary and sufficient conditions on an outer automorphism to come from Galois.",
+   "source": "cited (text, section 2)"
+  },
+  {
+   "item": "Make the Galois action readable on a presentation of the Teichmüller groupoids T_{g,nu}, which requires symmetric, base-point-packet presentations. This yields the 'Lego-Teichmüller' principle: the whole tower is generated by the first two levels (modular dimension 1 and 2: M_{0,4}, M_{1,1}, M_{0,5}, M_{1,2}).",
+   "source": "cited (text, section 2 and section title)"
+  },
+  {
+   "item": "Go beyond coarse moduli, which 'kill' automorphism groups. Moduli must be treated as stacks (multiplicités) so that their fundamental groupoids carry the full information.",
+   "source": "cited (text)"
+  },
+  {
+   "item": "Teaching undergraduates at Montpellier with modest background. This drove the choice of combinatorial surface topology as common intuitive ground, which led to dessins d'enfants.",
+   "source": "cited (text, section 2 and section 9 title)"
+  },
+  {
+   "item": "Anabelian conjectures (letter to Faltings, 1983): hyperbolic curves over finitely generated fields are determined by their arithmetic pi_1. This includes the section conjecture.",
+   "source": "period knowledge (also discussed in the Esquisse body)"
+  },
+  {
+   "item": "Number fields attached to dessins: compute the field of moduli of a dessin, and study Galois orbits and combinatorial invariants of dessins.",
+   "source": "cited (section 3 title)"
+  },
+  {
+   "item": "Need for a foundational 'tame topology' adapted to stratified spaces and dévissage, free from pathologies of general topology. Uses include moduli stacks at infinity and the comparison of real/complex structures with combinatorics.",
+   "source": "cited (sections 5-6 titles)"
+  },
+  {
+   "item": "Need for a homotopy theory of n-stacks and infinity-groupoids (non-abelian cohomology, 'modelizers'), pursued in Pursuing Stacks.",
+   "source": "cited (section 7 title)"
+  },
+  {
+   "item": "Inverse Galois problem via covers of P^1 minus three points (rigidity).",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topological surgery on surfaces (cutting, gluing, filling holes) versus algebraic operations among moduli stacks M_{g,nu}-bar (forgetful and clutching maps), and versus operations on Teichmüller groupoids.",
+   "source": "cited (text)"
+  },
+  {
+   "item": "Galois theory of fields versus covering theory of spaces: pi_1 as Galois group. Gal(Qbar/Q) acts like a group of 'symmetries' of a topological object.",
+   "source": "cited (implicit throughout); classical since SGA1"
+  },
+  {
+   "item": "Combinatorics (children's drawings, maps on surfaces) versus arithmetic (curves over number fields), through Belyi.",
+   "source": "cited (section 3 title)"
+  },
+  {
+   "item": "Discrete groups (mapping class groups, braid groups) versus their profinite completions as étale fundamental groups. Topology over C versus arithmetic over Q.",
+   "source": "cited (text)"
+  },
+  {
+   "item": "Regular polyhedra and Platonic solids versus their analogues over finite fields, via SL(2,F_q) / PSL(2,F_q) and regular maps.",
+   "source": "cited (section 4 title)"
+  },
+  {
+   "item": "Real semi-algebraic/Nash geometry versus a possible axiomatic 'tame' topology.",
+   "source": "cited (section 6 title)"
+  },
+  {
+   "item": "Homotopy types versus infinity-groupoids versus stacks ('homotopy hypothesis').",
+   "source": "cited (Pursuing Stacks section); period knowledge for formulation"
+  },
+  {
+   "item": "Number fields versus function fields, and arithmetic pi_1 versus geometric pi_1 (anabelian analogy with Neukirch-Uchida).",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Drinfeld's Grothendieck-Teichmüller group GT-hat (quasi-triangular quasi-Hopf algebras, associators)",
+   "appeared": "Drinfeld 1990 (Leningrad Math J.); Ihara 1990-91",
+   "reveals": "Turns Grothendieck's 'Lego' heuristic into a precise object. GT-hat consists of pairs (lambda, f) in Zhat^* x Fhat_2 satisfying 2-, 3- and 5-cycle relations coming from M_{0,4} and M_{0,5}, and Gal(Qbar/Q) injects into it. It confirms that the first two levels encode the action. Tool: define a symmetry group as the automorphisms of a tower subject to low-dimensional coherence."
+  },
+  {
+   "item": "Hatcher-Lochak-Schneps and Nakamura-Schneps on the full Teichmüller tower",
+   "appeared": "1997-2000 (Crelle 2000)",
+   "reveals": "Builds a Galois-compatible presentation of the profinite tower from genus 0 and 1 levels with base points at tangential/'maximally degenerate' points. This explains why packets of base points were demanded."
+  },
+  {
+   "item": "Tangential base points and the Deligne-Ihara theory of the pro-unipotent / motivic pi_1 of P^1 - {0,1,inf}",
+   "appeared": "Deligne 1989 ('Le groupe fondamental de la droite projective moins trois points'); Ihara 1985-1990",
+   "reveals": "The symmetric base-point packets of the Esquisse are tangential base points at cusps. Weights and the motivic structure explain why the Galois action is 'readable' on the tower. Tool: put base points at the boundary of a compactification."
+  },
+  {
+   "item": "Mixed Tate motives over Z and Brown's theorem",
+   "appeared": "Deligne-Goncharov 2005; Brown 2012 (Annals)",
+   "reveals": "The motivic Galois group of MT(Z) injects into the pro-unipotent GT. This is a motivic incarnation of Grothendieck's conjectural 'Galois = GT' picture, with multiple zeta values as periods of the tower."
+  },
+  {
+   "item": "Operadic viewpoint: genus-zero tower as the little disks / framed little disks operad and the modular operad M_{0,n+1}-bar",
+   "appeared": "Kontsevich 1999; Tamarkin 1998; Fresse 2017; Horel 2017; Boavida-Horel-Robertson 2019",
+   "reveals": "The 'operations of gluing' that Grothendieck insists on form an operad. GT-hat is the automorphism group of the profinite completion of the little 2-disks operad. Tool: define a symmetry group as the automorphisms of an (infinity-)operad, not of individual groups."
+  },
+  {
+   "item": "Willwacher: grt ≅ H^0 of Kontsevich's graph complex; Furusho: pentagon implies hexagon",
+   "appeared": "Willwacher 2015 (Invent.); Furusho 2010 (Annals)",
+   "reveals": "The defining relations of GT are deformation-theoretic and highly redundant. Coherence in dimension 2 forces everything, which sharpens the Lego principle."
+  },
+  {
+   "item": "Anabelian geometry proven: Tamagawa, Mochizuki, Pop",
+   "appeared": "1995-1999",
+   "reveals": "Validates the philosophy that arithmetic pi_1 of hyperbolic curves (the building blocks M_{0,3}, etc.) is rigid enough to recover the geometry. This explains why outer Galois actions on pi_1 carry full information. Mochizuki's later 'combinatorial anabelian geometry' revisits the tower directly."
+  },
+  {
+   "item": "Dessins d'enfants theory and Galois invariants of dessins",
+   "appeared": "Shabat-Voevodsky 1989; Schneps (ed.) 'The Grothendieck theory of dessins d'enfants' 1994; Lando-Zvonkin 2004",
+   "reveals": "Makes the combinatorics-arithmetic dictionary effective and exhibits Galois-invariant combinatorial data. Tool: hunt for definitions as invariants preserved by a hidden group action."
+  },
+  {
+   "item": "Algebraic stacks and orbifold fundamental groupoids",
+   "appeared": "Laumon-Moret-Bailly 2000; Noohi 2004 (fundamental groups of algebraic stacks); Zoonekynd on profinite Teichmüller",
+   "reveals": "Justifies 'multiplicités' over coarse moduli. Automorphisms become part of pi_1, and the Teichmüller groupoids are honest étale fundamental groupoids of stacks. Tool: whenever a quotient kills stabilizers, pass to the stack."
+  },
+  {
+   "item": "o-minimal structures as 'tame topology'",
+   "appeared": "van den Dries, Pillay-Steinhorn, Knight 1984-86; van den Dries 'Tame topology and o-minimal structures' 1998; Pila-Wilkie 2006",
+   "reveals": "Realises section 5 axiomatically: definable sets admit triangulations and dévissage, with no pathologies. Later uses include Pila-Zannier and Ax-Schanuel. Tool: choose the category of spaces by stability under elementary operations rather than by point-set axioms."
+  },
+  {
+   "item": "Homotopy hypothesis, infinity-categories and higher stacks",
+   "appeared": "Joyal, Lurie (HTT 2009), Toën-Vezzosi (HAG 2005-08), Maltsiniotis/Cisinski on Grothendieck infinity-groupoids and test categories",
+   "reveals": "Pursuing Stacks' infinity-groupoids are spaces, and stacks are sheaves of them. This explains why groupoids, not groups, are the natural carriers of fundamental-group data. Tool: define via universal (homotopy-)coherent structure."
+  },
+  {
+   "item": "Étale homotopy and profinite completion of moduli (Artin-Mazur, Friedlander), and Oda's conjecture",
+   "appeared": "Ihara-Nakamura 1997; Takao 2012 (Oda's conjecture proven)",
+   "reveals": "The Galois action on the tower is faithful even 'from the boundary' and the kernel of the outer representation of M_{g,n} is independent of (g,n). This supports treating the tower as one object."
+  },
+  {
+   "item": "Condensed / pro-étale viewpoints",
+   "appeared": "Bhatt-Scholze 2015 (pro-étale topology); Clausen-Scholze 2019",
+   "reveals": "Profinite groups and their actions sit naturally in condensed sets. This gives a clean frame for Out of profinite groups as automorphisms of pro-étale homotopy types, though it is not yet a direct reinterpretation of the Esquisse."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "SGA1 (1960-61): étale fundamental group, Galois categories, descent, tame ramification, specialization.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Géométrie formelle et géométrie algébrique' (Sém. Bourbaki 182, 1959): pi_1 of curves in characteristic p via lifting.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck-Murre, 'The tame fundamental group of a formal neighbourhood of a divisor with normal crossings' (LNM 208, 1971).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA4 (1963-64): topoi, étale cohomology, and 'topos annelés' as base.",
+   "source": "cited (topos annelés, étale cohomology mentioned)"
+  },
+  {
+   "item": "EGA and FGA: schemes, representability and moduli (Hilbert, Picard schemes).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA3: group schemes, reductive groups over arbitrary bases.",
+   "source": "period knowledge (reductive groups mentioned)"
+  },
+  {
+   "item": "Giraud, 'Cohomologie non abélienne' (1971): champs and gerbes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deligne-Mumford, 'The irreducibility of the space of curves of given genus' (Publ. IHÉS 36, 1969): algebraic stacks and stable curves.",
+   "source": "cited (Mumford-Deligne named)"
+  },
+  {
+   "item": "Grothendieck's 1972 'Titres et Travaux' summary, reproduced after the Esquisse.",
+   "source": "cited (text)"
+  },
+  {
+   "item": "Grothendieck, 'La Longue Marche à travers la théorie de Galois' (1981), letter to Faltings (1983), 'À la Poursuite des Champs' (1983).",
+   "source": "cited (Pursuing Stacks section; Réflexions Mathématiques); others period knowledge"
+  }
+ ]
+}

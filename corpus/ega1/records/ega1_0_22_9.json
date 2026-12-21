@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_22#9",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~5",
+ "page": 184,
+ "term": "préschéma formel",
+ "move": "Define global objects as spaces locally isomorphic to the new local models.",
+ "guiding_question": "If I can do my construction locally, what are the global objects that are only locally of this form, and which theorem would tell me when they come from a classical one?",
+ "situation": "We want to study completions of algebraic objects along closed subsets. Take a proper scheme X over Z_p and complete it along its special fibre X_s. The result is locally modelled on rings that are completions of finitely generated algebras along an ideal, but no single ring describes the whole object: the local pieces agree only on overlaps. The goal is a global object, with morphisms, products, closed subspaces and finiteness, that can be studied without reference to an algebraic scheme it came from, and that includes completions of arbitrary locally noetherian spaces. Known results cover Zariski's functions on a subvariety and the construction attached to a single ring. What is missing is a notion P for a topologically ringed space, such that spaces with P contain these completions, P is preserved by gluing local models, and a comparison theorem tells when a space with P comes from an algebraic one. Without P, existence and comparison theorems cannot be stated globally. Which spaces are characterised by local conditions alone?",
+ "forbidden_terms": [
+  "préschéma formel",
+  "formal prescheme",
+  "formal preschemes",
+  "formal affine",
+  "adic",
+  "Spf"
+ ],
+ "reference": "A formal prescheme is a topologically ringed space X such that every point of X has an open neighbourhood U for which the topologically ringed space (U, O_X restricted to U) is isomorphic to Spf A for some adic ring A. X is adic (resp. locally noetherian) when these rings A can be chosen adic (resp. noetherian) on the local charts.",
+ "examples": [
+  "Spf Z_p[[T]], the (p,T)-adic completion of the power series ring, which is a single chart with noetherian adic ring.",
+  "Spf Z_p<T>, the p-adic completion of the polynomial ring over Z_p, a noetherian adic affine chart.",
+  "The p-adic completion of a proper Z_p-scheme along its special fibre, covered by charts of the form Spf of a finitely generated Z_p-algebra completed along the special fibre, with no single chart covering it.",
+  "Spf O_K for K a finite extension of Q_p, the formal spectrum of the ring of integers, a single noetherian adic chart."
+ ],
+ "nonexamples": [
+  "R with its sheaf of continuous real functions: no point has an open neighbourhood that is the Spf of any ring.",
+  "Spf Z[x_1, x_2, ...] with the (x_1, x_2, ...)-adic topology: the ideal of definition is not finitely generated, so the topology is not that of an adic ring with a finitely generated ideal of definition."
+ ],
+ "old_notion": "The formal spectrum Spf A of a single adic ring, or Zariski's formal functions attached to a closed subvariety, which covers only the affine case.",
+ "leak": []
+}

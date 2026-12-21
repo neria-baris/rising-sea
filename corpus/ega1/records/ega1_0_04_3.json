@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_04#3",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~1",
+ "page": 35,
+ "term": "morphisme d'espaces annelés",
+ "move": "Define maps between composite objects as compatible maps of each component, with variance dictated by the model case.",
+ "guiding_question": "For objects made of a support and a structure, which way does each part of a map go, and are both parts independent?",
+ "situation": "Consider spaces that carry both a topology and a sheaf of functions, such as a complex manifold together with its holomorphic functions, or an open subset of such a manifold with the restricted functions. The aim is to build a category in which open immersions, closed immersions, gluing of spaces along open subsets, and transport of modules from one space to another all become meaningful operations. A model case is the inclusion of an open subset into a manifold, where functions on the larger space restrict to functions on the smaller one. Ordinary maps between topological spaces, however, say nothing about what happens to abstract sections of a sheaf: knowing only how points move tells us nothing about how functions defined near a point of the target should be transferred to the source. One wants to identify a notion P that a candidate transformation between two such spaces must satisfy, so that it determines a well-defined operation on sections, and then to check that the resulting class of transformations contains the identities and is closed under composition. The difficulty is that a notion P must respect the support data and the functional data at once, and it is not yet clear in which direction each component should run.",
+ "forbidden_terms": [
+  "morphisme d'espaces annelés",
+  "morphism of ringed spaces",
+  "espaces annelés",
+  "ringed spaces",
+  "ringed",
+  "structure sheaf",
+  "direct image"
+ ],
+ "reference": "A morphism of ringed spaces (X, O_X) to (Y, O_Y) is a pair (f, θ) where f: X to Y is a continuous map and θ: O_Y to f_*O_X is a morphism of sheaves of rings on Y. The sheaf map runs from the structure sheaf of the target to the direct image of the structure sheaf of the source, so functions on Y are transferred to functions on X.",
+ "examples": [
+  "The identity (id_X, id) on any ringed space (X, O_X).",
+  "The inclusion j: U to X of an open subset, with θ: O_X to j_*O_U given by restricting functions.",
+  "A holomorphic map f: M to N of complex manifolds, with θ: O_N to f_*O_M given by composing a function on N with f.",
+  "A closed embedding i: Z to X with θ: O_X to i_*O_Z surjective, as for a closed subvariety with its reduced structure."
+ ],
+ "nonexamples": [
+  "A bare continuous map f: X to Y with no sheaf component, since nothing is specified about how sections move.",
+  "A pair (f, θ) with θ: O_X to f_*O_Y, which points the wrong way: functions on the source cannot in general be pushed to the target.",
+  "A ring homomorphism O(Y) to O(X) on global sections that does not extend to a compatible family of maps on all open sets."
+ ],
+ "old_notion": "Morphism of locally ringed spaces, a stronger notion that additionally requires each induced map on stalks to be a local homomorphism.",
+ "leak": []
+}

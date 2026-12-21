@@ -1,0 +1,34 @@
+{
+ "id": "ega1_0_19#5",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~4",
+ "page": 157,
+ "term": "domaine de définition d'une application rationnelle",
+ "move": "Replace an equivalence class by its maximal representative, after finding the hypotheses that make representatives compatible.",
+ "guiding_question": "When does a class of partial solutions have a unique maximal member, and what forces two of them to agree where both exist?",
+ "situation": "Let X be an irreducible algebraic variety over C and let Y be a separated variety. We study a function-like object that is given by a formula on a plane model example: on the affine plane, the quotient x/y is a perfectly good object away from the line y = 0, and it is not a morphism anywhere else. Given a class of local representatives, each with its own region of good behavior, we want to build one canonical object: a single representative living on a largest open region, to which every other representative restricts. The model example suggests the answer, but we do not yet have a principle that selects this largest open region in general, nor one explaining why two representatives that agree on a dense open subset must agree on every overlap where both live. What is missing is a notion P, attached to the class, that picks out this maximal open region and guarantees that the local pieces glue. We aim to prove that such a region exists and is unique, and that the resulting object is a morphism on it, so that the class determines a single well-behaved object on a dense open subset of X. This would let us treat the class as sections over opens in later constructions.",
+ "forbidden_terms": [
+  "domain of definition",
+  "domaine de définition",
+  "rational map",
+  "application rationnelle",
+  "defined",
+  "définie",
+  "domain"
+ ],
+ "reference": "Let f be a rational map from an integral scheme X to a separated scheme Y, given by a class of representatives. The domain of definition of f is the union of all open subsets U of X such that f restricted to U extends to a morphism U → Y. It is the largest open subset of X on which f is a morphism, and the local extensions glue to a unique morphism from it to Y.",
+ "examples": [
+  "f = x/y on A^2 over C: the domain is the complement of the line y = 0.",
+  "[x : y] from A^2 to P^1: the domain is the complement of the origin.",
+  "f = x/(x^2 + y^2) on A^2 over C: the domain is the complement of the conic x^2 + y^2 = 0.",
+  "The identity rational map on an integral scheme X: the domain is all of X."
+ ],
+ "nonexamples": [
+  "A^2 minus the origin for f = x/y: too small, since f already extends to the larger open set where y is nonzero.",
+  "The line y = 0 for f = x/y: this is the locus where f fails to be a morphism, and it is not open.",
+  "The single origin point for [x : y]: not open, and strictly smaller than the largest open set where the map is a morphism."
+ ],
+ "old_notion": "A morphism on all of X extending the map, which often does not exist, or a representative chosen arbitrarily from the class.",
+ "leak": []
+}

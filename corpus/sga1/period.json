@@ -1,0 +1,392 @@
+{
+ "dates": [
+  {
+   "item": "Oral seminar SGA 1 held at the IHES (Bois-Marie) in academic year 1960–61. The title page gives 1960–61, and the SGA list gives 'Revêtements étales et groupe fondamental, 1960 et 1961'.",
+   "source": "cited"
+  },
+  {
+   "item": "Exposés I–XI were written up in 1961 ('Depuis la rédaction en 1961 du présent Séminaire') and distributed as mimeographed notes by the IHES. They are reproduced almost unchanged in 1971, apart from footnotes, typo fixes and the renaming 'morphisme simple' → 'morphisme lisse'.",
+   "source": "cited"
+  },
+  {
+   "item": "Exposé VII (descent, continued) was never written. Its substance went into J. Giraud, Méthode de la descente, Mém. SMF 2 (1964).",
+   "source": "cited"
+  },
+  {
+   "item": "Key results were announced before the seminar in Grothendieck's Bourbaki talks. No. 182 (May 1959, Géométrie formelle et géométrie algébrique) gives formal existence, specialization of π1, and the prime-to-p π1 of curves ('que j'avais annoncée en 1959'). No. 190 (Dec 1959, Descente I) and No. 212 (Feb 1961, Descente III) cover descent. No. 195 (Feb 1960, Descente II) is part of the same series.",
+   "source": "cited (182, 190, 212); period knowledge (195)"
+  },
+  {
+   "item": "Exposés XII (comparison with analytic geometry) and XIII (cohomological properness, non-proper Künneth/specialization) by Mme M. Raynaud were added c. 1967–70. They use SGA 4 (seminar 1963–64), Giraud's thesis (1966), Hakim's thesis (1967), Hironaka (1964) and Serre (1966).",
+   "source": "cited (bibliographies); dating inferred from them"
+  },
+  {
+   "item": "The Introduction was written c. 1970: it mentions November 1969 and Survivre no. 1 (August 1970). The book appeared as Lecture Notes in Math. 224, Springer, 1971.",
+   "source": "cited"
+  },
+  {
+   "item": "Recomposed, annotated edition (Edixhoven LaTeX project): arXiv math/0206203, 2002, v2 Jan 2004. Published by the SMF in Documents Mathématiques (vol. 3, 2003) with updating remarks by Michel Raynaud marked (MR).",
+   "source": "cited (vol. number: period knowledge)"
+  }
+ ],
+ "available": [
+  {
+   "item": "EGA I–III (Dieudonné–Grothendieck, 1960–63): schemes, fibre products, proper morphisms, the formal-functions theorem and the Grothendieck existence theorem (EGA III §5) used for lifting covers. Later EGA IV §§17–18 (1967) was cited for étale/smooth/unramified and the topological invariance of the étale site.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957): abelian categories, derived functors, sheaf cohomology as derived functor; also the categorical style (representable functors, universal problems).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'A general theory of fibre spaces with structure sheaf' (Kansas 1955): non-abelian H^1, torsors and principal bundles as Čech 1-cocycles. This is the template for principal coverings and descent data.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, Bourbaki 182/190/212: formal geometry and existence theorems, and descent techniques (fpqc descent of quasi-coherent sheaves, effective descent questions).",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, GAGA (Ann. Inst. Fourier 1956): equivalence of coherent algebraic and analytic sheaves on projective varieties. With the transcendental Riemann existence theorem, this gives π1 of complex curves and is the model for comparison (Exp. XII).",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958): isotrivial and locally isotrivial fibrations, and the observation that Zariski topology is too coarse. Torsors trivialized by finite étale covers are a proto-étale topology.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Torsion homologique et sections rationnelles' (Séminaire Chevalley 1958): special groups, local triviality of torsors.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, 'Groupes algébriques et corps de classes' (1959): generalized Jacobians, isogenies as abelian unramified covers, geometric class field theory, abelianized π1 of curves.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, 'Groupes proalgébriques' (Publ. IHES 7, 1960): pro-objects and proalgebraic groups, i.e. limits of groups as a working notion.",
+   "source": "cited"
+  },
+  {
+   "item": "Lang–Serre, 'Sur les revêtements non ramifiés des variétés algébriques' (1957): unramified covers of abelian varieties are isogenies, and the definition of the algebraic π1 via covers in characteristic p.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, 'Quelques propriétés des variétés abéliennes en caractéristique p' (1958); 'Sur la topologie des variétés algébriques en caractéristique p' (Mexico 1958, Witt-vector cohomology and its failure to give Betti numbers); 'On the fundamental group of a unirational variety' (1959).",
+   "source": "cited"
+  },
+  {
+   "item": "S. Lang, Abelian Varieties (1959). Lang's theorem H^1(F_q, G)=0 for connected G and Lang isogenies x ↦ F(x)x^{-1}, which give Artin–Schreier type covers.",
+   "source": "cited (book); period knowledge (Lang 1956 theorem)"
+  },
+  {
+   "item": "Purity of the branch locus: Zariski (PNAS 1958), Nagata (Illinois J. 1959). Zariski, Algebraic Surfaces (1948).",
+   "source": "cited"
+  },
+  {
+   "item": "Abhyankar's work on ramified covers of the plane and tame ramification (exposed by Serre, Bourbaki May 1960). The structure of wild π1 of the affine line is a known obstruction.",
+   "source": "cited"
+  },
+  {
+   "item": "Kodaira, 'On compact analytic surfaces' (Ann. of Math. 1960): examples relevant to specialization and π1.",
+   "source": "cited"
+  },
+  {
+   "item": "Hironaka: resolution of singularities in characteristic 0 (Ann. of Math. 1964), used in Exp. XII. Hironaka's non-projective proper smooth 3-folds are used for counterexamples to effective descent (Exp. VIII).",
+   "source": "cited"
+  },
+  {
+   "item": "Grauert–Remmert, Komplexe Räume (1958); Remmert–Stein (1953); Serre, Prolongement de faisceaux analytiques cohérents (1966): extension of analytic covers across codimension ≥2 / analytic sets, the analytic Riemann existence ingredients.",
+   "source": "cited"
+  },
+  {
+   "item": "H. Cartan, Séminaires ENS 1956–57 and 1960–61 (the latter includes Grothendieck's talks on foundations of analytic geometry and families of complex spaces); Godement, Théorie des faisceaux (1958).",
+   "source": "cited"
+  },
+  {
+   "item": "Bourbaki, Topologie générale (1960) (profinite / compact totally disconnected groups, projective limits); Algèbre commutative (1961) (flatness, completion, faithfully flat descent of modules).",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, Méthode de la descente (1964); Giraud, Cohomologie non abélienne de degré 2 (thesis 1966; Springer 1971): fibred categories, stacks (champs), gerbes.",
+   "source": "cited"
+  },
+  {
+   "item": "Hakim, Schémas relatifs (thesis 1967): schemes relative to a topos.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, Corps locaux (1962): ramification groups, tame/wild ramification, different. Serre, Cohomologie galoisienne (LNM 5, 1964): profinite groups, cohomological dimension, Galois cohomology.",
+   "source": "cited"
+  },
+  {
+   "item": "Seifert–Threlfall, Lehrbuch der Topologie (1934): classical covering spaces, π1, Seifert–van Kampen theorem.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 3 X §7 (pro-discrete fundamental group for non-normal schemes) and SGA 4 (étale topology, XV 1.15, XIX local π1 comparison, Artin).",
+   "source": "cited (later than 1961 core, contemporary with 1971 edition)"
+  },
+  {
+   "item": "Infinite Galois theory with the Krull topology (Krull 1928): the profinite Galois group as automorphism group of a separable closure. Exposé V is its categorical reformulation.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946), Courbes algébriques et variétés abéliennes (1948): abstract varieties, Jacobians, the l-adic representation on torsion of abelian varieties as an algebraic H^1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, FAC (1955): Zariski-topology coherent cohomology. Cartan–Eilenberg (1956): homological algebra. Leray's sheaves and spectral sequences.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's main theorem and connectedness theorem; Zariski's theory of formal holomorphic functions (1951). These are the ancestors of the formal functions theorem and Stein factorization used for π1 exact sequences (Exp. X).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Henselian rings (Azumaya 1951, Nagata 1953): Hensel's lemma as the algebraic implicit function theorem. Étale = local isomorphism after henselization.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chevalley's unramified/étale notions for local rings, Dedekind–Hilbert ramification theory, Kummer theory and Artin–Schreier theory of cyclic extensions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Ehresmann's fibration theorem: a proper submersion is a locally trivial fibration, so π1 of fibres is locally constant. This is the topological model for specialization (Exp. X).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Riemann existence theorem (Riemann; rigorous via Weyl/Behnke–Stein): finite covers of compact Riemann surfaces are algebraic, giving π1 of a genus-g curve as the surface group.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Build a 'Kroneckerian' fundamental group treating varieties and rings of integers of number fields uniformly, which is only possible in the language of schemes.",
+   "source": "cited"
+  },
+  {
+   "item": "Compute π1 of smooth curves in characteristic p > 0 (the prime-to-p quotient is the profinite completion of the surface group, Exp. X 3.10) by specialization from characteristic 0, using a purely algebraic specialization argument plus transcendental knowledge in characteristic 0. The aim is a structure theorem announced in 1959.",
+   "source": "cited"
+  },
+  {
+   "item": "Make descent a general tool for constructing objects (existence theorems in FGA: Hilbert/Picard schemes, quotients) and understand its effectivity limits (Serre's and Hironaka-based counterexamples, Exp. VIII).",
+   "source": "cited"
+  },
+  {
+   "item": "Obtain van Kampen-type theorems systematically as translations of descent along proper surjective morphisms X′ → X, using the simplicial system X′, X′×X′, X′×X′×X′ (Exp. IX).",
+   "source": "cited"
+  },
+  {
+   "item": "Algebraic and analytic comparison: π1 of a complex finite-type scheme is the profinite completion of the topological π1, i.e. a general Riemann existence theorem (Exp. XII).",
+   "source": "cited"
+  },
+  {
+   "item": "Give a cohomological form to Kummer and Artin–Schreier covering theory (Exp. XI), unifying classical abelian class-field-like descriptions of covers.",
+   "source": "cited"
+  },
+  {
+   "item": "Purity of the branch locus (Zariski–Nagata) and Abhyankar's ramification questions: when do covers extend across codimension ≥ 2? Where are the tame/wild boundaries?",
+   "source": "cited"
+  },
+  {
+   "item": "Local and global Künneth formulas, local π1 via resolution, the prime-to-p π1 of non-complete curves, and the planned EGA chapter on π1. The text also calls for a theory of π1 of a topos.",
+   "source": "cited"
+  },
+  {
+   "item": "Weil conjectures: need for a Weil cohomology in characteristic p with Q_l coefficients. H^1 with finite coefficients equals Hom(π1, finite group), so SGA 1 is the degree-1 / non-abelian first step toward étale cohomology (SGA 4, SGA 5).",
+   "source": "period knowledge (SGA 4 explicitly cited as the sequel)"
+  },
+  {
+   "item": "Failure of Zariski topology for cohomology (Serre's isotrivial fibrations, Witt-vector cohomology not giving correct Betti numbers). This motivates 'locally trivial for étale covers' as the right local triviality.",
+   "source": "cited (Serre 1958 references); interpretation period knowledge"
+  },
+  {
+   "item": "Class field theory geometrically and arithmetically: the abelianized π1 of curves (Serre–Lang), unramified extensions of number fields, Galois groups of fields as π1 of a point.",
+   "source": "cited (Serre 1959); arithmetic emphasis period knowledge"
+  },
+  {
+   "item": "Make Galois theory 'fort commode' in axiomatic form (Exp. V), useful even for Spec of a field, which turns many Galois arguments into category-equivalence statements.",
+   "source": "cited"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topological covering spaces ↔ finite étale covers. The fundamental group is the automorphism group of the fibre functor; the profinite completion appears because only finite covers are algebraic.",
+   "source": "cited (Seifert–Threlfall, Exp. V, XII); standard period knowledge"
+  },
+  {
+   "item": "Galois theory of fields ↔ covering space theory (Galois group = deck group of the universal cover; π1(Spec k) = Gal(k^s/k)).",
+   "source": "cited (Introduction: reformulation of Galois theory)"
+  },
+  {
+   "item": "Number fields ↔ function fields (Kronecker's viewpoint: Spec of rings of integers as 'curves'; unramified extensions ↔ étale covers).",
+   "source": "cited ('point de vue kroneckerien')"
+  },
+  {
+   "item": "Analytic ↔ algebraic geometry (GAGA, Riemann existence, Grauert–Remmert): algebraic π1 is the profinite completion of the topological π1.",
+   "source": "cited"
+  },
+  {
+   "item": "Fibre bundles / principal bundles with structure sheaf ↔ torsors and descent data; transition functions ↔ cocycle condition on S′×_S S′×_S S′.",
+   "source": "cited (Kansas 1955, descent exposés)"
+  },
+  {
+   "item": "Van Kampen theorem ↔ descent: computing π1 by gluing along a cover is effective descent of étale covers along a proper surjective map.",
+   "source": "cited (Introduction, Exp. IX)"
+  },
+  {
+   "item": "Ehresmann fibration (proper submersion is locally trivial) ↔ proper smooth morphism: specialization of π1 with the obstruction concentrated at p (wild ramification).",
+   "source": "period knowledge (implicit in Exp. X)"
+  },
+  {
+   "item": "Local diffeomorphism / implicit function theorem ↔ étale morphism (flat + unramified); submersion ↔ smooth morphism (formerly 'simple'); immersion ↔ unramified.",
+   "source": "period knowledge (Exp. I–III)"
+  },
+  {
+   "item": "Tubular neighbourhood / germ along a closed subset ↔ formal completion and henselization. Covers of the formal neighbourhood of the special fibre equal covers of the special fibre (Grothendieck existence + topological invariance).",
+   "source": "cited (Bourbaki 182, EGA III)"
+  },
+  {
+   "item": "Exponential exact sequence 0→Z→O→O*→0 ↔ Kummer sequence 1→μ_n→G_m→G_m→1 and Artin–Schreier 0→Z/p→G_a→G_a→0. Covers become H^1 classes.",
+   "source": "period knowledge (Exp. XI made cohomological)"
+  },
+  {
+   "item": "Topological unibranchness / local irreducibility ↔ geometric unibranch / normal schemes. This is where π1 behaves well (non-normal cases need SGA 3 X 7 pro-discrete π1).",
+   "source": "cited (Introduction)"
+  },
+  {
+   "item": "Lefschetz hyperplane-type statements and local fundamental groups ↔ algebraic analogues (developed in SGA 2, 1962).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Universal problems: all solutions on equal footing rather than a chosen one (fibred vs cloven categories, Exp. VI remark).",
+   "source": "cited"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Étale topology and topos theory (Grothendieck topologies; π1 of a topos via locally constant sheaves).",
+   "appeared": "M. Artin 1962 Harvard notes; SGA 4 (1963–64, publ. 1972–73)",
+   "reveals": "Finite étale covers are exactly the locally constant finite sheaves on the étale site, so π1 classifies H^1 with finite non-abelian coefficients. The Galois category of Exp. V is the subcategory of locally constant objects of a connected locally connected topos. Tool: define π1 of any 'space' as the automorphisms of a fibre functor on its locally constant objects."
+  },
+  {
+   "item": "Tannakian categories and fundamental group schemes (Saavedra Rivano 1972; Deligne–Milne 1982; Deligne 1990; Nori 1976/1982).",
+   "appeared": "1972–1990",
+   "reveals": "Exp. V's axioms (Galois category + fibre functor ⇒ category ≃ finite continuous π-sets) are the finite-set case of a recognition principle. With tensor-linear categories you recover group schemes (Nori's π1 sees p-torsion torsors invisible to the étale π1). Tool: characterize a symmetry object as Aut⊗ of a fibre functor, then axiomatize the category it acts on."
+  },
+  {
+   "item": "Pro-étale topology and Noohi groups (Bhatt–Scholze 2015).",
+   "appeared": "2013–2015",
+   "reveals": "Explains the SGA 3 X 7 pro-discrete π1 for non-normal schemes: the right category is locally constant sheaves of possibly infinite sets, giving 'infinite Galois categories' and Noohi groups. Clarifies why SGA 1 restricts to finite covers and profinite groups."
+  },
+  {
+   "item": "Condensed / pyknotic mathematics (Clausen–Scholze 2019; Barwick–Haine).",
+   "appeared": "2019–",
+   "reveals": "Profinite groups and profinite sets become honest objects of a topos of condensed sets, so 'continuous π-sets' and topological Galois groups are treated algebraically. This sharpens why Exp. V needs the profinite topology: it is the condensed structure on Aut(fibre functor)."
+  },
+  {
+   "item": "Étale homotopy type (Artin–Mazur 1969; Friedlander 1982), shape of ∞-topoi (Lurie HTT 2009), exodromy (Barwick–Glasman–Haine 2018).",
+   "appeared": "1969–2018",
+   "reveals": "π1 is the 1-truncation of a pro-homotopy type. Van Kampen via descent (Exp. IX) is the statement that the étale homotopy type turns proper hypercovers into (pro-)colimits. Exodromy extends Galois-category thinking to constructible sheaves as representations of a profinite stratified 'Galois category'."
+  },
+  {
+   "item": "Stacks: fibred categories, descent data and effective descent as the stack condition (Giraud 1971; Deligne–Mumford 1969; Laumon–Moret-Bailly 2000; Stacks Project).",
+   "appeared": "1966–2000s",
+   "reveals": "Exp. VI–VIII's fibred categories and descent data are exactly prestacks/stacks over a site. Effective descent is gluing, and Hironaka-type counterexamples show schemes do not form a stack for fpqc/étale gluing of non-quasi-projective objects. Tool: when an object must be defined by gluing, define the fibred category first and ask for the stack condition. The remark preferring fibred over cloven categories anticipates pseudofunctors and the Grothendieck construction."
+  },
+  {
+   "item": "Grothendieck construction / straightening–unstraightening (Lurie HTT 2009); Bénabou–Roubaud (1970) and Beck monadicity for descent.",
+   "appeared": "1967–2009",
+   "reveals": "The cleavage-independence insisted on in Exp. VI is the equivalence between fibrations and pseudofunctors (∞-functors). Descent along f is comonadicity of f^*. Tool: test effective descent by Beck's conditions; reason fibrationally to avoid choices."
+  },
+  {
+   "item": "Algebraic spaces (Artin 1969–71, Knutson 1971) and Artin approximation (1969).",
+   "appeared": "1969–1971",
+   "reveals": "Non-effective étale/finite descent data for schemes (Exp. VIII via Hironaka) are effective in algebraic spaces. The étale-local notions of Exp. I–IV are exactly what is needed to define spaces étale-locally. Tool: if descent fails, enlarge the category to the étale sheafification."
+  },
+  {
+   "item": "Cotangent complex and deformation theory (Illusie 1971; EGA IV §17 infinitesimal criteria).",
+   "appeared": "1967–1971",
+   "reveals": "Étale = L_{X/S} ≃ 0 (for finite presentation); smooth = L_{X/S} locally free in degree 0; unramified = Ω^1 = 0. This explains why 'flat + unramified' works and why étale covers deform uniquely across nilpotent and formal thickenings (topological invariance, key to specialization in Exp. X). Tool: define local morphism classes by lifting properties / cotangent complex amplitude."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Toën–Vezzosi 2005–08; Lurie DAG/SAG).",
+   "appeared": "2004–2018",
+   "reveals": "The derived étale site of a derived scheme equals the étale site of its truncation, a strong form of SGA 1's topological invariance. So π1 and étale homotopy are insensitive to derived structure, which explains why SGA 1's constructions are robust under nilpotent changes."
+  },
+  {
+   "item": "Log geometry, log-étale fundamental group and tame π1 (Grothendieck–Murre 1971; Fontaine–Illusie–Kato 1988–89; Kato–Nakayama; Illusie 2002; Kerz–Schmidt 2010).",
+   "appeared": "1971–2010",
+   "reveals": "Tame ramification along a normal crossings divisor is 'étale in the log sense' (Abhyankar's lemma = log purity). This is why the prime-to-p π1 of open curves (Exp. XIII) behaves like the topological one. Tool: when covers ramify mildly, change the category of spaces so they become étale."
+  },
+  {
+   "item": "Almost purity and perfectoid tilting (Faltings 1988; Scholze 2012; Kedlaya–Liu).",
+   "appeared": "1988–2012",
+   "reveals": "This is a far-reaching generalization of Zariski–Nagata purity used in Exp. X. Tilting gives an equivalence of finite étale sites between characteristic 0 and characteristic p perfectoid objects, a sharp form of the 'specialize π1 from char 0 to char p' strategy, with wild ramification killed by perfection."
+  },
+  {
+   "item": "Abhyankar conjecture proofs and wild π1 of curves (Raynaud 1994; Harbater 1994; Tamagawa, Pop–Saïdi, Raynaud on non-finitely-generated wild part).",
+   "appeared": "1994–2000s",
+   "reveals": "Shows exactly what the prime-to-p specialization of Exp. X misses: the full π1 of open curves in char p is huge and controlled by quasi-p subgroups. This explains why SGA 1 states results only for the (p′) quotient."
+  },
+  {
+   "item": "Anabelian geometry (Grothendieck letter to Faltings 1983, Esquisse 1984; Nakamura, Tamagawa, Mochizuki 1990s; section conjecture).",
+   "appeared": "1983–1999",
+   "reveals": "Exact sequence 1→π1(X_{k̄})→π1(X)→Gal(k̄/k)→1 (Exp. IX/X) plus Galois action can determine hyperbolic curves. The fundamental group with its outer Galois action is a complete invariant in good cases, a sharp use of the 'Galois theory of a point' viewpoint."
+  },
+  {
+   "item": "Belyi's theorem and Grothendieck–Teichmüller theory (Belyi 1979; Drinfeld 1990; Ihara).",
+   "appeared": "1979–1990",
+   "reveals": "π1(P^1−{0,1,∞}) with its Gal(Q̄/Q)-action computed via comparison (Exp. XII) and specialization encodes the absolute Galois group. This demonstrates the power of the profinite-completion comparison theorem."
+  },
+  {
+   "item": "Motivic / unipotent fundamental groups (Deligne 1989 'Le groupe fondamental de la droite projective moins trois points'; Hain; Kim's nonabelian Chabauty 2005).",
+   "appeared": "1989–2005",
+   "reveals": "Linearizing π1 (unipotent completion, de Rham and crystalline realizations) is the Tannakian refinement of Exp. V, yielding Diophantine tools. It also shows that the fibre-functor formalism transports across cohomology theories."
+  },
+  {
+   "item": "Nearby/vanishing cycles and specialization maps (SGA 7, Deligne 1967–69; Orgogozo 2006).",
+   "appeared": "1967–2006",
+   "reveals": "Exp. X's specialization homomorphism is the π1-shadow of nearby cycles. Its failure for wild covers is the vanishing-cycle / Swan conductor phenomenon. Tool: in degenerations, compare via the henselian trait and its geometric generic fibre."
+  },
+  {
+   "item": "Hypercoverings and cohomological descent (Verdier, Saint-Donat in SGA 4 V–Vbis; Deligne Hodge III 1974).",
+   "appeared": "1963–1974",
+   "reveals": "The simplicial system X′, X′×_X X′, … in Exp. IX is the beginning of a proper hypercover. Van Kampen generalizes to cohomological descent for proper surjective maps, a structural explanation of Exp. IX."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, 'A general theory of fibre spaces with structure sheaf' (Univ. Kansas, 1955): non-abelian H^1 and torsors.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957).",
+   "source": "cited"
+  },
+  {
+   "item": "Séminaire Chevalley 1958 (Anneaux de Chow et applications): Grothendieck, 'Torsion homologique et sections rationnelles'; Serre, 'Espaces fibrés algébriques'.",
+   "source": "cited"
+  },
+  {
+   "item": "Fondements de la Géométrie Algébrique (FGA), Bourbaki talks: No. 182 (May 1959, formal geometry and existence, π1 specialization), No. 190 (Dec 1959, descente I), No. 195 (Feb 1960, descente II), No. 212 (Feb 1961, descente III), and Hilbert/Picard talks 221, 232, 236 (1961–62).",
+   "source": "cited (182, 190, 212); period knowledge (195, 221, 232, 236)"
+  },
+  {
+   "item": "EGA I (1960), EGA II (1961), EGA III (1961–63): the standing reference for all SGA. EGA IV (1964–67) §§17–18 later absorbed Exp. I–III.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck's exposés in Séminaire H. Cartan 1960–61 (foundations of analytic geometry, families of complex spaces), used in the analytic comparison.",
+   "source": "cited (Cartan 1960–61); content attribution period knowledge"
+  },
+  {
+   "item": "Serre's closely allied works (GAGA 1956; Lang–Serre 1957; Groupes algébriques et corps de classes 1959; Groupes proalgébriques 1960), which form the immediate surrounding program of the school.",
+   "source": "cited"
+  },
+  {
+   "item": "J. Giraud, Méthode de la descente (1964), which replaces the missing Exp. VII; Giraud's thesis (1966); and SGA 3 (1962–64) X 7 and SGA 4 (1963–64), contemporaneous or later parts relied on by the 1971 additions.",
+   "source": "cited"
+  }
+ ]
+}

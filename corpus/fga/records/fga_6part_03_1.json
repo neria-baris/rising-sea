@@ -1,0 +1,35 @@
+{
+ "id": "fga_6part_03#1",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_6part",
+ "page": 18,
+ "term": "Hilb^P_{X/S} (schéma de Hilbert)",
+ "move": "Define the parameter space by what a family of the objects over any base is, rather than by coordinates computed from each individual object.",
+ "guiding_question": "If I say what a family of my objects over an arbitrary base is, what space would classify those families, and do my existing coordinates satisfy that property?",
+ "situation": "A family of geometric objects is studied over a varying base, and one wants a parameter space whose points are the members of the family. The model example is the projective space of degree-d hypersurfaces, and the Grassmannian of linear subspaces of a fixed dimension; in both cases a single coordinate system describes each member. Existing constructions of parameter spaces for subvarieties of projective space, based on cycles with multiplicities, record each subvariety only up to its reduced structure. They therefore say nothing about families over an arbitrary base, including bases with nilpotent elements, and they come with no universal property that pins down the parameter space. The goal is a scheme that parametrizes the members of a family in a way that is compatible with every base change, so that questions about these families over any base reduce to one absolute object. Such a parameter space should also serve as the input for constructing Picard schemes in the following theory. What is missing is a way to say what a family of the objects is over an arbitrary base, together with a parameter scheme that represents the resulting correspondence.",
+ "forbidden_terms": [
+  "Hilbert scheme",
+  "schéma de Hilbert",
+  "Hilb",
+  "Hilbert polynomial",
+  "closed subscheme",
+  "sous-préschéma",
+  "flat over",
+  "représente le foncteur"
+ ],
+ "reference": "For a projective morphism X → S and a polynomial P, the Hilbert scheme Hilb^P_{X/S} is the scheme representing the functor sending an S-scheme S' to the set of closed subschemes of X ×_S S' that are flat over S' and have Hilbert polynomial P. Its points over a field are the closed subschemes of the fibre with Hilbert polynomial P. The subfunctor cut out by the Hilbert polynomial condition is represented by an open and closed piece of the full Hilbert functor.",
+ "examples": [
+  "The projective space of degree-d hypersurfaces in P^n, parametrizing the families of hypersurfaces over any base.",
+  "The Grassmannian Gr(k,n), parametrizing linear subspaces of dimension k in P^{n-1}.",
+  "The Hilbert scheme of points on a fixed smooth curve, parametrizing degree-d effective divisors as closed subschemes.",
+  "The scheme of closed subschemes of P^2 with Hilbert polynomial 2t+1, a plane conic family, as the full subfunctor for that polynomial."
+ ],
+ "nonexamples": [
+  "The Chow variety of the same family of plane conics, which records only the reduced cycles with multiplicities and loses nilpotent structure.",
+  "The set of reduced closed subvarieties of a given degree, which forgets embedded and nonreduced components and is not a scheme representing families over arbitrary bases.",
+  "A coordinate chart of a Grassmannian with a fixed base point, which covers only part of the functor and is not itself the representing object."
+ ],
+ "old_notion": "Chow varieties, which parametrize cycles (subvarieties with multiplicities) rather than closed subschemes, and so do not represent families over arbitrary bases.",
+ "leak": []
+}

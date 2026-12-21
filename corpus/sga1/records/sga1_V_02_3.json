@@ -1,0 +1,33 @@
+{
+ "id": "sga1_V_02#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 116,
+ "term": "objet galoisien (Pi galoisien)",
+ "move": "Single out the finite stages that have as many symmetries as possible, and show they are cofinal by adjoining all solutions simultaneously.",
+ "guiding_question": "At which stages of my approximation do the symmetries act transitively on the choices, and can every stage be dominated by such a one?",
+ "situation": "A category of finite objects comes with a fibre functor F to finite sets, and the aim is to recover the whole category, together with its symmetry group, from the fibres. The model case is a finite normal separable field extension, or a connected covering of a space, where the symmetries of the object permute the points of its fibre in an orderly way. Such finite pieces are needed because one wants to show that the automorphism group Aut(P) of a pro-object P is a limit of finite groups, large enough that P can be reconstructed from the fibre functor. Here a notion P is required: some property of an object P_i that controls how its automorphisms act on the points of F(P_i). Without it, for an arbitrary term P_i, the group Aut(P_i) is too small. It injects into F(P_i) but need not exhaust it, so the automorphisms of the finite levels fail to form a projective system describing the symmetries of P. The task is to single out, at each stage of the approximation, the stages where the symmetries reach all the choices, and then to show that every stage can be dominated by one of them. Which stages have this property, and can every stage be dominated by such a stage?",
+ "forbidden_terms": [
+  "Galois",
+  "galoisien",
+  "objet galoisien",
+  "Pi galoisien",
+  "Galois object",
+  "simply transitive"
+ ],
+ "reference": "An object X of a category equipped with a fibre functor F to finite sets is Galois if the automorphism group Aut(X) acts simply transitively on F(X). Equivalently, every morphism from the pro-object P to X factors through an automorphism of X. This strengthens connectedness of X.",
+ "examples": [
+  "The one-point set: its fibre has one element and its automorphism group is trivial.",
+  "The field extension Q(i) over Q: its two embeddings into an algebraic closure are permuted freely and transitively by the order-2 Galois group.",
+  "The field extension Q(zeta_5) over Q: the cyclic group of order 4 acts simply transitively on the four embeddings into an algebraic closure.",
+  "The connected covering z -> z^n of the circle: its deck group Z/nZ acts simply transitively on each fibre."
+ ],
+ "nonexamples": [
+  "The three-element set: its automorphism group S_3 acts transitively on the fibre, but point stabilisers are nontrivial, so the action is not free.",
+  "The field extension Q(2^(1/3)) over Q: it is connected but not normal, so its automorphism group is trivial while its fibre has three elements.",
+  "A set with two points, viewed as a disconnected object whose fibre is the whole set, where the transitivity requirement fails once the two components are separated."
+ ],
+ "old_notion": "Connected object (no nontrivial decomposition); the Galois condition strengthens connectedness.",
+ "leak": []
+}

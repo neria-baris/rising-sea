@@ -1,0 +1,33 @@
+{
+ "id": "sga4_1_IV_01#6",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 164,
+ "term": "topos classifiant 𝐵𝐺 d’un groupe dans un topos",
+ "move": "Internalize a construction from the base case into any ambient category with the same properties, and take the category of all structured objects as the universal classifier.",
+ "guiding_question": "Instead of constructing a universal object inside the old category, can the whole category of structures of this kind serve as the universal object?",
+ "situation": "For a topological group G, the space BG describes principal G-bundles up to homotopy, and for a discrete group over a point, actions of G on sets form a well-behaved category. The aim is a universal object in an arbitrary setting of sheaves over a site, so that every torsor under a sheaf of groups, over any base in that setting, arises by pullback from one canonical object. Such an object would yield cohomology and homotopy invariants internal to the setting. What is missing is a notion P that is built from the ambient category alone, involves no choice of model, and reduces to the classical construction when the base is a point. Building it inside the old framework fails, because the classical space is defined only up to homotopy and has no direct analogue over a scheme. Can a notion P be found that is intrinsic to the setting, plays the universal role, and makes the sought object well-defined?",
+ "forbidden_terms": [
+  "classifying topos",
+  "topos classifiant",
+  "BG",
+  "topos",
+  "classifying",
+  "G-sets"
+ ],
+ "reference": "For a topos E and a group object G in E, the classifying topos BG is the category whose objects are the objects of E equipped with a left action of G, with morphisms the G-equivariant morphisms of E. By Giraud's criterion this category is again a topos. When E is the topos of sets and G is a discrete group, BG is the topos of G-sets.",
+ "examples": [
+  "E = Set and G = Z/2: the category of sets with an involution, which is a topos.",
+  "E = Set and G trivial: the category of sets, so BG is E itself.",
+  "E = sheaves on a topological space X and G a constant group: the category of sheaves on X equipped with a fibrewise G-action.",
+  "E = Set and G a discrete group: the category of G-sets, the standard example of a classifying topos."
+ ],
+ "nonexamples": [
+  "The classical classifying space of a topological group, which is a homotopy type and not a category of objects with action.",
+  "The full subcategory of free transitive G-sets, which is a groupoid rather than a topos.",
+  "The category of finite-dimensional linear representations of G, which lacks the colimits needed for a topos."
+ ],
+ "old_notion": "The classical classifying space BG of a topological group, defined only up to homotopy.",
+ "leak": []
+}

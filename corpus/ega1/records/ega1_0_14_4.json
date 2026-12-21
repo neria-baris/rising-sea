@@ -1,0 +1,32 @@
+{
+ "id": "ega1_0_14#4",
+ "work": "ega1",
+ "author": "grothendieck",
+ "group": "ega1_0~3",
+ "page": 119,
+ "term": "sous-préschéma fermé",
+ "move": "Identify a class of geometric subobjects with a class of algebraic quotient data, bijectively.",
+ "guiding_question": "What algebraic data correspond exactly, one to one, to the subobjects I care about?",
+ "situation": "We study a prescheme X together with its underlying topological space and structure sheaf. Among its sub-objects, the most familiar are those cut out by homogeneous polynomial equations in projective space, and the solution loci of ideals in affine rings. Each such piece carries its own structure sheaf, induced from the ambient one. We want to build a notion P of these sub-objects that works on an arbitrary prescheme, not only on affine or projective models. The difficulty is that a single underlying point set Y inside X admits many possible structures, and the ideal-sheaf descriptions we have in mind depend on choosing an open set U containing Y. We ask which algebraic data on X classify exactly these sub-objects, with no redundancy, so that gluing, factorization through a smaller piece, and the passage to a minimal reduced structure all become well-behaved. What is missing is a precise criterion singling out the admissible sub-objects, one that is intrinsic to X and independent of any chosen covering.",
+ "forbidden_terms": [
+  "closed subprescheme",
+  "sous-préschéma fermé",
+  "closed subscheme",
+  "closed immersion",
+  "closed subset",
+  "subprescheme"
+ ],
+ "reference": "A subprescheme (Y, O_Y) of a prescheme (X, O_X) is called closed if its underlying set Y is a closed subset of X. In that case the ambient open subset U of the subprescheme is taken to be X itself.",
+ "examples": [
+  "The whole prescheme X viewed as a subprescheme of itself, with Y = X.",
+  "The point Spec(k) embedded at x = 0 in the affine line Spec(k[x]), with underlying set {0}.",
+  "The zero locus V(f) of a single function f in Spec(A), with its induced structure sheaf.",
+  "The fibre over 0 of the morphism Spec(k[t]) to Spec(k[t]) given by t, which is the point t = 0 with its induced structure."
+ ],
+ "nonexamples": [
+  "The open subprescheme Spec(k[x, 1/x]) of Spec(k[x]), whose underlying set is not closed.",
+  "The generic point Spec(k(x)) mapped into Spec(k[x]), whose underlying set is dense but not closed."
+ ],
+ "old_notion": "",
+ "leak": []
+}

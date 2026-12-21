@@ -1,0 +1,33 @@
+{
+ "id": "esquisse_part_03#5",
+ "work": "esquisse",
+ "author": "grothendieck",
+ "group": "esquisse_part~1",
+ "page": 22,
+ "term": "catégories isotopiques",
+ "move": "Identify maps that are connected by deformation, so that a construction depending on contractible-looking choices becomes well defined.",
+ "guiding_question": "My construction depends on a choice: under what notion of sameness of morphisms do all the choices give the same answer?",
+ "situation": "We study admissible pairs (X, Y), where X is a manifold and Y a closed submanifold inside it. The model case is a manifold X containing Y: one removes a tubular neighbourhood of Y, obtaining a complement U whose boundary is glued back to Y by a map. Earlier work treats surfaces containing embedded complexes in the same spirit. The aim is an equivalence theorem between admissible pairs (X, Y) and admissible triples (U, Y, f), where f is the gluing map, to serve as the basis for dévissage of stratified structures. The obstacle is that the decomposition is not canonical: a tubular neighbourhood is determined only up to choices, and its automorphisms are not unique. As a result, the assignment from pairs to triples is not a functor when morphisms are taken to be ordinary maps, and the theorem cannot be stated for the naive construction. What is missing is a notion P on morphisms under which all choices of tubular neighbourhood give the same answer, so that the decomposition becomes functorial and the equivalence can be established. Such a framework would translate topological situations into combinatorial ones.",
+ "forbidden_terms": [
+  "isotopy category",
+  "isotopic category",
+  "catégories isotopiques",
+  "isotopy classes",
+  "isotopy",
+  "isotopic"
+ ],
+ "reference": "An isotopy category has the same objects as a given topological category, such as admissible pairs (X, Y). Its morphisms are isotopy classes of maps (typically isomorphisms, or more general maps) between the corresponding objects, where two maps are identified when one can be continuously deformed into the other through a family of maps of the same kind. Identifying morphisms this way makes choices canonical, so that constructions depending on choices become well defined functors.",
+ "examples": [
+  "Smooth manifolds with morphisms the isotopy classes of diffeomorphisms.",
+  "Admissible pairs (X, Y) with morphisms the isotopy classes of maps of pairs.",
+  "Closed oriented surfaces with morphisms the isotopy classes of orientation-preserving homeomorphisms (mapping class groupoid).",
+  "Topological spaces with morphisms the isotopy classes of embeddings."
+ ],
+ "nonexamples": [
+  "The homotopy category of spaces, whose morphisms are homotopy classes of maps and not isotopy classes of maps of the same kind as the objects.",
+  "The category of smooth manifolds with diffeomorphisms as morphisms, where no identification of morphisms is made.",
+  "The category of pairs (X, Y) with actual maps of pairs as morphisms, where choices of tubular neighbourhoods are not identified."
+ ],
+ "old_notion": "The ordinary category of admissible pairs with genuine maps of pairs as morphisms, in which the tubular decomposition is not functorial.",
+ "leak": []
+}

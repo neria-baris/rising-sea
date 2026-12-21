@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_01#10",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 8,
+ "term": "trois filtrations opposées",
+ "move": "Impose the pure condition separately on each graded piece of an outer filtration, leaving the gluing between pieces free.",
+ "guiding_question": "If my object is only pure layer by layer, what condition on the layers alone already controls the whole?",
+ "situation": "Consider the first cohomology of a curve with punctures, carrying a weight filtration W, a Hodge filtration F, and a conjugate-type filtration. The weight filtration separates a part coming from the smooth compactification (weight 1) from a residue part (weight 2, type (1,1)), and the Hodge filtration induces a pure structure on each graded piece of W. The goal is to axiomatise such successive extensions of pure structures of different weights before any geometry is available, so they can be treated as abstract linear-algebra objects. Two filtrations are enough to describe a single weight, but they do not control interactions between several layers: induced filtrations on iterated graded pieces depend on the order in which one takes them. What is missing is a notion P that imposes a condition only on the layers themselves, guaranteeing that the whole object splits canonically into bidegree pieces and that the resulting category of such objects is abelian. Can a condition on each pure layer alone already control the whole object?",
+ "forbidden_terms": [
+  "opposite",
+  "opposed",
+  "trois filtrations opposées",
+  "filtrations opposées",
+  "triple graded",
+  "three filtrations"
+ ],
+ "reference": "Three finite filtrations W, F, G on an object A are opposite if, for all integers p, q, r, the triple graded piece Gr_W^p Gr_F^q Gr_G^r(A) vanishes whenever p+q+r is not equal to -n. In particular, F and G are opposite on each graded piece of W.",
+ "examples": [
+  "A pure Hodge structure of weight n, with W concentrated in a single degree and F and G giving its Hodge decomposition.",
+  "A direct sum of pure Hodge structures of weights 0 and 2, with W the weight filtration of the sum, where the triple graded piece vanishes outside the stated degree.",
+  "Q(-1) with its one-step weight filtration, where the triple graded piece is concentrated in the correct degree.",
+  "H^1 of a once-punctured elliptic curve, with W the weight filtration of the mixed structure and F and G its Hodge-type filtrations."
+ ],
+ "nonexamples": [
+  "A pair of filtrations (W, F) that are opposed on a single weight but with no third filtration, so the triple condition is not even defined.",
+  "A non-split extension of two pure structures of different weights where the triple graded piece is nonzero outside the required degree.",
+  "A mixed object whose graded pieces of W are pure, but whose induced filtrations on iterated graded pieces change with the order of operations."
+ ],
+ "old_notion": "Pairs of opposed filtrations describing a single pure weight, as in the older bigrading of pure Hodge structures.",
+ "leak": []
+}

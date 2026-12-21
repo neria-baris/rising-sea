@@ -1,0 +1,31 @@
+{
+ "id": "fga_3part_04#4",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_3part",
+ "page": 25,
+ "term": "rationnel sur S",
+ "move": "Express invariance as agreement of the two pullbacks to the double overlap, which makes sense for any covering map.",
+ "guiding_question": "What is the choice-free form of 'invariant under all changes of the auxiliary choice', and when does it suffice for the object to exist without that choice?",
+ "situation": "Let S' → S be a morphism, let X be a scheme over S, and set X' = X ×_S S'. For field extensions, the classical problem is to decide when a divisor class on a variety over a larger field comes from a class over the smaller field. For separable extensions, one has a criterion based on invariance of the class under the Galois group. For purely inseparable extensions of height one, a different criterion uses a differential invariant of the class, which must vanish. Both criteria were proven separately and only for fields. The goal is a single test that, applied to an invertible sheaf on X', decides whether it arises from an invertible sheaf on X, without choosing any auxiliary data. One expects this test to be a notion P: a condition on the sheaf that guarantees the existence of a sheaf on X, unique up to isomorphism. A good P should recover both classical criteria and explain the first-order obstruction on the diagonal given by the Atiyah–Cartier class. What is missing is a formulation of P that is intrinsic, independent of rigidifying choices, and valid over an arbitrary base S.",
+ "forbidden_terms": [
+  "rational over S",
+  "rationnel sur S",
+  "rationnel",
+  "rational",
+  "descends",
+  "descent"
+ ],
+ "reference": "An invertible sheaf F' on X' = X ×_S S' is rational over S if its two pullbacks to X' ×_{S'} X' are isomorphic. In that case there is an invertible sheaf F on X whose pullback to X' is isomorphic to F', and F is unique up to isomorphism.",
+ "examples": [
+  "The pullback to X' of any invertible sheaf on X, since its pullbacks to X' ×_{S'} X' both come from the same sheaf on X.",
+  "For a finite Galois extension k'/k of fields and a line bundle on X_{k'} that is isomorphic to all its Galois conjugates.",
+  "For a purely inseparable extension k'/k of exponent one and a divisor class on X_{k'} whose differential invariant vanishes."
+ ],
+ "nonexamples": [
+  "For a separable quadratic extension k'/k, a line bundle on X_{k'} that is not isomorphic to its Galois conjugate.",
+  "For a purely inseparable extension k'/k of height one, a divisor class on X_{k'} whose differential invariant is nonzero."
+ ],
+ "old_notion": "Separate criteria: Galois invariance for separable extensions and vanishing of a differential invariant for height-one purely inseparable extensions, both stated only for fields.",
+ "leak": []
+}

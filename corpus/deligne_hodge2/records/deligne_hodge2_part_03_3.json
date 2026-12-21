@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge2_part_03#3",
+ "work": "deligne_hodge2",
+ "author": "deligne",
+ "group": "deligne_hodge2_part~1",
+ "page": 18,
+ "term": "suite spectrale d'hypercohomologie d'un complexe filtré",
+ "move": "Refine the notion of equivalence to respect the filtration, so that the whole approximation process becomes an invariant.",
+ "guiding_question": "What must an equivalence preserve so that not only the answer but the whole step-by-step computation is well defined?",
+ "situation": "A complex K, equipped with a decreasing filtration, is given together with a left exact functor T. Each graded piece Gr^p K carries derived values R^q T, and two model computations are known to work. The first is the Leray computation for a continuous map f, which pushes a complex of sheaves forward through the canonical filtration and recovers the cohomology of the total space from the derived images of the pieces. The second is the Hodge-to-de Rham computation, which filters the de Rham complex by stupid truncation and recovers the Hodge numbers in the proper smooth case. In both, a tower of pages, each computed from the previous one, converges to total cohomology. The goal is to build, functorially in K, such a tower for an arbitrary filtration, starting from the cohomology of the graded pieces and ending at the total derived cohomology of K. The obstacle is that replacing K by a quasi-isomorphic complex does not suffice. Changing the resolution used to compute the derived functors can alter the intermediate pages, so the final answer may be right while the steps are not canonical. What is missing is a notion P of equivalence between filtered complexes. P must be strong enough that the whole tower, not only its limit, is unchanged when one passes along such an equivalence, and it must respect the graded pieces. Without P, the degeneration results of later sections cannot be stated as strictness statements, and the recurrent filtration cannot be compared with the direct ones.",
+ "forbidden_terms": [
+  "hypercohomology",
+  "hypercohomologie",
+  "filtered complex",
+  "complexe filtré",
+  "spectral sequence",
+  "suite spectrale"
+ ],
+ "reference": "Given a filtered complex K and a functor T, choose a filtered quasi-isomorphism K → K' where K' is a filtered complex whose graded pieces Gr^p K' are T-acyclic. The spectral sequence E_1^{p,q} = R^q T(Gr^p K) ⇒ R^{p+q} T(K) computed from K' is independent of the choice of K' from E_1 onwards. It is called the hypercohomology spectral sequence of K.",
+ "examples": [
+  "The Hodge-to-de Rham sequence of a smooth proper complex variety, with K the de Rham complex under the stupid filtration and T the global sections functor.",
+  "The Leray sequence of a continuous map f: X → Y, with K a complex of sheaves on X under the canonical filtration and T = f_*.",
+  "The degree filtration on a bounded complex of injectives, with T = Γ(X, -) and each graded piece already T-acyclic.",
+  "A filtered complex with a single nonzero graded piece, with T any functor, where the sequence is trivially degenerate."
+ ],
+ "nonexamples": [
+  "The naive sequence of T(K) with the induced filtration, when T is not exact, since E_1 is then T(Gr^p K) and not R^q T(Gr^p K).",
+  "A sequence computed from a resolution K' that is only quasi-isomorphic to K and not filtered, so E_1 does not match the graded derived functors.",
+  "A sequence built from a filtered resolution whose graded pieces are not T-acyclic, so the page E_1 is not the derived functor of the graded pieces."
+ ],
+ "old_notion": "The sequence computed from a single fixed injective resolution of K, which depends on the choice of resolution.",
+ "leak": []
+}

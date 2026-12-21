@@ -1,0 +1,35 @@
+{
+ "id": "sga1_VI_02#7",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 147,
+ "term": "catégorie des sections cartésiennes Lim(F/E)",
+ "move": "Define a coherent family as a structure-preserving section of the projection.",
+ "guiding_question": "Can my compatible local data, with all their coherence conditions, be described as one section of a single projection?",
+ "situation": "Let E be a base category and F a category with a functor to E, so that each object x of E carries a fibre category over x, and each arrow u: y → x of E transports objects of the fibre over x to the fibre over y. Take a cover of a base by pieces and their overlaps. On each piece one has a family of objects in the fibres, and on each overlap one has isomorphisms relating the two restrictions, subject to a transitivity condition on triple overlaps. Such gluing data depend on the indexing of the cover and on chosen inverse images, so the bookkeeping changes with the shape of the cover. The aim is to build a single category whose objects are the coherent global assignments over the whole base, independent of any such choice, and to compare it with the iterated pullback of the fibre categories along the transport functors. What is missing is a notion P that makes the transition data determined by the total category alone, without auxiliary choices. One must show that the resulting category is functorial in F and recovers the gluing data on any cover.",
+ "forbidden_terms": [
+  "Lim(F/E)",
+  "cartesian section",
+  "cartesian sections",
+  "cartesian functor",
+  "sections cartésiennes",
+  "fibered category",
+  "fibred category",
+  "limit"
+ ],
+ "reference": "Lim(F/E) is the category whose objects are the E-functors s: E → F that are cartesian, i.e. sections of F over E sending every arrow of E to a cartesian arrow of F, and whose morphisms are natural transformations between such functors that are the identity over E. Equivalently, it is the category of cartesian sections of the functor F → E.",
+ "examples": [
+  "E a discrete category and F → E any functor: Lim(F/E) is the product of the fibre categories over the objects of E.",
+  "E the one-object category with only its identity arrow and F any category: Lim(F/E) is isomorphic to F.",
+  "F = E with the identity functor: Lim(F/E) has a single object, the identity functor, and only identity morphisms.",
+  "F = E × X → E for a groupoid X: Lim(F/E) is the category of functors E → X that send every arrow of E to an isomorphism."
+ ],
+ "nonexamples": [
+  "The category of all functors E → F over E with no condition on arrows: it is generally larger and contains sections that fail to send arrows to canonical lifts.",
+  "For E × X → E with X a general category, a functor E → X that sends some arrow to a non-invertible morphism: the induced section fails the required condition on that arrow.",
+  "The limit of the fibre categories along chosen transition functors, which depends on those choices and is not Lim(F/E) in general."
+ ],
+ "old_notion": "Descent or gluing data relative to a fixed cover: families of local objects with explicit transition isomorphisms satisfying cocycle conditions, defined only after choosing the cover and inverse images.",
+ "leak": []
+}

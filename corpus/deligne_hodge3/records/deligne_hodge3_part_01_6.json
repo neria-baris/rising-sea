@@ -1,0 +1,33 @@
+{
+ "id": "deligne_hodge3_part_01#6",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": "6",
+ "term": "objet simplicial (et k-tronqué) d'une catégorie",
+ "move": "Replace one object by a functor on the simplex category, so that an object together with all its overlaps becomes a single object with values in any category.",
+ "guiding_question": "If no single good object can replace my bad one, can a diagram of good objects, with its compatibilities, replace it?",
+ "situation": "A scheme X admits a single good cover or resolution X' → X, yet computing the cohomology of X from X' fails in general. One must also record the overlaps X' ×_X X', the higher overlaps X' ×_X X' ×_X X', and the maps between them. These overlaps are themselves singular and need replacing by simpler objects. The model example is the system of iterated fibre products of a covering map, which already carries the needed compatibilities. What one is trying to build is a hypercovering of a separated scheme, constructed inductively degree by degree, so that each stage is controlled by the stages before it. Missing is a notion P: a structure that packages overlaps of every order together with their maps, makes sense in an arbitrary category, and can be extended from a partial stage to a complete one. Without P, the inductive construction cannot proceed, and the goal of a smooth compactified model for each separated scheme remains out of reach.",
+ "forbidden_terms": [
+  "simplicial object",
+  "objet simplicial",
+  "simplicial",
+  "k-truncated",
+  "coskeleton",
+  "objet simplicial k-tronqué"
+ ],
+ "reference": "For a category C, a simplicial object of C is a functor X: Δ^op → C, where Δ is the simplicial category whose objects are the finite ordinals [n] = {0,...,n} and whose morphisms are order-preserving maps. A k-truncated simplicial object of C is a functor Δ_k^op → C, where Δ_k is the full subcategory of Δ on the objects [0],...,[k].",
+ "examples": [
+  "The nerve of a small category: the functor sending [n] to the set of composable n-chains of morphisms.",
+  "The Čech nerve of a covering morphism X' → X of schemes: [n] ↦ X' ×_X ... ×_X X' with n+1 factors.",
+  "A simplicial abelian group: a functor Δ^op → Ab, such as the normalized chains of a simplicial set.",
+  "A 1-truncated object: a functor Δ_1^op → Set given by two parallel maps X_1 ⇉ X_0 together with a degeneracy X_0 → X_1 satisfying the identities of Δ_1."
+ ],
+ "nonexamples": [
+  "A cosimplicial set: a functor Δ → Set, which reverses the direction of the face and degeneracy maps.",
+  "A reflexive graph given by two parallel maps X_1 ⇉ X_0 with no compatible degeneracy or higher data: it lacks the functoriality over Δ_1^op.",
+  "A chain complex of abelian groups: it has differentials but no coherent family of higher overlaps indexed by the ordinals."
+ ],
+ "old_notion": "A single Čech cover X' → X together with its first-order overlap X' ×_X X', which is insufficient for computing cohomology in general.",
+ "leak": []
+}

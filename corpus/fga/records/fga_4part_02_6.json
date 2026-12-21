@@ -1,0 +1,34 @@
+{
+ "id": "fga_4part_02#6",
+ "work": "fga",
+ "author": "grothendieck",
+ "group": "fga_4part",
+ "page": 16,
+ "term": "pré-schéma de Picard P(X/S)",
+ "move": "Redefine a classical parameter space as the object representing locally defined families over all bases, including infinitesimal ones.",
+ "guiding_question": "When a classical invariant disagrees with its predicted size, what structure did its definition discard, and which wider class of test families would keep it?",
+ "situation": "Let X be a scheme over a base S, and consider the assignment that sends each S-scheme T to the group of isomorphism classes of invertible sheaves on X_T, taken modulo those pulled back from T. Over an algebraically closed field, the classical object attached to such an assignment is a reduced variety. For a smooth projective curve it is the Jacobian, a group variety whose dimension equals the genus. For Igusa's surface, however, the tangent space predicted by first cohomology of the structure sheaf exceeds the dimension of the reduced variety, so the reduced picture discards information. One is trying to build a geometric object over S that keeps this nilpotent information, behaves correctly under base change, and has correct fibres over every base, including non-reduced ones. The classical theory does not settle whether such an object exists for a given X over S, and the existing constructions depend heavily on the base. What is missing is a notion P that replaces the reduced variety in this setting, together with a criterion for when a notion P exists and what its tangent space and dimension are.",
+ "forbidden_terms": [
+  "Picard",
+  "Picard pre-scheme",
+  "pré-schéma de Picard",
+  "P(X/S)",
+  "pré-schéma",
+  "prescheme",
+  "pre-scheme"
+ ],
+ "reference": "For a morphism X -> S, let F(T) be the group of isomorphism classes of invertible sheaves on X x_S T modulo those pulled back from T, for S-schemes T. If F is representable by an S-prescheme, the representing S-prescheme is called the Picard prescheme of X/S and denoted P(X/S).",
+ "examples": [
+  "The Jacobian J(C) of a smooth projective curve C over a field k with a rational point, as a group scheme over k.",
+  "The constant group scheme Z over S, which is the representing object when X is projective space P^n over S, since the quotient of Pic(P^n_T) by Pic(T) is Z.",
+  "The zero group over S, which is the representing object when X equals S, since every invertible sheaf on T is pulled back from T.",
+  "The Jacobian of a smooth projective curve over a non-closed field such as Q, viewed as a scheme over Q."
+ ],
+ "nonexamples": [
+  "The reduced subscheme underlying the Jacobian of a curve, which forgets nilpotent tangent directions and so fails on non-reduced test schemes.",
+  "The symmetric product Sym^d C of a curve C, which parametrizes effective divisors of degree d rather than invertible sheaves.",
+  "The Hilbert scheme of points of X over S, which classifies closed subschemes rather than invertible sheaves."
+ ],
+ "old_notion": "The reduced classical Jacobian or Picard variety over a field, which discards infinitesimal structure.",
+ "leak": []
+}

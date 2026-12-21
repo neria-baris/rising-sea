@@ -1,0 +1,34 @@
+{
+ "id": "sga4_1_IV_01#5",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_IV~1",
+ "page": 164,
+ "term": "topos classifiant 𝐵𝐺 d’un groupe discret",
+ "move": "Treat the category of representations of a symmetry object as a space in its own right.",
+ "guiding_question": "Does the category of objects with this symmetry satisfy the axioms of my category of spaces or sheaves, so that the general theory applies to it directly?",
+ "situation": "Let G be a discrete group. Consider a family of objects, each carrying a compatible symmetry indexed by the elements of G, where the symmetries combine according to the multiplication of G. The model example is the Galois theory of covering spaces: for a connected, locally simply connected space with fundamental group G, the fibres of its universal covering carry such a symmetry, and Galois correspondence governs their behaviour. Grothendieck's equivariant sheaves over a point give a related cohomology theory, but it has been developed separately and with its own arguments. A one-point space has only trivial open subsets, so the family of such objects has no nontrivial opens and cannot be realised as sheaves on any space. The aim is to find a notion P that the category of these objects can satisfy, so that it behaves like a category of spaces or sheaves and the general cohomology theory applies to it without modification. What is unknown is which intrinsic axioms the category must satisfy to have P, and whether equivariant cohomology then becomes a special case of the general theory.",
+ "forbidden_terms": [
+  "classifying topos",
+  "topos classifiant",
+  "BG",
+  "G-sets",
+  "G-ensembles",
+  "group action",
+  "topos"
+ ],
+ "reference": "For a discrete group G, the classifying topos BG is the category of sets X equipped with a left G-action, that is, a map G x X -> X with 1 acting as the identity and g(hx) = (gh)x, where morphisms are G-equivariant maps. It is a Grothendieck topos, equivalently the topos of presheaves on the one-object category whose morphisms are the elements of G.",
+ "examples": [
+  "A one-point set with the trivial action, which is the terminal object of BG.",
+  "The finite set G with left multiplication by G, the regular G-set.",
+  "The coset space G/H for a subgroup H, with G acting by left translation.",
+  "The fibre over a base point of the universal covering of a connected, locally simply connected space, with the fundamental group acting."
+ ],
+ "nonexamples": [
+  "A set with a map G x X -> X where the identity acts trivially but associativity fails.",
+  "A set with a partial map G x X -> X, defined only when the group element lies in a fixed proper subset of G.",
+  "The natural numbers with n acting by successor: a monoid action in which the elements have no inverses."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga1_VI_01#12",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VI",
+ "page": 138,
+ "term": "catégorie des E-foncteurs Hom_{E/-}(F,G)",
+ "move": "Upgrade the set of structure-preserving maps to an object of the same kind as the things mapped, carved out as the locus where the structure is preserved.",
+ "guiding_question": "Do the maps I am counting have maps between them that my classification needs to remember?",
+ "situation": "Let E be a base category and consider categories equipped with a functor to E, the simplest case being E itself with the identity. Known: for any two categories there is an ordinary functor category, and for E the point category it recovers the classical notion. A descent problem asks to glue local data over a covering of E: each piece carries an object, and overlaps carry identifications that must be compatible. Gluing determines objects only up to isomorphism, so the answer to such a problem cannot be a set of maps with no structure between them; it must be a category whose morphisms record how the local pieces are identified. The model example is the case where the source is E itself: one expects a category of sections of a fibre space together with their isomorphisms. The target is a construction from two categories over E that is functorial under base change and whose maps into any test category H are controlled by a universal formula. What is missing is a notion P that turns a pair of categories over E into a category of such maps, compatible with composition and base change, with the correct morphisms between them.",
+ "forbidden_terms": [
+  "Hom_{E/-}(F,G)",
+  "E-foncteur",
+  "E-functor",
+  "E-homomorphism",
+  "relative Hom",
+  "internal Hom"
+ ],
+ "reference": "For categories F and G over E, Hom_{E/-}(F,G) is the category whose objects are the functors F to G commuting strictly with the structure functors to E, and whose morphisms are the natural transformations between such functors whose components lie over the identity of E. It is the full subcategory of the ordinary functor category Hom(F,G) on these objects and morphisms.",
+ "examples": [
+  "E the point category: Hom_{E/-}(F,G) is the ordinary functor category Fun(F,G) with its natural transformations.",
+  "F = E and G a fibred category over E: objects are sections of G with morphisms the fibrewise isomorphisms between sections.",
+  "F = E and G = E x K for a category K: the category of functors E to K with natural transformations, i.e. Fun(E,K).",
+  "F = G = E: the identity functor is the only object, and its endomorphisms are the identity."
+ ],
+ "nonexamples": [
+  "An ordinary functor F to G that does not commute with the structure functors to E: it is a morphism of Hom(F,G) but not an object of the category.",
+  "A natural transformation whose components move to a different fibre over E: an ordinary morphism in Fun(F,G) that is not a morphism of the category.",
+  "The full ordinary functor category Hom(F,G) when F and G map to different bases: its objects need not lie over E."
+ ],
+ "old_notion": "the bare set of functors F to G commuting with the structure functors to E, with no morphisms between them",
+ "leak": []
+}

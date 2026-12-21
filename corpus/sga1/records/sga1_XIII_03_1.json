@@ -1,0 +1,34 @@
+{
+ "id": "sga1_XIII_03#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_XIII~1",
+ "page": 291,
+ "term": "modérément ramifiée (algèbre étale sur R)",
+ "move": "Define a mildness condition on an object through the order of the local symmetry group of its Galois closure, so that it is automatically closed under the algebraic operations on objects.",
+ "guiding_question": "How should I phrase 'no bad behaviour' so that it is closed under every operation I will apply, and reduces to a simple numerical test after localizing?",
+ "situation": "Let R be a strictly henselian discrete valuation ring with fraction field K, and let the residue characteristic be p. We study finite étale K-algebras, meaning finite products of fields, and we want to build a Galois category of such algebras over a base that may be a family over a regular scheme. The basic examples are the covers obtained by adjoining roots of a uniformizer π, such as K(π^{1/n}) for various integers n. These are the algebraic counterparts of the covers z ↦ z^n of a punctured disc, and over a strictly henselian base they account for all finite extensions in characteristic zero. To glue torsors along a divisor, we need a class of algebras closed under subalgebras, tensor products, base extension and descent. The older theory of extensions of discrete valuation rings, which treats single field extensions with separable residue extension, does not yield such a class once the residue fields are function fields that may be imperfect and the objects are arbitrary étale algebras rather than single Galois extensions. What is missing is a notion P, defined by local data that does not depend on the chosen presentation of the algebra, which singles out the algebras to which base change applies and which reduces to a simple numerical test after strict localization. Determine such a notion P and verify that it is stable under the operations above.",
+ "forbidden_terms": [
+  "tamely ramified",
+  "tame",
+  "modérément ramifiée",
+  "ramified",
+  "inertia group",
+  "Galois closure",
+  "ramifiée"
+ ],
+ "reference": "A finite étale K-algebra L, written as a product of fields L_i, is tamely ramified over R if, for each i, the Galois closure L'_i of L_i over K has inertia groups over R whose orders are prime to the residue characteristic p of R. Equivalently, every inertia group of L'_i over K has order prime to p.",
+ "examples": [
+  "K(π^{1/n}) with n prime to p, over a strictly henselian R that contains the needed roots of unity, e.g. n = 3 with p = 5.",
+  "An unramified finite extension of K of any degree m, whose inertia group is trivial.",
+  "K × K(π^{1/3}) with p ≠ 3, a product in which each factor satisfies the condition separately.",
+  "K(π^{1/6}) with p = 5, whose Galois closure is cyclic of order 6, prime to 5."
+ ],
+ "nonexamples": [
+  "K(π^{1/p}), whose Galois closure has inertia group of order p, the residue characteristic.",
+  "K(π^{1/2}) with p = 2, whose inertia group has order 2, divisible by p.",
+  "An Artin-Schreier extension K(y) with y^p - y = 1/π, whose inertia group is a nontrivial p-group."
+ ],
+ "old_notion": "The older condition for single field extensions with separable residue extension (Exp. X §3 and Serre's local theory), which does not handle arbitrary étale algebras or imperfect residue fields.",
+ "leak": []
+}

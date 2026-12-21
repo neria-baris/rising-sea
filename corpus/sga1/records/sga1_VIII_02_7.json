@@ -1,0 +1,34 @@
+{
+ "id": "sga1_VIII_02#7",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_VIII",
+ "page": 181,
+ "term": "morphisme de F-descente (morphisme de descente dans Sch)",
+ "move": "Split an expected equivalence into full faithfulness and essential surjectivity, and give the robust half its own name.",
+ "guiding_question": "If the full reconstruction theorem is false, which part (comparing objects rather than building them) is still true and already useful?",
+ "situation": "A base scheme S is given, together with a morphism of schemes S′ → S. For S-preschemes X and Y, one has their base changes X′ and Y′ to S′, and further base changes to S″ = S′ ×_S S′, and one wants to compare Hom_S(X, Y) with the maps computed after base change. The model example is a map of varieties defined locally on an open cover, or over a field extension where it is invariant under a Galois group. In each case the map is assembled from local data that must agree on overlaps. The target is a theorem that, for a class of arrows S′ → S, properties of morphisms of preschemes (first isomorphisms, then open and closed immersions) can be tested after base change. That test works only if the comparison of maps over S is strong enough to be read off from the base changes. For general schemes, assembling objects from local data is not always possible, so one cannot demand that every such datum come from a global one. Some arrows S′ → S are known to behave well for this comparison, but the notion P that singles them out is missing, and so is a precise statement of which part of the comparison survives for general schemes. Identify a notion P on arrows S′ → S under which the comparison of maps over S can be recovered from base changes.",
+ "forbidden_terms": [
+  "morphisme de F-descente",
+  "morphisme de descente",
+  "F-descent",
+  "descent morphism",
+  "descent",
+  "descente",
+  "faithfully flat",
+  "fidèlement plat"
+ ],
+ "reference": "A morphism g: S′ → S is an F-descent morphism (a descent morphism in Sch) if, for all S-preschemes X and Y, the sequence Hom_S(X, Y) → Hom_{S′}(X′, Y′) ⇉ Hom_{S″}(X″, Y″) is exact, where primes denote base change along g and S″ = S′ ×_S S′; that is, Hom_S(X, Y) is the equalizer of the two pullback maps. Every faithfully flat quasi-compact morphism g is an F-descent morphism (Grothendieck, SGA 1, exposé VIII; EGA IV).",
+ "examples": [
+  "The identity morphism S → S of any scheme S.",
+  "Spec(L) → Spec(K) for a finite field extension L/K.",
+  "Spec(R[x]) → Spec(R), a free, hence faithfully flat, quasi-compact ring extension.",
+  "The fold map S ⊔ S → S of a scheme S, which is finite, flat and surjective."
+ ],
+ "nonexamples": [
+  "The empty scheme ∅ → S for nonempty S: it is not surjective, and Hom_∅ is a single point, so two distinct endomorphisms of S ⊔ S over S cannot be separated.",
+  "An open immersion U → S with U a dense proper open (for example, the line minus the origin into the affine line), for which the doubled line S ⊔_U S gives two distinct maps S → Y over S that agree on U."
+ ],
+ "old_notion": "Effective descent morphism: a morphism for which the base change functor on objects is an equivalence onto descent data, so that objects must also glue; this fails for general schemes.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "deligne_weil2_part_03#15",
+ "work": "deligne_weil2",
+ "author": "deligne",
+ "group": "deligne_weil2_part~1",
+ "page": 23,
+ "term": "poids déterminantiels",
+ "move": "Replace an inaccessible per-element invariant by its average, read from a rank-one shadow that is already understood.",
+ "guiding_question": "What averaged version of my unknown quantity is computable from a one-dimensional shadow, and can positivity and tensor powers turn the average into a pointwise bound?",
+ "situation": "We study a smooth ℓ-adic sheaf F of arbitrary rank on a variety over a finite field, and we want to control the absolute values of its Frobenius eigenvalues at closed points. For rank-one sheaves the picture is complete: by class field theory type finiteness the geometric character has finite order, so the sheaf is a constant twist of a finite character and is pure. In higher rank, individual eigenvalues are uncontrolled. Yet convergence of the associated L-functions requires a bound on second cohomology, and therefore on the size of tensor constructions built from F. The goal is to build a notion P that assigns to each smooth sheaf a finite list of numbers, available without assuming purity, which would serve as a stepping stone to proving purity for a restricted class of sheaves. What is missing is a notion P that is computable from simpler data attached to F, behaves predictably under tensor and exterior powers, and yields pointwise bounds after a positivity argument.",
+ "forbidden_terms": [
+  "determinantal weights",
+  "poids déterminantiels",
+  "determinantal",
+  "determinant",
+  "weights",
+  "poids",
+  "det"
+ ],
+ "reference": "For a smooth sheaf F on a variety over a finite field, let G be an irreducible constituent of F of rank d. The determinantal weights of F are the numbers w/d, where w ranges over the ℓ-weights of the rank-one sheaf det G, taken over all irreducible constituents G. Each number is normalized by the rank of its constituent, so the notion requires no purity hypothesis on F.",
+ "examples": [
+  "A rank-one smooth sheaf of ℓ-weight w: its only constituent is itself with d = 1, so the value is w.",
+  "An irreducible pure rank-2 sheaf whose determinant has ℓ-weight 2a: the value is a.",
+  "An irreducible rank-3 sheaf whose determinant has ℓ-weight 0: the value is 0.",
+  "The constant sheaf Q_ℓ twisted by a rank-one Tate twist of weight 2k: the value is 2k."
+ ],
+ "nonexamples": [
+  "A rank-2 irreducible sheaf whose determinant has ℓ-weight 2a, listed as 2a with no division by the rank.",
+  "The list of Frobenius eigenvalues of a higher-rank sheaf taken directly, with no averaging over constituents.",
+  "A sheaf whose determinant has no defined ℓ-weight, since the notion requires one for each constituent."
+ ],
+ "old_notion": "Pointwise ℓ-weights of the sheaf itself, which require purity to be known in advance.",
+ "leak": []
+}

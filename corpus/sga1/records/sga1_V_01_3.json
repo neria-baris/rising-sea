@@ -1,0 +1,32 @@
+{
+ "id": "sga1_V_01#3",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_V",
+ "page": 108,
+ "term": "groupe de décomposition",
+ "move": "Localize a global symmetry at a point by keeping only the symmetries that fix that point.",
+ "guiding_question": "Which part of the global symmetry is actually visible at the point where my property has to be checked?",
+ "situation": "A finite group G acts on a scheme X, and Y = X/G is the quotient. The quotient map is finite, and the global action is well understood, but the question being asked is local. The model example is Dedekind–Hilbert ramification theory for a Galois extension of number fields, where the global symmetry group splits into finer pieces at each prime lying above a fixed prime. One is trying to prove that the quotient map X -> Y, and the intermediate quotients X/H for subgroups H of G, are étale at the points where a given property must be checked. The obstacle is that the global group does not describe what happens at a single point: only some of its symmetries act on the local ring and residue field at that point. What is missing is a notion P that assigns to each point a subgroup of G, determined by that point, which captures exactly which global symmetries are visible there. With such a notion one could compare X/H with Y locally and reduce étaleness to a statement about residue fields.",
+ "forbidden_terms": [
+  "decomposition group",
+  "groupe de décomposition",
+  "decomposition",
+  "stabilizer",
+  "stabilisateur",
+  "Gd(x)"
+ ],
+ "reference": "Let G be a finite group acting on a scheme X, and let x be a point of X. The decomposition group of x is the stabilizer G_d(x) = {g in G : g(x) = x}. Each element of G_d(x) induces an automorphism of the residue field k(x), giving a homomorphism G_d(x) -> Aut(k(x)/k(image of x)).",
+ "examples": [
+  "Z/2 acting on A^1 by x -> -x over a field of characteristic not 2, at the point x = 0: the whole group Z/2 fixes the point.",
+  "Q(i)/Q with group Z/2, at a prime above 5 (which splits): the group at that prime is trivial.",
+  "Q(i)/Q with group Z/2, at the prime 2 (ramified, the unique prime above 2): the group is all of Z/2.",
+  "Z/2 acting freely on a scheme: every point has trivial group."
+ ],
+ "nonexamples": [
+  "The full group Z/2 assigned to the generic point of A^1 under x -> -x: the generic point has trivial stabilizer, so the full group is not the answer there.",
+  "The subgroup {1, sigma} of Z/2 assigned to a nonzero point of A^1 under x -> -x: that point has trivial stabilizer, not the whole subgroup."
+ ],
+ "old_notion": "The global group G acting on X, used in place of a point-local subgroup.",
+ "leak": []
+}

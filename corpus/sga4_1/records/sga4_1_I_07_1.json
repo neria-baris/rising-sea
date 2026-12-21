@@ -1,0 +1,32 @@
+{
+ "id": "sga4_1_I_07#1",
+ "work": "sga4_1",
+ "author": "grothendieck",
+ "group": "sga4_1_I~2",
+ "page": 53,
+ "term": "admissible pour C",
+ "move": "Turn the question of whether a canonical comparison between two orders of construction is surjective into a named property of the parameter over which it is formed.",
+ "guiding_question": "Is a diagram of completed objects the same as a completion of diagrams, and for which diagram shapes?",
+ "situation": "Let C be a category and Ind(C) its ind-completion, whose objects are formal filtered colimits of objects of C. Diagrams J → Ind(C) arise naturally: a morphism between direct systems of finite sets or finitely presented modules is one, and so is any finite diagram of such objects. Each object of such a diagram carries its own index category, and each arrow is only a compatible family across these indices. Known results describe single morphisms and show that for finite index shapes J the comparison between the two orders of construction is fully faithful. What remains open is which index shapes J allow every diagram of shape J in Ind(C) to be described one stage at a time, with all arrows and relations holding together at a single stage. One is trying to prove a criterion that decides when a given diagram admits such a description, and to find the index shapes for which that criterion always applies. The missing ingredient is a notion P that singles out exactly these shapes J relative to C. Without P, one cannot tell whether a given diagram of completed objects comes from a diagram in C, nor state the representability criterion.",
+ "forbidden_terms": [
+  "admissible",
+  "admissibility",
+  "admissible pour C",
+  "indexical representation",
+  "représentation indicielle",
+  "indicielle"
+ ],
+ "reference": "A small category J is admissible for C if every functor φ: J → Ind(C) admits an indexical representation, meaning there exist a filtered essentially small category I and a functor ψ: I → Fun(J, C) such that φ is isomorphic to the colimit of ψ over I, computed in Fun(J, Ind(C)).",
+ "examples": [
+  "The one-object category, since every object of Ind(C) is a filtered colimit of objects of C.",
+  "The empty category, since its unique functor into Ind(C) is represented by the empty functor over a point.",
+  "The two-object discrete category, since two objects of Ind(C) have independent representations whose product of indices is again filtered.",
+  "The arrow category with one non-identity morphism, since every morphism of Ind(C) is represented by a morphism between filtered systems."
+ ],
+ "nonexamples": [
+  "The category of all sets, which is large and so fails the smallness requirement.",
+  "A discrete category indexed by a proper class, which is not small and is excluded by hypothesis."
+ ],
+ "old_notion": "",
+ "leak": []
+}

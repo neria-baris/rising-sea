@@ -1,0 +1,35 @@
+{
+ "id": "arxiv_2610.04382_part_01#8",
+ "work": "arxiv_2610.04382",
+ "author": "grothendieck",
+ "group": "arxiv_2610.04382_part",
+ "page": 6,
+ "term": "Nielsen class and NC(f)",
+ "move": "Count equivalence classes of solutions, not solutions.",
+ "guiding_question": "What is the coarsest grouping of my solutions whose groups survive deformation?",
+ "situation": "Let f be a homeomorphism of a closed orientable surface of genus at least two. One studies the fixed points of f, the solutions of f(x) = x, which are finite for a generic map. Each fixed point is an individual solution, and a small perturbation of f can create, destroy, or multiply such solutions, so the raw number of fixed points is not invariant under deformation. In a model case, certain fixed points behave identically under every admissible deformation and should be counted once rather than separately. The aim is to build a notion P that partitions the fixed points of f into groups whose number is invariant under homotopy of f and gives a lower bound on the number of fixed points of any map homotopic to f. What is missing is a precise rule, built from paths on the surface and their behaviour under f, that decides when two fixed points belong to the same group, together with a proof that the resulting count is an invariant.",
+ "forbidden_terms": [
+  "Nielsen class",
+  "Nielsen classes",
+  "Nielsen equivalence",
+  "NC(f)",
+  "classe de Nielsen",
+  "classes de Nielsen",
+  "Nielsen",
+  "Reidemeister"
+ ],
+ "reference": "Two fixed points x and y of f are equivalent if there is a path gamma from x to y such that gamma is homotopic relative to its endpoints to the path f∘gamma, which also runs from x to y. The equivalence class of a fixed point x is called its Nielsen class, and NC(f) denotes the set of Nielsen classes of f.",
+ "examples": [
+  "The affine map of the torus R^2/Z^2 given by the matrix [[2,1],[1,1]] has exactly one fixed point, which forms one class.",
+  "The affine map of the torus given by the matrix [[3,1],[2,1]] has two fixed points, and each forms its own class, so NC(f) has two elements.",
+  "A constant map of the surface to a point p has the fixed point p alone when restricted to fixed points of a degree-zero map sending everything to p, and the single point forms one class.",
+  "A map of the torus given by an affine matrix A with det(I - A) = d has |d| fixed points, each in a separate class, so the number of classes equals |d|."
+ ],
+ "nonexamples": [
+  "Two fixed points joined by a path gamma that is freely homotopic to f∘gamma but not homotopic to it relative to the endpoints.",
+  "Two fixed points that lie in the same connected component of a fixed-point set, when no path between them satisfies the endpoint-homotopy condition.",
+  "Two fixed points that carry the same local index but are separated by a path whose image under f does not return to the same endpoint pattern."
+ ],
+ "old_notion": "The Lefschetz number, which sums the signed indices of all fixed points without grouping them into invariant classes.",
+ "leak": []
+}

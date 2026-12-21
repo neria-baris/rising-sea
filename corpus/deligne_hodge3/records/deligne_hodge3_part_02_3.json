@@ -1,0 +1,32 @@
+{
+ "id": "deligne_hodge3_part_02#3",
+ "work": "deligne_hodge3",
+ "author": "deligne",
+ "group": "deligne_hodge3_part~1",
+ "page": 11,
+ "term": "descente cohomologique (a : X. → S)",
+ "move": "Define a class of replacements by the property one wants from them (the adjunction map is an isomorphism), not by how they are constructed.",
+ "guiding_question": "What single property of my standard approximation do I actually use, and what else has it?",
+ "situation": "Let S be a scheme and let X_• → S be an augmented simplicial scheme obtained by resolving a proper surjection X_0 → S, with each term X_n smooth over the base. Its augmentation is proper and surjective, so the classical tools apply termwise. For a covering of S by open subsets, or by locally finite closed subsets, the Čech nerve computes the cohomology of S. In the model case of two lines meeting at a point, Mayer–Vietoris recovers the cohomology of the union from the two pieces and their intersection. One would like the same conclusion for the simplicial replacement X_•: its cohomology, with coefficients pulled back from S, should agree with the cohomology of S itself. Known results give this for coverings, but a resolution is neither an open nor a closed covering. No criterion for the simplicial object has been formulated that avoids reference to how it was built from S. What is missing is a notion P on augmented simplicial spaces over S, phrased intrinsically, that holds for the smooth replacement, forces the comparison of cohomology on the nerve, and can be checked from the maps alone.",
+ "forbidden_terms": [
+  "cohomological descent",
+  "descente cohomologique",
+  "descent",
+  "descente",
+  "cohomological descent condition"
+ ],
+ "reference": "An augmented simplicial space a: X_• → S is of cohomological descent if, for every bounded below complex K of abelian sheaves on S, the adjunction map K → Ra_*a^*K is an isomorphism in the derived category, where Ra_* is the total derived direct image along the simplicial system. It suffices to check this for abelian sheaves F, so that F → Ra_*a^*F is an isomorphism for every abelian sheaf F on S.",
+ "examples": [
+  "The Čech nerve of an open covering U → S of a topological space S, which computes cohomology by the Mayer–Vietoris argument.",
+  "The Čech nerve of a proper surjective morphism Y → S of schemes, with the étale or Zariski topology on S.",
+  "The smooth proper hypercover of S obtained by iterated resolution of a proper surjection, with each term smooth over S.",
+  "The constant augmented simplicial space in which every X_n is S itself and a is the identity in each degree."
+ ],
+ "nonexamples": [
+  "The Čech nerve of an open subset U ⊂ S that is not all of S, since the augmentation is not surjective and cohomology of S is not recovered.",
+  "The augmented simplicial space with X_0 a single point mapping to a line S, since the augmentation is not surjective and the nerve misses most of S.",
+  "The Čech nerve of two disjoint closed subsets of the real line whose union is not the whole line, again failing surjectivity."
+ ],
+ "old_notion": "Čech descent for open or closed coverings, in which the cohomology of S is computed directly on the nerve of the covering.",
+ "leak": []
+}

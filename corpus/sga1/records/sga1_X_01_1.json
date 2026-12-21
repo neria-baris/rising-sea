@@ -1,0 +1,32 @@
+{
+ "id": "sga1_X_01#1",
+ "work": "sga1",
+ "author": "grothendieck",
+ "group": "sga1_X",
+ "page": 217,
+ "term": "préschéma séparable sur un corps k",
+ "move": "Take a property that is not preserved under change of ground field and require it to hold after every such change.",
+ "guiding_question": "Which property in my argument is destroyed when I enlarge the ground over which I work, and what happens if I require it to hold after every enlargement?",
+ "situation": "Let f: X → Y be a proper flat morphism whose fibres are finite over a base that may not be perfect. Stein factorization should turn f into a finite morphism X' → Y that is an étale cover of Y, and this would supply the key input to a homotopy exact sequence. The difficulty is that the residue fields of points of Y can be imperfect, and the argument must enlarge the residue field of a point before it can use the hypothesis on the fibre. Take a finite algebra k(a^{1/p}) over a field k of characteristic p, with a not a p-th power. This algebra looks harmless over k, but after base change to a larger field K containing a^{1/p}, it acquires nilpotent elements, so it misbehaves exactly when the ground field grows. The goal is to find a notion P on fibres that holds in the situation of f and survives every enlargement of the ground field. P should reduce to the familiar condition over a perfect field and pass to any étale neighbourhood of a point. Under P, the H^0 of each fibre should split into copies of the residue field, so that Stein factorization gives an étale cover. What is missing is a formulation of P that can be checked on the fibre, stays valid after all extensions of the ground field, and is preserved under composition with étale morphisms.",
+ "forbidden_terms": [
+  "préschéma séparable",
+  "separable scheme",
+  "séparable",
+  "separable",
+  "séparable sur k",
+  "separable over k"
+ ],
+ "reference": "A scheme X over a field k is separable if, for every field extension K of k, the base change X ⊗_k K is reduced. Reducedness of X alone is not enough, because it need not persist after extending the ground field.",
+ "examples": [
+  "Spec k' for a finite separable field extension k'/k, such as Spec Q(√2) over Q.",
+  "The affine line A^1_k over any field k, whose base changes are all reduced.",
+  "Spec k(t) over k, the function field of the affine line, since k(t) ⊗_k K is reduced for every K.",
+  "Spec of a finite field extension of Q, since every field extension of Q is separable."
+ ],
+ "nonexamples": [
+  "Spec k(a^{1/p}) over k in characteristic p with a not a p-th power: reduced over k but not after extending to a field containing a^{1/p}.",
+  "Spec k[ε]/(ε²) over any field k: nonreduced already over k."
+ ],
+ "old_notion": "Reducedness of X over k, which is not stable under extension of the ground field.",
+ "leak": []
+}

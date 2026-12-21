@@ -1,0 +1,292 @@
+{
+ "moves": [
+  {
+   "name": "Turn the datum into a map or a universal object",
+   "trigger": "A datum is given by element-level rules or as a family of instances (operators, relations between maps), so general machinery for objects and morphisms cannot act on it. Basis: shown for the reformulations; the need for a form that can later be derived is inferred.",
+   "guiding_question": "Which ordinary maps into or out of which single object are exactly the data I care about?",
+   "template": "A datum defined by formulas or existence of witnesses -> an auxiliary object (thickening, representing object, interval) such that the datum is a morphism involving it.",
+   "how": "A derivation becomes a map into the trivial square-zero enlargement. All derivations factor through one module of differentials, which therefore commutes with colimits for free. A homotopy becomes a map out of a cylinder or into a path object. A universal derivation is stored in an algebra with two canonical sections. The later comparisons (localization theorem, connecting map, adjunction for the derived invariant) then follow formally.",
+   "modern_lens": "Corepresentability. Derivations are maps into abelian objects over B, and the representing object is derived abelianization. In a higher-categorical setting cylinders and path objects are tensoring and cotensoring by an interval.",
+   "evidence": [
+    "illusie_1_II_01#1",
+    "illusie_1_II_01#2",
+    "illusie_1_III_03#2",
+    "illusie_1_IV_07#1"
+   ]
+  },
+  {
+   "name": "Derive by canonical good resolutions",
+   "trigger": "A construction is correct on a special class of objects (free, flat, injective) but loses exactness or invariance elsewhere. Basis: shown (special-case exactness, failure of invariance); inferred that this is what prompted the resolution.",
+   "guiding_question": "On which objects is my construction already right, and can every object be functorially replaced by them?",
+   "template": "Partly exact operation + class of objects where it behaves -> the operation applied to resolutions by that class, invariant by construction.",
+   "how": "Differentials applied level by level to a standard free resolution give the cotangent complex. Resolving a composite as a tower of free steps turns a one-sided exact sequence into a genuine short exact one, hence a transitivity triangle with no smoothness hypothesis. The same recipe with pieces that are flat or of injective type derives tensor, Hom and pullback on filtered complexes, and keeps them compatible with taking graded pieces. One class of resolutions serves several operations.",
+   "modern_lens": "Left Kan extension from polynomial or free generators (animation), and cofibrant or fibrant replacement.",
+   "evidence": [
+    "illusie_1_II_02#1",
+    "illusie_1_II_03#2",
+    "illusie_1_V_04#3",
+    "illusie_1_V_04#4",
+    "illusie_1_V_05#5"
+   ]
+  },
+  {
+   "name": "Compute on representatives where the naive answer is correct",
+   "trigger": "The localized or abstract category has the right objects, but its maps or quotients cannot be written down, or the naive operation is not invariant. Basis: shown; the motive of computability is partly inferred.",
+   "guiding_question": "Which representatives make the naive computation give the true answer, and can any object be replaced by one without changing its class?",
+   "template": "Abstract quotient or localization -> a subclass or functorial replacement of representatives (fibrant, injective, embedded in a trivial object) with explicit formulas.",
+   "how": "Kan objects are isolated as those for which pullback preserves equivalences, so maps become explicit fractions and Ext becomes a limit over coverings. A quotient is made invariant by first embedding the source in a contractible object and then taking an ordinary pushout. A map is replaced by a monomorphism through its mapping cylinder. Injective-type filtered objects make Hom commute with graded pieces.",
+   "modern_lens": "Fibrant and cofibrant objects, categories of fibrant objects, homotopy pushouts, the hypercovering theorem.",
+   "evidence": [
+    "illusie_1_IV_07#11",
+    "illusie_1_IV_08#1",
+    "illusie_1_IV_08#2",
+    "illusie_1_IV_10#1",
+    "illusie_1_IV_07#4",
+    "illusie_1_V_03#2"
+   ]
+  },
+  {
+   "name": "Make it canonical so that generality costs nothing",
+   "trigger": "A construction depends on choices (generators, resolutions, patches) that do not glue or do not transport to a general setting. Basis: inferred; the compatibility with pullback that resolves it is shown.",
+   "guiding_question": "Which choice stops my construction from being functorial, and is there a bulkier choice-free version that commutes with restriction?",
+   "template": "Choice-dependent local construction -> canonical construction commuting with pullback, applied directly to the global data with no patching.",
+   "how": "Because the standard resolution commutes with inverse image, a morphism of spaces is treated as one map of rings on the source. The cotangent complex, its functoriality and transitivity, and later the characteristic classes then globalize by rereading. A Koszul complex written on chosen generators is replaced by one that depends only on a linear map and visibly commutes with base change.",
+   "modern_lens": "Functorial constructions satisfy descent. Generality over arbitrary ringed topoi later carried the theory to equivariant settings and, after repairs to functoriality, to stacks.",
+   "evidence": [
+    "illusie_1_II_03#1",
+    "illusie_1_V_10#1",
+    "illusie_1_III_07#1",
+    "illusie_1_II_03#3"
+   ]
+  },
+  {
+   "name": "Change the universe so the complicated thing is ordinary",
+   "trigger": "The theory must now handle objects with an extra direction or variation (simplicial, graded, relative, over a morphism), and rebuilding it looks necessary. Basis: shown, and stated as essentially trivial in the graded case.",
+   "guiding_question": "In which ambient category is my decorated or relative object just a plain object, to which the existing theorems already apply?",
+   "template": "Family, decorated object or arrow of objects -> a single ordinary object in a larger ambient that satisfies the same axioms.",
+   "how": "A simplicial ring is a ring in the topos of simplicial sheaves, so the cotangent complex and module theory extend to the objects the proofs themselves produce. Graded sheaves are sheaves in a product topos, and graded simplicial objects follow because the two indices commute. A morphism of topoi becomes a glued topos, which makes relative cohomology an absolute one. The constant case is recovered as the trivial family.",
+   "modern_lens": "Diagram and equivariant topoi, Artin gluing, animated rings.",
+   "evidence": [
+    "illusie_1_II_02#2",
+    "illusie_1_IV_08#7",
+    "illusie_1_IV_08#8",
+    "illusie_1_IV_01#2",
+    "illusie_1_IV_01#8",
+    "illusie_1_III_08#4"
+   ]
+  },
+  {
+   "name": "Find the minimal formal input and rerun the construction",
+   "trigger": "A neighbouring setting is not covered by the existing theorem (it is not abelian, or has a new algebraic structure) but looks formally similar. Basis: inferred for the question; the reuse is shown or stated.",
+   "guiding_question": "Which exact property did each step of my construction use, and does the new setting have it?",
+   "template": "Existing construction + new setting -> list of formal inputs (adjunction, additivity, enough resolutions), verified or supplied by hand -> the construction verbatim.",
+   "how": "A free-forgetful adjunction for graded algebras regenerates standard resolutions and hence a graded cotangent complex. The homotopy category needs only additivity, so it applies to filtered objects, and only the acyclic class has to be specified anew. Direct images are obtained by paraphrasing the construction of global sections.",
+   "modern_lens": "Theories for algebras over a monad, dg categories and their quotients.",
+   "evidence": [
+    "illusie_1_IV_01#4",
+    "illusie_1_V_02#2",
+    "illusie_1_V_05#4",
+    "illusie_1_V_03#1"
+   ]
+  },
+  {
+   "name": "Test structured notions on underlying objects or elementary pieces",
+   "trigger": "Objects carry extra structure, and a notion (equivalence, fibration, goodness, finiteness) is needed that has no intrinsic formulation there or must be compatible with decomposition. Basis: shown and stated.",
+   "guiding_question": "On which forgotten or decomposed object is the notion already understood, and do the candidate tests agree?",
+   "template": "Notion on simple objects + forgetful functor or decomposition into pieces -> the notion on structured objects, with a check that equivalent tests coincide.",
+   "how": "Equivalences and fibrations of simplicial modules and algebras are those of the underlying sheaves. Graded equivalences can be tested after forgetting or weight by weight. Filtered equivalences, flatness, injectivity and perfectness are tested on graded pieces, so proofs about filtered objects reduce in a few lines to known ones. The choice matters: a condition on the underlying filtered complex would not control its pieces.",
+   "modern_lens": "Transferred model structures; joint conservativity of associated graded on finitely filtered objects; dualizability tested through a symmetric monoidal functor.",
+   "evidence": [
+    "illusie_1_IV_09#5",
+    "illusie_1_IV_09#4",
+    "illusie_1_IV_01#9",
+    "illusie_1_V_01#8",
+    "illusie_1_V_03#4",
+    "illusie_1_V_06#2"
+   ]
+  },
+  {
+   "name": "Carry the structure, not its shadow, and only then localize",
+   "trigger": "A later construction (additivity of traces, functorial cones, gluing) fails because a quotient category kept only an image of the data, such as triangles or pairs without coherent maps. Basis: stated (additivity not reachable by the earlier method; comparison functor conservative but not an equivalence).",
+   "guiding_question": "What did I discard on passing to equivalence classes that my next construction needs, and can I localize the richer diagrams instead?",
+   "template": "Lossy relation between objects in a localized category -> one category of concrete diagrams or filtered objects, localized only at piecewise equivalences, with a forgetful functor back.",
+   "how": "Short exact sequences localized termwise (true triangles) replace bare triangles. Finitely filtered complexes with a filtered derived category replace true triangles, and every operation including homotopies is required to respect the filtration. This yields the additivity of traces and Whitney formula that was not evident before. A category of triples with a comparison map shows the same loss: the functor from the glued derived category is conservative but not faithful.",
+   "modern_lens": "Stable ∞-categories make cones functorial. Filtered objects with symmetric monoidal associated graded give trace additivity formally.",
+   "evidence": [
+    "illusie_1_IV_11#2",
+    "illusie_1_V_01#3",
+    "illusie_1_V_01#4",
+    "illusie_1_V_02#1",
+    "illusie_1_III_09#5"
+   ]
+  },
+  {
+   "name": "Fuse two kinds of data into one weighted object",
+   "trigger": "A problem about an object acting on another (ring and module, map between extensions) is not covered by a theory that handles only one kind of object. Basis: stated for the idealization trick; inferred that the weights are there to stop the two parts mixing.",
+   "guiding_question": "Which already solved structure has my pair as its low-degree parts, and what label must I keep so as to separate them again?",
+   "template": "Two-sorted problem -> one structure with weights encoding the sorts -> run the general theory equivariantly -> project onto the relevant weight.",
+   "how": "Module M becomes the dual-number algebra with M in degree one, and module deformation becomes graded algebra deformation. Canonical resolutions inherit the grading automatically. Restricting to grading-preserving extensions cuts the larger algebra problem down exactly to the original one, and a pair of extensions with a morphism is packaged the same way. This composes encoding, universe change and reuse of the cotangent complex.",
+   "modern_lens": "A grading is an action of the multiplicative group, so this is equivariant deformation theory, read off in one isotypic component.",
+   "evidence": [
+    "illusie_1_IV_01#1",
+    "illusie_1_IV_01#3",
+    "illusie_1_IV_02#3",
+    "illusie_1_IV_03#1",
+    "illusie_1_IV_05#1"
+   ]
+  },
+  {
+   "name": "Recast existence as the class of an extension",
+   "trigger": "One must decide whether something exists (lifting, splitting, connection, deformation) and how many solutions there are. Basis: stated in the classification results; inferred as a general strategy.",
+   "guiding_question": "Can the solutions be seen as splittings or enlargements of one canonical extension, so that existence is the vanishing of a class and ambiguity and symmetries are neighbouring groups?",
+   "template": "Existence problem -> functorial category of extensions -> obstruction, set of solutions and automorphisms as invariants in consecutive degrees.",
+   "how": "Square-zero extensions form an additive category functorial in all variables, whose automorphisms are derivations and whose classes match Ext^1 of the cotangent complex. Exact sequences are turned into connecting morphisms, and each Ext^1 class is realized concretely after replacing one end by an equivalent object. Connections become splittings of a canonical extension, with the Atiyah class as the obstruction.",
+   "modern_lens": "Obstructions, solutions and automorphisms are homotopy groups of one mapping space. Square-zero extensions are classified by derivations into a shift.",
+   "evidence": [
+    "illusie_1_III_01#1",
+    "illusie_1_III_02#1",
+    "illusie_1_IV_11#3",
+    "illusie_1_IV_03#2",
+    "illusie_1_IV_03#3",
+    "illusie_1_IV_04#2"
+   ]
+  },
+  {
+   "name": "Solve the universal instance",
+   "trigger": "A family of problems or constructions depends on parameters, and it is unclear which part of the answer belongs to the object and which to the parameter. Basis: shown (composition and base change), with one attribution of the remark stated.",
+   "guiding_question": "Is there one universal case from which all others follow by composing or pulling back?",
+   "template": "Parametrized family -> universal member + rule (composition, base change, tensoring) giving every member; often the answer factors into object-part times parameter-part.",
+   "how": "Every Koszul complex is a base change of the universal one. The obstruction for an arbitrary map is the canonical obstruction composed with it, and this factors into the Atiyah class of the module and the class of the thickening. Cone and suspension are built once on a small exact sequence of integer modules and transported by tensoring.",
+   "modern_lens": "Derived zero locus as base change of the universal section; obstruction equals Atiyah class composed with Kodaira-Spencer class.",
+   "evidence": [
+    "illusie_1_III_07#1",
+    "illusie_1_IV_04#1",
+    "illusie_1_IV_09#6",
+    "illusie_1_III_03#2"
+   ]
+  },
+  {
+   "name": "Feed the obstruction into a general invariant",
+   "trigger": "New numerical or cohomological invariants are wanted for general objects, and a canonical obstruction class has the shape of a twisted endomorphism. Basis: shown.",
+   "guiding_question": "Is my obstruction an operator from the object to a twist of itself, so that traces of its functorial powers are invariants?",
+   "template": "Obstruction class E -> E tensor M + trace and power operations for twisted endomorphisms -> characteristic classes with coefficients in M.",
+   "how": "Traces with free coefficient arguments and derived powers give characteristic series for any twisted endomorphism. Inserting the Atiyah class gives Chern classes of perfect complexes valued in cotangent cohomology, and multiplicativity follows from the general theorem. This composes three moves: composite-of-canonical-maps trace, derived powers, and filtered additivity.",
+   "modern_lens": "The Chern character as trace of the exponential of the Atiyah class, or a trace on the derived loop space.",
+   "evidence": [
+    "illusie_1_V_09#1",
+    "illusie_1_V_09#3",
+    "illusie_1_V_01#2",
+    "illusie_1_V_06#4"
+   ]
+  },
+  {
+   "name": "Pick the description that survives generalization",
+   "trigger": "A classical notion has several equivalent definitions, and most break for the more general objects (no projective bundle, no determinant, no cylinder inside algebras). Basis: stated for the missing determinant; shown or inferred otherwise.",
+   "guiding_question": "Which characterization uses only operations that still exist for the objects I now care about?",
+   "template": "Equivalent descriptions in the classical case -> the one built from available operations, promoted to definition in the general case.",
+   "how": "Chern classes are taken from the Atiyah extension, trace and exterior powers, all of which exist for complexes. A characteristic series is defined coefficient by coefficient as traces of derived powers, with no determinant. For algebras, homotopy is defined with the path object, a limit that inherits algebraic structure, and not with the cylinder.",
+   "modern_lens": "Forgetful functors from algebras create limits, not colimits. Traces exist for any dualizable object.",
+   "evidence": [
+    "illusie_1_V_01#2",
+    "illusie_1_V_09#1",
+    "illusie_1_IV_09#1"
+   ]
+  },
+  {
+   "name": "Rewrite a formula as canonical maps and lift each one",
+   "trigger": "An invariant or identity is defined on elements or in coordinates, and must survive derivation, parameters, extra structure or globalization. Basis: shown and stated.",
+   "guiding_question": "Which structural maps compose to my invariant, and does each respect the structure and commute with decomposition?",
+   "template": "Element formula -> composite of adjunction, product and evaluation maps -> each lifted and checked -> compatibilities inherited by the composite.",
+   "how": "Trace is the composite of Cartan adjunction, product and contraction, with spectator arguments left free. An internal Hom that records how far maps move the filtration makes these maps live in the filtered world. Their graded pieces give additivity. A global pairing comes from the local one by adjunction with the map to a point.",
+   "modern_lens": "Dualizability and traces in symmetric monoidal categories; Day convolution on filtered objects.",
+   "evidence": [
+    "illusie_1_V_04#1",
+    "illusie_1_V_05#1",
+    "illusie_1_V_06#3",
+    "illusie_1_V_06#4",
+    "illusie_1_V_07#1"
+   ]
+  },
+  {
+   "name": "Filter a non-additive construction on an extension",
+   "trigger": "A construction is not additive, so its value on the middle of an exact sequence is not determined by the values on the ends. Basis: inferred; the filtration and resolving complexes are shown.",
+   "guiding_question": "What filtration or resolution of my invariant on an extension reduces, on its pieces, to the split-case formula?",
+   "template": "Non-additive functor + exact sequence -> filtered object or differential complex whose pieces are products of the functor on the ends.",
+   "how": "Tensor, symmetric and exterior powers of a filtered module get the induced filtration, with associated graded computed from that of the module under flatness, which allows deriving them. Koszul complexes resolve powers of the quotient by powers of the two other terms, leading toward the shift formulas. Both rest on the direct-sum case turning into a tensor product.",
+   "modern_lens": "Derived powers send cofiber sequences to filtered relative tensor products; décalage is the case of a contractible middle term.",
+   "evidence": [
+    "illusie_1_V_08#1",
+    "illusie_1_V_07#2",
+    "illusie_1_IV_15#3",
+    "illusie_1_IV_15#4"
+   ]
+  },
+  {
+   "name": "Detour through an enlarged encoding where the operation is legal",
+   "trigger": "A needed operation is undefined or not invariant on the given objects (negative shifts, non-additive functors on two-sided complexes, tensor in a bare localization). Basis: shown for the constructions; the obstruction is largely inferred.",
+   "guiding_question": "Is there a larger or equivalent presentation where my operation is defined term by term, with a way back that respects equivalences?",
+   "template": "Illegal operation -> embed or re-encode (extra index, mixed directions, shifted copies) -> localize compatibly -> operate -> collapse or retract.",
+   "how": "A two-sided complex is spread along a simplicial and a cosimplicial direction, making the original category a retract of a larger one where functors apply entrywise. The localization is carried across the equivalence of presentations. An auxiliary direction is collapsed after checking which equivalences survive. Missing Ext degrees are defined by suspending both arguments, using full faithfulness of suspension.",
+   "modern_lens": "Stabilization of prestable categories; right-left extension of functors (Brantner-Mathew); resolution model structures.",
+   "evidence": [
+    "illusie_1_IV_13#4",
+    "illusie_1_IV_13#7",
+    "illusie_1_IV_12#2",
+    "illusie_1_IV_10#3"
+   ]
+  },
+  {
+   "name": "Define by what the arguments actually use",
+   "trigger": "A definition requires a special presentation or finiteness condition, while proofs use only a consequence of it. Basis: inferred; the resulting equivalences and permanence theorems are stated or shown.",
+   "guiding_question": "Which intrinsic consequence of my nice examples does the proof consume, and does it characterize them in the good cases?",
+   "template": "Presentation-based notion -> the intrinsic property of an invariant (or minimal hypothesis) that the proofs use, taken as definition; old notion becomes a sufficient condition.",
+   "how": "Regular ideals give way to conditions on the conormal module and Tor, and complete intersections to an amplitude condition on the cotangent complex. Stability under composition and base change then follows from triangles and base change. The two-term model of the cotangent complex works for any presentation satisfying one splitting condition. Lazard's argument survives in a topos once filteredness is asked only locally.",
+   "modern_lens": "Quasisyntomic rings and quasi-smoothness are defined by amplitude of the cotangent complex.",
+   "evidence": [
+    "illusie_1_III_08#1",
+    "illusie_1_III_08#2",
+    "illusie_1_III_04#2",
+    "illusie_1_IV_14#1"
+   ]
+  },
+  {
+   "name": "Ask for existence only locally",
+   "trigger": "A definition demands a global lift, choice or indexing system, but the setting guarantees them only after refinement. Basis: shown.",
+   "guiding_question": "Where does my definition require something globally when existence on a cover is all I have and need?",
+   "template": "Condition with a global existential -> same condition after passing to a cover, or with an indexing category that varies over the base; check it matches the pointwise notion.",
+   "how": "Fibrations of simplicial sheaves are defined by local lifting, which restricts to the Kan condition on stalks and is stable under base change. Flat modules become limits of local inductive systems of free ones, restoring the approximation theorem and so allowing derived functors without projectives.",
+   "modern_lens": "Local model structures and internal ind-objects in a topos.",
+   "evidence": [
+    "illusie_1_IV_07#10",
+    "illusie_1_IV_07#9",
+    "illusie_1_IV_14#1",
+    "illusie_1_IV_14#2"
+   ]
+  },
+  {
+   "name": "Calibrate the generalization against the classical case",
+   "trigger": "Several candidate generalizations exist, or the refined object is unfamiliar. Basis: stated for the choice of triangles and the augmentation; shown otherwise.",
+   "guiding_question": "Which candidate reduces exactly to the established notion in the known case, and what map takes my refined result back to it?",
+   "template": "Candidate definitions or refined invariant -> test on the constant, pointwise or smooth case; choose the one that agrees, and record the comparison map.",
+   "how": "Cone sequences rather than fibre sequences are taken as distinguished triangles because only they agree with the classical ones for a constant ring. Local fibrations are checked on points. Cotangent-valued Chern classes are pushed along the augmentation to ordinary Hodge cohomology, where their identities and the line-bundle formula follow.",
+   "modern_lens": "Cofibre sequences in a prestable category; edge maps from derived to classical Hodge cohomology.",
+   "evidence": [
+    "illusie_1_IV_10#2",
+    "illusie_1_IV_07#10",
+    "illusie_1_V_10#2"
+   ]
+  },
+  {
+   "name": "Keep the witness of vanishing to localize the invariant",
+   "trigger": "An invariant vanishes away from a bad locus, but the bare vanishing does not choose a lift supported there. Basis: inferred; the construction is shown.",
+   "guiding_question": "What structure explains the vanishing outside the bad set, and can I build the invariant on the pair (whole object, witness)?",
+   "template": "Global invariant + splitting on an open part -> one class in a glued category -> refined invariant supported on the complement.",
+   "how": "Sheaves on the open part and on the whole space are glued into one topos. A partial connection splits part of the Atiyah extension there, giving a relative Atiyah class whose polynomials of high enough degree lie in cohomology supported on the singular set.",
+   "modern_lens": "Recollement and relative cohomology as a fibre; a null-homotopy as data that yields localized classes and residues.",
+   "evidence": [
+    "illusie_1_V_10#4",
+    "illusie_1_V_10#3"
+   ]
+  }
+ ]
+}

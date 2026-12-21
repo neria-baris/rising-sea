@@ -1,0 +1,279 @@
+{
+ "dates": [
+  {
+   "item": "Published in Publications mathématiques de l'IHÉS, tome 11 (1961), pp. 5-167, as EGA III, première partie. It contains Chapter 0 §§8-13 (preliminaries) and Chapter III §§1-5.",
+   "source": "cited"
+  },
+  {
+   "item": "Written about 1959-1960 by Dieudonné from Grothendieck's notes, after EGA I (PMIHES 4, 1960) and alongside EGA II (PMIHES 8, 1961). The bibliography 'suite' cites items from 1960-61 (Gabriel's thesis 1961, Roos C. R. 1961, Cartan seminar 1960-61), so the final redaction dates to 1961.",
+   "source": "cited (bibliography dates) + period knowledge"
+  },
+  {
+   "item": "The main results were announced earlier. Grothendieck presented the finiteness theorem for proper morphisms and the comparison theorem in his ICM Edinburgh talk (Aug. 1958, published 1960). The comparison and existence theorems ('formal GAGA') appeared in Séminaire Bourbaki exposé 182, 'Géométrie formelle et géométrie algébrique' (May 1959).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The second part, EGA III_2 (§§6-7: Tor/Ext, cohomology and base change, semicontinuity), appeared in PMIHES 17 (1963). Several §§ of the original plan (duality, etc.) were never written.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Grothendieck's Tôhoku paper 'Sur quelques points d'algèbre homologique' (1957). It supplies abelian categories, injective resolutions in categories of sheaves, derived functors, spectral sequences of composite functors, and the formalism behind the hypercohomology of 0 §11. It is cited explicitly as (T, ...).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA 0_I, I and II. These provide schemes, quasi-coherent and coherent modules, formal schemes and their coherent modules (I §10), projective morphisms, Proj, ample and very ample sheaves, proper morphisms, Chow's lemma (II 5.6) and valuative criteria.",
+   "source": "cited (0_I referenced explicitly; EGA I-II throughout)"
+  },
+  {
+   "item": "P. Gabriel, 'Des catégories abéliennes', thesis (1961). It covers localization of abelian categories and quotient categories, the background for the 'exact subsets' of III 3.1.1 used in dévissage.",
+   "source": "cited"
+  },
+  {
+   "item": "J.-E. Roos, 'Sur les foncteurs dérivés de lim' (C. R. 1961). It treats lim^1 and its vanishing. This underlies the Mittag-Leffler condition (ML) and the commutation of cohomology with projective limits in 0 §13, needed for the theorem on formal functions.",
+   "source": "cited"
+  },
+  {
+   "item": "H. Cartan, Séminaire ENS 13e année (1960-61), exposé 11. That seminar year was on analytic families and foundations of analytic geometry, with exposés by Grothendieck on representable functors and constructions. It is the source for §8-style representability arguments.",
+   "source": "cited (content description: period knowledge)"
+  },
+  {
+   "item": "Serre, FAC (1955). It computes Čech cohomology of coherent sheaves on projective space, proves vanishing on affines, finiteness, Serre's theorems A and B for O(n) twists, and the Hilbert polynomial. EGA III §§1-2 generalizes these verbatim to schemes over noetherian bases.",
+   "source": "period knowledge (in EGA's general bibliography)"
+  },
+  {
+   "item": "Serre, GAGA (1956). It gives the comparison of algebraic and analytic coherent cohomology on projective varieties and the equivalence of coherent categories, the model for the 'formal GAGA' of §§4-5.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956). It provides the Koszul complex, derived functors, spectral sequences and Cartan-Eilenberg resolutions, used for the hypercohomology of 0 §11.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Godement, Topologie algébrique et théorie des faisceaux (1958). It supplies flasque sheaves, canonical resolutions, Čech-to-derived spectral sequences and Leray's theorem on acyclic covers.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Leray's sheaf theory and the Leray spectral sequence of a map, used throughout for R^q f_*.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's 'Theory and applications of holomorphic functions on algebraic varieties over arbitrary ground fields' (Mem. AMS 1951). It proves the connectedness theorem and the principle of degeneration. III §4 reproves and generalizes this as the theorem on formal functions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's Main Theorem (1948) and normality theory. These are recovered in III 4.4 from the formal functions theorem together with Stein factorization.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chow's lemma (Chow 1956, reproved in EGA II). It reduces proper morphisms to projective ones in the dévissage proof of the finiteness theorem (III 3.2).",
+   "source": "period knowledge (EGA II cited)"
+  },
+  {
+   "item": "Krull intersection theorem, the Artin-Rees lemma, and completions of noetherian rings and modules (Zariski-Samuel, Nagata, Bourbaki). Artin-Rees gives the essential constancy of the projective systems in the comparison theorem.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Koszul complex of a sequence of elements and its exactness for regular sequences. It is used in III §1 to compute Čech cohomology on affine schemes and Spec minus V(f).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Yoneda's lemma (Yoneda 1954) and representable functors. Proposition 0 8.1.4 is precisely this lemma, stated as a tool.",
+   "source": "period knowledge (stated in text)"
+  },
+  {
+   "item": "Stein factorization of proper holomorphic maps (K. Stein 1956) and Remmert's proper mapping theorem (1957). These are the analytic prototypes of III 4.3.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grauert's direct image theorem for proper holomorphic maps (PMIHES 5, 1960), the analytic analogue of the finiteness theorem III 3.2.1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck-Riemann-Roch in the Borel-Serre exposition (1958), and K_0 of coherent sheaves. This motivated additive Euler characteristics and the finiteness of Rf_* for proper f.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Theory of constructible sets (Chevalley). It appears in 0 §9 with constructible functions, to be used for semicontinuity and EGA IV.",
+   "source": "period knowledge (developed in text)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures and the search for a Weil cohomology. EGA as a whole is the foundation for it; coherent cohomology is the 'first' cohomology, and finiteness and base change are model results for later étale theory.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Extending Serre's FAC/GAGA results from projective varieties over a field to arbitrary (proper, noetherian) base schemes, so that cohomology varies in families: the relative point of view, with R^q f_* as the main object.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Proving finiteness of R^q f_* for proper f without projectivity. It is an algebraic analogue of Grauert's theorem and is needed for Riemann-Roch in a relative setting.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Putting Zariski's 'holomorphic functions', connectedness theorem and Main Theorem on a cohomological footing valid over general noetherian bases, including mixed characteristic.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Specialization of the fundamental group (SGA 1, 1960-61). Lifting étale covers from the special fibre to the formal completion and then algebraizing them requires the existence theorem (III 5.1.4) and the comparison theorem (4.1.5).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Construction of moduli: Hilbert and Picard schemes (FGA, Bourbaki 221, 232, 1960-62). These need Hilbert polynomials, Serre vanishing uniform in families, cohomology and base change, and algebraization of formal deformations.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kodaira-Spencer deformation theory (1958). It motivates studying infinitesimal thickenings X_n = X ⊗ A/m^{n+1} and asking when a compatible system of deformations comes from a genuine one (existence theorem).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lifting varieties and sheaves from characteristic p to characteristic 0 (Witt vectors, Serre's lifting questions). This is formal geometry over complete DVRs.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Affine schemes as Stein spaces: Serre's vanishing of higher coherent cohomology on affines (III 1.3.1) corresponds to Cartan's Theorem B.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Projective or proper schemes as compact complex spaces: finite-dimensional cohomology, Grauert's direct image theorem and Remmert's proper mapping theorem correspond to III 3.2.1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "'Formal GAGA'. The comparison of a proper scheme over a complete adic ring with its formal completion parallels Serre's GAGA comparison of algebraic and analytic sheaves. The existence theorem plays the role of the GAGA equivalence of coherent categories.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Formal neighbourhood of a subvariety as a tubular or holomorphic neighbourhood. Zariski's 'holomorphic functions along a subvariety' become sections of the formal completion.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "p-adic or Henselian lifting (Hensel's lemma) as the arithmetic model of passing from X_0 to the compatible system X_n to the formal scheme to the algebraic scheme.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Stein factorization of proper holomorphic maps, transferred verbatim to proper morphisms of locally noetherian schemes (III 4.3.3).",
+   "source": "period knowledge (term used in index)"
+  },
+  {
+   "item": "The Euler-Poincaré characteristic and Hilbert polynomial as topological-style invariants (arithmetic genus III 2.5.1), with Riemann-Roch/Hirzebruch as the model.",
+   "source": "cited (terms in index) + period knowledge"
+  },
+  {
+   "item": "Functor-of-points thinking: objects identified with their representable functors (0 §8, group objects in categories). This came from the topology and algebraic-structure-in-categories tradition (Eckmann-Hilton) and was turned into a systematic tool.",
+   "source": "cited (0 §8 content) + period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived categories and Rf_* as a functor D^b_coh(X) to D^b_coh(Y) (Verdier 1963/67, Hartshorne 'Residues and Duality' 1966).",
+   "appeared": "1963-1967",
+   "reveals": "The hypercohomology machinery of 0 §11 is an ad hoc substitute for working in the derived category. The finiteness theorem says Rf_* preserves D^b_coh, and dévissage (III 3.1) is a statement about thick subcategories generated by simple objects. Tool: to prove a property of all coherent objects, show the class is thick (two-out-of-three) and contains generators."
+  },
+  {
+   "item": "Derived completion and R lim. Formal functions are read as 'Rf_* commutes with derived I-adic completion' (Bhatt-Scholze pro-étale 2013, Lurie DAG XII and SAG).",
+   "appeared": "2011-2018",
+   "reveals": "Condition (ML) and Roos's lim^1 (0 §13) are exactly what makes R lim of the system H^q(X_n) degenerate to lim. Essential constancy via Artin-Rees is the noetherian shortcut to derived completeness. Tool: replace a 'limit of quotients' definition by a derived completion, then check ML or pro-isomorphisms."
+  },
+  {
+   "item": "Pro-systems and pro-isomorphism (Artin-Mazur 1969, SGA 4/5).",
+   "appeared": "1960s",
+   "reveals": "The comparison theorem is really an isomorphism of pro-objects between (H^q(X_n)) and (H^q(X) ⊗ A/I^{n+1}). 'Essentially constant' (0 13.4.2) and ML are the pro-categorical notions. Tool: state limit theorems at the level of pro-objects, where they are often exact."
+  },
+  {
+   "item": "Artin's algebraization and approximation theorems (1969), and Artin's criteria for algebraic spaces and stacks.",
+   "appeared": "1969-1974",
+   "reveals": "The existence theorem is the first half of algebraization: formal objects over a proper base are effective. Artin approximation supplies the passage from formal to étale-local when properness is absent. This explains why properness is the key hypothesis in III §5: it is what makes the formal-to-algebraic functor an equivalence."
+  },
+  {
+   "item": "Grothendieck existence for algebraic stacks and spaces (Knutson 1971, Olsson 2005, Conrad-Lieblich-Olsson 2012).",
+   "appeared": "1971-2012",
+   "reveals": "The theorem is about the stack of coherent sheaves (Coh_X(A) = lim Coh_X(A/I^n)), not specifically about schemes. It is a descent or limit property of a stack-valued functor, matching the functor-of-points emphasis of 0 §8."
+  },
+  {
+   "item": "Tannakian and categorical algebraization (Lurie, Bhatt 'Algebraization and Tannaka duality' 2016; Halpern-Leistner-Preygel 'Mapping stacks and categorical notions of properness').",
+   "appeared": "2004-2023",
+   "reveals": "Morphisms of schemes and stacks are recovered from tensor functors on (perfect or coherent) categories. Formal GAGA for categories then gives formal GAGA for maps, explaining why III 5.4 (algebraizing morphisms and formal schemes) follows from 5.1 (algebraizing sheaves). Tool: prove statements about objects by proving them for categories of sheaves on those objects."
+  },
+  {
+   "item": "Nagata compactification and Deligne's approach to proper base change and f_! (SGA 4 XVII, Deligne 1966/Conrad's write-up).",
+   "appeared": "1962-2007",
+   "reveals": "Chow's lemma plus dévissage is one route to properness results. Compactification plus proper pushforward gives the six-functor formalism, in which III 3.2 is the coherent analogue of 'Rf_! preserves constructibility'."
+  },
+  {
+   "item": "Local cohomology (SGA 2, 1962; Hartshorne 1967) and Čech or Koszul computations.",
+   "appeared": "1961-1967",
+   "reveals": "The Koszul and Čech computations of III §1 (cohomology of U = Spec A minus V(f_i)) are local cohomology H^*_I(A) in disguise. Serre's affine vanishing and the computations on punctured spectra become depth statements. Tool: interpret cohomology of open complements as local cohomology."
+  },
+  {
+   "item": "Castelnuovo-Mumford regularity (Mumford 1966) and uniform Serre vanishing in flat families.",
+   "appeared": "1966",
+   "reveals": "The asymptotic statements of III §2 (H^q(F(n)) = 0 for n large) have explicit effective bounds, which is what makes Hilbert schemes finite type. Tool: turn 'for n large' into explicit regularity bounds."
+  },
+  {
+   "item": "Rigid-analytic and Berkovich geometry, Raynaud's generic fibre of formal schemes (Raynaud 1974; Kiehl's finiteness theorem 1967; Huber adic spaces 1990s).",
+   "appeared": "1967-1996",
+   "reveals": "Formal schemes over complete DVRs carry a generic fibre that is an analytic space. Formal GAGA and rigid GAGA (Kiehl, Köpf) are two sides of the same principle, and the existence theorem is the integral-model half."
+  },
+  {
+   "item": "Condensed and solid mathematics (Clausen-Scholze 2019-), with analytic rings and solid quasi-coherent sheaves.",
+   "appeared": "2019-",
+   "reveals": "The completion operations and topological modules of formal geometry become an exact abelian setting (solid modules), where completion is a localization. Rf_* for proper maps and formal GAGA become instances of a uniform six-functor formalism, explaining why the topology on formal modules can be handled algebraically."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Lurie DAG XII 'Proper morphisms, completions and the Grothendieck existence theorem'; Toën-Vezzosi).",
+   "appeared": "2011-2018",
+   "reveals": "Proper morphisms are characterized by Rf_* preserving almost perfect complexes, and formal GAGA holds for (derived) formal stacks. The noetherian hypotheses of III mainly ensure that coherent equals almost perfect."
+  },
+  {
+   "item": "Grothendieck groups, motivic and K-theoretic Euler characteristics, and the Hilbert polynomial as a K_0 invariant.",
+   "appeared": "1957-present",
+   "reveals": "The Euler characteristic of III 2.5 is additive on short exact sequences, so it factors through K_0. This explains why finiteness (III 3.2) is the condition needed to define pushforward on K_0 and leads to Grothendieck-Riemann-Roch in relative form."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique', Tôhoku Math. J. 9 (1957).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA 0_I and EGA I 'Le langage des schémas' (PMIHES 4, 1960), including §10 on formal schemes.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA II 'Étude globale élémentaire de quelques classes de morphismes' (PMIHES 8, 1961): projective and proper morphisms, ample sheaves, Chow's lemma.",
+   "source": "cited"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956). These are not strictly of the school but are the direct models for III §§1-2 and §§4-5.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'A general theory of fibre spaces with structure sheaf' (Kansas notes, 1955).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Borel-Serre, 'Le théorème de Riemann-Roch' (Bull. SMF 1958), the exposition of Grothendieck's Riemann-Roch.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'The cohomology theory of abstract algebraic varieties', Proc. ICM Edinburgh 1958 (publ. 1960).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, Séminaire Bourbaki exposé 182 'Géométrie formelle et géométrie algébrique' (1959), and exposé 190 'Technique de descente et théorèmes d'existence en géométrie algébrique I' (1959).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Séminaire Cartan 1960-61 (Grothendieck's exposés on constructions in analytic geometry and representable functors).",
+   "source": "cited"
+  },
+  {
+   "item": "Gabriel's thesis 'Des catégories abéliennes' (1961), written in Grothendieck's circle.",
+   "source": "cited"
+  }
+ ]
+}
