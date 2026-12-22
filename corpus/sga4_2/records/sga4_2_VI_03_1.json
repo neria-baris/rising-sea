@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_03#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 127,
+ "term": "topos parfait",
+ "move": "Require coherence of the topos and finite-colimit stability of coherent objects.",
+ "guiding_question": "When does a finitary class survive forming quotients?",
+ "situation": "Consider a Grothendieck topos of sheaves over a site, with a universe bounding its small objects. For a noetherian space, the constructible subsets form a calculus closed under finite unions and differences, which makes finiteness conditions on sets of points workable. One would like an analogous calculus for topoi: a class of well-behaved topoi in which the objects that are finitely built from generating data are themselves stable under forming finite colimits. This matters because quotients formed inside a topos can leave any naive finiteness class, so the closure demands of finite limits and finite colimits are not automatically compatible. The aim is to show that, for a suitable topos, the finitely built objects are closed under finite colimits, and that this closure holds across the whole topos rather than only locally. What is missing is a notion P, singled out for topoi, that guarantees this closure and can be checked against a list of equivalent criteria. The open question is when such a family survives the passage to quotients.",
+ "forbidden_terms": [
+  "perfect",
+  "parfait",
+  "perfect topos",
+  "topos parfait",
+  "coherent",
+  "cohérent"
+ ],
+ "reference": "A 𝒰-topos E is perfect if it is coherent and its full subcategory of coherent objects is stable under finite inductive limits, equivalently it satisfies the conditions of 1.25. Thus the coherent objects of E are closed under finite colimits as well as the other operations in that list.",
+ "examples": [
+  "The topos of sets (sheaves on a point), where the finite sets form the coherent objects and are stable under finite colimits.",
+  "The topos Set^n of n-tuples of sets, with coherent objects given componentwise by finite sets.",
+  "The topos of sheaves on a finite topological space, whose coherent objects are closed under finite colimits.",
+  "The topos of presheaves on a finite poset, whose finitely presented objects are closed under finite colimits."
+ ],
+ "nonexamples": [
+  "The topos of sheaves on the real line, which is not coherent because it lacks a generating family of finitely built objects.",
+  "The topos of sheaves on the Cantor set, where compactness does not supply the finite-type generators needed for coherence."
+ ],
+ "old_notion": "Coherent topos: the weaker notion that the perfect condition strengthens by adding closure of the coherent objects under finite inductive limits.",
+ "leak": []
+}

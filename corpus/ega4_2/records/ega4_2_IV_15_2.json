@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_15#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 116,
+ "term": "Z^(n)(X) (Z^n), for n = 2 the case treated",
+ "move": "Collect points whose local invariant crosses a chosen threshold.",
+ "guiding_question": "Which threshold locus turns a numerical condition into a structural one?",
+ "situation": "Let X be a noetherian scheme and let F be a coherent sheaf on it. One wants to relate the Serre-type conditions on F (the first two, governing behavior at points of small height) to purity statements and to extension or closure statements for sections across closed subsets of X. In the model example, one looks at the points of X where a certain numerical invariant attached to the local ring (or to the stalk of F) is at least two, and this picks out precisely the locus of points lying outside the 'generic part' and the 'height-one part' of X. Fixing a single closed exceptional subset T is too rigid: the conditions must hold uniformly for all closed subsets whose size is constrained, and no individual T captures that. The numerical invariant jumps upward as one moves from a point to a point in its closure, and a closed set is controlled by it exactly when all of its points satisfy a bound. What is missing is a notion P, a distinguished subset of X defined for each integer n by a threshold on this invariant, which behaves well under passing to points in the closure and which characterizes the closed subsets of the prescribed size by simple containment. With P in hand, the numerical Serre conditions could be converted into structural statements about purity and closure of sections, as in the case n = 2. What is the right subset to define?",
+ "forbidden_terms": [
+  "Z^(n)",
+  "threshold locus",
+  "local dimension",
+  "codimension",
+  "specialization",
+  "stable",
+  "dimension",
+  "dimension locus"
+ ],
+ "reference": "For a noetherian scheme X, a coherent sheaf (or module) F and an integer n, Z^(n) is the set of points x in X such that dim(F_x) ≥ n, where dim denotes the dimension of the stalk (its support in the local ring O_{X,x}). This set is stable under specialization (if x lies in Z^(n) and y is a specialization of x, then y lies in Z^(n)), and a closed subset T of X is contained in Z^(n) if and only if codim(T, X) ≥ n (relative to F).",
+ "examples": [
+  "For X = Spec k[x,y] and F = O_X, Z^(2) is the set of closed points",
+  "For X regular of dimension 3, Z^(2) consists of the points of height at least 2: the curves' generic points are excluded, closed points and height-2 primes are included",
+  "For X = Spec of a Dedekind domain, Z^(1) is the set of closed points and Z^(2) is empty",
+  "For F supported on a closed subscheme Y, Z^(n) is computed inside Y using the local dimension of F at each point"
+ ],
+ "nonexamples": [
+  "A fixed single closed point of Spec k[x,y] (it is in Z^(2) but does not account for all points of height at least 2, such as other closed points)",
+  "The set of generic points of X (these have the minimal value of the invariant, so they lie only in Z^(0))",
+  "The closure of a height-one prime in Spec k[x,y] (it contains a point of height one, so it is not contained in Z^(2))"
+ ],
+ "old_notion": "A single fixed closed exceptional subset (for instance, the complement of a dense open set where F is well behaved) used to state the Serre conditions.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_03#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 21,
+ "term": "faisceau flasque",
+ "move": "Require positive-degree section cohomology to vanish on every object.",
+ "guiding_question": "How can coefficients be made acyclic for every localized section functor?",
+ "situation": "We work with sheaves on a site E and want to compute higher derived functors of global sections on arbitrary objects. For a chosen family of generating objects, we know that a particular class of coefficients gives the correct answer, and a model example shows that restrictions to subobjects behave well for the classical coefficient class on a topological space. The goal is to build a class of coefficients whose behaviour is uniform over every object of E, so that a localized section functor can be computed by the same class at every stage. Current arguments succeed for one family of generating objects but do not transfer to arbitrary objects, because a condition checked on one family does not propagate to the others. A Čech-style argument works for every epimorphic family once the right local property is known, yet we lack a coefficient class with that property stated in terms of all objects at once. The payoff is a lemma about sections supported in a closed subtopos, which requires the restriction maps of the desired coefficients to behave well. We seek a notion P that makes such coefficients usable for every object simultaneously.",
+ "forbidden_terms": [
+  "faisceau flasque",
+  "flasque",
+  "flabby",
+  "acyclic",
+  "acyclicity",
+  "acyclic sheaf"
+ ],
+ "reference": "A sheaf F on a site E is flasque when H^q(X, F) = 0 for every object X of E and every q > 0, that is, when F is acyclic with respect to the family of all objects of E. Equivalently, the coefficients are acyclic for every object, not only for a chosen generating family.",
+ "examples": [
+  "The skyscraper sheaf at a point x with stalk A, whose sections over U are A if x lies in U and 0 otherwise.",
+  "The zero sheaf on any site.",
+  "An injective sheaf of abelian groups on a topological space, which is acyclic for every open set.",
+  "The direct image f_* of a flasque sheaf under a continuous map f."
+ ],
+ "nonexamples": [
+  "The constant sheaf Z on the real line, whose restriction from R to R minus a point is not surjective.",
+  "The constant sheaf Z on the circle S^1, which has nonzero H^1 and fails to be acyclic.",
+  "The sheaf of holomorphic functions on the complex plane, whose restriction maps to smaller open sets are not surjective."
+ ],
+ "old_notion": "Classical flasque sheaves on a topological space, defined by surjectivity of all restriction maps between open sets.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_II_01#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 65,
+ "term": "fibré tangent TX/S(M) et TX/S",
+ "move": "Define the new object by its values on infinitesimal test schemes.",
+ "guiding_question": "Can the familiar object be characterized by maps from a test object?",
+ "situation": "Let X be a functor from schemes over a base S to sets, and let M be a free module of finite rank over the structure sheaf of S. For X a scheme over a field k, there is a well-understood first-order invariant built from how X sees points over a small square-zero thickening of a point. For smooth X, this invariant is a locally free sheaf whose rank equals the dimension. The problem is to build the analogous object, indexed by the module M, for a general functor X whose representing scheme may not exist, such as internal mapping functors or norm functors where no coordinate charts are available. The goal is a construction that is functorial in the base, is defined directly from X without assuming representability, and returns a locally free object of finite rank when X is representable. What is missing is a notion P that gives a meaningful prescription on test objects before any representing scheme is known, and that agrees with the classical invariant when X is representable.",
+ "forbidden_terms": [
+  "tangent bundle",
+  "fibré tangent",
+  "TX/S",
+  "tangent functor",
+  "tangent",
+  "I_S(M)"
+ ],
+ "reference": "For an S-functor X and a finite free O_S-module M of finite rank, the functor TX/S(M) is the S-functor Hom_S(I_S(M), X), where I_S(M) is the S-scheme Spec(O_S ⊕ M) with M as a square-zero ideal. Taking M = O_S gives TX/S = Hom_S(I_S, X), where I_S = Spec(O_S[ε]/(ε²)). The functor is defined by its values on S-schemes S', so it makes sense even when X has no representing scheme.",
+ "examples": [
+  "X = A^1_S over S, with M = O_S: the answer is the trivial line bundle of rank 2 over S.",
+  "X = Spec k[x] over a field k, with M = k: the answer is represented by the affine plane Spec k[x, ε]/(ε²).",
+  "X smooth of relative dimension n over S, with M = O_S: the answer is a locally free sheaf of rank n over X.",
+  "X = G_m over a field k, with M = O_S: the answer is the trivial bundle over G_m, since the group is smooth of dimension 1."
+ ],
+ "nonexamples": [
+  "The constant functor S' ↦ X(S') with no dependence on the square-zero thickening: it ignores the module M entirely.",
+  "The functor of maps from the second-order thickening Spec O_S[t]/(t³) to X: it captures jets of higher order, not first-order data.",
+  "The functor sending S' to the set of S'-points of X, without any restriction to first-order thickenings of S'."
+ ],
+ "old_notion": "The relative Kähler cotangent sheaf Ω¹_{X/S}, defined only for schemes X over S.",
+ "leak": []
+}

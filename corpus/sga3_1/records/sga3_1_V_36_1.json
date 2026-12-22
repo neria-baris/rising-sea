@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_36#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 543,
+ "term": "coalgèbre de X sur Ok (H(X))",
+ "move": "Dualize a structure after ensuring tensor compatibility.",
+ "guiding_question": "When can duality transfer multiplication to a geometric invariant?",
+ "situation": "Formal varieties over a base ring are studied through their affine algebras, and one wants to encode a topologically flat formal variety by an algebraic object that remembers its geometry in a form that can be compared across bases. The model case is a finite locally free affine algebra, where linear-algebra duality turns the product of the algebra into a structure on the dual module, so the dual still records the geometry. For a general topologically flat variety, the natural candidate is a dual module that need not behave well under tensor products, since the dual of a tensor product is not automatically the tensor product of the duals. One would like the dual object to carry a structure compatible with the original product and to be an invariant of the variety. The missing ingredient is a notion P that makes the dual of the algebra a well-behaved object which a flat equivalence can detect. Establishing such a correspondence would let one transfer results from the affine algebra to the geometric invariant. What is still needed is a precise choice of notion P that guarantees the tensor-product compatibility, so that the structure on the dual is canonical and reflects the variety.",
+ "forbidden_terms": [
+  "coalgèbre",
+  "coalgebra",
+  "Ok-coalgebra",
+  "H(X)",
+  "comultiplication",
+  "coalgèbre de X"
+ ],
+ "reference": "For a topologically flat formal variety X over k with affine algebra A, the module H(X) = V^f_k(A) carries an O_k-coalgebra structure induced by transposing the multiplication of A. This structure makes H(X) a flat O_k-coalgebra, and H(X) is called the coalgebra of X over O_k.",
+ "examples": [
+  "The formal completion of the affine line at the origin, with affine algebra k[[t]], whose dual carries the transposed product as a flat O_k-coalgebra.",
+  "A finite locally free affine algebra A over O_k, where the dual of A is a flat coalgebra obtained by transposing multiplication.",
+  "The formal spectrum of a finite flat O_k-algebra with trivial multiplication twist, whose dual gives a flat coalgebra structure.",
+  "A topologically flat formal variety whose affine algebra is a projective O_k-module, so its dual has a flat coalgebra structure."
+ ],
+ "nonexamples": [
+  "The bare O_k-linear dual of a non-flat finite algebra with torsion, which carries no compatible structure from the product.",
+  "The dual of an affine algebra with torsion, where the dual tensor isomorphism fails and no coalgebra structure is induced.",
+  "The module of continuous functionals on a topologically flat algebra that is not projective, which lacks the required tensor compatibility."
+ ],
+ "old_notion": "The bare O_k-linear dual of the affine algebra, which lacks the comultiplication induced by the product.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "sga3_3_XXI_06#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~2",
+ "page": 107,
+ "term": "structure de diagramme de Dynkin sur un ensemble fini ∆",
+ "move": "Specify an abstract labelled graph retaining the interaction relation and the finite types of its vertices.",
+ "guiding_question": "Can I replace a sparse coefficient table with a labelled interaction graph whose isomorphisms are easy to classify?",
+ "situation": "Let ∆ be a finite index set of simple roots coming from a root system, and suppose we record how each pair of roots interacts through an integer matrix of coefficients. This matrix is usually very sparse: most entries vanish, and the nonzero entries carry only a little information. The classical list of connected types A_n, B_n, C_n, D_n, E_6, E_7, E_8, F_4 and G_2 is familiar. Each type is displayed as a small picture of vertices joined by edges, where some roots are marked as longer than others. We want an independent combinatorial object that records the same interaction and length data without reference to any coefficient table, so that it can be compared across different index sets. We also want to classify such objects up to isomorphism, list their connected types, and compute their symmetry groups uniformly. At present no notion P packages this data in a form that works for an arbitrary finite set ∆. Without it, the symmetries of the interaction pattern cannot be read off directly, and the connected components cannot be enumerated in a uniform way. Find a notion P that captures exactly the pairwise interactions and the root length data on ∆, depends only on ∆ and that data, and has isomorphism classes that are easy to count.",
+ "forbidden_terms": [
+  "Dynkin diagram structure",
+  "structure de diagramme de Dynkin",
+  "diagramme de Dynkin",
+  "Dynkin diagram",
+  "Dynkin"
+ ],
+ "reference": "A Dynkin diagram structure on a finite set ∆ is a set of unordered pairs of distinct elements of ∆, called linked pairs, together with a map from ∆ to the set {1, 2, 3}. The map records a relative label on each element of ∆, and the linked pairs record which elements interact. Such a structure need not come from a root system.",
+ "examples": [
+  "∆ = {a, b} with no linked pairs and the constant map equal to 1 (two unlinked elements).",
+  "∆ = {1, 2, 3} with linked pairs {1,2} and {2,3} and labels 1, 2, 1 (a path with one distinguished middle element).",
+  "∆ = {a, b, c} with linked pairs {a,b}, {b,c}, {a,c} and all labels equal to 3 (a triangle).",
+  "∆ = the empty set, with the empty set of linked pairs and the empty map."
+ ],
+ "nonexamples": [
+  "∆ = {a, b} with no linked pairs and the map a ↦ 4, b ↦ 1, since the label 4 lies outside {1, 2, 3}.",
+  "∆ = {a, b} with the pair {a, a} recorded as linked, since a linked pair must consist of two distinct elements."
+ ],
+ "old_notion": "The Cartan matrix of a root system, a square integer matrix with entries 2 on the diagonal and nonpositive integers off the diagonal, indexed by ∆.",
+ "leak": []
+}

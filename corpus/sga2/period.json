@@ -1,0 +1,336 @@
+{
+ "dates": [
+  {
+   "item": "Oral seminar given by Grothendieck at the IHES (Bois-Marie, Bures-sur-Yvette) in 1962, the 'Séminaire de Géométrie Algébrique 1962'. Exposés were written up by a group of auditors in 1962-63.",
+   "source": "cited (title page, introduction)"
+  },
+  {
+   "item": "Direct precursor: Grothendieck's Harvard seminar on local cohomology, Fall 1961. Notes by R. Hartshorne were published as 'Local Cohomology', Springer LNM 41 (1967). The formalism of H^*_Z, depth, local duality and the Koszul/Čech description is first set out there.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The 'Commentaires' to Exposé XIII (XIII 6), containing the étale/homotopical Lefschetz conjectures, were written in March 1963.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Exposé XIV ('Profondeur et théorèmes de Lefschetz en cohomologie étale') was written by Michèle Raynaud in 1967. It uses the étale cohomology of SGA 4 (1963-64) and SGA 5 (1965-66).",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "For the book edition, Exposé IV was rewritten by Monique Hakim in a less telegraphic style, and Grothendieck removed typographical and syntactic errors (c. 1966-67).",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "First publication 1968: Advanced Studies in Pure Mathematics 2, North-Holland, Amsterdam (co-published with Masson, Paris).",
+   "source": "cited (preface)"
+  },
+  {
+   "item": "Recomposed and annotated edition by Y. Laszlo: arXiv math/0511279 (10 Nov 2005), also Documents Mathématiques 4, SMF, 2005. Its 'N.D.E.' footnotes record the state of the art in 2005.",
+   "source": "cited (preface); SMF series: period knowledge"
+  },
+  {
+   "item": "The work runs in parallel with the writing of EGA III (1961-63) and the preparation of EGA IV (1964-67). The depth, Cohen-Macaulay and Serre (S_k) material of SGA 2 III is systematized in EGA 0_IV §16-17 and IV_2 §5-6. Hartshorne's duality seminar (Residues and Duality, LNM 20, 1966) grew from Grothendieck's 1963-64 notes and generalizes Exp. IV-V and XII 1.",
+   "source": "period knowledge (Hartshorne's seminar cited in footnote at end of Exp. IV)"
+  }
+ ],
+ "available": [
+  {
+   "item": "Tôhoku: abelian categories with AB axioms, enough injectives, derived functors as universal ∂-functors, effaceability, spectral sequences of composite functors, sheaf cohomology as derived functors of Γ. Used constantly, e.g. 'lim Ext^i(A/f^n, M) is a universal ∂-functor' (Exp. II, Lemma 9), and the composite-functor spectral sequence that gives the local-to-global sequence I 2.6.",
+   "source": "cited ([Tôhoku], Exp. I bibliography)"
+  },
+  {
+   "item": "Godement's 'Topologie algébrique et théorie des faisceaux' (1958): flasque sheaves, canonical resolutions, cohomology of sheaves on arbitrary spaces, sheaves with supports and families of supports. Flasqueness is the key acyclicity tool for Γ_Z (I 1-2; II Cor. 10 characterizes Noetherian rings whose injectives give flasque sheaves).",
+   "source": "cited ([Godement], Exp. I bibliography)"
+  },
+  {
+   "item": "Cartan-Eilenberg 'Homological Algebra' (1956): Ext, Tor, Koszul complexes, homological dimension, injective modules over Noetherian rings.",
+   "source": "cited ([M], bibliography of Exp. III/IV region)"
+  },
+  {
+   "item": "EGA I-III: preschemes, quasi-coherent and coherent sheaves, the affine-local reduction (e.g. EGA I 1.3.9, 1.3.12), cohomology of quasi-coherent sheaves, finiteness for proper morphisms, the comparison theorem of formal geometry (theorem on formal functions, EGA III 4.1) and the existence theorem (EGA III 5.1). The introduction says the volume uses 'little more than chapters I-III of EGA' (except XIV).",
+   "source": "cited (text and introduction)"
+  },
+  {
+   "item": "Serre's projective duality theorem for coherent sheaves on projective space (FAC 1955 plus 'Un théorème de dualité' 1955), restated as XII 1.1. It is the global model against which local duality (IV-V) is calibrated.",
+   "source": "cited (introduction refers to 'théorème de dualité projective de Serre (XII 1.1)')"
+  },
+  {
+   "item": "Grauert's comparison theorem: direct images and formal completion in analytic geometry (Grauert 1960, coherence of direct images). It is the model for XII 2, 'théorème de comparaison de Grauert'.",
+   "source": "cited (table of contents XII 2)"
+  },
+  {
+   "item": "Étale cohomology and the étale fundamental group: SGA 1 (π1, Exp. X formal methods, Lefschetz-type comparison for π1), SGA 4 (étale topos, cohomological dimension, Artin's affine vanishing), SGA 5 (ℓ-adic formalism), all used in XIV.",
+   "source": "cited (introduction: SGA 4, SGA 5); SGA 1: period knowledge"
+  },
+  {
+   "item": "Artin-Mazur étale homotopy (1967 conference, later LNM 100, 1969), used in XIV for homotopical depth.",
+   "source": "cited (Exp. XIV bibliography)"
+  },
+  {
+   "item": "Serre, Cohomologie Galoisienne (1964): cohomological dimension of fields and profinite groups, used in XIV for étale depth estimates.",
+   "source": "cited (Exp. XIV bibliography)"
+  },
+  {
+   "item": "Verdier's derived categories (thesis 1963-67; Astérisque 239, 1996). D^+(X) appears in XIV notations.",
+   "source": "cited (Exp. XIV bibliography, 1996 edition)"
+  },
+  {
+   "item": "Abhyankar's resolution of singularities for surfaces in characteristic p (1956) and arithmetic surfaces (1965). These make the Exp. XIII problems on local π1 and local Pic tractable in dimension 2.",
+   "source": "cited (Exp. XIII bibliography [1], [8])"
+  },
+  {
+   "item": "Chow's theorem of Bertini for local domains (1958), the model for the local Bertini theorems of XIII 2.",
+   "source": "cited (Exp. XIII bibliography [2])"
+  },
+  {
+   "item": "Greenberg's 'Schemata over local rings' (1961): Greenberg functor and approximation of solutions over complete DVRs. Relevant to algebraization questions in XIII.",
+   "source": "cited (Exp. XIII bibliography [3])"
+  },
+  {
+   "item": "Kneser (1960): every algebraic space curve is set-theoretically an intersection of 3 surfaces. This underlies the questions on set-theoretic complete intersections and cohomological dimension in XIII.",
+   "source": "cited (Exp. XIII bibliography [4])"
+  },
+  {
+   "item": "Mumford (1961): the topology of normal surface singularities, the local fundamental group of the link, and the criterion that π1(link)=1 implies smoothness. This is the prototype of the local π1 of a singularity and of 'pure' local Lefschetz phenomena.",
+   "source": "cited (Exp. XIII bibliography [5])"
+  },
+  {
+   "item": "Néron models (1964): minimal models of abelian varieties, relevant to Picard functors in the local and relative setting.",
+   "source": "cited (Exp. XIII bibliography [6])"
+  },
+  {
+   "item": "Wallace, 'Homology theory of algebraic varieties' (1958): the classical Lefschetz hyperplane theorem via Lefschetz pencils.",
+   "source": "cited (Exp. XIII bibliography [7])"
+  },
+  {
+   "item": "Depth (grade) of a module à la Rees (1956) and Northcott, Auslander-Buchsbaum formula (1957), Serre's homological characterization of regular local rings (1956), Serre's 'Algèbre locale, multiplicités' (course 1957-58), Cohen-Macaulay rings, Serre's criterion of normality (R1 + S2).",
+   "source": "period knowledge (Exp. III 'rappels' presuppose them)"
+  },
+  {
+   "item": "Matlis duality (1958): the injective hull E(k) of the residue field of a Noetherian local ring, Hom(-,E) as a perfect duality between Noetherian and Artinian modules over the completion. This is the backbone of the 'module dualisant / foncteur dualisant' of IV-V.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cohen structure theorem (1946): every complete local ring is a quotient of a regular one (a power series ring). It lets local duality be proved first for regular rings (V 2) and transported to quotients of regular rings (the hypothesis visible in VIII/XIV).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's theorem on formal holomorphic functions (1951), the connectedness theorem, Zariski's Main Theorem, and Zariski-Nagata purity of the branch locus (1958-59). These are the classical inputs to X (π1) and the formal-geometry Exp. IX.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's GAGA (1956) and the Riemann existence theorem: the comparison paradigm between analytic and algebraic categories, and between formal and algebraic ones (Exp. IX, XII).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Classical Lefschetz hyperplane theorem (Lefschetz 1924), its Morse-theoretic proof by Andreotti-Frankel (1959) and Bott (1959), and Lefschetz's theorem on the Picard group / Noether-Lefschetz phenomena for surfaces.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kodaira vanishing and Serre vanishing (FAC): Serre vanishing H^i(X, F(-n)) dual to H^{N-i}(X, F^∨(n)) for n large is the global vanishing input of the Lefschetz conditions in XII.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Hartshorne's connectedness theorem for complete intersections ('Complete intersections and connectedness', 1962). It is contemporaneous and uses depth/local cohomology.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Make the Lefschetz hyperplane theorems purely algebraic, valid in all characteristics and for singular varieties: compare π1, Pic, and cohomology of a projective variety X with those of a hyperplane section Y (or of an ample divisor), via the formal completion of X along Y.",
+   "source": "cited (title; Exp. X, XI, XII)"
+  },
+  {
+   "item": "Weil conjectures and the program of étale cohomology: a Weil cohomology needs weak and hard Lefschetz theorems. SGA 2's Lefschetz conditions Lef/Leff and Exp. XIV supply the weak Lefschetz part in étale cohomology and étale homotopy.",
+   "source": "cited for XIV's étale setting (introduction); Weil-conjecture motivation: period knowledge"
+  },
+  {
+   "item": "Local analogues of Lefschetz: compare a local ring (or a complete local scheme) with its punctured spectrum, and with a hypersurface section. Questions include purity of the branch locus, local π1 of singularities, local Picard groups, and parafactoriality.",
+   "source": "cited (Exp. X 3, XI 3, XIII 2-5)"
+  },
+  {
+   "item": "Samuel's conjecture: a complete-intersection local ring that is factorial in codimension ≤ 3 is factorial. Grothendieck proves it in XI via the local Lefschetz theorem for Pic and parafactoriality.",
+   "source": "period knowledge (result is in Exp. XI)"
+  },
+  {
+   "item": "Need for a 'localization' formalism: cohomology of X modulo the open X − Y, measuring what happens near a closed subset Y. This is the role played by tubular neighbourhoods in differential geometry.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Need for a local duality theory parallel to Serre's projective duality, to turn depth/vanishing questions into finiteness questions and back (IV, V, VIII, XII 1).",
+   "source": "cited (introduction, Exp. IV-V, XII 1)"
+  },
+  {
+   "item": "The finiteness problem: when are local cohomology sheaves H^i_Y(F) on X − Z, or R^i j_* F for j: U ⊂ X, coherent? This is the 'théorème de finitude' VIII 2. It is needed so that extension of coherent sheaves across codimension ≥ 2 (or under depth conditions) is controlled.",
+   "source": "cited (Exp. VIII)"
+  },
+  {
+   "item": "Algebraization of formal objects: when do formal coherent sheaves, formal étale covers, or formal line bundles along Y come from an open neighbourhood or from X itself? This extends Grothendieck's existence theorem (EGA III 5) to non-proper situations, giving the conditions Lef and Leff.",
+   "source": "cited (Exp. IX-XII)"
+  },
+  {
+   "item": "Comparison with complex-analytic topology: Lefschetz theorems for higher homotopy groups of complex analytic spaces and singularities, i.e. the local/global problems of XIII 4.",
+   "source": "cited (Exp. XIII 4)"
+  },
+  {
+   "item": "Local Bertini problems and connectedness of hyperplane sections of local schemes (π0 problems, XIII 2), in the spirit of Chow and Zariski.",
+   "source": "cited (Exp. XIII 2; Chow in bibliography)"
+  },
+  {
+   "item": "Set-theoretic complete intersections and cohomological dimension of complements of subvarieties (Kneser's curves), i.e. the affine problems related to duality (XIII 1).",
+   "source": "cited (Exp. XIII 1; Kneser in bibliography)"
+  },
+  {
+   "item": "Classification of surface singularities by their local π1 and local Pic (Mumford), generalized to all dimensions and characteristics.",
+   "source": "cited (Mumford in Exp. XIII bibliography)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Cohomology with supports in Y as relative cohomology of the pair (X, X − Y), and the formalism H^*_Y as a tubular neighbourhood / localization tool from differential topology.",
+   "source": "cited (introduction)"
+  },
+  {
+   "item": "Formal completion of X along Y as an algebraic tubular neighbourhood. In the classical topological Lefschetz theorem, a hyperplane section Y is a deformation retract of a neighbourhood. Algebraically this becomes: compare X with X^ along Y, then X^ with Y.",
+   "source": "period knowledge (made explicit in the structure of Exp. IX-XII)"
+  },
+  {
+   "item": "Depth as an algebraic 'codimension of the singular part' or 'cohomological connectivity': prof_Y(F) ≥ n iff H^i_Y(F) = 0 for i < n (III 3.3). This is analogous to the classical fact that removing a codimension-c subset leaves (2c−2)-connectedness. It leads to homotopical and étale depth in XIV.",
+   "source": "cited (Exp. III, XIV)"
+  },
+  {
+   "item": "Local ring as an algebraic 'small ball' around a singular point and its punctured spectrum as the 'link' (boundary sphere). Hence local π1, local Pic and local cohomology play the role of homotopy and cohomology of the link of a singularity (Mumford, Milnor-type).",
+   "source": "period knowledge (Mumford cited)"
+  },
+  {
+   "item": "Local duality versus global (Serre/Poincaré) duality: local duality on a regular local ring of dimension n is an analogue of Poincaré-Lefschetz duality for a ball with boundary, H^i_m(M) dual to Ext^{n−i}(M, ω).",
+   "source": "cited (introduction compares local duality with Serre's projective duality)"
+  },
+  {
+   "item": "Algebraic geometry versus complex analytic geometry: the same Lefschetz statements are expected for Spec of a complete local ring and for a germ of complex analytic space (XIII 4). GAGA and Grauert provide the comparison paradigm.",
+   "source": "cited (Exp. XIII 4, XII 2 Grauert)"
+  },
+  {
+   "item": "Fundamental group as Galois theory of étale covers versus topological π1. The local π1 of a singularity is analogous to π1 of the link, and purity of the branch locus is analogous to removing codimension ≥ 2 not changing π1.",
+   "source": "period knowledge (SGA 1 lineage)"
+  },
+  {
+   "item": "Picard group as an analogue of H^2(−, Z) (via exponential sequence / Kummer). Lefschetz for Pic is an algebraic version of Lefschetz in degree 2, and parafactoriality is analogous to the vanishing of local H^2 / H^3 of the link.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Diophantine approximation versus algebraization: algebraization questions for formal objects are linked to approximation theory (Greenberg, later Artin).",
+   "source": "cited (N.D.E. in Exp. XIII mentions links with diophantine approximation)"
+  },
+  {
+   "item": "Number fields versus function fields / arithmetic surfaces: local problems over DVRs (Néron models, arithmetic surfaces of Abhyankar) are handled in parallel with geometric ones.",
+   "source": "cited (Néron, Abhyankar in Exp. XIII bibliography)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived functors RΓ_Z, recollement, and the six-functor formalism (i_*, i^!, j^*, Rj_*).",
+   "appeared": "Verdier thesis (1963-67), Hartshorne RD (1966), SGA 4 (1963-64), BBD (1982)",
+   "reveals": "Γ_Z is exactly i_* i^! for i: Z → X, and the exact triangle RΓ_Z → id → Rj_* j^* explains the long exact sequence of H^*_Z and the local-to-global spectral sequence I 2.6. Tool: whenever a theory has a closed/open decomposition, define 'cohomology with supports' as the fibre of restriction to the open, and get excision and Mayer-Vietoris for free."
+  },
+  {
+   "item": "Dualizing complexes and Grothendieck duality (f^!).",
+   "appeared": "Hartshorne, Residues and Duality, LNM 20 (1966); Deligne appendix; Neeman (1996) via Brown representability; Lipman (2009)",
+   "reveals": "The 'module dualisant' of IV is the shadow of a dualizing complex. Local duality is the statement that RΓ_m and RHom(−, ω^•) are Matlis-dual. The existence of dualizing complexes on quotients of regular (or Gorenstein) rings explains the hypothesis 'quotient of a regular local ring' in VIII and XIV. Tool: characterize a duality object by a universal property (representing the dual of a cohomology functor) rather than by an explicit formula."
+  },
+  {
+   "item": "Greenlees-May duality / MGM equivalence: derived I-torsion and derived I-completion are adjoint and give equivalent categories; the 'arithmetic fracture square' expresses M via its torsion, completion and localization.",
+   "appeared": "Greenlees-May (1992); Alonso-Jeremías-Lipman (1997); Dwyer-Greenlees (2002); Porta-Shaul-Yekutieli (2014)",
+   "reveals": "Why lim_n Ext^i(A/I^n, M) equals Koszul/Čech local cohomology, and why completion along Y (Exp. IX) and cohomology with supports in Y (Exp. I-II) are two faces of one structure. Tool: pass between 'formal neighbourhood' and 'support' questions by a canonical adjunction."
+  },
+  {
+   "item": "Weakly proregular sequences.",
+   "appeared": "Schenzel (2003); Porta-Shaul-Yekutieli (2014)",
+   "reveals": "Lemma II.9's condition (pro-system H_i(f^n, A) essentially zero) is exactly the condition, now called weak proregularity, under which Čech/Koszul local cohomology computes derived Γ_I for all modules. It holds for every Noetherian ring by Artin-Rees. Tool: replace a Noetherian hypothesis by its pro-categorical shadow, an 'essentially zero' pro-system."
+  },
+  {
+   "item": "Perverse sheaves and stratified Morse theory: affine Lefschetz (Artin vanishing) and depth conditions as perversity conditions; rectified homotopical depth.",
+   "appeared": "Goresky-MacPherson (1983, 1988); BBD (1982); Hamm-Lê (1990, cited in N.D.E.)",
+   "reveals": "The numerical inequalities between depth and codimension in III and XIV (prof F_x ≥ n − c(x)) are the prototype of perversity conditions. Lefschetz theorems hold under 'local depth' bounds stratum by stratum. Exp. XIII 4 conjectures on complex analytic Lefschetz were largely settled this way. Tool: encode connectivity statements as pointwise depth bounds, verified locally on strata."
+  },
+  {
+   "item": "Gabber's absolute cohomological purity and his affine Lefschetz theorem in étale cohomology.",
+   "appeared": "Gabber (announced 1970s; proof Fujiwara 2002, Illusie-Laszlo-Orgogozo Travaux de Gabber 2014)",
+   "reveals": "Completes the program of Exp. XIV: étale depth of a regular scheme along a regular divisor is as expected in all characteristics prime to ℓ. Shows that Grothendieck's choice to phrase Lefschetz via 'depth' (prof_ét) was the right invariant. Tool: define depth for any cohomology theory by vanishing of local cohomology with supports and prove purity as a depth statement."
+  },
+  {
+   "item": "Bhatt-de Jong Lefschetz theorem for local Picard groups, Kollár's work on local Pic and Grothendieck-Lefschetz.",
+   "appeared": "Bhatt-de Jong (2014); Kollár (2016, 'Maps between local Picard groups'); Ravindra-Srinivas (Grothendieck-Lefschetz for class groups, 2006-2009)",
+   "reveals": "Refines XI and XIII 5: the local Lefschetz for Pic is controlled by depth ≥ 3/4 conditions as Grothendieck predicted. Extensions to class groups and Brauer groups follow the same 'formal neighbourhood + depth' pattern."
+  },
+  {
+   "item": "Algebraization and Tannaka duality; derived formal GAGA.",
+   "appeared": "Artin (1969, approximation and algebraization of formal moduli); Lurie DAG XII (2011); Bhatt, 'Algebraization and Tannaka duality' (2016); Hall-Rydh (2019); Halpern-Leistner-Preygel (2023)",
+   "reveals": "The Lefschetz conditions Lef/Leff are statements that restriction from (neighbourhoods of) X to the formal completion is fully faithful / essentially surjective on categories of coherent sheaves. Read derived/∞-categorically, these become equivalences of perfect-complex categories, and Tannakian reconstruction turns them into algebraization of maps to algebraic stacks. Tool: prove algebraization by proving it on Coh or Perf first, then reconstruct geometric objects Tannakially."
+  },
+  {
+   "item": "Algebraic stacks (Picard stacks, stacks of covers).",
+   "appeared": "Deligne-Mumford (1969), Artin (1974), Laumon-Moret-Bailly (2000)",
+   "reveals": "Comparisons of Et(X), Pic(X), P(X) with their formal and local versions are naturally statements about restriction maps of stacks (groupoids, not sets). The categories Et(−) and P(−) (Picard categories) in X-XI are already stack-theoretic: one compares groupoids so that descent and gluing work. Tool: compare groupoids, not their π0, to make local-to-global arguments glue."
+  },
+  {
+   "item": "Local cohomology in commutative algebra: Hochster-Huneke, Huneke-Lyubeznik, Faltings's annihilator theorem, Peskine-Szpiro, Ogus, Hartshorne-Speiser, Lyubeznik's D-module finiteness.",
+   "appeared": "Hartshorne (1968, cohomological dimension), Peskine-Szpiro (1973), Ogus (1973), Faltings (1978-81), Lyubeznik (1993)",
+   "reveals": "Faltings's annihilator theorem is the sharp form of the finiteness theorem VIII 2. Ogus and Peskine-Szpiro answer XIII 1 questions on cohomological dimension of complements via de Rham and Frobenius respectively. Tool: finiteness of H^i_Y along Z is governed by depth at points outside Z, plus codimension."
+  },
+  {
+   "item": "Étale homotopy, shapes, and the pro-étale topology.",
+   "appeared": "Artin-Mazur (1969), Friedlander (1982), Bhatt-Scholze pro-étale (2015), Barwick-Glasman-Haine exodromy (2018+)",
+   "reveals": "Homotopical depth prof_hop of XIV becomes a statement about connectivity of maps of étale homotopy types (pro-spaces / profinite stratified spaces). Lefschetz theorems are connectivity estimates for shapes. Tool: state Lefschetz as 'the map of shapes is n-connected'."
+  },
+  {
+   "item": "Condensed / solid mathematics and analytic stacks.",
+   "appeared": "Clausen-Scholze (2019-2024)",
+   "reveals": "Completions and torsion (Exp. II, IX) become exact operations in a well-behaved category of solid modules, and formal schemes become honest objects in an analytic-geometry framework. This clarifies why Grothendieck had to work with pro-systems and 'essentially zero' conditions. Tool: replace inverse-limit bookkeeping by a symmetric monoidal category where completion is a localization."
+  },
+  {
+   "item": "Motivic / Nori-type connectivity and Lefschetz for Chow groups and motives.",
+   "appeared": "Nori (1993), Ravindra-Srinivas (2006-09), Voevodsky motivic homotopy (1990s)",
+   "reveals": "The pattern 'local depth bounds ⇒ global Lefschetz via formal neighbourhoods' extends beyond cohomology to cycles and motives. Grothendieck's choice of Pic as a test case anticipates the motivic Lefschetz problem."
+  },
+  {
+   "item": "Perfectoid methods and the direct summand conjecture.",
+   "appeared": "André (2016-18), Bhatt (2018), Bhatt-Scholze prisms (2019)",
+   "reveals": "Mixed-characteristic local cohomology (vanishing and Cohen-Macaulayness of perfectoid/absolute integral closures, Bhatt 2020) solves depth questions in the spirit of III and XIII. Local cohomology remains the right invariant to detect depth across characteristics."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique', Tôhoku Math. J. 9 (1957).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I (1960), EGA II (1961), EGA III (1961-63), with Chapter 0 material on local algebra. EGA III's comparison and existence theorems of formal geometry are the starting point for Exp. IX-XII.",
+   "source": "cited (EGA references in text; introduction)"
+  },
+  {
+   "item": "SGA 1 (1960-61): étale π1, descent, formal methods for π1 (SGA 1 X), purity questions. Exp. X of SGA 2 continues SGA 1's comparison of π1(X) with π1 of formal completions and hyperplane sections.",
+   "source": "period knowledge (SGA 2 introduction names SGA 1 as previous volume in the reedition project)"
+  },
+  {
+   "item": "Grothendieck's Harvard local cohomology seminar (Fall 1961), notes by Hartshorne, LNM 41 (1967).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's Bourbaki talks: 'Théorèmes de dualité pour les faisceaux algébriques cohérents' (Bourbaki 149, 1957) and 'Géométrie formelle et géométrie algébrique' (Bourbaki 182, 1959), part of FGA.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's FAC (1955) and GAGA (1956): coherent sheaves, projective duality, comparison analytic/algebraic. Close to the school and its foundational input.",
+   "source": "cited for projective duality (XII 1.1); otherwise period knowledge"
+  },
+  {
+   "item": "Grothendieck's ICM 1958 talk 'The cohomology theory of abstract algebraic varieties', announcing the program of formal geometry, duality and étale-type cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 3 (1962-64) and SGA 4 (1963-64), partly contemporaneous. SGA 4 is used in Exp. XIV.",
+   "source": "SGA 4/5 cited (introduction); SGA 3 period knowledge"
+  }
+ ]
+}

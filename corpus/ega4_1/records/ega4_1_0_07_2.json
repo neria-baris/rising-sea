@@ -1,0 +1,35 @@
+{
+ "id": "ega4_1_0_07#2",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 53,
+ "term": "A-extension d'un A-anneau B par un bimodule L",
+ "move": "Restrict to the thickenings whose added part is structured purely by the base object, so that they become solutions of a problem with fixed ends.",
+ "guiding_question": "What is the smallest possible enlargement of my object such that what is added is described entirely in terms of the object itself?",
+ "situation": "We study rings B that arise as quotients of a larger ring E, where the discarded part is itself a bimodule L over a base ring A. Known models include the dual numbers over a field, which sit over the field with a one-dimensional piece attached, and the reduction map Z/p² → F_p, which admits no additive section. In each case the larger ring is an enlargement of B by a piece that can be described from the outside. The goal is to classify such enlargements, so that liftings across nilpotent ideals can be controlled and smoothness can be transported along them. What is missing is a notion P that says when the enlargement's internal multiplication is fixed entirely by B and L, without reference to E. Without P, the attached piece is only a module over E, so it cannot be fixed independently, and additive splittings are unavailable over general rings. The question is which condition makes the error term depend only on what is being enlarged.",
+ "forbidden_terms": [
+  "A-extension",
+  "extension d'un",
+  "extension",
+  "square-zero",
+  "square zero",
+  "thickening",
+  "short exact sequence",
+  "kernel"
+ ],
+ "reference": "An A-extension of a ring B by an A-bimodule L is a short exact sequence 0 → L → E → B → 0 in which E is an A-ring, E → B is a ring homomorphism, and L is identified with a two-sided ideal of E whose bimodule structure is induced from E. The ideal L must satisfy L·L = 0, so its elements multiply to zero inside E.",
+ "examples": [
+  "k[ε]/(ε²) → k with L = kε, the dual numbers over a field k.",
+  "F/J² → F/J with L = J/J², for an ideal J in a commutative ring F.",
+  "Z/p² → F_p with L = pZ/p²Z, a mixed-characteristic example that does not split additively.",
+  "Z/4 → Z/2 with L = 2Z/4Z."
+ ],
+ "nonexamples": [
+  "Z → Z/2, where the ideal 2Z has square 4Z ≠ 0.",
+  "Z/8 → Z/2, where the ideal 2Z/8Z has nonzero square since 2·2 = 4 ≠ 0 mod 8.",
+  "Z/p³ → Z/p, where the ideal pZ/p³Z has nonzero square since p² ≠ 0 mod p³."
+ ],
+ "old_notion": "Hochschild-cocycle classification of extensions, which assumes an additive splitting and so covers only split cases.",
+ "leak": []
+}

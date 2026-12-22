@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_06#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 149,
+ "term": "A-module de q-présentation finie",
+ "move": "Specify the finite portion of a resolution sufficient for the functors of interest.",
+ "guiding_question": "Which finite part of a construction controls the outputs in the degrees of interest?",
+ "situation": "Work in a topos E with a final object, and a sheaf of commutative rings A on E. Consider sheaves of A-modules on E and the functors Ext^i_A(G, −) computed from them. Over an ordinary ring, the model case is that a bounded initial segment of a chain of free modules computes Ext in a bounded range of degrees. Here one wants commutation of Ext^i_A(G, −) with filtered inductive limits, for a fixed first argument G, in all degrees i up to a given bound q−1. Commutation for cohomology is already known, but it does not transfer directly to Ext, because generation alone does not control the relations that higher degrees require. Each degree needs only a controlled portion of the data describing G, not all of it. What is missing is a notion P that a sheaf G may satisfy, local on E, checkable on a covering, and strong enough that the relevant part of a construction determines the outputs in the degrees of interest. Without P, the commutation statement cannot be proved for Ext with fixed first argument. One needs a hypothesis on G that is local on E and sufficient for that commutation.",
+ "forbidden_terms": [
+  "q-finite presentation",
+  "finitely presented",
+  "finite presentation",
+  "présentation finie",
+  "finite free resolution",
+  "free of finite rank"
+ ],
+ "reference": "A sheaf of A-modules G on a topos E is of q-finite presentation if there is a family of objects X_i of E covering the final object such that, for each i, there is an exact sequence L_q → … → L_0 → G|X_i → 0 over E/X_i. Each L_p in this sequence is a free A-module of finite rank, namely A restricted to a finite power of X_i.",
+ "examples": [
+  "The sheaf A itself, using the covering by the final object and the sequence L_0 = A → A → 0, for every q ≥ 0.",
+  "A quotient of A^n by the image of a map A^m → A^n with m and n finite, over a covering on which the quotient is defined, for q = 1.",
+  "A sheaf of A-modules that is locally isomorphic to A^n with n finite, using a covering trivializing it, for every q.",
+  "For a point topos, a finitely presented A-module, for every q."
+ ],
+ "nonexamples": [
+  "A finitely generated A-module over a non-Noetherian ring whose relation module is not finitely generated, which fails already for q = 1.",
+  "The infinite direct sum ⊕_N A on a point, which fails for q = 0 because no finite-rank free module surjects onto it.",
+  "A sheaf of A-modules whose sections are a quotient of A by an infinitely generated ideal, which fails for q = 1."
+ ],
+ "old_notion": "Locally of finite type: locally finitely generated, the case q = 0 with no control on the relations.",
+ "leak": []
+}

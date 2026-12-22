@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_04#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 32,
+ "term": "famille de supports",
+ "move": "Use a downward-closed family of closed subsets closed under finite unions.",
+ "guiding_question": "What closure axioms make sections with prescribed supports suitable for homological algebra?",
+ "situation": "Local cohomology and Ext groups on a topos are currently defined for one closed piece at a time, which limits what can be expressed. One wants a homological theory for sections whose behaviour is controlled by many closed pieces at once. A basic model is the collection of all closed pieces of a fixed space that are paracompactifying, and another is the collection of closed pieces lying inside one fixed closed piece. These models show that the desired object is a collection of closed pieces, not a single one. The goal is to build functors on sheaves relative to such a collection and to make them compatible with filtered colimits, so that homological algebra applies. What is missing is a notion P: a precise condition on a collection of closed pieces that makes these functors well behaved. Dimension-type conditions, which constrain closed pieces without being attached to any single one, need such a notion P to be expressed.",
+ "forbidden_terms": [
+  "family of supports",
+  "famille de supports",
+  "support family",
+  "supports",
+  "support",
+  "famille"
+ ],
+ "reference": "A family of supports on a topos E is a subset of the set of closed subobjects of E that is closed under finite unions (S1) and under passage to closed subobjects (S2). Equivalently, it is a collection Φ of closed subobjects such that the union of any two members lies in Φ and every closed subobject of a member lies in Φ.",
+ "examples": [
+  "The set of all closed subobjects of E, which is trivially closed under both operations.",
+  "The set of all closed subobjects of E contained in a fixed closed subobject Z.",
+  "The set of closed subsets of dimension at most n in a noetherian space, since dimension of a finite union is the maximum and dimension does not increase on passing to closed subsets.",
+  "The set of closed subobjects that are paracompactifying in the topos-theoretic sense used for paracompactifying supports."
+ ],
+ "nonexamples": [
+  "The set {Z} containing one nonempty closed subobject Z, which is closed under finite unions but fails to contain the closed subobjects of Z.",
+  "The set of nonempty closed subobjects of E, which fails S2 because the empty subobject is closed in any nonempty one but is excluded.",
+  "The set of closed subsets of exactly dimension n, which is not closed under passage to closed subsets."
+ ],
+ "old_notion": "A single closed subobject used on its own as the one closed piece controlling a cohomology theory.",
+ "leak": []
+}

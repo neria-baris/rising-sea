@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_33#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 521,
+ "term": "produit tensoriel complété L ⊗A M",
+ "move": "Complete a familiar universal construction using finite-level tests.",
+ "guiding_question": "How can a universal construction be rebuilt from the tests that detect continuity?",
+ "situation": "Consider modules over a base ring A that carries a compact Hausdorff linear topology, with the modules themselves carrying compatible topologies. For finite-dimensional vector spaces, a familiar object turns bilinear maps into linear maps out of a single space, and one would like an analogue here: a single object through which every continuous bilinear map from two given modules must pass, whenever the target is a finite-length discrete module. Naively one takes the ordinary algebraic combination of the two modules. Its topology and its bilinear behaviour are badly behaved, though. The resulting object need not be compact, and continuous bilinear maps into finite-length targets do not automatically descend to it. The goal is a notion P of object attached to two modules, characterized by a property inside the category of compact modules, together with a proof that continuous bilinear maps into finite-length discrete modules factor through suitable finite quotients. What is missing is a canonical way to produce such an object from the algebraic data, and a proof that it has the characterizing property.",
+ "forbidden_terms": [
+  "completed tensor product",
+  "produit tensoriel complété",
+  "produit tensoriel",
+  "tensor product",
+  "L ⊗A M",
+  "separated completion",
+  "represents"
+ ],
+ "reference": "The completed tensor product L ⊗̂_A M of pseudocompact A-modules L and M is the pseudocompact A-module, with its canonical continuous bilinear map from L×M, that represents the functor N ↦ Bilc_A(L×M, N) on finite-length discrete A-modules N. Concretely, it is the separated completion of the ordinary tensor product L ⊗_A M for the linear topology whose open submodules are the kernels of the canonical projections of L ⊗_A M onto the modules (L/L') ⊗_A (M/M'), where L' and M' range over open submodules of L and M.",
+ "examples": [
+  "A = Z_p, L = Z_p, M = Z_p: the result is Z_p itself.",
+  "A = Z_p, L = Z_p, M = Z/pZ (finite discrete): the result is Z/pZ.",
+  "A = F_p[[t]], L = A^2 (finite free), M = A: the result is A^2.",
+  "A = F_p[[t]], L = A/(t^2), M = A/(t^3) (finite length): the result is A/(t^2)."
+ ],
+ "nonexamples": [
+  "Z_p ⊗_Z Z_p with the algebraic tensor product over Z: it is not compact, so it cannot be the object.",
+  "Q_p/Z_p, a discrete module that is not compact, so it cannot be a pseudocompact object."
+ ],
+ "old_notion": "The ordinary algebraic tensor product L ⊗_A M, which lacks compactness and does not represent continuous bilinear maps in general.",
+ "leak": []
+}

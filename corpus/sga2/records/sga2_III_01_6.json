@@ -1,0 +1,34 @@
+{
+ "id": "sga2_III_01#6",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_III",
+ "page": 31,
+ "term": "suite M-régulière",
+ "move": "Iterate a one-step reduction, imposing each new condition on the quotient left by the previous steps.",
+ "guiding_question": "If one good reduction step preserves my hypotheses, what is the structure formed by a chain of such steps, and is its maximal length independent of the choices?",
+ "situation": "Let A be a commutative Noetherian ring, I an ideal of A, and M, N finitely generated A-modules. We want to know when the groups Ext^i(N,M) vanish for small i, and we want a criterion for this vanishing that can be read off from elements lying in I. The model case is a polynomial ring k[x1,...,xn] with its coordinates, where successively cutting out coordinates produces the geometric picture of complete intersections. A single element of I already controls the Hom groups: if it behaves well on M, Hom vanishing transfers to the quotient. Controlling Ext up to a higher degree n, however, requires iterating this reduction, and it is unclear which hypothesis should be imposed at each stage, on M itself or on the successive quotients. A naive one-step argument reproduces its own assumption after one reduction, with the index lowered by one, so it yields no induction. We seek a notion P of such a choice of elements that survives reduction, makes both directions of the vanishing criterion short inductions, and whose maximal length does not depend on the choices made.",
+ "forbidden_terms": [
+  "M-régulière",
+  "M-regular sequence",
+  "M-regular",
+  "suite régulière",
+  "regular sequence",
+  "regular element",
+  "régulier"
+ ],
+ "reference": "A finite family f1,...,fn of elements of A is M-regular if f1 is a nonzerodivisor on M and, for each i from 1 to n-1, fi+1 is a nonzerodivisor on M/(f1,...,fi)M. Each element is thus required to be a nonzerodivisor on the quotient by the previous ones, and only the first element acts on M itself.",
+ "examples": [
+  "x, y in k[x,y], acting on M = k[x,y]: x is a nonzerodivisor on M, and y is a nonzerodivisor on M/xM = k[y].",
+  "x, y - x^2 in k[x,y], acting on M = k[x,y]: after killing x, the element y - x^2 becomes y, a nonzerodivisor on k[y].",
+  "y in k[x,y], acting on M = k[x,y]/(x) = k[y]: a length-one case where the single element is a nonzerodivisor on M.",
+  "x, y, z in k[x,y,z], acting on M = k[x,y,z]: the coordinates form the standard model, each a nonzerodivisor on the quotient by the earlier ones."
+ ],
+ "nonexamples": [
+  "x, x in k[x,y], acting on M = k[x,y]: the second element is zero on M/xM = k[x,y]/(x), so it is not a nonzerodivisor there.",
+  "x in k[x,y], acting on M = k[x,y]/(x): x acts as zero on M, so it is not a nonzerodivisor on M.",
+  "x, y in k[x,y]/(xy), acting on M = k[x,y]/(xy): x is a zero divisor, since y·x = 0 in the ring."
+ ],
+ "old_notion": "A single element that is a nonzerodivisor on M, which controls only the vanishing of Hom groups.",
+ "leak": []
+}

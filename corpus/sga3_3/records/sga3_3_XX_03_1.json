@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XX_03#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 47,
+ "term": "groupe de Weyl W",
+ "move": "Quotient a symmetry group by a subgroup acting trivially on the chosen object.",
+ "guiding_question": "Which symmetries remain after trivial actions are removed?",
+ "situation": "One studies a split reductive group scheme G over a base S, equipped with a maximal torus T, and wants to understand the symmetries of T that come from G itself. In the model example of SL₂ with its diagonal torus, the subgroup of G preserving T under conjugation consists of the diagonal matrices together with the antidiagonal ones, and the antidiagonal ones swap the two coordinate characters, inverting the torus. The goal is to attach to the pair (G, T) a group that records exactly the discrete automorphisms of T realized inside G, and to show that it is a nice object over S, for instance a constant group in the split case, so that it can be used to classify root systems and to organize the structure theory. The obstacle is that the subgroup preserving T under conjugation is too big: it contains T itself, and elements of T act trivially on T because T is commutative. So this subgroup is not a faithful record of the symmetries, and it is not discrete. Moreover, over a general base one needs representability, smoothness and closedness properties, not just a set-theoretic description on points. What is missing is a notion P, built functorially from G and T, that removes the trivial part of the action, remains representable over S, and has the expected finite étale behavior.",
+ "forbidden_terms": [
+  "Weyl group",
+  "groupe de Weyl",
+  "normalizer",
+  "quotient",
+  "NormG(T)",
+  "N/T",
+  "residual action"
+ ],
+ "reference": "For an elementary S-system (G, T, α), let N = NormG(T) be the normalizer of the maximal torus T in G, which is a closed subgroup scheme of G, smooth over S. The Weyl group W is the quotient group scheme N/T.",
+ "examples": [
+  "SL₂ over a field with diagonal torus: W = Z/2Z",
+  "GLₙ with diagonal torus: W = symmetric group Sₙ",
+  "A split torus T = G: W is trivial",
+  "Sp₂ₙ with its diagonal maximal torus: W = (Z/2Z)ⁿ ⋊ Sₙ"
+ ],
+ "nonexamples": [
+  "The normalizer N itself, which contains T and is not discrete",
+  "The centralizer of T in G, which equals T for a reductive group and acts trivially on T",
+  "The subgroup of diagonal matrices in SL₂, which is T and gives only trivial symmetry"
+ ],
+ "old_notion": "The Weyl group defined pointwise over an algebraically closed field as N(T)/T, without a representable group scheme structure over a general base S.",
+ "leak": []
+}

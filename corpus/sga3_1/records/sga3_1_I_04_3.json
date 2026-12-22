@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_I_04#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 38,
+ "term": "structure de G-O_S-module",
+ "move": "Encode a representation as a natural linear action on all parameterized sections.",
+ "guiding_question": "How can a representation be expressed through its action on families of sections?",
+ "situation": "We study a group scheme G acting on a quasi-coherent sheaf F over a base scheme S, and the base S is allowed to vary. For an affine algebraic group over a field, a linear representation is essentially the same as a structure over the coordinate algebra of the group, which gives a clean algebraic description of how the group acts on vector spaces. We want an analogous description over an arbitrary base, so that the action of G on F stays consistent under every change of base T → S. The model example is the linear representation, where the action is fixed by one piece of algebraic data. What is missing is a notion P: a condition on the pair consisting of F and its action that is stable under all base changes and recovers the coordinate-algebra description when S is a point. Our task is to identify this notion P and show it captures the action fully.",
+ "forbidden_terms": [
+  "G-O_S-module",
+  "structure de G-O_S-module",
+  "hG-O_S-module",
+  "G-module",
+  "hG",
+  "W(F)",
+  "equivariant"
+ ],
+ "reference": "Let G be a group scheme over S and F an O_S-module. A G-O_S-module structure on F is an hG-O_S-module structure on W(F), where hG is the functor of points of G and W(F) is the functor sending each S-scheme T to the sections of F pulled back to T; equivalently, it is a morphism of S-group functors from hG to Aut_{O_S}(W(F)).",
+ "examples": [
+  "The trivial action of G on any O_S-module F, where every element acts as the identity.",
+  "The structure sheaf O_S with the trivial action of G.",
+  "A finite-dimensional linear representation V of G over a field, giving the sheaf V ⊗ O_S with the induced action.",
+  "The structure sheaf O_G of G, viewed over S, with G acting on itself by translation (the regular representation)."
+ ],
+ "nonexamples": [
+  "A family of O_S-linear automorphisms of F indexed only by the S-points of G, with no compatibility under change of base.",
+  "A morphism G → Aut(F) defined only over one closed fiber of S and not extended to all S-schemes T.",
+  "A group action on the sections of F over each T that is additive but not O_T-linear."
+ ],
+ "old_notion": "A naive action of G on the sheaf F: a morphism of group schemes G → Aut(F) checked only over the base S, without compatibility with base change.",
+ "leak": []
+}

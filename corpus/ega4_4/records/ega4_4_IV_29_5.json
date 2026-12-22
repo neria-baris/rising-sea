@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_29#5",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 230,
+ "term": "ouvert schématiquement dense",
+ "move": "Turn the consequence that proofs actually use into the definition, and require it locally everywhere.",
+ "guiding_question": "When I say a subset is 'big enough', which cancellation or uniqueness statement do I need it to imply, and can I define bigness by that statement?",
+ "situation": "Let X be a prescheme. One wants to represent a pseudo-morphism by an honest morphism defined on a suitably large open subset, and to show that two such representatives coincide whenever they coincide on that open. The working question is which opens are large enough for this. The model case is a plane line with an embedded point, A = k[x,y]/(x^2, xy), with the origin removed. The remaining set is large in the underlying topological space, yet the nonzero function x restricts to zero on it, so two different sections can agree there while differing globally. One needs a notion P of openness that detects when agreement on an open forces agreement everywhere, that is stable under finite intersections so that the resulting equivalence relation behaves well, and that controls where a regular section fails to vanish. Purely topological largeness does not supply this. The missing ingredient is a notion P that is local, meaning it is tested on every open of X, and whose consequences for sections are what one actually uses.",
+ "forbidden_terms": [
+  "schematically dense",
+  "schématiquement dense",
+  "ouvert schématiquement dense",
+  "dense",
+  "schematic density",
+  "densité schématique"
+ ],
+ "reference": "An open subset U of a prescheme X is schematically dense if, for every open subset V of X, the canonical homomorphism O_X(V) -> O_X(V ∩ U) is injective. Equivalently, a section of O_X over an open V that restricts to zero on V ∩ U must itself be zero. This condition is required on all opens V, so it is local on X.",
+ "examples": [
+  "X = Spec k[x], U = X minus the origin: k[x] is a domain, so every restriction map to a nonempty localization is injective.",
+  "X any integral prescheme, U any nonempty open subset: the structure sheaf has no nonzero sections killed by restriction to a nonempty open.",
+  "X any reduced prescheme, U any open subset that is topologically dense in X: reducedness rules out nilpotent sections that could vanish on U.",
+  "X = A^2_k with U = X itself: the identity restriction is trivially injective on every open."
+ ],
+ "nonexamples": [
+  "X = Spec k[x,y]/(x^2, xy), U = X minus the origin: the nonzero function x vanishes on U.",
+  "X = Spec k[x]/(x^2), U = the empty open set: restriction from X to the empty set kills the nonzero element x."
+ ],
+ "old_notion": "An open subset that is topologically dense in X, meaning it meets every nonempty open subset of the underlying space.",
+ "leak": []
+}

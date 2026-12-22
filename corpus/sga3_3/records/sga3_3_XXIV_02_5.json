@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIV_02#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 231,
+ "term": "quasi-épinglage (et groupe quasi-épinglé)",
+ "move": "Choose a Killing couple and a nowhere-zero section of the descended root-line module.",
+ "guiding_question": "Where does an obstruction become a line bundle?",
+ "situation": "Let S be a base scheme and G a reductive group over S. For split reductive groups, one standard way to rigidify the structure is to fix a Borel-torus pair together with one root vector for each simple root, so that all root data are trivialized at once. Over a field, a model case is a non-split unitary group whose Borel subgroup is nevertheless defined over the base: the Galois action permutes the simple roots through a nontrivial symmetry of the diagram, so no single list of simple root vectors over the base is stable under it. The goal is to build a weaker rigidifying structure that survives a nontrivial diagram action, and to prove that it exists for a given group. What is missing is a notion P that replaces the fixed list by choices allowed to vary over the cover of the diagram, together with a criterion for when such choices can be made globally. The obstruction to a global choice should be measured by an invertible object over that cover. The task is to identify this object and show that P holds whenever it is trivial, with applications to groups over Dedekind bases.",
+ "forbidden_terms": [
+  "quasi-épinglage",
+  "quasi-pinning",
+  "quasi-épinglé",
+  "quasi-pinned",
+  "épinglage",
+  "pinning",
+  "Killing couple",
+  "Dynkin scheme"
+ ],
+ "reference": "A quasi-pinning of an S-reductive group G is a pair consisting of (i) a Killing couple B ⊃ T of G and (ii) a section X of Γ(Dyn(G), gD)^× , that is, a nowhere-vanishing global section of the invertible module gD on Dyn(G). A quasi-pinned group is a reductive group equipped with a quasi-pinning.",
+ "examples": [
+  "A split reductive group over a field, with its standard pinning, since gD is trivial and the root vectors give a nowhere-vanishing section.",
+  "A quasi-split unitary group over a field k, with a rational Borel pair and a nontrivial diagram action, where the section is built over the diagram cover.",
+  "A split reductive group over a Dedekind base S, with a Killing couple and root vectors defined over S.",
+  "A reductive group over S whose gD has trivial Picard class on Dyn(G), so a nowhere-vanishing global section exists."
+ ],
+ "nonexamples": [
+  "A reductive group over S whose gD is a nontrivial line bundle on Dyn(G), so it has no nowhere-vanishing global section.",
+  "An anisotropic group over a field, which has no rational Borel subgroup and hence no Killing couple defined over the base."
+ ],
+ "old_notion": "A pinning (épinglage) of a split reductive group: a Killing couple together with a choice of root vectors for the simple roots, defined over the base.",
+ "leak": []
+}

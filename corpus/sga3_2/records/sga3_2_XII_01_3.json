@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_01#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 142,
+ "term": "sous-groupe de Cartan",
+ "move": "Attach to each special maximal subobject its full structure-preserving centralizer, then exploit equivariance under conjugation.",
+ "guiding_question": "Which centralizer of a canonical maximal symmetry captures the residual structure and gives a functorial version of the classical invariant?",
+ "situation": "Let G be a connected affine group scheme over a field k, and let T be a maximal torus of G. Over an algebraically closed field, when G is connected reductive, the subgroup that a canonical construction attaches to T is T itself. When G has additional nilpotent commuting directions, this subgroup is T times its unipotent part. One is trying to prove that the maximal tori of G form a single conjugacy class and that the subgroups attached to them have invariant dimension, which would yield a numerical rank. The difficulty is that the classical theory is stated on points and does not record the scheme structure of the relevant subgroup. A description through the Lie algebra may also miss the correct subgroup in positive characteristic. What is missing is a notion P: a functorial, scheme-theoretic subgroup attached to each maximal torus, determined canonically by T and G, for which conjugacy and dimension invariance hold.",
+ "forbidden_terms": [
+  "Cartan subgroup",
+  "sous-groupe de Cartan",
+  "Cartan",
+  "centralizer",
+  "centralisateur",
+  "centraliser"
+ ],
+ "reference": "Let G be a group scheme over a field k and let T be a maximal torus of G. The Cartan subgroup of G associated to T is the centralizer C_G(T) of T in G, namely the closed subgroup scheme of G whose functor of points sends a k-algebra R to the elements g in G(R) that commute with every point of T(R') for all R-algebras R'.",
+ "examples": [
+  "G = GL_3 over a field k, T = the diagonal torus: C_G(T) = T.",
+  "G = B = G_m ⋉ G_a with G_m acting on G_a by scaling, T = G_m: C_G(T) = T.",
+  "G = PGL_2 over an algebraically closed field, T = the image of the diagonal torus: C_G(T) = T.",
+  "G any split torus T: C_G(T) = T, since a commutative group centralizes itself."
+ ],
+ "nonexamples": [
+  "G = GL_2, T = diagonal torus: the Borel subgroup of upper triangular matrices contains T but does not commute with it, so it is not C_G(T).",
+  "G a connected reductive group, T maximal: the normalizer N_G(T) contains T with quotient the Weyl group, which is nontrivial in general.",
+  "The Lie-algebra centralizer of Lie(T) in Lie(G): this is a subalgebra, not a subgroup scheme of G, so it does not record the group structure."
+ ],
+ "old_notion": "The point-set centralizer of the torus in G(k), which does not record the subgroup scheme structure.",
+ "leak": []
+}

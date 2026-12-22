@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_II_02#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 69,
+ "term": "condition (E) relativement à S",
+ "move": "Abstract a product identity from the representable case and impose it as a condition.",
+ "guiding_question": "What product identity lets an infinitesimal construction inherit linear operations?",
+ "situation": "Let S be a base scheme and consider functors from S-schemes to sets. Each point x of such a functor can be thickened by a finite free module carried as a square-zero ideal, and the maps out of that thickening lying over x form a set one wants to organise linearly. For a scheme X over S the picture is classical: maps from the thickening with coefficients M above x correspond to linear maps out of the cotangent module at x, so the tangent fibre is a module and its operations come from the coefficient module. The model example is therefore a scheme. The target is a theory of tangent objects for arbitrary functors that does not depend on representability. The difficulty is that for a general functor, the thickening attached to a combined coefficient module is not controlled by its restrictions to the two pieces. What is missing is a notion P, checkable on the functor itself without any representing object, that forces tangent fibres to inherit linear structure and makes the induced group law agree with the original one. Find the infinitesimal identity that lets an infinitesimal construction inherit linear operations, and identify the notion P it yields.",
+ "forbidden_terms": [
+  "condition (E)",
+  "condition E",
+  "relativement à S",
+  "relative to S",
+  "cartesian",
+  "direct sum",
+  "additive",
+  "sum decomposition"
+ ],
+ "reference": "A S-functor X satisfies condition (E) relative to S if, for every S′ over S and all free finite-type O_{S′}-modules M and N, the natural map X(I_{S′}(M⊕N)) → X(I_{S′}(M)) ×_{X(S′)} X(I_{S′}(N)) is a bijection, where I_{S′}(M) = O_{S′} ⊕ M is the square-zero thickening of S′ by M. Equivalently, the square with corners X(I_{S′}(M⊕N)), X(I_{S′}(M)), X(I_{S′}(N)) and X(S′) is cartesian.",
+ "examples": [
+  "A^1_S = Spec O_S[x], the affine line, which is represented by an affine scheme.",
+  "G_m,S = Spec O_S[x, x^{-1}], the multiplicative group, also affine.",
+  "Spec O_S[x]/(x^2), the first-order thickening of S, which is affine.",
+  "Spec O_S[x, y]/(xy), a nodal affine curve over S."
+ ],
+ "nonexamples": [
+  "S′ ↦ O_{S′} ⊗_{O_S} O_{S′}: the cross terms M ⊗ N of the thickening are absent from the fibre product, so the bijection fails whenever M ⊗ N ≠ 0.",
+  "S′ ↦ Sym^2 applied to the thickened ring: the product terms between the two coefficient modules are lost when one restricts to the pieces."
+ ],
+ "old_notion": "Representability of the functor by a scheme whose tangent structure is a locally free module (the scheme-theoretic tangent bundle).",
+ "leak": []
+}

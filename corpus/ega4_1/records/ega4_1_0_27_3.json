@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_27#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~6",
+ "page": 216,
+ "term": "anneau unibranche",
+ "move": "Name the local condition that says a canonical resolution-like map has a single point in its fibre, stating it only in terms of what the underlying space can see.",
+ "guiding_question": "Over a given point, how many points does the canonical 'improved' version of my object have, and which local condition says there is exactly one?",
+ "situation": "Consider a noetherian local ring A with algebraically closed residue field, such as the local ring of a point on a plane curve. Geometrically, the integral closure of A is a finite A-module describing the normalisation of the curve, and its points lie over the closed point of Spec A. The model case is the cusp y² = x³, whose normalisation has a single point over the origin, whereas the node y² = x²(x+1) has two points lying over it. One wants to understand how many points of the normalisation lie over the closed point, and how this count behaves under completion, a flat extension that preserves the closed fibre. Known facts: nilpotent elements do not change the points of the normalisation, and integral closure commutes with completion for excellent rings. What is missing is a notion P, defined on A through its completion, that controls the number of points over the closed point and that holds automatically for integrally closed local rings and for complete local domains. One should identify P, prove these examples satisfy it, and relate P to injectivity of the normalisation map on every prime.",
+ "forbidden_terms": [
+  "unibranche",
+  "unibranch",
+  "branch",
+  "branches",
+  "unibranchness"
+ ],
+ "reference": "A noetherian local ring A is unibranche if its completion Â, modulo its nilradical, is an integral domain whose integral closure is a local ring. Equivalently, the normalisation of the reduced completion has exactly one point over the closed point.",
+ "examples": [
+  "k[[x, y]] for a field k: a regular local ring, hence integrally closed, and its completion is itself.",
+  "k[[x, y]]/(y² − x³) over an algebraically closed field k: the cusp, whose completed reduced quotient is a domain with local normalisation k[[t]].",
+  "Z_(p), the localisation of the integers at a prime p: a discrete valuation ring, integrally closed, with completion Z_p a domain.",
+  "k[x]_(x): the localisation of a polynomial ring at a closed point of the line, integrally closed and regular."
+ ],
+ "nonexamples": [
+  "C[[x, y]]/(y² − x²(x+1)): the node, whose completion splits into two factors and is not a domain.",
+  "C[[x, y]]/(xy): two crossing lines, with nilpotent-free but reducible completion, so not a domain.",
+  "C[x, y] localised at (x, y) modulo (x² − y²): two lines through the origin, whose completion is not a domain."
+ ],
+ "old_notion": "The narrower definition of EGA III 4.3.6, which requires the condition on A itself rather than on its completed reduction.",
+ "leak": []
+}

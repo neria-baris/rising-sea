@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_24#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~5",
+ "page": 195,
+ "term": "intersection complète relativement à S (morphisme d'intersection complète)",
+ "move": "Relativize an absolute property by requiring flatness and finite presentation together with the property on every fibre, after checking that it is stable under extension of the ground field.",
+ "guiding_question": "Can I turn a property of single objects into a property of families by asking the family to vary flatly and each member to have it, and is the property stable enough under change of scalars for this to work?",
+ "situation": "Let S be a base scheme and consider flat morphisms f: X -> S of finite presentation. For a noetherian local ring there is an absolute property that is invariant under extension of the residue field, so it is a property of the geometry of a single object. Over a general base, smoothness is the familiar relative condition, but it is too strong. The family given by xy = t over the affine line is flat, has a node over t = 0, and is smooth elsewhere, and one would like such families to count as well behaved. The aim is a notion P for flat finitely presented morphisms that holds for this family and for every flat family of hypersurfaces in a smooth S-scheme, that is stable under arbitrary base change, and that defines an open subset of X. It should also agree with the natural condition for closed subschemes of smooth S-schemes cut out by suitable equations. What is missing is a definition that does not depend on a choice of embedding, together with a proof that it is independent of that choice. The question is whether a property of fibres that is insensitive to field extension can be applied fibre by fibre to give a property of the whole family that behaves well under change of base.",
+ "forbidden_terms": [
+  "complete intersection",
+  "intersection complète",
+  "complete intersection morphism",
+  "morphisme d'intersection complète",
+  "relative complete intersection",
+  "lci",
+  "l.c.i."
+ ],
+ "reference": "A flat morphism f: X -> S locally of finite presentation is a complete intersection morphism if, for every point x of X, the local ring of the fibre X_{f(x)} at x is a complete intersection, meaning it is isomorphic to a quotient of a regular local ring by a regular sequence. Equivalently, the completion of that local ring has this form. The absolute condition is invariant under extension of the residue field, so the property is a property of the geometric fibres.",
+ "examples": [
+  "Any smooth morphism, since every fibre is regular and hence each local ring is a complete intersection.",
+  "Spec k[t][x,y]/(xy - t) -> Spec k[t], a flat family with a node in the fibre over t = 0 and smooth fibres elsewhere.",
+  "A flat family of hypersurfaces {g_t = 0} in A^n_S, where the equation g_t is a nonzerodivisor on each fibre.",
+  "A closed subscheme of a smooth S-scheme cut out locally by a regular sequence on each fibre, with flat total space."
+ ],
+ "nonexamples": [
+  "Spec k[t][x,y,z]/(x,y,z)^2 -> Spec k[t]: flat, since it is free of rank 4, but each fibre k[x,y,z]/(x,y,z)^2 is not Gorenstein, so not a complete intersection.",
+  "A flat family whose special fibre has an embedding dimension larger than its codimension in a smooth ambient space, such as a cone over a non-Gorenstein singularity at the special point."
+ ],
+ "old_notion": "Smoothness over the base: too strong, since it excludes families with singular but complete intersection fibres, such as the nodal family xy = t.",
+ "leak": []
+}

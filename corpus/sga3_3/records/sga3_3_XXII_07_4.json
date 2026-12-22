@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_07#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~2",
+ "page": "166",
+ "term": "tore C-critique",
+ "move": "Keep only tori equal to the radical of their centralizer.",
+ "guiding_question": "What should be fixed by closure to obtain a unique representative?",
+ "situation": "Let G be a connected reductive group over an algebraically closed field, and study its subgroups through the tori they contain. Fix a torus S in G and consider the subgroup of G that S commutes with. In GL_n, a block-scalar torus with distinct weights on each block illustrates the expected behaviour: the torus can be read off from the block diagonal subgroup it commutes with. In general, however, two different tori can determine the same subgroup, so assigning subgroups to tori is not injective. One would like a notion P that singles out, for each such subgroup, a single canonical torus, and that yields inverse correspondences between the tori with property P and the subgroups arising this way. What is missing is a precise criterion on tori that is preserved when one passes to the associated subgroup, and that identifies the smallest torus with property P containing a given torus. Known containment results suggest that closing a torus under the associated operation should produce a candidate, but it is unclear when this operation leaves a torus unchanged. Establish which tori have notion P and show how to recover the canonical torus from any given torus.",
+ "forbidden_terms": [
+  "C-critical torus",
+  "tore C-critique",
+  "C-critical",
+  "critical",
+  "radical",
+  "centralizer"
+ ],
+ "reference": "A torus Q of a reductive group G is C-critical if Q equals the radical of its own centralizer C_G(Q), that is, Q equals the identity component of the center of C_G(Q). Equivalently, Q is the connected center of the group it centralizes.",
+ "examples": [
+  "The center of GL_n, which is the scalar torus G_m, since its centralizer is all of GL_n and the identity component of the center is the scalar torus.",
+  "The diagonal maximal torus of GL_n, since its centralizer is itself and it is its own radical.",
+  "The block-scalar torus diag(t,t,1) in GL_3, whose centralizer is GL_2 x GL_1 and whose radical is this one-dimensional torus.",
+  "The split maximal torus diag(t,t^-1) in SL_2, which is its own centralizer and its own radical."
+ ],
+ "nonexamples": [
+  "The torus diag(t,1) in GL_2: its centralizer is the diagonal torus, whose radical is two-dimensional, so it is strictly larger.",
+  "The torus diag(t,1,1) in GL_3: its centralizer is GL_1 x GL_2, whose radical is the two-dimensional torus diag(s,u,u).",
+  "The torus diag(t,t,t^-2) in GL_3: its centralizer is GL_2 x GL_1, whose radical is the two-dimensional torus diag(s,s,u)."
+ ],
+ "old_notion": "",
+ "leak": []
+}

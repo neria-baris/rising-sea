@@ -1,0 +1,31 @@
+{
+ "id": "ega2_II_15#8",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 120,
+ "term": "déterminant d'un endomorphisme de faisceau localement libre (det u)",
+ "move": "Define locally using a choice, prove that the result is independent of the choice and compatible with restriction, then glue.",
+ "guiding_question": "Which local computation depends on a choice that cannot be made globally, while its result does not?",
+ "situation": "We work with vector bundles of finite rank over a ringed space X, and with self-maps of such bundles. Locally, on a small open where the bundle admits a basis, every self-map is a square matrix of functions, and changing the basis conjugates this matrix by an invertible matrix. We want a global assignment from self-maps to the structure sheaf that is multiplicative, compatible with pullback along morphisms of ringed spaces, and that detects when a self-map is an isomorphism. The obstacle is that a locally free sheaf generally has no global basis, so any numerical invariant computed from a matrix is available only on small opens and has no obvious global meaning. What is missing is a notion P: a way to extract a single function on X from a self-map that is attached to the map itself rather than to any chosen frame, and that restricts correctly to opens. Without P, the multiplicative identities for bundles and the norm construction for invertible sheaves cannot be stated globally.",
+ "forbidden_terms": [
+  "determinant",
+  "déterminant",
+  "det",
+  "det u"
+ ],
+ "reference": "For a locally free sheaf E of finite rank on a ringed space X and an endomorphism u of E, det u is the unique global section of the structure sheaf O_X whose restriction to each open V of a suitable cover of X (on which E is free) equals the determinant of u restricted to V, computed in a basis of E over V. It is well defined because these local determinants are independent of the chosen basis and commute with restriction, so they glue by the sheaf axiom.",
+ "examples": [
+  "The identity endomorphism of O_X^n has det equal to 1.",
+  "Multiplication by a function f on O_X^2 has det equal to f^2.",
+  "The diagonal endomorphism diag(a, b) of O_X^2 has det equal to ab, the same in every basis.",
+  "Multiplication by a unit c on a rank-n bundle has det equal to c^n."
+ ],
+ "nonexamples": [
+  "The trace of u: it is a global function but not multiplicative, since tr(uv) differs from tr(u)tr(v) in general.",
+  "The (1,1) entry of the matrix of u in a chosen basis: it depends on the basis and does not glue to a global section.",
+  "A determinant chosen on a single trivializing open only: it is defined locally and has no global extension in general."
+ ],
+ "old_notion": "The local determinant of the matrix of u in a chosen basis, defined only on opens where E is free.",
+ "leak": []
+}

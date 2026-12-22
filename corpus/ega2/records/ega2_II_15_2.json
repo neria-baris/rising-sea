@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_15#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 114,
+ "term": "fermeture intégrale d'une sous-algèbre dans une algèbre",
+ "move": "Globalize a closure operation by checking that it commutes with localization and then defining it stalk by stalk.",
+ "guiding_question": "Does my closure or completion operation commute with restriction to smaller pieces? If so, it can be performed globally.",
+ "situation": "Let X be a scheme and let A be a sheaf of commutative algebras on X, with a sub-sheaf of algebras B over the structure sheaf. In a model case, take X = Spec Z and let A be the sheaf of rings coming from Z[i] viewed over Z. There, elements of the ambient algebra already relate to B on each affine open in a way that can be checked directly. The goal is to build from B and A alone a canonical subalgebra of A containing B, whose sections over every open are determined by the local behaviour of A over B. Concretely, one wants a notion P of elements of A(U) relative to B(U) such that the P-elements form a subring containing B(U), P is stable under restriction to smaller opens, and P can be verified on stalks. Several natural families of elements are known to satisfy P, and defining P on a single affine open is straightforward. However, it is not yet clear that these chartwise choices glue into a quasi-coherent algebra on X. What is missing is a verifiable criterion for P that is compatible with localization, together with a proof that the P-elements are stable under the algebra operations.",
+ "forbidden_terms": [
+  "integral closure",
+  "integral",
+  "integrality",
+  "integrally closed",
+  "fermeture intégrale",
+  "intégrale",
+  "closure"
+ ],
+ "reference": "Let A be a sheaf of commutative algebras on a scheme X and B a sub-sheaf of algebras of A. The integral closure of B in A is the sub-algebra of A whose sections over an open U are the sections of A(U) that satisfy a monic polynomial equation with coefficients in B(U).",
+ "examples": [
+  "Z in Z[i] over X = Spec Z: the closure is all of Z[i], since i is a root of x^2 + 1.",
+  "Z in Q over X = Spec Z: the closure is Z, since the rational numbers integral over Z are exactly Z.",
+  "k[t^2, t^3] in k[t] over X = Spec k[t^2, t^3]: the closure is k[t], since t satisfies x^2 - t^2 = 0 over the subring.",
+  "O_X in O_X[y]/(y^2 - x) over X = Spec k[x]: the closure is the whole algebra, since the generator y is a root of a monic polynomial."
+ ],
+ "nonexamples": [
+  "Z in Z[sqrt(2)] over Spec Z: Z is not the closure, because sqrt(2) satisfies x^2 - 2 and so lies in the closure.",
+  "k[x^2] in k[x] over Spec k[x^2]: not the closure, since x is a root of the monic polynomial y^2 - x^2 over the subring."
+ ],
+ "old_notion": "The integral closure of B in A computed affine-by-affine on each open chart separately, with no global sub-algebra of A.",
+ "leak": []
+}

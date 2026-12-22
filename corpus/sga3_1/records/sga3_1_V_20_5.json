@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_20#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": 419,
+ "term": "enveloppe affine G^af de G",
+ "move": "Extract the universal affine representation by using global coordinates once they commute with the products defining the structure.",
+ "guiding_question": "When can I replace a nonlinear or nonaffine object by its universal coordinate representation without losing the operations needed to describe its actions?",
+ "situation": "Consider a flat, quasi-compact, quasi-separated group G over a base scheme S, where the global functions of G form a module that is flat over the structure sheaf of S. For a linear algebraic group, the global functions form a coordinate algebra with a comultiplication, and this structure recovers the group completely. One can then describe all linear actions of the group and all its morphisms into other groups purely algebraically. A general G can have far fewer global functions than this picture suggests. Functions on a product can exceed the tensor product of functions on the factors, and infinite disjoint unions show that the picture breaks without compactness. Still, the global functions always produce some group-like target, and under flatness and finiteness hypotheses the product formula holds. The goal is to attach to G a canonical group of the same kind that controls linear actions and morphisms into groups of that kind. What is missing is a notion P that produces such a canonical object for each G and explains when it captures the actions and morphisms of G.",
+ "forbidden_terms": [
+  "affine envelope",
+  "enveloppe affine",
+  "G^af",
+  "Gaf",
+  "Spec A(G)",
+  "affine group",
+  "affine"
+ ],
+ "reference": "For a flat, quasi-compact, quasi-separated S-group G whose global functions A(G) = f_*(O_G) are flat over O_S, the affine envelope G^af is the S-group Spec A(G). It is an affine S-group with a canonical morphism from G, and it is universal among morphisms from G to affine S-groups.",
+ "examples": [
+  "A finite flat group scheme over a field k, which is already affine, so its envelope is itself.",
+  "An abelian variety over a field k, whose global functions are just k, so its envelope is the trivial group.",
+  "A linear algebraic group G over S, whose coordinate algebra already determines G, so its envelope is G."
+ ],
+ "nonexamples": [
+  "The infinite disjoint union of copies of a point over a field, which is a group but not quasi-compact, so the construction does not apply.",
+  "A closed subgroup of G_a over a discrete valuation ring defined by t·x = 0, whose coordinate ring has torsion and is not flat over the base."
+ ],
+ "old_notion": "The bare algebra of global functions, which yields a scheme but does not keep the group law as a comultiplication.",
+ "leak": []
+}

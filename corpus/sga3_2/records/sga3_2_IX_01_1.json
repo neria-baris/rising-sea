@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_IX_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 31,
+ "term": "groupe de type multiplicatif",
+ "move": "Take the explicit split model and redefine the class as everything that looks like it after passing to a covering, choosing the weakest covering notion under which the model's theorems still descend.",
+ "guiding_question": "Which of my theorems about the standard model can be verified after a change of viewpoint or a cover, and what is the class of all objects that are standard only after such a change?",
+ "situation": "Consider group schemes over an arbitrary base S. The basic examples are the split ones: G_m, whose points are the units of the coordinate ring, and μ_n, the group of n-th roots of unity. Their theory is clean: they are affine and flat, and their representations decompose into characters. Many groups arising in practice are not split, however. The circle x²+y²=1 over the reals becomes G_m only after adjoining i, so its characters are defined only over C, and complex conjugation acts on them by a sign. Over a general base, μ_n fails to be étale at residue characteristics dividing n, so the split model does not behave uniformly. One wants a class of groups that contains these non-split forms, is stable under descent along extensions of the base, and supports the study of homomorphisms into such groups and of maximal tori in reductive group schemes. The obstacle is that splitting over the base, even locally for the Zariski topology, is not preserved when one passes to a descended form. What is missing is a notion P that holds for every split model, survives descent, and whose verification must be carried out on a suitable cover of the base rather than on the base itself. The problem is to identify the coarsest topology in which P can be tested.",
+ "forbidden_terms": [
+  "multiplicative type",
+  "groupe de type multiplicatif",
+  "type multiplicatif",
+  "multiplicatif",
+  "diagonalizable",
+  "diagonalisable"
+ ],
+ "reference": "A group scheme G over S is of multiplicative type if, for each point s of S, there is an open neighbourhood U of s and a faithfully flat quasi-compact morphism S' → U such that G ×_S S' is a diagonalizable S'-group. Equivalently, G is locally diagonalizable for the fpqc topology.",
+ "examples": [
+  "G_m over any base S, the split torus of rank one.",
+  "μ_n over Z, the group of n-th roots of unity, which is of this type even where it is not étale.",
+  "The circle x²+y²=1 over R, which becomes G_m over C.",
+  "A maximal torus of GL_n over a field that is split only after a finite separable extension."
+ ],
+ "nonexamples": [
+  "G_a over Q, the additive group, which is unipotent and not of this type.",
+  "α_p over F_p, the Frobenius kernel of G_a, which is infinitesimal and unipotent.",
+  "A non-commutative finite constant group such as S_3 over any base."
+ ],
+ "old_notion": "A diagonalizable group: a group scheme Zariski-locally isomorphic to D(M) for some finitely generated abelian group M, i.e. split over the base in the Zariski topology.",
+ "leak": []
+}

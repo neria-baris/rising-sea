@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_01#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 113,
+ "term": "coracine de G par rapport à T (morphisme u : G_m,S → T)",
+ "move": "Recover the diagonal map from the rank-one subgroup and retain it with the root.",
+ "guiding_question": "When a construction involves arbitrary coordinates, which part survives their rescaling?",
+ "situation": "Let G be a split reductive group over a base scheme S, with a split maximal torus T and a root system determined by the adjoint action of T on the Lie algebra of G. Each root is a character of T, and each root gives a rank-one subgroup built from paired opposite root groups. The model case is SL₂ with its diagonal torus: the upper triangular root is a character of the torus, and the torus contains a canonical family of diagonal matrices diag(t, t⁻¹) that one would like to associate with that root. The goal is to attach to every root a notion P that lives inside the torus, depends only on the root, and does not depend on the choice of nonzero vectors spanning the root groups. Over a general base, with an arbitrary character lattice for T, the root character alone does not determine such an object. One must find which part of the structure survives when the chosen vectors in the paired root groups are rescaled. One also wants the assignment to be compatible with base change, so that the resulting notions P form a well-behaved functor over S, ideally with a finite and étale-like structure. Construct P from the given data so that it is invariant under these changes, and identify what must be proved to make the construction canonical.",
+ "forbidden_terms": [
+  "coracine",
+  "coracines",
+  "coracine de G",
+  "coroot",
+  "coroots",
+  "co-root",
+  "cocharacter",
+  "α∗"
+ ],
+ "reference": "A morphism u : G_m,S → T is a coracine of G relative to T if there exists a root α of G relative to T such that α∗ = u, where α∗ is the canonical morphism attached to α through its rank-one subgroup, independent of the choice of root vectors. The functor R∗ assigns to each S′ → S the set of coracines of G_S′ relative to T_S′.",
+ "examples": [
+  "SL₂ with diagonal torus: t ↦ diag(t, t⁻¹), attached to the upper triangular root.",
+  "SL₂ with diagonal torus: t ↦ diag(t⁻¹, t), attached to the lower triangular root (the negative root).",
+  "GL_n with diagonal torus: t ↦ diag(1, …, t, …, t⁻¹, …, 1) with t in position i and t⁻¹ in position j, attached to the root e_i − e_j.",
+  "SL₃ with diagonal torus: t ↦ diag(t, 1, t⁻¹), attached to the root e₁ − e₃."
+ ],
+ "nonexamples": [
+  "SL₂ with diagonal torus: t ↦ diag(t², t⁻²), which is twice the attached morphism and comes from no root.",
+  "GL₂ with diagonal torus: t ↦ diag(t, 1), a morphism from G_m into the torus that is not attached to any root."
+ ],
+ "old_notion": "The root character alone, a character of T with no associated morphism from G_m,S into T.",
+ "leak": []
+}

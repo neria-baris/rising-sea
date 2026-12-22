@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_04#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 26,
+ "term": "filtration régulière",
+ "move": "Weaken a vanishing condition on representatives to the vanishing of the invariant that the proof actually reads.",
+ "guiding_question": "Does my argument need the object to vanish, or only what I compute from it?",
+ "situation": "We work with a complex K' equipped with a decreasing filtration by subcomplexes, and with its associated spectral sequence E(K), which we want to control through its abutment. The model case is a discrete filtration on a first-quadrant double complex, where the filtration steps F^pK^n of the cochains are zero once p is large enough. This works well for bounded situations, but the cochain-level condition is more than we need. Consider the total complex of an unbounded multicomplex: the filtration is not discrete there, yet the spectral sequence is still expected to behave well. The stabilization argument for the groups Z_r passes through a connecting map into the cohomology of a deep filtration step, so the relevant data appear to be cohomological rather than cochain-level. What we want is for the spectral sequence to converge to the cohomology of K' in a controlled way, with exhaustiveness and exact filtered colimits as the other hypotheses. What is missing is a notion P of a filtered complex, checkable from the data of the filtration, that is weaker than discreteness and suffices for this control. Find P, state a checkable criterion for it, and verify that it holds for the model example and the multicomplex case.",
+ "forbidden_terms": [
+  "filtration régulière",
+  "regular filtration",
+  "régulière",
+  "regularity",
+  "regular",
+  "uniform bound",
+  "uniform vanishing"
+ ],
+ "reference": "A decreasing filtration F of a complex K' is regular if for every integer n there exists an integer u(n) such that the cohomology H^n(F^pK') is zero for all p greater than u(n). The bound u(n) depends on the degree n but is not required to be uniform in n, and the condition concerns cohomology rather than the cochain groups themselves.",
+ "examples": [
+  "The stupid filtration sigma-geq-p of a complex concentrated in degrees 0 to N, since F^pK' is zero for p greater than N.",
+  "A discrete filtration on a first-quadrant double complex (the model example), since the cochain steps vanish for large p and so does their cohomology.",
+  "The two-step filtration with F^0 = K' and F^1 = 0 on any complex, since F^1 is zero and so its cohomology vanishes.",
+  "A filtration on a complex whose cochain steps do not vanish but whose cohomology in each degree is zero beyond some filtration step, such as a suitable total complex of an unbounded multicomplex."
+ ],
+ "nonexamples": [
+  "The constant filtration F^p = K' for all p on any complex with nonzero cohomology, since H^n(F^pK') = H^n(K') never vanishes.",
+  "Z in degree 0 with F^p = 2^pZ for p ≥ 0 and F^p = Z for p < 0: it is decreasing and exhaustive, but H^0(F^p) = 2^pZ is never zero.",
+  "A filtration whose cochain steps vanish for large p but whose cohomology steps are nonzero for infinitely many p, so the cohomological vanishing fails."
+ ],
+ "old_notion": "Discreteness: each cochain group F^pK^n is zero for p large, a cochain-level condition that is stronger than needed.",
+ "leak": []
+}

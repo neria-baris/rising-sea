@@ -1,0 +1,464 @@
+{
+ "moves": [
+  {
+   "name": "Package finite precision as an object",
+   "trigger": "Arguments need information about the surroundings of a sub-object only up to some order, but there is no object holding exactly that much. (basis: inferred)",
+   "guiding_question": "How precisely does my argument need to see the neighbourhood, and can each precision level be its own object?",
+   "template": "Inclusion of Y in X -> tower of truncations of X along Y, plus its limit. Needs only the least data that lets you say 'to order n'.",
+   "how": "The n-th infinitesimal neighbourhood asks only that the map of structure sheaves be surjective, then filters by the kernel. The limit gives the formal neighbourhood. Applied to the diagonal, it then yields principal parts, differentials and differential operators.",
+   "modern_lens": "Thickenings become the test objects of infinitesimal geometry (formal lifting, infinitesimal site, crystals). Derived neighbourhoods replace the filtration by powers.",
+   "evidence": [
+    "ega4_4_IV_01#1",
+    "ega4_4_IV_01#3",
+    "ega4_4_IV_01#4",
+    "ega4_4_IV_05#4"
+   ]
+  },
+  {
+   "name": "Pass to leading terms",
+   "trigger": "A filtered or order-dependent object is non-canonical or nonlinear, so linear tools and symmetric arguments do not apply. (basis: partly shown, partly inferred)",
+   "guiding_question": "Are the successive quotients canonical and linear, does the first generate the rest, and can my step-by-step condition be read on leading terms?",
+   "template": "Filtered object or sequential condition -> associated graded, its degree-one generator, and the comparison map from the free object on that generator. The condition 'comparison is bijective' replaces the sequential one.",
+   "how": "The conormal sheaf and the surjection from its symmetric algebra turn the failure of injectivity into a measure of bad behaviour. Quasi-regularity is exactly bijectivity of this map, and the same test is rerun on the graded module of a second filtration.",
+   "modern_lens": "Normal cone versus normal bundle. The part lost on the left is continued by higher cotangent homology.",
+   "evidence": [
+    "ega4_4_IV_01#2",
+    "ega4_4_IV_06#1",
+    "ega4_4_IV_26#1",
+    "ega4_4_IV_26#2"
+   ]
+  },
+  {
+   "name": "Read a map through its diagonal",
+   "trigger": "A map needs an intrinsic invariant or regularity condition, while a theory is already available for inclusions. (basis: shown for differentials, inferred for differential smoothness)",
+   "guiding_question": "What does my theory of sub-objects say about the source sitting inside its self-product over the base?",
+   "template": "Invariant or property P of inclusions + map f -> P of the diagonal of f, as an invariant or property of f.",
+   "how": "The affine formula I/I^2 is recognised as the conormal of the diagonal, so globalisation costs nothing. Quasi-regularity of the diagonal gives differential smoothness, which keeps only what the local calculus uses and drops flatness and lifting. This composes with the leading-terms move.",
+   "modern_lens": "Properties of maps can be layered by properties of their diagonals. Deriving the recipe for differentials gives the cotangent complex.",
+   "evidence": [
+    "ega4_4_IV_02#1",
+    "ega4_4_IV_06#5",
+    "ega4_4_IV_11#2"
+   ]
+  },
+  {
+   "name": "Reduce a relation between two maps to the diagonal",
+   "trigger": "A condition is understood when one side is a sub-object, but the situation has two or more arbitrary maps with no distinguished one. (basis: shown)",
+   "guiding_question": "Can agreement or interaction of several maps be rewritten as pulling back the diagonal of the common target?",
+   "template": "Maps into X + one-sided theory -> apply it to the product of the maps against the diagonal; get a symmetric notion for any finite family.",
+   "how": "Transversality of a pair, then of a finite family, is transversality to the diagonal, so nothing new has to be proved. The coincidence locus of two maps is the pullback of the diagonal. Specialising back to inclusions recovers transverse intersection.",
+   "modern_lens": "Reduction to the diagonal; Mayer-Vietoris triangle of cotangent complexes.",
+   "evidence": [
+    "ega4_4_IV_12#1",
+    "ega4_4_IV_12#3",
+    "ega4_4_IV_08#4"
+   ]
+  },
+  {
+   "name": "Organise solutions by their differences",
+   "trigger": "The same datum has two or more admissible lifts or extensions, with no preferred one, and possibly none globally. (basis: stated for the lifting problem, inferred for differentials)",
+   "guiding_question": "What structure do the differences of two solutions form, and when does that structure act simply transitively on all of them?",
+   "template": "Sheaf of solutions -> (pseudo-)torsor under a group of differences; global existence becomes the vanishing of a class.",
+   "how": "The difference of the two canonical lifts of a function is its differential. Extensions across a square-zero ideal form a pseudo-torsor under derivations, so local existence plus vanishing on affines gives a global lift.",
+   "modern_lens": "Deformation theory: lifts are a torsor under Hom of differentials and obstructions lie one cohomological degree higher.",
+   "evidence": [
+    "ega4_4_IV_02#2",
+    "ega4_4_IV_04#1",
+    "ega4_4_IV_04#6"
+   ]
+  },
+  {
+   "name": "Linearise through a universal receiver",
+   "trigger": "A class of operations is not linear, or not a morphism of the ambient kind, so standard tools cannot act on it, although each operation uses only bounded information. (basis: inferred)",
+   "guiding_question": "Is there an enriched input holding everything these operations may use, so that each becomes an ordinary map out of it?",
+   "template": "Class of operations obeying laws -> universal object U with a universal operation; operations = structure-preserving maps out of U.",
+   "how": "Derivations become linear maps out of the module of differentials. Operators of order at most n become linear maps out of principal parts of order n, which includes operators that composing derivations would miss. Derivations are also re-encoded as algebra maps into a square-zero extension.",
+   "modern_lens": "Jet comonad and co-Kleisli maps; derivations as maps into abelian group objects (Quillen).",
+   "evidence": [
+    "ega4_4_IV_03#1",
+    "ega4_4_IV_03#2",
+    "ega4_4_IV_05#1"
+   ]
+  },
+  {
+   "name": "Demote the classical object to a shadow of the better one",
+   "trigger": "The familiar object is a dual or pointwise construction that fails to commute with change of context or is wrong at awkward points. (basis: stated for the dual sheaf, inferred for the space and the point)",
+   "guiding_question": "Which object is stable under change of base, and can the classical one be derived from it as a dual, a representing space or a fibre?",
+   "template": "Classical invariant c -> stable family object E; recover c as Hom(E, unit), points of Spec Sym(E), or a fibre, and record when these agree with c.",
+   "how": "Differentials stay primary. The tangent sheaf is their dual, the tangent bundle represents linear forms on them and so base changes unconditionally, and the tangent space is a fibre of that bundle. Zariski's formula becomes a theorem at rational points.",
+   "modern_lens": "Keep the cotangent complex primary; tangent data is its dual.",
+   "evidence": [
+    "ega4_4_IV_03#3",
+    "ega4_4_IV_04#2",
+    "ega4_4_IV_04#3"
+   ]
+  },
+  {
+   "name": "Define by extending test maps",
+   "trigger": "A property is tied to presentations or coordinates and must be checked for objects known only through the maps into them. (basis: inferred)",
+   "guiding_question": "Can the property be stated as: a map given on an incomplete test object extends to the complete one at least once, at most once, or exactly once?",
+   "template": "Chosen class of test inclusions -> lifting or extension property; stability under composition and base change is then formal.",
+   "how": "Infinitesimal thickenings as tests give formally smooth, unramified and étale from one diagram. Discrete valuation rings as tests give essential properness. Smooth then composes this move with a finiteness condition.",
+   "modern_lens": "Lifting properties against a chosen class of maps transfer to stacks, derived and logarithmic geometry.",
+   "evidence": [
+    "ega4_4_IV_07#3",
+    "ega4_4_IV_08#1",
+    "ega4_4_IV_21#1"
+   ]
+  },
+  {
+   "name": "Separate size from behaviour, then recombine",
+   "trigger": "A notion bundles a structural condition with a finiteness condition, and either the structure alone admits wild examples or the finiteness excludes important ones. (basis: stated for essential properness and germs, inferred for smoothness)",
+   "guiding_question": "Which part of my definition is behaviour and which is size, and what happens if I add, drop or relax the size part?",
+   "template": "Bundled notion -> behaviour condition B and size condition F; choose B+F, B alone, or the closure of B+F under an operation that destroys F.",
+   "how": "Formal lifting plus finite presentation gives smooth and étale. Properness without finite type gives essential properness, forced by Picard-type schemes. Localising étale algebras gives essentially étale ones.",
+   "modern_lens": "Weakly étale and pro-étale maps relax finiteness so that limits become covers.",
+   "evidence": [
+    "ega4_4_IV_08#1",
+    "ega4_4_IV_21#1",
+    "ega4_4_IV_17#1"
+   ]
+  },
+  {
+   "name": "Shrink a notion to germs",
+   "trigger": "A property is stated globally or on neighbourhoods, but the argument only looks near one point. (basis: shown)",
+   "guiding_question": "What is the pointwise or germ form of my notion, and which finiteness lets germs be spread out again?",
+   "template": "Global notion -> germ at a point as an object in its own right, with comparison maps (germ to neighbourhood) and the conditions making them bijective.",
+   "how": "Regularity at a point, germs and restrictions of partial maps to local rings, local essentially étale algebras, and parafactorial local rings all do this. Germ objects then serve induction on dimension and limit constructions.",
+   "modern_lens": "Étale neighbourhoods as pro-objects.",
+   "evidence": [
+    "ega4_4_IV_06#4",
+    "ega4_4_IV_17#1",
+    "ega4_4_IV_30#3",
+    "ega4_4_IV_30#4",
+    "ega4_4_IV_39#2"
+   ]
+  },
+  {
+   "name": "Turn a presentation property into an object property",
+   "trigger": "The hypothesis is phrased on chosen generators or a chosen embedding, while the object comes without one. (basis: inferred for the gap, shown for the independence proofs)",
+   "guiding_question": "Does the verdict depend on the presentation, and where (locally, or after a harmless extension) does a presentation always exist?",
+   "template": "Property of presentations -> 'some good presentation exists locally or after a faithful extension' + proof that all presentations agree + a presentation-free criterion.",
+   "how": "Regular sequences become regular ideals and then regular immersions, with a criterion through I/I^2. Complete intersection rings use a presentation that exists after completion, and two presentations are compared through their fibre product.",
+   "modern_lens": "The cotangent complex gives the presentation-free form and explains the independence.",
+   "evidence": [
+    "ega4_4_IV_06#1",
+    "ega4_4_IV_06#2",
+    "ega4_4_IV_06#3",
+    "ega4_4_IV_24#2"
+   ]
+  },
+  {
+   "name": "Transport by invariance under changes of chart",
+   "trigger": "A notion exists for plain objects, but the objects now needed are only locally plain. (basis: stated)",
+   "guiding_question": "Is my property or invariant unchanged by the transition maps?",
+   "template": "Invariant under the gluing group + locally trivial object -> compute in any local trivialisation and glue.",
+   "how": "Regularity and the divisor pass from meromorphic functions to sections of invertible sheaves because units change neither. The relative version of regularity passes the same way. The determinant power of a locally free sheaf is likewise defined where the rank is constant.",
+   "modern_lens": "Pairs (line bundle, section) as maps to [A^1/G_m].",
+   "evidence": [
+    "ega4_4_IV_29#1",
+    "ega4_4_IV_32#2",
+    "ega4_4_IV_32#6",
+    "ega4_4_IV_38#4"
+   ]
+  },
+  {
+   "name": "Make a condition equational and base-stable",
+   "trigger": "A property is tested point by point, through roots or residue data, giving no equation and no evident openness or base change. (basis: inferred for the gap, shown for the reformulations)",
+   "guiding_question": "Is there a canonical pairing, determinant or ideal identity whose non-degeneracy is equivalent to the property at every point?",
+   "template": "Fibrewise property -> 'this canonical map is invertible' or 'these elements generate the unit ideal', valid over any base.",
+   "how": "Finite étaleness becomes bijectivity of the trace map to the dual, measured by the discriminant ideal. Separability of a polynomial becomes (F, F') = whole ring.",
+   "modern_lens": "Perfect trace pairings and Jacobian invertibility define étaleness in monoidal and derived settings.",
+   "evidence": [
+    "ega4_4_IV_14#1",
+    "ega4_4_IV_14#2",
+    "ega4_4_IV_14#6",
+    "ega4_4_IV_15#1"
+   ]
+  },
+  {
+   "name": "Name the condition under which an operation preserves goodness",
+   "trigger": "Good objects are not stable under an operation (pullback, intersection, blow-up) that one needs. (basis: inferred)",
+   "guiding_question": "Which first-order independence condition makes the result good with the expected numerical invariant?",
+   "template": "Good inputs + operation -> condition on the linearised data, equivalent to 'result good, with expected dimension or codimension'; show its locus is open.",
+   "how": "Transversality is independence of conormal directions after pullback; for two sub-objects, codimensions add and conormals form a direct sum. A regular homomorphism from a bundle asks for regularity of codimension equal to its rank, to control the blow-up.",
+   "modern_lens": "Derived fibre products always have the expected virtual dimension; transversality says they are already classical.",
+   "evidence": [
+    "ega4_4_IV_11#1",
+    "ega4_4_IV_12#2",
+    "ega4_4_IV_12#4",
+    "ega4_4_IV_25#1"
+   ]
+  },
+  {
+   "name": "Good family means flat with good members",
+   "trigger": "A property of single objects must be asserted of a family, where smoothness is too strong and the absolute notion does not apply to the parameter space. (basis: inferred)",
+   "guiding_question": "Is the property stable under change of scalars on one member, and what uniformity of the family makes it pass to every base change?",
+   "template": "Absolute property P -> flat + finitely presented + P on every fibre (and flatness of every intermediate step when P is inductive).",
+   "how": "Relative complete intersections follow the check that P survives field extension. Transversally regular immersions require flat successive quotients. Reduced morphisms are flat with geometrically reduced fibres. Payoffs are base change and openness.",
+   "modern_lens": "Derived zero loci commute with all base change; flatness keeps the fibre classical.",
+   "evidence": [
+    "ega4_4_IV_24#1",
+    "ega4_4_IV_24#3",
+    "ega4_4_IV_20#1",
+    "ega4_4_IV_10#1"
+   ]
+  },
+  {
+   "name": "Keep only ingredients that survive every specialisation",
+   "trigger": "A construction built from dense subsets, denominators or cycles breaks when a parameter is specialised. (basis: stated for meromorphic functions, inferred for the others)",
+   "guiding_question": "Which input degenerates at some parameter value, and what does the same construction give if I admit only inputs that never do?",
+   "template": "Absolute construction + family -> rerun it with the admissible class restricted to its universally stable part; get restriction to members and base change.",
+   "how": "Universally dense opens give relative partial maps and functions. Fibrewise regular denominators give relative meromorphic functions, and rerunning the quotient M*/O* on them gives relative divisors. The construction is otherwise unchanged, so formulas carry over.",
+   "modern_lens": "Relative effective Cartier divisors commute with base change and so form moduli functors.",
+   "evidence": [
+    "ega4_4_IV_31#1",
+    "ega4_4_IV_31#2",
+    "ega4_4_IV_31#3",
+    "ega4_4_IV_32#1",
+    "ega4_4_IV_41#1"
+   ]
+  },
+  {
+   "name": "Define by the consequence the proofs use",
+   "trigger": "A classical hypothesis (topological density, completeness, factoriality) is either too weak or much stronger than what the arguments invoke. (basis: shown for density and extension, inferred for completeness)",
+   "guiding_question": "What single cancellation, splitting or extension statement do I actually draw from the hypothesis?",
+   "template": "Classical hypothesis + its uses -> the used consequence, required locally or stably, as the definition.",
+   "how": "Schematic density is injectivity of restriction, which makes pseudo-morphisms work with nilpotents. Henselian keeps only the splitting of finite algebras from completeness. Parafactorial keeps only unique extension of invertible modules. Torsion-freeness is injectivity into meromorphic sections.",
+   "modern_lens": "Depth and local cohomology grade these extension statements; Nisnevich points are the henselian rings.",
+   "evidence": [
+    "ega4_4_IV_29#5",
+    "ega4_4_IV_29#3",
+    "ega4_4_IV_16#2",
+    "ega4_4_IV_39#1",
+    "ega4_4_IV_31#4",
+    "ega4_4_IV_28#5"
+   ]
+  },
+  {
+   "name": "Trade a point for a pair (whole, closed part)",
+   "trigger": "A property proved at a point, or for one ring, really says that some data on the whole is determined by restriction to or away from a part. (basis: inferred)",
+   "guiding_question": "Which categories of objects on the whole and on the part must restriction identify, stably under which covers or opens?",
+   "template": "Local property -> pair (X, Y) with a restriction functor required to be an equivalence; specialise Y to a point to get the local criterion.",
+   "how": "Henselian pairs compare finite covers with their restriction to the subspace. Parafactorial pairs compare invertible modules on X and off Y. Specialising recovers the local ring notions. The extracted 35#1 mixes a factoriality criterion with parafactoriality and is not used here.",
+   "modern_lens": "Gabber's proper base change for henselian pairs; purity theorems.",
+   "evidence": [
+    "ega4_4_IV_16#1",
+    "ega4_4_IV_39#1",
+    "ega4_4_IV_39#2",
+    "ega4_4_IV_40#1"
+   ]
+  },
+  {
+   "name": "Index the strengths of a condition",
+   "trigger": "Several separately named conditions are injectivity, bijectivity or surjectivity of one comparison, or a full condition holds only up to some level. (basis: shown)",
+   "guiding_question": "Can these be one family indexed by level, and is a truncated level enough or all that is true?",
+   "template": "One comparison -> levels: faithful, fully faithful, equivalence, higher; or 'up to order r'.",
+   "how": "i-purity unifies two section-extension statements and parafactoriality and extends to all i by cohomology. Unramified, étale and smooth come from one lifting diagram. Differential smoothness up to order r saves the characteristic p case.",
+   "modern_lens": "Vanishing of local cohomology in a range.",
+   "evidence": [
+    "ega4_4_IV_40#1",
+    "ega4_4_IV_07#3",
+    "ega4_4_IV_07#2"
+   ]
+  },
+  {
+   "name": "Choose the points where every allowed cover splits",
+   "trigger": "Objects thought of as local still admit nontrivial covers, so they cannot serve as points for the intended notion of locality. (basis: shown)",
+   "guiding_question": "On which objects does every admissible cover have a section?",
+   "template": "Class of covers -> class of local objects defined by splitting all of them.",
+   "how": "Henselian rings split the covers that keep the residue field, and strictly local rings split all étale covers. The criterion 'every strictly essentially étale algebra is trivial' then drives the construction of henselizations.",
+   "modern_lens": "Choosing the local objects is choosing the topology (étale versus Nisnevich).",
+   "evidence": [
+    "ega4_4_IV_16#2",
+    "ega4_4_IV_17#2",
+    "ega4_4_IV_18#1"
+   ]
+  },
+  {
+   "name": "Build the universal repair as a directed limit",
+   "trigger": "An object lacks a lifting property, and the failures are witnessed by small algebraic extensions. A known completion is too big and has no universal property. (basis: inferred)",
+   "guiding_question": "Are the extensions the property would force to be trivial directed, so that their colimit is the universal repair?",
+   "template": "Object A + witnessing extensions (set-sized, closed under composition) -> colimit = initial object under A with the property.",
+   "how": "Essentially étale germs supply the set of extensions, and their colimit gives the henselization and strict henselization, with universality, faithful flatness and Galois action. It composes germs, choice of points and rigidification.",
+   "modern_lens": "Reflection onto an orthogonal subcategory (small object argument).",
+   "evidence": [
+    "ega4_4_IV_17#1",
+    "ega4_4_IV_17#3",
+    "ega4_4_IV_18#2",
+    "ega4_4_IV_18#3"
+   ]
+  },
+  {
+   "name": "Rigidify to restore unique comparisons",
+   "trigger": "Symmetries give several maps between approximations, so no canonical limit or universal object exists. (basis: shown for marking, inferred for the residue restriction)",
+   "guiding_question": "Which restriction or extra marking leaves at most one map between two approximations?",
+   "template": "Approximations with automorphisms -> require an invariant unchanged, or decorate with a map to a fixed reference; state dependence on the reference.",
+   "how": "Henselization restricts to extensions with the same residue field. Strict henselization marks each algebra with an embedding into a fixed separable closure. Both obtain directed preorders.",
+   "modern_lens": "A base point or fibre functor.",
+   "evidence": [
+    "ega4_4_IV_17#2",
+    "ega4_4_IV_18#2",
+    "ega4_4_IV_18#3"
+   ]
+  },
+  {
+   "name": "Complete partial data canonically, then test the completion",
+   "trigger": "An object is known only on a generic or partial part, through representatives or multiplicities, and its global properties are hard to see. (basis: shown)",
+   "guiding_question": "What canonical total object do all representatives determine, and which condition on it expresses the property?",
+   "template": "Partial or generic data -> closure, normalisation or smallest realisation; characterise which total objects arise and restate the property on them.",
+   "how": "The closed graph turns 'where is the map defined' into 'where is the projection invertible'. Unramifiedness of a generic algebra is read on the normalisation. A positive cycle is realised as the closed image of its generic thickenings.",
+   "modern_lens": "Modifications resolving indeterminacy; passage between cycles and subschemes.",
+   "evidence": [
+    "ega4_4_IV_30#2",
+    "ega4_4_IV_20#2",
+    "ega4_4_IV_35#2"
+   ]
+  },
+  {
+   "name": "Replace yes-or-no by an approximation and a defect locus",
+   "trigger": "Knowing that a property fails says nothing about how or where. (basis: shown for the defect, inferred for the envelope)",
+   "guiding_question": "Is there a universal object with the property receiving mine, or a largest region where the property holds, and what shape is the complement?",
+   "template": "Property -> universal approximation or maximal open where it holds, plus defect locus compatible with localisation.",
+   "how": "The affine envelope and affineness defect give codimension bounds. Domains of definition and the ideal of denominators locate where a partial map or meromorphic section fails to be regular.",
+   "modern_lens": "Affinization; keeping all higher direct images records what the envelope forgets.",
+   "evidence": [
+    "ega4_4_IV_38#1",
+    "ega4_4_IV_38#2",
+    "ega4_4_IV_29#6",
+    "ega4_4_IV_29#8"
+   ]
+  },
+  {
+   "name": "Invert the largest locally testable safe set",
+   "trigger": "Fractions are wanted on general objects, but naive denominators destroy information or do not glue. (basis: inferred)",
+   "guiding_question": "What is the largest locally testable set of operations I can invert while keeping the original embedded?",
+   "template": "Object + cancellable elements (tested locally) -> localise, then sheafify; fractions of modules by tensoring.",
+   "how": "Sheaves of fractions lead to meromorphic functions and sections. The relative version composes this with keeping only specialisation-stable denominators.",
+   "modern_lens": "Later treatments test regularity stalk by stalk, since the naive version has errors (Kleiman).",
+   "evidence": [
+    "ega4_4_IV_28#1",
+    "ega4_4_IV_28#2",
+    "ega4_4_IV_28#3",
+    "ega4_4_IV_31#3"
+   ]
+  },
+  {
+   "name": "Define the invariant as the quotient by what it cannot see",
+   "trigger": "The classical invariant is computed through data (valuations, points, dimension) unavailable in general, but its ambiguity is simple. (basis: inferred)",
+   "guiding_question": "Exactly which changes leave the invariant fixed, and which classes come from a global source?",
+   "template": "Objects modulo invisible changes, as a glued quotient -> invariant; a further quotient by global ones measures the obstruction.",
+   "how": "Divisors are meromorphic units modulo units, sheafified. Cycle classes are cycles modulo principal ones, and their vanishing characterises factoriality.",
+   "modern_lens": "The exact sequence of O*, M* and divisors leading to Pic; first Chow group.",
+   "evidence": [
+    "ega4_4_IV_32#4",
+    "ega4_4_IV_32#7",
+    "ega4_4_IV_34#5",
+    "ega4_4_IV_34#6"
+   ]
+  },
+  {
+   "name": "Encode a class of choices as the subobject it generates",
+   "trigger": "The invariant is an equivalence class in a quotient, where the tools for ordinary objects cannot act. (basis: inferred)",
+   "guiding_question": "What single subobject do all representatives generate inside a fixed ambient object?",
+   "template": "Generator up to symmetry -> generated subobject; identify which subobjects arise and match the operations.",
+   "how": "A divisor becomes an invertible fractional ideal O(D), so sum becomes tensor product, inverse becomes transporter and positivity becomes containment.",
+   "modern_lens": "A line bundle with a generic trivialisation.",
+   "evidence": [
+    "ega4_4_IV_32#8",
+    "ega4_4_IV_32#9",
+    "ega4_4_IV_32#10"
+   ]
+  },
+  {
+   "name": "Make a global bound local so that objects glue",
+   "trigger": "A definition has a uniform finiteness bound, and compatible local objects glue to something that violates it. (basis: shown for cycles, inferred for operators)",
+   "guiding_question": "Should this bound or finiteness be required only near each point?",
+   "template": "Uniformly bounded objects -> locally bounded objects (a sheaf); the old notion returns on compact pieces.",
+   "how": "Differential operators of unspecified order have locally bounded order. Cycles become locally finite sums, so that the comparison map from the sheaf of divisors can be glued.",
+   "modern_lens": "Sheafification of a filtered colimit or of a direct sum.",
+   "evidence": [
+    "ega4_4_IV_05#2",
+    "ega4_4_IV_05#3",
+    "ega4_4_IV_34#2"
+   ]
+  },
+  {
+   "name": "Recast a construction as maps into a representing object",
+   "trigger": "A function-like object is built by hand, so domains, base change and functoriality must each be proved separately. (basis: shown)",
+   "guiding_question": "Is this just a map into a fixed target, so that the general theory of maps applies?",
+   "template": "Ad hoc objects -> (partial) maps into a representing object; compare with the algebraic construction.",
+   "how": "Pseudo-functions are partial maps to the affine line, absolute and relative, inheriting domains and pullback. They are then compared with meromorphic functions. The tangent bundle likewise represents linear forms.",
+   "modern_lens": "Functor of points.",
+   "evidence": [
+    "ega4_4_IV_29#7",
+    "ega4_4_IV_31#2",
+    "ega4_4_IV_04#2"
+   ]
+  },
+  {
+   "name": "Promote the computing expression to the definition",
+   "trigger": "The original construction of a number breaks down, but in good cases it is computed by data that still make sense. (basis: shown)",
+   "guiding_question": "In the proof of the good case, which datum actually determines the answer?",
+   "template": "Invariant = expression E in the good case -> define by E in general, prove agreement on overlaps, enlarge coefficients if needed.",
+   "how": "Transversal codimension is the conormal rank. The pullback multiplicity along a non-flat finite map is the generic rank divided by the residue degree, hence rational. The extracted 37#3 writes r·q, but the dossier's computation gives r/q.",
+   "modern_lens": "Virtual rank of the cotangent complex; projection formula with rational coefficients.",
+   "evidence": [
+    "ega4_4_IV_23#1",
+    "ega4_4_IV_23#2",
+    "ega4_4_IV_37#1",
+    "ega4_4_IV_37#2"
+   ]
+  },
+  {
+   "name": "Subtract the defect to get an additive count",
+   "trigger": "A numerical invariant fails to be additive, so it cannot be computed by breaking the object into pieces or compared generically. (basis: inferred)",
+   "guiding_question": "Which failure term, subtracted, restores additivity, and on which negligible objects does the result vanish?",
+   "template": "Non-additive count -> cokernel length minus kernel length (or its negative) -> additive invariant, then dévissage.",
+   "how": "The Euler characteristic of multiplication by t proves the length formula that makes rational pullback compatible with divisors. The same pattern for an arbitrary endomorphism yields the determinant-length formula.",
+   "modern_lens": "Euler characteristic of a two-term Koszul complex, factoring through K-theory.",
+   "evidence": [
+    "ega4_4_IV_37#4",
+    "ega4_4_IV_37#6"
+   ]
+  },
+  {
+   "name": "Assemble an operation from local cases",
+   "trigger": "An operation on formal sums has no single hypothesis under which it is defined everywhere needed, but several partial recipes. (basis: inferred)",
+   "guiding_question": "Is the output determined coefficient by coefficient, so each point may use its own hypothesis?",
+   "template": "Alternative local conditions -> define each coefficient by any that holds; check agreement on overlaps and local finiteness.",
+   "how": "Pullback of codimension-one cycles uses a different rule by case, and a further finite case is added later without disturbing the earlier ones.",
+   "modern_lens": "Flat pullback and refined Gysin maps unify the cases by an orientation of the map.",
+   "evidence": [
+    "ega4_4_IV_36#1",
+    "ega4_4_IV_37#1",
+    "ega4_4_IV_37#2"
+   ]
+  },
+  {
+   "name": "Build the weighted partner operation",
+   "trigger": "Objects can be pulled back but not pushed forward, and a bare set-theoretic image forgets multiplicity. (basis: inferred)",
+   "guiding_question": "What weights make push-forward additive, functorial, compatible with base change and inverse to pullback up to degree?",
+   "template": "Finite map -> push-forward with degree or norm weights, checked for transitivity and compatibility.",
+   "how": "Cycles are pushed forward weighted by residue degrees. Divisors are pushed forward by the norm, compatibly with divisors of functions.",
+   "modern_lens": "Proper push-forward and transfers.",
+   "evidence": [
+    "ega4_4_IV_34#1",
+    "ega4_4_IV_37#5"
+   ]
+  },
+  {
+   "name": "State the argument for any instance of its interface",
+   "trigger": "The same proof would be repeated for several properties or settings because it uses only a few formal features. (basis: stated)",
+   "guiding_question": "Which closure or invariance properties does my proof use, and what else satisfies them?",
+   "template": "Specific argument -> list of axioms used -> theorem for every property, category or input type satisfying them.",
+   "how": "Properties invariant under étale base change are treated at once. Regular-sequence criteria move to abelian categories with commuting endomorphisms and an abstract separation hypothesis. Principal parts extend formally to sheaves of sets, giving jet schemes.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_4_IV_15#2",
+    "ega4_4_IV_26#4",
+    "ega4_4_IV_05#4"
+   ]
+  }
+ ]
+}

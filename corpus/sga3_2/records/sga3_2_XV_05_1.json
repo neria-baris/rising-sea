@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XV_05#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~1",
+ "page": 287,
+ "term": "L^n_r (sous-foncteur de L_r)",
+ "move": "Filter a moduli problem by the finite stage that detects its symmetries.",
+ "guiding_question": "At what finite stage do approximations determine the relevant symmetries?",
+ "situation": "Consider a smooth affine group G over a base S' and the functor that assigns to each base the smooth subgroups of G lying in a fixed family L_r. One wants to construct finite-type quasi-projective pieces that represent this subgroup functor, so that moduli-style constructions can be carried out by Noetherian methods. In characteristic zero, a single low-order approximation of a connected subgroup already controls which elements of G carry it to itself, and this lets one cut the family down to a finite-stage object. In positive characteristic that shortcut fails. No single low-order approximation of a subgroup seems to separate all the subgroups that need separating, and the symmetries one wants to read off are not visible at any fixed stage. What is missing is a notion P, indexed by an integer stage, that singles out a suitable class of subgroups within the family. The task is to propose P precisely, so that for each stage the resulting pieces are quasi-projective and of finite presentation over quasi-compact bases.",
+ "forbidden_terms": [
+  "L^n_r",
+  "Lrn",
+  "sous-foncteur",
+  "subfunctor",
+  "infinitesimal neighbourhood",
+  "normalizer",
+  "H(n)"
+ ],
+ "reference": "For each integer n ≥ 0 and each base S', L^n_r(S') is the set of smooth subgroups H of G_{S'} that lie in L_r(S') and whose normalizer in G_{S'} equals the normalizer of the n-th infinitesimal neighbourhood H(n) of H. This construction defines a subfunctor of L_r.",
+ "examples": [
+  "The trivial subgroup e of G, whose normalizer and the normalizer of its neighbourhoods are both all of G.",
+  "The group G itself, since its n-th neighbourhood is G and the normalizers coincide trivially.",
+  "A smooth normal subgroup H of G in L_r, whose normalizer is G and whose neighbourhoods are also normal in G."
+ ],
+ "nonexamples": [
+  "A smooth subgroup H whose first-order neighbourhood is normalized by strictly more elements than H itself, a characteristic-p phenomenon where the Lie algebra has more symmetry than the group.",
+  "A non-smooth finite subgroup scheme, which is excluded from the family whatever its neighbourhoods look like.",
+  "A smooth subgroup H whose symmetries only appear at a stage higher than the one being tested, so that the equality fails at that stage."
+ ],
+ "old_notion": "The first-order condition: requiring equality of normalizers only with the first infinitesimal neighbourhood, which suffices in characteristic zero but not in positive characteristic.",
+ "leak": []
+}

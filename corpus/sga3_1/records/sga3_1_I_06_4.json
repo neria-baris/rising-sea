@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_I_06#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~2",
+ "page": 53,
+ "term": "OX-module G-équivariant",
+ "move": "Lift an action on a base to coherent isomorphisms between corresponding fibres.",
+ "guiding_question": "How can a symmetry of a base be lifted consistently to data attached to each point?",
+ "situation": "Let a group G act on a scheme X, and let a sheaf of rings with values on X be given. The model example is a vector bundle over a space with a symmetry: a linear action carries the fibre over each point to the fibre over its translate, so the bundle is genuinely transported by the symmetry. One wants to treat a general sheaf of this kind the same way. A sheaf of ring-valued data F on X, together with the action, should be tied to the symmetry so that the symmetry moves the local data attached to each point to the data at the translated point. The action on the base alone does not determine this. Knowing how G moves X says nothing about how the local data over x and over gx are identified, and these identifications must be chosen so that performing two symmetries in succession agrees with performing their product. What is missing is a notion P that packages, for a sheaf F, identifications of this kind that are coherent under the group law and natural with respect to open sets. Once P is available, one hopes to show that pulling back along a structure-respecting map preserves it. Construct P and identify which sheaves satisfy it.",
+ "forbidden_terms": [
+  "G-équivariant",
+  "équivariant",
+  "equivariant",
+  "OX-module",
+  "O_X-module",
+  "module",
+  "linearization",
+  "cocycle"
+ ],
+ "reference": "A quasi-coherent O_X-module F is G-equivariant when, writing M = W(F) for the associated object on the action, one is given for every point x and every g in G an isomorphism Λ_x(g): x*(F) → (gx)*(F), functorial in open sets U. These isomorphisms must satisfy the cocycle relation Λ_{hx}(g) ∘ Λ_x(h) = Λ_x(gh) for all g, h in G.",
+ "examples": [
+  "O_X itself, with the identity maps as the identifications, for any action of G on X.",
+  "The sheaf of sections of a vector bundle on X whose fibres are acted on linearly and compatibly with the action on X.",
+  "The pullback f*F along a G-equivariant morphism f: Y → X of a sheaf F that already has the property.",
+  "The ideal sheaf of a G-stable closed subscheme of X."
+ ],
+ "nonexamples": [
+  "The constant group G = Z/2 acting trivially on Spec k, with Λ(g) = 2 on k (characteristic not 3): Λ(g)² ≠ 1, so composition fails.",
+  "A sheaf for which, for each g separately, some isomorphism g*F ≅ F is chosen, with no rule relating the choices for different elements of G."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_21#5",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 170,
+ "term": "famille schématiquement dense de sous-préschémas",
+ "move": "Specialize joint structural detection to subobjects and express coverage through the absence of a proper containing subobject.",
+ "guiding_question": "How can I make a notion of coverage by subobjects sensitive to their entire structure?",
+ "situation": "Fix a scheme X and a family of closed subschemes Z_λ of X indexed by a set Λ. When X is reduced, the underlying point sets of the Z_λ can be compared with X directly: if their union is topologically everywhere, they cover X in the point-set sense. A model case is an irreducible algebraic variety, where any nonempty open subset has closure equal to the whole variety. Over a non-reduced scheme, however, point sets are too coarse. Take X = Spec k[x]/(x^2). The single closed point V(x) has the same support as X but a strictly smaller ring of functions. More generally, two families with identical supports can differ sharply in how much of the structure of X their defining ideals detect. One wants a notion P for families of closed subschemes that accounts for their full structure rather than their points, and that reduces to topological coverage when X is reduced. A further goal is to study how such families behave under base change, which requires the notion to be expressed through the ideal sheaves rather than through the points. What is missing is a criterion, phrased in terms of quasi-coherent sheaves on X, that is sensitive to infinitesimal structure and can be verified for explicit families.",
+ "forbidden_terms": [
+  "schematically dense",
+  "schematic density",
+  "schematically dominant",
+  "schematic dominance",
+  "schématiquement dense",
+  "schématiquement dominante",
+  "dense family"
+ ],
+ "reference": "A family (Z_λ) of closed subschemes of X, with ideal sheaves I_λ, is schematically dense if the canonical morphism O_X → ∏_λ i_λ*(O_{Z_λ}) = ∏_λ O_X/I_λ is injective, i.e. the intersection of the ideals I_λ is zero. When X is reduced, this agrees with the topological density of the union of the Z_λ in X.",
+ "examples": [
+  "Spec k[x] with the family {V(x^n) : n ≥ 1}: the ideals (x^n) intersect to zero, although each member is nonreduced.",
+  "Spec k[x,y]/(xy) with the two coordinate axes V(x) and V(y): the ideals (x) and (y) intersect to zero.",
+  "Spec k[x] with k infinite and the family of closed points V(x-a) for a in k: the ideals (x-a) intersect to zero."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^2) with the single closed subscheme V(x): the support is all of X, but the ideal (x) is nonzero.",
+  "Spec k[x] with the family {V(x), V(x^2)}: the intersection of (x) and (x^2) is (x^2), which is nonzero.",
+  "Spec k[x,y] with the single line V(y): it is reduced and nonempty, yet the ideal (y) is nonzero."
+ ],
+ "old_notion": "Topological density: the union of the underlying point sets of the Z_λ is dense in X.",
+ "leak": []
+}

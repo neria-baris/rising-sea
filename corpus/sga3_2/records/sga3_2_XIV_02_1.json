@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XIV_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 231,
+ "term": "sous-groupe de type (C) de G",
+ "move": "Find the geometric subobject associated to an infinitesimal invariant by selecting the connected component of its normalizer.",
+ "guiding_question": "Which normalizer construction recovers a connected geometric object from its infinitesimal substructure?",
+ "situation": "A smooth group scheme G over a base S carries a Lie algebra g, and one would like to attach to it a canonical subgroup built from infinitesimal data. In the model case over a field, a distinguished subalgebra of g, arising as the Lie-theoretic analogue of a maximal torus, determines a subgroup of G through a normalizer construction, and in reductive situations this recovers the familiar maximal torus picture under suitable characteristic hypotheses. The difficulty is that a subalgebra of g does not, in general, integrate to a unique subgroup in arbitrary characteristic or over a base that is not a field: a naive integration may fail to be smooth, may have disconnected fibres, or may have Lie algebra different from the given subalgebra. What is sought is a notion P that singles out, among subgroups of G, those whose Lie algebra is exactly the distinguished subalgebra while their fibres are connected and the family is smooth. Once such subgroups are available, one wants to show that they correspond bijectively to the relevant subalgebras, that their normalizers are well behaved, and that the resulting family is locally trivial in the étale topology, so that the collection of these subgroups forms a parameter scheme. At present the missing ingredient is exactly this notion P, which would make the correspondence between infinitesimal and geometric data precise.",
+ "forbidden_terms": [
+  "type (C)",
+  "sous-groupe de type (C)",
+  "type C",
+  "Cartan subalgebra",
+  "sous-algèbre de Cartan",
+  "Cartan",
+  "smooth closed subgroup",
+  "connected fibres"
+ ],
+ "reference": "For a smooth S-group scheme G with Lie algebra g = Lie(G), a subgroup of type (C) is a smooth closed subgroup scheme D of G with connected fibres such that d = Lie(D) is a Cartan subalgebra of g. Equivalently, each fibre D_s is a type (C) subgroup of the algebraic group G_s.",
+ "examples": [
+  "A maximal torus T of a split reductive group G over a field k, whose Lie algebra is a Cartan subalgebra of g.",
+  "The connected normalizer of a Cartan subalgebra of g in the case where that subalgebra is smooth and the normalizer is smooth with connected fibres.",
+  "The identity component of a smooth group scheme whose Lie algebra is a Cartan subalgebra and whose fibres are connected.",
+  "A constant family of tori over a base S, each fibre a maximal torus of G_s with Lie algebra a Cartan subalgebra."
+ ],
+ "nonexamples": [
+  "A smooth closed subgroup of G whose Lie algebra is a proper subalgebra of g that is not Cartan.",
+  "A subgroup with Lie algebra a Cartan subalgebra but with disconnected fibres, such as a torus extended by a finite nontrivial component group.",
+  "A non-smooth closed subgroup scheme whose Lie algebra happens to contain a Cartan subalgebra."
+ ],
+ "old_notion": "A closed subgroup scheme of G determined only by a Cartan subalgebra of its Lie algebra, without requiring smoothness or connectedness of fibres.",
+ "leak": []
+}

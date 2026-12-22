@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_11#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~3",
+ "page": 192,
+ "term": "𝒰-topos fibré annelé",
+ "move": "Add structure to a compatible family by carrying its operations through the same transport.",
+ "guiding_question": "How can algebraic structure be transported along a construction that already glues underlying objects?",
+ "situation": "A family of topoi is indexed by a category, and the topoi are glued into a single total topos whose objects over the fibers are compatible families of local data. Each fiber carries its own sheaves, and each morphism of the index category induces a pushforward functor between fibers. The aim is to carry algebraic structure through this gluing, so that the limit of such a family inherits an algebraic object assembled from the fiberwise data. The model case is a family of spaces with structure sheaves: a morphism of the index category gives an algebra map from the pullback of the target structure to the source structure, equivalently a map from the target structure to the pushforward of the source structure. The projective limit construction needs the fiberwise algebraic data to be carried along the transitions, and the existing unringed gluing records only the underlying sheaves. What is missing is a notion P that attaches coherent algebraic structure to each fiber and ensures that the transition data respects the gluing on the total site, so that the algebraic operations descend to the limit.",
+ "forbidden_terms": [
+  "𝒰-topos fibré annelé",
+  "topos fibré annelé",
+  "ringed fibred topos",
+  "ringed",
+  "annelé",
+  "sheaf of rings"
+ ],
+ "reference": "A 𝒰-fibered topos is ringed if it carries a sheaf of rings on its total site, equivalently a ring A_i on each fiber F_i together with transition maps φ_f: A_j → f_*A_i for each morphism f: i → j, compatible with composition in the index category. The sheaf of rings on the total site restricts to these fiberwise rings and transition maps, which encode the algebraic structure across the fibers.",
+ "examples": [
+  "A constant family whose fibers are all one ringed topos, with identity transition maps.",
+  "A family of ringed spaces X_i over an index category, with ring maps f^{-1}O_j → O_i for each morphism f.",
+  "A projective system of schemes viewed as a fibered topos, with structure sheaves and pullback maps along the transitions.",
+  "A family of sheaves of Z/n-algebras on an indexed family of sites, with restriction maps compatible with the morphisms of sites."
+ ],
+ "nonexamples": [
+  "A fibered topos whose fibers are sheaves of sets with no algebraic structure, since no ring data is assigned.",
+  "A family with rings on each fiber but no transition maps A_j → f_*A_i, so the fibers are unrelated algebraically.",
+  "A family with ring structures on the fibers whose transition maps go in the wrong direction, A_i → f_*A_j, and do not compose correctly."
+ ],
+ "old_notion": "Unringed fibered topos: a fibered topos with sheaves on each fiber and no algebraic structure or transition maps between rings.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXVI_03#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 301,
+ "term": "position transversale (couple (P, Q) en position transversale)",
+ "move": "Define the position by the equivalent intersection and orbit criteria.",
+ "guiding_question": "How can several equivalent tests identify a geometric relation?",
+ "situation": "Let G be a reductive group over a base S. Its parabolic subgroups are well understood individually: each is the stabilizer of a flag in a representation, and each contains a Borel subgroup. The natural question is how two such subgroups interact. Their intersection is one measure of this, but the intersection alone does not describe the geometry. In a vector space, a generic pair of flags gives a pair of stabilizers whose product fills an unusually large part of the group, while their intersection is as small as it can be. The aim is to introduce a notion P that picks out such pairs of parabolic subgroups over an arbitrary base, and to extend it from the Borel case to families. What is missing is a single condition, checkable fibre by fibre, that certifies this behaviour. Several candidate tests exist, but it is not yet known which of them characterize the desired behaviour, or how they relate to one another.",
+ "forbidden_terms": [
+  "transversal",
+  "transverse",
+  "transversality",
+  "position transversale",
+  "transversal position",
+  "open position"
+ ],
+ "reference": "Two parabolic subgroups P and Q of a reductive S-group G are said to be in transversal position when they satisfy any one (equivalently, all) of the equivalent conditions (i) to (vii) of Theorem 4.2.1. When P and Q are Borel subgroups, this agrees with the earlier definition of Exp. XXII, 5.9.1.",
+ "examples": [
+  "Stabilizers of a line L and a plane H in a 3-dimensional space, with L not contained in H.",
+  "Two distinct lines L and M in a 3-dimensional space, viewed as stabilizers of lines in GL_3.",
+  "Opposite Borel subgroups of GL_n, the upper and lower triangular ones.",
+  "A standard parabolic subgroup of GL_n together with its opposite of the same type."
+ ],
+ "nonexamples": [
+  "A parabolic subgroup P paired with itself, whose intersection is all of P.",
+  "Stabilizers of a line L and a plane H in a 3-dimensional space, with L contained in H.",
+  "Two complete flags of a 3-dimensional space sharing their first line but with different second planes, viewed as Borel subgroups of GL_3."
+ ],
+ "old_notion": "The Borel-case notion of Exp. XXII, 5.9.1, which this notion extends from Borel subgroups to all parabolic subgroups.",
+ "leak": []
+}

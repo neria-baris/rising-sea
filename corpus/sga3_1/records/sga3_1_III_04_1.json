@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_III_04#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~1",
+ "page": 135,
+ "term": "opération de G sur M définie par l'extension (E)",
+ "move": "Define a structure on the quotient through an arbitrary lift, and check that the ambiguity of the lift acts trivially.",
+ "guiding_question": "Which operation that I define using a choice becomes independent of the choice because the ambiguity acts trivially?",
+ "situation": "Consider a short exact sequence of group objects in a category C, in which a commutative subobject M sits inside a middle object E that maps onto a quotient G. For ordinary groups, the structure of E shows how G relates to M, and that relation is well behaved because M is commutative. In a general category, however, one cannot choose preimages element by element, and a choice made separately for each test object need not be functorial. The model example is an ordinary extension with abelian kernel, where the kernel records the infinitesimal differences between liftings. The aim is to set up extension cohomology for group objects in C, so that infinitesimal lifting problems reduce to it. For this, M must carry the structure of a G-module, so that H^2(G, M), Z^1 and H^1 are defined. At present a notion P is missing: a way to obtain this G-module structure from the data of E alone, whenever E splits over G, with a result that does not depend on the splitting chosen. Without a notion P, the cohomological classification of such splittings cannot be stated in C.",
+ "forbidden_terms": [
+  "action",
+  "opération",
+  "operation",
+  "acts on",
+  "conjugation",
+  "Aut"
+ ],
+ "reference": "For an exact sequence 1 -> M -> E -> G of C-groups with M commutative and with the map E -> G admitting a section, the morphism G -> Aut(M) sending each g in G to conjugation by any lift of g in E (which is well defined because M is commutative) is called the action of G on M defined by the extension E.",
+ "examples": [
+  "The trivial extension E = M x G with M commutative: the induced action of G on M is trivial.",
+  "S_3 as an extension 1 -> A_3 -> S_3 -> Z/2 -> 1, where a transposition gives a section and the induced action of Z/2 on A_3 is inversion.",
+  "The dihedral group of order 8 as an extension 1 -> Z/4 -> D_4 -> Z/2 -> 1, with a reflection providing the section and the induced action given by inversion on Z/4.",
+  "A semidirect product M x| G with M commutative, where the given section yields the action of G on M used in the semidirect product."
+ ],
+ "nonexamples": [
+  "Z/4 as an extension 1 -> Z/2 -> Z/4 -> Z/2 -> 1: the action would be trivial, but the sequence has no section.",
+  "Q_8 as an extension 1 -> Z/2 -> Q_8 -> V_4 -> 1: no section exists, so no action is defined by the extension.",
+  "S_3 x Z/2 as an extension 1 -> S_3 -> S_3 x Z/2 -> Z/2 -> 1: the kernel M is not commutative, so the hypothesis fails."
+ ],
+ "old_notion": "The classical conjugation action of a quotient on an abelian kernel for ordinary split extensions, where lifts are chosen element by element.",
+ "leak": []
+}

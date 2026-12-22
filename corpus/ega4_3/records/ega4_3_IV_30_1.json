@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_30#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~6",
+ "page": 241,
+ "term": "f propre au point y (morphisme propre en un point)",
+ "move": "Localize a global compactness property to an open parameter neighbourhood and characterize it by all limiting probes centred there.",
+ "guiding_question": "When can all limiting behaviour centred at a chosen parameter guarantee a compact family on a whole neighbourhood?",
+ "situation": "Consider a morphism of schemes X → Y and a fixed point y of Y. Fibres of X over nearby points may behave well or badly, and one wants to know when the behaviour over some neighbourhood of y can be controlled by what happens at y itself. A known model: a family of varieties over a base where, near one parameter value, every limit of points can be captured inside the family, while elsewhere limits escape through missing boundary. In this model one embeds the family in a projective setting and removes the image of the boundary that lies away from y. What remains over a suitable open neighbourhood of y has all its limits contained within it. The goal is to build a notion P of a morphism at a point y that is local on the base, can be verified by testing limits centred at y, and guarantees that the family behaves well on a whole neighbourhood. What is missing is a precise local condition on X → Y at y that is equivalent to the global behaviour over some neighbourhood, together with criteria for extending rational sections across valuation rings centred at y.",
+ "forbidden_terms": [
+  "proper",
+  "propre",
+  "proper at a point",
+  "propre au point",
+  "properness",
+  "compactification",
+  "universally closed"
+ ],
+ "reference": "A morphism f: X → Y of schemes is proper at a point y of Y if there exists an open neighbourhood U of y in Y such that the restriction f^{-1}(U) → U is a proper morphism. Here a morphism is proper if it is separated, of finite type, and universally closed.",
+ "examples": [
+  "The identity morphism Y → Y, which is proper at every point of Y.",
+  "The projection P^n_S → S from projective space over a base S, which is proper over all of S.",
+  "The inclusion of A^1 minus {1} into A^1, at the point 0, since over U = A^1 minus {1} it is the identity of U.",
+  "A finite morphism Spec(B') → Spec(B) for a finite B-algebra B', which is proper over all of Spec(B)."
+ ],
+ "nonexamples": [
+  "The inclusion of A^1 minus {1} into A^1, at the point 1, since no neighbourhood of 1 gives a proper restriction.",
+  "The inclusion of A^2 minus the origin into A^2, at the origin, since the image is not closed and the fibre over 0 is empty."
+ ],
+ "old_notion": "Global properness of f, meaning f^{-1}(Y) → Y is proper over all of Y.",
+ "leak": []
+}

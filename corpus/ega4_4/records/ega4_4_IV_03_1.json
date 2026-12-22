@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_03#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 26,
+ "term": "S-dérivation",
+ "move": "Axiomatise the properties of a universal example, and re-encode the resulting maps as structure-preserving maps into an auxiliary extension.",
+ "guiding_question": "Can the operations I care about be rewritten as maps in the original category into a slightly enlarged object, so that they become representable?",
+ "situation": "Let f: X → S be a morphism of ringed spaces, and let F be a sheaf of modules on X. The sheaf of relative differentials Ω_{X/S} is already constructed. It comes with a universal map out of the structure sheaf that records first-order variation of functions along the fibres of f. Any linear map from Ω_{X/S} to F therefore produces an additive map from the structure sheaf to F that satisfies a product-type identity. The model case is an algebra B over a base ring A with a B-module L, where one knows which operators on B are determined by their values on generators. The aim is to show that every additive map of sheaves into F satisfying a notion P, checked locally on X, factors through Ω_{X/S}, so that morphisms from the differentials to F are identified with these maps. What is missing is a precise sheaf-level form of notion P: which additive maps from the structure sheaf into F qualify, given that the role of functions pulled back from S must be specified. Uniqueness on affine opens is expected to let local solutions glue, but gluing requires that P is local, and this has not been checked.",
+ "forbidden_terms": [
+  "S-derivation",
+  "S-dérivation",
+  "f-derivation",
+  "f-dérivation",
+  "derivation",
+  "dérivation",
+  "Leibniz rule"
+ ],
+ "reference": "For a morphism f: X → S of ringed spaces and an O_X-module F, an S-derivation of O_X into F is an additive morphism of sheaves of groups D: O_X → F such that D(ts) = tD(s) + sD(t) for local sections s, t of O_X. It also satisfies D(f*(u)·t) = f*(u)·D(t) for local sections u of O_S and t of O_X, where f*(u) is the pullback of u. Together these force D(f*(u)) = 0.",
+ "examples": [
+  "The universal map d: O_X → Ω_{X/S} for a morphism X → S, with F = Ω_{X/S}.",
+  "The zero map O_X → F, for any morphism X → S and any O_X-module F.",
+  "For X = Spec k[x] over S = Spec k, the ordinary derivative d/dx: k[x] → k[x] viewed as a map into F = k[x].",
+  "For X = Spec k[x, t] over S = Spec k[t], the map ∂/∂x, which kills the pulled-back base variable t."
+ ],
+ "nonexamples": [
+  "For X = Spec k[x, t] over S = Spec k[t], the map ∂/∂t, which satisfies the product rule but sends the pulled-back base variable t to 1.",
+  "Multiplication by a fixed nonzero function g on k[x], which is additive but fails the product rule since g·st differs from 2g·st.",
+  "The second-order operator d²/dx² on k[x], which is additive but fails the product rule."
+ ],
+ "old_notion": "The derivation of a ring relative to a base ring, i.e. an A-derivation of an A-algebra into a module, which is the affine case of the sheaf notion.",
+ "leak": []
+}

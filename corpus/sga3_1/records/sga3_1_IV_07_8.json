@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_07#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 241,
+ "term": "X/R comme faisceau-quotient dans la catégorie des faisceaux (convention)",
+ "move": "Take the problematic operation in a larger category where it always behaves well, then ask separately whether the result lies in the original one.",
+ "guiding_question": "Is my difficulty that the object does not exist, or that I insist it exist in too small a world? Where would it always exist and obey the usual rules?",
+ "situation": "We study objects built from a base category of schemes, where a group G acts on an object X and we want the object that identifies points along the orbits. Some facts are known. When G is finite and acts freely, the identifications behave well over fields. For the n-th power map on the multiplicative group, the expected target is the multiplicative group modulo the n-th roots of unity, which should be isomorphic to the multiplicative group via the power map. Over an arbitrary ring, however, the power map is not surjective on points, and surjectivity is recovered only after passing to a flat cover. We want to show that identifying points along any given relation behaves like set-theoretic identification: a group law descends to the result, and the isomorphism theorems hold for it. What is missing is a notion P that assigns to every such relation an object that is well defined, stable under base change, and compatible with products. Inside the original base category this object often does not exist, and when it does exist it may fail to commute with base change. We need a setting where the identification always makes sense and obeys the usual rules, together with a criterion for when the result lies back in the original category.",
+ "forbidden_terms": [
+  "faisceau-quotient",
+  "faisceau quotient",
+  "sheaf quotient",
+  "quotient sheaf",
+  "X/R",
+  "quotient"
+ ],
+ "reference": "For a C-equivalence relation R on an object X of C, X/R denotes the quotient of X by R in the category of sheaves, namely the sheafification of the presheaf coequalizer of the two projections R ⇉ X. It is representable by an object of C exactly when the quotient exists in C, in which case it is that object.",
+ "examples": [
+  "The diagonal relation on any scheme X, whose quotient is X itself.",
+  "A scheme X over Z[1/2] with the relation identifying x with -x, a free action of Z/2, whose quotient is representable.",
+  "The n-th power map G_m → G_m over Z[1/n], whose quotient by μn is representable by G_m.",
+  "A finite étale covering Y → S viewed as an action of a finite group, where the quotient is S."
+ ],
+ "nonexamples": [
+  "The naive presheaf quotient of X by R before sheafification, which is generally not a sheaf.",
+  "A pair of maps R ⇉ X that is not reflexive, so it is not an equivalence relation and carries no quotient of this kind.",
+  "The coequalizer computed in the category of schemes, which can differ from the sheaf-theoretic one and need not commute with base change."
+ ],
+ "old_notion": "The quotient of X by R taken in the base category C, which exists only in special cases and need not commute with base change.",
+ "leak": []
+}

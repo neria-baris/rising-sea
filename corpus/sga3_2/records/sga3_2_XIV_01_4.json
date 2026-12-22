@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIV_01#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 222,
+ "term": "sous-algèbre de Cartan (sur un préschéma)",
+ "move": "Extend a classical substructure fibrewise while requiring the local splitting needed for pullbacks and endomorphism tests.",
+ "guiding_question": "Which local splitting condition is needed so fibrewise substructures remain genuine subobjects under changes of the base?",
+ "situation": "Over a field of characteristic zero, a distinguished maximal subalgebra of a semisimple complex Lie algebra can be recovered from the generalized zero eigenspace of the adjoint action of a regular element. Take this as the model example. The goal is to transport this construction to a Lie algebra g that is free of finite rank over an arbitrary base scheme S, so that subgroups and tori can later be built over S and the scheme parametrizing such subalgebras can be studied. Naively, one would impose the field condition on each fibre g(s) and expect the resulting family to vary well. But a submodule satisfying only fibrewise conditions need not remain a genuine subobject when the base is changed, and an adjoint operator that is invertible on each fibre of the quotient need not stay invertible in families. What is missing is a notion P that ties the fibrewise behaviour to the global module structure, so that the fibrewise subalgebras are carried compatibly under pullback and form a smooth family. Identify which notion P achieves this, and show that it recovers the classical generalized-eigenspace construction when S is a field.",
+ "forbidden_terms": [
+  "Cartan subalgebra",
+  "sous-algèbre de Cartan",
+  "Cartan",
+  "direct summand",
+  "vector subbundle",
+  "fibrewise Cartan"
+ ],
+ "reference": "For a locally free finite-type Lie algebra g over a scheme S, a Lie subalgebra d of g is a Cartan subalgebra if d is a locally direct-summand submodule of g and, for every point s of S, the fibre d(s) is a Cartan subalgebra of g(s).",
+ "examples": [
+  "Over Spec k for a field k, the diagonal matrices in gl_n(k).",
+  "Over Spec Z, the diagonal matrices in gl_n(Z), for n at least 1.",
+  "Over Spec R for any commutative ring R, the diagonal matrices in gl_2(R).",
+  "Over Spec k[t], the conjugate of the diagonal matrices in gl_2(k[t]) by an element of GL_2(k[t])."
+ ],
+ "nonexamples": [
+  "Over Spec k[t], the upper triangular matrices in gl_2(k[t]), whose fibres are Borel subalgebras rather than Cartan subalgebras.",
+  "Over Spec k[t], the diagonal matrices diag(a, b) with a congruent to b modulo t, whose fibre at t = 0 is only the scalar matrices and so has the wrong dimension."
+ ],
+ "old_notion": "A Cartan subalgebra of a Lie algebra over a field, defined as a nilpotent self-normalizing subalgebra, with no condition on the family over a base.",
+ "leak": []
+}

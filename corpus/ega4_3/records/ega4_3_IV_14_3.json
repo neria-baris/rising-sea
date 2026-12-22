@@ -1,0 +1,34 @@
+{
+ "id": "ega4_3_IV_14#3",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 112,
+ "term": "spectre maximal Spm(A) d'un anneau de Jacobson A",
+ "move": "Restrict to a sufficient point set while retaining all local algebra of the original object.",
+ "guiding_question": "Can I retain the classical point set while preserving all the local algebra needed to reconstruct the objects and their maps?",
+ "situation": "Over an algebraically closed field, a classical affine variety is understood through its points: its functions are determined by pointwise values, and each principal open is again a variety with a ring of functions. Scheme theory replaces these points by all prime ideals, including generic points that a classical reader cannot see. One would like to keep the classical point-level picture while still reconstructing the full scheme-theoretic data: the local rings, the nilpotent structure, and the morphisms between objects. Working with points alone seems to discard exactly the information needed, since pointwise functions only capture reduced structure. The question is which rings admit such a points-based model in which the local algebra survives intact, so that a morphism between such models extends uniquely to the corresponding schemes whenever it comes from a finite-type ring map. What is missing is a notion P: a property of a ring that guarantees the points carry enough structure to rebuild the object, and that can be checked in concrete cases such as polynomial rings over fields and rings of integers.",
+ "forbidden_terms": [
+  "maximal spectrum",
+  "Spm",
+  "spectre maximal",
+  "Jacobson",
+  "anneau de Jacobson",
+  "maximal ideal",
+  "closed point"
+ ],
+ "reference": "For a Jacobson ring A, the maximal spectrum Spm(A) is the ringed space whose underlying set is the set of maximal ideals of A. Its topology is the subspace topology induced from Spec(A), and its structure sheaf is the restriction of the structure sheaf of Spec(A) to this subspace.",
+ "examples": [
+  "k[x] for a field k: its maximal ideals (f) with f irreducible, with the restricted functions.",
+  "Z: its nonzero primes (p), a space with the cofinite topology whose stalks are the localizations Z_(p).",
+  "A finite-dimensional algebra over a field k: a finite discrete set of points, each with its residue field.",
+  "k[x,y]/(xy) for a field k: the closed points of the two coordinate axes, with their local rings."
+ ],
+ "nonexamples": [
+  "Spec(k[x]) itself: it contains the generic point (0), which is not a maximal ideal.",
+  "Spec(Z) itself: it contains the prime (0), which is not maximal, so it is the full prime spectrum rather than the points-only object.",
+  "Z_(p), the localization of Z at a prime p: its zero ideal is not an intersection of maximal ideals, so the construction is not defined for it."
+ ],
+ "old_notion": "The full prime spectrum Spec(A), which mixes classical points with non-closed points and so loses the classical picture.",
+ "leak": []
+}

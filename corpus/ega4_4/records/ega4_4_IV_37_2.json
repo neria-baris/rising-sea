@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_37#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 292,
+ "term": "rational multiplicity ν_x' of a cycle under f* in case 4°",
+ "move": "Re-express an invariant of the special fibre through generic data that agrees with it in the good case, and take that expression as the definition elsewhere, enlarging the coefficients if needed.",
+ "guiding_question": "Which expression for my invariant uses only generic or stable data and agrees with the old one wherever the old one is valid?",
+ "situation": "Let f: X' → X be a finite morphism of schemes, where the base X is a singular one-dimensional scheme, and consider the pushforward of cycles along f as a tool for pulling back divisors. Over a point x of X that is not flatly covered by f, the naive count of points of X' above x, weighted by fibre lengths, stops being compatible with divisors. A model case is a one-dimensional local domain A = R + tC[[t]] inside its normalization A' = C[[t]]. The extension is finite and an isomorphism at the generic point, but the residue field of A' is a quadratic extension of that of A, and A' is not free over A. One would like to attach to each point x' of X' over x a quantity that is still defined when f fails to be flat, that uses only generic or stable information, and that agrees with the integer count wherever the count is valid. Such a quantity should restore the projection formula cyc(f*D) = f*(cyc D) at the points where f is not flat. What is missing is a notion P that gives a formula for this quantity in the non-flat situation and remains consistent with the flat case.",
+ "forbidden_terms": [
+  "rational multiplicity",
+  "multiplicité rationnelle",
+  "fractional multiplicity",
+  "rational coefficient",
+  "multiplicity",
+  "ν_x'"
+ ],
+ "reference": "For a point x' of X' lying over x and satisfying condition (iv), the rational multiplicity of x' is the quotient of the generic rank over K of the local module of X' over x, where K is the total fraction ring of the local ring at x, by the residue degree [k(x'):k(x)]. In cases where f is flat over x, or where x' lies over a discrete valuation ring, this rational number equals the integer n_x'.",
+ "examples": [
+  "A = R + tC[[t]] inside C[[t]] at the closed point: generic rank 1, residue degree 2, value 1/2.",
+  "A = k[t] inside k[t] (flat, identity) at a point x' with fibre length 2 and residue degree 1: value 2, the integer count.",
+  "A one-dimensional local domain with a birational finite extension whose closed residue field extension has degree 3 and whose generic rank is 1: value 1/3.",
+  "A finite flat extension of local rings with fibre length 1 and residue degree 2 at x': value 1 times 2 divided by 2, which is the integer 1."
+ ],
+ "nonexamples": [
+  "The generic rank 1 of C[[t]] over R + tC[[t]] without dividing by the residue degree, which gives 1 instead of 1/2 and fails the projection formula.",
+  "The residue degree [k(x'):k(x)] = 2 alone, which is an integer but not a multiplicity compatible with divisors.",
+  "The plain length of the closed fibre ring of C[[t]] over R + tC[[t]], which is not compatible with divisors in the non-flat case."
+ ],
+ "old_notion": "The integer multiplicity n_x', defined by fibre length times residue degree and valid only where f is flat over x or x' lies over a discrete valuation ring.",
+ "leak": []
+}

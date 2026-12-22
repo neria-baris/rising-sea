@@ -1,0 +1,31 @@
+{
+ "id": "ega3_1_0_08#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 62,
+ "term": "condition de Mittag-Leffler (ML)",
+ "move": "Weaken a condition demanded of every step to the condition that each level's incoming information eventually stabilizes, and work with the stable part.",
+ "guiding_question": "If my approximations do not all extend, does each level at least have a stable set of those that extend arbitrarily far?",
+ "situation": "Let C be an abelian category in which projective limits exist, and consider a projective system of objects indexed by a directed set. The limit functor is only left exact, so a short exact sequence of systems produces limits that may fail to remain exact on the right. Cohomology groups of a sheaf on the infinitesimal neighbourhoods of a fibre form such a system, and one would like cohomology to commute with the limit. In analysis, a classical limit construction over an exhaustion works when the restriction maps have large images. In algebra, finite-dimensional towers and finite-length modules behave well for a related reason, since their decreasing images cannot keep shrinking. Requiring every transition map to be surjective is too strong for cohomology, cycles and images, where surjectivity is usually lost. The aim is to identify a notion P of a projective system, weaker than surjectivity, under which the limit is exact and cohomology commutes with it. Such a notion should be preserved under quotients and extensions, and should be checkable on the systems arising from formal functions. What is missing is the precise property P, which must be formulated directly in terms of the images of the transition maps from higher levels.",
+ "forbidden_terms": [
+  "Mittag-Leffler",
+  "Mittag-Leffler condition",
+  "condition de Mittag-Leffler",
+  "ML",
+  "eventually constant"
+ ],
+ "reference": "A projective system (A_α, f_αβ) indexed by a directed set satisfies the Mittag-Leffler condition if for every index α there exists β ≥ α such that for every γ ≥ β, the image f_αγ(A_γ) equals f_αβ(A_β). Thus at each level the images coming from higher levels stop changing after some point.",
+ "examples": [
+  "Surjective system: every transition map is surjective, so every image is all of A_α.",
+  "Finite-dimensional vector spaces with arbitrary linear transition maps: the decreasing dimensions of the images must stop changing.",
+  "Decreasing chain A_0 ⊇ A_1 ⊇ ... of submodules of an artinian module, with inclusions as transition maps.",
+  "Inverse system of finite groups with arbitrary homomorphisms: the images of finite groups along the system stop shrinking."
+ ],
+ "nonexamples": [
+  "The integers Z with multiplication by p as every transition map: the images p^n Z strictly decrease forever.",
+  "A_n = ⊕_{k≥n} Z with inclusions as transition maps: the images ⊕_{k≥γ} Z strictly decrease without stabilizing."
+ ],
+ "old_notion": "Surjectivity of all transition maps (a surjective projective system), which is stronger and fails for systems of cohomology groups.",
+ "leak": []
+}

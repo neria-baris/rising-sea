@@ -1,0 +1,33 @@
+{
+ "id": "sga2_I_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_I",
+ "page": 13,
+ "term": "ΓZ(F) for a locally closed subset Z",
+ "move": "Extend a definition to the closure of its domain under the natural decompositions by reducing locally to the known case and proving independence of the reduction.",
+ "guiding_question": "Is the class of inputs for which my construction is defined stable under the cuts and complements my arguments perform, and if not, can I define it on the enlarged class by a choice that I then prove immaterial?",
+ "situation": "Let X be a topological space and F a sheaf of abelian groups on X. For closed subsets we have a well-behaved theory of sections concentrated on the subset, and for open subsets the ordinary sections over the open set form a second case. Many natural subsets fall under neither, such as the difference Z − Z′ of two closed sets with Z′ contained in Z, or a stratum of a variety. Given a decomposition of a closed set into a closed piece and its complement, one would like an exact sequence relating the three pieces of F-sections, surjective on the right when F is flasque. The obstacle is that the class of closed sets is not stable under differences, so the closed-set theory cannot be applied to the complementary piece. We want a notion P, applicable to subsets for which the theory extends, such that the class of subsets with P is stable under the cuts and complements of such decompositions, and such that the extended construction does not depend on auxiliary choices. The open case should recover ordinary cohomology. What is missing is a precise class of subsets closed under these operations, together with a proof that the extended construction is well defined on that class.",
+ "forbidden_terms": [
+  "locally closed",
+  "localement fermée",
+  "Γ_Z(F)",
+  "ΓZ(F)",
+  "support",
+  "supported sections",
+  "closed in an open"
+ ],
+ "reference": "For a subset Z of X that is closed in some open subset V of X, set Γ_Z(F) = Γ_Z(V, F|V), the group of sections of F over V whose support lies in Z. This is independent of the choice of V, because two admissible choices agree on their intersection and a section with support in Z is determined by its restrictions to any open set in which Z is closed.",
+ "examples": [
+  "Z a closed subset of X: sections of F on X with support in Z (take V = X).",
+  "Z an open subset of X: the ordinary sections Γ(Z, F) (take V = Z).",
+  "Z = Z″ − Z′ with Z′ ⊂ Z″ closed in X, a stratum-like difference, closed in the open complement of Z′.",
+  "Z = a closed point or a finite union of a closed set and an open set meeting it in a closed way, e.g. the open unit disk together with a boundary point of the closed disk, closed in a suitable open neighbourhood."
+ ],
+ "nonexamples": [
+  "The rationals Q in R: dense, neither open nor closed, and not closed in any open subset of R.",
+  "The irrationals in R: dense with dense complement, so no open set in which they are closed except the empty set."
+ ],
+ "old_notion": "Sections with support in a closed subset Z of X, defined only when Z is closed in X.",
+ "leak": []
+}

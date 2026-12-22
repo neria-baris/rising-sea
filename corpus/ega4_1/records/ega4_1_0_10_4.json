@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_10#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 78,
+ "term": "formellement lisse (A-algèbre topologique)",
+ "move": "Add a continuity condition to a lifting property so that it is tested only on data of finite order while the lift may be found at a deeper level.",
+ "guiding_question": "When a property is meant for completed or infinite objects, which topology on the tests keeps it equivalent to its finite approximations?",
+ "situation": "Let A be a noetherian ring and let B be a complete local A-algebra, such as a power series ring over a field k, equipped with the topology of its maximal ideal. One wants to decide when a notion P of such completed objects can be checked on finite approximations, that is, modulo powers of the maximal ideal, or against discrete test algebras. Known facts: for discrete algebras, the corresponding question is already well understood, and power series rings admit a rich family of extensions. Typical models are k[[T_1,...,T_n]] over k and the Cohen ring W(F_q) over Z_p, a complete discrete valuation ring with residue field F_q. The goal is a characterisation of notion P strong enough to support a pointwise study of morphisms of finite type, and to relate it to geometric regularity over a field. What is missing is a choice of topology on the test algebras and test ideals under which the condition depends only on finite-order data, so that it is stable under completion. Without that choice, the condition on arbitrary homomorphisms cannot be verified in practice and does not survive passage to completions.",
+ "forbidden_terms": [
+  "formellement lisse",
+  "formally smooth",
+  "formal smoothness",
+  "lisse",
+  "smooth",
+  "formal",
+  "formally",
+  "lifting"
+ ],
+ "reference": "A topological A-algebra B is formally smooth over A if, for every discrete topological A-algebra C and every nilpotent ideal J of C, every continuous A-algebra homomorphism u: B → C/J factors as B → C → C/J, where the first map v: B → C is a continuous A-algebra homomorphism. The condition quantifies over all discrete test algebras C and all nilpotent ideals J, and requires continuity of the lift v.",
+ "examples": [
+  "k[[T_1,...,T_n]] with its adic topology, over a field k.",
+  "The Cohen ring W(F_q) over Z_p with the p-adic topology, which is étale over Z_p.",
+  "Z_p[[T]] with its adic topology over Z_p.",
+  "k[[T]] with its T-adic topology over any field k of characteristic p."
+ ],
+ "nonexamples": [
+  "The dual numbers k[ε]/(ε²) over a field k, with discrete topology, since a lift of the identity to C with ε² ≠ 0 fails.",
+  "Z/p²Z over Z, since its identity map does not lift to Z/p³Z modulo the ideal p²Z/p³Z."
+ ],
+ "old_notion": "Discrete formal smoothness: the lifting condition imposed only for discrete topological algebras B, with arbitrary (not necessarily continuous) homomorphisms.",
+ "leak": []
+}

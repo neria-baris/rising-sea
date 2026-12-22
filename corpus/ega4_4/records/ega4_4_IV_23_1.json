@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_23#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~5",
+ "page": 184,
+ "term": "codimension transversale de Y dans X au point y",
+ "move": "Take the linear invariant of first-order data that computes a classical numerical invariant in the good case, and use it as the definition in the general case.",
+ "guiding_question": "Which computable piece of my data determines this invariant in the cases I understand, and can it serve as the definition where the original construction breaks down?",
+ "situation": "Consider a variety X and a closed subvariety Y cut out locally by r independent equations. In this model case Y is smooth, and the number r matches the number of normal directions and the drop in dimension. The aim is to develop a theory of regular immersions that works over a flat base and without noetherian hypotheses, so that every such immersion carries a numerical invariant of its own. The existing numerical invariant is topological: it is read off from dimensions of local rings at generic points of the components of Y, and its link to the equations depends on noetherian dimension theory. Without noetherian assumptions this older invariant no longer controls regular immersions, yet some numerical quantity attached to the immersion remains well defined. The task is to identify a notion P: a computable invariant attached directly to the immersion, which agrees with the old invariant in the well-behaved case and is compatible with base change. One must be able to state and prove its equality with the equation count in the noetherian setting. Specify P and prove its basic properties.",
+ "forbidden_terms": [
+  "transversal codimension",
+  "codimension transversale",
+  "codim",
+  "codimension",
+  "codim^(Y, X)",
+  "transversale"
+ ],
+ "reference": "For a subscheme Y of X defined by a quasi-coherent ideal I such that I/I^2 is locally free, the transversal codimension of Y in X at a point y is the rank at y of the free O_{Y,y}-module I/I^2, written codim_y(Y, X). It is defined only when I/I^2 is locally free, which holds for regular immersions.",
+ "examples": [
+  "Y = V(x_1, ..., x_r) in affine n-space over a field: I/I^2 is free of rank r, so the value is r.",
+  "Y = the origin in the affine plane over a field, with I = (x, y): the value is 2.",
+  "Y = X itself, so I = 0 and I/I^2 = 0: the value is 0, as for an open immersion.",
+  "Y = V(xy) in the affine plane: I is principal, so I/I^2 is free of rank 1 over O_Y and the value is 1, even though Y is singular at the origin."
+ ],
+ "nonexamples": [
+  "Y = V(x, y^2) in the affine plane: I/I^2 has k-dimension 3 at the origin while O_Y has dimension 2, so it is not free and no value is given.",
+  "Y = V(x^2, xy) in the affine plane: I/I^2 is not locally free at the origin, so the definition does not apply."
+ ],
+ "old_notion": "The topological codimension of Y in X, computed from dimensions of local rings at generic points of the components of Y, which depends on noetherian dimension theory.",
+ "leak": []
+}

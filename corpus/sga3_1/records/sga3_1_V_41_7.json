@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_41#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~9",
+ "page": 588,
+ "term": "Gp(L)",
+ "move": "Apply a dual group construction to a universal algebra with the needed relations.",
+ "guiding_question": "Can a universal algebra turn infinitesimal data into a universal geometric object?",
+ "situation": "Let k be a field of characteristic p, and let L be a p-Lie algebra over k: a k-Lie algebra equipped with a p-operation that is semilinear and compatible with the bracket. For finite-dimensional p-Lie algebras, one knows the basic model cases. The one-dimensional p-Lie algebra with zero p-operation corresponds to the height-one group scheme alpha_p, and the one-dimensional p-Lie algebra whose p-operation is the identity corresponds to mu_p. In both cases the Lie algebra of the group recovers the p-Lie data. What is wanted is a construction that takes an arbitrary p-Lie algebra L and produces a group-valued object on k-algebras whose homomorphisms into a fixed group G are in natural bijection with p-Lie maps from L into Lie(G), at least when L is flat over the base. The obstacle is that the naive candidate, built from the bracket alone, forgets the p-power relations imposed by the p-operation, so it cannot see height-one behavior. One must therefore find a notion P that encodes these p-power relations inside a construction that still carries a group structure, and then verify that notion P is universal in the sense above. Does such a notion P exist, and is it the unique object with the required universal property?",
+ "forbidden_terms": [
+  "Gp(L)",
+  "Up(L)",
+  "Spf* Up(L)",
+  "restricted enveloping algebra",
+  "algèbre enveloppante restreinte",
+  "formal group"
+ ],
+ "reference": "Gp(L) is the k-formal group Spf* Up(L) attached to a p-Lie algebra L over k, where Up(L) is the restricted enveloping algebra of L. Up(L) is a k-bialgebra whose primitive elements recover L, so by the general correspondence it determines a k-functor in groups, namely the formal group whose ring of functions is the continuous dual of Up(L).",
+ "examples": [
+  "L = 0 (zero-dimensional): Gp(L) is the trivial group.",
+  "L one-dimensional with zero bracket and zero p-operation: Gp(L) is alpha_p.",
+  "L one-dimensional with p-operation equal to the identity: Gp(L) is mu_p.",
+  "L = Lie(alpha_p x alpha_p) with zero p-operation: Gp(L) recovers alpha_p x alpha_p."
+ ],
+ "nonexamples": [
+  "The constant group Z/pZ, which is étale and has trivial Lie algebra, so it is not Gp of its Lie algebra.",
+  "The additive group G_a, which is smooth rather than infinitesimal, so it is not a height-one group of this form."
+ ],
+ "old_notion": "Formal groups built from the Lie bracket alone, ignoring the p-power operation.",
+ "leak": []
+}

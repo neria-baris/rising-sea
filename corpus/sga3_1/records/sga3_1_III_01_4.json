@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_III_01#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~1",
+ "page": 114,
+ "term": "L_X (X+-foncteur en groupes abéliens)",
+ "move": "Collect the groups of differences between solutions into one functorial object over the space of problems, depending only on the data being lifted.",
+ "guiding_question": "What is the difference between two solutions of my problem, and does the object in which that difference lives depend only on the problem and not on either solution?",
+ "situation": "Fix a base scheme S and a thickening X+ of a scheme X, where the thickening ideal J satisfies J squared equal to zero and is killed by a larger ideal I. Test schemes Y over X+ come with morphisms from their thickened parts to X, and each such morphism has a reduction on the closed parts. Known facts: liftings of a morphism through a square-zero thickening exist locally but are not unique. In the simplest model, over dual numbers with a smooth X, the freedom in choosing a lift of a point on the special fibre is governed by a linear object attached to that fibre. What is wanted is one object that assigns to every test scheme Y over X+ a single group, which does not depend on any chosen lift and changes correctly when Y or X is varied. Such an object would let one transport group laws through the lifting description uniformly, and would make the set of lifts into a torsor under it. Missing: a notion P that produces such a group for each test scheme, using only the reduced data of the morphism together with the thickening, and that is functorial in both the test scheme and X.",
+ "forbidden_terms": [
+  "L_X",
+  "L_X functor",
+  "X+-functor of abelian groups",
+  "foncteur en groupes abéliens",
+  "cotangent",
+  "differentials",
+  "différentielles",
+  "derivation"
+ ],
+ "reference": "For an X+-scheme Y with structure morphism g_J: Y_J → X_J, set L_X(Y) = Hom_{O_{Y_0}}(g_0^*(Ω¹_{X_0/S_0}), J·O_Y), where J·O_Y is regarded as an O_{Y_0}-module because it is killed by I. This assignment makes L_X an X+-functor from X+-schemes to abelian groups.",
+ "examples": [
+  "Y = X+ with g_J the identity, and X = A^1_k, X+ = A^1 over k[ε] with J = εO: L_X(X+) is free of rank one over k[t].",
+  "X smooth over S of relative dimension d, Y = X+: L_X(X+) is locally free of rank d over O_{X_0}.",
+  "Y = X_0 regarded as an X+-scheme with J·O_Y = 0: L_X(Y) is the zero group.",
+  "S = Spec k, X = Spec k, Y = X+ = Spec k[ε]: L_X(Y) is zero, since Ω¹ of k over k vanishes."
+ ],
+ "nonexamples": [
+  "Hom_{O_Y}(Ω¹_{Y/S}, J·O_Y): the differentials are taken on Y rather than pulled back from X_0, so the result depends on Y_J and not only on the reduced data.",
+  "The set of lifts of g_J to X+: it is a torsor rather than a group, and it has no canonical identity element.",
+  "Hom_{O_{Y_0}}(g_0^*(Ω¹_{X_0/S_0}), O_Y): the target is the whole structure sheaf rather than J·O_Y, so the group is not killed by the thickening and is not the right object."
+ ],
+ "old_notion": "The per-morphism comparison group of two liftings in SGA 1 III 5.1, which is attached to one morphism at a time and is not a functor in Y.",
+ "leak": []
+}

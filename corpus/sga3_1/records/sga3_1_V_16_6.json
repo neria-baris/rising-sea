@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_16#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": "384",
+ "term": "centralisateur CentrG(Z) d'un sous-schéma Z",
+ "move": "Reformulate commutation with a varying subobject as equality between its induced action and a trivial action.",
+ "guiding_question": "Can I express commutation with an entire structured family as a fixed-point locus for its action and use a general representability theorem?",
+ "situation": "Let G be a group scheme over a base S, and let Z be a closed subgroup scheme of G. The group G acts on itself by conjugation, and Z acts on G through this induced action. The classical model is matrix groups. For a matrix subgroup, the matrices left unchanged by conjugation by every element of the subgroup satisfy explicit coefficient equations, so they form a subgroup cut out by those equations. For instance, the matrices left unchanged by conjugation by a unipotent upper-triangular group are the scalars plus a multiple of one elementary matrix. The aim is to build the analogous object for an arbitrary group scheme Z, as a subgroup scheme of G, so that the condition of being left unchanged by all of Z remains a geometric condition compatible with change of base. Testing this condition on geometric points alone is insufficient. When Z is nonreduced, infinitesimal elements and equations are invisible to such a test, so one must check the whole action morphism. What is missing is a notion P that packages this subgroup functor so that it is representable by a closed subgroup scheme, and whose behaviour under smoothness and connectedness hypotheses can be controlled.",
+ "forbidden_terms": [
+  "centralizer",
+  "centralisateur",
+  "CentrG",
+  "centraliser",
+  "centralizes",
+  "commuting",
+  "commutant",
+  "commutes with"
+ ],
+ "reference": "For a group scheme G over S acting on itself by conjugation and a subgroup scheme Z of G acting on G through this induced action, CentrG(Z) is the subgroup functor of G sending an S-scheme T to the elements g in G(T) such that g z g^(-1) = z for every T'-valued point z of Z, for every T-scheme T'. It is the subfunctor of G of elements fixed by the action of Z under conjugation, and it is called the centralizer of Z in G.",
+ "examples": [
+  "G = GL_n over a field k, Z the trivial subgroup: CentrG(Z) = G.",
+  "G = GL_2 over k, Z the diagonal torus D: CentrG(Z) = D.",
+  "G = GL_2 over k, Z the unipotent upper-triangular group U: CentrG(Z) = {[[a, b], [0, a]] : a in G_m, b in G_a}.",
+  "G = GL_n over k, Z the scalar subgroup G_m: CentrG(Z) = G."
+ ],
+ "nonexamples": [
+  "G = GL_2 over k, Z = U: the upper-triangular Borel subgroup B is strictly larger than CentrG(U), since its generic elements do not fix U under conjugation.",
+  "For a nonreduced Z such as alpha_p inside G, the reduced subgroup of elements fixed by Z on geometric points only: it misses the infinitesimal equations defining the fixed locus.",
+  "The abstract group of k-points of GL_2 fixing a given subgroup of k-points, with no group scheme structure: it ignores the nonreduced part of Z and does not represent the fixed-point functor."
+ ],
+ "old_notion": "The fixed-point subgroup defined pointwise, by testing conjugation invariance only on geometric points or k-points of Z, which fails to be a subgroup scheme when Z is nonreduced.",
+ "leak": []
+}

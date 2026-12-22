@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_02#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 12,
+ "term": "algèbre symétrique du O_S-Module ê, S(ê)",
+ "move": "Replace a coordinate presentation by the free object with a universal property, then use its compatibility with localization to globalize it.",
+ "guiding_question": "Which of my formulas uses chosen generators, and what is the free object on the data that needs no choice and commutes with change of base?",
+ "situation": "Let S be a scheme and let E be a sheaf of O_S-modules that need not be locally free. Over an affine open where E is free on a chosen basis, one can write down a polynomial algebra over O_S whose spectrum is the total space of E, and these algebras are commutative and quasi-coherent. The difficulty is that a basis is not canonical, and E often has no basis on any open, so the local polynomial algebras do not obviously agree on overlaps. One wants a sheaf of commutative O_S-algebras attached to E without making any choices. It should restrict well to smaller opens, commute with localization, and be stable under arbitrary base change S' → S. When E is of finite type, its graded pieces should also be of finite type. Let P be a notion that is intrinsic to the module, independent of coordinates, and compatible with base change. The task is to build a sheaf of this kind, prove it is quasi-coherent, and check that it reduces to the polynomial description when E is free. What is missing is a precise statement of P that yields this sheaf globally.",
+ "forbidden_terms": [
+  "symmetric algebra",
+  "algèbre symétrique",
+  "symmetric",
+  "S(ê)",
+  "S(E)",
+  "Sym",
+  "freely generated"
+ ],
+ "reference": "For a sheaf of O_S-modules E, the symmetric algebra S(E) is the sheaf associated to the presheaf U ↦ S(E(U)), where S(E(U)) is the symmetric algebra of the O(U)-module of sections E(U). It is a sheaf of commutative O_S-algebras, and it is the O_S-algebra obtained from E by the sheafified symmetric construction. When E is quasi-coherent, S(E) is quasi-coherent, and its restriction to an open where E is free on a basis is the polynomial algebra in that basis.",
+ "examples": [
+  "O_S^n, free of rank n: S is the polynomial algebra O_S[T_1,...,T_n].",
+  "The ideal (x,y) in k[x,y], as a module: its symmetric algebra is k[x,y][T_1,T_2]/(yT_1 - xT_2).",
+  "The torsion module O/(x) over k[x]: its symmetric algebra is k[x][T]/(xT).",
+  "A rank-2 locally free sheaf glued from local free modules: S is glued from local polynomial algebras in two variables."
+ ],
+ "nonexamples": [
+  "The tensor algebra of a free rank-2 module: noncommutative, since T_1T_2 differs from T_2T_1.",
+  "The exterior algebra of a free rank-2 module: T^2 = 0 forces anticommutation, not commutation.",
+  "The divided power algebra of a free rank-1 module: it has the same degree-1 part as the polynomial algebra but a different product on degree 2, where T^2 is divided by 2."
+ ],
+ "old_notion": "The polynomial algebra O_S[T_1,...,T_n] attached to a chosen local basis of E, valid only where E is free and not canonical.",
+ "leak": []
+}

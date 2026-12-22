@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XV_07#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 304,
+ "term": "C_T (sous-préschémas en groupes centralisateurs de sous-tores)",
+ "move": "Parameterize objects by a fiberwise structural characterization.",
+ "guiding_question": "Can a geometric family be described without making a global auxiliary choice?",
+ "situation": "We study smooth group subschemes of a fixed smooth affine group G over a base S, indexed by S-schemes S'. Over a field there is a model case: for a smooth connected group G, a suitable family of commuting semisimple elements determines a stabilizer that is itself smooth and connected. The aim is to build a scheme over S that parametrizes such subgroups of G across all base changes, and to show it is smooth and of finite presentation. At present we can only handle each geometric fibre separately, where a subgroup is produced by an auxiliary choice made inside that fibre. Over an artinian base the auxiliary choice lifts, but over a general base there is no single global choice to make, and nothing yet identifies which subgroups of G_S' are the right ones. What is missing is a notion P: a property of closed subgroups of G_S' that can be checked fibre by fibre, is stable under base change, and singles out exactly the subgroups we want to parametrize. Once P is in hand, we expect the subgroups with property P to form a representable functor. Can a geometric family be described without making a global auxiliary choice?",
+ "forbidden_terms": [
+  "C_T",
+  "centralizer",
+  "centralisateur",
+  "torus",
+  "tore",
+  "subtorus",
+  "sous-tore"
+ ],
+ "reference": "For an S-scheme S', C_T(S') is the set of S'-group subschemes H of G_S' that are smooth over S'. Each such H must satisfy the condition that, for every point s of S', the fibre H_s is the centralizer in G_s of some subtorus of G_s.",
+ "examples": [
+  "G_S' itself, since the centralizer of the trivial subtorus is the whole group, and G is smooth.",
+  "A maximal split torus T of GL_n, which is its own centralizer in GL_n.",
+  "The diagonal torus in GL_2 over a base S, as a family whose fibres are each the centralizer of the diagonal subtorus.",
+  "The centre of GL_n, which is a subtorus and is the centralizer of GL_n in its own fibre."
+ ],
+ "nonexamples": [
+  "The Borel subgroup B of upper triangular matrices in GL_2: it is smooth and connected but is not the centralizer of any subtorus.",
+  "The group scheme mu_p inside G_m over a base of characteristic p: it is not smooth, and every centralizer of a subtorus of G_m is G_m itself.",
+  "The centralizer of a nontrivial unipotent element in SL_2 over a field of characteristic 2, which fails the requirement that the group be a centralizer of a subtorus."
+ ],
+ "old_notion": "",
+ "leak": []
+}

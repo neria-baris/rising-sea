@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIV_01#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 217,
+ "term": "isomorphisme du groupe épinglé",
+ "move": "Pair the group isomorphism with the compatible contravariant datum isomorphism.",
+ "guiding_question": "When two descriptions travel in opposite directions, how should their maps agree?",
+ "situation": "Let G be a split reductive group over a field, with a maximal torus, a Borel subgroup, and a choice of simple roots that determines a family of generating root subgroups. For SLₙ, any permutation of the simple roots that preserves the Dynkin diagram lifts uniquely to an automorphism of the group compatible with the chosen generators. One wants to compare two such presentations, attached to reductive groups G and G′, and to produce maps between them that transport the whole structure from one side to the other. The difficulty is that an arbitrary isomorphism of the underlying groups can move the torus or rescale root vectors, so it carries no information about the presentations. What is missing is a notion P that specifies how a map of groups must interact with a map of presentation data, so that the two descriptions transport structure in opposite directions and remain consistent. The aim is a version of P for which the map on presentation data is forced by the map on groups whenever the set of simple roots is nonempty, which would give a rigid classification of such presentations up to equivalence.",
+ "forbidden_terms": [
+  "pinned group",
+  "pinned",
+  "pinning",
+  "épinglé",
+  "groupe épinglé",
+  "pinned datum",
+  "pinned isomorphism"
+ ],
+ "reference": "A pinned group isomorphism from (G, R, E) to (G′, R′, E′) is a pair (u, v), where u: G → G′ is an isomorphism of reductive groups and v: R′ → R is an isomorphism of pinned root data. The two maps must satisfy the compatibility condition u(E) = v(E′), so that the group map and the root-datum map agree on the pinning data.",
+ "examples": [
+  "The identity pair (id_G, id_R) on any pinned group (G, R, E).",
+  "For SL₃, the lift of the diagram flip of the simple roots, paired with the induced permutation of the root datum, which preserves the pinning.",
+  "For SL₂ with its standard pinning, the pair (id, id), since the only diagram automorphism is trivial and the datum is fixed.",
+  "For PGL₂ with its standard pinning, the pair (id, id), which shows the notion applies to adjoint groups as well."
+ ],
+ "nonexamples": [
+  "An abstract group isomorphism that moves the maximal torus to another torus and rescales root vectors, so that u(E) ≠ v(E′) for any v.",
+  "The central isogeny SL₂ → PGL₂, which is not an isomorphism of reductive groups and so cannot be the group component of any such pair.",
+  "A pair (u, v) where u is an isomorphism of reductive groups but the induced map on root data does not send simple roots to simple roots, so the compatibility condition fails."
+ ],
+ "old_notion": "An abstract isomorphism of the underlying reductive groups, with no compatibility condition on the pinning data.",
+ "leak": []
+}

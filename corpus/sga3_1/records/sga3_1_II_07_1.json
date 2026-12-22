@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_II_07#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~2",
+ "page": 107,
+ "term": "NormLie(G/S)(E) and CentrLie(G/S)(E) (normalizer and centralizer of a sub-module E in the Lie algebra, for a linear representation ρ′)",
+ "move": "Take the condition that cuts out a sub-object, rewrite it to first order, and adopt the result as a definition on the linearised structure alone, so that 'linearisation of the sub-object' can be compared with 'sub-object of the linearisation'.",
+ "guiding_question": "When a sub-object is defined by a condition, what does that condition become for first-order (infinitesimal or perturbative) elements, can it be stated using only the linearised data, and which hypotheses are needed for the two to agree exactly?",
+ "situation": "Consider a linear group G acting on a vector space F, together with a fixed subspace E of F. Two subgroups of G are naturally attached to E, and one would like to know their Lie algebras. In the model case, a real or complex matrix group acts on its own vector space, and the relevant Lie algebras can be computed directly with matrices and brackets. The aim is to describe the infinitesimal content of these subgroups using only the linearised action, so that the same description works for an arbitrary good group G over an arbitrary base scheme S, and for any subgroup K of G. What is missing is a notion P that can stand on the right-hand side of a formula for these Lie algebras: a linear object over S whose sections over every S′ over S are determined by the action of the Lie algebra on F. Without such a notion, one cannot pass from group-level conditions to Lie-level conditions over a base that is not a field, because the Lie algebra sheaf need not commute with base change.",
+ "forbidden_terms": [
+  "NormLie",
+  "CentrLie",
+  "normalizer",
+  "centralizer",
+  "normaliser",
+  "centraliser",
+  "normalisateur",
+  "centralisateur"
+ ],
+ "reference": "Let ρ′ be a linear representation of an O_S-Lie algebra L = Lie(G/S) on an O_S-module F, and let E ⊂ F be a submodule. The sub-object NormLie(G/S)(E) assigns to each S′ → S the set of X ∈ L(S′) with ρ′(X)(E_{S′}) ⊂ E_{S′}. The sub-object CentrLie(G/S)(E) assigns to each S′ → S the set of X ∈ L(S′) with ρ′(X)(E_{S′}) = 0. Both are O_S-submodules of L, and they are stable under the bracket when ρ′ is the adjoint representation.",
+ "examples": [
+  "For any Lie algebra acting on F with E = 0, the centralising sub-object is the whole Lie algebra.",
+  "For gl_2 acting on k^2 with E = span(e1), the normalising sub-object is the upper triangular matrices.",
+  "For gl_2 acting on k^2 with E = span(e1), the centralising sub-object is the matrices of the form [[0, b], [0, d]].",
+  "For gl_n acting on itself by the adjoint action with E = k·Y, the centralising sub-object is the centraliser of Y in gl_n."
+ ],
+ "nonexamples": [
+  "X = [[0, 0], [1, 0]] in gl_2 with E = span(e1): it sends e1 to e2, which is outside E, so it fails the normalising condition.",
+  "X = [[1, 0], [0, 0]] in gl_2 with E = span(e1): it preserves E but X e1 = e1 is nonzero, so it fails the centralising condition."
+ ],
+ "old_notion": "The classical Lie algebra of the group-level subgroup over a field, which does not commute with base change.",
+ "leak": []
+}

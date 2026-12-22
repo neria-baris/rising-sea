@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_06#8",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 52,
+ "term": "catégorie des systèmes inductifs locaux de faisceaux",
+ "move": "Encode local diagrams by fibre-preserving functors with appropriate variance.",
+ "guiding_question": "How can a diagram with locally varying indices be treated as one object?",
+ "situation": "A filtered system of sheaves on a site is well understood when the base site is a point: one has a diagram of sheaves with fixed indices and transition maps, and limits of such diagrams behave as expected. Over a general site, however, the indices available at one open set differ from those available at another, and the transition maps are defined only locally. No single fixed global diagram of sheaves records this data, because a global diagram forces one indexing scheme everywhere on the site. Reversing the variance of the transition data along the site does not, by itself, yield an object that captures the whole family. The goal is to treat a diagram with locally varying indices as one object of a category, so that the limits of the indicated kind exist and are preserved by the natural functors. What is missing is a notion P that packages the locally varying indices and transition maps into a single object, with the existence and preservation properties needed for the theorem.",
+ "forbidden_terms": [
+  "systèmes inductifs locaux",
+  "local inductive systems",
+  "inductive system",
+  "opposite category",
+  "stacks",
+  "morphisms of stacks",
+  "Hom𝒮"
+ ],
+ "reference": "Let 𝒯 be a site and ℒ an object of the stack-theoretic category 𝒮 of stacks over 𝒯, with e the terminal stack. The category of local inductive systems of sheaves on 𝒯 indexed by ℒ is defined as the opposite of the category Hom_𝒮(ℒ, e) of morphisms of stacks from ℒ to e. Its objects are the morphisms ℒ → e, with the reversed direction of morphisms.",
+ "examples": [
+  "ℒ = e (the terminal stack): Hom_𝒮(e, e) is a single object, so its opposite is the one-point category.",
+  "ℒ a representable stack given by an object U of 𝒯: the category of morphisms from U to e, reversed, recovers the sheaves on the slice over U.",
+  "ℒ a stack of locally constant indexing data: morphisms ℒ → e correspond to compatible local choices of index, giving a locally varying family of objects.",
+  "A point-based base site: the category reduces to an ordinary indexed diagram of sheaves with fixed indices and transition maps."
+ ],
+ "nonexamples": [
+  "A fixed global diagram of sheaves over a single indexing category, with one index set everywhere on the site, which cannot vary locally.",
+  "The category Hom_𝒮(ℒ, e) itself, without reversing the variance, which gives the covariant rather than the contravariant convention.",
+  "A category of filtered sheaves over an arbitrary poset, where the indexing is global and the transition maps are not local data."
+ ],
+ "old_notion": "A fixed global inductive system of sheaves indexed by one fixed category, with no local variation of indices or transition maps.",
+ "leak": []
+}

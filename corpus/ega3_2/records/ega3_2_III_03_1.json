@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_03#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 24,
+ "term": "hypertor global des deux complexes",
+ "move": "Replace each geometric input by an algebraic complex that computes its cohomology, apply the derived operation to these complexes, and remove the dependence on the choices by comparing them on invariant approximations.",
+ "guiding_question": "Can I represent each object by a concrete model computing its invariant, combine the models before taking the invariant, and then prove that the result does not depend on the models chosen?",
+ "situation": "Let S be a base scheme, and let X1 and X2 be S-schemes carrying complexes of quasi-coherent modules K1 and K2. Each geometric factor can be modelled concretely: for a finite affine open cover, the Čech complex of K_i is a complex of modules whose cohomology computes the hypercohomology of K_i. The model case is a Künneth situation. Over a field, the cohomology of the external product of two such complexes is the tensor product of their cohomologies. Over a general base ring, this naive formula breaks down, because tensoring with a module over the base does not commute with taking cohomology unless flatness is available. Neither the hypercohomology of the tensored complex nor the tensor product of the separate cohomologies is the correct object. The goal is to construct a notion P: an invariant of the pair (K1, K2) defined over S, which combines the two cohomologies in a way that accounts for the base, and from which a Künneth formula for direct images along the fibre product follows under suitable hypotheses. The construction must be independent of the auxiliary covers used to compute it, so that refining a cover does not change the result. What is missing is a definition of P that is intrinsic to the pair of complexes and compatible with both the local and the global computations.",
+ "forbidden_terms": [
+  "hypertor",
+  "Yhypertor",
+  "global hypertor",
+  "hypertor global",
+  "Tor_n",
+  "Tor"
+ ],
+ "reference": "For complexes K1 and K2 of quasi-coherent modules on X1 and X2 over S, the global hypertor Tor_n(X1, X2; K1, K2) is the abutment of the spectral sequence obtained as the direct limit, over the directed set of pairs of finite affine open covers (U1, U2), of the hypertor spectral sequences built from those covers. Thus it is the target of a spectral sequence whose terms are computed from the chosen affine covers, and it is independent of those covers in the limit.",
+ "examples": [
+  "Over a field k with X1 = X2 = Spec k and K1 = K2 = k, the invariant is k in degree 0, matching the tensor product of cohomologies.",
+  "Over Z with X1 = X2 = Spec Z and K1 = K2 = Z/2 in degree 0, the invariant has Z/2 in degree 1 coming from the Tor contribution.",
+  "Over a Dedekind ring A with K1 = K2 = A/p for a nonzero prime p, the invariant has A/p in degree 1 as well as degree 0.",
+  "Over any base with K1 = K2 = O flat, the invariant is concentrated in degree 0 and equals the ordinary tensor product of the global sections."
+ ],
+ "nonexamples": [
+  "The degree-zero tensor product of H^0(K1) and H^0(K2) over Z for K1 = K2 = Z/2, which omits the degree-one contribution.",
+  "The hypercohomology of K1 tensored termwise with K2 on a single fixed affine cover, which depends on the choice of cover and is not refined to a limit.",
+  "The naive tensor product of the cohomology groups of K1 and K2 over a non-flat base, which ignores the derived correction."
+ ],
+ "old_notion": "The naive tensor product of the two cohomology groups, valid only when the base is a field or the modules are flat.",
+ "leak": []
+}

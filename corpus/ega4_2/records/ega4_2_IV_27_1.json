@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_27#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~6",
+ "page": 211,
+ "term": "anneau excellent",
+ "move": "Bundle complementary stable requirements into a class supporting several theorems.",
+ "guiding_question": "Which minimal stable package supports a recurring collection of constructions?",
+ "situation": "Researchers in commutative algebra want a single class of Noetherian rings that behaves well under the operations used in geometry: localization, passing to finitely generated algebras, and comparison with completion. Two cases are clearly good. Complete local rings are one, and Dedekind domains of characteristic zero are the other. Finite-type algebras over such rings are expected to inherit good behaviour, and results proved locally should globalize. The goal is to show that, for rings in this class, the locus where a given local property holds is open, and that the integral closure of a domain in a finite extension of its fraction field is module-finite. Currently each good case is handled by a separate argument. What is missing is a notion P that is stable under localization and finite-type extension, holds for the model cases, and forces these global statements. Local positive answers alone do not seem sufficient, since the behaviour must persist over every finite purely inseparable extension of every integral quotient. Identifying the minimal package of stable properties that makes the argument uniform is the open problem.",
+ "forbidden_terms": [
+  "excellent",
+  "anneau excellent",
+  "excellent ring",
+  "universally catenary",
+  "formal fibres",
+  "geometrically regular",
+  "Japanese ring"
+ ],
+ "reference": "A Noetherian ring A is excellent if it is universally catenary, its formal fibres at primes are geometrically regular, and for every integral quotient B of A and every finite purely inseparable extension K' of Frac(B), there is a finite B-subalgebra B' of K' with fraction field K' whose regular locus is a nonempty open set.",
+ "examples": [
+  "Z, the integers, which is a Dedekind domain of characteristic zero.",
+  "k[x,y], a polynomial ring in two variables over a field k, which is of finite type over a field.",
+  "Z_p, the p-adic integers, which is a complete Noetherian local ring.",
+  "Z[x] localized at a prime ideal, which is a localization of a finite-type Z-algebra."
+ ],
+ "nonexamples": [
+  "Nagata's Noetherian local domain of dimension 2 whose integral closure is not a finite module.",
+  "Nagata's Noetherian local domain that fails to be universally catenary."
+ ],
+ "old_notion": "Japanese ring (Nagata ring): a Noetherian ring in which the integral closure of every integral domain quotient is finite in every finite extension of its fraction field, which excellence strengthens.",
+ "leak": []
+}

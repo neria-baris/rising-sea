@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_01#8",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 109,
+ "term": "topos cohérent",
+ "move": "Require algebraicity and coherence of the terminal object.",
+ "guiding_question": "Which properties of a compact basis survive abstractly?",
+ "situation": "Quasi-compact spaces whose compact open sets form a basis closed under pairwise intersection are a useful model: their open sets can be described by a controlled family of generators, and overlaps stay inside that family. The problem is to transport this behaviour to the sheaf category of an arbitrary site, that is, to an abstract topos. Such a topos has no preferred presentation, and the site one is given need not reflect how its objects are generated or how their overlaps behave. Sets, the sheaves on a Stone space, and the étale topos of a noetherian scheme all appear to have presentations where generation and overlaps are controlled. The sheaves on the real line, or on an infinite discrete set, do not seem to. What is missing is a notion P of a topos, stated without reference to any chosen site, that holds in the model cases, fails in the natural counterexamples, and forces the existence of a small site whose generating and overlap data are controlled. Such a notion would also explain why constructible objects behave well.",
+ "forbidden_terms": [
+  "coherent topos",
+  "topos cohérent",
+  "coherent",
+  "cohérent",
+  "coherence"
+ ],
+ "reference": "A topos X is coherent if there is a small site C such that X is equivalent to the category of sheaves C~ on C, where C admits representable finite projective limits. Moreover, every covering family in C has a finite subfamily that still covers.",
+ "examples": [
+  "Set, the sheaves on the one-point site.",
+  "Sh(X) for a Stone space X, whose compact open sets form a basis closed under intersection.",
+  "The étale topos of a noetherian scheme.",
+  "The classifying topos of a finite group G, equivalently presheaves on finite G-sets."
+ ],
+ "nonexamples": [
+  "Sh(ℝ), the sheaves on the real line: covering families need not have finite subfamilies that still cover.",
+  "Sh(ℕ) with the discrete topology: the covering by singletons has no finite subcovering.",
+  "The sheaves on the closed unit interval [0,1], where compactness alone does not give control over overlaps."
+ ],
+ "old_notion": "A quasi-compact topos: every covering of the terminal object admits a finite subcovering. The newer notion also requires a site with representable finite limits, which the older notion does not.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_08#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 58,
+ "term": "géométriquement irréductible (resp. géométriquement connexe)",
+ "move": "Demand that a component property survive all changes of scalars.",
+ "guiding_question": "Does the observed unity persist under all admissible changes of context?",
+ "situation": "We study schemes over a base field k, and we want a stable way to describe how many pieces a scheme has in every reasonable setting. Over an algebraically closed field, a model case is a variety that cannot be written as a union of two proper closed subsets; for such objects the picture is clean. Over a general field, however, a scheme that looks like a single piece over k may split into several pieces once its scalars are enlarged, much as a polynomial that is prime over the rationals can factor over a bigger field. Our target is a uniform test that compares the pieces of a scheme across all extensions of the base field at once. We have a stable invariant, independent of the chosen algebraically closed extension, and we want to know for which schemes this invariant reaches its smallest possible value. What is missing is a notion P that identifies exactly those schemes, and that transfers to the image of a surjective morphism. Find the notion P that makes this transfer work.",
+ "forbidden_terms": [
+  "géométriquement irréductible",
+  "géométriquement connexe",
+  "geometrically irreducible",
+  "geometrically connected",
+  "geometric",
+  "irreducible",
+  "connected"
+ ],
+ "reference": "A k-prescheme X is geometrically irreducible (resp. geometrically connected) if, for an algebraic closure k̄ of k, the base change X ×_k k̄ has exactly one irreducible component (resp. is connected), that is, its geometric number of irreducible (resp. connected) components equals 1. This count is independent of the choice of algebraically closed extension of k.",
+ "examples": [
+  "Spec k for any field k: a single point, unchanged by base change.",
+  "The affine line A^1 over any field k: its base change to an algebraic closure is still an irreducible affine line.",
+  "Spec k[x]/(x^2) over any field k: one underlying point, so one component after any base change.",
+  "The projective line P^1 over any field k: its base change to an algebraic closure is still irreducible."
+ ],
+ "nonexamples": [
+  "Spec Q(i) over Q: one point over Q, but two points after base change to an algebraic closure of Q.",
+  "Spec k[x,y]/(xy) over k: connected, but its base change has two irreducible components.",
+  "Spec(k × k) over k: two components already over k, so it fails both properties."
+ ],
+ "old_notion": "Plain irreducibility of X over k, meaning X itself has one irreducible component without any base change.",
+ "leak": []
+}

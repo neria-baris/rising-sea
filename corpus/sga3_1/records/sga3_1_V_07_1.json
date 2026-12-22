@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_07#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 312,
+ "term": "composante neutre de G",
+ "move": "Promote a canonical connected region stable under the operations to the induced subobject with its full structural data.",
+ "guiding_question": "When does a distinguished connected region form a genuine structured subobject, with its other components obtained through symmetry?",
+ "situation": "Let A be a base ring and G a group object over A whose underlying scheme is locally of finite type. Experience with ordinary Lie and algebraic groups suggests that G splits into pieces, one of which is a subgroup and the rest are its translates. In the classical setting the distinguished piece is a normal subgroup and the other pieces are cosets, obtained by symmetry. Over an imperfect base, the set of points of G may not carry a group law, and a reduced subset may miss nilpotent structure that matters for the group. The goal is to find a distinguished region of G that is open, invariant under the group law, and carries an induced A-scheme structure making it a group scheme in its own right. Such a region would let one prove finite type and dimension statements for every piece of G. What is missing is a notion P that singles out this region intrinsically, is stable under base change, and is compatible with multiplication and inversion.",
+ "forbidden_terms": [
+  "neutral component",
+  "composante neutre",
+  "G0",
+  "identity component",
+  "connected component",
+  "composante connexe",
+  "open subgroup"
+ ],
+ "reference": "For a locally finite-type group scheme G over a base A, let G' be the connected component of G containing the identity section. The neutral component G0 is the open subgroup scheme of G induced on G', so that for every A-scheme S, G0(S) = {u in G(S) : u(S) is contained in G'}. It is open in G and stable under multiplication and inversion.",
+ "examples": [
+  "GL_n over a field k: the whole group is a single piece, so the distinguished region is G itself.",
+  "The constant finite group Z/2 over a field k: the distinguished piece is the trivial subgroup scheme.",
+  "The multiplicative group scheme mu_p over a field of characteristic p: a single infinitesimal piece equal to G.",
+  "The finite étale group scheme of square roots of unity in G_m over Q: the distinguished piece is the trivial subgroup."
+ ],
+ "nonexamples": [
+  "The nonidentity piece of Z/2 over a field k: it is not a subgroup containing the unit section.",
+  "The single point {0} inside the additive group A^1 over an infinite field: a subgroup, but not open.",
+  "The reduced closed subscheme of a nonreduced group scheme: it drops the nilpotent structure and so is not the induced open subgroup scheme."
+ ],
+ "old_notion": "The reduced topological piece through the identity, with no scheme structure or group law carried over from G.",
+ "leak": []
+}

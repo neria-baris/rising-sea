@@ -1,0 +1,34 @@
+{
+ "id": "sga2_XIII_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 148,
+ "term": "connexe en dimension k",
+ "move": "Grade a qualitative property by the size of the smallest subset whose removal destroys it, so that each cutting step lowers the grade by exactly one.",
+ "guiding_question": "What graded strengthening of my conclusion is both necessary for the iterated statement and reproduced, one grade lower, by a single step?",
+ "situation": "Let R be a complete local noetherian ring with punctured spectrum X′, and let f1, ..., fm be elements of R. In the projective setting, a general hyperplane section of a projective scheme keeps a fixed amount of its topological structure. Two planes meeting in a point remain joined after a general cut, although a special cut can split them. The aim is a local analogue: find conditions on X′ under which X′ ∩ V(f1, ..., fm) keeps this structure for generic choices of elements, for a bounded number m of cuts. The existing local Lefschetz argument requires depth at least two at closed points and regular elements. These are algebraic hypotheses that do not appear in the conclusion, and they are not passed on to the section, so the argument cannot be iterated. What is missing is a notion P: a property of X′ that is necessary for the iterated statement, is inherited by each section with the bound lowered by one, and reduces the whole problem to a single step. Determine what P must require of the components of X′ and of its small closed subsets, and identify the induction hypothesis it supplies.",
+ "forbidden_terms": [
+  "connexe en dimension k",
+  "connected in dimension k",
+  "connexe",
+  "connected",
+  "connectedness",
+  "disconnected",
+  "disconnect"
+ ],
+ "reference": "A scheme X′ is connected in dimension k if it cannot be disconnected by a closed subset of dimension less than k. Equivalently, for every closed subset Z of X′ with dim Z < k, the complement X′ \\ Z is connected. For k = 0 this is ordinary connectedness.",
+ "examples": [
+  "A^2 over a field minus the origin: connected in dimension 1, since removing finitely many points does not disconnect it.",
+  "A^3 over a field minus the origin: connected in dimension 2, since removing a closed set of dimension at most 1 leaves it connected.",
+  "A normal irreducible variety of dimension at least 2: connected in dimension 1, since removing a finite set leaves it connected.",
+  "A^1 over a field: connected in dimension 0 (ordinary connectedness), and it is not disconnected by any closed set of dimension less than 1 other than the empty set."
+ ],
+ "nonexamples": [
+  "Two lines in A^2 meeting at the origin: not connected in dimension 1, since removing the origin disconnects it.",
+  "Two planes meeting in a single point inside A^4: not connected in dimension 1, since removing the meeting point disconnects it.",
+  "A disjoint union of two copies of A^2: not connected in dimension 0, since it is already disconnected."
+ ],
+ "old_notion": "Ordinary connectedness, which is the case k = 0 of the defined notion.",
+ "leak": []
+}

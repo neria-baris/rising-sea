@@ -1,0 +1,31 @@
+{
+ "id": "sga3_2_XIV_03#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": "237",
+ "term": "sous-groupe de Borel d'un préschéma en groupes lisse sur S",
+ "move": "Define the relative subobject using a stable geometric-fibre criterion and finiteness and smoothness of the realization.",
+ "guiding_question": "When generalizing a classical subobject to families, which fibrewise criterion survives base change, and which structural theorems require more?",
+ "situation": "Over a field k, the group GL_2 contains a classical subgroup of upper triangular matrices, and in each matrix realization such subgroups arise as stabilizers of flags in k^2. Consider now a smooth, finitely presented group scheme G over an arbitrary base scheme S, such as the constant family GL_n over Z or a split reductive group over a ring. The aim is to transfer the notion of a maximal subgroup of this classical type from fields to families: to find a closed subgroup scheme of G, stable under base change, that restricts to the classical object on every point of S. One knows that naive inclusion-maximality over S is not enough, because a subgroup can be maximal on the base yet too small on some special fibre. Moreover, even a fibrewise criterion may fail to give local conjugacy when S is nonreduced, since a certain cohomology group H^1 can be nonzero. The missing ingredient is a notion P that can be checked on geometric points, is preserved under extension of algebraically closed fields, and forces the subgroup to be smooth and of finite presentation over S. One wants to prove that such subgroups are self-normalizing and closed on connected fibres, and that they correspond under central quotients. Determine which fibrewise criterion survives base change, and which structural theorems require further hypotheses.",
+ "forbidden_terms": [
+  "Borel",
+  "sous-groupe de Borel",
+  "Borel subgroup",
+  "flag stabilizer",
+  "solvable"
+ ],
+ "reference": "A Borel subgroup of a smooth, finitely presented group scheme G over S is a closed subgroup scheme B of G that is smooth and of finite presentation over S, such that for every geometric point s of S the geometric fibre B_s is a Borel subgroup of G_s. Equivalently, B is a closed smooth finitely presented subgroup scheme of G whose fibres over all geometric points are Borel subgroups in the classical sense.",
+ "examples": [
+  "The upper triangular subgroup of GL_2 over any base S, whose fibres are the classical upper triangular Borels.",
+  "The upper triangular matrices of determinant 1 in SL_2 over S = Spec of a ring R.",
+  "The constant family S x B_0, where B_0 is a classical Borel of a split group G_0 over a field k, base changed to S."
+ ],
+ "nonexamples": [
+  "The diagonal torus of GL_2 over a field k: a maximal torus of dimension 2, not dimension 3 as a Borel would require.",
+  "The subgroup of matrices [[1, b], [0, d]] in GL_2 over k: smooth and closed, but of fibre dimension 2 and properly contained in a Borel.",
+  "The normalizer of the diagonal torus in GL_2 (monomial matrices): not connected and of fibre dimension 2."
+ ],
+ "old_notion": "A relatively inclusion-maximal closed smooth connected solvable subgroup scheme of G over S, checked only over the base and not on each geometric fibre.",
+ "leak": []
+}

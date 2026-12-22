@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XV_06#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 297,
+ "term": "sous-foncteurs L^C, C^T et P de L (foncteurs des sous-groupes de Cartan, de centralisateurs de sous-tores, et des sous-groupes paraboliques)",
+ "move": "Select a geometric subclass by a fiberwise property inside an existing parameter space.",
+ "guiding_question": "Can an existing parameter space be restricted by a stable fiberwise condition?",
+ "situation": "Consider a family of group schemes G over a base S, where the fibres need not be smooth. Over an algebraically closed field, a smooth connected linear group has a well-understood collection of special subgroups, each produced by a standard construction, and these can be recovered from the group itself. Over a general base, the natural functor that sends each S-scheme to the subgroups satisfying a self-normalizing property is representable in principle, but it is far too large. It contains many subgroups that bear no relation to the standard constructions. The goal is to isolate three subfunctors of this functor that capture the standard constructions in families, and to show that each is representable by a scheme of finite presentation. What is missing is a notion P: a fibrewise condition on subgroups that is stable under base change, singles out exactly the desired subgroups in each fibre, and is compatible with the smoothness and connectedness demands needed for a good parameter space. Without such a notion, one cannot restrict the large parameter space to the three desired families.",
+ "forbidden_terms": [
+  "Cartan subgroup",
+  "sous-groupe de Cartan",
+  "parabolic subgroup",
+  "sous-groupe parabolique",
+  "centralizer",
+  "subtorus",
+  "L^C",
+  "C^T"
+ ],
+ "reference": "For an S-scheme S', L^C(S') is the set of subgroups H of G_{S'} that are smooth over S' with connected fibres, equal their connected normalizer, and have the property that each fibre H_{s'} contains a Cartan subgroup of G_{s'}. C^T(S') is the same kind of set, except that each fibre H_{s'} must be the centralizer in (G_{s'})^0_red of a subtorus of G_{s'}. P(S') is again the same kind of set, except that each fibre H_{s'} must be a parabolic subgroup of G_{s'}.",
+ "examples": [
+  "The diagonal torus of GL_2 over an algebraically closed field: smooth, connected, self-normalizing, and a Cartan subgroup of itself.",
+  "The split diagonal torus G_m of SL_2 over Z: smooth with connected fibres and equal to its connected normalizer.",
+  "The centralizer of the subtorus diag(t,t,1) in GL_3 over a field, namely GL_2 times GL_1, a centralizer of a subtorus.",
+  "The upper triangular Borel subgroup of GL_2 over a field, a parabolic subgroup."
+ ],
+ "nonexamples": [
+  "The normalizer of the diagonal torus in GL_2: its fibres are disconnected, so it fails the connected-fibres requirement.",
+  "The subgroup mu_p of G_m over Z localized at p: it is not smooth over the base, so it fails smoothness.",
+  "The upper unipotent subgroup of GL_2 over a field: it contains no Cartan subgroup and is not a parabolic subgroup."
+ ],
+ "old_notion": "The broader self-normalizing subgroup functor, which imposes smoothness and connected-fibre conditions but no fibrewise restriction to the desired classes.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_03#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 159,
+ "term": "préschéma des sous-groupes de type multiplicatif de G (M)",
+ "move": "Parameterize complicated subobjects through compatible finite samples and prove that bounded families can be recovered at a finite stage.",
+ "guiding_question": "Can I parameterize a class of subobjects by simpler finite truncations, then recover any bounded family at a sufficiently large finite stage?",
+ "situation": "Let G be a smooth affine group scheme over a base S, and consider the collection of all closed subgroup schemes H of G_T, over varying S-schemes T, that satisfy a notion P. Over a field, each such subgroup has a conjugacy class, which can be viewed as a homogeneous space under the normalizer of the subgroup, and one expects the total space of these classes to be a single scheme that parameterizes them. For each positive integer n, the n-torsion piece of such a subgroup is a finite object whose parameter space is affine, so the question is whether these finite pieces control the whole collection. The aim is to show that the collection is affine on closed pieces of finite type, and that a bounded family of such subgroups embeds as a closed subset at a sufficiently large finite stage. What is missing is a guarantee that the full collection is of finite type, and that the comparison map to the projective limit of finite parameter spaces is an open immersion or quasi-compact. Determine when a family of notion P subgroups is recovered from its finite truncations.",
+ "forbidden_terms": [
+  "multiplicative-type",
+  "type multiplicatif",
+  "multiplicative type",
+  "diagonalizable",
+  "multiplicative subgroup",
+  "préschéma des sous-groupes"
+ ],
+ "reference": "M is the S-scheme representing the functor sending an S-scheme T to the set of closed subgroup schemes H of G_T that are of multiplicative type, meaning that H is fppf-locally on T isomorphic to a diagonalizable group scheme. This functor is representable by a scheme M, which is locally of finite presentation and unramified over S.",
+ "examples": [
+  "The group scheme mu_n over a field whose characteristic does not divide n, since it is diagonalizable.",
+  "The split torus G_m embedded as the diagonal matrices inside GL_n over a field.",
+  "The trivial subgroup scheme of G over any base S.",
+  "The constant group scheme Z/n over a base in which n is invertible, since it is diagonalizable there."
+ ],
+ "nonexamples": [
+  "The constant group scheme Z/p over a base of characteristic p, which is étale but not of multiplicative type.",
+  "The additive group G_a over a field of characteristic zero, which is unipotent rather than diagonalizable.",
+  "The infinitesimal group alpha_p in characteristic p, which is unipotent and not of multiplicative type."
+ ],
+ "old_notion": "",
+ "leak": []
+}

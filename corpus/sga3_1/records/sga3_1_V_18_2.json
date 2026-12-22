@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_18#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": 402,
+ "term": "résoluble de classe n (resp. nilpotent de classe n)",
+ "move": "Iterate the operation measuring noncommutativity and require it to terminate, independently of the chosen local representation.",
+ "guiding_question": "Which iterative obstruction-removal process reaches the trivial object, and can the number of steps be measured independently of the presentation?",
+ "situation": "We study sheaves of groups over a base scheme and seek a property of such a sheaf that can be certified by a finite chain of reductions ending at the trivial object. For an ordinary finite group, a classical example is the group of upper unitriangular matrices over a field, where repeated bracketing with a fixed number of stages eventually produces only the identity. Even for ordinary groups, two candidate reductions can differ: one that forms subgroups pointwise and one that works sectionwise on the sheaf. The goal is to build a notion P of group sheaves that counts the number of steps independently of any presentation, and whose loci in families of group schemes can be shown constructible and, under flatness and separation hypotheses, closed. What is missing is a precise definition of P for sheaves, together with a proof that sheafification commutes with the reduction process, so that the chain of reductions is well defined for the sheaf itself.",
+ "forbidden_terms": [
+  "résoluble",
+  "solvable",
+  "nilpotent",
+  "nilpotence",
+  "solvability",
+  "derived series",
+  "lower central series",
+  "commutator series"
+ ],
+ "reference": "A sheaf of groups G is solvable of class n when its derived series, defined by G^(0) = G and G^(i+1) = [G^(i), G^(i)] with commutator subsheaves, reaches the trivial sheaf at step n. Nilpotent of class n is the analogous condition for the lower central series, which reaches the trivial sheaf at step n. Equivalently, these hold exactly when the conditions of Proposition 8.2 are satisfied.",
+ "examples": [
+  "Upper triangular invertible 2x2 matrices over a field: solvable of class 2, since the derived subgroup is abelian.",
+  "Dihedral group of order 8: nilpotent of class 2, since its center has order 2 and the quotient by the center is Klein four.",
+  "Unitriangular 3x3 matrices over a field (Heisenberg group): nilpotent of class 2.",
+  "A constant abelian sheaf such as Z/2 over a base: solvable and nilpotent of class 1."
+ ],
+ "nonexamples": [
+  "Alternating group A5: not solvable, since it is simple and nonabelian.",
+  "Symmetric group S3: solvable of class 2 but not nilpotent, since its lower central series stabilizes at A3 and never reaches the trivial group.",
+  "Full general linear group GL2 over a finite field with at least four elements: not solvable, since its derived subgroup contains SL2, which is perfect for those fields."
+ ],
+ "old_notion": "",
+ "leak": []
+}

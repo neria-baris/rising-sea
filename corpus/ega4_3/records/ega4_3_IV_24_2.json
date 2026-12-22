@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_24#2",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 195,
+ "term": "équidimensionnel au point x (cas général, morphisme localement de type fini)",
+ "move": "Replace a single-generic-point condition by equivalent local model and componentwise criteria valid for compound objects.",
+ "guiding_question": "How can a condition defined using one generic component be reformulated as a local chart test that works when several components meet?",
+ "situation": "A morphism f from a scheme X to a base Y is locally of finite type, with no irreducibility or dominance hypothesis on X. The model example is Noether normalization of a finite-type variety over a field: after shrinking, the variety maps finitely and surjectively onto affine space of the same dimension, so its geometry is captured by one chart. The goal is to build a local, algebraic test that tells us, at each point x of X, when the fibres of f behave well enough to support dimension-theoretic arguments. For dominant irreducible morphisms this is straightforward: a single generic fibre dimension controls everything. When several components of X meet at x, however, there is no single generic fibre, and some components may map into a proper closed subset of the base rather than dominating a component of the base. One wants a notion P at x that can be checked on a neighbourhood of x through a quasi-finite chart into a relative affine space, that is stable under reduction and open in X, and that reduces to the irreducible case when only one component passes through x. What is missing is a precise local criterion that compares the dimensions of the components through x without choosing a generic point of any one of them.",
+ "forbidden_terms": [
+  "équidimensionnel",
+  "equidimensional",
+  "équidimensionnalité",
+  "equidimensionality",
+  "equidimensional at x",
+  "équidimensionnel au point x"
+ ],
+ "reference": "A locally finite-type morphism f: X → Y is equidimensional at a point x of X if there exist an integer n ≥ 0 and open neighbourhoods U of x and V of f(x), with f(U) ⊂ V, such that f restricted to U factors through a quasi-finite morphism U → A^n_V over V. f is equidimensional if it is equidimensional at every point of X. This condition is equivalent to the other conditions of (13.3.1) and requires no irreducibility or dominance assumption on any component of X.",
+ "examples": [
+  "Spec k[x,y]/(xy) → Spec k: two components, both of dimension 1, so the local fibre dimension is the same on every component through the origin.",
+  "The projection A^2_k → A^1_k: a flat morphism whose fibres are all of dimension 1.",
+  "Any smooth morphism of finite type, such as A^n_Y → Y, which admits local quasi-finite charts of relative dimension n.",
+  "A finite morphism such as Spec of an integral extension of rings, where n = 0 and the chart is the morphism itself."
+ ],
+ "nonexamples": [
+  "The disjoint union of A^2_k and A^1_k mapping to Spec k: the two components have different dimensions, so no common n exists.",
+  "The closed subscheme of A^3_k given by the plane z = 0 together with the line x = y = 0, mapping to Spec k: at the origin the components have dimensions 2 and 1."
+ ],
+ "old_notion": "The dominant-irreducible notion: a morphism from an irreducible scheme whose fibres over a dense open of the base all share one dimension. It cannot treat several components through x, nor components that map into a proper closed subset of the base.",
+ "leak": []
+}

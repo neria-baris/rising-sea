@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XVIII_02#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 409,
+ "term": "G (quotient de X² par R)",
+ "move": "Take the fppf sheaf quotient of pair representatives and descend the operations through the equivalence relation.",
+ "guiding_question": "How can formal group elements assembled from local sections acquire an intrinsic global multiplication?",
+ "situation": "Let X be a sheaf of sets over a base scheme S, equipped with a partially defined multiplication: two local sections compose only when a compatibility condition on their overlaps holds. The natural model example considers pairs of points of X, compares them through auxiliary sections, and reads off a product from chosen representatives. The aim is to build from X a genuine group object that contains the partial law as a restriction, so that every composable pair of local sections has a well-defined product inside this group. The obstacle is that, over a given base, global pairs of representatives and the translations needed to compare them need not exist. They may exist only after passing to a sufficiently fine covering by flat, locally finitely presented maps. One must therefore identify a notion P that makes the local choices of representatives canonical, independent of the auxiliary sections used, and compatible with gluing along such coverings. Showing that the resulting object has the required structure amounts to proving that the local data descend to a single global object and that the construction commutes with base change. Which notion P makes this possible?",
+ "forbidden_terms": [
+  "quotient",
+  "quotient de X²",
+  "X squared",
+  "fppf",
+  "sheaf quotient",
+  "equivalence relation"
+ ],
+ "reference": "Let X be a sheaf for the fppf topology with a partially defined multiplication. The object G is the fppf sheafification of the presheaf obtained from X×X by identifying pairs (a,b) and (c,d) under a relation R that holds when they agree after passing to a common fppf-local intermediate section. The product of two classes is computed from chosen representatives and an auxiliary local section x, and it is independent of all these choices after sheafification.",
+ "examples": [
+  "A commutative group scheme A over S, with the total addition law, where the construction returns A itself.",
+  "The constant sheaf Z/2Z over Spec k, with multiplication given by addition mod 2 as a total law.",
+  "The sheaf of n-th roots of unity μ_n over a base containing a primitive n-th root of unity, where the partial law is multiplication restricted to roots of unity.",
+  "The sheaf associated to a finite group scheme H over S, viewed as a sheaf with its given total multiplication."
+ ],
+ "nonexamples": [
+  "The presheaf of pairs X×X itself, which has no identification of pairs and no group structure.",
+  "The naive presheaf-level identification of pairs without sheafification, whose local representatives do not descend to a global object.",
+  "A set-theoretic quotient of X×X by a relation whose classes are not local for the flat topology, so the product is not well defined."
+ ],
+ "old_notion": "The presheaf-level quotient of X×X by the same identification, before sheafification for the flat topology.",
+ "leak": []
+}

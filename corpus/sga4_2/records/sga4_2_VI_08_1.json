@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_08#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 166,
+ "term": "topos total (Top(C))",
+ "move": "Apply the sheaf construction to the total structure generated from the pieces.",
+ "guiding_question": "Can a single object represent compatible data spread over an indexed family?",
+ "situation": "We study a fibred site p: C → I, where I is a site and each fibre C_i is itself a site, with transport functors comparing fibres along morphisms of I. For a single site, the category of sheaves is well understood, and this is the model case: a sheaf category on one site captures all the local data of that site. Over a family of sites indexed by I, however, we have only separate sheaf categories, one for each fibre. These do not record how sheaf data is carried along the transport comparisons between fibres. The goal is to build one category of sheaves attached to the whole fibred site, whose objects represent compatible data spread over the indexed family, and to relate it back to the fibre sheaf categories. What is missing is a notion P: a rule for declaring which families of morphisms in the fibred category count as covers, so that sheaf conditions can be tested across the whole family at once rather than fibre by fibre. Without notion P, the fibre-wise sheaf categories cannot be assembled into a single category of compatible sheaf data, and one cannot prove that sections over the fibred site give an equivalence with that category when I is essentially small. The guiding question is whether a single object can represent compatible data spread over an indexed family.",
+ "forbidden_terms": [
+  "topos total",
+  "total topos",
+  "Top(C)",
+  "total site",
+  "total topology",
+  "topos",
+  "total"
+ ],
+ "reference": "For a fibred category p: C → I over a site I, the total topos Top(C) is the category of sheaves on the total site C. The total site is C equipped with the total topology, in which a family of morphisms {U_i → U} in C covers when its image in I is a covering family and the family is compatible with the fibre structure over that cover.",
+ "examples": [
+  "The identity fibration id_I: I → I, whose total topos is the sheaf category Sh(I) of the base site.",
+  "A constant fibration I × S → I over a site S, whose total topos is the sheaf category on the product site I × S.",
+  "The fibred category of sheaves of a presheaf of sites over I, whose total topos packages the fibre sheaf categories into one category.",
+  "A fibration whose fibres are all equal to a fixed site S with trivial transport, whose total topos is the sheaf category on the corresponding product-type site."
+ ],
+ "nonexamples": [
+  "The presheaf category on C with no topology imposed, which does not impose any sheaf condition over I.",
+  "A single fibre sheaf category Sh(C_i), which records only the data of one fibre and not the transport between fibres.",
+  "The category of sections of a family of fibre sheaf categories taken as a plain product, which ignores the covering structure coming from I."
+ ],
+ "old_notion": "The separate sheaf categories of the individual fibres, which do not record compatible data or transport comparisons between fibres.",
+ "leak": []
+}

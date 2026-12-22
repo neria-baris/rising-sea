@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_30#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 495,
+ "term": "puissance p-ième symbolique x(p) de x",
+ "move": "Extract an intrinsic operation from a symmetric combination of independent copies.",
+ "guiding_question": "Can independent infinitesimal copies reveal a higher-order operation?",
+ "situation": "Let G be a good group functor over a base S with unit section, and let IS be an infinitesimal square-zero thickening of S. A point of G over IS extending the unit is a tangent-type datum, and one wants to compare such data across a prime integer p. In the classical setting of diagonalizable group schemes, a character-valued coefficient of a point behaves multiplicatively under a p-fold operation. For a general group functor, the naive procedure of combining one infinitesimal point with itself p times inside the thickening discards the higher cross terms that carry the relevant information, so the answer depends on what auxiliary data is kept. The aim is to extend such an operation from tangent data to a broader class of very good functors, including additive module functors, where the expected value is not yet known. Known results cover the diagonalizable and first-order cases. What is missing is a notion P that assigns to each such point a canonical induced point of G over IS, compatible with base change and agreeing with the tangent operation on first-order data. Does a notion P exist for arbitrary very good functors, and does it vanish on additive ones?",
+ "forbidden_terms": [
+  "symbolic power",
+  "symbolique",
+  "puissance symbolique",
+  "puissance p-ième",
+  "p-th power",
+  "x(p)"
+ ],
+ "reference": "For a point x : IS → X of a good group X extending the unit section, the symbolic p-th power x(p) : IS → X is the composite of the inclusion i : IS → Σ^p IS with the morphism Σ^p(x) : Σ^p IS → X induced by the product x_1···x_p, which factors through Σ^p IS. Thus x(p) is defined by composition of i and Σ^p(x).",
+ "examples": [
+  "x : S[ε] → G_m, the point 1 + εa of the multiplicative group over the dual-number thickening S[ε]",
+  "x : S[ε] → G_a, the point εa of the additive group over S[ε]",
+  "x : S[ε] → D(M), a point of a diagonalizable group D(M) over the dual-number thickening S[ε]",
+  "x : S[ε] → GL_n, the point 1 + εA of the general linear group over S[ε]"
+ ],
+ "nonexamples": [
+  "x : IS → X whose reduction to S is not the unit section, so the required extension of the unit fails",
+  "A point over a thickening of higher nilpotence order, such as a cube-zero thickening, where the square-zero construction Σ^p IS is not the relevant one"
+ ],
+ "old_notion": "The naive operation on a single infinitesimal point, obtained by repeated combination inside IS, which loses the higher cross terms.",
+ "leak": []
+}

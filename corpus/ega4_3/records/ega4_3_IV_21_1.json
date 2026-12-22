@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_21#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 165,
+ "term": "famille universellement séparante relativement à S",
+ "move": "Require the defining detection property to survive arbitrary changes of parameters.",
+ "guiding_question": "Which local probe property must hold uniformly under parameter changes, and can it be verified on the simplest fibres?",
+ "situation": "Let S be a base scheme and let X over S be a quasi-coherent setting in which a family of homomorphisms of quasi-coherent sheaves, u_X: M_X -> N_X, is given. The question is which joint behaviour of these maps is preserved as the base changes arbitrarily. Over a field, the classical picture is stable under every extension of scalars, and geometric sheaf maps over a field display this stable behaviour. Flat base change keeps the picture intact under suitable qualifications, but a nonflat base change can destroy the property even for a single map: multiplication by a parameter t on a sheaf over a base where t vanishes at some point becomes zero after restriction to that point. The aim is a notion P for such families that is stable under arbitrary change of base and can be tested fibre by fibre over residue fields. For coherent sources on locally noetherian prescheme bases with targets flat over S, one expects a fibrewise characterization, but no version of P is yet available that is transported throughout all base changes.",
+ "forbidden_terms": [
+  "universellement séparante",
+  "universally separating",
+  "universally",
+  "universellement",
+  "separating family",
+  "separante"
+ ],
+ "reference": "A family (u_X) of homomorphisms u_X: M_X -> N_X of quasi-coherent sheaves on X over S is universally separating relative to S if, for every base change S' -> S, the base-changed family is separating, meaning that the intersection of the kernels of the base-changed maps is zero. Equivalently, the family stays jointly injective on sections under every change of base.",
+ "examples": [
+  "The identity endomorphism of any quasi-coherent sheaf M on X, since its base change is again the identity.",
+  "The first inclusion O_X -> O_X + O_X (a split injection) over any base S, since split injections stay injective after tensoring.",
+  "Over S = Spec k for a field k, a finite family of k-linear maps between finite-dimensional spaces with zero common kernel, since kernels of linear maps are unchanged by field extension.",
+  "A family consisting of a single split surjection followed by a split injection with zero joint kernel, where splitting is preserved by any base change."
+ ],
+ "nonexamples": [
+  "Multiplication by t on O_S over S = Spec k[t]: injective, but zero after base change to the fibre t = 0.",
+  "The inclusion of the ideal (t) into k[t]: injective, but its base change to k[t]/(t) is the zero map from k to k."
+ ],
+ "old_notion": "A separating family relative to S, in which joint injectivity is required only for the given base and not for all base changes.",
+ "leak": []
+}

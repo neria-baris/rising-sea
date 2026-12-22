@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XVII_06#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~2",
+ "page": 391,
+ "term": "morphisme de Frobenius de X/S",
+ "move": "Twist the target by the endomorphism on the base so the power map becomes an S-morphism.",
+ "guiding_question": "How can a power operation that also changes base scalars be made into a morphism over the fixed base?",
+ "situation": "Fix a prime p and a scheme S of characteristic p, and consider S-schemes X of finite type together with their infinitesimal subgroups. On any scheme of characteristic p, raising every local function to a fixed power of p defines an endomorphism of the underlying space that is compatible with the structure sheaf, so it is a morphism of schemes. The difficulty is that this operation is not a morphism over S when the base carries nontrivial scalars, because the scalars are raised to the same power and thereby changed. One wants to study group schemes relative to the base S and to relate their kernels to whether a quotient of the group is smooth over S. For this purpose a power-type map is needed that is linear over the fixed base and that reduces to the model case when S is the spectrum of a prime field. What is missing is a notion P: a canonical way to pass from the model power operation to a map that fixes S and is stable under repeated application. The task is to decide whether such a map exists for every S-scheme, identify its universal property, and show that the resulting kernels detect smoothness of the quotient.",
+ "forbidden_terms": [
+  "Frobenius",
+  "morphisme de Frobenius",
+  "relative Frobenius",
+  "itéré",
+  "iterate",
+  "F_n"
+ ],
+ "reference": "For an S-scheme X with S of characteristic p, the n-th iterate of the relative Frobenius of X over S is the S-morphism F_n: X → X^(p^n), where X^(p^n) is the base change of X along the p^n-th power endomorphism of S. It is characterized as the unique S-morphism whose composition with the projection X^(p^n) → X is the absolute p^n-th power endomorphism of X.",
+ "examples": [
+  "The multiplicative group G_m over any S of characteristic p, where F_n sends t to t^(p^n).",
+  "The affine line A^1 over S = Spec F_p, where the relative and absolute power maps coincide.",
+  "Spec k[x]/(x^p) over a field k of characteristic p, the basic first-order infinitesimal case.",
+  "Any S-scheme X with S = Spec F_p, since the base is the prime field and no scalars are changed."
+ ],
+ "nonexamples": [
+  "The absolute p-th power endomorphism of A^1 over F_p(s), which sends the base coefficient s to s^p and so is not an S-morphism.",
+  "The translation t ↦ t + 1 on A^1 over S, which is an S-morphism but does not commute with the power map.",
+  "The map t ↦ c·t^p on A^1 over S = Spec F_p(c), which is an S-morphism but differs from the power map by the nonzero constant c."
+ ],
+ "old_notion": "The absolute power endomorphism of X, which is a morphism of schemes but generally not a morphism over the base S.",
+ "leak": []
+}

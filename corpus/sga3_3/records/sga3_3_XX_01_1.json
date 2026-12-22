@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XX_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 31,
+ "term": "S-système élémentaire",
+ "move": "Package the elementary configuration with the choices needed for a relative construction.",
+ "guiding_question": "What is the smallest configuration that captures the elementary case?",
+ "situation": "Over an algebraically closed field, a group of rank one splits into two opposite one-dimensional pieces, each stable under a chosen maximal diagonalizable subgroup. This splitting makes the rank-one case tractable, and it is the model example for the present problem. The aim is to build the analogous structure over an arbitrary base scheme S, where no field is available and the pieces must be defined relatively over S. One wants a single package of data over S that determines a canonical morphism from a one-parameter structure into the group, so that the morphism can be produced uniquely from the package. Existing treatments handle the field case by explicit matrix computations, and these do not extend, because they rely on the base being a field. What is missing is a notion P: a precise choice of relative data over S that is minimal, reproduces the rank-one splitting when S is a field, and is rigid enough to fix the associated morphism uniquely. Without such a notion, the relative construction has no canonical starting point, and the uniqueness claim cannot be formulated.",
+ "forbidden_terms": [
+  "S-elementary system",
+  "S-système élémentaire",
+  "système élémentaire",
+  "elementary system",
+  "elementary",
+  "triplet"
+ ],
+ "reference": "An S-elementary system is a triple (G, T, α) where G is a reductive S-group of semisimple rank 1, T is a maximal torus of G, and α is a root of G with respect to T. All three components are required together, so the rank-one data, the maximal torus, and the chosen root are specified relative to the base S.",
+ "examples": [
+  "(GL_2 over S, diagonal torus, a root of GL_2 relative to the diagonal torus): GL_2 is reductive of semisimple rank 1.",
+  "(SL_2 over S, diagonal torus, the positive root): the standard rank-one split case.",
+  "(PGL_2 over S, image of the diagonal torus, the root induced from SL_2): the adjoint form of the rank-one group.",
+  "(SL_2 over a field k, diagonal torus, the negative root): the same rank-one data with the opposite root chosen."
+ ],
+ "nonexamples": [
+  "(GL_3 over S, diagonal torus, a root): the semisimple rank is 2, not 1.",
+  "(G_m × G_m over S, the whole group as its own torus, any character): the semisimple rank is 0, so there are no roots.",
+  "(SL_2 over S, diagonal torus, the character 2α): 2α is not a root of SL_2 relative to the diagonal torus."
+ ],
+ "old_notion": "The rank-one group over an algebraically closed field, with its opposite root subgroups and chosen torus, without any relative construction over an arbitrary base.",
+ "leak": []
+}

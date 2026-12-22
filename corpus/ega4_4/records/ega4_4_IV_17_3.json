@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_17#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 136,
+ "term": "hensélisé d'un anneau local",
+ "move": "Build the universal object with a lifting property as the direct limit of all the extensions that the property would force to be trivial.",
+ "guiding_question": "If an object lacks a lifting property, can I list the small extensions that witness the failure, show they are directed, and take their colimit as the universal repair?",
+ "situation": "Let A be a commutative local ring with maximal ideal m and residue field k. A familiar model is the local ring of a point on a variety over a field: its algebraic germs of functions sit inside the formal power series ring, and polynomial equations with a simple root modulo m acquire roots there. Another model is Z_(p), where roots of such equations lift to the p-adic integers in a controlled way. A general local ring A has no such property: a polynomial with a simple root mod m may have no root in A itself. For every such A, one wants a local ring extension that has a notion P, has the same residue field k, is faithfully flat over A, and is noetherian exactly when A is. The obvious candidate, the completion of A, has the notion P and the same residue field, but it is transcendental over A, satisfies no universal property among local rings, and can be far from A. What is missing is a construction of such an extension that uses only algebraic data attached to A and is functorial in A. Establish a notion P for local rings, and an algebraic construction that yields the best such extension of A.",
+ "forbidden_terms": [
+  "henselian",
+  "hensélisé",
+  "henselization",
+  "hA",
+  "strictly essentially étale",
+  "Hensel"
+ ],
+ "reference": "The henselization hA of a local ring A is the inductive limit, over the directed system of local A-algebras B that are essentially étale and have trivial residue field extension, of all such algebras B. It is a henselian local ring with A to hA a local homomorphism, with the same residue field and maximal ideal as A, and it solves the universal problem for local A-algebras that map into henselian local rings.",
+ "examples": [
+  "The henselization of k[x] localized at (x), for a field k: the ring of algebraic power series at 0.",
+  "The henselization of Z_(p): a local subring of the p-adic integers consisting of algebraic p-adic integers.",
+  "Any field K, whose henselization is K itself.",
+  "The ring Z_p of p-adic integers, which is henselian and so equals its own henselization."
+ ],
+ "nonexamples": [
+  "The completion of Z_(p): henselian, but transcendental over Z_(p) and not the henselization.",
+  "Z_(p) itself: local, but not henselian, and its henselization is strictly larger.",
+  "Q[x] localized at (x): local, but not henselian, since algebraic power series are missing."
+ ],
+ "old_notion": "The completion of the local ring A with respect to its maximal ideal.",
+ "leak": []
+}

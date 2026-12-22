@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_33#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 520,
+ "term": "N* (dual muni de la topologie de la convergence ponctuelle)",
+ "move": "Equip a dual object with the weakest topology controlling evaluation.",
+ "guiding_question": "Which topology makes evaluation compatible with the desired category?",
+ "situation": "Let A be an artinian ring and consider ordinary left A-modules. The model case is that A-linear maps from a free module A^(I) into A form the product A^I, so such a map is determined by its values on generators. The goal is to relate ordinary modules to a class of modules that are compact in a suitable sense, through a correspondence that reverses arrows, and to obtain from it an anti-equivalence between projective objects. The plain module of A-linear maps into A does not achieve this, because it does not control which families of values can be approached, so the correspondence does not land in the category one wants. A presentation of a module N turns, under the correspondence, into a kernel sitting inside a product of copies of A, and such kernels are exactly what the desired category should contain. What is missing is a notion P that equips these maps with extra structure, one that makes evaluation at each element of N compatible with the target category and that behaves well under the operations used to build presentations. Without P, the correspondence cannot be shown to land in the right category, and the anti-equivalence for projectives remains out of reach. Identify the notion P that is needed.",
+ "forbidden_terms": [
+  "N*",
+  "dual",
+  "dualizes",
+  "topological dual",
+  "pointwise convergence",
+  "convergence ponctuelle",
+  "pseudocompact",
+  "topology"
+ ],
+ "reference": "For a left A-module N, N* = Hom_A(N, A) carries the topology of pointwise convergence, in which the sets V(x, l) = {f : f(x) in l}, for x in N and l an open ideal of A, form a basis of neighbourhoods of 0. With this topology N* is a pseudocompact module.",
+ "examples": [
+  "N = A^(I), a free module on a set I: N* is the product A^I, with the topology of the product of copies of A.",
+  "N = A, a cyclic free module: N* is identified with A itself, with the topology given by the open ideals of A.",
+  "N = A/J for a finitely generated left ideal J: N* is the annihilator of J in A, carrying the induced neighbourhoods of 0.",
+  "N = A^n for a finite n: N* is A^n, with the product of the topologies on the factors."
+ ],
+ "nonexamples": [
+  "A^I with I infinite and the discrete topology: discrete infinite products of this kind are not pseudocompact.",
+  "Hom_A(N, A) with no topology attached: the neighbourhood basis V(x, l) is missing, so the structure is not given.",
+  "Hom_A(N, A) with the indiscrete topology: it is not Hausdorff, so it fails the separation requirement."
+ ],
+ "old_notion": "The plain algebraic Hom_A(N, A) with no topology, which forgets the pointwise convergence needed for the completed category.",
+ "leak": []
+}

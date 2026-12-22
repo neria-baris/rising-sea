@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIV_01#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 222,
+ "term": "section quasi-régulière",
+ "move": "Isolate a fibrewise extremal condition separately from the global structure needed to realize it in families.",
+ "guiding_question": "Which extremal condition can be checked in every fibre before asking whether it lifts to a coherent global substructure?",
+ "situation": "Let g be a Lie algebra scheme over a base S, and let a be a global section of g. Over an infinite field, an element of a Lie algebra whose generalized zero eigenspace has smallest possible dimension supplies a Cartan subalgebra, and this is the model case to imitate. Over a general base, one wants to know whether such a global section determines a Cartan subalgebra throughout the family. The difficulty is that over nonreduced bases, the nilpotent summand of the relative adjoint operator may fail to split or to commute with base change, so information from individual fibres does not control the family. What is missing is a notion P that isolates the extremal behaviour of a section at each point, independent of nilpotent perturbations, so that the locus where P holds can be studied before deciding whether the condition lifts to a coherent global substructure. Determine which properties P must have so that the set of points where it holds is open, and so that it forces the family to be governed by its fibres.",
+ "forbidden_terms": [
+  "quasi-regular",
+  "quasi-régulière",
+  "quasirégulière",
+  "regular element",
+  "régulier",
+  "regular"
+ ],
+ "reference": "A section a of g over S is quasi-regular if for every point s of S, its value a(s) in the fibre g(s) is a regular element of the Lie algebra g(s) over the residue field k(s). Here an element x of a Lie algebra over a field is regular if its centralizer has minimal dimension among the centralizers of all elements of that Lie algebra.",
+ "examples": [
+  "The section diag(1,-1) of sl_2 over Spec k[t], which is constant and has centralizer the diagonal torus of dimension 1 at every point.",
+  "The section E_12 of sl_2 over any base, a regular nilpotent element whose centralizer in sl_2 is spanned by E_12 alone.",
+  "The companion matrix of a monic polynomial of degree n over S, viewed as a section of gl_n, whose value at each point is cyclic and has centralizer of dimension n."
+ ],
+ "nonexamples": [
+  "The section diag(t,-t) of sl_2 over Spec k[t], which is regular at every point with t nonzero but at t = 0 has value 0 with centralizer all of sl_2.",
+  "The zero section of sl_2 over any base, whose value at each point has centralizer equal to the whole algebra.",
+  "The zero section of gl_2 over Spec k[t]/(t^2), whose unique point has centralizer all of gl_2 of dimension 4."
+ ],
+ "old_notion": "",
+ "leak": []
+}

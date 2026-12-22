@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_06#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 49,
+ "term": "dimension d'un préschéma algébrique",
+ "move": "Measure a composite object by the largest intrinsic size of its generic pieces.",
+ "guiding_question": "Which generic pieces reveal the number of independent parameters?",
+ "situation": "Let k be a field and consider affine n-space over k, whose coordinate ring is a polynomial ring in n variables. Its function field is generated over k by n algebraically independent elements, so n counts the free parameters of the space. For a general scheme that is locally of finite type over k, the text does not yet supply a count of this kind. The only tool introduced so far is a topological theory, deferred to a later section, whose chains of irreducible closed subsets are hard to control directly. Meanwhile every such scheme decomposes into irreducible pieces, and each piece has a generic point whose residue field is an extension of k. The problem is to build a notion P that assigns to each scheme locally of finite type over k a single number, returns n for affine n-space, and can be computed from these generic pieces rather than from chains of subsets. P should also behave well on unions of schemes and under finite morphisms. What is missing is a definition of P and proofs of its basic properties, in particular its relation to quasi-finite morphisms and to affine space.",
+ "forbidden_terms": [
+  "dimension",
+  "dim",
+  "dimension d'un préschéma",
+  "transcendence degree",
+  "degré de transcendance",
+  "tr.deg",
+  "Krull dimension"
+ ],
+ "reference": "For a prescheme X locally of finite type over a field k, the dimension dim X is the supremum, taken over all maximal points x of X, of the transcendence degree deg.tr_k k(x) of the residue field k(x) over k. Maximal points of X are the generic points of its irreducible components, so the definition measures the largest number of algebraically independent parameters carried by any component.",
+ "examples": [
+  "Spec k, a single point with residue field k, so dim = 0.",
+  "The affine line A^1_k, whose generic point has residue field k(t), so dim = 1.",
+  "The projective line P^1_k, whose generic point also has residue field k(t), so dim = 1.",
+  "The disjoint union of A^2_k and A^1_k, where the largest transcendence degree over the maximal points is 2, so dim = 2."
+ ],
+ "nonexamples": [
+  "Spec k(t_1, t_2, ...) with infinitely many parameters: not locally of finite type over k, so the definition does not apply.",
+  "Spec of a discrete valuation ring: a chain-length dimension of 1, but not locally of finite type over k, so the definition does not apply."
+ ],
+ "old_notion": "Krull (topological) dimension, defined through chains of irreducible closed subsets; it agrees with the replacement for schemes locally of finite type over a field.",
+ "leak": []
+}

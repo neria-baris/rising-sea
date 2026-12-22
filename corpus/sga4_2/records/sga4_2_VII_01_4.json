@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VII_01#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VII",
+ "page": 202,
+ "term": "faisceau sur X (pour la topologie étale)",
+ "move": "Take sheaves on the chosen site and use its topos for cohomology.",
+ "guiding_question": "Where should coefficients live so that gluing and cohomology use the same rules?",
+ "situation": "Let X be a scheme, and consider assignments that send each open subset U of X to a collection of local objects, such as functions or vector bundles. On a manifold, the model example is an assignment that takes local data on each open set and matches compatible pieces across overlapping opens, so that they combine into a single global datum. The goal is to build a cohomology theory for such assignments on X, with coefficients that can be transported along morphisms of schemes, so that the cohomology groups are functorial and do not depend on arbitrary choices. Ordinary open subsets of the underlying space of X do not supply enough covering families: some finite covers that should be harmless fail to detect the relevant local information, and several structures on X yield inequivalent answers. To decide which local-to-global rule governs the theory, one must identify a notion P, a class of covering families and coefficient categories, under which the assignments and their cohomology are stable under base change and under morphisms of schemes. At present the exposition writes cohomology without saying which covers are admissible, and the reader cannot tell which category should carry the coefficients. The task is to supply notion P so that local data and cohomology follow the same rules, and to check that this choice gives the expected answers on the model example.",
+ "forbidden_terms": [
+  "faisceau",
+  "sheaf",
+  "étale",
+  "topologie étale",
+  "site",
+  "topos"
+ ],
+ "reference": "A sheaf on a scheme X, by convention, is a sheaf for the étale topology, that is, a sheaf on the small étale site X_ét. The category of such sheaves, written X̃_ét, is the étale topos of X, which is a U-topos.",
+ "examples": [
+  "The constant sheaf Z/nZ on X_ét, for n invertible on X.",
+  "The sheaf represented by a finite étale X-scheme U, sending V to Hom_X(V, U).",
+  "The multiplicative group sheaf G_m on X_ét, sending U to its units Γ(U, O_U)^×.",
+  "The sheaf μ_n of n-th roots of unity on X_ét, for n invertible on X."
+ ],
+ "nonexamples": [
+  "The presheaf U ↦ Z with all restriction maps zero: a section on a cover need not be determined uniquely by its local restrictions.",
+  "The presheaf U ↦ {connected components of U}: it fails the gluing condition for overlapping covers in general.",
+  "The presheaf U ↦ Z with all restriction maps equal to the identity on Z but with P(∅) = Z: it fails the condition on the empty covering."
+ ],
+ "old_notion": "Sheaves on the underlying Zariski topological space of X, which admit too few covering families to capture étale local behavior.",
+ "leak": []
+}

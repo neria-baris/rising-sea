@@ -1,0 +1,35 @@
+{
+ "id": "ega2_II_19#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 150,
+ "term": "préschéma éclaté",
+ "move": "Package all powers or orders of vanishing of a condition into one graded algebra and take its space of homogeneous directions.",
+ "guiding_question": "If a locus is defective because it is not yet cut out by one equation, what canonical modification forces it to be, while leaving everything else alone?",
+ "situation": "Let Y be a scheme and let J be a quasi-coherent ideal of its structure sheaf, possibly with a non-reduced locus. One already knows how to modify a plane near a point: the point is replaced by the line of tangent directions through it, and every other point is left untouched. This is the guiding model. The classical versions of this modification are written in coordinates, by equations, or as closures of graphs of rational maps, and each depends on a chosen finite set of generators for the ideal. What is sought is a construction that involves no choices, works over an arbitrary base, and handles an arbitrary centre, including non-reduced ones. One seeks a Y-scheme X that changes Y only along the locus cut out by J and that is compatible with replacing J by one of its powers or by a product with an invertible ideal, so that the result depends on J only in the way a modification should. The aim is to show that X carries an invertible very ample sheaf, is an isomorphism over the complement of the centre, and is birational and surjective when Y is integral and J is nonzero. A notion P of such a modification, stated without coordinates, is what is missing.",
+ "forbidden_terms": [
+  "blow-up",
+  "blowing up",
+  "blown up",
+  "éclatement",
+  "éclaté",
+  "éclater",
+  "Proj",
+  "blow"
+ ],
+ "reference": "For a quasi-coherent ideal J of a scheme Y (or a quasi-coherent fractional ideal when Y is locally integral), the blow-up of J is X = Proj of the graded Y-algebra direct sum over n of J^n, which is a Y-scheme. When J defines a closed subscheme Y', X is called the Y-scheme obtained by blowing up Y'.",
+ "examples": [
+  "The blow-up of the affine plane over k at the ideal (x, y), which replaces the origin by the projective line of tangent directions.",
+  "The blow-up of affine 3-space along the line defined by x = y = 0.",
+  "The blow-up of Y along the unit ideal O_Y, which returns Y itself.",
+  "The blow-up of Spec k[x,y]/(y^2) along the non-reduced ideal (x, y)."
+ ],
+ "nonexamples": [
+  "Spec of the Rees algebra of J, the affine total space of the graded algebra of powers, which is not a Proj and so is not a Y-scheme of the required kind.",
+  "The normalization of the cuspidal cubic, which is finite and birational but is not built from the powers of any ideal.",
+  "The closure of the graph of a rational map from the plane to the projective line, which is birational but is not determined by an ideal of the base."
+ ],
+ "old_notion": "Explicit modifications by coordinates, chosen generators of the ideal, or closures of graphs of rational maps, defined only for a given set of equations.",
+ "leak": []
+}

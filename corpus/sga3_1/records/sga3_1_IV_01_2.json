@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_IV_01#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 189,
+ "term": "épimorphisme universel",
+ "move": "Require a property to survive every base change.",
+ "guiding_question": "Which property must survive all changes of context?",
+ "situation": "Consider morphisms of schemes u: T → S. In the category of sets, a surjection is a quotient-like map, and this behaviour is stable: pulling a surjection back along any map of sets yields another surjection. Schemes do not share this stability. Some maps that look like quotients in the scheme category lose their quotient-like behaviour after an arbitrary change of base, so the existing framework cannot control them. The aim is to find a notion P of morphisms that survives every change of context, meaning every base change S′ → S applied to u, and that still contains isomorphisms and the set-theoretic surjections. A successful notion P should be closed under composition, which would allow a descent theory built on quotient-like maps. What is missing is the right condition: one strong enough to be preserved under all changes of base, yet weak enough to hold for the natural examples. Identify the notion P and check that it is stable under change of base and composable.",
+ "forbidden_terms": [
+  "universal epimorphism",
+  "épimorphisme universel",
+  "universally epimorphic",
+  "épimorphisme",
+  "epimorphism",
+  "universal epimorphisms"
+ ],
+ "reference": "A morphism u: T → S is a universal epimorphism if for every morphism S′ → S the fibre product T′ = T ×_S S′ exists and the projection u′: T′ → S′ is an epimorphism in the category of schemes. Equivalently, every base change of u is an epimorphism. The condition is imposed on all base changes, not only on u itself.",
+ "examples": [
+  "The identity morphism of any scheme, whose base changes are again identities.",
+  "An isomorphism of schemes, whose base changes are isomorphisms.",
+  "A surjection of finite sets regarded as a morphism of discrete schemes, since surjectivity is preserved by pullback along any map of sets."
+ ],
+ "nonexamples": [
+  "The inclusion of a closed point Spec k into the affine line Spec k[x], which is a monomorphism but not an epimorphism.",
+  "The inclusion of the open subscheme A^1 minus the origin into A^1, which is an open immersion but not an epimorphism."
+ ],
+ "old_notion": "Epimorphism in the category of schemes, which need not remain an epimorphism after base change.",
+ "leak": []
+}

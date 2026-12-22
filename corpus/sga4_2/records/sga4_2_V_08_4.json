@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_08#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 64,
+ "term": "morphisme de D-topos",
+ "move": "Lift a structure-preserving map to a coherent indexed family.",
+ "guiding_question": "What coherence makes fibrewise maps assemble globally?",
+ "situation": "We are given a base indexed by a category D. To each index i there is attached a topos E_i, and transition functors connect the fibres along the arrows of D. Each fibre carries the familiar notion of an ordinary geometric pair of sheaf categories, an adjoint pair whose inverse image is left exact, and these fibrewise pairs are the model example we want to generalise. The goal is to take a family of such fibrewise pairs between two indexed families and produce a single comparison map between their section topoi, the global sections of the indexed families, functorially in the fibres. The difficulty is that independently chosen fibrewise pairs need not commute with the transition functors, so the assembled data does not obviously define a coherent global object. What is missing is a notion P: a compatibility condition relating the fibrewise pairs to the transitions, strong enough that the induced map of section topoi exists when D is small, yet weaker than requiring the fibrewise data to be literally equal. Which coherence condition makes the fibrewise pairs assemble into one global comparison?",
+ "forbidden_terms": [
+  "morphisme de D-topos",
+  "morphism of D-topoi",
+  "D-topos",
+  "D-topoi",
+  "D-adjunction",
+  "D-functor"
+ ],
+ "reference": "A morphism E → E' of D-topoi is a pair of D-functors Φ^*: E → E' and Φ_*: E' → E forming a D-adjunction, such that for each i in D the induced pair of functors on fibres, E_i → E'_i, is a morphism of topoi. Equivalently, the restriction of Φ^* to each fibre is left exact, so that the fibrewise adjunctions are compatible with the transition functors of D.",
+ "examples": [
+  "The identity pair (id, id) on any D-topos, with the identity D-adjunction.",
+  "A constant family E_i = Sh(X) over D with identity transitions, mapped to the constant family Sh(Y) by f^{-1} and f_* applied componentwise, for a continuous map f: Y → X.",
+  "The componentwise composite of two morphisms of D-topoi of the constant form above, which is again of this type.",
+  "A family over D where each fibre is a category of sheaves on a fixed space and all transitions are pullbacks along a single continuous map, with the induced pushforward and pullback forming a D-adjunction."
+ ],
+ "nonexamples": [
+  "A family of fibrewise pairs of topos morphisms with no D-adjunction linking the fibres, where the fibrewise pairs do not commute with the transitions.",
+  "A D-adjunction whose fibrewise left adjoint preserves colimits but fails to preserve finite limits, so its fibre restrictions are not topos morphisms.",
+  "A D-adjunction between fibres of presheaf categories in which the left adjoint preserves the terminal object but not pullbacks."
+ ],
+ "old_notion": "A family of independent fibrewise topos morphisms, one per index, with no compatibility condition between indices.",
+ "leak": []
+}

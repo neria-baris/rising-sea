@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XIX_02#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 17,
+ "term": "racine de G par rapport à T",
+ "move": "Require a character to retain a local weight property in every fibre.",
+ "guiding_question": "Which weights remain genuine throughout a family?",
+ "situation": "Let G be a reductive group scheme over a base S, and let T be a torus contained in G. Over each point of S the group has a well-understood split structure: a maximal torus acts on the Lie algebra, and the resulting decomposition into eigen-pieces is governed by a finite configuration of directions attached to the torus. Over a single field this configuration is controlled by the fibre, but over a family the pieces can vary, shrink, or collapse at special points. One wants to attach to the family a canonical finite set of these directions, stable under specialisation, that recovers the fibrewise configuration at every point and supports a uniform structure theory over S. The known fibrewise picture is clear, but the family version is not yet pinned down. What is missing is a notion P that singles out, among the directions occurring on the generic fibre, exactly those suitable for a uniform theory over the whole base.",
+ "forbidden_terms": [
+  "root",
+  "roots",
+  "racine",
+  "racines",
+  "weight",
+  "weight space",
+  "relative root"
+ ],
+ "reference": "A character α of a torus T in G is a root of G relative to T if, for every point s of the base S, the restriction α_s is a root of G_s relative to T_s. Equivalently, α is nontrivial on each fibre and the weight space g_α(s) is nonzero for every point s of S.",
+ "examples": [
+  "The diagonal torus T of GL_2 over a field k, with α = t_1/t_2: it is a root on every fibre, so it is a root over any base.",
+  "The diagonal torus of GL_3 over Z, with α = t_1/t_3: the weight space in the Lie algebra is nonzero at every prime and over Q.",
+  "The diagonal torus of SL_2 over Z, with α = t_1/t_2: nontrivial and with nonzero weight space at every point of Spec Z.",
+  "The diagonal torus of PGL_2 over a field k, with the image of t_1/t_2: nontrivial with nonzero weight space on each fibre."
+ ],
+ "nonexamples": [
+  "The determinant-type character t_1 t_2 on the diagonal torus of GL_2: it acts trivially on the Lie algebra, so every weight space at a point is the whole algebra's zero part and fails the nonzero condition.",
+  "The character 2α, twice the character t_1/t_2, on the diagonal torus of GL_2 over Z: it is nontrivial on every fibre, but its weight space in the Lie algebra is zero at every point.",
+  "The character t_1 on the diagonal torus of GL_2 over a field: it is nontrivial, but it does not occur as a weight of the adjoint action on the Lie algebra."
+ ],
+ "old_notion": "The fibrewise notion for split reductive groups over a field, which does not record how the configuration behaves across the base.",
+ "leak": []
+}

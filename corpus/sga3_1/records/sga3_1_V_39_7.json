@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_39#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 571,
+ "term": "k-schéma en groupes unipotent",
+ "move": "Transport a structural classification across a duality.",
+ "guiding_question": "What classification results when a decomposition is transferred through duality?",
+ "situation": "Let k be a field of characteristic p, and consider commutative affine group schemes over k. The additive group is a standard example whose behaviour is rigid and tied to nilpotent structure, and one would like a systematic way to recognise when an arbitrary commutative affine group scheme shares that character. The goal is to find a criterion for a notion P that can be checked on formal local data attached to the group, without reference to its points. At present one can see that the formal completion at the identity carries useful information, but the group-scheme condition is not visible in that formal data directly. A natural strategy is to pass to a dual object via formal Cartier duality, which exchanges certain decompositions of formal groups with corresponding decompositions on the dual side. One expects that transferring a decomposition through this duality should yield a structural statement about the groups satisfying P, but the precise statement and its equivalence with P are not yet established. What is missing is a classification of the groups satisfying P in terms of the duals of their formal local data.",
+ "forbidden_terms": [
+  "unipotent",
+  "unipotente",
+  "unipotence",
+  "unipotent group",
+  "unipotent group scheme",
+  "unipotent k-group"
+ ],
+ "reference": "A commutative affine k-group scheme G is unipotent if it is isomorphic to Spec H(F) for some commutative infinitesimal formal k-group F, where H(F) is the Hopf algebra of functions on F. Equivalently, G is the affine group scheme corresponding to such a formal group under this construction. The condition is a property of the isomorphism class of G.",
+ "examples": [
+  "The additive group G_a = Spec k[t], with comultiplication t ↦ t⊗1 + 1⊗t.",
+  "The kernel α_p of Frobenius on G_a, which is infinitesimal and commutative.",
+  "The Witt vector group scheme W_2 over k of characteristic p.",
+  "Finite direct products of copies of G_a."
+ ],
+ "nonexamples": [
+  "The multiplicative group G_m, whose formal completion is multiplicative rather than of the required type.",
+  "The constant group Z/pZ over k, which is étale and so has no infinitesimal part.",
+  "The infinitesimal multiplicative group μ_p, a near miss that is infinitesimal but of the dual type."
+ ],
+ "old_notion": "",
+ "leak": []
+}

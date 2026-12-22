@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_37#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 557,
+ "term": "k-groupe formel",
+ "move": "Place a familiar algebraic structure inside a category of completed objects.",
+ "guiding_question": "Can an existing algebraic structure be expressed using the products of a new category?",
+ "situation": "Over a field k, one studies the infinitesimal thickenings of a point and the multiplicative structures that can live on them. Known examples: the first-order neighborhood of the identity in a smooth algebraic object carries a multiplication law, with an identity and an inversion compatible with the ambient ring of functions. The goal is to study such structures uniformly over pseudocompact bases, so that one can compare those arising from different base rings and pass to limits. Working only with ordinary algebraic objects, the required diagrams do not make sense on these thickenings: a thickening of a point has no ordinary multiplication, identity or inversion unless they are supplied from outside. One wants to build a notion P that captures such a structure directly in the category of thickenings over k, with operations that dualize to the coordinate ring, so that the structure is determined by data on that ring. What is missing is an intrinsic definition, inside the category of such thickenings, that makes the multiplication, identity and inversion internal, so that the theory applies uniformly to all pseudocompact bases.",
+ "forbidden_terms": [
+  "k-formal group",
+  "k-groupe formel",
+  "groupe formel",
+  "formal group",
+  "group object",
+  "formal variety",
+  "Vaf/k"
+ ],
+ "reference": "A k-formal group is a group object in the category Vaf/k of formal k-varieties, that is, a formal k-variety G together with a multiplication G x G -> G, an identity section Spf k -> G and an inversion G -> G satisfying the associativity, unit and inverse axioms as diagrams in Vaf/k. Equivalently, its affine algebra is a commutative Hopf algebra, with comultiplication, counit (augmentation) and antipode satisfying the dual axioms.",
+ "examples": [
+  "The formal completion of the multiplicative group G_m at the identity 1, with the multiplication inherited from G_m.",
+  "The formal completion of the additive group G_a at 0, with addition as multiplication.",
+  "The formal completion of an abelian variety at its identity, with the induced group law on the neighborhood.",
+  "The formal completion at 0 of an abelian variety's dual, with the induced law on its formal neighborhood."
+ ],
+ "nonexamples": [
+  "Spf k[[t]] with the operation (x, y) -> xy: associative, but it has no identity at 0.",
+  "The formal disc with the operation (x, y) -> x + y + 1: no identity at 0 and no inverses at 0.",
+  "A bare formal disc Spf k[[t]] with no operation supplied at all."
+ ],
+ "old_notion": "A classical commutative one-dimensional formal group law: a power series F(X, Y) over a ring with F(X, 0) = X, F(0, Y) = Y, and associativity, defined over a fixed coefficient ring rather than intrinsically over a category of formal varieties.",
+ "leak": []
+}

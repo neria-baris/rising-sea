@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_06#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 45,
+ "term": "lim locale (limite projective locale)",
+ "move": "Define a local universal object as a right adjoint.",
+ "guiding_question": "What universal property captures compatible data indexed locally?",
+ "situation": "Consider a site whose objects are open sets of a space, together with a system of sets attached to each index in a family of local charts, and transition maps that agree on overlaps. Over a single point, the system reduces to a diagram of sets indexed by a small category, and one can already describe the families of elements that are compatible with every transition map. This one-point situation is the model example, and in it the compatible families are exactly what a well-chosen universal construction should capture. The aim is to build a construction that takes a system varying from chart to chart and returns a single object whose maps from any test object correspond to compatible local data. The difficulty is that a global index need not exist even when compatible indices exist after passing to a cover, so a naive assignment of an object to each system is not well defined. What is missing is a notion P that identifies, for each system, a canonical object receiving compatible local data, and that is invariant under cofinal reindexing of the index category. One must show that such a notion P is stable under passing to finer covers and that it recovers the ordinary universal construction over a point.",
+ "forbidden_terms": [
+  "lim locale",
+  "limite projective locale",
+  "local projective limit",
+  "projective limit",
+  "right adjoint",
+  "adjunction",
+  "locally varying"
+ ],
+ "reference": "Given a site and a system (X_λ)_{λ∈ℒ} of objects indexed by a category ℒ of local indices, the local projective limit lim is the partially defined functor that is right adjoint to the constant-system functor c, so that Hom(X, lim X_λ) ≃ Hom(c(X), (X_λ)_{λ∈ℒ}) naturally in X. Where this right adjoint is defined, its value on the system is the local projective limit.",
+ "examples": [
+  "Over a one-point site, an ordinary projective limit of a diagram of sets, which represents the compatible families of elements of the diagram.",
+  "A constant system with value a set S over any site, whose local projective limit is S itself.",
+  "A system of sheaves whose transition maps are all isomorphisms, whose local projective limit is the common value of the system.",
+  "A system of sections indexed by the overlap poset of a cover, where the universal object is computed chart by chart."
+ ],
+ "nonexamples": [
+  "A direct limit (colimit) of a system of sets, which has the wrong variance and does not represent compatible families of maps.",
+  "A system where compatible indices exist locally but no global index exists, so the universal property fails at the global object.",
+  "An ordinary projective limit taken globally over a cover, which is not invariant under refinement of the cover."
+ ],
+ "old_notion": "The ordinary global projective limit of a diagram, which requires a single global index and is not invariant under local refinement.",
+ "leak": []
+}

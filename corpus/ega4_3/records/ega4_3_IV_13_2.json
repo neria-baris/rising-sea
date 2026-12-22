@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_13#2",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 100,
+ "term": "préschéma de Jacobson",
+ "move": "Transfer a topological property to geometric objects through their underlying space and local coordinate rings.",
+ "guiding_question": "Which local coordinate property recovers the global point-detection behaviour I need and survives the operations I use?",
+ "situation": "Consider preschemes over a base and their closed points, which are the points whose residue fields are finite over the base field. Fields and schemes of finite type over Z have a closed-point behaviour that makes many arguments work, and closed points detect much of their structure. One wants to extend these arguments to general preschemes obtained by spreading out from a finite-type situation over Z. But a general local noetherian prescheme, such as the spectrum of a discrete valuation ring, has a generic point that is open and contains no closed point, so closed-point methods break down there. The concrete goal is to prove that a radicial endomorphism of a prescheme is surjective once it is surjective on closed points. This needs a notion P of prescheme that is local on an affine cover, is stable under locally finite-type morphisms, and guarantees that closed points are enough to detect the relevant behaviour. The problem is to identify which notion P of this kind is the right one, and to check that it survives the operations used in the argument.",
+ "forbidden_terms": [
+  "Jacobson prescheme",
+  "préschéma de Jacobson",
+  "Jacobson space",
+  "espace de Jacobson",
+  "Jacobson",
+  "Jacobson ring"
+ ],
+ "reference": "A prescheme X is Jacobson if its underlying topological space is a Jacobson space, that is, the closed points of X are dense in every locally closed subspace of X. Equivalently, every nonempty locally closed subset of X contains a point that is closed in that subset.",
+ "examples": [
+  "Spec k for a field k: a single point, which is closed.",
+  "Spec Z: the closed points are the maximal ideals (p), and they are dense in every locally closed subset.",
+  "The affine line A^1 over an algebraically closed field k: closed points are dense in every locally closed subset.",
+  "Spec Z[x]: a scheme of finite type over Z, so closed points are dense in every locally closed subset."
+ ],
+ "nonexamples": [
+  "Spec Z_(p): the generic point is open and locally closed, but it is not closed and no closed point lies in that subset.",
+  "Spec k[[t]]: the generic point is open and contains no closed point, so closed points are not dense in that locally closed subset."
+ ],
+ "old_notion": "",
+ "leak": []
+}

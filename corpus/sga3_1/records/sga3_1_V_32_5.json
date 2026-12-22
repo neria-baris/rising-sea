@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_32#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 515,
+ "term": "radical r(A)",
+ "move": "Identify a topological obstruction with an established algebraic invariant.",
+ "guiding_question": "Can a convergence property identify an algebraic obstruction?",
+ "situation": "We work with a pseudocompact topological ring A, a setting where sequences can converge and where geometric series of the form 1 + x + x^2 + ... may or may not converge. In the classical complete local case, such as the formal power series ring over a field or the p-adic integers, one distinguished ideal governs formal convergence, and this ideal is what makes Nakayama's lemma and the splitting of the ring into local pieces work. The goal is to obtain the analogous Nakayama lemma and local decomposition for a general pseudocompact ring, where no such ideal is given in advance. A natural candidate is a notion P attached to A that singles out the elements whose presence should force 1 minus them to be invertible, and that behaves well under passage to quotients and products. What is missing is a precise, intrinsic description of a notion P that makes both results hold in the pseudocompact setting, together with an argument that it is the right choice rather than a convenient but ad hoc one.",
+ "forbidden_terms": [
+  "radical",
+  "r(A)",
+  "radical r(A)",
+  "Jacobson radical",
+  "maximal ideal",
+  "idéaux maximaux"
+ ],
+ "reference": "Let A be a topological ring. Call a maximal ideal of A open if it is an open subset of A in its topology. Then r(A) is defined as the intersection of all open maximal ideals of A, which is the same as the product of the ideals m_A over all open maximal ideals m_A.",
+ "examples": [
+  "The p-adic integers Z_p: the only maximal ideal pZ_p is open, so r(Z_p) = pZ_p.",
+  "The formal power series ring F_p[[t]]: its unique maximal ideal (t) is open, so r is (t).",
+  "The finite discrete ring Z/6Z: every ideal is open, and the intersection of the maximal ideals (2) and (3) is the zero ideal.",
+  "The product ring Z_2 x Z_3 with product topology: the open maximal ideals are pZ_2 x Z_3 and Z_2 x pZ_3 for the appropriate primes, and their intersection is the product of the two radicals."
+ ],
+ "nonexamples": [
+  "The real field R with its usual topology: its only maximal ideal is zero, which is not open, so the defining family is empty and the notion gives no useful information.",
+  "The rationals Q_p as a field: the zero ideal is its only maximal ideal and is not open, so again no open maximal ideal exists.",
+  "The integers Z with the p-adic topology: the maximal ideal qZ for a prime q different from p is not open, so it is excluded from the intersection, which makes the outcome depend on the topology rather than on the algebra alone."
+ ],
+ "old_notion": "The Jacobson radical, defined as the intersection of all maximal ideals with no topology involved.",
+ "leak": []
+}

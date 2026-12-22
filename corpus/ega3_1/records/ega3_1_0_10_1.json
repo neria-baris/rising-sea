@@ -1,0 +1,35 @@
+{
+ "id": "ega3_1_0_10#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 74,
+ "term": "système projectif de S-C-modules filtrés",
+ "move": "Bundle infinitely many levels into one object over a graded ring of operators, so that a single finiteness condition controls them all.",
+ "guiding_question": "Is there an algebra of shift operations connecting my separate cases, under which the whole family is finitely generated?",
+ "situation": "Let S be a noetherian ring and I an ideal of S, and let X be a scheme over S with a structure C acting compatibly on the sheaves involved. For a coherent sheaf F one considers the levels A_k = F/I^{k+1}F, each carrying an action of S and of C, together with the natural maps between consecutive levels. Each level has its own cohomology and its own spectral sequence, and the ring acts on all of them compatibly. The goal is to transport this action through the spectral sequences of all levels at once, so that noetherian arguments yield the Mittag-Leffler condition and finite generation of the limit. Finiteness degree by degree does not control infinitely many degrees simultaneously: boundaries may keep growing, and nothing forces the spectral terms to stabilize. One needs a notion P attached to a family indexed by k, with compatibility under the maps between levels, that packages the level-wise structures into a single object on which the usual stabilization results can be applied. It is not yet clear which compatibility condition makes the family behave as one object.",
+ "forbidden_terms": [
+  "projective system",
+  "filtered S-C-modules",
+  "filtered",
+  "filtration",
+  "filtré",
+  "système projectif",
+  "filtered module",
+  "S-C-module filtré"
+ ],
+ "reference": "A projective system (A_k) of S-C-modules, where each A_k carries the filtration defined in (13.7.1), and for k ≤ h the transition morphism A_h → A_k is a morphism of filtered S-C-modules, i.e. it respects both the S-C-module structure and the filtrations. Such a system is called a projective system of filtered S-C-modules.",
+ "examples": [
+  "A_k = F/I^{k+1}F for a coherent sheaf F, with the I-adic filtration and the natural surjections as transition maps.",
+  "A_k = S/I^{k+1} with its I-adic filtration and the natural projections S/I^{h+1} → S/I^{k+1}.",
+  "A_k = M/I^{k+1}M for a filtered S-C-module M, with the induced filtrations and natural surjections.",
+  "A constant system A_k = M for a fixed filtered S-C-module M, with identity transition maps."
+ ],
+ "nonexamples": [
+  "A_k = S/I^{k+1} regarded only as S-modules, with no filtration attached to any level.",
+  "A_k = F/I^{k+1}F with each level filtered, but where the natural surjections do not preserve the filtrations.",
+  "A sequence of filtered modules whose transition maps are S-linear but do not respect the filtrations."
+ ],
+ "old_notion": "A projective system of S-C-modules, with no filtration on the levels and no compatibility condition beyond the module structure.",
+ "leak": []
+}

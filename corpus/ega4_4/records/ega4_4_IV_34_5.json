@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_34#5",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 272,
+ "term": "cycle principal (linéairement équivalent à 0)",
+ "move": "Quotient a group of formal objects by those arising from global functions, so that the quotient measures the obstruction.",
+ "guiding_question": "Which of my formal objects are produced by a global construction, and what does the quotient by them obstruct?",
+ "situation": "Let X be a scheme that is not necessarily normal or regular, and consider its codimension-one cycles, which one wants to organize into an abelian group and compare with the Picard group. On a smooth curve, or on a normal variety, the picture is classical: the class group of codimension-one cycles, taken modulo a natural subgroup, measures how far local rings are from being factorial. Outside the integrally closed or smooth setting, orders of vanishing along a prime are no longer directly available, so any recovery of the relevant subgroup must be built from lengths of quotient modules. The aim is to construct the quotient that controls factoriality of local domains and to relate it to the Picard group of the punctured spectrum. What is missing is a notion P, a condition on codimension-one cycles that singles out the subgroup to be quotiented out, so that the quotient is well behaved and independent of choices. Without it one cannot test factoriality through the punctured spectrum, nor decide which cycles should be discarded. Determine which cycles satisfy notion P, verify that the resulting quotient is the class group in the normal case, and check that it vanishes exactly when the local domain is factorial.",
+ "forbidden_terms": [
+  "principal cycle",
+  "cycle principal",
+  "principal",
+  "linearly equivalent",
+  "linéairement équivalent",
+  "linear equivalence"
+ ],
+ "reference": "A codimension-one cycle on X is called principal (or linearly equivalent to zero) if it has the form cyc(div(f)) for some meromorphic regular function f on X, where cyc sends the divisor of f to its associated cycle. These cycles form the subgroup Z^1_princ(X) of the group of codimension-one cycles.",
+ "examples": [
+  "On P^1_k, the cycle [0] − [∞] is principal, being cyc(div(z)) for the coordinate z.",
+  "On A^2_k = Spec k[x,y], the cycle [x=0] − [y=0] is principal, as the divisor of the rational function x/y.",
+  "On P^2_k, the difference of two distinct lines is principal, being the divisor of the quotient of their defining linear forms.",
+  "On a Dedekind domain, the cycle attached to the ideal (f) for a nonzero element f is principal."
+ ],
+ "nonexamples": [
+  "A single line [x=0] on P^2_k: its degree is 1, while cycles of the form cyc(div(f)) on P^2 have degree 0.",
+  "On an elliptic curve E over an algebraically closed field, the cycle [P] − [O] with P ≠ O has nonzero class in Pic.",
+  "The prime p = (2, 1+√−5) in Z[√−5], whose ideal class is nontrivial."
+ ],
+ "old_notion": "Cycles that are zero loci of a single global regular function, with no poles allowed; this is a stronger requirement than the one used here.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXVI_06#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~2",
+ "page": 321,
+ "term": "plus grand sous-tore déployé (Tdép)",
+ "move": "Take the product of all split subtori.",
+ "guiding_question": "How can compatible partial objects be combined into a largest one?",
+ "situation": "Let S be a connected base scheme and let T be an S-torus that becomes trivial after a finite étale cover of S. Subtori of T can be produced from cocharacter directions that are invariant under the descent data, and each such choice yields a subgroup that is a torus of a simple kind. However, any single subtorus obtained this way depends on the choice made, and there is no reason for it to be maximal among the subtori that can be chosen compatibly. Two chosen subtori T' and T'' meet in a subgroup whose structure is governed by a finite group, and their fiber product maps onto a quotient that inherits the same simple structure. The model example is a torus over a field given in coordinates, where invariant directions are visible. The goal is to find a canonical subgroup of T that contains every choice of this kind and is unique. What is missing is a notion P: a property of subgroups of T that compatible choices preserve when they are combined, so that a subgroup with P is unique and contains every subgroup with P. One must then show that such a subgroup exists inside any S-torus of this form and identify it canonically.",
+ "forbidden_terms": [
+  "plus grand sous-tore",
+  "sous-tore déployé",
+  "Tdép",
+  "déployé",
+  "largest split subtorus",
+  "split subtorus",
+  "split subtori",
+  "split"
+ ],
+ "reference": "For an S-torus T over a connected base S, a split subtorus of T is a subtorus that is a split torus over S. The largest split subtorus Tdép of T is the product of all split subtori of T. This product is itself split, so T contains a largest split subtorus, which contains every split subtorus of T.",
+ "examples": [
+  "G_m^n over a field k: it is split, so it is its own largest split subtorus.",
+  "R_{K/k}G_m for a separable quadratic extension K/k: its largest split subtorus is G_m, embedded via k^x in K^x.",
+  "The norm-one torus of a separable quadratic extension K/k: it has no nontrivial split subtorus, so its largest split subtorus is trivial.",
+  "A torus over a field k with a diagonal split part of rank r plus a non-split part: its largest split subtorus is the split part of rank r."
+ ],
+ "nonexamples": [
+  "A single coordinate G_m inside G_m^2: it is split, but it is not largest, since G_m^2 is split and contains it.",
+  "The norm-one torus of a quadratic extension taken as the answer for its own largest split subtorus: it is not split, so it cannot be the largest split subtorus of itself.",
+  "A finite étale group of order 2 inside a torus: it is not a torus, so it cannot be a split subtorus."
+ ],
+ "old_notion": "A split subtorus chosen one at a time by a maximal-rank choice, which depends on the choice and is not canonical.",
+ "leak": []
+}

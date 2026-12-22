@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XIX_02#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 16,
+ "term": "réductif (S-groupe réductif)",
+ "move": "Promote a stable geometric fibre property to a property of a family.",
+ "guiding_question": "Which fibrewise condition plus regularity of the family survives all base changes?",
+ "situation": "Over an algebraically closed field, the classical theory of linear algebraic groups is well understood: the general linear group and its subgroups built from tori and simple factors give the model case, and Chevalley's structure theorems describe these objects completely. One wants to carry these results over to group objects parametrised by an arbitrary base scheme S, where the group may vary with the point of S. A condition checked pointwise on fields is too weak. It does not force the family to be regular enough for its fibres over non-closed points to behave like the model, and it says nothing about how fibres over different points are related. Local computations near a special fibre show that rank and structure are locally constant, which suggests that the right property combines a condition on each geometric fibre with a regularity hypothesis on the family. What is missing is a notion P for a group over S that survives every base change and can be verified after faithfully flat, locally finitely presented covers. Identify a notion P that makes the classical theorems extend to arbitrary bases.",
+ "forbidden_terms": [
+  "réductif",
+  "réductive",
+  "reductive",
+  "semi-simple",
+  "reductivity",
+  "reductive group"
+ ],
+ "reference": "A group scheme G over a base scheme S is reductive if it is affine and smooth over S, its geometric fibres are connected, and each geometric fibre is a reductive group. The semi-simple notion is defined the same way, with semi-simple in place of reductive on the geometric fibres.",
+ "examples": [
+  "GL_n over any base scheme S, the general linear group scheme.",
+  "The split torus G_m^r over S, a product of multiplicative groups.",
+  "SL_n over S, the special linear group scheme.",
+  "PGL_n over S, the projective general linear group scheme."
+ ],
+ "nonexamples": [
+  "G_a over a field of characteristic 0, the additive group, which is unipotent and not reductive.",
+  "The upper triangular Borel subgroup of GL_2 over a field, which is affine and smooth but whose geometric fibres are solvable and not reductive.",
+  "O_2 over a field, which is affine and smooth but whose geometric fibres are disconnected."
+ ],
+ "old_notion": "Reductivity of a linear algebraic group over an algebraically closed field, defined only on geometric points and without any condition on families.",
+ "leak": []
+}

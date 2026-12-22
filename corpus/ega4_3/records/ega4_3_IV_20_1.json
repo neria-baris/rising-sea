@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_20#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~4",
+ "page": 160,
+ "term": "famille séparante (d'homomorphismes)",
+ "move": "Generalize injectivity to a family by requiring joint detection locally and test its persistence under refinement and parameter change.",
+ "guiding_question": "When several probes together detect all information, what local joint-injectivity condition is stable under changes of parameters?",
+ "situation": "Consider a quasi-coherent sheaf F on a scheme and a collection of homomorphisms from F to other quasi-coherent sheaves. A model case is a module embedded into a product of modules, where one injective map detects everything at once. A discrete valuation ring shows the limits of this picture: a single map that detects a section globally can fail to detect it after reducing modulo successive powers of the maximal ideal, so infinitely many probes may be needed. The goal is to show that, under a change of base by a flat morphism, the property that such a collection of maps together detects all local sections of F survives, and then to deduce descent of this property along faithfully flat maps for finite quasi-compact collections. The difficulty is that a single injective map pulls back well under flat base change, but an infinite collection may have an empty common kernel while still missing sections after localization. What is missing is a notion P describing when a collection of maps jointly detects local sections in a way that is stable under changes of parameters and can be exploited via flatness. One must identify P, show it is preserved by base change, and prove that it descends.",
+ "forbidden_terms": [
+  "famille séparante",
+  "separating family",
+  "separating",
+  "séparante",
+  "separation",
+  "jointly injective"
+ ],
+ "reference": "A family (u_x) of homomorphisms from a quasi-coherent sheaf F to quasi-coherent sheaves F_x is separating if the intersection of the kernels of the u_x is zero. Equivalently, a local section t of F with u_x(t) = 0 for every x is itself zero.",
+ "examples": [
+  "The coordinate projections (x, y) -> x and (x, y) -> y from Z^2 to Z, whose kernels intersect to zero.",
+  "The reductions M -> M/m^n M for all n >= 1, where M is a finitely generated module over a discrete valuation ring with maximal ideal m, since the intersection of the m^n M is zero by Krull's intersection theorem.",
+  "The evaluation maps k[x, y] -> k at the points (a, b) of k^2, for an infinite field k, since a polynomial vanishing at all points is zero.",
+  "The reductions Z -> Z/p over all primes p, whose kernels pZ intersect to zero."
+ ],
+ "nonexamples": [
+  "A single reduction Z -> Z/n with n > 1, whose kernel nZ is nonzero.",
+  "The evaluation maps k[x] -> k at the points 0 and 1 of k = F_2, whose common kernel contains the nonzero polynomial x^2 + x."
+ ],
+ "old_notion": "A single injective homomorphism F -> F', i.e. one map with zero kernel, which the family replaces when infinitely many maps are needed to detect all local sections.",
+ "leak": []
+}

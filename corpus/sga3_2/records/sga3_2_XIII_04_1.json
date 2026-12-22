@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIII_04#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 216,
+ "term": "sous-groupe de type (C)",
+ "move": "Name the integrated objects defined by an infinitesimal condition, after showing that the stabilizer of the infinitesimal datum is smooth and realizes it.",
+ "guiding_question": "Which global objects correspond exactly to my linearized notion, and do they differ from the global notion I already had?",
+ "situation": "Let G be a smooth algebraic group over a field k, with Lie algebra g. In characteristic zero, the theory of maximal nilpotent self-normalizing subalgebras of g is cleanly matched by a family of subgroups: the maximal tori in the model case of the diagonal torus of GL_n are smooth, connected, unique up to conjugacy over an algebraically closed field, and their Lie algebras are exactly the nilpotent self-normalizing subalgebras of g. One wants to carry this over to arbitrary characteristic, realizing these infinitesimal objects by smooth connected subgroups, unique and conjugate over an algebraically closed field. In characteristic p this breaks down: a nilpotent self-normalizing subalgebra need not be the Lie algebra of any subgroup of the type previously studied, and an arbitrary subalgebra need not come from any subgroup at all. The group-level notion can also be larger than expected: for SL_2 in characteristic 2 the Lie algebra is nilpotent, so SL_2 itself is a candidate. The normalizer of such a subalgebra in G turns out to have that subalgebra as its Lie algebra, hence is smooth and integrates it. What is missing is a notion P of subgroup of G, defined purely in terms of the Lie algebra, that corresponds bijectively to these subalgebras, transports conjugacy from algebras to groups, and reduces containment questions to the group level.",
+ "forbidden_terms": [
+  "type (C)",
+  "sous-groupe de type (C)",
+  "subgroup of type (C)",
+  "Cartan",
+  "Cartan subalgebra",
+  "Cartan subgroup"
+ ],
+ "reference": "Let G be a smooth algebraic group over a field k with Lie algebra g. A subgroup of type (C) of G is a smooth connected algebraic subgroup of G whose Lie algebra is a Cartan subalgebra of g (i.e. a nilpotent self-normalizing subalgebra).",
+ "examples": [
+  "The diagonal torus of GL_n in characteristic zero",
+  "A Cartan subgroup (maximal torus) of a connected reductive group over an algebraically closed field of characteristic 0",
+  "SL_2 itself in characteristic 2, since its Lie algebra is nilpotent and thus its own Cartan subalgebra",
+  "The normalizer in G of a Cartan subalgebra d, when smooth connected with Lie algebra d"
+ ],
+ "nonexamples": [
+  "A Borel subgroup of GL_n for n≥2, whose Lie algebra is not nilpotent and not self-normalizing... as a Cartan subalgebra",
+  "A non-smooth subgroup scheme whose Lie algebra is a Cartan subalgebra",
+  "A disconnected subgroup whose identity component has Lie algebra a Cartan subalgebra"
+ ],
+ "old_notion": "Cartan subgroup (a maximal-torus-like or nilpotent-connected subgroup defined at the group level)",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_39#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 570,
+ "term": "infinitésimal (k-groupe formel)",
+ "move": "Require an object to equal the kernel of its rigid approximation.",
+ "guiding_question": "When is an object entirely the part invisible to its rigid approximation?",
+ "situation": "Let k be a perfect field of characteristic p and let G be a formal group over k, presented as a projective limit of finite commutative group schemes. Known facts: its Lie algebra, the tangent space at the identity, is a finite-dimensional k-vector space, and G admits a canonical étale quotient. Model example: the formal completion of the additive group at the identity, whose tangent data determines it completely. The goal is to decompose an arbitrary formal group G as a semidirect product of one factor that can be related to Lie-theoretic data and an étale factor. The difficulty is that G can contain a nontrivial étale component that the tangent space does not detect, and the kernel of the étale quotient is not obviously determined by tangent data. One needs a notion P that isolates precisely the part of G that is invisible to its rigid approximations, and that is stable under the operations needed for the splitting.",
+ "forbidden_terms": [
+  "infinitésimal",
+  "infinitesimal",
+  "infinitesimally",
+  "G0",
+  "concentrated at identity",
+  "unit-only points"
+ ],
+ "reference": "A formal group G over a base k is infinitesimal if G = G0, equivalently, for every continuous morphism k → κ into a field κ with the discrete topology, the only element of G(κ) is the unit section. Equivalently, the formal group has no nontrivial points over any field, so it is concentrated at the identity.",
+ "examples": [
+  "The formal completion of G_a at the identity over a field of characteristic p.",
+  "The Frobenius kernel μ_p over a field of characteristic p, whose only point over any field is 1.",
+  "α_p = ker(F: G_a → G_a) over an F_p-algebra, whose points over any field are trivial.",
+  "The formal completion of any smooth group scheme at its identity section."
+ ],
+ "nonexamples": [
+  "The constant formal group Z/p over F_p, which has p distinct rational points.",
+  "The p-adic constant formal group Z_p, which has many nontrivial points over F_p.",
+  "μ_p × Z/p over F_p, which is not trivial on points because its étale factor Z/p contributes nontrivial points."
+ ],
+ "old_notion": "",
+ "leak": []
+}

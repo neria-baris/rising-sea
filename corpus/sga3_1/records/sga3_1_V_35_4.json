@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_35#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 536,
+ "term": "Sk(E) (algèbre symétrique complétée)",
+ "move": "Complete a universal algebra while preserving its mapping property.",
+ "guiding_question": "How can a familiar universal algebra be completed without losing its universal property?",
+ "situation": "Let k be a commutative ring and let E be a pseudocompact k-module, meaning a separated linearly compact topological module. One wants a single universal object that turns continuous linear maps out of E into algebra homomorphisms into commutative topological k-algebras of a suitable kind. For a finite-dimensional discrete vector space V, the universal commutative algebra receiving a linear map from V is a polynomial algebra on a basis, and any linear map from V to a commutative algebra extends uniquely along it. For infinite pseudocompact E, the same recipe fails. Its elements do not respect the topology that E carries, and maps out of it do not detect continuity, so the correspondence with continuous linear maps breaks down. What is needed is a construction, called a notion P, that adjusts the universal commutative algebra so that continuous linear maps from E correspond exactly to algebra maps out of the result, while the universal property survives for finite-length test algebras. Existing results cover the finite-dimensional case and the abstract universal property. The bridge to the infinite pseudocompact case is missing.",
+ "forbidden_terms": [
+  "Sk(E)",
+  "completed symmetric algebra",
+  "algèbre symétrique complétée",
+  "symmetric algebra",
+  "symmetrizing relations",
+  "completion",
+  "symétrique"
+ ],
+ "reference": "Sk(E) is the completed symmetric algebra of a pseudocompact k-module E. It is obtained from the tensor algebra T_k(E) by passing to the graded quotient by the closed ideal of symmetrizing relations, and then equipping that quotient with a linear topology and taking its separated completion.",
+ "examples": [
+  "E = k^n with the discrete topology, k a field: Sk(E) is the polynomial ring in n variables.",
+  "E = F_p^2 as a finite discrete module over k = F_p: Sk(E) is the polynomial ring F_p[x, y].",
+  "E = k[[T]] with its T-adic topology, k a field: Sk(E) is a complete graded commutative algebra whose degree-n part is the completed n-th symmetric power.",
+  "E = the product of countably many copies of F_p with the product topology, k = F_p: Sk(E) is the separated completion of the graded quotient of T_k(E) by the symmetrizing relations."
+ ],
+ "nonexamples": [
+  "The tensor algebra T_k(k^2): it has the right generators but no commutativity relations, so it is noncommutative.",
+  "E = the direct sum of countably many copies of k with the discrete topology: E is not pseudocompact, so the definition does not apply to it.",
+  "The uncompleted symmetric algebra of k[[T]] with its T-adic topology: it is not separated-complete in the topology induced from E."
+ ],
+ "old_notion": "The ordinary (uncompleted) symmetric algebra of the underlying module, with no topology imposed and no completion taken.",
+ "leak": []
+}

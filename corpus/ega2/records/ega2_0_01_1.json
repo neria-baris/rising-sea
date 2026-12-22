@@ -1,0 +1,34 @@
+{
+ "id": "ega2_0_01#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_0",
+ "page": 216,
+ "term": "morphisme d'espaces annelés en anneaux locaux",
+ "move": "Take a compatibility condition previously imposed on maps between special objects, make it the definition of maps on the largest class of objects where it makes sense, and thereby turn a theorem about those special objects into a universal property.",
+ "guiding_question": "Which properties of my test objects and test maps does the proof really use, and what is the largest category defined by those properties alone in which my object still has its universal property?",
+ "situation": "Let S be an affine scheme, and let X be an arbitrary topological space equipped with a sheaf of commutative rings O_X. We do not assume that X is covered by affine pieces, and we want to understand morphisms from X to S. The model case is classical: morphisms into an affine scheme correspond to ring homomorphisms from the global sections of S into those of the source, and this is already visible for schemes. Concretely, if u sends X to S and f is a function on S, pulling f back gives a function on X whose value at a point x vanishes exactly when f vanishes at u(x). Taking all morphisms of such pairs (X, O_X) into S fails: global sections of O_X no longer determine the map, so the expected bijection with ring homomorphisms from Γ(S, O_S) to Γ(X, O_X) breaks down. What is missing is a notion P that can be imposed on the morphisms between such spaces, so that the correspondence becomes a bijection for every X satisfying P, while the resulting category still has S as a representing object. One must identify the right condition P on the maps and explain why the bijection holds under it.",
+ "forbidden_terms": [
+  "anneaux locaux",
+  "locally ringed",
+  "local homomorphism",
+  "morphisme local",
+  "ringed space",
+  "local morphism",
+  "espaces annelés",
+  "stalk"
+ ],
+ "reference": "A morphism of ringed spaces (u, θ): X → Y is called local when, for every x in X, the induced map on stalks θ_x: O_{Y,u(x)} → O_{X,x} is a local homomorphism of local rings, meaning it sends the maximal ideal of O_{Y,u(x)} into the maximal ideal of O_{X,x}. Locally ringed spaces are the ringed spaces whose stalks are local rings, and the category of locally ringed spaces has these local morphisms as its morphisms.",
+ "examples": [
+  "The identity morphism of any locally ringed space.",
+  "Any morphism of affine schemes Spec B → Spec A induced by a ring homomorphism A → B.",
+  "A smooth map between smooth manifolds, with the induced pullback of germs of smooth functions at each point.",
+  "The morphism from a point with stalk a field k to Spec k itself, given by the identity on k."
+ ],
+ "nonexamples": [
+  "A morphism from a one-point space with stalk k to a one-point space with stalk k × k, given by projection onto the first factor, since k × k is not a local ring.",
+  "A morphism of ringed spaces whose stalk map sends a non-unit of the target stalk to a unit of the source stalk, for example a stalk map pulling back a maximal ideal onto the whole ring."
+ ],
+ "old_notion": "Arbitrary morphisms of ringed spaces, which do not enforce that the stalk maps respect maximal ideals, so global sections no longer determine the morphism.",
+ "leak": []
+}

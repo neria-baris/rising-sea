@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_24#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 190,
+ "term": "équidimensionnel (morphisme, en un point x, puis globalement)",
+ "move": "Name the locus on which a measured local size attains its generic lower bound.",
+ "guiding_question": "Which minimal generic value must all local sizes attain for a uniform dimension formula to hold?",
+ "situation": "A dominant map between irreducible spaces of finite type is studied through its fibres. Over the generic point of the target, the fibre has a well-understood size. For a projection of a product with affine space, every fibre has exactly that size, so this is the clean model case. Semicontinuity guarantees that the local size of a fibre at any point is at least the generic size, so fibres can only grow at special points. In general, however, a fibre may acquire an extra component of larger dimension through a point of the source. Then local and generic sizes disagree, and the dimension formulas one would like to use fail. The aim is to isolate a notion P on such a map that forces every point of the source to have local fibre size equal to the generic size, and to show that the set of points where P holds is open. One would also like P to be equivalent, under mild catenarity hypotheses, to equality in the local dimension inequality for fibres. What is missing is a condition, stated in terms of the map alone, that rules out these exceptional fibre components while still covering the standard examples.",
+ "forbidden_terms": [
+  "équidimensionnel",
+  "equidimensional",
+  "équidimensionnelle",
+  "équidimensionnalité",
+  "equidimensionality",
+  "equidimension"
+ ],
+ "reference": "Let f: X → Y be a dominant morphism of locally finite type between irreducible preschemes, and let e be the dimension of the generic fibre of f. Then f is equidimensional at a point x of X when the local dimension of the fibre X_{f(x)} at x equals e. The morphism f is equidimensional when it is equidimensional at every point of X.",
+ "examples": [
+  "The projection X × A^n → X for a scheme X of finite type over a field, where every fibre has dimension n.",
+  "The projection A^2 → A^1, (x, y) ↦ x, which is flat with all fibres of dimension 1.",
+  "The finite surjective morphism Spec Z[i] → Spec Z, where every fibre is finite and the generic fibre is also finite.",
+  "A smooth proper family of elliptic curves over a smooth curve, where all fibres are curves."
+ ],
+ "nonexamples": [
+  "The blow-up of A^2 at the origin mapping to A^2: the generic fibre is a point, but the fibre over the origin is P^1, of dimension 1.",
+  "The map A^2 → A^2, (x, y) ↦ (x, xy): the generic fibre is a point, but the fibre over (0, 0) is a line."
+ ],
+ "old_notion": "Flatness, which is stronger: a flat morphism of finite type has all fibres of the same dimension, so it satisfies the condition.",
+ "leak": []
+}

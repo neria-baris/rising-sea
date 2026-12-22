@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_V_23#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 443,
+ "term": "k-groupe anti-affine",
+ "move": "Classify objects by the collapse of an associated algebra of observables.",
+ "guiding_question": "What does an object look like when the available observables cannot distinguish its points?",
+ "situation": "Fix a field k and consider algebraic k-groups, that is, group schemes of finite type over k. The model case is an abelian variety: it is proper and connected, so the regular maps from it into the affine line are trivial, and no algebraic test built from such maps can tell its points apart. One wants to understand which algebraic k-groups N share this feature. Chevalley's theorem describes an arbitrary algebraic group through a maximal affine quotient, and the affine part is well understood, with unipotent and multiplicative pieces. What remains open is the complementary picture: a notion P that singles out groups whose regular observables are as poor as possible, together with a structure theorem for such groups over perfect fields. The current argument shows that the kernel of the canonical map to the affine quotient is proper and connected, but the step producing an extension of an abelian variety stalls, because no intrinsic criterion for P is available that avoids reference to the affine quotient. The goal is to find that criterion and show that it characterizes exactly these groups.",
+ "forbidden_terms": [
+  "anti-affine",
+  "anti-aﬃne",
+  "anti-affinity",
+  "anti-affine k-group",
+  "anti-affine group"
+ ],
+ "reference": "A k-group N is anti-affine if its ring of global regular functions O(N) equals k, i.e. every global regular function on N is constant. Over a perfect field, every algebraic anti-affine k-group is an extension of an abelian variety.",
+ "examples": [
+  "An abelian variety E over k: it is proper and connected, so O(E) = k.",
+  "A product E x F of two abelian varieties over k, with O(E x F) = k.",
+  "The trivial group Spec k, whose ring of global regular functions is k itself."
+ ],
+ "nonexamples": [
+  "G_m over k: O(G_m) = k[t, t^-1] contains nonconstant units such as t.",
+  "G_a over k: O(G_a) = k[t] contains the nonconstant function t.",
+  "The constant finite group Z/2Z over k: O = k x k, which is strictly larger than k."
+ ],
+ "old_notion": "",
+ "leak": []
+}

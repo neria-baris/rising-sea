@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_09#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 177,
+ "term": "site limite projective du site fibré F",
+ "move": "Construct a presentation by localizing the category and generating the compatible topology.",
+ "guiding_question": "Can a universal object be presented by a concrete construction on the original data?",
+ "situation": "One is given a diagram of sites, indexed by a base category, together with transition functors that fit into a single total category over the base. Each individual site has a topos of sheaves, and these assemble into a diagram of topoi whose projective limit exists abstractly as a topos. For a single presentation, a model example is a diagram whose limit topos is the sheaf topos of one site. The aim is to build, from the original data alone, a concrete site whose sheaf topos realizes this projective limit with its universal property. A natural candidate is available: take the inductive limit of the total category and equip it with the least topology making the canonical functor π from it to the base data continuous. It is shown that sheaves on this candidate have the required universal property, so the topos is the projective limit of the associated topoi. What is missing is a name and status for this candidate site as the standard concrete presentation of the limit, a notion P, so that one can refer to it, vary the input data, and state functoriality results without re-describing the construction each time. How should this site be singled out and what role should it play?",
+ "forbidden_terms": [
+  "projective limit site",
+  "site limite projective",
+  "limit site",
+  "fibred site",
+  "site fibré",
+  "projective limit"
+ ],
+ "reference": "Given a fibred site F, the projective limit site of F is the site constructed in 8.2.3: its underlying category is the inductive limit of the fibred category F, and its topology is the coarsest one making the canonical functor π continuous. Its topos of sheaves is the projective limit of the associated fibred topos.",
+ "examples": [
+  "The site built in 8.2.3 from a fibred site over a base category, with the inductive-limit category and the least topology making π continuous",
+  "The case of a constant diagram of one site over a base, where the construction presents a topos of sheaves on the single site's limit data",
+  "A fibred site over a small base whose sheaf topos is the projective limit of the fibred topoi",
+  "The site obtained from a diagram of sites with transition functors that are continuous and cocontinuous"
+ ],
+ "nonexamples": [
+  "The inductive limit category equipped with the finest topology, which need not make π the right continuous map",
+  "The total category of the fibration itself with its own fibred topology, which is a different construction",
+  "An arbitrary site whose topos merely maps to each topos of the diagram without the universal property"
+ ],
+ "old_notion": "The abstract projective limit of the associated topoi, characterized only by a universal property without a concrete site of definition.",
+ "leak": [
+  "projective limit"
+ ]
+}

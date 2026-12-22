@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XII_06#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~2",
+ "page": 183,
+ "term": "sous-foncteur X^G des points fixes",
+ "move": "Represent global invariance as an equality locus of subobjects on all test spaces and measure the failure to lift invariant points by an obstruction.",
+ "guiding_question": "How can a property of being fixed by every transformation be imposed as a representable family, and what obstructs lifting the fixed objects?",
+ "situation": "Let a group scheme G over a base S act on an S-scheme X, and let T range over S-schemes. For a torus acting linearly on a vector space, the weight-zero part is a smooth linear subspace that captures the classical behaviour. The goal is the analogue for nonlinear actions over arbitrary bases. We want to attach to the pair (G, X) a functor on S-schemes that records a notion P of T-valued points: a point enters the record exactly when G acts on it in a prescribed way after every base change. Once such a functor exists, we want to know whether it is representable, when it is smooth, and what obstructs lifting a notion-P point from the base to a larger scheme. What is missing is a precise formulation of notion P that is stable under base change, that does not reduce to checking the action on geometric points alone, and that yields a representability criterion. Known results treat the linear case and the case where G is finite étale, but the general nonlinear, non-flat case remains open. The task is to build the functor and prove representability and smoothness under explicit hypotheses.",
+ "forbidden_terms": [
+  "X^G",
+  "sous-foncteur",
+  "points fixes",
+  "fixed points",
+  "fixed-point",
+  "fixed",
+  "fixedness"
+ ],
+ "reference": "For an S-group scheme G acting on an S-scheme X, the functor X^G sends an S-scheme T to the subset of X(T) consisting of those x such that for every S-scheme T' over T and every g in G(T'), the translate g.x_{T'} equals x_{T'} in X(T'). Equivalently, x is a T-point whose stabilizer after each base change is all of G.",
+ "examples": [
+  "The trivial group G acting on any X: the functor is X itself.",
+  "G_m acting on A^2 by t.(x,y) = (x, ty): the closed subscheme {y = 0}.",
+  "Z/2 acting on A^1 by x -> -x over a base where 2 is invertible: the origin, as a closed subscheme.",
+  "G_m acting linearly on A^n with all weights zero: all of A^n."
+ ],
+ "nonexamples": [
+  "Z/2 acting on A^1 by x -> -x: the set {1, -1} is stable under G but its points are swapped, not fixed.",
+  "G_m acting on A^2 by t.(x,y) = (tx, ty): the coordinate axes are stable, but a point on them with x nonzero is moved by G.",
+  "G_m acting on A^2 by t.(x,y) = (tx, ty) restricted to field-valued points only: the origin agrees, but the base-change behaviour is not captured."
+ ],
+ "old_notion": "Checking the condition only on field-valued (geometric) points, which ignores non-reduced and infinitesimal behaviour under base change.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XIII_01#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 189,
+ "term": "X (sous-faisceau de G/N ×_S V)",
+ "move": "Divide a redundant parametrization by its redundancy to obtain the incidence space of (solution, object) pairs, whose projection counts solutions.",
+ "guiding_question": "What is the space of pairs (witness, thing witnessed) with each witness counted once, and what do the fibres of its projection say?",
+ "situation": "Fix a reductive group G over a base S acting on a representation V, and a closed subgroup H of G with normaliser N. The transforms of H by elements of G form a family indexed by G/N, and each transform comes with its own elements inside V. For GL_n with the diagonal torus as H, a point of the family is a decomposition of k^n into n lines together with an invertible matrix that preserves each line. The question is to decide when the union of all transforms of H is dense in G, and how many transforms contain a given element of G. The naive parametrisation G x H -> G, (g,h) -> ghg^-1, overcounts each transform by the copies of N it contains, so its fibres always contain a copy of N, and its degree and dimension say nothing directly about the count. What is missing is a notion P that lists each transform exactly once, together with the elements lying in it, and whose projection to the group can be analysed for dimension, unramifiedness and birationality.",
+ "forbidden_terms": [
+  "X",
+  "sous-faisceau",
+  "subsheaf",
+  "sheaf",
+  "faisceau",
+  "incidence space",
+  "conjugate"
+ ],
+ "reference": "X is the subsheaf of G/N x_S V whose value on any S' over S is the set of pairs (W, v), where W is a subsheaf of V that is locally on S' conjugate under G to a fixed subsheaf W_0 of V, and v is a section of W over S'. Equivalently, X is the sub-object of G/N x_S V consisting of points (gN, v) with v lying in g W_0 g^-1, which is well defined because N normalises W_0.",
+ "examples": [
+  "W_0 = diagonal torus T in GL_2, W = g T g^-1 with g = [[1,1],[0,1]], and v = g diag(2,3) g^-1, which lies in W.",
+  "W = W_0 itself, with v = the identity element, which lies in every transform.",
+  "Over an algebraically closed field, any transform W of W_0 with v = 1 in V, the neutral element.",
+  "A section v of W over S' where W is a transform of W_0 that is not split over S', with v taken locally in W."
+ ],
+ "nonexamples": [
+  "W = a transform of W_0 with v in V not lying in W, such as v = diag(2,3) when W is the upper unipotent subgroup.",
+  "W = the trivial subgroup, which is not locally conjugate to the torus W_0 because the dimensions differ.",
+  "A bare element g in G with no transform attached, which records a point of G rather than a point of G/N x_S V."
+ ],
+ "old_notion": "The image of the naive map G x W_0 -> G, (g,w) -> g w g^-1, which counts each transform once per copy of N and so is not quasi-finite or birational.",
+ "leak": []
+}

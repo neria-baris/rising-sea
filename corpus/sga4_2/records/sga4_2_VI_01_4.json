@@ -1,0 +1,31 @@
+{
+ "id": "sga4_2_VI_01#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 112,
+ "term": "morphisme cohérent",
+ "move": "Combine the two relative finiteness conditions.",
+ "guiding_question": "When should compatible properties be treated together?",
+ "situation": "Among morphisms of schemes, two relative finiteness conditions are each known to behave well. Both are stable under base change, and each has a standard list of examples: finite morphisms satisfy both. A morphism that fails one of them, such as a disjoint union of infinitely many affine lines mapping to a point, is a standard warning. Papers in this area repeatedly need the two conditions at once, and each time they must invoke them separately, which makes the arguments heavy. The aim is to package these two relative finiteness properties into one class of morphisms, so that a single hypothesis yields closure under composition and under base change. Proposition 1.8 already proves stability of each property separately; what is missing is a notion P that bundles them and inherits both stability statements without repetition. Describe P, explain which morphisms it captures, and justify why this package is the right one to work with.",
+ "forbidden_terms": [
+  "coherent",
+  "cohérent",
+  "quasi-compact",
+  "quasi-separated",
+  "quasi-séparé",
+  "quasi-compact morphism"
+ ],
+ "reference": "A morphism f: X → Y is quasi-separated if its diagonal X → X ×_Y X is quasi-compact. A morphism f is coherent if it is both quasi-compact and quasi-separated.",
+ "examples": [
+  "Any morphism between affine schemes, such as Spec of the ring map Z[x] → Z[x,y].",
+  "A closed immersion Z → X of schemes.",
+  "A finite morphism Spec L → Spec K for a finite field extension L/K."
+ ],
+ "nonexamples": [
+  "The map from a disjoint union of countably many copies of A^1_k to Spec k: quasi-separated but not quasi-compact.",
+  "The inclusion of A^∞_k minus the origin into A^∞_k: an open immersion that is not quasi-compact."
+ ],
+ "old_notion": "Quasi-compact morphisms alone, without the separatedness-type condition on the diagonal.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_01#10",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 10,
+ "term": "espace de Kolmogoroff noethérien biéquidimensionnel",
+ "move": "Bundle the independent hypotheses needed for a desired formula into one condition with several equivalent tests.",
+ "guiding_question": "What is the exact list of hypotheses that makes my naive formula true, and is there one statement equivalent to all of them together?",
+ "situation": "Let X be a noetherian topological space of finite dimension whose points are determined by their closures. For an irreducible affine variety over a field, and for the spectrum of a complete local domain, the dimension of the space can be read off from any maximal chain of irreducible closed subsets that runs from a closed point up to a component. One wants a dimension formula that gives the dimension of an arbitrary closed subset in terms of its components, and that passes to irreducible closed subsets and to unions of components. Catenarity is known to control chains whose two endpoints are fixed, but it does not prevent maximal chains from ending on components of different dimensions or from starting at closed points of different codimensions. The problem is to find a notion P, weaker than being an irreducible variety, such that every space with P satisfies the dimension formula and inherits it. Which hypothesis supplies the missing control over chains with unfixed endpoints, and can the required conditions be packaged into a single statement?",
+ "forbidden_terms": [
+  "biequidimensional",
+  "biéquidimensionnel",
+  "biéquidimensionnelle",
+  "equidimensional",
+  "équidimensionnel",
+  "bidimensional"
+ ],
+ "reference": "A noetherian Kolmogoroff space X is biequidimensional if it has finite dimension and satisfies the equivalent conditions of EGA IV 14.3.3. Taken together, these conditions say that all maximal chains of irreducible closed subsets of X have the same length.",
+ "examples": [
+  "The affine plane over a field, which is an irreducible variety of dimension two.",
+  "The spectrum of the power series ring k[[x,y]], a complete local domain of dimension two.",
+  "The spectrum of the integers Z, whose maximal chains all have length one.",
+  "An irreducible affine curve over a field, such as the affine line."
+ ],
+ "nonexamples": [
+  "The disjoint union of an affine plane and an affine line, whose components have different dimensions.",
+  "An affine plane together with a line meeting it at one closed point and not contained in it, since maximal chains to that point have lengths one and two."
+ ],
+ "old_notion": "Equidimensionality, meaning all irreducible components have the same dimension; this does not control chains that start at closed points of different codimension.",
+ "leak": []
+}

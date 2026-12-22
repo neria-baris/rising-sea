@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_05#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 102,
+ "term": "faisceau localement constant",
+ "move": "Express the same local transport data in a different mathematical presentation.",
+ "guiding_question": "When do different presentations encode the same local transport data?",
+ "situation": "Consider a topological space X and several presentations of the same homotopy-type data: transport of a set along paths, gluing of set-valued data over an open cover, and functors out of the fundamental groupoid. A model example is a family of sets carried along paths, so that moving a point around a loop permutes the elements of the set. The goal is to prove that the categories of such objects, described in the simplicial, topos-theoretic, groupoid, and topological languages, are equivalent, and to build a dictionary between them. What is missing is a notion P that is intrinsic to each presentation, stable under restriction to small open neighbourhoods, and matches transport along invertible arrows in the groupoid picture. Without P the five categories cannot be compared, because each presentation uses a different test for whether local data glue consistently. Find the notion P that makes the comparison work, and state which invertible transports it must respect.",
+ "forbidden_terms": [
+  "faisceau localement constant",
+  "locally constant sheaf",
+  "locally constant",
+  "localement constant",
+  "constant sheaf",
+  "faisceau constant"
+ ],
+ "reference": "A sheaf of sets F on a topological space X is locally constant if every point of X has an open neighbourhood U such that the restriction of F to U is isomorphic to a constant sheaf on U. For a groupoid G, the corresponding notion is a presheaf on G, i.e. a contravariant functor from G to Set, which assigns a set to each object and a bijection to each invertible arrow, compatibly with composition and identities.",
+ "examples": [
+  "The sheaf of sections of the double covering of the circle, whose fibres are two points.",
+  "The functor from the fundamental groupoid of a connected space to Set given by the fibre of a universal cover at a base point.",
+  "A G-set viewed as a functor from the one-object groupoid BG to Set.",
+  "The constant sheaf of a fixed set on X, which is trivially locally constant."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf at a point of the real line: its stalk jumps at that point, so no neighbourhood restricts to a constant sheaf.",
+  "The sheaf of continuous real-valued functions on the real line, whose restrictions to small intervals are not constant.",
+  "A map from the objects of a groupoid to Set that assigns no bijection to invertible arrows, so transport is not recorded."
+ ],
+ "old_notion": "A constant sheaf: a sheaf globally isomorphic to the sheafification of a fixed set, which is a stronger requirement than being trivial on a cover.",
+ "leak": []
+}

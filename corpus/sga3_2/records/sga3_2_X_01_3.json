@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_X_01#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 64,
+ "term": "module galoisien (sous π)",
+ "move": "Encode compatible finite descent actions by a continuity condition.",
+ "guiding_question": "What continuity requirement makes an abstract action arise from finite local data?",
+ "situation": "Let T be a torus over a field K that becomes split after base change along some finite extension. Its character lattice then carries a finite symmetry action, and over a fixed finite cover this lattice determines T up to isomorphism. The model case is exactly this: a torus split by a finite extension yields a lattice with a finite symmetry action, and classification works once that cover is chosen. The target is to classify isotrivial groups of multiplicative type without choosing any particular finite splitting cover, so that the answer depends only on the group itself. Classifications attached to different finite covers are compatible under refinement, but no refinement-stable invariant is yet visible. One is trying to build a dictionary between such groups and lattices with symmetry that is valid uniformly over all covers. What is missing is a notion P: a condition on an abstract action of a profinite symmetry group on a lattice-like object that guarantees the action comes from finite local data rather than from an arbitrary homomorphism. Without P, a bare action can have behaviour invisible to finite descent, so the anti-equivalence cannot be stated. Establishing that P is the right condition, and proving the resulting equivalence, is the goal.",
+ "forbidden_terms": [
+  "galois module",
+  "module galoisien",
+  "galoisien",
+  "galois",
+  "stabilizer",
+  "stabilisateur",
+  "open subgroup",
+  "sous-groupe ouvert"
+ ],
+ "reference": "Let π be a profinite group. A galois module under π is a π-module M such that, for every point m of M, the stabilizer of m in π is an open subgroup of π. Equivalently, the action of π on M is continuous when M is given the discrete topology.",
+ "examples": [
+  "Z with the trivial action of a profinite group π: every stabilizer is all of π, which is open.",
+  "Z/nZ with π acting through a finite quotient of π.",
+  "The group μ_n(k̄) of n-th roots of unity with the absolute Galois group of k acting on it.",
+  "The character lattice of a torus split by a finite extension, with the finite symmetry group acting on it."
+ ],
+ "nonexamples": [
+  "Z_p with the group Z_p^× acting by multiplication: the stabilizer of 1 is trivial, hence not open.",
+  "A module on which a profinite group acts through a homomorphism whose kernel on some point is closed but not open."
+ ],
+ "old_notion": "A module on which π acts through a finite quotient.",
+ "leak": []
+}

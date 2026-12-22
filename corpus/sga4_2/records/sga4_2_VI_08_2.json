@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_08#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 172,
+ "term": "limite projective d'un topos fibré",
+ "move": "Replace strict equality of compatible data by specified coherent isomorphisms in the universal property.",
+ "guiding_question": "What universal property captures compatibility when maps commute up to coherent isomorphism?",
+ "situation": "We are given a base category I and a family of topoi lying over it, together with the comparison morphisms that transport each fibre along maps of I. The model example is a diagram of topoi: a cone from a test topos D consists of morphisms from D to each fibre, together with compatible comparisons between them. What one wants is a single topos that receives a map from every such cone in a canonical way, so that cones from any test topos D correspond to maps from D into that topos. The difficulty is that the comparisons are only canonical up to isomorphism. The naive attempt to require equalities of component maps fails, because those equalities depend on which representatives of the canonical isomorphisms one has chosen, so they are not invariant. One needs a notion P that a topos over the base, with a map to the given family, should satisfy. The open questions are which condition makes the comparison with test topoi an equivalence of categories rather than a mere correspondence on objects, whether that condition is stable under a change of splitting, and whether it yields the expected factorizing morphisms and functoriality in the diagram.",
+ "forbidden_terms": [
+  "projective limit",
+  "limite projective",
+  "fibred topos",
+  "topos fibré",
+  "cartesian morphism",
+  "morphisme cartésien"
+ ],
+ "reference": "For a U-topos fibred over I, a pair (C, m), with C a U-topos and m: C × I → F a cartesian morphism of fibred U-topoi over I, is a projective limit of F if, for every U-topos D, the composite functor Hom_top(D, C) → Hom_top-cart/I(D × I, F), given by base change followed by composition with m, is an equivalence of categories.",
+ "examples": [
+  "For I a single point and F any topos, the pair (F, identity) is a projective limit of F.",
+  "For I a finite discrete set and F the family of topoi E_i, the product topos of the E_i is a projective limit of F.",
+  "For I = {0, 1} and F with fibres E_0 and E_1, the product topos E_0 × E_1 with its projections is a projective limit of F."
+ ],
+ "nonexamples": [
+  "A topos with maps to each fibre that commute only up to a chosen isomorphism, with no condition on the comparison functor Hom(D, C) → cartesian maps to F.",
+  "A topos C with a map C × I → F that is not cartesian, even though the comparison functor is essentially surjective on objects.",
+  "A topos C where the comparison functor is fully faithful but not essentially surjective, so some cartesian maps to F are not induced from D."
+ ],
+ "old_notion": "A strict limit, in which the component maps must commute on the nose, so the condition depends on the chosen representatives of the canonical isomorphisms.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_01#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 264,
+ "term": "exact (diagramme exact) / conoyau (Y, p) = Coker(d0, d1)",
+ "move": "Characterize the desired object by all maps that factor uniquely through it.",
+ "guiding_question": "Which universal factorization property expresses the quotient independently of how it is constructed?",
+ "situation": "Consider a category C with two parallel arrows d0, d1 from an object X1 to an object X0, and an arrow p from X0 to some object Y. Composing with p identifies the two arrows, since p∘d0 and p∘d1 agree. The model example is the set-theoretic picture: when two elements of a set are declared equivalent, collapsing those identifications produces a new set whose maps out are exactly the maps from the original set that respect the identifications. The problem is to carry this picture into an arbitrary category and decide when a given Y and p realize the identifications correctly. In a ringed-space setting, the naive construction of a topological collapse and of an invariant subsheaf may not give the expected object, so one must test whether the construction is a scheme. We want a notion P that makes precise when the target of p is the right receptacle for these identifications, uniformly over every test object T. What we currently have is only the compatibility of the two composites. What is missing is a criterion that forces every compatible arrow out of X0 to pass through p in a controlled way, and this criterion must hold without reference to any specific model of Y.",
+ "forbidden_terms": [
+  "exact",
+  "exact diagram",
+  "cokernel",
+  "conoyau",
+  "Coker",
+  "coequalizer",
+  "diagramme exact"
+ ],
+ "reference": "Given parallel arrows d0, d1: X1 → X0 and an arrow p: X0 → Y, the diagram is exact, and (Y, p) is the cokernel of (d0, d1), when p∘d0 = p∘d1 and, for every object T, precomposition with p gives a bijection from Hom(Y, T) onto the set of arrows f: X0 → T satisfying f∘d0 = f∘d1. The bijection is the universal property, and the equality of composites is the compatibility condition that makes it possible.",
+ "examples": [
+  "Abelian groups: X1 = X0 = Z, d0 = multiplication by n, d1 = 0, Y = Z/nZ with p the reduction map.",
+  "Abelian groups: X1 = X0 = Z, d0 = multiplication by 2, d1 = multiplication by 3, Y = 0 with p the zero map.",
+  "Topological spaces: X1 = a point, X0 = [0,1], d0 and d1 pick the endpoints 0 and 1, Y = the circle with p the standard quotient map.",
+  "Sets: X1 = a point, X0 = {a, b, c}, d0 picks a and d1 picks b, Y = a two-element set with p sending a and b to the same point and c to the other."
+ ],
+ "nonexamples": [
+  "Abelian groups: the inclusion Z → Q with d0 = d1 = 0, since precomposition does not surject onto all maps Z → T.",
+  "Abelian groups: the reduction map Z → Z/2Z with d0 = d1 = 0, which fails the surjectivity condition for T = Z.",
+  "Sets: X0 = {a, b} mapping to a single point Y with X1 empty, which satisfies the composite condition vacuously but fails for T = {a, b} with the identity map."
+ ],
+ "old_notion": "The quotient of a module by the image of the difference map d0 - d1, which only makes sense in an abelian setting and does not give a universal property in general categories.",
+ "leak": []
+}

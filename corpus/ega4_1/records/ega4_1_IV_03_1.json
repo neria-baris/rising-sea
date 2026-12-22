@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_IV_03#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 242,
+ "term": "proconstructible (resp. ind-constructible) partie d'un espace topologique X",
+ "move": "Close a finitely defined class of subsets under arbitrary intersections (or unions) and identify the result with what arises from limits of the objects that produced it.",
+ "guiding_question": "My theorem holds for finite data: what class of things do I get by passing to limits, and can I characterise it intrinsically?",
+ "situation": "A researcher studies images of morphisms of schemes. Chevalley's theorem says that the image of a morphism of finite presentation between schemes of finite type over a noetherian base is a finite union of locally closed pieces. Sets of this kind are closed under finite Boolean operations, but intersections and unions of infinitely many of them can fail to be of this kind. The generic point of Spec Z is a standard example: it is the image of Spec Q, it is the intersection of all nonempty open subsets of Spec Z, and it is not of the finite kind described above. The target is to describe images of quasi-compact morphisms that are not of finite presentation, and to obtain a calculus closed under passing to limits and colimits. Every existing approach either requires finite presentation or yields a family of equivalent conditions with no common name. One wants a notion P that is stable under direct and inverse images, satisfies a compactness lemma, and whose local nature allows descent. What is missing is a single intrinsic definition of notion P that captures these equivalent conditions, and a proof that it is local on the underlying space.",
+ "forbidden_terms": [
+  "proconstructible",
+  "pro-constructible",
+  "ind-constructible",
+  "ind constructible",
+  "locally constructible",
+  "constructible",
+  "constructibles"
+ ],
+ "reference": "A subset E of a topological space X is pro-constructible (resp. ind-constructible) if every point x of X has an open neighbourhood U such that E ∩ U is an intersection (resp. a union) of locally constructible subsets of U. Here a subset of U is locally constructible when it is constructible in the sense that it is a finite union of locally closed sets for the relevant spectral topology.",
+ "examples": [
+  "The generic point of Spec Z, which is the intersection of all nonempty open subsets of Spec Z.",
+  "The generic point of an integral scheme of finite type over a field, such as the affine line A^1 over a field k.",
+  "Any constructible subset of a scheme, which is both pro-constructible and ind-constructible.",
+  "The image of Spec of a field extension K of Q under the structure map to Spec Z, viewed as a subset of Spec Z."
+ ],
+ "nonexamples": [
+  "A subset of the Euclidean real line with no compatible local finiteness, where no finite-data structure is available to take limits of.",
+  "A dense subset of closed points of an affine line whose local pieces are neither finite unions nor finite intersections of locally closed sets.",
+  "An infinite decreasing family of nonempty opens whose intersection has empty interior in every neighbourhood of its points."
+ ],
+ "old_notion": "Constructible subsets, which are finite Boolean combinations of locally closed sets and are not closed under arbitrary intersections or unions.",
+ "leak": []
+}

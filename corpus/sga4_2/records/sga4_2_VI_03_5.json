@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_03#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 128,
+ "term": "objet noethérien d’un topos",
+ "move": "Measure the object by the finiteness of its slice topos.",
+ "guiding_question": "How can a property of a space be assigned to an object?",
+ "situation": "A topos E is a category of sheaves, and one can ask which properties of a topos are inherited by the topos of sheaves on a space. For a topological space Y, if Y has a certain finiteness property P0 on its open sets, then its sheaf topos has the corresponding finiteness, and every open subspace of such a space inherits it. This model example works well for whole spaces and their open pieces. The aim is to attach the same kind of finiteness to a single object X of E, so that X itself is well behaved, rather than only the ambient structure. Compactness of X is not enough: an object can be compact while some of its subobjects behave badly in the way the finiteness property forbids. Missing is a notion P attached to single objects, one that transfers the topos-level finiteness to objects and can be tested in practice. Propose P, state it for arbitrary objects of E, and check that it agrees with the topos-level finiteness in the model case.",
+ "forbidden_terms": [
+  "noetherian object",
+  "objet noethérien",
+  "noetherian topos",
+  "topos noethérien",
+  "noetherian",
+  "noethérien",
+  "induced topos"
+ ],
+ "reference": "An object X of a topos E is noetherian if the induced topos E/X, the slice topos of objects over X, is a noetherian topos. A topos is noetherian when it satisfies the appropriate ascending chain condition on its subobjects, as set out in SGA 4, Exposé VI.",
+ "examples": [
+  "The terminal object of the sheaf topos of a noetherian topological space, since its slice is the whole topos.",
+  "A finite set viewed as an object of the topos of sets, since its slice is a finite product of copies of the topos of sets.",
+  "The terminal object of any noetherian topos, since its slice is the topos itself."
+ ],
+ "nonexamples": [
+  "An infinite set viewed as an object of the topos of sets, whose slice is not noetherian.",
+  "A compact object of a topos whose subobjects contain an ascending chain that never stabilises."
+ ],
+ "old_notion": "Compact (quasi-compact) object of E.",
+ "leak": []
+}

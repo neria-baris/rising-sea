@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_02#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 201,
+ "term": "H opère librement sur X",
+ "move": "Recognize freeness as uniqueness of a witness relating two elements.",
+ "guiding_question": "When is the witness connecting two points unique?",
+ "situation": "Let a group scheme H act on a scheme X, with the action recorded as a morphism of functors on the category of test schemes. One knows the orbit relation on the points of X and wants to form a quotient X/H that represents invariant maps. A model case is a finite group acting on a set of points, where for two given points one asks how many group elements carry the first to the second. In general this count can exceed one, so the fiber of the action map over a pair of points need not be a single point, and this obstructs identifying the acting element uniquely with the related pair. The aim is to isolate a notion P of the action, phrased in terms of the joint map from H times X to X times X, under which the witness connecting two points is unique whenever it exists, uniformly over all test objects. This would let the quotient be built from the orbit equivalence relation. What is missing is a precise statement of P, a proof that P implies uniqueness of the witness, and a criterion for when a given action has P.",
+ "forbidden_terms": [
+  "free action",
+  "acts freely",
+  "freely",
+  "libre",
+  "librement",
+  "opère librement",
+  "monomorphism"
+ ],
+ "reference": "A C-group H acting on X acts freely if H(S) acts freely on X(S) for every object S of C. Equivalently, the map H x X -> X x X, sending (h, x) to (hx, x), is a monomorphism.",
+ "examples": [
+  "Z/2 acting on C^* by z -> -z, since no nonzero point is fixed by the nontrivial element.",
+  "The integers Z acting on R by translation, since a nonzero integer never fixes a real number.",
+  "Z/n acting on the unit circle in C by rotation through 2*pi/n.",
+  "The symmetric group S_3 acting on itself by left multiplication."
+ ],
+ "nonexamples": [
+  "Z/2 acting on C by complex conjugation, where every real number is fixed.",
+  "S_3 acting on the set {1, 2, 3} by permutation, where each point has a nontrivial stabilizer.",
+  "Any nontrivial group acting on a nonempty set by the identity map, where every element fixes every point."
+ ],
+ "old_notion": "",
+ "leak": []
+}

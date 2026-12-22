@@ -1,0 +1,296 @@
+{
+ "dates": [
+  {
+   "item": "Séminaire de Géométrie Algébrique du Bois-Marie 1962–64 (SGA 3), 'Schémas en groupes', directed by M. Demazure and A. Grothendieck at IHÉS. Volume 1 covers Exposés I–VIIB (general theory) and is written by Demazure (I–IV), Gabriel (V, VIA, VIIA, VIIB) and Bertin (VIB).",
+   "source": "cited (title, table of contents, SGA references 'année n')"
+  },
+  {
+   "item": "Exposé VIB corresponds to no oral talk. It was written to collect technical results and was substantially reworked after the multigraphed edition: §§10–11 were rewritten, and §5 and §10 were rewritten again for the re-edition.",
+   "source": "cited (Avertissement; VIB note (∗) and N.D.E. (1))"
+  },
+  {
+   "item": "The original multigraphed IHÉS fascicules circulated 1963–66. Book publication was Springer Lecture Notes in Math. 151 (vol. 1), 152 and 153 in 1970.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The Introduction was written before EGA IV was complete. It notes that the four parts of EGA IV (§§1–21) appeared afterwards (1964–67) and that SGA 1 results stated in noetherian form would be generalised there. The core text is therefore roughly contemporaneous with EGA IV, i.e. 1963–66.",
+   "source": "cited (Introduction §6 and footnote (∗∗∗∗))"
+  },
+  {
+   "item": "The re-edition, edited by P. Gille and P. Polo, appeared as Documents Mathématiques 7 (SMF, 2011). It corrects typos, adds N.D.E. notes and post-1970 references, and replaces the old terminology 'préschéma/schéma' with 'schéma/schéma séparé'. The present file carries a revision dated 13/10/2024.",
+   "source": "cited (Avertissement; N.D.E. (17); 'Version du 13/10/2024')"
+  },
+  {
+   "item": "Demazure's thesis on reductive group schemes (1964) and Demazure–Gabriel, Groupes algébriques I (1970) were developed alongside this text. DG70 is the textbook reworking of the same functorial foundations.",
+   "source": "period knowledge; DG70 cited (later N.D.E. references)"
+  }
+ ],
+ "available": [
+  {
+   "item": "EGA I–IV (Dieudonné–Grothendieck). The Introduction names the specific parts used: the language of schemes (EGA I), presentation finie (EGA IV 1.4, 1.6), and reduction to the noetherian case by limit methods (EGA IV §§8, 9, 11). The text also uses V(F) = Spec S(F) (EGA II 1.7.8), base change of affine morphisms (EGA II 1.5.2), proper monomorphisms being closed immersions (EGA IV3 8.11.5), and smooth morphisms via differentials (EGA IV4 17.2.4).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1 (1960–61): flat, étale and smooth morphisms (I–V), infinitesimal extensions (III, recalled in Exp. III §0), and faithfully flat descent (VIII).",
+   "source": "cited"
+  },
+  {
+   "item": "TDTE, Grothendieck's Bourbaki exposés 1959–62: descent by faithfully flat morphisms (Exp. 190), and representability and existence theorems (Hilbert and Picard schemes, quotients by finite flat equivalence relations).",
+   "source": "cited"
+  },
+  {
+   "item": "'Bible' = Séminaire Chevalley 'Classification des groupes de Lie algébriques' 1956–58: classification of semisimple groups over algebraically closed fields via tori, Borel subgroups and root data.",
+   "source": "cited (Introduction §7)"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957): abelian categories, derived functors, Ext, and the existence of enough injectives. This underlies Exp. I §5 (Hochschild cohomology of group functors) and Exp. III (extensions and cohomology).",
+   "source": "cited (Exp. I bibliography)"
+  },
+  {
+   "item": "Grothendieck topologies: M. Artin's Harvard notes (1962), Giraud 'Analysis situs' (Sém. Bourbaki 256, 1963) and Giraud 'Méthode de la descente' (Mém. SMF 2, 1964). Exp. IV is built on these.",
+   "source": "cited (Exp. IV bibliography)"
+  },
+  {
+   "item": "SGA 4 (1963–64): topoi and étale cohomology, developed in parallel at the same institute. Exp. IV is a self-contained version adapted to group schemes.",
+   "source": "cited (Exp. IV bibliography)"
+  },
+  {
+   "item": "Representable functors, the Yoneda lemma, and fibred products in arbitrary categories. Exp. I §1 defines algebraic structures (groups, rings, modules, actions) on objects of C through structures on Hom(−, X), and builds internal Hom/Isom/Aut and constant objects E_S.",
+   "source": "period knowledge (Grothendieck's FGA/EGA 0 functorial style; Yoneda 1954; Kan adjoint functors 1958)"
+  },
+  {
+   "item": "Cartier duality and hyperalgebras: Cartier's formal groups and duality (1956–62) and Dieudonné's hyperalgebras and Lie theory in characteristic p (1950s). Exp. VIIA §3 uses these (coalgebras, Cartier duality, invariant differential operators).",
+   "source": "period knowledge (made explicit in Exp. VIIA titles)"
+  },
+  {
+   "item": "Restricted (p-)Lie algebras, Jacobson 1937–41. Exp. VIIA §§5–7 uses them for the p-Lie algebra of a group scheme and the equivalence 'radicial groups of height 1 ↔ p-Lie algebras'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Pseudocompact rings and modules, and duality of linearly compact objects, from Gabriel's thesis 'Des catégories abéliennes' (1962). Exp. VIIB §0 recalls these to define formal varieties and formal groups over pseudocompact rings.",
+   "source": "period knowledge (recalled in Exp. VIIB §0)"
+  },
+  {
+   "item": "Formal group laws and the Lie correspondence: Bochner 1946 and Lazard 1955 (in characteristic 0, formal groups are equivalent to Lie algebras). Behind Exp. VIIB §3.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Structure theory of algebraic groups over fields: Rosenlicht 1956 ('Some basic theorems'), Barsotti 1955 and Chevalley 1960 (structure theorem: extension of an abelian variety by an affine group), and Borel 'Groupes linéaires algébriques' 1956.",
+   "source": "cited (Rosenlicht, Barsotti, Chevalley in VIB bibliography); Borel: period knowledge"
+  },
+  {
+   "item": "Weil's foundations and his construction of a group from a birational group law (1955). This is the classical non-functorial approach that SGA 3 replaces.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's FAC (1955), 'Espaces fibrés algébriques' (Sém. Chevalley 1958: principal bundles and isotriviality), 'Groupes algébriques et corps de classes' (1959), and Galois cohomology (1962–64).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's main theorem and Chevalley's constructibility theorem. They are used, via EGA IV, for open and closed properties of group morphisms (VIB §§1–2) and quasi-finite morphisms.",
+   "source": "period knowledge; Peskine's generalisation (1966) cited in VIB"
+  },
+  {
+   "item": "Bourbaki: Algèbre, Algèbre commutative and Topologie générale, used as standard references.",
+   "source": "cited (editorial bibliographies)"
+  },
+  {
+   "item": "Mumford's Geometric Invariant Theory (1965) is nearly contemporary. Grothendieck's note in the Introduction on quotients by reductive groups predates the general adoption of GIT and geometric reductivity.",
+   "source": "cited (Introduction N.D.E. (1); [GIT]/[Mum65])"
+  },
+  {
+   "item": "Editorial references added after 1970: Raynaud on flat quotients (1967) and ample sheaves on group schemes (LNM 119, 1970); Anantharaman 1973; Knutson's algebraic spaces 1971; Matsumura–Oort 1967; Thomason 1987; Keel–Mori 1997; Kollár 1997 and 2008; Nitsure 2002 and 2004; Perrin 1975–76; Brion's anti-affine groups 2009; Conrad 2002; Prasad–Yu 2006; Takeuchi; Masuoka–Wigner; BLR's Néron Models.",
+   "source": "later (cited in N.D.E. bibliographies)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Extend Chevalley's classification of reductive groups from algebraically closed fields to arbitrary base schemes. This gives the existence and uniqueness of split reductive groups over Z (Chevalley groups over Z, Chevalley 1955 Tôhoku), and forms of reductive groups over any base. Volume 1 supplies the general theory that the reductive part (later Exposés) needs. The Introduction marks VIIA, VIIB and XV–XVII as unnecessary for that goal.",
+   "source": "cited (Introduction §5, reference to the reductive part and the Bible); Chevalley 1955: period knowledge"
+  },
+  {
+   "item": "Find a language in which group objects, actions, Lie algebras, normalisers, centralisers and fixed points can be defined over any base as functors. Representability then becomes a separate question (cf. VIB §6 on representability of Centr, Norm, Transp).",
+   "source": "cited (Exp. I, VIB §6 content)"
+  },
+  {
+   "item": "Construct quotients X/R and G/H (homogeneous spaces) and decide when an fppf/fpqc-sheaf quotient is a scheme: finite flat groupoids, proper flat groupoids, and quasi-sections (Exp. V, VIA §§3–4, VIB §9).",
+   "source": "cited (Exp. V, VIA, VIB tables of contents)"
+  },
+  {
+   "item": "Handle non-reduced group schemes in characteristic p (μ_p, α_p, Frobenius kernels) and inseparability phenomena. Cartier's theorem says groups over a field of characteristic 0 are reduced. In characteristic p, the Lie algebra must be replaced by the p-Lie algebra and the distribution algebra.",
+   "source": "cited (Exp. VIIA–VIIB topics); Cartier's theorem: period knowledge"
+  },
+  {
+   "item": "Remove noetherian hypotheses: 'de type fini' becomes 'de présentation finie', and statements are reduced to the noetherian case by limit methods. Descent along A → Â with Â ⊗_A Â non-noetherian forces this.",
+   "source": "cited (Introduction §6)"
+  },
+  {
+   "item": "Deformation theory of groups, homomorphisms and subgroups: lifting through infinitesimal extensions, with obstructions in Hochschild cohomology. This leads to rigidity of tori and multiplicative groups and to smoothness of centralisers. Exp. III is the tool.",
+   "source": "cited (Exp. III); rigidity applications: period knowledge (later exposés of SGA 3)"
+  },
+  {
+   "item": "Moduli and representability programme of FGA: Picard schemes, automorphism schemes and Hom schemes. These need a theory of group schemes over arbitrary bases.",
+   "source": "period knowledge (FGA/TDTE); Matsumura–Oort cited later"
+  },
+  {
+   "item": "Arithmetic of algebraic groups: forms over non-closed fields, Galois cohomology and torsors (Serre, Tits, Borel–Tits 1965), and models over Dedekind bases (Néron models 1964, Bruhat–Tits).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Étale cohomology and the Weil conjectures, as the wider IHÉS programme. They motivate the systematic use of Grothendieck topologies and sheaf quotients in Exp. IV, shared with SGA 4.",
+   "source": "period knowledge (SGA 4 cited)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Lie groups vs algebraic group schemes. The tangent space is computed with dual numbers, I_S(M) = Spec(O_S ⊕ M), the Lie algebra is the kernel of G(I_S) → G(S), and the adjoint action comes from conjugation (Exp. II). Invariant differential operators play the role of the universal enveloping algebra (VIIA).",
+   "source": "cited (Exp. II, VIIA content)"
+  },
+  {
+   "item": "Principal fibre bundles in topology vs torsors and homogeneous spaces under fppf/fpqc topologies. Local triviality is required only after a covering, not Zariski-locally (Serre's isotriviality, Grothendieck's 1955 'general theory of fibre spaces').",
+   "source": "period knowledge; Exp. IV §§4–6 cited"
+  },
+  {
+   "item": "Sheaves on a topological space vs sheaves on a category with a topology (Giraud's 'Analysis situs'). Coverings are universal effective epimorphisms, and the sheafification LP is built in two steps as in topology (IV 4.3.11).",
+   "source": "cited (Exp. IV, [AS], [MA])"
+  },
+  {
+   "item": "Orbit spaces of free proper actions (Hausdorff quotients) vs quotients of schemes by proper flat groupoids (V §7). Quotients by finite groups (Serre's 'quotient of a quasi-projective variety by a finite group') vs quotients by finite flat groupoids (V §§4–5).",
+   "source": "period knowledge; Exp. V cited"
+  },
+  {
+   "item": "Pontryagin duality for locally compact abelian groups vs Cartier duality for commutative finite flat group schemes and formal groups. Linearly compact or pseudocompact modules play the role of compact objects (VIIA §3, VIIB §0).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Hopf algebras from algebraic topology (Hopf, Borel, Milnor–Moore 1965) vs coordinate rings of affine group schemes and their duals (coalgebras, hyperalgebras).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Characteristic 0 vs characteristic p. The exponential and Lie correspondence (char 0, VIIB §3) are contrasted with Frobenius and Verschiebung, height and p-Lie algebras (char p, VIIA §4, VIIB §4).",
+   "source": "cited (VIIA–VIIB section titles)"
+  },
+  {
+   "item": "Group objects in a category (Eckmann–Hilton style). Algebraic structure on X is the same as compatible structure on the set-valued functors Hom(T, X). Identities proven for sets transfer automatically.",
+   "source": "period knowledge; Exp. I §§1–2 cited"
+  },
+  {
+   "item": "Infinitesimal neighbourhoods of the identity section as 'jets'. The Taylor expansion of the group law corresponds to the formal group (VIB 6.5.5: centralisers are determined by a high-enough infinitesimal neighbourhood H_n).",
+   "source": "cited (VIB 6.5.5)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Algebraic spaces",
+   "appeared": "Artin 1969–71; Knutson LNM 203 (1971); Raynaud's counterexamples 1967–70",
+   "reveals": "Exp. IV/V define the quotient X/R as an fppf sheaf first and ask for representability afterwards. Artin's theorem (every flat, locally finitely presented equivalence relation has an algebraic-space quotient) shows that the sheaf quotient is the intrinsic object and that being a scheme is a secondary, often accidental, property. Tool: define the object as a sheaf, then prove it is geometric relative to a broader class than schemes."
+  },
+  {
+   "item": "Algebraic stacks and groupoid presentations",
+   "appeared": "Deligne–Mumford 1969; Artin 1974; Laumon–Moret-Bailly 2000; Keel–Mori 1997",
+   "reveals": "Gabriel's C-groupoids (Exp. V) are atlases of stacks. The quotient stack [X/G] keeps stabilisers, and its coarse space is Gabriel's quotient. Keel–Mori is the stacky completion of V §§4–7 (finite inertia gives a coarse moduli space). Tool: when an equivalence relation is not free, keep the groupoid rather than the relation."
+  },
+  {
+   "item": "Lawvere theories and models in categories",
+   "appeared": "Lawvere 1963 thesis; later (∞-)operads and Segal-style models",
+   "reveals": "Exp. I's 'structures algébriques' are models of finite-product theories in C, defined via Yoneda. This explains why every identity of the set-theoretic theory holds in C, and why structures transport along any finite-limit-preserving functor (base change, Weil restriction, the functor of points). Tool: define a structure by a functor out of the theory, not by diagrams written by hand."
+  },
+  {
+   "item": "Exact and regular categories and higher topoi",
+   "appeared": "Barr 1971 (exact categories); Giraud's axioms (SGA 4, 1964); Lurie, Higher Topos Theory 2009",
+   "reveals": "IV's 'universal effective epimorphisms' and 'universal effective equivalence relations' are the regular and Barr-exact conditions. The category of fppf sheaves is exact (every equivalence relation is effective), while schemes are not, which is why one passes to sheaves. In an ∞-topos every groupoid object is effective, which explains the stack lens. Tool: embed a non-exact category into its exact or topos completion to get quotients."
+  },
+  {
+   "item": "Topos-theoretic and Tannakian group cohomology",
+   "appeared": "Giraud, Cohomologie non abélienne 1971; Saavedra 1972; Deligne–Milne 1982; Deligne 1990",
+   "reveals": "Hochschild cohomology of a G-O-module (Exp. I §5) is Ext in the category of comodules, i.e. cohomology of the classifying topos BG. Tannaka duality recovers an affine flat group from its tensor category of representations, which explains why comodules (I §6, VIB §11) are the natural carriers of the theory. Tool: characterise a group by its category of representations or torsors."
+  },
+  {
+   "item": "Cotangent complex and deformation theory",
+   "appeared": "Illusie, Complexe cotangent et déformations I–II (1971–72), including the equivariant cotangent complex of group schemes",
+   "reveals": "Exp. III's obstruction classes in H² and parametrisations by H¹ of Hochschild cohomology are the shadow of Ext into the (equivariant) cotangent complex. The smoothness hypotheses there are exactly what makes the cotangent complex concentrated in one degree. Tool: express lifting problems as maps out of L_{X/S}."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry; formal moduli problems",
+   "appeared": "Toën–Vezzosi 2005–08; Lurie DAG X (2011); Pridham 2010; Brantner–Mathew 2019 (partition Lie algebras)",
+   "reveals": "In characteristic 0, formal moduli problems correspond to dg Lie algebras. This conceptually explains VIIB §3 (formal groups ↔ Lie algebras). In characteristic p, the correct replacement is a partition Lie algebra, and p-Lie algebras and height-1 radicial groups (VIIA §§5–7) are its truncated, underived shadow. Tool: when a Lie-type invariant fails in characteristic p, look for the monad acting on tangent complexes rather than a bracket."
+  },
+  {
+   "item": "Dieudonné theory and crystals for finite flat group schemes and p-divisible groups",
+   "appeared": "Tate 1967; Fontaine 1977; Messing 1972; Mazur–Messing 1974; Zink displays 2002; Anschütz–Le Bras prismatic Dieudonné 2019",
+   "reveals": "The Cartier duality and Frobenius/Verschiebung formalism of VIIA–VIIB becomes linear algebra (modules with F and V). This turns the infinitesimal study of group schemes into a classification tool. Tool: linearise a commutative group object by a functor to semi-linear algebra."
+  },
+  {
+   "item": "Formal groups in topology (chromatic homotopy theory)",
+   "appeared": "Quillen 1969; Lubin–Tate 1965; Lurie, Elliptic Cohomology 2018",
+   "reveals": "Formal groups over pseudocompact rings (VIIB) are the formal groups of complex-oriented cohomology theories. Gabriel's coalgebra and pseudocompact duality is the correct framework for formal groups over non-noetherian or derived bases. Tool: describe a formal group by its coordinate coalgebra or ind-scheme, not by a power series law."
+  },
+  {
+   "item": "Synthetic differential geometry and tangent categories",
+   "appeared": "Lawvere 1967; Kock 1981; Rosický 1984; Cockett–Cruttwell 2014",
+   "reveals": "Exp. II defines the tangent bundle as Hom(Spec O[ε], X) and requires condition (E) on dual-number objects. This is the axiom of a tangent structure. The Lie algebra arises from the infinitesimal object D = Spec k[ε] by internal Hom, which is why it works for arbitrary functors. Tool: define differential invariants by mapping out of infinitesimal test objects."
+  },
+  {
+   "item": "Representability criteria for group functors",
+   "appeared": "Artin's representability criteria 1969; Matsumura–Oort 1967; Nitsure 2002–04",
+   "reveals": "SGA 3's practice of defining Hom, Centr, Norm and Aut as functors first is vindicated: Artin's criteria test representability by deformation theory and effectivity. Nitsure shows that representability of W(F) or GL(F) forces F to be locally free, explaining why the vector-bundle constructions in Exp. I §4 assume local freeness or quasi-coherence."
+  },
+  {
+   "item": "Non-reductive smooth group schemes over arithmetic bases; pseudo-reductive groups",
+   "appeared": "Bruhat–Tits 1984; BLR Néron Models 1990; Conrad–Gabber–Prasad 2010; Prasad–Yu 2006",
+   "reveals": "The general machinery of VIA–VIB (open and closed properties, neutral components, affineness over bases of dimension ≤ 2) is exactly what is needed for groups that are not reductive: Néron models, dilatations, and quasi-reductive models. VIIA's Frobenius kernels and infinitesimal subgroups are the key to pseudo-reductive classification over imperfect fields."
+  },
+  {
+   "item": "Structure of algebraic groups over fields: anti-affine groups",
+   "appeared": "Brion 2009; Sancho de Salas 2009; Conrad 2002",
+   "reveals": "The quotient G → G/G_aff and anti-affine groups (VIB §12) sharpen Chevalley's theorem. This explains why VIB treats G_aff separately: affineness is detected by the ring of global functions."
+  },
+  {
+   "item": "Condensed and pro-étale viewpoints",
+   "appeared": "Bhatt–Scholze 2015; Clausen–Scholze 2019",
+   "reveals": "Gabriel's pseudocompact rings and the passage to projective limits of group schemes (VIB §10, VIB §11 on affine groups as limits of finite-type ones) anticipate treating profinite and pro-algebraic objects as sheaves on a site of compact projective objects. Tool: replace a topological completion by a pro-object or condensed object so that the algebra stays abelian or exact."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA I–IV (Dieudonné–Grothendieck, 1960–67), the standard reference for the language of schemes and for presentation finie and limit methods.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1, 'Revêtements étales et groupe fondamental' (1960–61): flatness, étale and smooth morphisms, infinitesimal extensions (III), and faithfully flat descent (VIII).",
+   "source": "cited"
+  },
+  {
+   "item": "TDTE / FGA, Grothendieck's Séminaire Bourbaki exposés 1959–62 on descent and existence theorems.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique', Tôhoku 1957.",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, 'Analysis situs' (1963) and 'Méthode de la descente' (1964); M. Artin, 'Grothendieck topologies' (1962).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4 (1963–64), developed in parallel, for topologies and topoi.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 2 (1961–62), for local cohomology and Lefschetz-type theorems, as part of the same seminar series.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'A general theory of fibre spaces with structure sheaf' (Kansas 1955), and 'Torsion homologique et sections rationnelles' (Sém. Chevalley 1958). These are early treatments of torsors and isotriviality.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Gabriel, 'Des catégories abéliennes' (thesis, Bull. SMF 1962), for pseudocompact rings and localisation, used in VIIB.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Séminaire Chevalley 1956–58 ('Bible'). It is not from Grothendieck's school proper but is the direct predecessor that the Seminar generalises to arbitrary bases.",
+   "source": "cited"
+  }
+ ]
+}

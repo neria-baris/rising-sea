@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_08#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~2",
+ "page": 60,
+ "term": "morphisme lisse (resp. non ramifié, resp. étale)",
+ "move": "Obtain the usable notion by adding a finiteness condition to a purely infinitesimal one, keeping both expressible on the functor of points.",
+ "guiding_question": "Which finiteness condition turns my formal, limit-insensitive property into one with geometric consequences, and can it be stated in the same language as the property?",
+ "situation": "We work with morphisms of schemes f: X→Y and want a property of such morphisms that captures when the fibres of f vary in a controlled way, as the fibres of a family of nonsingular varieties do. The model cases are clear: the projection from affine n-space over a base to that base, projective space over a base, and open immersions should all count. Finite covers that behave like covering spaces are another model, handled by a different regime. Any candidate must be local on the source and on the target, and it must be stable under composition and base change, so that it can be checked on affine pieces and transported along change of base. Checking the property on a scheme alone is not enough, because some pieces, such as the localisation of a scheme at a point, satisfy every extension-type condition one might write yet are not a piece of anything of finite type. A finiteness requirement must therefore be added to the condition that governs extensions. The goal is to show that the new property agrees with the older fibrewise notion, flatness together with geometrically regular fibres, and that it yields the expected dimension consequence: the module of differentials has rank equal to the relative dimension. The missing ingredient is a notion P, which must be expressible in the language of the functor of points on affine schemes. Find a notion P with these properties.",
+ "forbidden_terms": [
+  "smooth",
+  "lisse",
+  "étale",
+  "etale",
+  "unramified",
+  "non ramifié",
+  "formally",
+  "formellement"
+ ],
+ "reference": "A morphism f: X→Y is smooth if it is locally of finite presentation and formally smooth, meaning that for every affine Y-scheme T and every closed subscheme T0 ⊂ T defined by a nilpotent ideal, each Y-morphism T0→X extends to a Y-morphism T→X. For morphisms locally of finite presentation this is equivalent to being flat with geometrically regular fibres (EGA IV 17.5.2).",
+ "examples": [
+  "A^n_S → S, affine n-space over any base scheme S.",
+  "P^n_S → S, projective n-space over any base scheme S.",
+  "An elliptic curve E over a field k, viewed as E → Spec k.",
+  "An open immersion U → X of schemes."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^2) → Spec k: finitely presented, but the extension condition fails for the nilpotent thickening and the fibre is not regular.",
+  "Spec k[x,y]/(xy) → Spec k: the fibre is a node, so it is not regular and the extension condition fails.",
+  "Spec O_{X,x} → X: satisfies the extension condition but is not locally of finite presentation."
+ ],
+ "old_notion": "Flat morphisms with geometrically regular fibres (the fibrewise definition of 6.8.1).",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_IX_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 47,
+ "term": "nG (kernel of n·id_G)",
+ "move": "Approximate an infinite object by a canonical tower of finite subobjects that are jointly dense in it.",
+ "guiding_question": "Does my infinite object contain canonical finite pieces, functorial and stable under base change, that together determine every map out of it?",
+ "situation": "We study a group scheme G over a base S. It is affine and of multiplicative type, but it is not finite over S, so finiteness arguments and completeness of S do not apply to it directly. Information known infinitesimally at the identity does not automatically control all of G, and the S-points we can produce are too few to replace the group. The model example is the multiplicative group over a field: it is infinite, yet it is built from small, explicitly described finite subgroups that become dense as their size grows. Our goal is to show that two homomorphisms G → H which agree on a family of finite subgroups must agree everywhere, and more generally that a regular function on G that vanishes on this family vanishes identically. The obstacle is that we have no canonical family of finite subgroups attached to G in a way that is functorial, stable under base change, and sufficient to detect every map out of G. We need a notion P that supplies such a family, indexed by positive integers, and that makes these density statements true for an arbitrary base S, not only over fields.",
+ "forbidden_terms": [
+  "nG",
+  "n·id_G",
+  "n-torsion",
+  "torsion",
+  "schematically dense",
+  "schématiquement dense",
+  "multiplication by n",
+  "noyau"
+ ],
+ "reference": "For a group scheme G over S and an integer n ≥ 1, nG is the closed subscheme of G that is the kernel of the endomorphism n·id_G: G → G. The family (nG)_{n≥1} is schematically dense in G: if a regular function on an open U ⊂ G vanishes on nG ∩ U for every n ≥ 1, then it vanishes on U, equivalently the intersection of the ideal sheaves of the nG is zero.",
+ "examples": [
+  "G = G_m over any base S: nG is μ_n, the group scheme cut out by x^n = 1, and the family of these is dense.",
+  "G = a torus of rank r over S: nG is finite flat over S of degree n^r, and the family is dense.",
+  "G = an abelian scheme of relative dimension g over S: nG is finite flat of degree n^(2g), and the family is dense.",
+  "G = a finite étale group over a field: nG = G once n is a multiple of the exponent of G, so the family contains G itself and is trivially dense."
+ ],
+ "nonexamples": [
+  "G = G_a over Q: multiplication by n is an isomorphism for every n ≥ 1, so every nG is the zero subscheme and the family is not dense.",
+  "G = the constant group scheme Z over a field: it is torsion-free, so every nG is the zero subgroup and points other than 0 are invisible to the family."
+ ],
+ "old_notion": "Testing homomorphisms only on S-valued points of G, which is weaker and fails when S has too few points.",
+ "leak": []
+}

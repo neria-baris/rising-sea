@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_01#12",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 17,
+ "term": "Hom(F, G) (objet interne)",
+ "move": "Package parameterized maps into an internal mapping object.",
+ "guiding_question": "How can maps themselves be made into an object varying in families?",
+ "situation": "We work in a category C of geometric objects. For each base S we can form the category of objects over S and pull objects back along base change. Given two objects F and G of C, we want to understand how the morphisms from F to G behave as the base varies. For sets, the collection of all functions from one set to another is itself a set, and this is the model we want to reproduce in C. The naive approach takes, for each base S, the set of morphisms between the restricted objects F_S and G_S over S, and asks whether these sets assemble into a single object of C. They form a presheaf, but a plain set of natural transformations between presheaves loses information about families of maps indexed by S, since two families can agree in every fibre without being the same family. The goal is one object of C that encodes all such families and can be probed by test objects. What is missing is a notion P: a condition on the candidate object that makes it represent this family-of-maps presheaf and gives it the required behaviour under base change.",
+ "forbidden_terms": [
+  "Hom",
+  "internal Hom",
+  "Hom(F, G)",
+  "objet interne",
+  "exponential object",
+  "currying",
+  "function object"
+ ],
+ "reference": "For objects F and G of C, the internal Hom Hom(F, G) is an object of C, when it exists, representing the presheaf S -> Hom_{C/S}(F_S, G_S) on C. Equivalently, it is characterised by a natural bijection Hom(E, Hom(F, G)) ≃ Hom(E × F, G) for all objects E of C. The presheaf is defined by restricting F and G along base change and taking maps over S, so the object records maps in families.",
+ "examples": [
+  "Set: Hom(F, G) is the set of all functions from F to G, with the currying bijection.",
+  "Sheaves of sets on a topological space: Hom(F, G) is the sheaf of local morphisms, which exists in this topos.",
+  "Modules over a commutative ring R: Hom(M, N) is the module of R-linear maps from M to N.",
+  "Presheaves of sets on a small category: Hom(F, G) is computed objectwise from natural transformations."
+ ],
+ "nonexamples": [
+  "Topological spaces with no local compactness assumption: the exponential law can fail, so no object of Top represents the maps.",
+  "Compact Hausdorff spaces: the space of continuous maps between compact Hausdorff spaces need not be compact Hausdorff, so it does not lie in the category."
+ ],
+ "old_notion": "The plain set of natural transformations (or morphisms) between F and G, taken fibrewise over each base, which loses information about families of maps.",
+ "leak": []
+}

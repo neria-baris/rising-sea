@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIII_01#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 180,
+ "term": "morphisme compatible avec les épinglages (morphisme de groupes épinglés)",
+ "move": "Restrict maps to those preserving all chosen rigidifying data.",
+ "guiding_question": "Which maps preserve the choices used to rigidify a classification?",
+ "situation": "We are classifying split reductive groups over a field by their root data, and we want a rigidification that makes the classification functorial. Two split groups with isomorphic root data are known to be isomorphic, but the isomorphisms are not canonical: they depend on auxiliary choices that the root data does not record. A model example is the family of split matrix groups such as GL_n and SL_n, where one fixes a maximal torus, a Borel subgroup, and a distinguished root subgroup attached to each simple root, and where the resulting isomorphisms can be read off on these subgroups. The goal is to compare such rigidified groups through homomorphisms of split groups and to show that any two rigidified groups admit an essentially unique comparison. What is missing is a notion P on a homomorphism between split groups that says when it transports the auxiliary data of one group to that of the other, so that its action on the distinguished subgroups is controlled. Without P, a homomorphism may send the simple root subgroups to subgroups attached to different roots, and the formulas for powers on these subgroups cannot be computed uniformly. Determine a condition P under which such homomorphisms form the right category for the classification.",
+ "forbidden_terms": [
+  "pinning",
+  "pinned",
+  "épinglage",
+  "épinglages",
+  "groupes épinglés",
+  "pinned group",
+  "pinning-compatible",
+  "épinglé"
+ ],
+ "reference": "A homomorphism f: G → G′ of split reductive groups is compatible with the pinnings if the induced bijection d: R → R′ of root systems sends the set of simple roots Δ onto the set Δ′ and, for every simple root α, f(u_α) = u′_{d(α)}, where u_α and u′_β are the chosen generators of the root subgroups. Such an f is called a morphism of pinned groups. The bijection d is the one determined by f up to the usual identification of root data.",
+ "examples": [
+  "The identity endomorphism of a split group, with its chosen generators on each root subgroup.",
+  "The central isogeny SL_2 → PGL_2, which sends each upper unipotent generator to the upper unipotent generator with the same parameter.",
+  "The standard isogeny SL_n → PGL_n, with the chosen unipotent generators on both sides.",
+  "The identity map of SL_3, where the chosen generators are the standard elementary matrices."
+ ],
+ "nonexamples": [
+  "Conjugation by diag(a, a^{-1}) on SL_2 with a^2 ≠ 1: it fixes the root set but sends the generator u(1) to u(a^2).",
+  "The transpose-inverse automorphism of SL_2, which sends the upper unipotent subgroup to the lower one, so the simple root is not mapped onto a simple root."
+ ],
+ "old_notion": "A morphism of split groups that only induces a bijection of root systems (an isomorphism of root data), with no condition on the chosen generators of the root subgroups.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_43#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~9",
+ "page": 599,
+ "term": "GrJ(A) (gradué associé à (A,J))",
+ "move": "Replace a filtered object by its successive layers.",
+ "guiding_question": "What becomes visible when a filtration is replaced by its layers?",
+ "situation": "A formal group G over a field k is studied through the completed neighborhoods of its identity, and one wants to compare a pair consisting of a complete local algebra A and a distinguished ideal J with the corresponding object of a category of augmented pro-algebras over k. Known facts: A is complete for the topology defined by J, and the comultiplication on A respects the group law on the formal spectrum. The model example is a local ring whose maximal ideal has powers that organize into a family of modules. The goal is to build a canonical functor from such pairs to pro-algebras that records first-order interaction with the coproduct and preserves cogroups under flatness hypotheses. What is missing is a notion P that turns a complete algebra together with its ideal into a sequence of objects capturing the first-order data, with tensor products and coproducts controlled. Without notion P, the completed neighborhood of the identity cannot be compared with the quotient group law, and the expected preservation of cogroups cannot be proved.",
+ "forbidden_terms": [
+  "GrJ(A)",
+  "GrJ",
+  "gradué associé",
+  "associated graded",
+  "graded",
+  "gradué"
+ ],
+ "reference": "For an object (A, J) of C, GrJ(A) is the object (A_n)_{n≥0} of Alpg/k with A_n = J^n/J^{n+1} for every n ≥ 0, that is, the sequence of successive quotients of the powers of J in A. The verbatim start is cut off after 'pour tout n', so the condition n ≥ 0 is completed from the paraphrase.",
+ "examples": [
+  "(k[[x]], (x)): each A_n = J^n/J^{n+1} is one-dimensional over k, spanned by x^n.",
+  "(k[[x, y]], (x, y)): A_n is the space of homogeneous polynomials of degree n in x and y.",
+  "(Z_p, (p)): each A_n = p^n Z_p / p^{n+1} Z_p is isomorphic to F_p.",
+  "(k[[x]], (x^2)): A_n is spanned by the classes of x^{2n} and x^{2n+1}, so it is two-dimensional over k."
+ ],
+ "nonexamples": [
+  "(k[x], (x)): the polynomial ring is not J-adically complete, so it is not an object of C.",
+  "(k[[x]], 0): all quotients beyond n = 0 vanish, so only the first term is nonzero and the construction degenerates.",
+  "A bare complete local ring with no chosen ideal: no sequence of quotients is determined, so the construction is not defined."
+ ],
+ "old_notion": "",
+ "leak": []
+}

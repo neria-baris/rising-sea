@@ -1,0 +1,32 @@
+{
+ "id": "ega3_1_0_01#11",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 8,
+ "term": "partie rétrocompacte",
+ "move": "Turn a finiteness property that the ambient hypothesis gave for free into an explicit relative condition on the pieces one is allowed to use.",
+ "guiding_question": "Which finiteness did my global hypothesis supply silently, and can I demand it only of the pieces I actually use?",
+ "situation": "We are building a theory of constructible sets on arbitrary topological spaces, so that it applies to preschemes without noetherian hypotheses. In a noetherian space every subset has a finiteness property that makes finite unions and intersections of pieces behave well, so the classical theory works there and the hypothesis is never tested. Consider instead an affine space in infinitely many variables with the origin removed. This is an open subset of a space that has the finiteness property, yet the open subset itself does not have it, so the naive finiteness assumption breaks. A typical good example is the complement of V(I) in Spec A, where I is finitely generated, which suggests the right condition should be local to the opens of the ambient space. We want a notion P, attached to a subset of an arbitrary space, such that the class of P-subsets is stable under finite unions and intersections, and such that every constructible set has the normal form of a finite union of intersections of opens with P-subsets. What is missing is a condition on a subset that is stated relative to the opens of the ambient space and is weaker than requiring the whole space to be noetherian.",
+ "forbidden_terms": [
+  "partie rétrocompacte",
+  "rétrocompacte",
+  "retrocompact",
+  "retrocompactness",
+  "quasi-compact",
+  "canonical injection"
+ ],
+ "reference": "A subset Z of a topological space X is retrocompact in X if the canonical injection Z -> X is quasi-compact. Equivalently, U ∩ Z is quasi-compact for every quasi-compact open U of X.",
+ "examples": [
+  "Any finite subset of any topological space, since its intersection with any open set is finite and hence quasi-compact.",
+  "Any closed subset of any topological space, since U ∩ Z is closed in the quasi-compact set U and so is quasi-compact.",
+  "The complement of V(I) in Spec A, where A is a ring and I is a finitely generated ideal.",
+  "Any subset of a noetherian topological space."
+ ],
+ "nonexamples": [
+  "The half-open interval [0,1/2) in [0,1], which meets the quasi-compact open [0,1] in a set that is not quasi-compact.",
+  "The affine space in infinitely many variables with the origin removed, viewed as a subset of the whole space, which meets that whole space in itself."
+ ],
+ "old_notion": "Quasi-compactness of the subset Z alone, which says nothing about its intersections with the quasi-compact opens of X.",
+ "leak": []
+}

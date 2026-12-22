@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_05#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 300,
+ "term": "graphe faisceautique Γ de la relation d'équivalence associée à (X, G)",
+ "move": "Replace pointwise relation membership by its locally valid sheaf version and identify it with a quotient by the redundancy in arrow representations.",
+ "guiding_question": "When a relation is locally witnessed but global witnesses may not exist, can I sheafify the relation and represent it by quotienting out redundant witnesses?",
+ "situation": "We work over a base scheme S with a group scheme G acting on a scheme X over S. For a test scheme T, two T-points of X are related when one is carried to the other by a T-point of G. This relation is reflexive, symmetric and transitive on T-points, but it is unclear whether it defines a well-behaved geometric object, because a group element connecting two points may fail to exist over T itself and may appear only after passing to a covering of T. A model case is a finite group acting on a set: pairs related by the action correspond to cosets of a stabilizer, and the quotient by this stabilizer records exactly the redundant witnesses. For an algebraic action one would like an analogous object that identifies pairs of points with the same witnesses. The goal is to introduce a notion P that repairs the naive relation so that it becomes a geometric equivalence relation whenever the relative stabilizer is flat, allowing an effective quotient theorem to be applied. What is missing is a construction of P together with a proof that it is representable exactly under the flatness hypothesis.",
+ "forbidden_terms": [
+  "graphe faisceautique",
+  "sheaf graph",
+  "faisceautique",
+  "graphe",
+  "graph",
+  "fppf sheaf",
+  "sheafification",
+  "sheafify"
+ ],
+ "reference": "Let Γ be the fppf sheaf on Sch/S given by the image of (d0, d1): G ×_S X → X ×_S X. Equivalently, Γ is the fppf sheafification of the functor T ↦ {(x0, x1) ∈ X(T) × X(T) : x0 ∈ G(T)·x1}.",
+ "examples": [
+  "Trivial action of G on X: Γ is the image of the diagonal X → X ×_S X.",
+  "Constant group Z/2 swapping two points {a, b} over a field: Γ is the diagonal together with the pairs (a, b) and (b, a).",
+  "G acting on itself by left multiplication over S: Γ is all of G ×_S G.",
+  "μ_2 acting on A^1 by x ↦ -x over a base where 2 is invertible: Γ is the closed subsheaf {(x, y) : y = ±x}."
+ ],
+ "nonexamples": [
+  "The unsheafified functor T ↦ {(x0, x1) : x0 ∈ G(T)·x1} for a nontrivial torsor action with no rational section, which is a presheaf but fails to glue.",
+  "The diagonal of X alone, when G acts nontrivially, since it omits pairs related only by a group element.",
+  "The plain set-valued orbit relation on a set with no topology, which ignores covers and so cannot witness relations that exist only locally."
+ ],
+ "old_notion": "The naive orbit relation T ↦ {(x0, x1) ∈ X(T) × X(T) : x0 ∈ G(T)·x1}, which is a presheaf but not necessarily a sheaf.",
+ "leak": []
+}

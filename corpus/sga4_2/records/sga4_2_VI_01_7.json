@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_01#7",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 115,
+ "term": "objet cohérent d'un topos",
+ "move": "Combine quasi-compactness and quasi-separation for objects.",
+ "guiding_question": "When do absolute and relative finiteness agree?",
+ "situation": "This is a research problem about finiteness in categories of sheaves. Consider an object X of a topos of sheaves on a site, and suppose one wants to study morphisms out of X using only finitely many pieces of data. Some objects are known to behave well here. The terminal object is always well behaved. A finite set of points in the topos of sets is well behaved. An affine scheme, viewed as a representable sheaf, is well behaved in its étale topos. The aim is to isolate a class of objects, closed under the constructions one uses in practice, in which every covering of X can be reduced to finitely many members and the overlaps of such coverings remain manageable. Several natural candidates fail. A countable disjoint union of points cannot be controlled by finitely many pieces, and a line with doubled origin has overlaps that are badly behaved. Controlling covers alone does not settle overlaps, and controlling overlaps alone does not settle covers. What is missing is a notion P that combines these two controls into a single property, so that the class of objects satisfying P gives a stable framework for relative finiteness results over a base.",
+ "forbidden_terms": [
+  "coherent object",
+  "objet cohérent",
+  "cohérent",
+  "coherent",
+  "quasi-compact",
+  "quasi-separated"
+ ],
+ "reference": "An object X of a topos E is coherent if X is quasi-compact and quasi-separated, that is, X is quasi-compact and the intersection of any two quasi-compact subobjects of X is quasi-compact (equivalently, the diagonal of X is quasi-compact). The source is SGA 4, Exposé VI, where the French text reads: On dit que X est un objet cohérent du topos E si X est quasi-compact et quasi-séparé.",
+ "examples": [
+  "The terminal object of any topos, which is trivially quasi-compact and quasi-separated.",
+  "A finite set, viewed as a sheaf in the topos of sets.",
+  "The representable sheaf of an affine scheme in its étale topos.",
+  "A finite coproduct of terminal objects in a topos of sheaves on a space."
+ ],
+ "nonexamples": [
+  "The countable disjoint union of points in the topos of sets, which is not quasi-compact.",
+  "The line with doubled origin in the Zariski topos, which is quasi-compact but not quasi-separated.",
+  "A sheaf on the real line whose overlaps of quasi-compact opens are not quasi-compact."
+ ],
+ "old_notion": "Quasi-compactness alone, which controls covers but says nothing about the overlaps of an object.",
+ "leak": []
+}

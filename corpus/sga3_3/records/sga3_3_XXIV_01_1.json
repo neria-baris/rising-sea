@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXIV_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 217,
+ "term": "groupe épinglé",
+ "move": "Include the pinning and its datum in the object.",
+ "guiding_question": "How can auxiliary choices make a classification canonical?",
+ "situation": "Let S be a base scheme and consider split reductive S-groups G, which are classified up to isomorphism by combinatorial invariants. The model example is SL_n over S, equipped with its ordered family of elementary root vectors, which gives a canonical way to identify each root group with the additive group. For a general split reductive S-group, however, identifying root groups with additive groups requires auxiliary choices, and different choices differ by inner automorphisms of G that change the coordinates on the root groups. As a result, the automorphism group of the rigidified object is not determined by G alone. The goal is to build a classifying object whose isomorphism classes are canonical, so that its automorphism group matches the automorphisms of a fixed combinatorial datum. What is missing is a notion P: a way to attach to G a rigidifying structure that absorbs the auxiliary choices, is preserved by isomorphisms, and determines the combinatorial datum. One must show that such a structure exists locally on S, is unique up to a unique isomorphism, and that its automorphism group is identified with the automorphisms of the datum. Without notion P, the classification of split reductive S-groups stays tied to non-canonical coordinates.",
+ "forbidden_terms": [
+  "pinned group",
+  "groupe épinglé",
+  "pinning",
+  "épinglage",
+  "pinned root datum",
+  "root datum"
+ ],
+ "reference": "A pinned group over S is a triple (G, R, E) in which G is a reductive S-group, R is a reduced pinned root datum, and E is a pinning of G of type R. A pinning of G of type R is a choice of isomorphisms from the root groups of G to the additive group, one for each simple root, compatible with the root datum R and with the Chevalley relations.",
+ "examples": [
+  "SL_n over S with its standard upper-triangular pinning, of type A_{n-1}.",
+  "PGL_2 over a field k with its standard pinning, of adjoint type.",
+  "Split Sp_4 over a field k with its standard pinning, of type C_2."
+ ],
+ "nonexamples": [
+  "SL_1(Q) for a quaternion division algebra Q over a field: reductive but not split, so no pinning exists.",
+  "The Borel subgroup of SL_2 over a field: solvable, hence not reductive.",
+  "The additive group G_a over a field: unipotent, hence not reductive."
+ ],
+ "old_notion": "A split reductive group, i.e., one with a split maximal torus, without fixed isomorphisms of its root groups.",
+ "leak": []
+}

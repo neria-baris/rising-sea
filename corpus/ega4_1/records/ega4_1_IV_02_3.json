@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_IV_02#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 229,
+ "term": "morphisme localement de présentation finie",
+ "move": "Choose the finiteness condition that guarantees the object is a base change of one defined over a small, well-behaved base.",
+ "guiding_question": "What condition lets me pull my whole situation back from a case where the strong finiteness theorems already hold?",
+ "situation": "Consider a morphism f: X → S of schemes and the question of how far one can control its local algebraic structure by finiteness data alone. Over a noetherian base, the desired behaviour is classical: a scheme locally cut out by finitely many equations in affine space is well behaved, and Chevalley-type theorems give constructibility of images. Over an arbitrary base, however, the naive finiteness condition fails. Finite type is stable under base change, yet it is too weak: a closed immersion whose ideal is not finitely generated is of finite type, but its image need not be constructible. So the situation lacks a local finiteness hypothesis that is stable under the standard operations and still lets one transfer questions to a noetherian setting. The goal is to find a condition on f, checked point by point on X, that is preserved under base change and composition, and that guarantees images of ind-constructible sets remain ind-constructible. It must be strong enough to pull the whole situation back from a noetherian case where the strong finiteness theorems already hold, yet weak enough to hold in the examples of interest. What is missing is precisely a notion P that is local on the source, stable under base change, and reduces to finite type over noetherian bases.",
+ "forbidden_terms": [
+  "présentation finie",
+  "finite presentation",
+  "locally of finite presentation",
+  "localement de présentation finie",
+  "finitely presented",
+  "presentation"
+ ],
+ "reference": "A morphism f: X → S is locally of finite presentation if, for every point x of X, f is of finite presentation at x; equivalently, every affine open of X mapping into an affine open of S is a finitely presented algebra over the corresponding ring of S. Over a noetherian base this coincides with locally of finite type. The condition is stable under base change and composition.",
+ "examples": [
+  "Affine space A^n_S → S for any base S, whose coordinate ring is a polynomial ring over S, finitely generated with finitely many relations.",
+  "An étale morphism of schemes, which is locally of finite presentation over any base.",
+  "A closed immersion Spec(R/I) → Spec(R) with I finitely generated, such as Spec(k[x]/(x^2)) → Spec(k[x]).",
+  "A finite type morphism Spec(k[x,y]/(xy-1)) → Spec(k) over any field, where the single relation is finite."
+ ],
+ "nonexamples": [
+  "A closed immersion Spec(R/I) → Spec(R) with R a non-noetherian ring and I not finitely generated, which is of finite type but fails the condition.",
+  "The inclusion of an infinite-generated quotient, such as Spec(k[x_1, x_2, ...]/(x_1, x_2, ...)) → Spec(k), where infinitely many generators prevent finiteness.",
+  "A morphism whose fibres are finite type but whose local rings require infinitely many relations, such as a non-finitely presented ring over an arbitrary base."
+ ],
+ "old_notion": "Locally of finite type, which is weaker in general and only coincides with this condition over noetherian bases.",
+ "leak": []
+}

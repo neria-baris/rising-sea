@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_05#5",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 39,
+ "term": "Proj(φ) : morphisme associé à un homomorphisme d'anneaux gradués φ",
+ "move": "Accept a partially defined functoriality and record its exact domain as part of the construction.",
+ "guiding_question": "If my construction is not functorial everywhere, what is the largest explicit region on which a map of input data does induce a map?",
+ "situation": "A graded ring homomorphism between two graded rings should induce a map between the geometric objects built from them, much as a ring homomorphism induces a map between spectra of prime ideals. In the affine setting this works cleanly: every ring map gives a continuous map on all primes, and this is the basis of functoriality. The projective analogue is the goal. The model example is linear projection from a centre in projective space: it sends each point to its image under homogeneous substitution, yet it is undefined on the locus where all the pulled-back forms vanish. One is trying to build, from the graded homomorphism alone, a morphism between the geometric objects attached to the two graded rings, compatible with morphisms of schemes. What is missing is a notion P that identifies the largest explicit region of the source on which the input data already determines a map, and that explains how the local pieces fit together. Without P, the map can only be specified on the whole target by hand, and functoriality of the construction is not established. The task is to find that region and to check that the local maps agree on overlaps.",
+ "forbidden_terms": [
+  "Proj(φ)",
+  "Proj",
+  "morphisme associé",
+  "associated morphism",
+  "G(φ)",
+  "projective spectrum",
+  "induced prescheme"
+ ],
+ "reference": "Given a homomorphism of graded rings φ: S'→S, let G(φ) be the union of the open subsets D+(φ(f')) of Proj(S), where f' runs over homogeneous elements of positive degree in S'. There is a unique morphism of schemes from G(φ) to Proj(S') whose restriction to each D+(φ(f')) is the morphism induced by the degree-0 homomorphism S'_(f') → S_(φ(f')). This morphism is called the morphism associated to φ.",
+ "examples": [
+  "The identity homomorphism of a graded ring S: G is all of Proj(S) and the associated morphism is the identity.",
+  "The inclusion k[x0,x1] → k[x0,x1,x2] of graded rings: G is the complement of the point [0:0:1] in the projective plane, and the associated morphism is linear projection from that point.",
+  "The graded automorphism x0 ↦ x0, x1 ↦ x0+x1 of k[x0,x1]: G is all of the projective line and the associated morphism is an automorphism of it."
+ ],
+ "nonexamples": [
+  "The ring map k[x] → k[x] sending x to x+1: it is not graded, so no graded homomorphism of the required kind exists.",
+  "A map k[y] → k[x0,x1] with y of degree 1 sent to x0·x1 of degree 2: it does not preserve degrees, so the construction does not apply."
+ ],
+ "old_notion": "The morphism of affine schemes Spec(S) → Spec(S') induced by an ordinary ring homomorphism, which is defined on all of Spec(S).",
+ "leak": []
+}

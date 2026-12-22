@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_34#11",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 532,
+ "term": "k-foncteur",
+ "move": "Represent a geometric object by its responses to a selected class of tests.",
+ "guiding_question": "Can an object be studied through its compatible responses to finite probes?",
+ "situation": "Formal varieties over a field k are objects whose geometry is hard to grasp directly, since their natural base rings are usually pseudocompact rather than finite. A standard model case is a formal variety X: for a finite test algebra C over k, one may consider the maps Spf(C) → X, and these maps record a substantial part of what X is. The goal is to express formal varieties and their structure entirely through such finite probes, so that X can be reconstructed from the information it gives on finite algebras. The obstacle is that a pseudocompact base need not be an admissible finite test algebra, so testing only at k, the residue field, can fail to detect the object. What is missing is a notion P that packages the responses of X to finite probes into a single structure, and that allows formal varieties to be studied fully and faithfully through it. One must determine which such structures arise from formal varieties and whether passing to them loses any information. The question is whether an object can be recovered from its answers to finite test cases, and what property a notion P must have for that recovery to work.",
+ "forbidden_terms": [
+  "k-foncteur",
+  "k-functor",
+  "foncteur",
+  "functor",
+  "covariant",
+  "Alf/k",
+  "profinite"
+ ],
+ "reference": "A k-functor is a covariant functor from the category Alf/k of finite-length profinite k-algebras to the category of sets. It assigns to each such algebra a set, and to each morphism of algebras a map of sets, compatibly with composition and identities.",
+ "examples": [
+  "A ↦ Hom_k(B, A) for a fixed k-algebra B, the set of algebra maps from B into A.",
+  "A ↦ A, the underlying set of the algebra, with algebra maps acting as set maps.",
+  "A ↦ the set of nilpotent elements of A, since algebra maps send nilpotents to nilpotents.",
+  "A ↦ the set of units of A, since algebra maps send units to units."
+ ],
+ "nonexamples": [
+  "A ↦ Spec A, which is contravariant in A and takes values in schemes rather than sets.",
+  "A ↦ Hom_k(A, k), the linear dual, which reverses the direction of morphisms."
+ ],
+ "old_notion": "The set of k-points only, i.e. evaluation at the base field k alone, which is the weaker invariant that can fail to detect a formal variety.",
+ "leak": []
+}

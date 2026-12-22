@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_31#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": "249",
+ "term": "pseudo-fonctions sur X relatives à S",
+ "move": "Specialise a general notion of relative map to the ring-object target to obtain the corresponding relative functions.",
+ "guiding_question": "What does my general notion of relative map give when the target is the object representing scalars, and does it match the algebraically constructed version?",
+ "situation": "Consider a family of schemes X over a base S, and the problem of attaching to it a sheaf of rational functions that restricts to every fibre and is compatible with base change along any morphism of bases. Ordinary rational functions on a single scheme are not enough. A rational function on X is defined on some dense open set, but that set can miss an entire irreducible component of a fibre, and then nothing controls its values there. The model case is a rational function on a family of varieties whose polar or indeterminacy locus is small enough that every fibre still meets the domain of definition. One wants a notion P of object on X relative to S, attached to maps from X into the affine line over S, which reduces to usual rational functions when the base is a field and whose sections form a sheaf of rings. What is missing is a precise criterion on the domain of definition, stated relative to S and stable under base change, that makes these objects restrict to fibres and compare with the algebraically constructed relative meromorphic functions. The task is to specify the notion P for maps into the affine line over S, check that it is closed under ring operations, and identify its image inside the sheaf of relative meromorphic functions.",
+ "forbidden_terms": [
+  "pseudo-fonction",
+  "pseudo-function",
+  "pseudo-functions",
+  "pseudo-morphism",
+  "Ps.hom",
+  "M'(X/S)"
+ ],
+ "reference": "A relative pseudo-function on X over S is an element of Ps.hom_{X/S}(X, S[T]), the set of pseudo-morphisms from X to the affine line over S, which is identified with M'(X/S). Concretely, it is a rational function on X whose domain of definition is universally schematically dense relative to S.",
+ "examples": [
+  "f = t/s on X = Spec k[s,t] over S = Spec k[s]: its domain X[1/s] is universally schematically dense over S.",
+  "The coordinate t on X = A^1_S: defined everywhere, so its domain is all of X.",
+  "1/t on A^1_S with t a coordinate: its domain is the complement of V(t), which is dense because t is a nonzerodivisor on every base change.",
+  "A rational function on a smooth family of curves over S, regular on a dense open set that meets every fibre component."
+ ],
+ "nonexamples": [
+  "A function on X = Spec k[s,t]/(st) defined only on the component V(s): its domain is not schematically dense in X.",
+  "A function on X = A^1_S defined only on the closed fibre V(s): its domain lies in a closed subset and is not dense over S."
+ ],
+ "old_notion": "Absolute pseudo-functions on X, where density is required only over the base ring of X without relativising to S; these do not restrict to fibres or commute with base change.",
+ "leak": []
+}

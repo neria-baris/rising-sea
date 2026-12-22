@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIV_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": "236",
+ "term": "sous-groupe de Borel (groupe algébrique lisse sur un corps algébriquement clos)",
+ "move": "Select maximal members of a class closed under adjoining compatible normal subobjects so they correspond under the quotient.",
+ "guiding_question": "Which maximal subobjects are unaffected by passing to a quotient by an inevitable normal part of the ambient object?",
+ "situation": "Over an algebraically closed field, one studies smooth algebraic groups G that need not be affine. In the basic case GL_n, the upper triangular invertible matrices form a subgroup that stabilizes a complete flag, and this is the model one wants to generalize. The goal is to prove that subgroups of this kind are all conjugate, that the space of cosets they define is projective, and that every element of a connected group lies in one of them. These results are established for affine groups, where the classical proof works. For a general smooth group, however, there may be a central abelian component that the argument does not control, so the affine proof does not apply directly. What is missing is a characterization of these subgroups that is stable under passing to a quotient by a central part, so that one can reduce to the affine case. One needs to identify a notion P that carries the conjugacy and projectivity statements through such reductions, and to check that P is preserved when the ambient group is replaced by its quotient.",
+ "forbidden_terms": [
+  "Borel subgroup",
+  "sous-groupe de Borel",
+  "Borel",
+  "solvable",
+  "résoluble",
+  "maximal"
+ ],
+ "reference": "A Borel subgroup of a smooth algebraic group G over an algebraically closed field is a smooth algebraic subgroup that is connected and solvable, and that is maximal among subgroups with these three properties. Maximality is taken with respect to inclusion among such subgroups of G.",
+ "examples": [
+  "The upper triangular invertible 2x2 matrices in GL_2, which fix a line in the standard plane.",
+  "The upper triangular matrices of determinant 1 in SL_3.",
+  "The image in PGL_2 of the upper triangular invertible matrices in GL_2.",
+  "The upper triangular invertible matrices in GL_n, the stabilizer of a complete flag."
+ ],
+ "nonexamples": [
+  "The diagonal torus of GL_2, which is connected and solvable but lies inside the upper triangular group.",
+  "The unipotent upper triangular matrices with 1s on the diagonal in GL_2, which are contained in a larger connected solvable subgroup.",
+  "The whole group GL_2, which is connected but not solvable."
+ ],
+ "old_notion": "Borel's original formulation for affine groups only, where the affine hypothesis is required and no quotient reduction is available.",
+ "leak": []
+}

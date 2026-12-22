@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIII_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 198,
+ "term": "points réguliers de G(k)",
+ "move": "Define the generic elements as those over which the solution map is an isomorphism, so that openness is built in and pointwise criteria become theorems.",
+ "guiding_question": "Over which objects is the auxiliary structure unique, and is that uniqueness locus open and detected by a numerical invariant?",
+ "situation": "Let G be a smooth connected group over an algebraically closed field k, not necessarily affine, and let H be a closed subgroup of G with normalizer N. Consider the map ψ from the twisted product G ×^N C to G, where C is a closed subscheme of H. For affine groups there is an older picture in which certain elements of G(k) are singled out by their position relative to conjugates of H, and the set of such elements is described by a geometric condition. A model example is GL_n: a matrix with n distinct eigenvalues lies in exactly one maximal torus, so its fibre under ψ is a single point. The goal is to show that ψ is birational and to describe the set of elements with single-point fibres by a numerical invariant, namely the multiplicity of the eigenvalue 1 of the adjoint action Ad(g) on the Lie algebra. The earlier argument that this set is open is not valid as stated. What is missing is a notion P of elements of G(k) that is open by construction, applies to non-affine groups, and is equivalent to pointwise conditions that can be checked directly.",
+ "forbidden_terms": [
+  "regular point",
+  "regular points",
+  "points réguliers",
+  "regular",
+  "réguliers",
+  "regular locus"
+ ],
+ "reference": "Let U be the largest open subset of G over which ψ induces an isomorphism onto its image. The points of G(k) lying in U(k) are called the regular points of G(k). Equivalently, g in G(k) is regular when it lies in exactly one conjugate of H.",
+ "examples": [
+  "In GL_3(k), the diagonal matrix diag(1, 2, 3).",
+  "In GL_2(k), the matrix [[1, 1], [0, 2]], which has distinct eigenvalues 1 and 2.",
+  "In SL_2(k), the element diag(t, t^{-1}) with t not equal to ±1."
+ ],
+ "nonexamples": [
+  "In GL_2(k), the identity matrix, which lies in every maximal torus.",
+  "In GL_2(k), the unipotent matrix [[1, 1], [0, 1]], which is not semisimple and lies in no maximal torus.",
+  "In SL_2(k), the central element -I, which lies in every maximal torus."
+ ],
+ "old_notion": "The points of U(k) for affine G in BIBLE 7, whose proof of openness was wrong.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_25#11",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 462,
+ "term": "algèbre infinitésimale U(G)",
+ "move": "Transport a binary operation to local probes concentrated at a distinguished point.",
+ "guiding_question": "Can a global multiplication induce an algebra on local measurements at a distinguished point?",
+ "situation": "Consider a group scheme G over a base S, with its unit section ε_G. One wants a structure that captures all the infinitesimal information of G near the identity, in a form that records not only first-order (tangent) data but all higher-order local behaviour concentrated at the identity, and that connects this to the operators on G which commute with translation by G. A tangent Lie algebra alone is insufficient: it retains first-order data only and does not collect the higher-order distributions supported at the identity section. The natural objects to examine are the deviations of the identity section, that is, local measurements of how sections of G differ from ε_G at finite order. The group multiplication of G provides a way to combine two such deviations into a new one, so the question is what algebraic structure arises from this combination, and whether it is associative with a unit, and how it governs invariant differential operators. The desired construction should be functorial in S and should package the local data at the identity into a single algebra with a multiplicative structure induced globally from G. A key difficulty is that the local measurements live over the identity alone, while the multiplication is a global map, so one must check that the induced operation on local data is well defined and compatible with the base. The missing ingredient is a notion P that turns the multiplication of G into an algebra on these identity-local measurements.",
+ "forbidden_terms": [
+  "U(G)",
+  "infinitesimal algebra",
+  "algèbre infinitésimale",
+  "S-deviation",
+  "déviation",
+  "deviation",
+  "Γ(O_S)"
+ ],
+ "reference": "For a group scheme G over S with unit section ε_G, U(G) is the Γ(O_S)-module of S-deviations of ε_G (the sections of G-invariant local data measuring deviation from the identity). It is a Γ(O_S)-algebra under the product d·e obtained by pushing the section d×e: S → G×_S G forward through the multiplication m: G×_S G → G.",
+ "examples": [
+  "G = G_a over S, where U(G) is the algebra of divided-power-style deviations at the origin, matching the distributions at 0 on the additive group.",
+  "G = the constant group scheme S×H for a finite group H, where U(G) reduces to the group algebra-type structure on deviations at the identity.",
+  "G = G_m over a field, where U(G) is the algebra of higher-order local deviations of the multiplicative group at 1.",
+  "G a smooth affine group scheme over a field of characteristic zero, where U(G) is identified with the universal enveloping algebra of the Lie algebra of G."
+ ],
+ "nonexamples": [
+  "The tangent Lie algebra Lie(G) alone: it captures only first-order deviations and is not an algebra under the group multiplication.",
+  "The ring of global regular functions O(G): it records the whole group, not local data supported at the identity section.",
+  "The coordinate ring of the identity section Γ(O_S) itself: it is the base of the structure, with no higher-order deviation data."
+ ],
+ "old_notion": "The tangent Lie algebra of G, which retains only first-order infinitesimal data at the identity.",
+ "leak": []
+}

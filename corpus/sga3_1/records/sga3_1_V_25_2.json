@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_25#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 455,
+ "term": "S-déviation (of u)",
+ "move": "Replace a uniform global bound by a locally valid bound.",
+ "guiding_question": "Can a global constraint be imposed locally while retaining the desired construction?",
+ "situation": "Consider a morphism of geometric spaces Y → X lying over a base S, together with a linear map from functions on X to the pushforward of functions on Y, compatible with the structure over S. The familiar examples are differential operators acting on functions over a space that is not compact. On a noncompact space, a single global bound on the complexity of such an operator is too restrictive: operators that are well behaved near each point can have complexity that grows without limit across the whole space. The goal is to organize these maps into a sheaf, so that one can compute locally, restrict to smaller neighbourhoods, and compose such maps while keeping control of the calculations. What is missing is a notion P: a condition on such a map that is local, stable under restriction and composition, satisfied by the operators of interest, and reducing to a global bound when the space is quasi-compact. Identify the notion P that makes the sheaf construction work.",
+ "forbidden_terms": [
+  "S-deviation",
+  "S-déviation",
+  "deviation",
+  "déviation",
+  "finite order",
+  "order"
+ ],
+ "reference": "A p^{-1}(O_S)-linear map d: O_X → u_*(O_Y) is an S-deviation of u if, for every point y of Y, there exist open neighbourhoods U of u(y) in X and V of y in Y with u(V) ⊆ U such that the restriction of d to U and V is an S-deviation of some finite order n. Thus the bound on the order is required only locally, and the order may vary from point to point.",
+ "examples": [
+  "The zero map O_X → u_*(O_Y), which is an S-deviation of every finite order.",
+  "A first-order differential operator from O_X to u_*(O_Y), linear over p^{-1}(O_S), restricted to small open sets.",
+  "Any p^{-1}(O_S)-linear map that is of finite order on a quasi-compact X, since finitely many neighbourhoods cover and a maximum order can be taken.",
+  "A composite of two linear maps each of locally finite order, restricted to suitable small open neighbourhoods."
+ ],
+ "nonexamples": [
+  "An additive map O_X → u_*(O_Y) that is not linear over p^{-1}(O_S).",
+  "A differential operator on a noncompact space whose order is unbounded on every neighbourhood of some point."
+ ],
+ "old_notion": "A single global bound on the order of the map over the whole space, which is too restrictive without quasi-compactness.",
+ "leak": []
+}

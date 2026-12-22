@@ -1,0 +1,35 @@
+{
+ "id": "ega3_1_0_09#3",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 67,
+ "term": "système projectif strict",
+ "move": "Isolate the normal form in which every approximation extends, and reduce the stable general case to it by passing to its core.",
+ "guiding_question": "Can I replace my system by an equivalent one in which every partial solution extends one step further?",
+ "situation": "Consider a sequence of abelian groups A_0 <- A_1 <- A_2 <- ..., indexed by the natural numbers, with a map from each term to the one before it. A basic family of examples comes from the quotients M/I^{k+1}M of a module M over a ring with an ideal I, and from the restrictions of a sheaf to successive infinitesimal neighbourhoods of a subspace. In these examples the layers I^kM/I^{k+1}M, or the successive kernels, form a graded object that seems to govern the whole tower. One would like to use this graded object to describe the limit of the tower and to derive finiteness statements from it. The difficulty is that a general tower of this kind does not behave uniformly. At some stage an element can be a partial solution that never extends to a compatible family further up, so the layers change from one level to the next and carry information that does not reflect the limit. Some towers avoid this defect and others do not, and nothing in the present setup singles out the good ones. I am trying to isolate a notion P, satisfied by towers whose layers are independent of the level, such that the associated graded object is well defined for towers with P. I also want to replace a general tower by one with P without changing its limit. What is missing is a precise condition P, checkable on the maps themselves, that holds for the reduction towers.",
+ "forbidden_terms": [
+  "système projectif strict",
+  "strict projective system",
+  "projective system",
+  "strict",
+  "épimorphismes",
+  "epimorphisms",
+  "surjective",
+  "surjection"
+ ],
+ "reference": "A projective system (A_n, u_n) is strict if each transition morphism u_n: A_{n+1} -> A_n is an epimorphism. For abelian groups, this means that every u_n is surjective.",
+ "examples": [
+  "Reductions M/I^{k+1}M of a finitely generated module M over a Noetherian ring with ideal I: each reduction map is surjective.",
+  "The tower Z/p^{n+1}Z -> Z/p^nZ of reduction maps for a prime p.",
+  "The restrictions of a sheaf of rings O_X to successive infinitesimal neighbourhoods of a closed subscheme.",
+  "A constant tower of a fixed abelian group G with identity transition maps."
+ ],
+ "nonexamples": [
+  "The tower Z <- Z <- Z ... with each transition map multiplication by p: the maps are injective but not surjective.",
+  "The tower p^nZ with inclusions p^{n+1}Z -> p^nZ as transition maps: the inclusions are not surjective.",
+  "A tower of groups Z/p with zero transition maps: the zero map is not surjective unless the target is zero."
+ ],
+ "old_notion": "",
+ "leak": []
+}

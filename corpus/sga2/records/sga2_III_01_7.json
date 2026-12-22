@@ -1,0 +1,32 @@
+{
+ "id": "sga2_III_01#7",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_III",
+ "page": 32,
+ "term": "I-profondeur profI M",
+ "move": "Promote a choice-free characterization to the definition, so that the former definition becomes a theorem under finiteness hypotheses.",
+ "guiding_question": "Which equivalent form of my invariant mentions no choices and survives when the finiteness hypotheses are removed?",
+ "situation": "Let A be a commutative ring, I an ideal of A, and M an A-module. The closed set V(I) of the spectrum is a subset Y along which one wants to understand how far M is invisible. In the simplest setting, A is a Noetherian local ring with maximal ideal I and M is a finite module. There, a well-studied integer already measures how far M is from being trivial near the closed point. For regular and Cohen–Macaulay rings this integer coincides with the dimension. The goal is to attach an invariant to the pair (M, V(I)) that controls vanishing of cohomology with supports in Y, and later to prove Lefschetz-type and finiteness theorems. The obstacle is that the familiar integer is tied to a choice of elements, and such choices do not exist in general. For arbitrary closed sets and non-finite modules there is no canonical sequence to count. What is needed is a notion P, attached to (M, V(I)) and free of any choices, which agrees with the familiar integer in the local finite case and remains meaningful when the finiteness hypotheses are dropped.",
+ "forbidden_terms": [
+  "I-profondeur",
+  "profI",
+  "I-depth",
+  "depth",
+  "profondeur",
+  "Ext"
+ ],
+ "reference": "For a commutative ring A, an ideal I of A and an A-module M, the I-depth profI M is the supremum in N ∪ {+∞} of the integers n such that Ext^i_A(N, M) = 0 for all i < n and all finitely generated A-modules N annihilated by a power of I. Equivalently, it is the least n for which some Ext^n_A(N, M) is nonzero, with the convention that it is +∞ when no such n exists.",
+ "examples": [
+  "A = k[x], I = (x), M = k[x]: profI M = 1, since Hom(N, M) vanishes for torsion N but Ext^1(k, M) is nonzero.",
+  "A = k[x, y], I = (x, y), M = A: profI M = 2, matching the dimension of this regular local ring.",
+  "A any ring, I any ideal, M = 0: profI M = +∞, since every Ext group of the zero module vanishes.",
+  "A = k a field, I = 0, M = k: profI M = 0, since Hom(k, k) is nonzero."
+ ],
+ "nonexamples": [
+  "A = k[x], I = (x), M = k: profI M = 0, so the value is not at least 1 even though M is a finite module.",
+  "A = k[x], I = (0), M = k[x]: profI M = 0, even though M is torsion-free, because N = M itself has nonzero Hom(N, M)."
+ ],
+ "old_notion": "The classical depth of a finite module over a Noetherian local ring, defined as the length of a maximal regular sequence in the maximal ideal, which depends on choices of elements and applies only in that setting.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_11#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 83,
+ "term": "biéquidimensionnel (anneau noethérien)",
+ "move": "Combine complementary uniformity conditions to control a chain invariant.",
+ "guiding_question": "Which combination of local uniformity conditions forces global dimensional consistency?",
+ "situation": "Consider a noetherian ring A whose spectrum is a finite-dimensional scheme. Affine n-space over a field is the model case: there, the dimensions of primes and the codimensions of points fit together as the naive count predicts. For a general noetherian ring, the Krull dimension of A is the supremum of lengths of chains of primes, while codimensions of points are computed locally, so the two can disagree in ways that are hard to see from any single point. Local data at closed points do not by themselves determine the global dimension of A. The goal is to isolate a notion P of such a ring under which the dimension of each irreducible component, the codimension of each point, and the lengths of chains connecting them are linked by one global formula. That would let the dimension of an irreducible scheme locally of finite type over a field be read off from its local structure. What is missing is a condition P on A that makes these local-to-global dimension counts consistent. Propose the notion P.",
+ "forbidden_terms": [
+  "biéquidimensionnel",
+  "biequidimensional",
+  "biequidimensionality",
+  "équidimensionnel",
+  "equidimensional",
+  "equicodimensional",
+  "caténaire",
+  "catenary"
+ ],
+ "reference": "A noetherian ring A is biequidimensional if A has finite Krull dimension, A is catenary, and A is both equidimensional and equicodimensional. Equidimensional means every minimal prime p satisfies dim(A/p) = dim A, and equicodimensional means every maximal ideal m satisfies ht(m) = dim A.",
+ "examples": [
+  "k[x] for a field k: a noetherian domain of dimension 1 with all maximal ideals of height 1.",
+  "k[x,y]: the polynomial ring in two variables over a field, catenary with all maximal ideals of height 2.",
+  "Z[x]: finitely generated over Z, catenary, with all minimal primes giving quotients of dimension 2.",
+  "k[x,y]/(xy): two lines meeting at a point, with both components of dimension 1."
+ ],
+ "nonexamples": [
+  "k[x] x k[x,y]: a product whose factors have dimensions 1 and 2, so the minimal primes give quotients of different dimensions.",
+  "k[x,y,z]/(xz,yz): a plane and a line meeting at a point, which is not equidimensional.",
+  "Nagata's example: a noetherian domain of finite dimension that is not catenary."
+ ],
+ "old_notion": "Equidimensional (Ferrand): every minimal prime p satisfies dim(A/p) = dim A, without the catenarity and codimension conditions.",
+ "leak": []
+}

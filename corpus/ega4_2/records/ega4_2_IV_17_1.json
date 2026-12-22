@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_17#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~4",
+ "page": 130,
+ "term": "anneau normal",
+ "move": "Define a global property by requiring its local form at every point.",
+ "guiding_question": "Can a domain-specific property be extended by testing it locally?",
+ "situation": "Consider commutative rings whose spectra are geometric spaces studied through their affine pieces. For the classical affine case, one has a well-understood class of domains, studied through their fraction fields and through how elements of the fraction field behave under algebraic equations. The model example is the polynomial ring in one variable over a field, which belongs to this class. The goal is to build a notion P that applies to arbitrary commutative rings, including rings with several disconnected components such as a finite product of fields, and that can be verified one prime ideal at a time while still recovering the classical domain case. The difficulty is that requiring the ring itself to be a domain excludes products, so the classical property does not extend directly. One would like to show that a noetherian ring with notion P decomposes as a finite product of rings from the classical class. What is missing is a formulation of P that is checked prime by prime and that is compatible with products of such rings.",
+ "forbidden_terms": [
+  "normal",
+  "normal ring",
+  "anneau normal",
+  "normal scheme",
+  "integrally closed",
+  "intégralement clos",
+  "integral domain",
+  "intègre"
+ ],
+ "reference": "A commutative ring A is normal if, for every prime ideal p of A, the localization A_p is an integral domain that is integrally closed in its field of fractions. Equivalently, Spec(A) is a normal scheme. Because the condition is checked at each prime, rings with several components are allowed, and a finite product of normal domains is normal.",
+ "examples": [
+  "A field k, whose only prime ideal is zero and whose localization at zero is k itself.",
+  "The integers Z, whose localizations at primes are integrally closed domains.",
+  "The polynomial ring k[x, y] in two variables over a field k.",
+  "The product Z × Z, a product of two normal domains, whose local rings are those of Z."
+ ],
+ "nonexamples": [
+  "k[x, y]/(xy), two crossing lines; its local ring at the origin is not a domain.",
+  "Z[√-3]; its localization at the prime (2, 1+√-3) is a domain that is not integrally closed.",
+  "k[t^2, t^3], the cusp; its local ring at the origin is a domain that is not integrally closed."
+ ],
+ "old_notion": "An integrally closed integral domain, which requires the whole ring to be a domain and so excludes products of such rings.",
+ "leak": []
+}

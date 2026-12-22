@@ -1,0 +1,33 @@
+{
+ "id": "sga2_I_01#4",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_I",
+ "page": 14,
+ "term": "ΓZ(F) as a sheaf on X",
+ "move": "Promote a global invariant to a local one by letting the ambient open set vary.",
+ "guiding_question": "Does my global invariant make sense on every piece compatibly, and what do I gain by treating it as a field of local data followed by a gluing step?",
+ "situation": "Let X be a topological space, F a sheaf of abelian groups on X, and Z a subset of X. When Z is closed, the sections of F that are concentrated on Z form a subsheaf of F. When Z is open, the analogous construction is the direct image of the restriction of F, which receives a canonical map from F. These global groups are well understood, but they do not localise: one cannot compute them on small opens and glue the results. Questions about depth or coherence along Z are local in nature, so one needs a sheaf-valued version of the invariant whose derived functors can be computed on opens and then related to the global groups. A natural candidate is a notion P: an assignment on open sets of X that is compatible with restriction, satisfies gluing, and at each open U is built from F and Z restricted to U. What is missing is a precise construction of such an assignment as a sheaf, a proof that it recovers the global group when U = X, and an account of how its derived sheaves feed a local-to-global spectral sequence. Given (X, Z, F), determine which sheaf on X is the correct local replacement for the global group.",
+ "forbidden_terms": [
+  "Γ_Z",
+  "ΓZ(F)",
+  "supported",
+  "support",
+  "local cohomology",
+  "faisceau Γ_Z"
+ ],
+ "reference": "For a topological space X, a subset Z ⊆ X, and a sheaf of abelian groups F on X, the sheaf Γ_Z(F) assigns to each open U ⊆ X the group Γ_{U∩Z}(F|U) = {s ∈ F(U) : supp(s) ⊆ U∩Z}, with restriction maps induced from F. The assignment is compatible with restriction and satisfies gluing, so it is a sheaf on X. Its global sections recover the group of sections of F with support in Z.",
+ "examples": [
+  "X = ℝ, Z = X, F any sheaf: Γ_Z(F) = F, since every section is supported in X.",
+  "X = ℝ, Z = {0} closed, F the constant sheaf ℤ: Γ_Z(F) is the skyscraper sheaf at 0 with value ℤ.",
+  "X any space, Z = ∅, F any sheaf: Γ_Z(F) is the zero sheaf.",
+  "X = ℝ, Z = {0} closed, F the sheaf of continuous real functions: Γ_Z(F) is the zero sheaf, since a continuous function vanishing off {0} is zero."
+ ],
+ "nonexamples": [
+  "The global group Γ_Z(X, F) for Z ≠ X: a single abelian group, not a sheaf on X, so it fails to be sheafified data.",
+  "The restriction F|Z: a sheaf on the subspace Z rather than a sheaf on X, and it does not carry the sections with the required property on each open U.",
+  "F itself, for a closed Z ≠ X and F the constant sheaf ℤ on X: it contains sections not concentrated on Z, so it is strictly larger than the sheaf in question."
+ ],
+ "old_notion": "The global group of sections of F concentrated on Z, a single abelian group rather than a sheaf on X.",
+ "leak": []
+}

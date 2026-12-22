@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_06#8",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 151,
+ "term": "foncteur image réciproque f*",
+ "move": "Represent a family of universal mapping functors and use uniqueness of representation to induce functoriality.",
+ "guiding_question": "How can choices of universal objects be made functorial with controlled ambiguity?",
+ "situation": "Let ℰ be a base category and ℱ → ℰ a prefibred category, with fibres ℱ_η over the objects η of ℰ. Given an arrow f: ξ → η of the base, one wants to transport objects lying over η to objects lying over ξ, compatibly with composition of arrows. The model example is familiar: for a map of spaces, a sheaf over the target can be moved to the source up to canonical isomorphism. In the present setting, for each object Y over η one can already choose an object X over ξ with an arrow X → Y lying over f, and these choices can be made to behave like a representing family in the source variable. What is missing is a notion P attached to such arrows that singles out the choices which are determined up to unique isomorphism. Once a notion P is available for every arrow, the goal is to assemble the individual transports into one functor between the fibres, with canonical comparison isomorphisms for composites of arrows. The obstacle is that individual choices of objects and arrows do not yet exhibit any functor at all, and the comparisons must be shown to be coherent. One must also check that the resulting functor determines the original data in the reverse direction, so the construction is faithful to the prefibred structure.",
+ "forbidden_terms": [
+  "image réciproque",
+  "foncteur image réciproque",
+  "pullback functor",
+  "pullback",
+  "change-of-base",
+  "cartesian",
+  "f*"
+ ],
+ "reference": "For f: ξ → η in the base, the inverse image functor f*: ℱ_η → ℱ_ξ is the functor, determined up to unique isomorphism, that sends an object Y over η to the source of a cartesian arrow over f with target Y, i.e. an object representing the functor Z ↦ Hom_f(Z, Y) on objects over ξ. Its determination up to unique isomorphism is what makes the assignment functorial and yields canonical comparison isomorphisms for composites of arrows.",
+ "examples": [
+  "Sheaves of sets on a space Y, transported to a space X along a continuous map f: X → Y by inverse image of sheaves.",
+  "Presheaves on a category C, transported along a functor u: D → C by restriction.",
+  "Quasi-coherent modules on schemes, transported along a morphism f by O_X ⊗ f^{-1}(−).",
+  "Vector bundles over spaces, transported along a continuous map by pulling back the bundle."
+ ],
+ "nonexamples": [
+  "Direct image f_* of sheaves, which runs from the source fibre to the target fibre, the wrong direction.",
+  "An arbitrary choice of one lift per object with no functoriality imposed, so composites need not compare canonically."
+ ],
+ "old_notion": "A cleavage: a chosen cartesian lift for every arrow, with composition coherence imposed by hand rather than produced from universality.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXIV_02#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 229,
+ "term": "Dyn(G)",
+ "move": "Identify diagrams through the canonical transport maps and descend the result.",
+ "guiding_question": "How can choice-dependent descriptions produce a canonical invariant?",
+ "situation": "Let G be a reductive group over a base S, and consider the classical case of the split special linear group SL_n. For this group, any two choices of a certain auxiliary structure are conjugate under an inner automorphism, and they produce the same unlabelled diagram of type A_{n-1}. The aim is to attach a diagram-type object to an arbitrary reductive group G, not only to split ones, in a way that does not depend on any choice of auxiliary structure. Such an object should be functorial, stable under base change, and unaffected by inner automorphisms. The difficulty is that a choice of auxiliary structure is not available globally: over a general G one cannot pick one, so any description that uses a choice must be shown to be independent of it. One needs a notion P that identifies all the choice-dependent diagrams canonically, so that they glue into a single invariant. Does such a notion P exist, and what conditions on the choices make the identification well defined?",
+ "forbidden_terms": [
+  "Dyn(G)",
+  "Dynkin scheme",
+  "schéma de Dynkin",
+  "Dynkin",
+  "pinning",
+  "inductive limit",
+  "limite inductive",
+  "étale descent"
+ ],
+ "reference": "For a split reductive group G over S, the object is the constant scheme of diagrams obtained as the inductive limit, over all pinnings E of G, of the Dynkin schemes attached to the E, where the transition maps are the inner automorphisms carrying one pinning to another. For a general G it is defined by étale descent from split forms.",
+ "examples": [
+  "SL_n over a field: the constant scheme with fibre the unlabelled A_{n-1} diagram.",
+  "A split reductive group G: the constant scheme is determined by the root system of G, independent of the chosen pinning.",
+  "A non-split inner form of SL_n: obtained by étale descent from the split form, with fibre the A_{n-1} diagram.",
+  "The quasi-split unitary group SU_3: the descended scheme is the A_2 diagram with a nontrivial Galois action."
+ ],
+ "nonexamples": [
+  "The additive group G_a: it is not reductive and has no root system, so no diagram arises.",
+  "SL_n with one fixed auxiliary choice, used without showing independence of the choice: it labels a diagram but is not a canonical invariant.",
+  "The Weyl group of SL_n: it is a group, not a diagram-type object, so it cannot carry the required structure."
+ ],
+ "old_notion": "A diagram attached to one chosen auxiliary structure, with no canonical identification of the choice-dependent diagrams.",
+ "leak": []
+}

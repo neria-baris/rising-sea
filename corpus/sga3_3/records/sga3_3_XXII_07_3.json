@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_07#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~2",
+ "page": "166",
+ "term": "sous-groupe critique",
+ "move": "Select the fixed points of taking the centralizer of the radical.",
+ "guiding_question": "Which objects are fixed by a natural closure operation?",
+ "situation": "Let G be a reductive linear algebraic group over an algebraically closed field, and let H be a reductive subgroup of G of type (R). Reductive subgroups that contain a torus arise constantly, and one would like to recover them from simpler data attached to them. In GL_n, a block diagonal Levi subgroup is determined by a torus acting by distinct scalars on its blocks: the elements that commute with that torus form exactly the Levi. For a general reductive subgroup containing a torus, however, this recovery can fail, since the subgroup may be strictly smaller than the group of elements commuting with its torus. One studies a natural closure operation that sends a subgroup to a larger group built from its central directions, and asks which subgroups are fixed by it. The goal is to introduce a notion P that singles out exactly the subgroups unchanged by this closure, and to show that among P-overgroups the closure is minimal. What is missing is an intrinsic criterion, stated in terms of H alone, that characterizes these fixed subgroups and yields the inverse correspondence with suitable tori.",
+ "forbidden_terms": [
+  "critical",
+  "critique",
+  "critical subgroup",
+  "sous-groupe critique",
+  "radical",
+  "centralisateur"
+ ],
+ "reference": "A reductive subgroup H of type (R) of G is critical if H equals the centralizer in G of its radical, that is, H = C_G(rad H). Equivalently, H is the full subgroup of G commuting with the radical of H.",
+ "examples": [
+  "GL_n itself: its radical is the scalar torus, whose centralizer in GL_n is all of GL_n.",
+  "A block diagonal Levi subgroup GL_{n1} x GL_{n2} of GL_n: its radical is the central torus of scalars on the blocks, and its centralizer is the Levi itself.",
+  "A maximal torus T of GL_n: T is its own radical and is centralized exactly by T.",
+  "A Levi subgroup GL_2 x GL_1 of GL_3, as a block diagonal subgroup with distinct central scalars on its blocks."
+ ],
+ "nonexamples": [
+  "SL_2 inside GL_2: its radical is trivial, so its centralizer is all of GL_2, which is strictly larger.",
+  "The scalar subgroup G_m of GL_n: its radical is itself, but its centralizer is all of GL_n.",
+  "SL_2 x GL_1 inside GL_3: the centralizer of its radical is GL_2 x GL_1, which is strictly larger than the subgroup."
+ ],
+ "old_notion": "",
+ "leak": []
+}

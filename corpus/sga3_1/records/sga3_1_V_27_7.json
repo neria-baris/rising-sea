@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_27#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 476,
+ "term": "morphisme de Frobenius relatif Fr(X/S)",
+ "move": "Factor an operation through a transformed target to respect the ambient base.",
+ "guiding_question": "Can a natural but base-changing operation be factored into a base-preserving map?",
+ "situation": "Let S be a scheme of characteristic p and let X be an S-scheme. The natural p-th power operation on local sections of X is an endomorphism of the underlying space, but it lies over a different base map than the structure morphism, so in general it does not respect the given base. Consider the additive group G over S, where a test section x is sent to x^p. This operation is natural and clearly defined, yet it cannot be treated as a morphism over S without further care. One wants to study the kernels of such operations as subgroup functors that remain well behaved under arbitrary change of base S' → S. What is missing is a notion P that takes the natural operation on X and produces a morphism lying over S itself, so that the result can be composed, iterated, and tested against group structures. The task is to propose P, justify that it remains base-preserving after base change, and identify the kernel it produces in the additive group case.",
+ "forbidden_terms": [
+  "relative Frobenius",
+  "Frobenius morphism",
+  "morphisme de Frobenius relatif",
+  "Frobenius",
+  "absolute Frobenius",
+  "Fr(X/S)"
+ ],
+ "reference": "Let S have characteristic p, let X be an S-scheme, and let X(p/S) = X ×_{S, F_S} S be the base change of X along the absolute Frobenius F_S of S, with projection pr_X: X(p/S) → X. The relative Frobenius Fr(X/S): X → X(p/S) is the unique S-morphism satisfying fr_X = pr_X ∘ Fr(X/S), where fr_X is the absolute Frobenius of X.",
+ "examples": [
+  "The affine line over S = Spec F_p, where the coordinate t is sent to t^p.",
+  "The additive group G_a over an F_p-scheme S, where a section x is sent to x^p.",
+  "Spec of a finite étale S-algebra, where the map is an isomorphism.",
+  "A smooth curve over the finite field F_q, relative to Spec F_q."
+ ],
+ "nonexamples": [
+  "The absolute Frobenius of the affine line over S, which is not an S-morphism because it sends the coordinate s to s^p.",
+  "A scheme over Q, where p is not nilpotent and the characteristic-p construction does not apply."
+ ],
+ "old_notion": "The absolute Frobenius fr_X: X → X, which is a morphism over the Frobenius of the base rather than over S itself.",
+ "leak": []
+}

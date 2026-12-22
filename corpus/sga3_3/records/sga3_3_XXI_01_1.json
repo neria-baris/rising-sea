@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXI_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 65,
+ "term": "donnée radicielle",
+ "move": "Extract a self-dual discrete invariant retaining both the integral coordinates and the symmetry operations that act on them.",
+ "guiding_question": "Which discrete structure preserves both sides of the duality and the integral information that determines different realizations of the same symmetry geometry?",
+ "situation": "Consider the general linear group GL_n with its diagonal torus. Its characters form a lattice M isomorphic to Z^n, and its cocharacters form a dual lattice M*. A parameter sent to the diagonal entries t and t^{-1} gives a cocharacter attached to each pair of coordinates. Swapping two coordinates acts compatibly on characters and on cocharacters, and the two actions are linked by a natural pairing. Over an arbitrary base, one wants to classify reductive group schemes by this symmetry data before choosing any real scalar product or any particular algebraic group. The difficulty is that a configuration of vectors in a real space forgets the integral lattices involved. For example, SL_2 and PGL_2 have identical rank-one geometry in a real vector space, yet their character lattices and central isogenies differ. The problem is to identify a notion P: an integral structure on the pair of lattices that keeps the paired symmetries on both sides and distinguishes these realizations. Such a notion would then yield a positive form on the span and allow morphisms and isogenies to be analyzed as lattice maps.",
+ "forbidden_terms": [
+  "donnée radicielle",
+  "radicielle",
+  "radicial datum",
+  "radicial",
+  "root datum",
+  "roots",
+  "coroots",
+  "reflection"
+ ],
+ "reference": "A radicial datum in (M, M*) is a pair (R, R*) of finite subsets of M and M*, together with a map alpha to alpha* from R to M*, such that for each alpha in R the map s_alpha(x) = x - <x, alpha*> alpha sends R to itself and <alpha, alpha*> = 2, and the analogous conditions hold for R* with the roles of M and M* exchanged. The elements of R are called roots and those of R* coroots.",
+ "examples": [
+  "GL_2 with diagonal torus: M = Z^2, M* = Z^2, R = {e_1 - e_2}, R* = {e_1* - e_2*}, pairing 2.",
+  "SL_2 with diagonal torus: M = Z alpha, M* = Z alpha*, R = {plus or minus alpha}, R* = {plus or minus alpha*}, pairing 2.",
+  "PGL_2 with diagonal torus: M = Z alpha as the root lattice, with M* containing alpha* as twice a generator, pairing 2.",
+  "The root configuration of type A_2 with its root and coroot lattices, with alpha* paired to each root by 2."
+ ],
+ "nonexamples": [
+  "A finite set of vectors in a real space stable under the swaps, with no integral lattices attached.",
+  "A pair with R stable under the swaps but <alpha, alpha*> = 1 for some alpha, as in a rank-one datum with pairing 1.",
+  "A set R of two vectors in A_2 that is not stable under the swap of the corresponding coordinates."
+ ],
+ "old_notion": "A root configuration in a real vector space: a finite set of vectors stable under reflections, with no integral character or cocharacter lattices.",
+ "leak": []
+}

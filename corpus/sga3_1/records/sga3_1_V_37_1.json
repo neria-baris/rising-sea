@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_37#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 551,
+ "term": "formellement étale (k-algèbre topologique)",
+ "move": "Characterize rigidity by unique extension across infinitesimal changes.",
+ "guiding_question": "When does a solution lift uniquely through a small perturbation?",
+ "situation": "Consider a k-algebra A equipped with a topology, sitting over a base field k with its own topology. The guiding phenomenon is the rigidity of simple roots: a separable monic polynomial over a field has roots that persist and deform in a controlled way when its coefficients are perturbed by a small amount. One wishes to understand when this rigidity holds for A in a precise, intrinsic sense that can be tested against all test algebras of a given shape. Ordinary geometric point information, meaning the values of A at closed points of its spectrum, does not see the behaviour of thin infinitesimal thickenings, so it cannot decide the question. Establishing the property for quotients by separable polynomials would show that the model example qualifies, but no criterion currently detects it in general. Testing on arbitrary small thickenings, rather than on points alone, seems necessary. What is missing is a notion P that captures this rigidity under small perturbations for pseudocompact bases, and that is linked to the invertibility of a derivative.",
+ "forbidden_terms": [
+  "formally étale",
+  "formellement étale",
+  "formal étaleness",
+  "étale",
+  "lifting",
+  "nilpotent"
+ ],
+ "reference": "A topological k-algebra A is formally étale over k if, for every discrete topological k-algebra C, every nilpotent ideal J of C, and every continuous k-algebra morphism A → C/J, there exists a unique continuous k-algebra morphism A → C lifting it. The topologies are those given on k and A, or the discrete topologies in the discrete variant.",
+ "examples": [
+  "k itself, viewed as a k-algebra over the field k with discrete topology",
+  "L = k[x]/(P) with P a separable monic polynomial over the field k, discrete topology",
+  "a finite separable field extension L of k, viewed as a discrete k-algebra",
+  "a finite product k × k × … × k of copies of k, discrete topology"
+ ],
+ "nonexamples": [
+  "k[x]/(x²) over k: a non-reduced algebra where a lift of x can be changed by a nilpotent element",
+  "k[[t]] with the t-adic topology: lifts of t through k[ε]/(ε²) are not unique",
+  "k[x] with discrete topology: the image of x admits many different lifts through a nilpotent extension"
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_15#6",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 117,
+ "term": "fonctions symétriques élémentaires d'un endomorphisme",
+ "move": "Extract from a presentation-dependent object the universal polynomial invariants that do not depend on the presentation and commute with change of coefficients.",
+ "guiding_question": "Which quantities computed from a chosen representation are independent of it and compatible with change of scalars?",
+ "situation": "A researcher studies linear maps acting on a finitely generated module E over a commutative ring A, where E need not be free. Over a field, a matrix of an endomorphism yields quantities that record how the map acts: the trace and the determinant. In a finite field extension, the trace and norm of multiplication by an element also summarize that action. All of these are computed from a matrix relative to a chosen basis, so they are tied to a presentation. The goal is to build invariants of an endomorphism u of E that need no basis, that are preserved under every ring homomorphism A to B by base change, and that behave well under localization. Such invariants are needed to construct the norm of an algebra and to prove descent of invertible sheaves and affineness along finite maps. Matrix formulas do not apply directly, because E may have no basis at all. What is missing is a notion P that attaches to u a finite list of elements of A, determined by u alone, satisfying Cayley-Hamilton style identities and generating a finite module over A.",
+ "forbidden_terms": [
+  "elementary symmetric functions",
+  "fonctions symetriques elementaires",
+  "symmetric functions",
+  "fonctions symetriques",
+  "elementary symmetric",
+  "characteristic polynomial"
+ ],
+ "reference": "Let E be a free A-module of rank n and u an endomorphism of E. The elementary symmetric functions of u are the elements a_i(u) of A, for 1 <= i <= n, defined by det(T*1_E - u) = sum over i from 0 to n of (-1)^i a_i(u) T^(n-i), with a_0(u) = 1. Equivalently, they are the coefficients of the characteristic polynomial of u, and they do not depend on the choice of basis of E.",
+ "examples": [
+  "For u given by the 2x2 integer matrix [[a, b], [c, d]], one has a_1(u) = a + d and a_2(u) = ad - bc.",
+  "For u = diag(1, 2, 3) on Z^3, one has a_1(u) = 6, a_2(u) = 11, a_3(u) = 6.",
+  "For u = lambda times the identity on A^n, one has a_i(u) = binomial(n, i) lambda^i.",
+  "For u = multiplication by x on a field K(x) of degree 2 over a field K, the values a_1(u) and a_2(u) are the trace and norm of x."
+ ],
+ "nonexamples": [
+  "The (1,1) entry of the matrix of u in a fixed basis: it changes when the basis changes.",
+  "The sum of squares of the diagonal entries of the matrix of u: it depends on the basis and is not a coefficient of any polynomial attached to u.",
+  "The power sums tr(u^2) and tr(u^3): they are integer polynomials in the a_i(u), but they are not the a_i(u) themselves."
+ ],
+ "old_notion": "Invariants read off from the matrix of u in a fixed basis, such as the characteristic polynomial computed from that matrix, which is defined only for free modules and depends on the chosen basis.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga2_III_01#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_III",
+ "page": 29,
+ "term": "ensemble des idéaux premiers associés Ass M",
+ "move": "Extract the choice-independent invariant of a non-unique decomposition and define it directly by the existence of witnesses.",
+ "guiding_question": "What are the minimal witnesses of the obstructions in my object, and can I list them without choosing a decomposition?",
+ "situation": "Let A be a commutative noetherian ring and M a finitely generated A-module. One wants to know when an ideal I contains an element that acts injectively on M, which is the first step toward building regular sequences. In the coordinate ring k[x,y]/(x²,xy), the module has a line component and an embedded point. The support of M, the set of primes p with M_p nonzero, records the line but misses the point, even though the point still produces obstructions. Primary decompositions describe the obstructions, but they are not canonical: different choices of primary submodules give different data, so they cannot serve as the answer. The goal is a finite, intrinsic collection of primes attached to M, a notion P, that does not depend on choices and that controls which ideals contain an M-regular element. Once such a list is available, prime avoidance should turn 'I avoids every member of the list' into 'I contains an M-regular element'. What is missing is an intrinsic definition of P that is finite and captures exactly the obstructions visible in the decomposition.",
+ "forbidden_terms": [
+  "associated prime",
+  "associated primes",
+  "Ass",
+  "assassin",
+  "idéal premier associé",
+  "idéaux premiers associés",
+  "annihilator",
+  "annulateur"
+ ],
+ "reference": "Let A be a commutative ring and M an A-module. Ass M is the set of prime ideals p of A for which there exists a nonzero x in M with Ann(x) = p, where Ann(x) = {a in A : ax = 0}.",
+ "examples": [
+  "A = Z, M = Z: Ass M = {(0)}, since Ann(1) = 0.",
+  "A = Z, M = Z/6Z: Ass M = {(2), (3)}, witnessed by the classes of 3 and 2; the class of 1 has non-prime annihilator 6Z.",
+  "A = k[x,y], M = k[x,y]/(x²,xy): Ass M = {(x), (x,y)}, witnessed by the classes of y and x.",
+  "A = k[x], M = k[x]/(x(x-1)²): Ass M = {(x), (x-1)}, witnessed by the classes of (x-1)² and x(x-1)."
+ ],
+ "nonexamples": [
+  "A = Z, M = Z/4Z: the set of all annihilators of nonzero elements is {(2), (4)}, which contains the non-prime ideal (4).",
+  "A = k[x,y], M = k[x,y]/(x²,xy): the minimal primes over Ann M form {(x)}, which misses the embedded point (x,y)."
+ ],
+ "old_notion": "The support Supp M, the set of primes p with M_p nonzero, which sees only closed sets and cannot detect embedded components.",
+ "leak": []
+}

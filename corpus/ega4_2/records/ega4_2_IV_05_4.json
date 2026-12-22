@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_05#4",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 39,
+ "term": "décomposition irredondante d'un module",
+ "move": "Express a decomposition through a jointly injective family of elementary quotients.",
+ "guiding_question": "Can a decomposition be expressed by jointly faithful projections onto elementary pieces?",
+ "situation": "Let X be a scheme and F a coherent sheaf on X. Over a Noetherian ring A, the zero submodule of a module admits a classical splitting into pieces attached to its associated primes, and this affine picture is the model we want to globalize. The goal is to build, for F on X, a global family of simpler quotients of F that together recover F without choosing any affine coordinate ring. Working chart by chart is not enough: the local pieces produced on different affine opens need not agree, and a single chart may require many pieces. We need a way to package the local data so that F is recovered faithfully from the pieces, and so that the family can be tested for minimality. The missing ingredient is a notion P describing when a family of quotients of F, taken jointly, is faithful to F and cannot be shortened while keeping this property. Existence of such families is known under finiteness hypotheses, but it must be obtained through the global packaging rather than through a chart-wise argument. We want to determine which families of quotients qualify, which of them are minimal, and how the associated primes of the pieces control this minimality.",
+ "forbidden_terms": [
+  "irredundant decomposition",
+  "décomposition irredondante",
+  "irredundant",
+  "irredondant",
+  "reduced",
+  "decomposition"
+ ],
+ "reference": "An irredundant decomposition of a coherent module F is a family (Q_i)_{i in I} of irredundant quotients of F with locally finite supports such that the natural map F -> ⊕_i Q_i is injective. Here an irredundant quotient is one whose set of associated points is a single point, following the convention of the source. The decomposition is reduced if the associated point sets of the Q_i are pairwise distinct and no proper subfamily is still an irredundant decomposition of F.",
+ "examples": [
+  "Z/12 with the family (Z/4, Z/3): the natural map to Z/4 ⊕ Z/3 is an isomorphism, each quotient has one associated prime, and these primes are distinct, so it is reduced.",
+  "Z/36 with the family (Z/4, Z/9): the natural map to Z/4 ⊕ Z/9 is an isomorphism, so it is an irredundant decomposition, and it is reduced.",
+  "Z/8 with the one-element family (Z/8): Z/8 has the single associated prime (2), so the one-element family is an irredundant decomposition.",
+  "Z/4 with the family (Z/4, Z/4): the map to Z/4 ⊕ Z/4 is injective and supports are finite, so it is an irredundant decomposition, but not reduced because the associated primes coincide."
+ ],
+ "nonexamples": [
+  "Z with the family (Z/2, Z/3): the map Z -> Z/2 ⊕ Z/3 has kernel 6Z, so it is not injective.",
+  "Z/12 with the one-element family (Z/12): the associated primes (2) and (3) are two points, so the quotient is not irredundant.",
+  "Z/4 with the family (Z/2): the map Z/4 -> Z/2 is not injective."
+ ],
+ "old_notion": "Primary decomposition of a module over a Noetherian ring: a finite family of primary submodules with zero intersection; the irredundant version replaces primary pieces by quotients and works globally on sheaves.",
+ "leak": []
+}

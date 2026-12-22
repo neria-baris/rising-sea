@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_07#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 244,
+ "term": "fibré principal homogène sous H (localement trivial)",
+ "move": "Define a twisted form as anything that becomes the standard model after passing to a cover from a chosen class.",
+ "guiding_question": "Which objects look exactly like my standard model after a harmless change of viewpoint, and which changes of viewpoint do I count as harmless?",
+ "situation": "Let S be a base and H an S-group acting on an S-object X. Some such pairs look exactly like H itself once the base is changed suitably. Topological analogues are familiar: covering spaces with a group acting on them, whose quotient map admits local sections. Over an algebraic base, the Zariski topology is too coarse for this. The squaring map on the multiplicative group is a μ2-action on a space that has no Zariski-local section, yet after a finite étale base change it matches μ2 exactly. Many natural quotient maps G → G/H have H-orbit fibres but admit no such section. The aim is to isolate a notion P for pairs (X, H-action) that captures this resemblance, to show that P is detected by the quotient X/H being S, and to produce tests for P that can be checked in practice. What is missing is a precise choice of which covers count as admissible for the resemblance, and an argument that this choice is already forced by the object X itself.",
+ "forbidden_terms": [
+  "principal homogeneous bundle",
+  "fibré principal homogène",
+  "principal homogeneous",
+  "torsor",
+  "locally trivial",
+  "principal bundle"
+ ],
+ "reference": "An S-scheme X with an action of an S-group scheme H is a principal homogeneous bundle under H if there is a covering family {S_i → S} for the chosen topology such that each base change X ×_S S_i is isomorphic to H ×_S S_i as an H-scheme, with H acting by translation. The topology (Zariski, étale, fppf) is a parameter of the definition.",
+ "examples": [
+  "H ×_S S → S with H acting by translation on itself (the basic model).",
+  "Spec L → Spec K for a separable quadratic extension L/K, with Gal(L/K) acting by the nontrivial automorphism.",
+  "Isom(E, O^n) over S for a rank-n vector bundle E, with GL_n acting by precomposition.",
+  "The squaring map G_m → G_m, t ↦ t², with μ2 acting on the source by multiplication."
+ ],
+ "nonexamples": [
+  "The affine line A^1 with G_m acting by scaling: the origin is fixed, so orbit fibres are not all copies of G_m.",
+  "The constant scheme S ⊔ S with Z/2 acting trivially: each orbit is a single point, not a copy of Z/2."
+ ],
+ "old_notion": "Zariski-locally trivial principal homogeneous bundles, i.e. those admitting Zariski-local sections of the quotient map.",
+ "leak": []
+}

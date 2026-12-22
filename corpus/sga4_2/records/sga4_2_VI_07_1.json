@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_07#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 157,
+ "term": "morphisme de topos fibrés",
+ "move": "Require an inverse-image functor over the base restricting to geometric morphisms on fibres.",
+ "guiding_question": "How can fibrewise maps be assembled while retaining compatibility?",
+ "situation": "We have a family of geometric spaces indexed by the objects of a base category I, where each object carries its own category of sheaves, and transport functors along the arrows of I relate these categories. The model example is a single map between two such families over the same base, which induces compatible inverse images on the sheaf categories over each object and commutes with transport along every arrow. We want the correct notion of a map between two such families over the same base, one that respects the base and the geometric structure over each object. Over each object, a well-behaved notion of map between sheaf categories already exists, and one could choose such a map at every object independently. However, independently chosen maps need not commute with transport along the arrows of I, so the naive assembly fails to produce a coherent object over the base. What is missing is a notion P that, imposed on a collection of componentwise maps together with a single global functor on the base-indexed data, forces these choices to be compatible with transport while still supporting composition and a faithful assignment of images. Find the definition that supplies notion P.",
+ "forbidden_terms": [
+  "morphisme",
+  "morphism",
+  "topos fibrés",
+  "fibred topoi",
+  "fibered topoi",
+  "fibré",
+  "topos",
+  "morphism of topoi"
+ ],
+ "reference": "A morphism of fibred topoi from (F,p) to (G,q) over I is an I-functor m^*: G→F together with, for each object i of I, a right adjoint m_{i*}: F_i→G_i to the restriction m_i^*: G_i→F_i of m^*, such that the pair (m_i^*, m_{i*}) is a morphism of topoi from F_i to G_i. The global I-functor is what ties the componentwise morphisms together so that they are compatible with transport along arrows of I.",
+ "examples": [
+  "The identity map on any family over I, with the identity I-functor and identity componentwise data.",
+  "A constant family over I with one fixed geometric map applied at every object and identity transport.",
+  "The pullback of a family along a functor between base categories, with inverse images induced componentwise.",
+  "The componentwise inverse image of a geometric map of spaces, assembled through a global I-functor that commutes with transport."
+ ],
+ "nonexamples": [
+  "Independent geometric maps chosen on each component over I, where transport along arrows of I does not commute.",
+  "A global I-functor whose restriction over some object has no right adjoint, so no direct image exists there.",
+  "Componentwise geometric maps that are each valid but are not linked by any global I-functor."
+ ],
+ "old_notion": "Independent geometric maps chosen separately over each object of I, without a global compatibility functor.",
+ "leak": []
+}

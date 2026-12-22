@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_08#2",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 65,
+ "term": "foncteur homologique T_f sur les faisceaux quasi-cohérents (défini par (7.7.1.1))",
+ "move": "Promote a single invariant to a functor of an auxiliary coefficient, so that all specialisations become values of one object.",
+ "guiding_question": "Where does the parameter enter my construction, and what functor do I get if I replace that slot by an arbitrary test object?",
+ "situation": "We have a proper morphism f: X → Y of preschemes whose base is an affine noetherian scheme Spec A, and a quasi-coherent sheaf F on X that is flat over A. The model case is the Čech complex of a finite affine cover, which computes the cohomology H^i(X, F ⊗_A M) for every A-module M. The algebraic theory is already in hand: for a bounded complex P• of finite free modules, the functor M ↦ H(P• ⊗ M) has well-behaved properties, including semicontinuity and compatibility with long exact sequences. What we want is to transfer these results from modules over A to the geometric setting of morphisms of preschemes, so that one construction over Y governs all fibres and all base changes at once. At present we only have the individual sheaves R^q f_* F on Y. Each is a single value that says nothing about other bases or fibres, and nothing treats the coefficient M as a variable. We need a notion P that assigns to F and f a family of functors on quasi-coherent O_Y-modules, indexed by an integer, compatible with long exact sequences and with localisation on Y, and computable from a free resolution of finite type. Which construction gives such a notion P, and how does it recover the exchange theorem?",
+ "forbidden_terms": [
+  "T_f",
+  "T_n",
+  "foncteur homologique",
+  "homological functor",
+  "homologique",
+  "homological"
+ ],
+ "reference": "For a proper morphism f: X → Y and a quasi-coherent sheaf F on X flat over Y, and for each integer n, T_n is the functor sending a quasi-coherent O_Y-module M to the (−n)-th homology sheaf of f_*(K• ⊗ M), where K• is a bounded complex of flat quasi-coherent sheaves resolving F with differential of degree +1. Over an affine noetherian base, this is the homology of L• ⊗ M for a free complex L• of finite type.",
+ "examples": [
+  "f = identity of Y and F = O_Y: T_0(M) = M and T_n(M) = 0 for n ≠ 0.",
+  "f: Spec B → Spec A finite, with B flat over A and F = O: T_0(M) = B ⊗_A M and T_n = 0 for n ≠ 0.",
+  "f: P^1_A → Spec A and F = O(d) with d ≥ 0: T_0(M) = H^0(P^1_A, O(d) ⊗ M) and T_n = 0 for n ≠ 0.",
+  "f: a smooth projective curve X over a field k, F = O_X, with M a k-vector space: T_0(M) = H^0(X, O_X) ⊗ M and T_1(M) = H^1(X, O_X) ⊗ M."
+ ],
+ "nonexamples": [
+  "The single sheaf R^1 f_* F on Y, which is one value and has no variable coefficient module M.",
+  "M ↦ M ⊗ H^0(X, F) when F is not flat over Y, so the flatness hypothesis fails and no family is defined.",
+  "The fibre cohomology H^i(X_y, F_y) at one point y ∈ Y, which is a single vector space rather than a functor of M."
+ ],
+ "old_notion": "The individual direct image sheaves R^q f_* F on Y, which give one value per degree rather than a functor in a variable coefficient module.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_06#12",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 156,
+ "term": "catégorie des sections cartésiennes / limite projective de ℱ",
+ "move": "Take compatible sections while retaining the transport condition.",
+ "guiding_question": "Which sections encode compatibility with structural maps as isomorphisms?",
+ "situation": "Let E be a base category and let F assign to each object e of E a fibre category F(e), together with transport functors along arrows of E that run contravariantly and are determined only up to coherent isomorphism. The problem is to gather all coherent choices of objects over E into one category whose morphisms respect the structure. A simple model is a choice of one object per fibre whose transport maps are invertible, which already looks like the right kind of coherent datum. Naive attempts fail, however: demanding strict compatibility with transport depends on splitting choices with no canonical status, and ordinary morphisms between such choices need not carry the coherence isomorphisms along. One wants a category independent of these choices, whose objects carry the transport isomorphisms as data and which recovers a universal object over E from the fibre categories. Known facts are that each fibre is a category and that transport is pseudo-functorial. What is missing is a notion P that singles out exactly which such choices are admissible, so that the resulting category satisfies the expected universal property.",
+ "forbidden_terms": [
+  "cartesian section",
+  "cartesian sections",
+  "sections cartésiennes",
+  "cartesian",
+  "projective limit",
+  "limite projective",
+  "lim←",
+  "Hom_cart"
+ ],
+ "reference": "The category of cartesian sections of F over E, written Hom_cart(E, F), has as objects families (s_e) with s_e in F(e) for each object e of E, together with isomorphisms φ_u: u*(s_e) → s_{e'} for each arrow u: e' → e, satisfying the cocycle condition, where each φ_u is cartesian. Its morphisms are families of fibre morphisms commuting with the φ_u. It is the projective limit lim← F over E, equivalently the category of pseudo-natural transformations from the terminal functor to F.",
+ "examples": [
+  "E = a point: the category of cartesian sections is just the fibre F(pt).",
+  "E discrete: the category of cartesian sections is the product of the fibre categories F(e) over the objects e of E.",
+  "E = BG (one object, group G) and F the trivial fibration with fibre C: the category is the category of objects of C equipped with a G-action.",
+  "E = the arrow category [1] with F(0) and F(1) joined by a transport functor: objects are pairs with an isomorphism between the transported first component and the second."
+ ],
+ "nonexamples": [
+  "A family of objects s_e with no transport data at all, which fails as soon as transport between fibres is nontrivial.",
+  "A family with transport maps that are arbitrary morphisms rather than isomorphisms, which fails to be invertible and so does not form the required coherent datum.",
+  "A family compatible with transport only strictly, relative to a chosen splitting, which depends on choices and need not satisfy the cocycle condition."
+ ],
+ "old_notion": "Ordinary families of objects in the fibres that are strictly compatible with transport, which depend on splitting choices.",
+ "leak": []
+}

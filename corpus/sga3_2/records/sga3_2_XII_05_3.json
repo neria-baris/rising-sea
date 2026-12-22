@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XII_05#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 179,
+ "term": "centre réductif (généralisé)",
+ "move": "Define the common intersection through universal membership in every locally available test subobject, including after all parameter changes.",
+ "guiding_question": "How can I isolate the common part of a family of locally defined subobjects when the subobjects themselves need not exist globally?",
+ "situation": "Let G be a smooth group over a base S whose fibres are connected, and let S' range over S-schemes. Over an algebraically closed field, a classical construction for affine smooth connected groups produces a canonical subgroup, and this is the natural precedent we want to imitate. We are trying to build an analogous subfunctor of G for groups whose fibres are connected but need not be affine, such as extensions of an abelian variety by a linear group. The obstacle is that the relevant subgroups need not exist globally over S': they may exist only after an étale or fppf base change, and they may vary in a family parametrised by an auxiliary functor. Taking the common part of only the globally available subgroups gives a subgroup that is too large, and it is unclear how to describe the common part without choosing one of them. What is missing is a notion P that isolates, functorially in S' and compatibly with base change, the sections of G that lie in every such subgroup after any base change.",
+ "forbidden_terms": [
+  "centre réductif (généralisé)",
+  "centre réductif",
+  "reductive centre",
+  "maximal torus",
+  "torus",
+  "tori",
+  "centre"
+ ],
+ "reference": "Let G be a smooth group over a base S with connected fibres. The reductive centre Z of G is the subfunctor sending an S-scheme S' to the set of sections g in G(S') such that, for every S'-scheme S'' and every maximal torus T of G over S'', the base change of g to S'' lies in T(S''). This is a scheme-theoretic intersection over all such tori, taken after arbitrary base change.",
+ "examples": [
+  "GL_n over a field: the scalar matrices G_m, which lie in every maximal torus.",
+  "A split torus G_m^r over a field: the whole torus, since it is its own unique maximal torus.",
+  "An abelian variety A over an algebraically closed field: the trivial group, since A has no nontrivial tori.",
+  "SL_2 over a field of characteristic not 2: the group scheme mu_2 of square roots of unity."
+ ],
+ "nonexamples": [
+  "The finite constant group Z/2 over a field: its fibres are not connected.",
+  "The group scheme mu_p over a field of characteristic p: it is not smooth.",
+  "O_2, the orthogonal group of a non-degenerate quadratic form in two variables: it is smooth but its fibres are disconnected."
+ ],
+ "old_notion": "The earlier definition for groups with affine fibres, which intersects only the maximal tori available globally and does not handle non-affine fibres.",
+ "leak": []
+}

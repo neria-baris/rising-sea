@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_38#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 305,
+ "term": "défaut d'affinité Daf(U/X) d'un ouvert U relativement à X",
+ "move": "Turn the failure of a local property into a subset of the base that behaves well under localization, then study its geometry.",
+ "guiding_question": "Where exactly does my property fail, is that locus compatible with localization, and what constraints does its shape satisfy?",
+ "situation": "Let X be a scheme and U a dense open subscheme of X. Consider a notion P that U may or may not satisfy relative to X. Some cases are clear. In the plane over a field, the punctured plane fails P, while the complement of a line satisfies it. In the cone given by xy = zw, the complement of a plane through the vertex fails P, and the failure is concentrated at the vertex. The complement of an ample effective Cartier divisor in a proper scheme satisfies P. The goal is to show that for a dense open, the locus where P breaks down is very constrained, enough to give purity: the complement of such a locus has high codimension, so that a property of U in codimension one forces it everywhere. The difficulty is that knowing U fails P says nothing about where the failure happens. One therefore cannot bound the codimension of the failure locus or reduce the question to local rings. What is missing is a canonical way to attach to U a closed subset of X recording exactly where P fails, one that is compatible with restriction to smaller opens and can be tested on local schemes of dimension one.",
+ "forbidden_terms": [
+  "défaut d'affinité",
+  "affinity defect",
+  "affineness defect",
+  "defect of affineness",
+  "affine envelope",
+  "Daf",
+  "affine",
+  "affineness"
+ ],
+ "reference": "For an open subscheme U of a scheme X, the affineness defect of U relative to X is the set f°(U°) − U, where f°: U° → X is the affine envelope of U over X, meaning the canonical affine-over-X scheme U° containing U as an open subscheme. The defect is empty exactly when U is itself affine over X.",
+ "examples": [
+  "X = A^2_k, U = X minus the origin: the defect is {origin}.",
+  "X = Spec k[x,y,z,w]/(xy − zw), U = X minus the plane x = z = 0: the defect is the vertex.",
+  "X = A^2_k, U = X minus a line: U is affine over X, so the defect is empty.",
+  "X = P^2_k, U = X minus an ample effective Cartier divisor (a line): the defect is empty."
+ ],
+ "nonexamples": [
+  "X = A^1_k, U = X minus a closed point: U is affine over X, so the defect is empty, not nonempty.",
+  "Z = {origin} in A^2_k: a closed point, not an open subscheme, so the construction does not apply to it.",
+  "U = X = A^2_k: U equals its own affine envelope, so the defect is empty despite U being non-affine over the base field."
+ ],
+ "old_notion": "",
+ "leak": []
+}

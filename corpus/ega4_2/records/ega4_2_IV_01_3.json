@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_01#3",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 2,
+ "term": "morphisme plat au point x / morphisme plat",
+ "move": "Apply an existing property to the canonical object attached to a map.",
+ "guiding_question": "Can a property of a canonical object classify the transformations carrying it?",
+ "situation": "Consider maps between geometric spaces, each equipped with a sheaf of functions. A map of spaces induces, at each point of the source, a ring homomorphism between the local rings at that point and its image, so the sheaf of the source becomes an algebra over the sheaf of the target. Many constructions need the map to behave well under pullback, so that any further base change preserves the good behavior. Some known maps clearly have this property. Open immersions do, and so do maps from a field extension into its base. Some closed embeddings visibly lack it. The goal is to sort all maps of spaces by a single property that is stable under base change and composition, and to show that composites of maps with this property again have it. What is missing is a notion P, which would be defined for a map of spaces through the algebraic behavior of its source over its target at each point, and which would single out exactly the maps that are well behaved under pullback.",
+ "forbidden_terms": [
+  "flat",
+  "flatness",
+  "plat",
+  "flat morphism",
+  "morphisme plat",
+  "f-flat",
+  "flat at x"
+ ],
+ "reference": "A morphism f: X -> Y of schemes is flat at a point x of X if the local ring O_{X,x} is a flat module over the local ring O_{Y,f(x)}, with the module structure given by f. The morphism f is flat if it is flat at every point x of X, equivalently if O_X is flat over O_Y at every point.",
+ "examples": [
+  "Open immersion U -> X: each local ring of U at a point is a localization of the local ring of X, which is flat.",
+  "Spec K -> Spec k for a field extension K/k: every module over a field is free, hence flat.",
+  "Spec k[x] -> Spec k for the polynomial ring: k[x] is free over k.",
+  "Spec Z_(p) -> Spec Z for the localization at a prime p: a localization of Z is torsion-free over Z, hence flat."
+ ],
+ "nonexamples": [
+  "Spec F_2 -> Spec Z: the module F_2 is torsion over Z, so multiplication by 2 is not injective.",
+  "Spec k -> Spec k[x] (the zero locus of x): the element x acts as zero on k, so the action is not injective.",
+  "Spec k[x]/(x^2) -> Spec k[x]: the quotient is not torsion-free over k[x], because x kills the element x mod x^2."
+ ],
+ "old_notion": "Flatness of a single module over a ring, meaning that tensoring with it preserves exactness; the new notion applies this condition to the structure sheaf of a map of spaces.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_15#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~3",
+ "page": 123,
+ "term": "A-algèbre augmentée des parties principales d'ordre 1 (P_{B/A})",
+ "move": "Build the universal instance of the problem, two solutions infinitely close to one another, and read the linear invariant off it.",
+ "guiding_question": "What is the universal pair of nearby solutions, and what does the space of such pairs look like to first order around the diagonal where the two coincide?",
+ "situation": "Let B be a topological algebra over a base A. Derivations of B are currently studied one target module at a time: a lifting is organised by choosing a module L and a derivation into it, and each choice gives a separate construction. Differentials presented through generators and relations depend on those generators. The model case to keep in mind is first-order Taylor expansion. A function f(y) near a point x, taken modulo (y−x)², is f(x)+f'(x)(y−x). This records the function together with its first-order change, and geometrically it is the first infinitesimal neighbourhood of the diagonal, a space of functions on pairs of infinitely near points. The aim is to build one object attached to B alone that governs all derivations of B at once, and to use it as the foundation for a differential calculus and for smoothness criteria. What is missing is a notion P: a universal pair of nearby solutions out of B, whose agreement is controlled to first order around the place where the two coincide.",
+ "forbidden_terms": [
+  "P_{B/A}",
+  "principal parts",
+  "parties principales",
+  "augmented algebra",
+  "algèbre augmentée",
+  "principal part",
+  "augmentation"
+ ],
+ "reference": "For a topological A-algebra B, the object P_{B/A} is the topological quotient of B ⊗_A B (with the tensor-product topology) by the square J² of the kernel J of the multiplication map p: B ⊗_A B → B. It is an A-algebra via the first inclusion j'_1, and it is augmented by the map s: P_{B/A} → B induced by p, whose kernel is J/J².",
+ "examples": [
+  "B = A[x] (polynomial algebra): P_{B/A} = A[x,y]/((x−y)²).",
+  "B = A: P_{B/A} = A, since J = 0.",
+  "B = A[x]/(f): P_{B/A} = A[x,y]/(f(x), f(y), (x−y)²).",
+  "B = A[t,t⁻¹] (Laurent polynomials): P_{B/A} = A[t,t⁻¹][u]/(u²), with u = y−x."
+ ],
+ "nonexamples": [
+  "B ⊗_A B itself, without the quotient by J²: the kernel J is not killed to first order, so the object carries no derivation data.",
+  "B ⊗_A B / J³: the second-order analogue, which keeps terms of order two and so is not the first-order object.",
+  "B = (B ⊗_A B)/J: the quotient by J alone recovers B and loses all information about differentials."
+ ],
+ "old_notion": "Liftings of B by derivations into one chosen module at a time, with differentials presented by generators and relations.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_II_03#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 78,
+ "term": "endomorphisme infinitésimal de X",
+ "move": "Translate a first-order self-transformation into its infinitesimal part.",
+ "guiding_question": "Can a first-order self-transformation be recovered from its effect on functions?",
+ "situation": "Let S be a base scheme and X an S-scheme with structure sheaf O_X. On an affine open of X, one wants to package a family of first-order transformations of the space that act trivially on the underlying topology but move functions by a small amount. The model case is a fixed operator on the coordinate ring, where each function f is sent to f plus a small multiple of the operator applied to f. Such transformations should compose, be checked on functions, and be compared with sections of the tangent bundle. The aim is to build a sheaf-level object whose sections are exactly these first-order transformations and to prove that it agrees with the sections of the tangent bundle. What is missing is a notion P that selects, among the self-transformations of a thickening of X that reduce to the identity on X, exactly those whose effect on functions is governed by a first-order rule, so that every P-object can be recovered from how it acts on functions.",
+ "forbidden_terms": [
+  "infinitesimal endomorphism",
+  "endomorphisme infinitésimal",
+  "IS-endomorphism",
+  "infinitesimal",
+  "endomorphism",
+  "derivation"
+ ],
+ "reference": "For an S-scheme X with M = O_X, an infinitesimal endomorphism of X is an endomorphism of the thickened scheme X_IS that induces the identity on the underlying scheme X. Equivalently, these are exactly the O_S-derivations of O_X.",
+ "examples": [
+  "The zero O_S-derivation of O_X, which acts on functions trivially.",
+  "The operator d/dx on the affine line over a field k, acting on functions by f plus epsilon times df/dx.",
+  "The Euler field x d/dx on the affine line over k, acting by f plus epsilon times x df/dx.",
+  "The vector field a d/dx + b d/dy on the affine plane, with a and b in the coordinate ring, acting as a derivation of that ring."
+ ],
+ "nonexamples": [
+  "The map f to f + epsilon f^2 on k[x], which fails the Leibniz rule.",
+  "The scaling x to 2x on the affine line, which induces a nontrivial map on the underlying space.",
+  "The Frobenius-type map f to f^p in characteristic p, which is the identity on the underlying space but does not satisfy the Leibniz rule."
+ ],
+ "old_notion": "Classical O_S-derivations of O_X, given without reference to the thickening.",
+ "leak": []
+}

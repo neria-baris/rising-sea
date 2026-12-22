@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_X_04#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 88,
+ "term": "fibré principal galoisien pointé au-dessus de ξ",
+ "move": "Add a choice to rigidify an object and recover the original by quotienting the choices.",
+ "guiding_question": "Can adding a base choice rigidify a classification?",
+ "situation": "Let S be a scheme and G a finite group. One studies finite étale Galois covers of S and wants to classify them up to isomorphism. Their isomorphism classes are known to be organized by the action of G, so the classification is only up to orbit. For a covering space in topology, a marked point over the base makes the picture rigid: the marked point singles out one element of each fibre, and isomorphisms must respect it. Over S the analogous rigidity is missing. Given only the object itself, two such covers that differ by changing how their fibre over a geometric base object is identified with G cannot be distinguished by any available invariant, so the classification collapses to a quotient. The goal is to build a classifying object in which this base choice is retained, so that the classification becomes exact rather than up to orbit. One wants to know whether adding a single extra base datum to these covers rigidifies the classification, and to identify exactly what extra datum is needed and how it relates to the unrigidified count.",
+ "forbidden_terms": [
+  "fibré pointé",
+  "fibré principal galoisien",
+  "pointed Galois torsor",
+  "pointed bundle",
+  "Galois bundle",
+  "trivialisation"
+ ],
+ "reference": "Fix a finite group G and a base scheme S with a geometric base object ξ mapping to S. A notion P on S is a pair consisting of a principal Galois G-bundle P on S together with an S-morphism ξ → P, equivalently a trivialisation of the fibre P_ξ over ξ. Isomorphisms of such pairs must commute with the morphism from ξ.",
+ "examples": [
+  "A finite étale Galois cover of S with group G, together with an S-morphism from the geometric base object into it.",
+  "The trivial G-bundle S × G, with the S-morphism from ξ sending the base point to the identity element of the fibre.",
+  "Spec of a finite Galois field extension with group G, with a chosen embedding of a geometric base object into it over S."
+ ],
+ "nonexamples": [
+  "A Galois cover of S with no morphism from the geometric base object into it, which is the unrigidified object.",
+  "A Galois cover with a morphism from the base object that is not an S-morphism, because it lies over a different point of S.",
+  "A covering of S with a chosen point over the base but no group action, so it is not Galois."
+ ],
+ "old_notion": "Unpointed principal Galois bundle on S, classified only up to the action of G.",
+ "leak": []
+}

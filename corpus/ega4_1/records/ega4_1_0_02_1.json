@@ -1,0 +1,35 @@
+{
+ "id": "ega4_1_0_02#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 12,
+ "term": "élément non diviseur de zéro dans un A-module M",
+ "move": "Relativise an element-level property of a ring to a property of the action on any module.",
+ "guiding_question": "Can I restate my condition as a property of a map on an arbitrary coefficient object, so that it survives induction?",
+ "situation": "Let A be a commutative ring, M an A-module, and f an element of A. Coherent modules have finitely many associated primes, and cutting a module by an element that does not vanish identically on any component of its support gives a proper hypersurface section. This is the model example: f behaves well on every component of the support, including embedded ones. The target is to compare M with its f-adic graded module gr_f(M), and to decide when gr_f(M) is the polynomial module (M/fM)[T]. Inductive arguments pass to quotients M/fM, so any condition on f must be stated for an arbitrary module, not only for A itself. What is missing is a notion P: a property of the action of f on an arbitrary module, preserved under passage to quotients, that makes the comparison work. The goal is to find P, express it as a property of a map attached to f on arbitrary coefficients, and then show that P yields the short exact sequence needed for depth arguments.",
+ "forbidden_terms": [
+  "non-zero-divisor",
+  "non-zero divisor",
+  "zero-divisor",
+  "diviseur de zéro",
+  "non-diviseur",
+  "injective",
+  "homothety",
+  "injectivity"
+ ],
+ "reference": "An element f of a commutative ring A is a non-zero-divisor on an A-module M if the map M → M, x ↦ fx, is injective, that is, fx = 0 with x in M forces x = 0. The condition depends on M, not only on A, and it is the hypothesis under which multiplication by f can be cancelled on M.",
+ "examples": [
+  "A = Z, M = Z, f = 3: multiplication by 3 is injective on Z.",
+  "A = k[x,y], M = A, f = x: x·g = 0 forces g = 0 because A is a domain.",
+  "A = k[x,y], M = k[x,y]/(x), f = y: y acts injectively on M ≅ k[y].",
+  "A = Z, M = Q, f = 2: multiplication by 2 is bijective on Q."
+ ],
+ "nonexamples": [
+  "A = Z, M = Z/4Z, f = 2: 2·2 = 0 in M although 2 ≠ 0 in M.",
+  "A = Z/6Z, M = A, f = 2: 2·3 = 0 with 3 ≠ 0.",
+  "A = k[x,y], M = k[x,y]/(x), f = x: f kills all of M."
+ ],
+ "old_notion": "The ring-level notion: f is a non-zero-divisor of A itself, the special case M = A of the module notion.",
+ "leak": []
+}

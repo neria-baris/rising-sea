@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XV_09#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 320,
+ "term": "T M",
+ "move": "Select maximal objects within a representable parameter space using a locally constant numerical invariant.",
+ "guiding_question": "What existence and numerical conditions make maximal objects form a space?",
+ "situation": "Let G be a smooth group scheme of finite type over a locally noetherian base S. Over an algebraically closed field, a distinguished family of commutative subgroups of G forms a single conjugacy class, and the members of this family are parametrized by a homogeneous space attached to G. The natural goal is to turn this family into a geometric object over an arbitrary base: a scheme that, for every S-scheme S', classifies the distinguished commutative subgroups of the base change of G to S'. Over a general base the situation is more delicate. Local constancy of the reductive rank of G is not enough to control the family, because an abelian part of a member can degenerate at special points into a piece of a different kind, and then the fibers stop matching up. One is therefore looking for a notion P, a condition on G together with a numerical invariant, that would guarantee the family is representable and étale-locally realized. The problem is to identify the precise existence and numerical conditions under which this holds, and to show that they are equivalent to one another.",
+ "forbidden_terms": [
+  "maximal tori",
+  "maximal torus",
+  "tores maximaux",
+  "tore maximal",
+  "T M",
+  "toric"
+ ],
+ "reference": "T M is the S-functor that sends an S-preschema S' to the set of maximal tori of the base change G_{S'}, where S is locally noetherian and G is a smooth finite type S-group. Its value on an S-preschema S' is the set of maximal tori of G_{S'}, and it is the object whose representability over S is being asked about.",
+ "examples": [
+  "The diagonal torus of GL_n over a field k, viewed as a maximal torus of GL_n over k.",
+  "The split torus G_m inside SL_2 over a field k, consisting of the diagonal matrices diag(t, t^{-1}).",
+  "The Weil restriction R_{L/k}(G_m) inside GL_2 for a quadratic étale k-algebra L, a nonsplit maximal torus.",
+  "The diagonal torus of GL_n over S, base changed along any S-scheme S', is a maximal torus of G_{S'}."
+ ],
+ "nonexamples": [
+  "The upper unitriangular unipotent subgroup of GL_2, which is commutative but not diagonalizable.",
+  "The one-dimensional diagonal subgroup {diag(t, 1)} inside GL_2, which is a torus but not of maximal rank.",
+  "The finite diagonal subgroup of μ_n-valued matrices in GL_2, which is diagonalizable but not a torus."
+ ],
+ "old_notion": "Maximal tori over an algebraically closed field, described only up to conjugacy, with no representing scheme over general bases.",
+ "leak": []
+}

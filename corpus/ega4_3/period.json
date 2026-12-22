@@ -1,0 +1,241 @@
+{
+ "dates": [
+  {
+   "item": "Manuscript received by Publ. Math. IHÉS on 15 November 1964. The drafting of these sections (§§8–15 of EGA IV) was therefore essentially finished by late 1964.",
+   "source": "cited (final page of the text)"
+  },
+  {
+   "item": "Published as Publ. Math. IHÉS n° 28, 1966, pp. 5–255, first edition, dépôt légal 1st quarter 1966.",
+   "source": "cited (title pages)"
+  },
+  {
+   "item": "This is the third of four parts of EGA IV. The earlier parts are IV.1 (Publ. Math. 20, 1964: §§0_IV and 1) and IV.2 (Publ. Math. 24, 1965: §§2–7, covering flatness, depth, Cohen–Macaulay, excellence and descent of properties). The later part is IV.4 (Publ. Math. 32, 1967: §§16–21, covering differentials, smooth/étale/unramified morphisms, henselisation and divisors).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Writing was done by Dieudonné from Grothendieck's notes and manuscripts. Many results go back to Grothendieck's SGA 1 (1960–61) seminar and his Bourbaki talks of 1957–62. The limit and constructibility techniques of §§8–9 were developed alongside SGA 3 (1962–64) and SGA 4 (1963–64), which needed them.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Internal chronology: the content is §8 (projective limits of preschemes, finite presentation, pro-objects), §9 (constructible and ind-constructible properties), §10 (Jacobson preschemes, quasi-homeomorphisms, comparison with k-algebraic spaces) and §11 (topological properties of flat morphisms of finite presentation, flatness criteria, critère de platitude par fibres). It continues with §12 (fibres of flat morphisms of finite presentation, openness of loci), §13 (equidimensional morphisms), §14 (universally open morphisms) and §15 (fibres of universally open morphisms, morphisms proper at a point, submersive morphisms).",
+   "source": "cited (index terminologique / index des notations)"
+  }
+ ],
+ "available": [
+  {
+   "item": "Serre, Groupes proalgébriques (Publ. Math. IHÉS 7, 1960). This is a model of working systematically with pro-objects and projective systems of algebraic groups. It is a direct precedent for Pro(C) and 'pro-objet essentiellement affine' (8.13.3, 8.13.4, 8.14.1).",
+   "source": "cited ([40])"
+  },
+  {
+   "item": "Serre, Corps locaux (1962). It supplies henselian/complete DVRs, ramification theory and Galois theory of infinite extensions, as used for passages to limit over extensions of the base field and for valuative arguments.",
+   "source": "cited ([39])"
+  },
+  {
+   "item": "Earlier numbered bibliography entries [1]–[38] are continued here ('Bibliographie (suite)'). These include the standard EGA references (Bourbaki Algèbre commutative, Serre FAC and GAGA, Serre Algèbre locale–multiplicités, Nagata Local rings, Zariski–Samuel, Cartan–Eilenberg, Godement, Tôhoku, SGA, FGA). The exact list is not reproduced in the given pages.",
+   "source": "period knowledge (inferred from numbering; not visible here)"
+  },
+  {
+   "item": "Zariski's Main Theorem, here generalised to morphisms of finite presentation (8.12.6) by reduction to the noetherian case via §8 limit techniques. It also yields the notion of pseudo-finite morphism (8.12.3).",
+   "source": "cited (text, 8.12.6)"
+  },
+  {
+   "item": "Chow's lemma, generalised to morphisms of finite presentation (8.10.5.1) via limits.",
+   "source": "cited (text, 8.10.5.1)"
+  },
+  {
+   "item": "Chevalley's theorem on constructibility of images (EGA IV.1 §1), and Chevalley's upper semicontinuity of fibre dimension. These underlie §§9, 13 and 14; Chevalley's work on universally open morphisms underlies §14.",
+   "source": "period knowledge (constructibility is in EGA IV.1; Chevalley's dimension results are classical, Séminaire Chevalley 1955–58)"
+  },
+  {
+   "item": "Jacobson rings / Hilbert rings (Goldman 1951, Krull 1951), i.e. the abstract Nullstellensatz. This is the basis of §10's Jacobson preschemes and of the comparison between schemes of finite type over a field and Weil/Serre-style varieties of closed points (10.9, 10.10).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Local flatness criterion and flatness theory (Bourbaki AC ch. III, 1961; Serre GAGA; SGA 1 IV; EGA 0_III §10 and EGA IV.2 §§2–6). Results used include: a flat morphism of finite presentation is universally open (IV.2, 2.4.6), and descent of properties along fpqc morphisms.",
+   "source": "period knowledge (earlier parts of EGA)"
+  },
+  {
+   "item": "Generic flatness and generic freeness (Grothendieck, IV.2 §6.9) and openness results in the noetherian case (IV.2 §§6–7, excellence). §12 extends these to finite presentation via §8.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cohen–Macaulay rings, depth and Serre's conditions (R_k), (S_k) (Serre's Algèbre locale–multiplicités, 1957–58; EGA IV.2 §5). These are needed for openness of the loci of fibres with given properties in §12 and for 'profondeur rectifiée' (10.8.1).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Tor-dimension and homological algebra of modules (Cartan–Eilenberg 1956). Tor.dim_B(M) appears in 12.3.2.",
+   "source": "period knowledge (Tor.dim cited in index 12.3.2)"
+  },
+  {
+   "item": "Descent theory (Grothendieck, FGA 190 'Technique de descente I', 1959; SGA 1 VIII–IX). It motivates submersive and universally submersive morphisms (15.7.8) as the topological shadow of effective descent.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Theory of pro-objects and of passage to the limit in étale cohomology (SGA 4 VI–VII, 1963–64), i.e. the compatibility of cohomology with filtered limits of schemes. This is developed in parallel with §8.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil's Foundations (1946) and Serre's FAC (1955): varieties as sets of closed or geometric points with Zariski topology. §10.10 ('espace algébrique / préalgébrique sur k') explicitly constructs the dictionary between these older objects and preschemes.",
+   "source": "period knowledge (the dictionary itself is cited in text 10.10.2)"
+  },
+  {
+   "item": "Stein factorisation and Zariski's connectedness theorem (EGA III §4). These are used for connected components of fibres in §15.",
+   "source": "period knowledge (EGA III)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Eliminating noetherian hypotheses. Grothendieck wanted the theory valid for arbitrary bases (needed for descent, moduli, group schemes over arbitrary rings in SGA 3, and limits such as henselisations). The method is to write any ring as a filtered colimit of finitely generated Z-algebras and descend finitely presented data. This is §8 and the systematic use of 'de présentation finie'.",
+   "source": "period knowledge (evident from 8.x titles: Chow and ZMT 'pour les morphismes de présentation finie')"
+  },
+  {
+   "item": "Constructing moduli spaces (Hilbert and Picard schemes, FGA 1960–62). These need openness and constructibility of the set of points where fibres have a property (flat, smooth, geometrically normal, Cohen–Macaulay, given dimension). This drives §§9, 12 and 13.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Étale cohomology and the Weil conjectures (SGA 4, 1963–64; SGA 5, 1965–66). Reductions of the following kind need §8 limits and §9 constructibility: spreading out a variety over a finitely generated Z-algebra, then specialising to finite fields. The same holds for constructible sheaves and limit theorems.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Group schemes over general bases (SGA 3, 1962–64). These require limit arguments, fibrewise criteria for flatness and smoothness, and equidimensionality of fibres.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A fibrewise criterion for flatness ('critère de platitude par fibres', 11.3.10). The goal was to verify flatness of a morphism over S from flatness of its fibres, as needed in deformation theory and in proving smoothness via fibres.",
+   "source": "cited (index 11.3.10)"
+  },
+  {
+   "item": "Recovering classical results of Chevalley, Weil and Chow on families of cycles, equidimensional morphisms, upper semicontinuity of fibre dimension and universally open morphisms in the scheme language. These are needed for intersection theory and cycles in families (Chow–van der Waerden).",
+   "source": "period knowledge (§§13–14 titles cited)"
+  },
+  {
+   "item": "Making precise the relation between the old 'variety = set of closed points' viewpoint and preschemes (Jacobson preschemes, quasi-homeomorphisms). This allowed statements about points to be transferred from Weil/Serre style to schemes.",
+   "source": "cited (10.2.2, 10.9, 10.10)"
+  },
+  {
+   "item": "Topological understanding of quotients and descent. Submersive and universally submersive morphisms (15.7.8) are the topological condition behind effective descent and quotients by group actions.",
+   "source": "period knowledge (terms cited at 15.7.8)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topology vs. algebra: universally open, submersive (quotient-topology) and 'proper at a point' morphisms import concepts from general topology (open maps, quotient maps, proper maps à la Bourbaki Topologie générale) into scheme theory, made stable under base change ('universellement').",
+   "source": "period knowledge (terminology cited 14.3.3, 15.7.1, 15.7.8)"
+  },
+  {
+   "item": "Analytic geometry vs. algebraic geometry: openness of flat loci and semicontinuity results paralleled contemporary complex-analytic work (Grauert, Remmert, Frisch's openness of flatness, 1967, appearing slightly later). Flatness was seen as the algebraic analogue of 'continuous families'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Profinite and proalgebraic objects: Galois groups of infinite extensions as projective limits (Serre, Corps locaux) and proalgebraic groups (Serre). These are the model for treating limits of schemes and pro-objects (8.13) as honest geometric objects.",
+   "source": "cited ([39], [40]) / period knowledge"
+  },
+  {
+   "item": "Number fields vs. function fields, and arithmetic vs. geometric. Spreading out over finitely generated Z-algebras and reducing mod p treats Spec Z like a curve over a field. This underlies the 'principe de l'extension finie' (9.1.1) and constructibility over arbitrary bases.",
+   "source": "period knowledge (principle cited 9.1.1)"
+  },
+  {
+   "item": "Weil's 'generic points and specialisations' vs. scheme-theoretic points. Constructible and ind-constructible properties (9.2) formalise Weil-style 'a property holding at the generic point holds on an open set'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Finite presentation as finiteness/compactness: an object determined by finitely many equations is 'defined over a finitely generated subring'. This is analogous to Lefschetz principle arguments and to compactness in logic.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Compact objects and Ind-categories: finitely presented algebras are exactly the compact objects of Ring, and every ring is a filtered colimit of them (Gabriel–Ulmer 1971 locally finitely presentable categories; Lurie's HTT/HA).",
+   "appeared": "1971 (Gabriel–Ulmer); 2009–2017 (Lurie)",
+   "reveals": "Why 'présentation finie' is the right finiteness rather than 'type fini' plus noetherian: it is the categorical condition making Hom commute with filtered colimits, which is exactly what §8 proves (8.8.2-type statements). Tool: to find the right finiteness notion for a class of objects, identify the compact objects of the ambient category and prove that properties descend along filtered colimits."
+  },
+  {
+   "item": "Absolute noetherian approximation (Thomason–Trobaugh 1990: every qcqs scheme is a limit of finite-type Z-schemes with affine transition maps), extended to algebraic spaces and stacks by Conrad–Lieblich–Olsson, Temkin, and Rydh (2015).",
+   "appeared": "1990–2015",
+   "reveals": "§8 limit methods are a general machine, not a scheme-specific trick. The key hypotheses are qcqs plus affine transition maps, explaining 'essentiellement affine' (8.13.4). Tool: when generalising a theorem beyond noetherian, first prove an approximation theorem for the objects, then a 'limit preserves property P' theorem for each P."
+  },
+  {
+   "item": "Raynaud–Gruson, 'Critères de platitude et de projectivité' (1971): flatification by blow-ups and flatness theory without noetherian hypotheses.",
+   "appeared": "1971",
+   "reveals": "Sharpens §11. Flatness of finitely presented modules is controlled by finiteness conditions descending along limits, and the non-flat locus can be 'blown away'. Tool: replace a non-flat family by a flat one after modifying the base."
+  },
+  {
+   "item": "Spectral spaces and the constructible (patch) topology (Hochster 1969; later Stone duality viewpoint), with pro-constructible and ind-constructible sets.",
+   "appeared": "1969 onward",
+   "reveals": "Why constructible/ind-constructible properties (9.2) and limits interact well: Spec of a limit of rings is a limit of spectral spaces, and pro-constructible sets are compact in the patch topology. Tool: to prove a property is open or constructible, show it is ind-constructible and stable under generisation, then use compactness in the constructible topology."
+  },
+  {
+   "item": "Topos theory: quasi-homeomorphisms (10.2.2) are exactly the continuous maps inducing equivalences of sheaf toposes (SGA 4 IV). Jacobson spaces are those whose closed points form a quasi-homeomorphic subspace.",
+   "appeared": "1963–64 (SGA 4), contemporaneous",
+   "reveals": "Why passing between a variety's closed points and the full prescheme loses nothing for sheaf theory: they have the same topos. Tool: identify spaces up to topos equivalence; choose the most convenient point set (closed points, generic points) for a given argument."
+  },
+  {
+   "item": "h-, qfh-, v- and arc-topologies (Voevodsky 1996; Rydh 2010 'Submersions and effective descent'; Bhatt–Scholze 2017; Bhatt–Mathew 2021).",
+   "appeared": "1996–2021",
+   "reveals": "Universally submersive morphisms (15.7.8) are the coverings of the h-topology (for finite presentation), and Rydh proved effective descent for them in suitable settings. The topological condition introduced in §15 turned out to be exactly a Grothendieck topology fine enough for resolution-of-singularities arguments. Tool: a property 'universally P' for a topological P often defines a site."
+  },
+  {
+   "item": "Pro-étale site and condensed mathematics (Bhatt–Scholze 2015; Clausen–Scholze 2019+).",
+   "appeared": "2015 onward",
+   "reveals": "Pro-objects (8.13) of étale/affine schemes become genuine covers. Limits of schemes with affine transition maps are treated as first-class geometric objects, completing the vision of §8 and of Serre's proalgebraic groups. Tool: when a construction is naturally a limit, enlarge the site to include limits instead of passing to the limit in cohomology afterwards."
+  },
+  {
+   "item": "Derived algebraic geometry (Toën–Vezzosi, Lurie): finite presentation in the homotopical sense, Tor-amplitude, perfect complexes.",
+   "appeared": "2000s",
+   "reveals": "Tor-dimension (12.3.2) and flatness are shadows of derived conditions: flat means Tor-amplitude in [0,0]. Fibre criteria for flatness (11.3.10) become statements about derived fibres. Tool: test finiteness and flatness via derived base change to fibres; finitely presented in the derived sense = compact in simplicial commutative rings."
+  },
+  {
+   "item": "Relative cycles and motivic cohomology (Suslin–Voevodsky 2000, 'Relative cycles and Chow sheaves'; Kollár, Rational curves, ch. I).",
+   "appeared": "1996–2000",
+   "reveals": "Equidimensional (§13) and universally open (§14) morphisms are the correct conditions for families of cycles to have well-defined specialisation and pullback. This explains why §§13–14 sit next to each other. Tool: the right notion of 'family of cycles' is equidimensional plus a universally open support condition, not flatness."
+  },
+  {
+   "item": "Model theory: Chevalley constructibility = quantifier elimination for algebraically closed fields. Spreading out and specialisation = ultraproduct and Łoś arguments (Robinson; van den Dries; Schoutens).",
+   "appeared": "1950s–2000s",
+   "reveals": "The principle of finite extension (9.1.1) and constructibility of properties are logical compactness and definability phenomena. Tool: a property is constructible over a base if it is expressible by first-order data of bounded complexity uniformly in fibres."
+  },
+  {
+   "item": "Stacks Project (de Jong et al.), chapters on limits, constructibility, More on Flatness and More on Morphisms. These systematically reprove EGA IV.3 with cleaner hypotheses and highlight which proofs need only qcqs plus finite presentation.",
+   "appeared": "2005 onward",
+   "reveals": "Isolates the minimal hypotheses behind each EGA statement. Many §12 openness results reduce to one pattern: a property descends along limits, holds in the noetherian finite-type case, and is ind-constructible and stable under generisation, hence open."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA I (Publ. Math. 4, 1960): schemes, preschemes, morphisms of finite type and finite presentation (early forms).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA II (Publ. Math. 8, 1961): affine, projective and proper morphisms, valuative criteria.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA III (Publ. Math. 11, 17, 1961–63): cohomology of coherent sheaves, formal functions theorem, Zariski's connectedness, Stein factorisation, the first form of Zariski's Main Theorem.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA IV.1 (Publ. Math. 20, 1964), including Ch. 0_IV and §1 (Chevalley's constructibility theorem, finite presentation).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA IV.2 (Publ. Math. 24, 1965), §§2–7: flatness, fpqc descent of properties, depth, Cohen–Macaulay, generic flatness, excellent rings.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 1 (1960–61): flat, étale and smooth morphisms; descent; fundamental group. Many fibre-criteria first appear there.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA (Fondements de la géométrie algébrique, Bourbaki talks 1957–62): descent techniques, Hilbert and Picard schemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 3 (1962–64, Demazure–Grothendieck) and SGA 4 (1963–64, Artin–Grothendieck–Verdier): contemporaneous seminars needing §8 limits and §9 constructibility.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, Groupes proalgébriques (1960) and Corps locaux (1962): Serre was an associate of the school, and these works shape the pro-object and limit formalism here.",
+   "source": "cited ([39], [40])"
+  }
+ ]
+}

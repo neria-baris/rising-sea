@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_37#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 551,
+ "term": "étale (k-algèbre)",
+ "move": "Add a finiteness constraint to a formal lifting property.",
+ "guiding_question": "What finiteness condition turns a formal property into the desired geometric class?",
+ "situation": "Let k be a field, and consider commutative k-algebras A. The model case is the quotient of k[x] by a monic polynomial f whose roots are distinct in an algebraic closure of k. Such a quotient is a finite product of separable field extensions of k, and it is the standard example of an algebra that behaves like a disjoint union of unramified points. Products of copies of k also behave this way locally. We want to isolate a notion P that captures exactly this behavior: algebras whose maps into nilpotent extensions are rigid, and which are described by finitely many data. A weaker rigidity condition holds for infinite products such as k^N, which is not described by finitely many data, so rigidity alone is not enough. The target is a single property that includes the model quotient and finite products of copies of k, excludes k^N, excludes the polynomial ring k[x], and excludes the truncated ring k[x]/(x^2). We need to decide which finiteness constraint, combined with the rigidity condition, gives notion P, and then check that the model quotient satisfies it.",
+ "forbidden_terms": [
+  "étale",
+  "étale algebra",
+  "formally étale",
+  "finitely presented",
+  "finite presentation",
+  "formal lifting",
+  "présentation finie"
+ ],
+ "reference": "A k-algebra A is étale over k if A is formally étale over k for the discrete topologies, meaning that for every k-algebra B and every square-zero ideal J of B, every k-algebra map A to B/J lifts uniquely to a k-algebra map A to B, and A is a k-algebra of finite presentation.",
+ "examples": [
+  "k[x]/(x^n - 1) for an integer n invertible in k, since the roots are distinct and the quotient is a finite product of separable extensions.",
+  "F_2[x]/(x^2 + x + 1), the field with four elements as a finite separable extension of F_2.",
+  "k x k, a finite product of copies of k.",
+  "L, any finite separable field extension of k."
+ ],
+ "nonexamples": [
+  "k^N, the product of infinitely many copies of k: rigid, but not finitely presented.",
+  "k[x], the polynomial ring: finitely presented, but lifts of x into square-zero extensions are not unique.",
+  "k[x]/(x^2): finitely presented, but contains a nonzero nilpotent element, so it is not reduced."
+ ],
+ "old_notion": "The rigidity condition alone for discrete topologies, which is weaker because it does not require finite presentation.",
+ "leak": []
+}

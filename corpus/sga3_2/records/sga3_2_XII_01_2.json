@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XII_01#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 142,
+ "term": "rang réductif",
+ "move": "Replace a class of equivalent maximal subobjects by their common measurable size.",
+ "guiding_question": "What common size of all maximal representatives gives a numerical invariant even when the representatives themselves cannot be chosen throughout a family?",
+ "situation": "Let G be a smooth affine group scheme over a base S whose geometric fibres are connected and have trivial unipotent radical. For GL_n, the subgroup of independent multiplicative directions in the diagonal has dimension n, while for SL_n the same count gives n−1. These numbers record how many independent scalings the group admits. One wants a single integer attached to G, defined over arbitrary bases, that can be tracked as the base varies. The difficulty is that any particular multiplicative subgroup of G is not canonical: different choices give different dimensions, and over a general base no such subgroup need extend across a whole family. The dimension of G itself does not help, because degenerating a multiplicative line into an additive line leaves it unchanged. The goal is to establish a notion P: an invariant of G that does not depend on choices, is semicontinuous or locally constant in families, and also controls the nilpotent part of the structure. Invariants built from one chosen subgroup fail this test. Which invariant of G has these properties, and under what hypotheses does it coincide with the local existence of the subgroups in question?",
+ "forbidden_terms": [
+  "rang réductif",
+  "reductive rank",
+  "rang",
+  "rank",
+  "maximal torus",
+  "tori",
+  "common dimension"
+ ],
+ "reference": "For a reductive group G over a field, the reductive rank of G is the common dimension of all its maximal tori. Since maximal tori are conjugate over the algebraic closure, this number is well defined and equals the dimension of any maximal torus of G. Over a general base it is defined through the geometric fibres and is locally constant when those fibres are reductive.",
+ "examples": [
+  "GL_n: maximal tori are the diagonal tori, of dimension n, so the reductive rank is n.",
+  "SL_n: maximal tori have dimension n−1, so the reductive rank is n−1.",
+  "PGL_2: maximal tori have dimension 1, so the reductive rank is 1.",
+  "Sp_4: maximal tori have dimension 2, so the reductive rank is 2."
+ ],
+ "nonexamples": [
+  "G_a (additive group): it is unipotent and has no nontrivial torus, so no common dimension exists.",
+  "The Borel subgroup of GL_2: its maximal tori have dimension 2, but the group is not reductive.",
+  "The affine group G_m ⋉ G_a: its maximal tori have dimension 1, but the unipotent radical is nontrivial."
+ ],
+ "old_notion": "The dimension of one specified maximal torus, which depends on the choice of torus.",
+ "leak": []
+}

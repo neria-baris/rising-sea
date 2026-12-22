@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_32#6",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 255,
+ "term": "diviseur d'une section inversible",
+ "move": "Extend an invariant to twisted objects by computing it in local coordinates, because it is insensitive to the change of coordinates.",
+ "guiding_question": "Is my invariant unchanged by the transition functions, so that it is defined for twisted versions of the object as well?",
+ "situation": "We work on a smooth projective variety X over an algebraically closed field. For a nonzero rational function on a curve, one can record its zeros and poles with their orders, and this record is additive under multiplication and determines the function up to a constant. Meromorphic differentials on a curve are not functions, but they are sections of the canonical line bundle, and one would like the same zero-and-pole record for them. A meromorphic differential written in a local coordinate z as g(z) dz has an order at each point, but changing the coordinate changes g, so it is unclear whether the order is intrinsic. The goal is to build a notion P that assigns to each pair consisting of a line bundle L and a nonzero rational section s of L an additive object on X, one that is compatible with tensor products of line bundles and that applies to twisted versions of the object as well. What is known is the record for functions. What is missing is a way to define the record for sections of L without choosing a local trivialisation of L.",
+ "forbidden_terms": [
+  "divisor",
+  "diviseur",
+  "div",
+  "invertible section",
+  "section inversible",
+  "divisor of a section"
+ ],
+ "reference": "For an invertible sheaf L on X and a nonzero regular meromorphic section s of L, the object div(s) is obtained by covering X with opens U_i on which L is trivial, writing s restricted to U_i as f_i times a local generator e_i with f_i a meromorphic function, and taking the divisor of f_i on U_i. Changing the trivialisations multiplies each f_i by a unit, which does not change the divisor of f_i, so the local pieces agree on overlaps and glue to a global element of the divisor group.",
+ "examples": [
+  "A nonzero rational function on a smooth projective curve, viewed as a section of the trivial line bundle, with zeros and poles counted by order.",
+  "A nonzero meromorphic differential on a curve, viewed as a section of the canonical line bundle, with zeros and poles counted by order.",
+  "A nonzero rational section of O(2) on the projective line P^1 given by a binary quadratic form, with zeros counted by multiplicity.",
+  "A nonzero global regular section of a line bundle L on a smooth curve, whose zeros are counted by multiplicity."
+ ],
+ "nonexamples": [
+  "A meromorphic section of a rank-two vector bundle, which is not a section of an invertible sheaf and has no zero-and-pole count of this kind.",
+  "A meromorphic section of a line bundle with an essential singularity at a point, so it is not regular meromorphic and has no order there.",
+  "The zero section of a line bundle, which has no well-defined order along any component."
+ ],
+ "old_notion": "The divisor of a rational function, defined only for functions and requiring a global function rather than a section of a line bundle.",
+ "leak": []
+}

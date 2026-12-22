@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_06#11",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 152,
+ "term": "foncteur limite inductive et catégorie limite inductive de ℱ au-dessus de ℰ∘",
+ "move": "Form a universal recipient in which designated transport arrows become invertible.",
+ "guiding_question": "What should become invertible to turn transport into identifications?",
+ "situation": "Let ℱ be a category fibred over a base category ℰ. Each object of ℰ carries a fibre category, and each base arrow induces a transport functor between fibres, given by the cartesian arrows of the total category. Consider the model case in which a family of categories varies with a base. Transport along a base arrow relates fibres only up to a chosen comparison, and one would like to treat that transport as invertible so that fibres are identified along it. The goal is to build a single category that assembles all fibres of ℱ this way, with each base arrow contributing identifications rather than new directed morphisms, and to do this without choosing a splitting of ℱ. The total category does not achieve this, because it retains the base-directed arrows, which should become identifications in the assembled category. What is known is the fibred structure and its transport functors. What is missing is a notion P that, applied to ℱ and its cartesian arrows, yields a category with the correct universal behaviour toward functors that send transport to identities. Determine which notion P produces this category from ℱ alone.",
+ "forbidden_terms": [
+  "inductive limit",
+  "limite inductive",
+  "lim→",
+  "localization",
+  "localisation",
+  "colimit",
+  "S-inverting"
+ ],
+ "reference": "For ℱ fibred over ℰ, with S the class of cartesian morphisms of ℱ, the inductive limit category lim→ℱ is the localization ℱ[S^{-1}] of the total category at S. It is characterized by the universal property that functors from ℱ to any category C sending S to isomorphisms correspond bijectively to functors from lim→ℱ to C. Consequently, the functor Hom_{S^{-1}}(ℱ,·) is represented by lim→ℱ.",
+ "examples": [
+  "A fibred category over the arrow category [1] with fibres A and B and a functor u: A→B has inductive limit category B, since cartesian arrows identify each a with u(a).",
+  "A fibred category over a discrete base ℰ has inductive limit category equal to the disjoint union of its fibres.",
+  "The Grothendieck construction of a functor F from a poset ℰ to Cat has inductive limit category equal to the categorical colimit of F.",
+  "A fibred category over a groupoid ℰ has inductive limit category equal to ℱ itself, since its cartesian arrows are already invertible."
+ ],
+ "nonexamples": [
+  "The total category ℱ over [1] with u not an isomorphism: the cartesian arrow a→u(a) remains non-invertible, so ℱ itself is not the answer.",
+  "The disjoint union of fibres over a nontrivial base: the transport identifications between fibres are lost.",
+  "The category of cartesian sections of ℱ, which is a limit rather than a localization, and reverses the direction of the universal property."
+ ],
+ "old_notion": "The colimit of the pseudo-functor encoded by a chosen splitting of ℱ, which depends on that splitting.",
+ "leak": []
+}

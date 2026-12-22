@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_III_07#3",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~2",
+ "page": 128,
+ "term": "factorisation de Stein",
+ "move": "Factor a map through the spectrum of its own ring of invariant functions, so that one part satisfies the good hypothesis by construction and the other part is finite and carries all the discrete information.",
+ "guiding_question": "Can I quotient my map by everything its global invariants can detect, so that what remains has the good property automatically and the obstruction becomes a small finite object?",
+ "situation": "Let f: X → Y be a proper morphism of noetherian schemes. For proper holomorphic maps of complex analytic spaces there is a classical picture: the map decomposes so that the connected components of each fibre are recorded by points of a space lying over the base. The goal is a comparable structure for an arbitrary proper morphism of schemes, so that the connected components of every fibre are organized as the base point varies. A further aim is to show that fibres are connected whenever the direct image of the structure sheaf is the structure sheaf of the base. Available tools include coherence of the direct image of the structure sheaf and the comparison of completed stalks with functions on formal neighbourhoods of fibres. Zariski's connectedness theorem gives connectedness only under birationality or normality hypotheses, and says nothing about how components vary over the base. What is missing is a notion P: a canonical construction attached to every proper morphism, producing an object over Y that controls the components of all fibres at once.",
+ "forbidden_terms": [
+  "factorisation de Stein",
+  "Stein factorization",
+  "Stein factorisation",
+  "Stein's factorization",
+  "factorization",
+  "factorisation"
+ ],
+ "reference": "For a proper morphism f: X → Y of noetherian schemes, the Stein factorization of f is a decomposition f = g ∘ f' where g: Y' → Y is finite and f': X → Y' satisfies f'_*O_X ≅ O_{Y'}, with Y' = Spec_Y(f_*O_X). The finite morphism g is determined by f_*O_X, which is a coherent O_Y-algebra by the finiteness theorem.",
+ "examples": [
+  "The identity morphism of a proper scheme X over itself, with Y' = X and f' the identity.",
+  "The blow-up of the affine plane at the origin, mapping to the affine plane, where Y' is the affine plane itself and fibres are connected.",
+  "The disjoint union of two copies of P^1 over a field k mapping to Spec k, where Y' is two points.",
+  "A finite morphism X → Y, where Y' = X and g is the given morphism."
+ ],
+ "nonexamples": [
+  "The inclusion of the punctured affine line A^1 minus the origin into A^1, which is not proper and admits no such decomposition.",
+  "The inclusion of the generic point Spec k(t) into Spec k[t], which is not of finite type and not proper.",
+  "The inclusion of an open subscheme of a proper scheme, which is not proper in general."
+ ],
+ "old_notion": "Zariski's connectedness theorem: connectedness of fibres of proper birational maps onto normal bases, without any finite structure over the base.",
+ "leak": []
+}

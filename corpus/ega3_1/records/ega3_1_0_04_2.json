@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_04#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 26,
+ "term": "complexe simple défini par un bicomplexe",
+ "move": "Merge two independent directions into one total structure, and remember each direction as a filtration of it.",
+ "guiding_question": "If my data vary in two independent directions, what single object lets me compute in either order and compare?",
+ "situation": "We study a family of objects indexed by two independent integers. Each object carries two maps: one that moves the first index and one that moves the second. Within each direction the maps square to zero, and the two composites in either order agree in a controlled way. Our running model is the Čech–de Rham data attached to a manifold, where an open cover and a differential-form structure vary independently, and the tensor product of two bounded chain objects, which varies in two directions at once. For such a family, computing the homology by first taking one direction and then the other gives two answers that look unrelated. We want a single invariant that both computations approximate. Building it requires one graded object assembled from the whole two-index family, carrying one map that squares to zero, so that its homology can be compared with each iterated answer. The obvious candidate, adding the two maps together, fails because the maps do not compose to zero on their own, and because in each degree infinitely many terms may need to be added. We need a notion P that tells us which combinations of the two maps are admissible, and under which finiteness hypotheses the assembled object is well defined. Without P, the iterated computations cannot be linked and the comparison of the two resulting spectral sequences is unavailable.",
+ "forbidden_terms": [
+  "simple complex",
+  "complexe simple",
+  "total complex",
+  "bicomplex",
+  "bicomplexe",
+  "totalization",
+  "total differential"
+ ],
+ "reference": "Let K be a bigraded object with horizontal differential d' of bidegree (1,0) and vertical differential d'' of bidegree (0,1), where d'^2 = 0, d''^2 = 0, and d'd'' + d''d' = 0. Suppose that for each n only finitely many K^{i,j} with i+j = n are nonzero, or else that the relevant sums exist as a direct sum. The simple complex has terms K^n = ⊕_{i+j=n} K^{i,j} and differential d = d' + (-1)^i d'' on K^{i,j}, which satisfies d^2 = 0.",
+ "examples": [
+  "The tensor product A ⊗ B of two bounded chain complexes, with terms ⊕_{i+j=n} A_i ⊗ B_j.",
+  "The Čech–de Rham data of a manifold with a finite good open cover, where the Čech and de Rham degrees are the two gradings.",
+  "A first-quadrant array of finite-dimensional vector spaces with commuting horizontal and vertical maps, where each total degree is a finite direct sum.",
+  "The Hom complex Hom(P, Q) between bounded complexes P and Q of finitely generated projective modules."
+ ],
+ "nonexamples": [
+  "A bigraded object whose two maps commute without the sign correction, so the unsigned sum d' + d'' does not square to zero.",
+  "A bigraded object with infinitely many nonzero entries on one total degree, where the direct sum is not defined and no finiteness condition holds.",
+  "A single chain complex regarded as bigraded with only one nonzero differential, which has no second differential to combine."
+ ],
+ "old_notion": "The unsigned sum of the two differentials on the bigraded object, which fails to square to zero.",
+ "leak": []
+}

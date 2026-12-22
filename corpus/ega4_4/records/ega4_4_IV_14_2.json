@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_14#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~3",
+ "page": 111,
+ "term": "O_X-algèbre finie et étale",
+ "move": "Replace a pointwise condition on a finite object by the invertibility of one canonical pairing on its underlying bundle over the base.",
+ "guiding_question": "Is there a canonical pairing or determinant, compatible with base change, whose non-degeneracy is equivalent to my fibrewise property?",
+ "situation": "Let f: X → Y be a finite morphism of schemes, so that f_*O_X is a coherent O_Y-algebra. One studies covers of Y by X through the algebra f_*O_X alone. Some model cases are familiar: over a field, a finite product of field extensions; globally, a finite covering space; and extensions of number fields in which the new integers are controlled at every prime of the base. In each case the fibres behave like a finite set of distinct points, with no collisions. The goal is to isolate a condition on the algebra itself, one that can be read off the base. The natural approach is to take a locally free O_Y-module of finite rank and build a canonical global pairing from the multiplication. What is missing is a notion P of an O_Y-algebra, locally free of finite rank, such that P can be checked fibre by fibre at closed points, is stable under base change, and is equivalent to the pointwise condition on X. One needs to identify which canonical construction, compatible with base change, detects P.",
+ "forbidden_terms": [
+  "finite étale",
+  "étale",
+  "étale algebra",
+  "finie et étale",
+  "separable",
+  "trace form",
+  "discriminant",
+  "étale morphism"
+ ],
+ "reference": "An O_X-algebra S is finite étale if it is locally free of finite rank and its trace-type map S → Hom_{O_X}(S, O_X) is an isomorphism. Equivalently (Proposition 18.2.3 of the source), its fibres over the points of X are separable algebras, which for finite-dimensional algebras over a field means the trace form on each fibre is nondegenerate.",
+ "examples": [
+  "L1 × L2 over a field k, where L1 and L2 are finite separable field extensions of k.",
+  "Z[1/2][i] over Z[1/2], since the discriminant of Z[i] is -4, a unit in Z[1/2].",
+  "O_Y[t]/(t^2 - u) over a scheme Y, where u is a unit on Y and the characteristic is not 2.",
+  "k[x]/(x^3 - 1) over a field k whose characteristic does not divide 3."
+ ],
+ "nonexamples": [
+  "k[x]/(x^2) over a field k: locally free of rank 2, but the trace form is identically zero on the fibre.",
+  "Z[i] over Z: locally free of rank 2, but the discriminant -4 is not a unit at the prime 2.",
+  "k[t][x]/(x^p - t) over k[t] with char k = p: the fibre at t = 0 is purely inseparable, so the trace form vanishes there."
+ ],
+ "old_notion": "A finite locally free (flat) O_X-algebra, which imposes no condition on the fibres.",
+ "leak": []
+}

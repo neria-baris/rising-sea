@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_28#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 226,
+ "term": "faisceau des germes de fonctions méromorphes sur X",
+ "move": "Localize a sheaf of rings at its largest locally testable set of cancellable elements, then sheafify.",
+ "guiding_question": "What is the largest set of operations I can formally invert, testable locally, without identifying distinct objects I already have?",
+ "situation": "Let X be a ringed space, possibly non-reduced, whose structure sheaf may contain nilpotent sections and embedded components. On an integral complex analytic space or an integral scheme, the rational functions form a field, and on a reduced space one can work with functions defined on dense open sets. These are the model cases the theory must recover. The goal is to build, on an arbitrary ringed space, a sheaf in which the structure sheaf sits as a subsheaf, so that every module acquires sections with controlled poles, and then invertible sheaves and divisors can be defined on top of it. The naive attempt is to take the total algebra of each O_X(U) and glue. This produces a presheaf that generally fails the sheaf axioms, since restriction maps do not preserve the chosen denominators. What is missing is 'a notion P' of admissible denominator: a local condition on a section, checkable at each point, that selects enough elements to invert to reach the goal, yet is strong enough that the structure sheaf stays injective into the result and distinct sections stay distinct. The question is which family of denominators satisfies 'a notion P' and is maximal with respect to it.",
+ "forbidden_terms": [
+  "meromorphic",
+  "méromorphe",
+  "méromorphes",
+  "meromorphic functions",
+  "fonctions méromorphes",
+  "ring of fractions",
+  "zero-divisor"
+ ],
+ "reference": "A sheaf of meromorphic functions on X is the sheaf O_X[y^{-1}] obtained from O_X by inverting the subsheaf y of regular elements, where a local section is regular if it is a non-zero-divisor in each fibre. Its global sections form the ring M(X) of meromorphic functions on X, and the text, which begins 'est appelé le faisceau des germes de fonctions méromorphes sur X', names this sheaf the sheaf of germs of meromorphic functions.",
+ "examples": [
+  "X = Spec k[ε] with ε² = 0: every regular element is a unit, so the meromorphic sheaf equals O_X itself.",
+  "X = Spec k[x] integral: the meromorphic sheaf is the constant sheaf with value the field k(x).",
+  "X = Spec k[x,y]/(xy), reduced with two components: the global ring of meromorphic functions is k(x) × k(y).",
+  "X a connected complex manifold: M(X) is the ring of meromorphic functions on X in the classical sense, with sections over each open set determined locally."
+ ],
+ "nonexamples": [
+  "O_X[1/f] for a single global function f: inverting one element does not invert all regular elements, so it is not the full meromorphic sheaf.",
+  "The presheaf U ↦ (total ring of fractions of O_X(U)) without sheafification: restriction does not respect the denominators, so the sheaf axioms can fail.",
+  "Functions defined on a dense open subset of a non-reduced space: nilpotent information is lost, so the structure sheaf is not embedded."
+ ],
+ "old_notion": "The ring of rational functions on a dense open subset, or the function field of each irreducible component, valid only for reduced or integral spaces.",
+ "leak": []
+}

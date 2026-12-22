@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_11#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 84,
+ "term": "codimension codim(Y, X) d'une partie quelconque Y",
+ "move": "Extend an invariant using a local formula valid on its original domain.",
+ "guiding_question": "Which equivalent formula extends naturally to a larger class of inputs?",
+ "situation": "We work with preschemes and want to attach a numerical invariant to their subsets. For a closed subset of an affine noetherian scheme, the height of its defining ideal is a well-understood quantity; the height of an ideal in an affine noetherian ring is the classical example that organizes the theory. The aim is to build a notion P that assigns a value to every subset of a prescheme, so that the classical quantity is recovered on closed subsets. Current tools handle only closed loci, which are cut out by ideals. Arbitrary loci of points, such as open sets or sets of generic points, have no comparable invariant. One expects that a suitable reformulation of the closed-set quantity, one that makes no use of closedness, would serve as the starting point. What is missing is such a reformulation, together with a proof that the resulting value is finite for nonempty closed subsets in the locally noetherian case. Find the notion P that extends the classical invariant to arbitrary subsets while preserving its behaviour on closed subsets.",
+ "forbidden_terms": [
+  "codimension",
+  "codim",
+  "codim(Y, X)",
+  "infimum",
+  "local dimension",
+  "codimension de Y"
+ ],
+ "reference": "For a subset Y of a prescheme X, codim(Y, X) is the infimum, over all points y of Y, of the dimension of the local ring O_{X,y}. The infimum over the empty set is taken to be infinity. For closed subsets this agrees with the classical codimension given by heights of ideals.",
+ "examples": [
+  "Y = the generic point of an irreducible component of X: the local ring is a field, so the value is 0.",
+  "X = Spec k[x,y], Y = the closed point (x,y): the local ring has dimension 2, so the value is 2.",
+  "X = Spec k[x,y], Y = the line {x = 0}: its generic point has local ring of dimension 1, so the value is 1.",
+  "X = Spec k[x,y], Y = A^2 minus the origin, an open non-closed subset: the generic point of X lies in Y and gives value 0."
+ ],
+ "nonexamples": [
+  "Y = the empty subset of X: the value is infinity, not 0 or any finite number.",
+  "Y = X itself when X = Spec k[x,y]: the value is 0 (generic point), not the dimension 2 of X.",
+  "Y = the closed point (x,y) in Spec k[x,y] considered as a subset of the line Spec k[x]: the value is not 1, since the point lies outside the line's local rings in the sense of the definition."
+ ],
+ "old_notion": "The classical codimension of a closed subset, given by the height of its defining ideal in an affine noetherian ring.",
+ "leak": []
+}

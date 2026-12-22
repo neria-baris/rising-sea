@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_18#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": 406,
+ "term": "faisceau quotient à droite (resp. à gauche) de G par G′, noté G/G′ (resp. G′\\G)",
+ "move": "Replace a coset construction by the sheaf quotient of the internal relation defining its identifications.",
+ "guiding_question": "How can a quotient be defined intrinsically before global representatives or a geometric representing object are available?",
+ "situation": "Let S be a base scheme and let G be an S-group scheme containing a subgroup G′, where the inclusion G′ → G is a monomorphism. In an ordinary group, the translates gH of a subgroup H partition the group, and this partition is the model for what is sought over a scheme: a space whose points are translates of the subgroup. Pointwise, the orbit sets of T-valued points under the subgroup are only presheaves, and they can fail to glue along faithfully flat covers, because a representative of an orbit may exist only locally. One is trying to prove that these spaces behave well: that the natural map from the group is a covering, that the subgroup is recovered as the fibre over the identity, and that the construction commutes with base change. What is missing is a notion P that assigns to every such monomorphism a well-defined object on the big site, formed before any scheme representing it is known to exist. Without P, the general consequences of representability cannot be stated, because one does not yet know which objects are to be compared across base changes.",
+ "forbidden_terms": [
+  "quotient",
+  "coset",
+  "faisceau quotient",
+  "quotient sheaf",
+  "G/G′",
+  "G′\\G",
+  "right quotient",
+  "left quotient"
+ ],
+ "reference": "For a monomorphism u: G′ → G of S-group schemes, the right quotient G/G′ is the fpqc sheaf associated to the presheaf T ↦ G(T)/u(G′(T)) of right cosets; equivalently, it is the fpqc sheaf quotient of G by the equivalence relation consisting of pairs (g,h) with g⁻¹h ∈ G′, which is the image of G ×_S G′ under the automorphism (g,k) ↦ (g,gk) of G ×_S G. The left quotient G′\\G is defined symmetrically, using pairs with hg⁻¹ ∈ G′.",
+ "examples": [
+  "GL_n over a field k with B the upper triangular Borel subgroup: GL_n/B is the flag variety, a scheme.",
+  "G_m over Z with μ_n ⊂ G_m: the quotient is identified with G_m via the n-th power map.",
+  "SL_2 over Z with U the upper unipotent subgroup: the quotient is isomorphic to A² minus the origin.",
+  "Any monomorphism that is an isomorphism G′ → G: the quotient is the trivial one-point sheaf."
+ ],
+ "nonexamples": [
+  "The presheaf T ↦ G(T)/G′(T) before sheafification, which need not satisfy descent along faithfully flat covers.",
+  "The naive set G(k)/G′(k) of field-valued points, which forgets nonreduced and locally trivial information.",
+  "The set of translates of a non-normal subgroup, which carries no induced group structure."
+ ],
+ "old_notion": "The presheaf of pointwise right cosets T ↦ G(T)/G′(T), before fpqc sheafification.",
+ "leak": []
+}

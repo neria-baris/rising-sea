@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_01#7",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 114,
+ "term": "déploiement de G relativement à T",
+ "move": "Choose a lattice identification and trivialize the root lines.",
+ "guiding_question": "What choices turn a varying local description into a single reusable model?",
+ "situation": "Let G be a reductive group scheme over a base S, and let T be a maximal torus of G. For the diagonal torus of SL_n, one labels characters by a fixed lattice and picks generators of the root lines, which makes every computation concrete. Over a general base, however, characters of T become locally constant lattice-valued functions, so the labels can change from one connected component to another, and the root lines need not admit convenient generators. One wants to work with a single integral root datum throughout a whole family of such groups, and to show that each such group is locally described in a uniform way relative to T. What is missing is a notion P attached to the pair (G, T) that records the choices needed to keep the labels constant and the root lines free. Without P, one cannot pass from a local description to a single reusable model, and one cannot obtain a reduced root datum for the whole family.",
+ "forbidden_terms": [
+  "déploiement",
+  "deployment",
+  "deployed",
+  "splitting",
+  "split",
+  "split torus",
+  "splits"
+ ],
+ "reference": "Given a reductive S-group G and a maximal torus T of G, a deployment of G relative to T consists of an abelian group M together with an isomorphism T ≃ D_S(M). It also includes a root system R of G relative to T, such that the roots and coroots are constant on S and the root spaces g_α are free O_S-modules.",
+ "examples": [
+  "SL_n over a field k, with the diagonal torus and its character lattice Z^n / Z(1,...,1).",
+  "GL_n over a connected base S, with the diagonal torus, since the root data are constant.",
+  "PGL_2 over Spec Z, with the diagonal torus, whose root datum is constant over the whole base.",
+  "A constant group G_0 × S over S, where G_0 is split over a field and T is the constant torus T_0 × S."
+ ],
+ "nonexamples": [
+  "The group SL_1(D) over Q for a quaternion division algebra D, whose maximal torus is anisotropic and not diagonalizable.",
+  "The circle group SO_2 over R, which is a torus but is not diagonalizable over R.",
+  "A reductive group over Spec(k × k) with SL_2 on one component and PGL_2 on the other, whose root data are not constant."
+ ],
+ "old_notion": "A split reductive group over a field, which requires a diagonalizable maximal torus over a field and gives no control over families over a base.",
+ "leak": []
+}

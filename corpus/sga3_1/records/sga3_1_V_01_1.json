@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_V_01#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 265,
+ "term": "C-groupoïde",
+ "move": "Replace a binary relation by composable invertible arrows in the ambient category, retaining the diagrammatic identities needed for the construction.",
+ "guiding_question": "When a relation comes from structured transformations, how can I keep the transformations and their composition so the quotient remains mathematically tractable?",
+ "situation": "Consider an action of an ordinary algebraic group G on a variety X. Each group element g produces a transformation carrying a point x to the point gx, and these transformations compose by multiplication of group elements. Because the action need not be free, several distinct elements can carry the same point x to the same point y, so the family of transformations between two points can contain more than one member. The classical quotient theory works with equivalence relations, which record at most one connection between a pair of points and therefore discard this family. The goal is to prove quotient theorems for relations of this more general kind, as announced in the third volume of the theory. What is missing is a notion P: a structure on a relation that keeps the individual transformations and their composition, behaves uniformly as one varies over test points, and remains compatible with base change, so that induced structures can be compared and a quotient can be built under a quasi-section. Without such a notion, the quotient cannot be controlled. Determine what P should be, and show that objects with this structure support the quotient construction.",
+ "forbidden_terms": [
+  "C-groupoïde",
+  "C-groupoid",
+  "groupoïde",
+  "groupoid",
+  "cartesian square",
+  "source map"
+ ],
+ "reference": "A C-groupoid with base X0 is a scheme X1 with source and target maps X1 ⇒ X0 and a composition law, satisfying the cartesian conditions (0), (1), (2), the associativity square (4), and admitting a section s of the source map, such that for every test scheme T the set X1(T) is the set of arrows of an ordinary groupoid whose object set is X0(T).",
+ "examples": [
+  "The action groupoid of G acting on X: X1 = G × X, X0 = X, with arrows (g, x) from x to gx, for any action, free or not.",
+  "The pair groupoid X × X ⇒ X, with exactly one arrow between each ordered pair of points.",
+  "The trivial groupoid X1 = X0 = X, whose only arrows are identities."
+ ],
+ "nonexamples": [
+  "The monoid (N, +) viewed as a one-object category: composition is fine, but arrows have no inverses, so the test-point sets are not groupoids.",
+  "A preorder on a set, such as x ≤ y: it has at most one arrow per pair but is not symmetric, so arrows do not invert."
+ ],
+ "old_notion": "Ordinary equivalence relations, which record at most one arrow between two points and so cannot represent nonfree group actions.",
+ "leak": []
+}

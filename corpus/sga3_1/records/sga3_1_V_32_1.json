@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_32#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 514,
+ "term": "anneau pseudocompact à gauche",
+ "move": "Define a complete object by finite-length approximations.",
+ "guiding_question": "Can finite approximations and completeness replace a restrictive global hypothesis?",
+ "situation": "Among topological rings with identity, one seeks a notion P that preserves the good behaviour of a noetherian local ring with the topology of its maximal ideal. For such a ring, the ring is recovered from its artinian quotients, each a finite-length module, and this description is what one hopes to keep when noetherianity is dropped. The model example is such a local ring, and the aim is to extend the elementary theory of formal groups over fields to more general bases of this kind. What is missing is a condition weaker than noetherianity that still lets finite-level algebraic approximations control the whole ring. Without it, an arbitrary topological ring gives no assurance that its finite approximations recover it. One must find a topology on a commutative ring, not presupposed to be noetherian, in which neighbourhoods of zero are governed by finite-level data, and then show that the ring is the limit of its approximations. Can a notion P, phrased through finite approximations together with a requirement of convergence, replace the restrictive global hypothesis?",
+ "forbidden_terms": [
+  "pseudocompact",
+  "pseudo-compact",
+  "anneau pseudocompact",
+  "left pseudocompact",
+  "complete",
+  "separated"
+ ],
+ "reference": "A topological ring with identity is pseudocompact on the left if it is separated and complete and has a base of neighbourhoods of 0 consisting of left ideals of finite colength. For a commutative ring, these left ideals are ideals of finite length.",
+ "examples": [
+  "The p-adic integers Z_p with the p-adic topology, whose ideals p^n Z_p have finite colength.",
+  "Any finite ring with the discrete topology.",
+  "The power series ring F_p[[t]] with the t-adic topology.",
+  "An infinite product of finite fields with the product topology."
+ ],
+ "nonexamples": [
+  "Z with the p-adic topology: separated, but not complete.",
+  "An infinite field k with the discrete topology: separated and complete, but the zero ideal has infinite colength.",
+  "The Laurent series field k((t)) with the t-adic topology: its neighbourhoods of 0 are not ideals of the field, so no base of left ideals exists."
+ ],
+ "old_notion": "Complete noetherian local rings with the maximal-ideal topology, where noetherianity guarantees the artinian-quotient description.",
+ "leak": []
+}

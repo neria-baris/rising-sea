@@ -1,0 +1,32 @@
+{
+ "id": "ega3_2_III_08#4",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 67,
+ "term": "propriété d'échange (pour un entier p)",
+ "move": "Bundle a family of proven equivalent conditions into one named property, so that whichever form is easiest to verify delivers all the others.",
+ "guiding_question": "When exactly do my two operations commute, and can that commutation be restated as an intrinsic property of one functor that can be checked at the cheapest inputs?",
+ "situation": "Given a morphism f: X → S of schemes and a fixed degree p, one studies the higher direct images of coherent sheaves and asks when they can be computed fibrewise. In topology, the fibres of a proper map compute cohomology without any extra hypothesis. In complex analysis, Grauert's theorem gives the answer when fibre dimensions are constant over a reduced base. Beyond these settings, the global flatness hypotheses used so far are too strong, and the sufficient conditions require control of the whole family. The goal is a degree-by-degree criterion that is both necessary and sufficient, and that remains valid when the base is non-reduced. Such a criterion should be an intrinsic property of a single associated functor, checkable at the cheapest inputs, so that the problem reduces to exactness of one functor at a time. Closed immersions, where all higher images vanish, and projective space over any base, where twisted line bundle cohomology is free, are known cases. What is missing is a notion P that ties fibrewise computation to exactness of the cohomology functors, so that vanishing of higher cohomology on fibres yields local freeness.",
+ "forbidden_terms": [
+  "propriété d'échange",
+  "exchange property",
+  "échange",
+  "exchange",
+  "base change",
+  "change of base"
+ ],
+ "reference": "For a fixed integer p, a morphism f has the exchange property in degree p if the following are equivalent: the functor T_p is right exact; T_p is isomorphic to M ⊗ - for some sheaf M; the canonical map (7.7.3.1) is an isomorphism; the functor T_{p-1} is left exact; and the base change morphisms in degree p are isomorphisms.",
+ "examples": [
+  "The identity morphism of any scheme, where every base change morphism is trivially an isomorphism.",
+  "A closed immersion of schemes, where the higher direct images vanish and fibrewise and global computations agree.",
+  "The structure morphism of projective space over any base, where cohomology of twisted line bundles is free and stable under arbitrary extension of the base.",
+  "A smooth proper family of curves of constant genus over a reduced base, where h^0 and h^1 of the fibres are constant."
+ ],
+ "nonexamples": [
+  "A proper family of curves over a non-reduced base where the arithmetic genus is constant but the dimension of H^0 jumps at the closed point, so the degree-zero condition fails.",
+  "A morphism whose total space is not flat over the base, such as a union of two lines mapping to a line with an excess H^0 over the special point, where the fibre cohomology differs from the cohomology of the fibre of the direct image."
+ ],
+ "old_notion": "Flatness of the whole family (Tor-independence over the base), or reducedness of the base together with constant fibre dimension (Grauert's criterion).",
+ "leak": []
+}

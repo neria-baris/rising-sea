@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_04#10",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 30,
+ "term": "suites spectrales d'hypercohomologie",
+ "move": "Extend a derived invariant from single objects to complexes, and read it through two filtrations of one auxiliary object.",
+ "guiding_question": "Should my invariant be applied to the whole diagram of data at once rather than piece by piece, and what two ways of slicing it would compute it?",
+ "situation": "Let T be an additive functor between abelian categories, for instance global sections on sheaves of abelian groups over a space. Its derived functors are defined on single objects: take an injective resolution of the object and apply T. Now consider a complex K of objects, such as the holomorphic de Rham complex, whose invariants under T one wants to compute as a whole. Applying the derived functors to each term separately, or to each cohomology object separately, loses the gluing between degrees, since a complex is not determined by its cohomology. The model to imitate is the de Rham case, where one expects an invariant of K that recovers the cohomology of the underlying space. The goal is to build a notion P attached to the pair (T, K) that is independent of choices, that uses a resolution of the whole complex rather than of its terms, and that carries two natural ways of slicing its data into computations. One also wants to know when P can be computed by applying T directly to a resolution made of acyclic objects, without injectives, and under what boundedness hypotheses the computation becomes exact in every degree. What is missing is a construction producing this invariant from the complex and the functor, together with a proof that it does not depend on the resolution chosen.",
+ "forbidden_terms": [
+  "hypercohomology",
+  "hypercohomologie",
+  "spectral sequence",
+  "suite spectrale",
+  "bicomplex",
+  "bicomplexe"
+ ],
+ "reference": "For an additive functor T and a complex K, choose a Cartan-Eilenberg injective resolution L of K, so that T(L) is a double complex. The two spectral sequences of the double complex T(L), one for each of its filtrations, are called the hypercohomology spectral sequences of T with respect to K.",
+ "examples": [
+  "T = Gamma on sheaves and K a single sheaf in degree 0: both sequences reduce to the derived functors of that sheaf.",
+  "T = Gamma and K the holomorphic de Rham complex of a complex manifold, where the sequences compute de Rham cohomology.",
+  "T = Hom(A, -) on modules and K a bounded complex of modules.",
+  "T = Gamma and K a bounded complex of injective sheaves, where the resolution can be taken to be K itself."
+ ],
+ "nonexamples": [
+  "The derived functors R^qT of a single object, which involve no complex and give only one sequence.",
+  "The long exact sequence attached to a short exact sequence of complexes, which is one exact sequence, not two spectral sequences of a double complex.",
+  "A double complex built from separate injective resolutions of each term, with no resolution of the whole complex behind it."
+ ],
+ "old_notion": "Derived functors applied separately to each term or to each cohomology object of the complex.",
+ "leak": []
+}

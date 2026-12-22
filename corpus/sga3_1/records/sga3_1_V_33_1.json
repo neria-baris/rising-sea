@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_33#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 520,
+ "term": "A-module pseudocompact topologiquement libre",
+ "move": "Replace finite-support combinations by a complete product construction.",
+ "guiding_question": "What is the completed analogue of a free object?",
+ "situation": "Let A be a ring equipped with a linear topology, and consider the category of Hausdorff A-modules that are complete in an inverse-limit sense and closed under products and closed submodules. Over a field, the linearly compact vector spaces form a well-understood class with a clean structure theory, and one would like an analogous understanding over A. The goal is to describe the projective objects of this category and their local behavior, meaning how a projective decomposes into indecomposable local pieces. Naive candidates fail: the direct sum of copies of A is generally not complete for the relevant topology, so it cannot serve as a building block. Products of objects in the category stay in the category, and projectives split into local components, but it is unclear which generating object should play the role that a basis plays for ordinary modules once completion is taken into account. Suppose one introduces a notion P of objects in this category that is preserved under products and whose local components satisfy a condition of the same kind. What is the precise definition of P, and does it recover the projective objects?",
+ "forbidden_terms": [
+  "topologically free",
+  "topologiquement libre",
+  "topologically",
+  "pseudocompact",
+  "pseudocompacte",
+  "A-module pseudocompact topologiquement libre"
+ ],
+ "reference": "A pseudocompact A-module M is topologically free if it is isomorphic to a product of a family (A_i)_{i in I} of copies of A, where each A_i equals A. The index set I may be finite or infinite.",
+ "examples": [
+  "Z_p viewed as a module over itself, where A = Z_p: a single copy of A, so the product has one factor.",
+  "A^N for a finite discrete ring A with the product topology: a countable product of copies of A.",
+  "A^I for an infinite set I and a finite discrete ring A with the product topology: an uncountable product of copies of A.",
+  "A itself for a finite discrete ring A: a finite product (one copy) of A."
+ ],
+ "nonexamples": [
+  "The direct sum of countably many copies of F_p with the discrete topology: infinite and discrete, so not compact.",
+  "Q_p viewed as a Z_p-module: not compact, so it fails the compactness requirement.",
+  "The direct sum of countably many copies of a finite discrete ring A, with the product-type topology: not complete for that topology."
+ ],
+ "old_notion": "A free A-module with a basis, which the completed notion replaces, since a direct sum of copies of A is generally not complete.",
+ "leak": []
+}

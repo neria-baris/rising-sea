@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 79,
+ "term": "quasi-isotrivial (H is quasi-isotrivial)",
+ "move": "Strengthen a local trivialization by proving a more restrictive covering exists.",
+ "guiding_question": "When can a broad local trivialization be replaced by a better behaved one?",
+ "situation": "Consider finite-type group schemes of multiplicative type over a base S, with the model case of a group D(M) attached to a finitely generated abelian group M. For each such group one knows that it becomes trivial after a covering in the fpqc topology, which is a very broad local condition. The goal is to show that every such group can be trivialized after a covering of a more restrictive kind, one under which a suitable local model agrees with the original group near a chosen point. The known local trivialization does not directly yield this sharper statement, since fpqc coverings may be wildly ramified or non-reduced. One needs a notion P of local behavior for groups over a base, such that a broad trivialization can be replaced by a better-behaved one, and such that P holds for every finite-type multiplicative-type group. Once P is available, the corollary that these groups all satisfy P would follow directly. What is missing is a criterion that turns the broad local trivialization into the sharper one, and a precise statement of what P requires of the covering.",
+ "forbidden_terms": [
+  "quasi-isotrivial",
+  "quasi-isotriviale",
+  "isotrivial",
+  "étale",
+  "split",
+  "déployé",
+  "constant"
+ ],
+ "reference": "A group scheme H over a base S is quasi-isotrivial if there exists a surjective étale morphism S' → S such that the base change of H to S' is isomorphic to a constant group scheme over S'. Equivalently, H becomes constant after some surjective étale base change.",
+ "examples": [
+  "Z/nZ over any base S: already a constant group scheme, so take S' = S.",
+  "μ_n over Spec Q: becomes isomorphic to Z/nZ after adjoining primitive n-th roots of unity, a finite étale cover.",
+  "Any finite étale group scheme over a field k, trivialized by a finite Galois extension of k."
+ ],
+ "nonexamples": [
+  "α_p over F_p: infinitesimal and non-reduced, so no étale base change makes it a constant group.",
+  "μ_p over F_p: non-reduced fibers obstruct any étale trivialization.",
+  "G_m over a field k: smooth and connected, not isomorphic to any constant group scheme after any base change."
+ ],
+ "old_notion": "fpqc-locally split: trivialized after some surjective fpqc covering S' → S.",
+ "leak": []
+}

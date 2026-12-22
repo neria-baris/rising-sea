@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_04#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 307,
+ "term": "sous-groupes paraboliques opposés",
+ "move": "Select the unique opposite whose intersection with P is the specified Levi.",
+ "guiding_question": "When does a shared part determine a unique complementary object?",
+ "situation": "Let G be GL_n over a field. Fix a block diagonal Levi subgroup L, and consider the block upper triangular parabolic subgroups whose Levi factor is L. In GL_n, the block lower triangular parabolic with the same block sizes also contains L as a Levi factor, and it is the natural partner in the decompositions one wants to use. Results about these pairs are known, but the proofs in the source compare several equivalent tests, and it is not clear which test should be the basis for a general theory. The goal is to decide, for an arbitrary reductive group G, any chosen Levi subgroup L, and two parabolic subgroups, whether those parabolics relate to L in the required way, and to describe the resulting configuration. Current results cover only minimal parabolics, so the general case is open. What is missing is a notion P that, given two parabolic subgroups and a Levi subgroup, determines when they are related in this way. Any such notion should reduce to the block-triangular example in GL_n and should explain why the shared Levi, rather than the parabolics alone, governs the relation.",
+ "forbidden_terms": [
+  "opposite",
+  "opposés",
+  "opposé",
+  "opposition",
+  "opposed",
+  "opposite parabolic",
+  "sous-groupes paraboliques opposés"
+ ],
+ "reference": "Two parabolic subgroups P and Q of a reductive group G are opposite when their intersection P ∩ Q is a Levi subgroup of both P and Q. Equivalently, P and Q share a common Levi subgroup L, and the unipotent radical of Q is the opposite of the unipotent radical of P relative to L. The equivalence of these conditions is the content of Théorème 4.3.2.",
+ "examples": [
+  "In GL_2, the upper triangular Borel subgroup and the lower triangular Borel subgroup: their intersection is the diagonal torus, a Levi subgroup of both.",
+  "In GL_3, the block upper triangular parabolic with blocks (2,1) and the block lower triangular parabolic with blocks (2,1), both with Levi GL_2 × GL_1: their intersection is that Levi.",
+  "In GL_3, the block upper triangular parabolic with blocks (1,2) and the block lower triangular parabolic with blocks (1,2), with common Levi GL_1 × GL_2.",
+  "In GL_n, the upper triangular Borel subgroup and the lower triangular Borel subgroup for any n, with intersection the diagonal torus."
+ ],
+ "nonexamples": [
+  "In GL_2, the upper triangular Borel subgroup paired with GL_2 itself: the intersection is the Borel, which is not reductive, so it is not a Levi subgroup of GL_2.",
+  "In GL_3, the upper triangular Borel subgroup paired with a block upper triangular parabolic containing it: the intersection is the Borel, not a Levi subgroup of the larger parabolic.",
+  "In GL_3, a block upper triangular parabolic paired with itself: the intersection is the whole parabolic, which is not a Levi subgroup of it."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_02#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 292,
+ "term": "type t(P) d'un sous-groupe parabolique",
+ "move": "Descend the open and closed subset of Dyn(G) defined by the adapted pinning.",
+ "guiding_question": "Which label can be compared across different coordinate choices?",
+ "situation": "Let G be a split reductive group over a base scheme, with root system A₂, so it has exactly two maximal parabolic subgroups once a torus and a positive system are fixed. In the model case, each maximal parabolic is matched with one of the two vertices of a fixed diagram of simple roots, which gives a convenient label. The difficulty is that this matching depends on the torus, the positive system, and the chosen coordinates, and changing any of them reshuffles the vertices. One wants to attach to each parabolic a label that depends only on the parabolic itself, that behaves well over a general base where no global splitting is available, and that stays stable under changes of coordinates. If such labels exist, parabolics carrying the same label should be classified by one homogeneous space, which would turn a classification question into a comparison of labels. What is missing is a notion P that assigns this label intrinsically and extends beyond the split case.",
+ "forbidden_terms": [
+  "t(P)",
+  "type t(P)",
+  "parabolic type",
+  "type of parabolic",
+  "Dyn(G)",
+  "Dynkin scheme",
+  "Δ(P)"
+ ],
+ "reference": "For a reductive group G over a base scheme S and a parabolic subgroup P of G, the label t(P) is the open and closed subscheme of the Dynkin scheme Dyn(G) obtained from the subset Δ(P) of simple roots determined by any pinning adapted to P, via the canonical isomorphism Dyn(G) ≃ Δ_S. In general it is defined by descent, and the resulting subscheme does not depend on the chosen pinning.",
+ "examples": [
+  "Borel subgroup B of a split group G: its label is the empty subscheme, since Δ(B) is empty.",
+  "Stabilizer of a line in SL₃ over a field: its label is one vertex of the A₂ diagram, determined by an adapted pinning.",
+  "Stabilizer of a plane in SL₃ over a field: its label is the other vertex of the A₂ diagram, distinct from the line case.",
+  "Parabolic subgroup of a quasi-split unitary group over a field: its label is obtained by descent from an adapted pinning over a splitting extension."
+ ],
+ "nonexamples": [
+  "A label given by one vertex chosen through a particular torus, which changes to a different vertex when the torus is replaced by another one.",
+  "A label given by the subset of simple roots listed in a fixed ordering, which changes when the simple roots are reordered.",
+  "A constant label equal to the full set of simple roots, which is the same for every parabolic and so distinguishes nothing."
+ ],
+ "old_notion": "A label taken as the subset of simple roots determined by a chosen pinning, which is not independent of that pinning.",
+ "leak": []
+}

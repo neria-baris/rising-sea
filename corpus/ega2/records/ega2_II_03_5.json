@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_03#5",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 20,
+ "term": "racine d'un idéal dans S_+",
+ "move": "Relativize an algebraic operation to the part of the structure that the geometry can actually detect.",
+ "guiding_question": "Which of my inherited notions test parts of the structure that have no observable effect, and how should each be restricted to the observable part?",
+ "situation": "Let S = ⊕_{d≥0} S_d be a graded ring over a field, and let S_+ = ⊕_{d>0} S_d be its positive-degree part, a non-unital ring. The model case is the projective Nullstellensatz: the set of points of Proj(S) cut out by a homogeneous ideal is unchanged when the ideal is replaced by one that agrees with it away from the irrelevant part. Our goal is to describe the closed sets of Proj(S) purely in terms of ideals of S_+, so that each closed set V_+(I) is determined by a single canonical ideal attached to I. The difficulty is that the ordinary ideal-theoretic invariants of S see degree-zero data that Proj(S) never observes, so they give the wrong answer. We need a notion P, defined inside S_+, that sees exactly the observable part of the structure and is preserved by the ideals that arise from closed sets. Once P is available, we also want to deduce integrality of Proj(S) with an explicit function field. What is missing is the right restriction of the inherited ideal-theoretic notions to S_+.",
+ "forbidden_terms": [
+  "racine d'un idéal",
+  "racine",
+  "radical",
+  "nilradical",
+  "nilpotent",
+  "radical ideal"
+ ],
+ "reference": "For an ideal 𝔞 of S_+, the radical of 𝔞 in S_+ is the set of elements s ∈ S_+ such that s^n ∈ 𝔞 for some n ≥ 1. The nilradical of S_+ is the radical in S_+ of the zero ideal.",
+ "examples": [
+  "S = k[x,y] with deg x = deg y = 1 and 𝔞 = (x²) ⊂ S_+: the radical in S_+ is (x), since x ∈ S_+ and x² ∈ 𝔞.",
+  "S = k[x,y] with deg x = deg y = 1 and 𝔞 = (x) ⊂ S_+: 𝔞 equals its own radical in S_+.",
+  "S = k[x]/(x²) with deg x = 1: the nilradical of S_+ = (x) is all of S_+.",
+  "S = k[x,y]/(x²) with deg x = deg y = 1: the nilradical of S_+ is (x), while y is not in it."
+ ],
+ "nonexamples": [
+  "y ∈ S_+ for S = k[x,y] with deg x = deg y = 1 and 𝔞 = (x²): no power of y lies in (x²), so y is not in the radical in S_+.",
+  "ε ∈ S_0 for S = k[ε]/(ε²) with ε in degree 0: ε is nilpotent in S but lies outside S_+, so it is not in the nilradical of S_+, which is 0.",
+  "x + y ∈ S_+ for S = k[x,y]/(x²) with deg x = deg y = 1: (x+y)^n = y^n + n·x·y^(n-1) is never zero, so x + y is not in the nilradical of S_+."
+ ],
+ "old_notion": "The ordinary radical of an ideal of S, which may include degree-zero elements and so records structure invisible to Proj(S).",
+ "leak": []
+}

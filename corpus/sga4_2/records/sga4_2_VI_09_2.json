@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_09#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 174,
+ "term": "limite projective au sens des 2-catégories",
+ "move": "Allow coherent isomorphisms in the universal property and compare at the level of categories.",
+ "guiding_question": "What changes when equality of structures is replaced by equivalence?",
+ "situation": "A family of categories is indexed by a small diagram, and the transition functors between them are given only up to coherent natural isomorphism, as happens when one fibres a topos over a base. A fibred topos over a site gives fibre categories with pullback functors that compose only up to chosen isomorphisms. The model example is a diagram of categories in which each arrow comes with an isomorphism between transported objects, so that a family of objects compatible across the diagram can be assembled. The goal is to construct, from such a diagram, a single object that records global sections compatible with the diagram, and to prove that its defining property is invariant under replacing the chosen isomorphisms by others. So far one can only build such an object when the compatibility holds on the nose, which forces accidental constraints on the chosen representatives. What is missing is a notion P that identifies the correct comparison data and makes the construction independent of those choices, so that it applies to fibred topoi and survives equivalence of structures.",
+ "forbidden_terms": [
+  "limite projective",
+  "projective limit",
+  "2-catégories",
+  "2-categories",
+  "pseudo-functor",
+  "pseudofunctor",
+  "pseudocone",
+  "pseudo-cone"
+ ],
+ "reference": "Let F be a pseudofunctor from a small category I to the 2-category of categories. A projective limit of F in the sense of 2-categories is an object L together with comparison functors to each F(i) and natural isomorphisms for each arrow of I, satisfying the coherence conditions of a pseudocone, such that for every category X the induced functor from the category of functors X to L to the category of pseudocones from X to F is an equivalence. Commutation is required only up to the specified isomorphisms, not as strict equalities.",
+ "examples": [
+  "The category of cartesian sections of a split fibred category over a base, where transition isomorphisms are the given splitting data.",
+  "The homotopy limit of a diagram of groupoids, computed as the category of pseudocones over the diagram.",
+  "The category of pseudo-natural transformations from the constant pseudofunctor at a category C to a pseudofunctor F, for a discrete indexing category.",
+  "The category of sections of a Grothendieck fibration over a base category, viewed as the limit of its fibres along pullback functors."
+ ],
+ "nonexamples": [
+  "The strict 2-limit of a non-strict pseudofunctor, where composites must be equal on the nose and the category may be empty despite equivalent data.",
+  "The category of sections chosen through a fixed splitting, which changes when the splitting is replaced by an isomorphic one.",
+  "A diagram of categories whose strict limit identifies only objects with equal representatives, rather than up to isomorphism."
+ ],
+ "old_notion": "The strict 2-limit, in which commutations of the diagram are required to be strict equalities.",
+ "leak": []
+}

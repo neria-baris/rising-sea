@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_IV_03#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 208,
+ "term": "crible de la catégorie C",
+ "move": "Replace a chosen list of tests by its closure under refinement.",
+ "guiding_question": "Which tests should be included automatically whenever a test is accepted?",
+ "situation": "Let C be a category and X an object of C. In topology, an open cover of a space is a collection of open subsets whose union is the whole space, and the open subsets contained in a fixed open form a downward-closed family; this is the model example for how test objects organize themselves. One would like to extend the idea of covering to an arbitrary category, where there are no points and no unions. The natural data is a collection of morphisms into X that certify X in the sense of a cover. Experience shows that a hand-chosen list of such morphisms is fragile: pulling a cover back along a morphism, or refining it, can produce test morphisms that the list does not contain. The goal is a notion P of a collection of morphisms into X that is intrinsically stable under these operations, so that every test accepted for a cover comes with the tests it forces. What is missing is a rule that, from a single accepted test, determines which other tests must be included automatically, and an object-level description that makes this closure canonical rather than chosen by hand.",
+ "forbidden_terms": [
+  "sieve",
+  "crible",
+  "sous-foncteur",
+  "subfunctor",
+  "subobject",
+  "sous-objet",
+  "terminal presheaf",
+  "final functor"
+ ],
+ "reference": "A sieve on a category C is a subfunctor S of the final functor e: C^op → Set, which sends every object to a one-point set; equivalently, S is a subobject of the terminal presheaf. Concretely, S assigns to each object U a subset S(U) of a singleton, and whenever S(U) is nonempty and V → U is a morphism of C, S(V) is nonempty.",
+ "examples": [
+  "The whole terminal presheaf e, selecting every object of C (the maximal sieve).",
+  "The empty subfunctor, selecting no object of C.",
+  "For a fixed object X, the subfunctor selecting each U that admits some morphism U → X.",
+  "For a topological space, the open subsets U contained in a fixed open V, viewed as a subfunctor of the terminal presheaf on the poset of opens."
+ ],
+ "nonexamples": [
+  "The representable presheaf Hom(-, X), whose values can have many elements, so it is not a subobject of the terminal presheaf.",
+  "The open subsets containing a fixed nonempty open V: this is not downward-closed, since a smaller open need not contain V.",
+  "A single morphism U → X in a category with a nonidentity morphism V → U, where the family does not include the composite V → X."
+ ],
+ "old_notion": "A chosen covering family of morphisms into a fixed object, not required to be stable under pullback or refinement.",
+ "leak": []
+}

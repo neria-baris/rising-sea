@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_12#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~3",
+ "page": 93,
+ "term": "se coupent transversalement au point x (relativement à S)",
+ "move": "Specialise a general relative condition on two maps to two subobjects, recovering the classical notion as smoothness of the intersection with additive codimension.",
+ "guiding_question": "When do two sets of constraints become independent, so that their codimensions add and their first-order equations form a direct sum?",
+ "situation": "Let S be a base scheme and X a smooth S-scheme. Inside X sit two closed subschemes Y and Z, each cut out by its own system of equations, and their scheme-theoretic intersection T is cut out by both systems together. At a point x common to Y and Z, one expects T to have the dimension predicted by the dimensions of Y and Z, but this expectation can fail: T may be too large, may carry nilpotent thickening, or may fail to be smooth over S at x. A one-sided condition on the canonical maps from Y and Z into X is known to control this behaviour, and in simple cases such as two lines through the origin of a plane it clearly holds. However, the one-sided formulation does not show whether the answer depends on the order in which Y and Z are taken, and it is unclear how to verify the expected behaviour directly from the subschemes. The goal is to isolate a notion P, attached to the pair (Y, Z) at x, which guarantees that T is smooth over S at x with additive codimension, is symmetric in Y and Z, and agrees with the one-sided formulation in either order. Such a notion should be checkable on tangent data at x and should imply that the conormal sheaf of T decomposes as a direct sum of the restricted conormal sheaves of Y and Z.",
+ "forbidden_terms": [
+  "transversal",
+  "transversally",
+  "transverse",
+  "transversality",
+  "se coupent",
+  "se coupent transversalement",
+  "intersect transversally"
+ ],
+ "reference": "Two closed subschemes Y and Z of X, over a base S, meet transversally at a point x (relative to S) when their scheme-theoretic intersection T = Y x_X Z is smooth over S at x and its codimension at x equals the sum of the codimensions of Y and Z at x, so that the pair of canonical injections is transversal at x. The condition is symmetric in Y and Z, and it is equivalent to the one-sided transversality of the canonical injections taken in either order.",
+ "examples": [
+  "The x-axis and the y-axis in the affine plane over a field: they meet at the origin, the intersection is reduced, and the codimensions add to 2.",
+  "Two planes in affine 4-space meeting at a single point: each has codimension 2, and the intersection point has codimension 4.",
+  "The plane z = 0 and the line x = y = 0 in affine 3-space: the intersection is the origin, of codimension 3 = 1 + 2.",
+  "Two smooth curves in a smooth surface meeting at a point with distinct tangent lines: the intersection is reduced and of the expected dimension."
+ ],
+ "nonexamples": [
+  "The line y = 0 and the parabola y = x^2 in the affine plane: the intersection is Spec k[x]/(x^2), which is nonreduced, hence not smooth.",
+  "The x-axis and the y-axis in affine 3-space: they meet at the origin, of codimension 3, while the codimensions 2 and 2 sum to 4.",
+  "Two equal lines y = 0 in the affine plane: their intersection is a line of dimension 1, not the expected dimension 0."
+ ],
+ "old_notion": "The one-sided condition that the pair of canonical injections from Y and Z into X is transversal at x, taken with a fixed order of the two morphisms.",
+ "leak": []
+}

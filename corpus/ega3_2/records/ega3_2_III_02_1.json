@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_02#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 13,
+ "term": "hypertor local d'indice n (de complexes de modules quasi-cohérents)",
+ "move": "Use functoriality to carry the extra structure of the inputs onto the output, then reinterpret the output as an object living over the combined base of that structure.",
+ "guiding_question": "What symmetries or actions on my inputs pass automatically to the output, and on what space does the output therefore naturally live?",
+ "situation": "Let S be a base scheme and let X = Spec B and Y = Spec C be affine S-schemes, where B and C are algebras over a common ring A. Given complexes P. of B-modules and Q. of C-modules, one can form, for each index n, an algebraic invariant of P. and Q. over A. This invariant is only an A-module. It has no geometric support, so one cannot localize it, take its cohomology on a space, or compare it with other constructions on the product X×_S Y, which is affine with coordinate ring B⊗_A C. A model case is the situation over a field, where each side carries a single module and the index-zero invariant is just the tensor product of the two modules. In positive index the invariant records the failure of the two complexes to be transverse, as in the classical intersection multiplicity formula. The goal is to construct a notion P that assigns to the pair (P., Q.) and to each index n an object living on X×_S Y, compatible with the module structures of B and C, so that spectral sequences relating this sheaf to the global algebraic invariant can be set up. What is missing is any construction that produces such a sheaf directly from the two complexes, without first passing through the global A-module.",
+ "forbidden_terms": [
+  "local hypertor",
+  "hypertor local",
+  "hypertor",
+  "hypertor local d'indice",
+  "Tor",
+  "derived tensor"
+ ],
+ "reference": "For affine S-schemes X = Spec B and Y = Spec C over an affine base with A = O(S), and complexes P. of B-modules and Q. of C-modules, the local hypertor of index n is the quasi-coherent O_{X×_S Y}-module associated to the graded B⊗_A C-module Tor_n^A(P., Q.), where B⊗_A C acts through the actions of B and C on P. and Q. respectively. It is therefore a sheaf on X×_S Y = Spec(B⊗_A C) whose global sections are Tor_n^A(P., Q.).",
+ "examples": [
+  "A = k, B = k[x], C = k[y], P. = B and Q. = C in degree 0: the index-0 local hypertor is the structure sheaf of Spec k[x,y] = A^2.",
+  "A = k[t], B = C = k[t], P. = Q. = k[t] free in degree 0: all index-n local hypertors with n > 0 vanish.",
+  "A = k[t], B = C = k[t], P. = Q. = k[t]/(t) as modules in degree 0: the index-1 local hypertor is a skyscraper sheaf of length 1 on the point Spec(k) = Spec(k⊗_{k[t]}k).",
+  "A = k, B = k[x], C = k[y], P. = B[0] and Q. = C[0] with a nonzero index-1 term: the local hypertor of index 1 is the sheaf attached to the zero graded piece, namely zero."
+ ],
+ "nonexamples": [
+  "The bare A-module Tor_n^A(P., Q.) with no sheaf structure on X×_S Y, since it has no support and cannot be localized.",
+  "The sheaf on X obtained by pushing forward along X×_S Y → X, since it discards all of the Q. data.",
+  "The derived tensor product P.⊗^L Q. as a complex on X×_S Y, since it is not a single sheaf for each index n."
+ ],
+ "old_notion": "The algebraic invariant Tor_n^A(P., Q.) as a bare A-module, with no geometric support on the fibre product.",
+ "leak": []
+}

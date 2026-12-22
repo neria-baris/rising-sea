@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XX_04#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 55,
+ "term": "catégorie D des couples (Gm,S → T → Gm,S, L)",
+ "move": "Replace a geometric object by smaller data controlling its maps.",
+ "guiding_question": "Which compact invariant determines both objects and their morphisms?",
+ "situation": "Consider a base scheme S and the elementary systems over it. One wants to understand their maps through simpler invariants, and the full structure of these systems appears to be larger than what seems necessary to determine those maps. Twisted forms of GL2 and SL2 provide model examples, each with a torus and a line bundle attached to it, and these examples suggest what the right bookkeeping should look like. The goal is to classify elementary systems by their torus and line-bundle data, so that a comparison with explicit invariants becomes available. What is missing is an argument that this data suffices. One would like to introduce a notion P, built from the torus and the line bundle, that is attached to each elementary system, that determines both the system and its morphisms, and that yields an equivalence with the classifying data. Which compact invariant determines both objects and their morphisms, and does establishing that it does so settle the classification?",
+ "forbidden_terms": [
+  "catégorie D",
+  "category D",
+  "couples",
+  "triples",
+  "root datum",
+  "coroot"
+ ],
+ "reference": "An object of D over a scheme S is a quadruple (T, α, α*, L), where T is a torus over S, α: T → G_m,S and α*: G_m,S → T are homomorphisms of group schemes with α∘α* equal to the squaring map [2], and L is an invertible O_S-module. The source passage does not specify morphisms, so this reference fixes none.",
+ "examples": [
+  "T = G_m,S, α = identity, α* = squaring map, L = O_S: then α∘α* = [2].",
+  "T = diagonal torus of GL2 over S, α(diag(a,b)) = a/b, α*(t) = diag(t,t⁻¹), L = O_S: then α∘α*(t) = t².",
+  "T = diagonal torus of SL2 over S, α(diag(a,a⁻¹)) = a², α*(t) = diag(t,t⁻¹), L = O_S: then α∘α* = [2].",
+  "T = G_m,S, α = squaring map, α* = identity, L a nontrivial invertible module over a base with nontrivial Picard group."
+ ],
+ "nonexamples": [
+  "T = G_m,S with α = identity and α* = [3]: α∘α* = [3], not [2].",
+  "The diagonal torus data of SL2 with α and α* as above, but L a locally free module of rank 2: L is not invertible.",
+  "T = G_m,S, α = squaring map, α* = identity, and α∘α* given as squaring, but α* is only a set-theoretic map, not a group homomorphism."
+ ],
+ "old_notion": "",
+ "leak": []
+}

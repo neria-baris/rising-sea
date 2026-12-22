@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_04#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 166,
+ "term": "sous-groupe de Cartan",
+ "move": "Characterize a subobject intrinsically by its internal operation and its connected symmetry, then transport the characterization through a simplifying central quotient.",
+ "guiding_question": "Can I characterize a familiar subobject by symmetry conditions that remain meaningful outside the setting of its original construction?",
+ "situation": "Let G be a smooth connected algebraic group over an algebraically closed field k. Borel developed a structural theory for connected affine groups around a distinguished class of closed subgroups. In the classical affine setting, the model example is the family of centralizers of maximal tori, which behave well under conjugation and each contain a unique maximal torus. The goal is to build a notion P of closed subgroup of G that is intrinsic to G, reproduces this behavior for affine groups, and stays meaningful when G is nonaffine, for instance when G contains an abelian-variety part. Borel's proofs rely on affine-only tools, such as linear representations and fixed-point arguments, which do not transfer directly. One natural route is to pass to a quotient by a connected central subgroup, making the group affine, and then pull the structure back. What is missing is a condition on a subgroup, stated inside G and not in terms of how it was constructed, that singles out exactly the subgroups with the expected properties and is preserved under such quotients. Without it, one cannot state the uniqueness of the associated maximal torus or the functoriality of the family in general.",
+ "forbidden_terms": [
+  "Cartan subgroup",
+  "sous-groupe de Cartan",
+  "Cartan",
+  "nilpotent",
+  "normalizer",
+  "self-normalizing"
+ ],
+ "reference": "A closed algebraic subgroup C of G is a Cartan subgroup if and only if C is smooth, nilpotent, and set-theoretically equal to its connected normalizer N_G(C)^0. Such a C equals the centralizer C_G(T) of a unique maximal torus T of G, namely the unique maximal torus of C.",
+ "examples": [
+  "An abelian variety E viewed as a subgroup of itself: it is commutative, hence nilpotent, and its normalizer is all of E.",
+  "The diagonal torus of GL_n(k), which is nilpotent and equal to its connected normalizer in a connected reductive group.",
+  "The product G = E x G_m with E an elliptic curve: G is commutative, so G itself satisfies the condition.",
+  "A maximal torus of SL_2(k), which is its own connected normalizer and is nilpotent."
+ ],
+ "nonexamples": [
+  "The upper triangular Borel subgroup of SL_2(k), which is not nilpotent.",
+  "The normalizer of a split torus in SL_2(k), which is disconnected and strictly larger than its connected normalizer.",
+  "The maximal unipotent subgroup of SL_2(k), which is nilpotent but whose connected normalizer is the Borel subgroup, not itself."
+ ],
+ "old_notion": "Borel's notion for connected affine groups: the centralizer of a maximal torus, with the equality of the group and its normalizer proved using affine methods.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXIV_01#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 217,
+ "term": "épinglage de type R (R-épinglage)",
+ "move": "Choose generators on the simple root lines after identifying the torus.",
+ "guiding_question": "Which small collection of choices determines the whole object?",
+ "situation": "Consider a split reductive group G over a base scheme, equipped with a split maximal torus T. One wants to rigidify the situation so that isomorphisms between split groups can be controlled. The model example is the special linear group SL_n with its diagonal torus, where the elementary matrices E_{i,i+1} provide natural generators of the root spaces. The goal is to attach to a split group a structure that pins down an isomorphism uniquely and allows datum automorphisms to be realized concretely. A splitting of G, however, only labels the root lines of the torus; it says nothing about which nonzero vectors span those lines, so the generators remain free to vary and an isomorphism of groups cannot yet be forced to respect them. The missing ingredient is a notion P: a small collection of choices, made on the torus and on the root spaces, that determines the whole object and removes the freedom in the generators. One must identify which choices are sufficient, show that they fix an isomorphism uniquely, and verify that every such choice can be realized.",
+ "forbidden_terms": [
+  "pinning",
+  "épinglage",
+  "R-pinning",
+  "R-épinglage",
+  "pinned",
+  "root vector",
+  "simple root",
+  "coroot"
+ ],
+ "reference": "An R-pinning of a reductive group G is an isomorphism from the diagonalizable group D_S(M) onto a maximal torus T of G, identifying the root datum R with the root system of G relative to T and its dual R* with the set of corresponding coroots, together with a choice of nonzero root vector X_alpha in the root space g_alpha for each simple root alpha. The data are used to fix the identification of G with its standard split model, so that isomorphisms respecting them are unique.",
+ "examples": [
+  "SL_n with the diagonal torus and the elementary vectors E_{i,i+1} in the root spaces of the simple roots.",
+  "GL_n with the diagonal torus and the elementary matrices E_{i,i+1} as root vectors for the simple roots.",
+  "Sp_{2n} with its diagonal torus and a chosen nonzero vector in each simple root space.",
+  "The split group G_2 with a maximal split torus and one nonzero vector in each of its two simple root spaces."
+ ],
+ "nonexamples": [
+  "A split group with a maximal torus and an identification of its roots, but no chosen root vectors: the generators in the root spaces remain free.",
+  "A split group together with root vectors chosen for every root rather than only the simple ones, which is a stronger datum than needed.",
+  "A non-split reductive group with a maximal torus and a choice of root vectors, since the roots are not defined over the base in the required way."
+ ],
+ "old_notion": "",
+ "leak": []
+}

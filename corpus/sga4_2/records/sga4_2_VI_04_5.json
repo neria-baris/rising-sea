@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_04#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 137,
+ "term": "topos fini",
+ "move": "Require a presentation as presheaves on a finite category.",
+ "guiding_question": "When can an abstract category of observations have a finite presentation?",
+ "situation": "Presheaf categories on small categories form a rich class of toposes. A small poset with a handful of elements gives a presheaf category whose generating representables can be written down explicitly, and this is the model case. The aim is to understand which toposes arise from presentations that can be carried out by listing generating objects and their relations in full. Exercise-level results show that a presheaf presentation with enough essential points determines the category of such points, up to idempotent completion. What is missing is a condition P on a topos that singles out those presented this way, together with a test deciding whether an abstract category of observations satisfies P. A list of objects alone does not control the morphisms or their relations, so the presentation cannot be checked from the list. Work out which toposes satisfy a notion P, how P is witnessed by a presentation, and whether P is preserved under equivalence and under passing to idempotent completions.",
+ "forbidden_terms": [
+  "topos fini",
+  "finite topos",
+  "finite category",
+  "finite",
+  "finitely many objects"
+ ],
+ "reference": "A topos E is called finite if there exists a finite category C (one with finitely many objects and finitely many morphisms) such that E is equivalent to the presheaf category Ĉ of set-valued functors on C^op.",
+ "examples": [
+  "Set: presheaves on the trivial category with one object and only its identity morphism.",
+  "Set^→: presheaves on the arrow category 0 → 1.",
+  "Set^{BG} for a finite group G: presheaves on the one-object category whose morphisms are the elements of G.",
+  "Presheaves on the four-element diamond poset."
+ ],
+ "nonexamples": [
+  "Sh(ℝ): sheaves on the real line, which admit no presentation as presheaves on a category with finitely many morphisms.",
+  "Set^{BZ}: actions of the integers, presented only by the infinite one-object category BZ.",
+  "Presheaves on the poset ℕ of natural numbers under ≤, whose presentation needs infinitely many generators."
+ ],
+ "old_notion": "Presheaf topos on an arbitrary small category, with no restriction on the size of the indexing category.",
+ "leak": []
+}

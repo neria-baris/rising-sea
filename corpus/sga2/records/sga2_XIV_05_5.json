@@ -1,0 +1,33 @@
+{
+ "id": "sga2_XIV_05#5",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIV~1",
+ "page": 206,
+ "term": "profondeur étale de A",
+ "move": "Specialize a relative invariant to its canonical local case to obtain an intrinsic invariant of the basic local object.",
+ "guiding_question": "On what smallest local object does my hypothesis really depend, and can it be named as an invariant of that object alone?",
+ "situation": "Consider a singular point of a variety over an algebraically closed field, and let A be the local ring at that point. Its germ has a punctured neighbourhood whose low-degree connectivity, the link, is the geometric object one would like to control. A theorem of the kind studied here asks for a hypothesis at each point of an open set U, verified on strict localizations, and the proofs so far use only this point-by-point hypothesis. What is missing is a numerical invariant of the ring A alone that governs when the hypothesis holds, one that can be read off from algebra and then compared with the geometric connectivity of the link. Without it, the hypothesis can only be checked for sheaves on the whole scheme, which is more than the argument requires. One would like to know, for a given ring, the smallest number attached to it that makes the hypothesis hold, and to test whether this number matches an algebraically computable quantity. The plan is to prove a comparison between a notion P of A and a geometric invariant of the link, using a local Lefschetz-type statement, and then to derive special cases of the Lefschetz theorems. The obstacle is that the candidate notion P must depend only on A, not on any ambient sheaf or subset.",
+ "forbidden_terms": [
+  "profondeur étale",
+  "étale depth",
+  "prof_ét",
+  "depth",
+  "profondeur",
+  "local cohomology"
+ ],
+ "reference": "For a noetherian local ring A with maximal ideal m and closed point s, the étale depth prof_ét(A) is defined as the depth of A at s, that is, the length of a maximal A-regular sequence in m. It is the ordinary depth of the local ring, evaluated at its closed point rather than on a sheaf relative to a closed subset.",
+ "examples": [
+  "k[[x,y]], a regular local ring of dimension 2: value 2.",
+  "k[[x,y]]/(xy), a node, a hypersurface with value 1.",
+  "k[[x,y]]/(x^2,xy), with value 0, since x is killed by m.",
+  "k[[x,y,z]]/(xy-z^2), the cone over a conic, Cohen-Macaulay with value 2."
+ ],
+ "nonexamples": [
+  "The dimension of k[[x,y]]/(x^2,xy), which is 1 while the relevant value is 0.",
+  "The polynomial ring k[x,y], which is not local, so it has no single closed point at which to evaluate.",
+  "A coherent sheaf on a curve taken relative to a closed subset, which depends on the subset rather than on the local ring alone."
+ ],
+ "old_notion": "The depth of a sheaf relative to a closed subset of a scheme, which needs a subset rather than the ring alone.",
+ "leak": []
+}

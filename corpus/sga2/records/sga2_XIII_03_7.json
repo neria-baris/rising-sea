@@ -1,0 +1,32 @@
+{
+ "id": "sga2_XIII_03#7",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 163,
+ "term": "profondeur homotopique n le long de Y",
+ "move": "Turn a recurring vanishing range of relative local invariants into a named numerical invariant, modelled on a known one in the linear theory.",
+ "guiding_question": "Which vanishing range do all my hypotheses really express, and can I name it as a single number that is local, checkable and comparable across theories?",
+ "situation": "Consider a topological space X containing a locally closed subset Y, and a complex analytic space X' studied near Y. For a manifold M with a closed subset Y of codimension m, removing Y leaves the low-dimensional homotopy groups of M unchanged up to degree m-2, and surjective in degree m-1. This stable behaviour measures how far Y is from disconnecting or creating loops. One wants Lefschetz-type theorems: for a hyperplane section U of X, the homotopy groups of U and X should agree in a range governed by the local geometry of X along Y. Current formulations assume that the absolute invariants vanish at each point of Y. Analytic spaces have no generic points along a subvariety where such conditions can be imposed, so this hypothesis is not intrinsic to Y. What is missing is a notion P, attached to Y itself and computed relative to the complement of Y in each neighbourhood. P should record the range of vanishing, be local and checkable, and be comparable across theories. With P, one could state an equivalence between a global statement on all open sets and a local Hurewicz-type criterion.",
+ "forbidden_terms": [
+  "homotopical depth",
+  "profondeur homotopique",
+  "homotopy depth",
+  "prof hptY",
+  "depth",
+  "profondeur",
+  "relative homotopy groups"
+ ],
+ "reference": "A topological space X has homotopical depth at least n along a locally closed subset Y if, for every point x of Y and every integer i < n, the relative local homotopy group π^Y_i(X, x) is trivial. Equivalently, the vanishing holds pointwise along Y for all degrees below n.",
+ "examples": [
+  "R^m with Y the origin, for every n <= m",
+  "An open disc in R^2 with Y a single point, for n <= 2",
+  "Any space X with Y empty, for every n, since no points of Y are tested"
+ ],
+ "nonexamples": [
+  "A 2-sphere with Y a single point: the local group in degree 2 is Z, so it fails for n = 3",
+  "Two planes meeting at a point, with Y the meeting point: the local invariant in degree 1 is nontrivial, so it fails for n = 2"
+ ],
+ "old_notion": "Cohomological depth along Y, i.e. vanishing of local cohomology with supports in Y in degrees below n; the algebraic counterpart of the homotopy condition.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_06#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~2",
+ "page": 326,
+ "term": "racines de G relativement à Q",
+ "move": "Identify all positive relative data by their canonical transport maps.",
+ "guiding_question": "How can a family of local descriptions define one invariant?",
+ "situation": "A reductive group G over a field k contains a split torus Q, and Q acts on the Lie algebra of G by the adjoint action, so the Lie algebra is organized by how Q scales its pieces. For GLₙ with the diagonal torus, the upper triangular matrices single out a distinguished half of this organization, and the question is whether such a choice can be made canonically. Different choices of minimal parabolic subgroup and split torus produce different labelings of the same structure, so the resulting data depend on bookkeeping. One is trying to prove that the labelled data are unique up to a canonical transport. The known fact is that isomorphisms between the choices preserve the distinguished half and compose transitively. What is missing is a notion P that identifies the index objects of this structure intrinsically, without reference to any chosen torus or parabolic. Once a notion P is in hand, one expects a clean description of parabolics containing a minimal one through subsets of distinguished simple elements, and a single invariant assembled from local descriptions.",
+ "forbidden_terms": [
+  "relative roots",
+  "relative root",
+  "roots",
+  "root",
+  "racines",
+  "racine",
+  "weights"
+ ],
+ "reference": "Let G be a reductive group over a field k and Q a split torus in G. The relative roots of G relative to Q are the nonzero characters α of Q (defined over k) for which the weight space Lie(G)_α = {X ∈ Lie(G) : Ad(q)X = α(q)X for all q ∈ Q} is nonzero. The defining condition is that Lie(G)_α ≠ 0, not that it vanishes.",
+ "examples": [
+  "GL₂ with Q the diagonal torus: the characters t₁/t₂ and t₂/t₁ (the off-diagonal entries of gl₂ have these weights).",
+  "GL₃ with Q the diagonal torus: the six characters tᵢ/tⱼ with i ≠ j.",
+  "SL₂ with Q the diagonal torus diag(t, t⁻¹): the characters t² and t⁻² on the off-diagonal entries of sl₂.",
+  "GL₂ with Q the diagonal torus and the character t₁t₂⁻¹ tested on the upper right entry, giving a nonzero weight space."
+ ],
+ "nonexamples": [
+  "The trivial character of Q, which is excluded by the nonzero requirement even though its weight space contains the diagonal of Lie(G).",
+  "The determinant character t₁t₂ of GL₂ restricted to the diagonal torus, whose weight space in gl₂ is zero.",
+  "The scalar character t ↦ t of the center of GL₂, which does not occur as a weight of the adjoint action on gl₂."
+ ],
+ "old_notion": "Absolute roots of G with respect to a maximal torus over an algebraic closure of k, which are defined without restricting to characters of a split torus over k.",
+ "leak": []
+}

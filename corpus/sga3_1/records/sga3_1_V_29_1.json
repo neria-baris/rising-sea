@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_29#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 490,
+ "term": "algèbre enveloppante restreinte d'une p-algèbre de Lie quasi-cohérente Up(G)",
+ "move": "Glue a local universal construction using compatibility with restriction.",
+ "guiding_question": "Does a local construction commute with restriction well enough to glue?",
+ "situation": "We work over schemes of characteristic p. Over a single commutative ring, an algebra carrying a bracket and a p-th power operation can be sent to an algebra of operators built from its sections, and localization of the base ring commutes with this construction. This is the model example. The target is a global object over an arbitrary characteristic-p scheme S whose sections over each affine open recover the local algebra, and which carries a coalgebra-in-groups structure needed in a later section. The gap is that the algebra built on each open set has no automatic reason to fit together with restriction maps, so the local assignments need not glue. The diagnosis we have is that a base-change isomorphism shows the local constructions agree on overlaps. What is missing is a notion P: a way of packaging the local data into a single object on S that is quasi-coherent and glues. The guiding question is whether a local construction commutes with restriction well enough to glue.",
+ "forbidden_terms": [
+  "restricted enveloping algebra",
+  "algèbre enveloppante restreinte",
+  "enveloping algebra",
+  "enveloppante",
+  "Up(G)",
+  "p-Lie algebra",
+  "Lie algebra"
+ ],
+ "reference": "For a scheme S of characteristic p and a quasi-coherent p-Lie algebra G on O_S, the restricted enveloping algebra U^p(G) is the sheaf associated to the presheaf V ↦ U^p(Γ(V, G)) on the Zariski site of S. On an affine open V it has sections Γ(V, U^p(G)), and this sheaf is quasi-coherent.",
+ "examples": [
+  "S = Spec F_p with G = F_p, zero bracket and zero p-map: U^p(G) is F_p[x]/(x^p).",
+  "S = Spec k (k a field of characteristic p) with G the Lie algebra of GL_n and its p-th power map given by matrix p-th power: U^p(G) is the sheaf of restricted enveloping algebras of gl_n over k.",
+  "S = Spec F_p with G the Lie algebra of SL_2 over F_p: U^p(G) is a finite locally free O_S-algebra.",
+  "G = 0 on any characteristic-p scheme S: U^p(G) is O_S."
+ ],
+ "nonexamples": [
+  "A Lie algebra over a ring of characteristic zero with no p-th power operation, since the construction requires the p-map.",
+  "The presheaf V ↦ U^p(Γ(V, G)) before sheafification, which need not satisfy gluing and so is not the sheaf in question.",
+  "A sheaf of groups whose sections over affine opens form a ring with no compatible p-structure on the underlying Lie-type data."
+ ],
+ "old_notion": "The presheaf V ↦ U^p(Γ(V, G)), which is not in general a sheaf.",
+ "leak": []
+}

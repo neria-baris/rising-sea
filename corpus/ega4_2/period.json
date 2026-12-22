@@ -1,0 +1,270 @@
+{
+ "dates": [
+  {
+   "item": "Published as EGA IV, seconde partie, Publ. Math. IHÉS 24 (1965), pp. 5-231. It covers §§2-7 of Chapter IV: flatness and descent of local properties, associated primes and primary decomposition, dimension and separability over fields, dimension and depth, Serre's conditions (R_k), (S_k), Cohen-Macaulay, regular, normal, the 'geometric' variants over a field, openness of loci, and in §7 the theory of completions, Nagata rings and excellent rings.",
+   "source": "cited (title page)"
+  },
+  {
+   "item": "Manuscript received 15 December 1963, so the text was essentially finished by late 1963. It was written up by Dieudonné from Grothendieck's notes and plans, as was all of EGA.",
+   "source": "cited (date of receipt); authorship practice is period knowledge"
+  },
+  {
+   "item": "The material was developed roughly 1961-1963, alongside SGA 1 (1960-61), SGA 2 (1962), the start of SGA 3 (1962-64) and the preparation of SGA 4 (1963-64). EGA was not a seminar; IV_2 was conceived as the commutative-algebra backbone that these seminars needed.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The neighbouring installments are EGA 0_IV + IV_1 (IHÉS 20, 1964), IV_3 (IHÉS 28, 1966) and IV_4 (IHÉS 32, 1967). The text refers forward to a Chapter V on general descent technique, which was never written; descent was treated instead in SGA 1 VIII and in Grothendieck's Bourbaki talks.",
+   "source": "cited (forward reference to chap. V); the rest is period knowledge"
+  },
+  {
+   "item": "Serre's 'Algèbre locale, multiplicités' (course 1957-58, printed 1965) and Bourbaki Algèbre commutative chapters 1-7 (1961-65) were being finalized at the same time. Several local-algebra results here are therefore stated either independently of those texts or as an extension of them (in 0_IV).",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "EGA 0_I, I, II, III. The text explicitly uses: the definition of f-flat Modules and flat morphisms (0_I 6.7.1), flatness and localization (0_I 6.3.3), the canonical morphisms Spec(O_y) -> Y (I 2.4.1), the affine criterion for flatness (III 1.4.15.1), and coherence and proper-base-change techniques from EGA III.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA 0_IV (IHÉS 20): the commutative-algebra prerequisites. These include flatness criteria (local criterion of flatness), depth and Cohen-Macaulay modules, regular rings and Serre's homological characterization, formally smooth and formally étale algebras, Cohen structure theorems, and differential modules.",
+   "source": "cited (part of the same Chapter IV; referenced as 0_IV)"
+  },
+  {
+   "item": "M. Nagata, 'Note on a chain condition for prime ideals' (1959), and more broadly Nagata's 'Local Rings' (1962). Nagata supplies the pathologies: non-catenary noetherian rings, noetherian domains with non-finite normalization, and the 'pseudo-geometric' (Nagata) rings that §7 recasts as universally Japanese rings.",
+   "source": "cited ([33]); Local Rings as a book is period knowledge"
+  },
+  {
+   "item": "H. Hironaka, 'Resolution of singularities of an algebraic variety over a field of characteristic zero' (Ann. Math. 79, 1964), plus an announced article on projective morphisms. These motivate §7.9, where excellence is extracted as the class of rings where resolution should be possible and openness of the regular locus follows from resolution.",
+   "source": "cited ([34], [35])"
+  },
+  {
+   "item": "S. Abhyankar, local uniformization of algebraic surfaces in characteristic p > 0 (1956). This is evidence that resolution questions make sense beyond characteristic 0, which feeds the conjecture in 7.9 that quasi-excellent schemes admit resolution.",
+   "source": "cited ([36])"
+  },
+  {
+   "item": "H. Cartan, Séminaire ENS 13e année (1960-61), 'Familles d'espaces complexes et fondements de la géométrie analytique'. Grothendieck lectured there on construction techniques in analytic geometry. It supplies the model of complex-analytic local rings, which are excellent, and analytic flatness and fibre techniques.",
+   "source": "cited ([37]); contents period knowledge"
+  },
+  {
+   "item": "J.-P. Serre, 'Groupes algébriques et corps de classes' (1959). It supplies algebraic groups over non-closed fields, fields of definition, and separability/inseparability phenomena relevant to §4 (fields of definition, separable algebras, radicial extensions).",
+   "source": "cited ([38])"
+  },
+  {
+   "item": "Serre's FAC (1955) and GAGA (1956): coherent sheaves and the comparison of algebraic and analytic local rings via completion (flatness of O_alg -> O_an). This is the model for ascent and descent along flat local maps (§6).",
+   "source": "period knowledge (very likely in the EGA bibliography [1]-[32], not shown here)"
+  },
+  {
+   "item": "Serre, 'Algèbre locale, multiplicités' and Serre's homological theorems: regular is equivalent to finite global dimension, regularity localizes, and Serre's normality criterion (R1)+(S2). This underlies 5.8 and 6.12.",
+   "source": "period knowledge (likely cited in the EGA bibliography)"
+  },
+  {
+   "item": "Auslander-Buchsbaum (1955-59): the formula pd + depth = dim, and the fact that regular local rings are UFDs. Rees and Northcott on depth (grade). Together they give the homological theory of depth used in §§5-6.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski-Samuel, Commutative Algebra I-II (1958-60): primary decomposition, Krull dimension, the chain conditions, completions, analytic irreducibility and normality of completions, and Zariski's results on the normality of complete local rings of normal varieties.",
+   "source": "period knowledge (likely cited in the EGA bibliography)"
+  },
+  {
+   "item": "Chevalley's constructibility theorem and Chevalley's 'Sur la théorie des variétés algébriques' / Séminaire Chevalley. These are the source of the theorems in §6 that loci such as Reg, CM, Nor and U_{S_k} are constructible or open.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, 'Foundations of Algebraic Geometry' (1946): fields of definition, regular and separable extensions, generic points. Section 4 (dimension over a field, separability, corps de définition) translates Weil's theory into schemes and replaces 'varieties over a universal domain' with base change of k-preschemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "MacLane's criterion for separable extensions (1939) and Cartier's/Mac Lane's p-bases. These are used to characterize geometrically reduced algebras and separability via Ω and formal smoothness.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cohen's structure theorem for complete local rings (1946) and Nagata's work on henselian rings. Complete local rings are excellent, which is the base case of §7.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Tate's rigid analytic spaces (1961-62 notes, published 1971). The 'anneau des séries formelles restreintes sur un corps valué complet' (7.4.8) is the Tate algebra, which the text shows to be excellent in suitable cases (the general case was done later by Kiehl).",
+   "source": "cited (notation k{T_1,...,T_n}, 7.4.8); Tate's manuscript is period knowledge"
+  },
+  {
+   "item": "Grothendieck's Tôhoku (1957), Cartan-Eilenberg (1956), Godement (1958): derived functors and Ext/Tor. These are the tools for the homological characterizations of depth and flatness.",
+   "source": "period knowledge (Tôhoku and Godement are cited in EGA 0_I/0_III)"
+  },
+  {
+   "item": "Grothendieck's 'Technique de descente et théorèmes d'existence' (Sém. Bourbaki 1959-62) and SGA 1 VIII: fpqc descent. Section 2 deliberately avoids the general descent technique and proves only those descent statements reachable by direct flatness arguments.",
+   "source": "cited in spirit (text says general descent is postponed to chap. V); the documents are period knowledge"
+  },
+  {
+   "item": "Local cohomology and depth (SGA 2, 1962). This gives the cohomological interpretation of prof and the Lefschetz-type theorems requiring (S_k), and is the background for depth along a closed subset (prof_T, 5.10).",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Need for a robust local theory of morphisms that is stable under base change and descends along faithfully flat maps. The program was to know exactly how properties P (reduced, normal, regular, CM, (R_k), (S_k), dimension) of X, Y and the fibres relate for flat f: X -> Y (§6: ascent/descent, 'P(X) iff P(Y) and P(fibres)').",
+   "source": "cited (introduction to §2: 'propriétés de descente par les morphismes plats ou fidèlement plats')"
+  },
+  {
+   "item": "Foundations for étale cohomology and the Weil conjectures (SGA 4, 1963-64; SGA 5). Smooth, étale and unramified morphisms (IV_4), henselization, and the behaviour of normality and regularity under étale maps all rest on §§5-7.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Varieties over non-perfect and non-closed fields: the arithmetic case and fibres of morphisms, whose residue fields are rarely perfect. This drives the 'geometric' properties (geometrically reduced, normal, regular, (R_k) geometric, 6.7.6), separable algebras (4.6), the inseparability exponent, and fields of definition (4.8.4) as replacements for Weil's universal domain.",
+   "source": "cited (index entries); motivation is period knowledge"
+  },
+  {
+   "item": "Resolution of singularities (Hironaka 1964) and the question of which noetherian rings are 'geometric enough'. §7 isolates excellent rings (7.8.2): universally catenary, with geometrically regular formal fibres and open regular loci in finite-type algebras. It proves that excellence is stable under finite type and localization, and that resolution implies openness of Reg (7.9).",
+   "source": "cited ([35], [36]; index 'anneau excellent 7.8.2')"
+  },
+  {
+   "item": "Nagata's counterexamples (non-catenary rings, non-Japanese DVRs, normal local rings with non-normal completion). These forced a precise analysis of formal fibres, which reduces the 'bad behaviour' of A to the behaviour of A -> Â.",
+   "source": "cited ([33]) plus period knowledge"
+  },
+  {
+   "item": "Moduli and Hilbert-scheme constructions (FGA). These require openness and constructibility of loci of good fibres (e.g. the locus where fibres are geometrically normal or CM), so that representing functors can be restricted to open subschemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lefschetz theorems and purity (SGA 2). These need depth conditions (S_k), coprofondeur, Z^(n) and depth along closed subsets (5.7, 5.10), and Hartogs-type extension across codimension ≥ 2 for (S_2).",
+   "source": "period knowledge (notations prof_T, Z^(n), coprof are cited in the index)"
+  },
+  {
+   "item": "Complex and rigid analytic geometry. The goal was to have one local algebra applying to algebraic, analytic and formal situations: the Cartan seminar, and Tate algebras in 7.4.8.",
+   "source": "cited ([37], 7.4.8)"
+  },
+  {
+   "item": "Dimension theory of morphisms and fibres (Chevalley's semicontinuity, dimension formula). Universally catenary rings (5.6.2) and the dimension formula govern when dim of fibres is well behaved.",
+   "source": "cited (5.6.2) plus period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "A flat morphism is a 'continuous family' or fibration. Global properties are inherited from base plus fibres, much as for fibre bundles in topology (e.g. smooth total space iff smooth base and fibres for submersions).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Algebraic local ring vs analytic local ring vs completion. Serre's GAGA flatness O_alg -> O_an -> Ô, and the principle that 'good' rings behave like their analytic or formal neighbourhoods. Excellence makes precise when the algebraic ring is 'as good as' its completion.",
+   "source": "period knowledge (Cartan seminar [37] cited)"
+  },
+  {
+   "item": "Depth as a cohomological dimension invariant. Depth is like the connectivity of the link of a singularity; (S_2) is like the Hartogs extension property and normal-space removability in complex analysis. Local cohomology is the analogue of cohomology with supports.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Number fields vs function fields. Excellent rings include Z, rings of integers, complete local rings, and finite-type algebras over fields, so the theory unifies arithmetic and geometric local rings. Dedekind domains of characteristic 0 are excellent, whereas in characteristic p excellence can fail (Nagata's DVRs).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Base change of the ground field k -> k' as the scheme-theoretic replacement for 'points over a universal domain' (Weil). 'Geometric' properties are properties after all such base changes, in the same way that topological invariants are insensitive to coefficient extension.",
+   "source": "cited (corps de définition 4.8.4, geometric properties 6.7.6); the analogy is period knowledge"
+  },
+  {
+   "item": "Separability of field extensions vs smoothness. A separable extension is a 'smooth point' over the base field (formal smoothness of K/k is equivalent to separability, Cohen), so inseparability is the arithmetic analogue of a singular fibre.",
+   "source": "period knowledge (formal smoothness in 0_IV)"
+  },
+  {
+   "item": "Primary decomposition and associated primes as 'embedded components' with geometric meaning (cycles premiers associés, 3.1.1). Algebra is rephrased as geometry of supports of sections, analogous to supports of distributions or sheaf sections.",
+   "source": "cited (index 3.1.1, 3.2.5)"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Popescu's general Néron desingularization theorem (1985-86; Swan's exposition 1998).",
+   "appeared": "1985-1990",
+   "reveals": "A regular morphism of noetherian rings (flat with geometrically regular fibres) is a filtered colimit of smooth algebras. This explains why 'geometrically regular formal fibres' is the right axiom in 7.8: it is exactly what makes A -> Â approximable by smooth maps, giving Artin approximation for excellent henselian rings. Tool: define a class of 'good' objects by requiring that the comparison map to an ideal completion be ind-smooth."
+  },
+  {
+   "item": "Ratliff's theorems (1970-71): universally catenary is equivalent to formally catenary for noetherian local rings.",
+   "appeared": "1970-1971",
+   "reveals": "This closes the gap between 5.6 and 7.1, where EGA proved formally catenary ⇒ universally catenary and asked about the converse. Chain conditions are controlled by completion: equidimensionality of Â/pÂ detects universal catenarity. Tool: test a 'universal' property (stable under all finite-type extensions) on a single faithfully flat model."
+  },
+  {
+   "item": "Dualizing complexes (Hartshorne, Residues and Duality 1966) and Kawasaki's theorems (2000-2002): a noetherian ring has a dualizing complex iff it is a quotient of a finite-dimensional Gorenstein ring; universally catenary rings are quotients of CM rings locally.",
+   "appeared": "1966; 2000-2002",
+   "reveals": "Excellence-type conditions (universal catenarity, CM or Gorenstein formal fibres) are shadows of the existence of a dualizing object. Grothendieck's ring-theoretic definitions are approximations of a cohomological existence condition. Tool: replace a list of ring axioms by 'there exists an object with a universal duality property'."
+  },
+  {
+   "item": "Resolution for quasi-excellent schemes: Temkin (2008, characteristic 0), Gabber's local uniformization for quasi-excellent schemes, and finiteness of étale cohomology over quasi-excellent bases (Illusie-Laszlo-Orgogozo, Travaux de Gabber, 2014).",
+   "appeared": "2005-2014",
+   "reveals": "This confirms the prediction implicit in 7.9 that excellence (indeed quasi-excellence) is the natural boundary for resolution and for étale finiteness. It vindicates choosing the class by openness of Reg plus good formal fibres rather than by any geometric presentation. Tool: define the domain of validity of a hard theorem by the minimal stable-under-finite-type conditions its proof uses."
+  },
+  {
+   "item": "Kunz's theorem (1969, 1976) and F-finite rings; Gabber's result that F-finite noetherian rings are quotients of regular rings and have dualizing complexes.",
+   "appeared": "1969-2004",
+   "reveals": "In characteristic p, regularity is flatness of Frobenius, and F-finiteness implies excellence. The flatness-based characterizations of §6 have an intrinsic Frobenius incarnation. Tool: characterize singularity classes by flatness or finiteness of a canonical endomorphism."
+  },
+  {
+   "item": "Ferrand-Raynaud (1970) and Nishimura's examples of rings with bad formal fibres; Rotthaus's work on excellence of henselizations.",
+   "appeared": "1970-1980s",
+   "reveals": "This shows that each axiom in 7.8.2 is independent and needed, and that the pathologies are concentrated in formal fibres. This justifies EGA's strategy of reducing all good behaviour to properties of A -> Â."
+  },
+  {
+   "item": "Stacks and smooth/fppf-local properties (Artin 1974; Laumon-Moret-Bailly; Stacks Project).",
+   "appeared": "1974 onward",
+   "reveals": "The ascent/descent theorems of §6 ('P(X) ⇔ P(Y) and P(fibres) for flat f') are exactly what is needed to make properties like normal, regular, CM, (S_k), (R_k) local in the smooth topology. They therefore extend verbatim to algebraic spaces and stacks. Tool: a property is 'geometric' iff it satisfies flat ascent/descent with fibre control; check that first when defining a new notion."
+  },
+  {
+   "item": "Derived algebraic geometry (Lurie, Toën-Vezzosi, 2000s): flatness as Tor-amplitude 0, depth and CM as conditions on (co)connective dualizing modules, and derived fibres.",
+   "appeared": "2004 onward",
+   "reveals": "Many of EGA's flatness hypotheses exist to make fibres 'correct' (underived = derived). Derived fibre products remove that need and explain why flatness is the condition under which classical fibre-wise criteria hold. Tool: when a definition requires flatness, ask whether it is really a derived statement in disguise."
+  },
+  {
+   "item": "Rigid and Berkovich analytic geometry; Kiehl's proof (1969) that affinoid algebras are excellent; Ducros on excellence of Berkovich local rings.",
+   "appeared": "1969; 2009",
+   "reveals": "This completes the program begun in 7.4.8: excellence is the common denominator of algebraic, complex-analytic and non-archimedean local rings, and is what allows GAGA-style transfer of local properties."
+  },
+  {
+   "item": "Perfectoid and condensed/analytic-ring viewpoints (Scholze, Bhatt-Scholze, Clausen-Scholze).",
+   "appeared": "2012 onward",
+   "reveals": "These show the limits of the noetherian framework. Non-noetherian (perfectoid) rings replace excellence by flatness, almost-mathematics and v/arc-descent. This highlights that EGA IV's core mechanism, descent along faithfully flat maps controlled by fibres, survives beyond noetherian hypotheses, while dimension, depth and excellence do not. Tool: separate the descent skeleton of a definition from its finiteness hypotheses."
+  },
+  {
+   "item": "Motivic homotopy and motives over general bases (Cisinski-Déglise, Ayoub), using quasi-excellent or excellent noetherian bases.",
+   "appeared": "2000s-2010s",
+   "reveals": "Excellence became the standard 'reasonable base' hypothesis for six-functor formalisms. This confirms that Grothendieck's stability properties (closure under finite type, localization and completion) are exactly what a base category needs."
+  },
+  {
+   "item": "Henselian pairs, Artin approximation (Artin 1969) and Elkik (1973).",
+   "appeared": "1969-1973",
+   "reveals": "Approximation of formal solutions by algebraic ones holds for excellent henselian rings. Good formal fibres are the precise condition allowing passage from Â back to A, which is the operational meaning of §7."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA 0_I and I (IHÉS 4, 1960): preschemes, quasi-coherent sheaves, flatness definitions (0_I 6), local rings Spec(O_y) -> Y.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA II (IHÉS 8, 1961): affine, projective, finite and integral morphisms, normalization.",
+   "source": "period knowledge (routinely referenced in EGA IV)"
+  },
+  {
+   "item": "EGA III, première partie (IHÉS 11, 1961) and seconde partie (IHÉS 17, 1963): coherent cohomology, formal functions, comparison theorems, the affine flatness criterion III 1.4.15.1.",
+   "source": "cited (III 1.4.15.1)"
+  },
+  {
+   "item": "EGA 0_IV and IV, première partie (IHÉS 20, 1964): local algebra prerequisites and §1 of Chapter IV (finiteness conditions, constructibility, Chevalley).",
+   "source": "cited (same chapter, numbering continues from §1)"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku, 1957).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Fondements de la géométrie algébrique' (FGA, Sém. Bourbaki 1957-62), especially 'Technique de descente et théorèmes d'existence I-VI'.",
+   "source": "period knowledge (descent explicitly postponed in the text)"
+  },
+  {
+   "item": "SGA 1 (1960-61): étale and smooth morphisms, fpqc descent, étale fundamental group.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 2 (1962): local cohomology, depth, Lefschetz theorems.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck's exposés in Séminaire Cartan 1960-61 on analytic geometry foundations.",
+   "source": "cited ([37])"
+  }
+ ]
+}

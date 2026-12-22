@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_13#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 101,
+ "term": "condition (APQ) sur un objet simplicial de Hom(Δ0, E)",
+ "move": "Combine an initial quality condition with inductive boundary-covering conditions on freely generated stages.",
+ "guiding_question": "What local conditions on each new stage guarantee both existence and comparison of complete presentations?",
+ "situation": "Consider a category E of objects equipped with a functor to a base category B, and suppose one wants functors defined on suitable simplicial presentations to descend to functors on B. Over a fixed base, arbitrary choices of resolution do not automatically admit common refinements, nor compatible maps under change of base. In characteristic zero, smooth schemes and finite composites of étale or proper surjective families provide concrete instances of the behavior one needs: they admit explicit choices of a notion P and a second notion Q. The goal is a class of presentations, closed under the operations needed for descent, in which each presentation is controlled by a good initial stage and by local comparison data at every later stage. What is missing is a precise local criterion, phrased in terms of a notion P on the arrows that relate each new stage to its previous approximation, which guarantees both the existence of complete presentations and their comparison. Which local requirements on each new stage would secure both?",
+ "forbidden_terms": [
+  "APQ",
+  "condition (APQ)",
+  "condition APQ",
+  "Hom(Δ0, E)",
+  "σ-split",
+  "split",
+  "cosqn"
+ ],
+ "reference": "An object X of Hom(Δ0, E) satisfies (APQ) if (i) its image under π is the constant simplicial object given by an object G of B, (ii) X is σ-split as an object of Hom(Δ0, E_b), (iii) X_0 satisfies Q, and (iv) for every n, the arrow NX_{n+1} → (cosq_n X)_{n+1} satisfies P. Here the four conditions together determine the defined notion, and P and Q are the local properties named in the source.",
+ "examples": [
+  "A constant simplicial object on an object G of B, where X_0 is G itself and all structure maps are identities, so that P and Q hold trivially.",
+  "A constant simplicial object on a smooth scheme over a characteristic-zero field, with P and Q taken to be the properties supplied by the model example.",
+  "An object whose X_0 is a finite étale cover of G, composed with a proper surjective family, over a characteristic-zero field.",
+  "A constant object on G with E_b equal to B and the splitting data given by a canonical section, so that the σ-splitting holds."
+ ],
+ "nonexamples": [
+  "An object whose image under π is not constant on any object of B, failing the first condition.",
+  "An object whose X_0 fails Q, for instance a map of schemes that is not surjective.",
+  "An object admitting no σ-splitting over E_b, so that the second condition fails."
+ ],
+ "old_notion": "",
+ "leak": []
+}

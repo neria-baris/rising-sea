@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_31#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 505,
+ "term": "k-schéma en groupes algébrique",
+ "move": "Specialize a finiteness condition to a simpler setting.",
+ "guiding_question": "What finiteness assumption preserves the correspondence in a special case?",
+ "situation": "Let k be a field. The objects under study are schemes over k equipped with a multiplication, an inverse, and a unit, compatible with one another. A model example is the general linear group over k, a classical group variety of finite dimension whose underlying space is cut out by finitely many equations. The aim is to build a height-one correspondence: a dictionary that sends a finite-dimensional p-Lie algebra to an object of this kind and back. The classical relative theorem assumes that the Lie data are finite and locally free, so its proof uses that the algebra is a finitely generated module. Over a field, this hypothesis should become a statement about finite dimension. However, arbitrary objects of this kind may have Lie algebras that are not finite-dimensional, so the correspondence fails in general. One wants to identify a notion P, expressed through the shape of the underlying scheme, that restricts to the classical case and makes the dictionary work. The problem is to state the correspondence precisely under property P and to explain why a finiteness assumption cannot simply be dropped.",
+ "forbidden_terms": [
+  "algebraic",
+  "algébrique",
+  "k-schéma en groupes algébrique",
+  "groupe algébrique",
+  "finite type",
+  "type fini"
+ ],
+ "reference": "A group scheme over a field k is called algebraic when its underlying scheme is of finite type over k. Equivalently, the underlying scheme is covered by finitely many affine opens whose coordinate rings are finitely generated k-algebras.",
+ "examples": [
+  "GL_n over k, the general linear group, whose coordinate ring is a finitely generated k-algebra.",
+  "The multiplicative group G_m over k, with coordinate ring k[t, t^{-1}].",
+  "The additive group G_a over k, with coordinate ring k[t].",
+  "The finite constant group scheme Z/nZ over k."
+ ],
+ "nonexamples": [
+  "The constant group scheme Z over k, whose underlying scheme is an infinite disjoint union of copies of Spec k.",
+  "The big Witt vector group scheme over F_p, whose coordinate ring needs infinitely many generators.",
+  "An infinite product of copies of G_a over k, whose coordinate ring is not finitely generated."
+ ],
+ "old_notion": "",
+ "leak": []
+}

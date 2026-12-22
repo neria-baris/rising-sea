@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_01#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 11,
+ "term": "foncteur représentable hX",
+ "move": "Encode an object by all maps into it.",
+ "guiding_question": "Can an object be reconstructed from all maps into it?",
+ "situation": "Let C be a category of geometric objects, for instance schemes over a fixed base. For a scheme X and a test scheme T, the T-valued points of X are the maps from T to X, and these are easy to compute one test object at a time. Yet a single collection of point sets says little about how X interacts with morphisms between test objects. Consider the problem of recovering the morphisms between two objects of C from the way their point sets vary as the test object changes. The aim is to attach to each object X of C one construction that records all of its point data at once, so that the morphisms of C can be read off from these constructions. Right now we have only separate point sets and no principled way to combine them. What is missing is a notion P that turns the whole family of point sets, indexed by all test objects, into a single object that reflects X accurately and canonically inside a larger category.",
+ "forbidden_terms": [
+  "representable",
+  "représentable",
+  "Yoneda",
+  "presheaf",
+  "préfaisceau",
+  "functor of points",
+  "hX"
+ ],
+ "reference": "For an object X of C, the functor hX sends each object S of C to the set Hom(S, X), and it is a presheaf on C; a presheaf isomorphic to some hX is called representable. The assignment X ↦ hX is a functor h from C to the category of presheaves on C, and this functor is fully faithful (it is the Yoneda embedding).",
+ "examples": [
+  "Schemes: for X = Spec A, hX(T) is the set of morphisms T → Spec A, which is the set of ring maps A → Γ(T, O_T).",
+  "Sets: for a set X, hX(S) is the set of all maps S → X.",
+  "Groups: for a group G, hG(S) is the set of group homomorphisms S → G.",
+  "Topological spaces: for a space X, hX(S) is the set of continuous maps S → X."
+ ],
+ "nonexamples": [
+  "On Set: the constant presheaf S ↦ {0, 1}, which has no representing object because Hom(∅, X) always has exactly one element.",
+  "On Set: the presheaf that is empty at the empty set and a one-point set at every nonempty set, since its value at ∅ is not a singleton."
+ ],
+ "old_notion": "Ad hoc families of point sets, one per test object, with no single object encoding all of them.",
+ "leak": []
+}

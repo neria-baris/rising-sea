@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_13#7",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 105,
+ "term": "catégorie E au-dessus de Sch^fs/k des triplets (X̄, X, i)",
+ "move": "Enrich each object by a compatible ambient completion and carry that extra structure through morphisms.",
+ "guiding_question": "What extra ambient structure lets a construction track both an object and its boundary under refinement?",
+ "situation": "Work over a field k with a category of finite-type separated schemes over a base, and consider families of geometric objects indexed by bases S. For each base one wants a category whose objects package three pieces of data: a geometric object over S, a part of it that is itself a projective k-scheme, and a relation between the two. The model example is a dense open subscheme of a reduced projective variety, proper over the base S, where the open part sits inside a projective piece and the whole is proper over S, which already supplies the properness needed for pushforward. The goal is to set up simplicial resolutions and refinements so that a Hodge-theoretic construction runs uniformly in S. Maps between such objects must respect the relationship between the open part and its projective piece under base change and refinement. What is missing is a notion P that tracks how the open part and its complement behave together. Properness over S alone does not guarantee the smooth projective data with normal-crossings behaviour that the Hodge constructions consume. One must decide which ambient structure is carried along, and verify that the resulting construction keeps fibres nonempty and admits finite projective limits and finite disjoint sums.",
+ "forbidden_terms": [
+  "triple",
+  "triples",
+  "triplets",
+  "open immersion",
+  "compactification",
+  "compactified object",
+  "catégorie E"
+ ],
+ "reference": "An object over a base S is a triple (X̄, X, i) where X̄ is a reduced projective k-scheme, X is a proper S-scheme, and i: X̄ → X is an open immersion over k whose image is dense. A morphism over a map S' → S is a pair of morphisms compatible with the two immersions.",
+ "examples": [
+  "S = Spec k, X̄ = X = P^1_k, i the identity: the open part is the whole projective line.",
+  "S = Spec k, X̄ = X = a reduced irreducible nodal plane cubic, i the identity.",
+  "S = Spec k, X̄ = X = Spec k (a single point), i the identity."
+ ],
+ "nonexamples": [
+  "X̄ = a line in P^2_k with X = P^2_k: the image is closed, not dense.",
+  "X̄ = A^1_k with X = P^1_k: X̄ is not projective.",
+  "X̄ = P^1_k with X = P^1_k ⊔ Spec k and i landing in the first summand: the image is not dense."
+ ],
+ "old_notion": "A dense open subscheme of a reduced projective k-scheme, with no proper S-scheme carried over the base.",
+ "leak": []
+}

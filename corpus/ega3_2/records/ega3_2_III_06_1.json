@@ -1,0 +1,32 @@
+{
+ "id": "ega3_2_III_06#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 44,
+ "term": "homomorphisme canonique t_M : M ⊗_A T(A) → T(M)",
+ "move": "Evaluate the unknown functor on the generator and use functoriality to build a universal comparison map from the simplest model to the functor, then study when that map is an isomorphism.",
+ "guiding_question": "Is there a map, always defined, from the model object built on the value at the simplest input to the general object, so that my property becomes 'this one map is invertible'?",
+ "situation": "Let A be a commutative ring and let T be a functor from left A-modules to abelian groups that commutes with finite direct sums. The model case is X proper over Spec A and F flat over A, with T(M) = H^p(X, F ⊗_A M) for each module M. Taking M to be a residue field gives the cohomology of a fibre, and taking M = A gives H^p(X, F). Geometry has produced comparison maps between 'cohomology then restrict' and 'restrict then cohomology', but each one was built separately, using coverings or spectral sequences, for a single situation. The open problem is structural: given an abstract functor T of this kind, decide when T is isomorphic to tensoring with some fixed module N. At present N is unknown, and any isomorphism would involve an arbitrary choice. What is missing is a notion P that is defined for every such T, requires no exactness hypothesis, and can be tested on the single module T(A). Once P is available, the question becomes whether one specific map, built from T and the module M, is invertible.",
+ "forbidden_terms": [
+  "t_M",
+  "canonical homomorphism",
+  "homomorphisme canonique",
+  "canonical map",
+  "M ⊗_A T(A)"
+ ],
+ "reference": "For a left A-module M, the canonical homomorphism t_M: M ⊗_A T(A) → T(M) is the Z-linear map sending x ⊗ y to T(u_x)(y), where u_x: A → M is the A-linear map a ↦ ax determined by x ∈ M. The assignment x ↦ u_x gives a map M → Hom_A(A, M), and composing with u ↦ T(u) yields a Z-linear map M → Hom_Z(T(A), T(M)), which is A-balanced and so induces t_M on the tensor product. The map t_M is functorial in M and is defined for any additive functor T.",
+ "examples": [
+  "T = identity functor on A-modules: t_M: M ⊗_A A → M is the canonical isomorphism.",
+  "T(M) = M ⊗_A N for a fixed A-module N: t_M is the identity of M ⊗_A N.",
+  "T(M) = M/IM for an ideal I of A: t_M: M ⊗_A A/I → M/IM is an isomorphism.",
+  "T = Hom_A(P, -) for a finitely generated projective module P: t_M: M ⊗_A Hom_A(P, A) → Hom_A(P, M)."
+ ],
+ "nonexamples": [
+  "T(M) = M ⊗_A M: not additive in M, so no homomorphism from M ⊗_A T(A) to T(M) is defined.",
+  "T(M) = Hom_A(M, A): contravariant in M, so there is no map of the required direction.",
+  "T(M) = Z-valued function on M taken as a set, with T(u) given by composition: T does not commute with direct sums, so the comparison is not additive."
+ ],
+ "old_notion": "Ad hoc base-change comparison maps constructed from spectral sequences or coverings, one geometric situation at a time.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega3_1_0_01#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 4,
+ "term": "foncteur représentable",
+ "move": "Replace an object by the functor recording all maps into it, and turn the existence of the object into a property of that functor.",
+ "guiding_question": "Can I specify what the thing I want must do, for all test objects at once, before I know it exists?",
+ "situation": "In the category of preschemes over a base, several constructions recur: products, fibre products, projective limits, and final objects. In each case the object is known through the maps into it, while its underlying points do not describe it: a point of a product is not a pair of points. At present each such construction is carried out separately, existence is checked case by case, and no single statement covers uniqueness. A researcher wants one language for objects of this kind, so that limits and final objects become instances of a single pattern, and so that algebraic structures can later be defined by structures on sets of maps. What is missing is a notion P that describes an object by the maps into it alone, before its existence is known, and that yields uniqueness up to a unique isomorphism. Identify P, check that it recovers the products, limits and final objects already constructed, and explain why the test objects must be allowed to range over the whole category.",
+ "forbidden_terms": [
+  "représentable",
+  "representable",
+  "representing",
+  "Yoneda",
+  "Hom(-, X)",
+  "h_X"
+ ],
+ "reference": "A contravariant functor F from a category C to the category of sets is representable if there is an object X of C and an isomorphism between F and the functor sending each object T to Hom(T, X). The pair (X, ξ), where ξ in F(X) corresponds to the identity of X under this isomorphism, is then determined by F up to a unique isomorphism.",
+ "examples": [
+  "T ↦ Hom(T, S) on S-preschemes, represented by S itself with ξ the identity.",
+  "T ↦ pairs of morphisms (T → A, T → B), represented by the product A × B.",
+  "The forgetful functor from rings to sets, A ↦ A, represented by the polynomial ring Z[x] with ξ = x.",
+  "The functor sending each K-algebra A to its set of K-algebra maps into K, represented by K itself."
+ ],
+ "nonexamples": [
+  "S ↦ the set of two-element subsets of S: it is empty on the empty set, but a representing object would force a one-point set there.",
+  "A covariant functor such as the forgetful functor from groups to sets, which is not a contravariant assignment of maps into an object at all."
+ ],
+ "old_notion": "Solutions of a universal problem, formulated construction by construction, with existence and uniqueness checked separately in each case.",
+ "leak": []
+}

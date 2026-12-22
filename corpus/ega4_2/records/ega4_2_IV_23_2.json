@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_23#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 183,
+ "term": "anneau formellement caténaire",
+ "move": "Unify equivalent stability tests in one property.",
+ "guiding_question": "Which completion condition controls dimensions under further constructions?",
+ "situation": "Consider Noetherian local rings and the dimensions of their quotients by prime ideals. Quotients of Cohen–Macaulay local rings already behave well: their dimensions are controlled in a uniform way, and this supplies a large class of examples. The goal is to isolate a notion P of a Noetherian local ring that persists under every finite-type local extension, so that a single check on the ring itself certifies dimension behavior for all such extensions. Ordinary chain conditions on primes are not enough. There exist two-dimensional local domains whose chains of primes all have the expected length, yet some finite-type local extension of them departs from the expected pattern, so notion P must be strictly stronger. What is missing is a criterion for notion P that reduces the question to an auxiliary object attached to the ring, one whose dimension structure is easier to analyze. Which condition on that auxiliary object controls dimensions under further constructions, and does it transfer from the ring to its finite-type local algebras?",
+ "forbidden_terms": [
+  "formally catenary",
+  "formellement caténaire",
+  "caténaire",
+  "catenary",
+  "formally",
+  "formellement",
+  "formal"
+ ],
+ "reference": "A Noetherian local ring A is formally catenary if every quotient of A by a prime ideal is formally equidimensional, that is, its completion is equidimensional. Equivalently, every equidimensional essentially finite-type local A-algebra is formally equidimensional.",
+ "examples": [
+  "Complete Noetherian local rings, since each equals its own completion and so trivially satisfies the condition.",
+  "Cohen–Macaulay local rings, whose quotients are equidimensional with equidimensional completions.",
+  "Quotients of regular local rings, which are excellent and therefore satisfy the condition.",
+  "Localizations of finitely generated algebras over a field at a maximal ideal, when the algebra is regular or Cohen–Macaulay."
+ ],
+ "nonexamples": [
+  "Nagata's two-dimensional local domain that is catenary but not universally catenary.",
+  "A local domain whose completion has minimal primes of different dimensions, so it fails formal equidimensionality of some quotient."
+ ],
+ "old_notion": "Catenary local ring: every saturated chain of primes between two primes has the same length, which does not control dimensions after finite-type extensions.",
+ "leak": []
+}

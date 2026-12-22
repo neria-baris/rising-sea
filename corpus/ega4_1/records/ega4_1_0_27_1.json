@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_27#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~6",
+ "page": 212,
+ "term": "anneau japonais",
+ "move": "Turn the conclusion of a theorem that holds in the classical cases but fails in general into the defining property of a class of objects, quantified over the extensions that later arguments will need.",
+ "guiding_question": "Which finiteness or regularity conclusion do my arguments keep taking for granted because it holds in the familiar examples, and what class is obtained by making it a hypothesis stable under my basic operations?",
+ "situation": "A recurring step in several arguments about schemes and rings is to take a noetherian integral domain, pass to the integral closure of the ring inside a finite extension of its fraction field, and conclude that this closure is again finite over the ring. For the familiar examples this works without comment: rings of integers in number fields, and coordinate rings of affine varieties over a field, where the finiteness of integral closure is a classical theorem of E. Noether. Yet being noetherian is not enough. Even a discrete valuation ring can fail the conclusion, so the step has no licence over an arbitrary noetherian base. The known theorems cover particular rings and give no property that can be assumed, checked, and carried through the operations used in practice: forming fractions, passing to finite extensions, and taking finite-type algebras. The aim is to isolate a hypothesis of this kind, one that is preserved under those operations, is easy to verify in concrete cases, and yields the finiteness conclusion. Missing from the present toolkit is a notion P that does this work, with a criterion one can prove and then apply.",
+ "forbidden_terms": [
+  "Japanese",
+  "anneau japonais",
+  "japonais",
+  "Japanese ring",
+  "finite integral closure in finite extensions",
+  "Nagata"
+ ],
+ "reference": "A noetherian integral domain A with fraction field K is Japanese if, for every finite extension K' of K, the integral closure A' of A in K' is a finitely generated A-module. Equivalently, the integral closure of A in every finite extension of its fraction field is finite over A. The condition is stable under localization and passage to finite-type algebras in the sense of the text's criteria, and holds for complete noetherian local domains.",
+ "examples": [
+  "Z, the ring of integers: its integral closure in any finite extension of Q is finite over Z.",
+  "k[x], the polynomial ring over a field k, whose integral closures in finite extensions of k(x) are finite over k[x].",
+  "A complete noetherian local domain, such as k[[x]] for a field k, which is Japanese by Nagata's theorem.",
+  "The ring of integers O_K of a number field K, whose integral closure in any finite extension of K is finite over O_K."
+ ],
+ "nonexamples": [
+  "A discrete valuation ring of mixed characteristic whose integral closure in a suitable inseparable extension of its fraction field fails to be finite.",
+  "A noetherian local domain whose normalization in some finite extension of the fraction field is not finitely generated over the ring, such as certain non-excellent local rings constructed by Nagata."
+ ],
+ "old_notion": "Noetherian integral domain (finiteness of normalization in the case of separable extensions, or in characteristic 0, where the ordinary normalization is finite).",
+ "leak": []
+}

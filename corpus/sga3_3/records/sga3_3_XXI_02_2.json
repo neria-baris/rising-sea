@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXI_02#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 74,
+ "term": "système de racines simples (base de R)",
+ "move": "Choose primitive generators that express every distinguished element integrally with a coherent sign.",
+ "guiding_question": "Which smallest primitive generating set allows every relevant object to be expressed with integral coefficients and consistent direction?",
+ "situation": "We study a finite set R of nonzero vectors in a real Euclidean space V, closed under reflections in its members, in which the only multiples of a member that lie in R are plus or minus that member. In the rank-two model, R has six elements. One can choose two of its positive members α and β so that the remaining positive members are α, β, and their sum α+β, each with nonnegative integral coordinates. The aim is to extract from R alone a small collection of vectors that serves as a coordinate system: every element of R should be expressible in it with whole-number coefficients, and the difficulty is controlling the signs of those coefficients. Such a collection would support induction on the total height of expansions and make sign conventions canonical. An arbitrary spanning set fails, because its members need not lie in R and mixed signs can appear. A full description of all of R is too large when V has central directions. We want a notion P that selects a minimal collection of members of R with these coefficient properties, and we need to know when such a collection exists and whether it is determined by a choice of positive side. Which smallest primitive generating set would let every relevant object be expressed with integral coefficients and consistent direction?",
+ "forbidden_terms": [
+  "racines simples",
+  "simple roots",
+  "base de R",
+  "base of R",
+  "simple root system",
+  "simple system"
+ ],
+ "reference": "A subset Δ of a reduced root system R in a real vector space V is called a system of simple roots (a base of R) if its elements are linearly independent and indivisible in R, and every root of R is an integer combination of elements of Δ whose coefficients are all nonnegative or all nonpositive. Equivalently, R is contained in (N·Δ) ∪ (−N·Δ).",
+ "examples": [
+  "In A2 with roots e1−e2, e2−e3, e1−e3: the set {e1−e2, e2−e3} (positive roots are these two and their sum).",
+  "In A2 with the roots α, β, α+β, −α, −β, −(α+β): the set {α, β}.",
+  "In B2 with roots ±e1, ±e2, ±e1±e2: the set {e1−e2, e2}.",
+  "In G2 with a chosen positive side: the two roots whose nonnegative integer combinations give all positive roots."
+ ],
+ "nonexamples": [
+  "In A2 with roots α, β, α+β and negatives: the set {α, α+β}, since β = (α+β) − α has coefficients of mixed sign.",
+  "In A2: the set {α, β, α+β}, which is linearly dependent.",
+  "In A2: the set {α, −β}, since α+β = α − (−β) has coefficients of mixed sign."
+ ],
+ "old_notion": "A positive system: the set of roots lying on one side of a generic linear functional, without a minimal generating subset.",
+ "leak": []
+}

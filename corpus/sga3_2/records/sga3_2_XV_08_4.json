@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XV_08#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 312,
+ "term": "propriété ATC (centre satisfait à AT)",
+ "move": "Apply an existing degeneration test to a distinguished subobject.",
+ "guiding_question": "Can an obstruction for special subobjects be isolated by testing their ambient center?",
+ "situation": "Let G be a smooth group scheme over a base, with connected fibres, whose generic fibre is non-commutative in general. The model case is commutative: for a commutative smooth group every subtorus is central, so the obstruction to representing the functor of central subtori is the ordinary one. For non-commutative groups the picture changes, because the centre can degenerate when one passes to special fibres or to closures of the generic object. The research problem is to decide when the functor of central subtori is representable by an étale separated scheme. The obstruction attached to central tori may be weaker than the obstruction attached to all tori, and one would like to know exactly how much weaker. A natural strategy is to isolate the obstruction for special subobjects by testing it on their ambient centre, across all valuation tests available. What is missing is a notion P on the group, stated for the centre and its closure, that is strong enough to yield representability under flatness and connected-fibre hypotheses, yet weak enough to hold in the cases one cares about. At present representability is available only in special cases, and a general criterion has not been identified.",
+ "forbidden_terms": [
+  "ATC",
+  "propriété ATC",
+  "property ATC",
+  "AT",
+  "satisfait à AT",
+  "satisfies AT"
+ ],
+ "reference": "A group scheme G with connected fibres satisfies ATC if, for every base S' in the class S, the schematic closure Z of the centre Z_t of the generic fibre G_t satisfies the property AT. Here the condition is imposed over every member of the class S, so it is a uniform condition on the family of bases rather than a single test.",
+ "examples": [
+  "A smooth commutative affine group with connected fibres over a discrete valuation ring, where the centre is the whole group.",
+  "A split torus over any base in S, where the centre is the group itself and its closure is smooth.",
+  "A smooth connected commutative unipotent group over a field, where every subtorus is central.",
+  "A reductive group over a discrete valuation ring whose generic centre is a split torus with smooth schematic closure."
+ ],
+ "nonexamples": [
+  "A non-commutative group over a discrete valuation ring whose generic centre is finite but whose schematic closure acquires a non-flat special fibre.",
+  "A group whose generic centre is a torus that does not extend to a flat closure over some base in S."
+ ],
+ "old_notion": "",
+ "leak": []
+}

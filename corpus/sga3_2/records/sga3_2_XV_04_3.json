@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XV_04#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~1",
+ "page": 286,
+ "term": "foncteur L des sous-groupes lisses identiques à leur normalisateur connexe",
+ "move": "Turn a class defined by an intrinsic symmetry property into a parameter functor.",
+ "guiding_question": "Can a class of self-normalizing objects be made into a parameter space?",
+ "situation": "In the theory of algebraic groups, a Cartan subgroup of an algebraic group is a distinguished object, canonically attached to the group and rigid under its natural symmetries. Over a field, the Cartan subgroups of a given group form a well-understood finite or structured collection. One wants to organise all objects of a related kind that satisfy a fixed-point property into a single geometric family, so that they can be varied over arbitrary base schemes, counted, and studied as points of a space. The obstacle is that the collection, taken as a bare set of subobjects, carries no algebraic structure. One cannot form such families over general bases, and representability is unavailable. The goal is to build a parameter object whose points over each base are exactly the objects satisfying a notion P, and to prove that this object is a well-behaved scheme of finite presentation. What is missing is a precise formulation of notion P, expressed intrinsically in terms of each object's own symmetry, that is stable under base change and suited to infinitesimal analysis.",
+ "forbidden_terms": [
+  "L_G",
+  "LG",
+  "foncteur L",
+  "connected normalizer",
+  "normalisateur connexe",
+  "self-normalizing",
+  "normalizer",
+  "normalisateur"
+ ],
+ "reference": "For a group scheme G over a base S and an S-scheme S', L_G(S') is the set of subgroup schemes H of G_{S'} that are smooth over S', have connected fibres, and coincide with their connected normalizer, that is, H equals the identity component of the normalizer of H in G_{S'}. Thus L_G is a candidate parameter functor whose points over S' are exactly these self-normalizing smooth subgroup schemes with connected fibres.",
+ "examples": [
+  "The diagonal torus of GL_2 over a field: it is smooth and connected, and its normalizer's identity component is the torus itself.",
+  "The Borel subgroup of upper triangular matrices in GL_2: it is smooth and connected and equals its own normalizer.",
+  "A maximal torus of a smooth connected linear group over an algebraically closed field: its connected normalizer is the torus.",
+  "The diagonal torus of GL_n over the integers, viewed as a smooth family over Z with connected fibres."
+ ],
+ "nonexamples": [
+  "The upper unitriangular unipotent subgroup of SL_2: smooth and connected, but its connected normalizer is the Borel subgroup, which is strictly larger.",
+  "The normalizer of the diagonal torus in GL_2 (the monomial matrices): not connected, and not equal to its own identity component.",
+  "The Frobenius kernel mu_p inside G_m in characteristic p: not smooth, and its connected normalizer is all of G_m."
+ ],
+ "old_notion": "Pointwise families of Cartan subgroups over fields, with no representable functor over arbitrary base schemes.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_25#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~5",
+ "page": 197,
+ "term": "homomorphisme caractéristique de la A-algèbre B",
+ "move": "Replace a choice-laden normal-form test by the canonical connecting map from the relations that hold after reduction to their first-order error terms.",
+ "guiding_question": "When a relation holds in the reduced or approximate problem, what error does it leave one order higher, and is the map from relations to errors injective?",
+ "situation": "Let p be a prime and let A be a local ring containing F_p whose maximal ideal m has square zero, with residue field K. Think of A as the first-order part of a point. Let B be obtained from A by adjoining p-th roots of finitely many elements, so B is a purely inseparable extension whose residue field is again K. The question is whether B keeps the embedding dimension of A, that is, whether the rank of m/m² is preserved, so that regularity survives the extension. For one equation the answer depends on whether the residue of the defining element is a p-th power. For several equations the residues may be p-dependent, so a direct test requires reordering, choosing a p-independent subfamily, and writing each remaining element as a p-th power plus a correction lying in m. The test therefore depends on these choices. One would like a notion P, attached to the pair A and B and read from the first-order data, that decides whether the embedding dimension is preserved and needs no p-basis or auxiliary decompositions.",
+ "forbidden_terms": [
+  "characteristic homomorphism",
+  "homomorphisme caractéristique",
+  "caractéristique",
+  "characteristic map",
+  "χ_{B/A}",
+  "χ"
+ ],
+ "reference": "Let A be a local ring with square-zero maximal ideal m, residue field K, and V = m regarded as a K-vector space. For an A-algebra B and chosen data i, j and m, the characteristic homomorphism χ_{B/A}: S_{B'/K} → V is the K-linear map obtained from the canonical homomorphism (22.4.5.3) by restricting it to its kernel. It depends on the chosen data i, j and m.",
+ "examples": [
+  "A = F_p[ε]/(ε²) with B = A[T]/(T^p − ε), with the data chosen so that V = Kε.",
+  "A = K[ε1, ε2]/(ε1, ε2)² with K perfect and B = A[T]/(T^p − 1 − ε1), so the residue of the defining element is a p-th power.",
+  "A = Z/p²Z with m = pZ/p²Z and B = A[T]/(T^p − p).",
+  "A = F_p[ε]/(ε²) with B = A, the trivial extension with no adjoined roots."
+ ],
+ "nonexamples": [
+  "A = k[x]/(x³) with k a field: m² ≠ 0, so the square-zero hypothesis fails.",
+  "A = Z_(p), the localization of Z at (p): m = (p) and m² = (p²) ≠ 0, so the square-zero hypothesis fails."
+ ],
+ "old_notion": "A choice-dependent test using a p-basis of the residue field and explicit decompositions of each defining element as a p-th power plus a term in m.",
+ "leak": []
+}

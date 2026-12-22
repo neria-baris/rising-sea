@@ -1,0 +1,33 @@
+{
+ "id": "sga2_IV_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IV",
+ "page": 47,
+ "term": "foncteur dualisant (cas général, anneau noethérien)",
+ "move": "Globalize a local notion by keeping, from its equivalent characterizations, the one that names no distinguished point, and recover the pointwise condition as a theorem.",
+ "guiding_question": "Which of the equivalent forms of my local definition makes no reference to the chosen point, so that it can be stated globally as it stands?",
+ "situation": "Let A be a noetherian commutative ring and C_0 the category of finite-length A-modules. For a finite abelian group M, the group Hom(M, Q/Z) is again finite, and the assignment M ↦ Hom(M, Q/Z) gives a second finite abelian group that is closely tied to M. Over a Dedekind ring, finite-length modules split into one primary part for each maximal ideal, and the injective object attached to each part has one simple socle constituent per maximal ideal. The aim is to build a comparable assignment on C_0 for an arbitrary noetherian ring A, possibly with infinitely many maximal ideals, and to show that it exists and is controlled by a single injective-type object. Currently the construction works only for one maximal ideal at a time: it tests on the residue field and relies on an artinian quotient that is available only for finitely many points at once. What is missing is a notion P, a property that such an assignment can satisfy globally, which refers to no chosen maximal ideal and makes the pointwise socle normalization a consequence rather than an assumption.",
+ "forbidden_terms": [
+  "dualizing functor",
+  "foncteur dualisant",
+  "dualizing",
+  "dualisant",
+  "duality",
+  "contravariant",
+  "dual"
+ ],
+ "reference": "For a noetherian ring A, a dualizing functor is an A-linear exact contravariant functor T from the category C_0 of finite-length A-modules to itself such that the natural morphism from the identity functor to T∘T is an isomorphism. Equivalently, it is an exact A-linear functor T: C_0^op → C_0 together with a natural isomorphism id ≅ T∘T.",
+ "examples": [
+  "A = k a field, T(M) = Hom_k(M, k) on finite-dimensional k-vector spaces.",
+  "A = Z, T(M) = Hom_Z(M, Q/Z) on finite abelian groups.",
+  "A = Z_p (p-adic integers), T(M) = Hom(M, Q_p/Z_p) on finite-length Z_p-modules.",
+  "A = k[x]/(x^2), T(M) = Hom_k(M, k) with the A-action on M transposed to the action of x on the dual."
+ ],
+ "nonexamples": [
+  "A = Z, T(M) = M ⊗ Q/Z: it is zero on every finite group, so T∘T is not isomorphic to the identity.",
+  "A = Z/p^2, T(M) = Hom(M, Z/p): it is not exact, and T(T(Z/p^2)) = Z/p, not Z/p^2."
+ ],
+ "old_notion": "The local version: the same kind of functor required only on finite-length modules killed by one fixed maximal ideal, with the residue field as the test object.",
+ "leak": []
+}

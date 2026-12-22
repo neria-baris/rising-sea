@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_10#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 74,
+ "term": "multiplicité radicielle de K (ou de X) sur k",
+ "move": "Turn a family of measurements into a scalar invariant by taking its supremum.",
+ "guiding_question": "What quantitative invariant records the strongest defect detected by a family of tests?",
+ "situation": "Let k be a field of characteristic p > 0 and let K be a field containing k. Consider the finite purely inseparable extensions k' of k and the artinian tensor products K ⊗_k k' as k' varies. Each product records how far K fails to be geometrically reduced over k. The model case is k = F_p(t) with K = k(t^{1/p}): over K, the product K ⊗_k K is a local artinian ring with a nilpotent part whose size is visible in the calculation. Separable extensions produce fields and therefore detect nothing. A binary reducedness test says only whether a defect exists, so it cannot compare the size of thickening across fields. The goal is a single number attached to K that measures the strongest nilpotent defect detected across all these tests, and that is independent of the auxiliary choice of k'. What is missing is a notion P: an invariant that retains the size of the nonreduced thickening, that is bounded or infinite in a controlled way, and that is computable from the family of tensor products. The lengths already observed vary with the chosen k', and it is unclear whether they stabilize.",
+ "forbidden_terms": [
+  "radicial multiplicity",
+  "multiplicité radicielle",
+  "radicial",
+  "radicielle",
+  "multiplicity",
+  "multiplicité"
+ ],
+ "reference": "For a field extension K of k, the radicial multiplicity of K over k is the supremum, taken over all finite radicial (purely inseparable) extensions k' of k, of the length of the artinian ring K ⊗_k k', with the value taken as infinite if the lengths are unbounded. For an integral k-prescheme X it is defined to be the radicial multiplicity of its function field K over k.",
+ "examples": [
+  "k = F_p(t), K = k(t^{1/p}): taking k' = K gives K[x]/(x^p - t) = K[x]/(x - t^{1/p})^p, of length p, so the value is p.",
+  "k = F_p(t), K = k(t^{1/p^2}): taking k' = K gives a local artinian ring of length p^2, so the value is p^2.",
+  "k = F_p(t,u), K = k(t^{1/p}, u^{1/p}): K ⊗_k K is artinian of length p^2, so the value is p^2.",
+  "K = k (any field): every K ⊗_k k' is a field, so the value is 1."
+ ],
+ "nonexamples": [
+  "The degree [K:k] of a field extension: it equals p for k(t^{1/p}) but counts no nilpotent thickening, and separable extensions of degree 2 also have degree 2.",
+  "The separable degree of K over k: it equals 1 for k(t^{1/p}) and so records none of the defect.",
+  "The transcendence degree of K over k: it is 0 for every finite extension and sees nothing of the defect."
+ ],
+ "old_notion": "Geometric reducedness of K over k, a binary test: whether K ⊗_k k' is reduced for all finite purely inseparable k'.",
+ "leak": []
+}

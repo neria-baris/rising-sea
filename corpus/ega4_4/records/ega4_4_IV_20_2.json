@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_20#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 160,
+ "term": "non ramifiée sur Y (K-algèbre de rang fini)",
+ "move": "When a global object is canonically reconstructed from its generic data, define on the generic data the property that says the reconstruction is good.",
+ "guiding_question": "If my object is determined by its restriction to a dense or generic part through a canonical extension, which condition on the restriction says that the extension has the property I want?",
+ "situation": "Let Y be a normal integral scheme with function field K. We want to describe all finite covers of Y that behave uniformly over the whole of Y, and to do this purely in terms of finite K-algebras. Some facts are known. A finite cover of a normal base is determined by its generic fibre, because the cover can be recovered as the integral closure of Y inside that generic fibre. A model case is Y = Spec Z[1/2] with K = Q. The algebra Q(i) gives a well-behaved cover of Y, while Q(√-3) does not, since its integral closure is badly behaved above the prime 3, which is a point of Y. A second model is Y = A^1 over an algebraically closed field k of characteristic not 2. There the constant extension K(√c), with c a nonzero constant, works, but K(√t) does not, because it fails at the point t = 0. The goal is to classify such covers by finite K-algebras, so that composition and base change can be stated algebraically. What is missing is a condition P on a finite K-algebra L, depending on Y and not on K alone, that holds exactly when the integral closure of Y in L is a cover with the uniform behaviour wanted. Such a P is needed to make the classification an equivalence.",
+ "forbidden_terms": [
+  "non ramifiée",
+  "unramified",
+  "ramified",
+  "étale",
+  "normalization",
+  "normalisation",
+  "séparable",
+  "separable"
+ ],
+ "reference": "Let K be the function field of a normal integral scheme Y. A finite K-algebra L is unramified over Y if L is separable over K and the integral closure Y' of Y in L is unramified over Y. Since Y' is finite and flat over Y, this last condition is equivalent to Y' being étale over Y.",
+ "examples": [
+  "Q(i) over Spec Z[1/2]: the integral closure Z[1/2][i] is étale over Z[1/2], since the discriminant -4 is a unit there.",
+  "Q(√-7) over Spec Z[1/7]: the ring of integers has discriminant -7, which is inverted in the base, so the cover is étale.",
+  "K(√c) with K = k(t), k algebraically closed of characteristic not 2, c a nonzero constant, over Y = A^1_k: the integral closure is Y times Spec k(√c), which is étale.",
+  "L = K itself, of rank one, over any normal integral Y."
+ ],
+ "nonexamples": [
+  "Q(i) over Spec Z: the integral closure Z[i] is ramified at the prime 2.",
+  "Q(√-3) over Spec Z[1/2]: the integral closure is ramified at the prime 3, which is not inverted.",
+  "K(t^(1/p)) with K = k(t) over A^1_k in characteristic p: this is purely inseparable, so it fails the separability requirement."
+ ],
+ "old_notion": "A finite separable K-algebra, with no condition on the integral closure of Y in it.",
+ "leak": []
+}

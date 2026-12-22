@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_10#3",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 74,
+ "term": "multiplicité totale de K (ou de X) sur k",
+ "move": "Combine independent counts of pieces and their individual weights.",
+ "guiding_question": "Can an overall size be recovered by weighting each component by its thickness?",
+ "situation": "A research group studies finite extensions K of a base field k and wants a single size invariant for how K sits over k. Two features are already visible and well understood: after passing to an algebraic closure, K may split into several pieces, and it may also be thick in a way that a generic extension of the same degree does not show. Each feature alone gives an incomplete picture. Over a closed field, the total length of the fibre is the sum of equal local lengths, which suggests that the invariant should weigh each piece by its local thickness and combine the two into one number. The group wants to prove that this number equals one exactly when the extension is geometrically integral, and that it behaves well under composition of extensions. What is missing is a notion P that assigns to the pair (K, k) one positive integer, built from both features, that agrees with the total degree and detects geometric integrality. Without P, the two features cannot be combined into a single statement about the whole fibre.",
+ "forbidden_terms": [
+  "multiplicité totale",
+  "total multiplicity",
+  "multiplicité radicielle",
+  "multiplicité séparable",
+  "radicial multiplicity",
+  "separable multiplicity"
+ ],
+ "reference": "For a finite extension K of a field k, the total multiplicity of K over k is the product of its radicial multiplicity, namely the inseparable degree [K : K_s], and its separable multiplicity, namely the separable degree [K_s : k], where K_s is the separable closure of k in K. Since these two degrees multiply to [K : k], the total multiplicity equals the degree of K over k. The same definition applies to a finite k-scheme X, with K replaced by the generic fibre or the function algebra of X.",
+ "examples": [
+  "Q(2^(1/3), e^(2 pi i/3)) over Q: separable of degree 6, radicial multiplicity 1, total multiplicity 6.",
+  "F_p(t^(1/p)) over F_p(t): purely inseparable of degree p, separable multiplicity 1, total multiplicity p.",
+  "F_p(t^(1/p), s^(1/p)) over F_p(t, s): purely inseparable of degree p^2, total multiplicity p^2.",
+  "C(x) over R(x): separable of degree 2, total multiplicity 2."
+ ],
+ "nonexamples": [
+  "Q(x) over Q: transcendental with infinite degree, so no finite total multiplicity.",
+  "k[x] over k: an infinite-dimensional algebra, not a finite extension."
+ ],
+ "old_notion": "The separable multiplicity alone, which counts geometric sheets and ignores inseparable thickness.",
+ "leak": []
+}

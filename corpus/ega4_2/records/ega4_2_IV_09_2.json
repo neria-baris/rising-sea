@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_09#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 70,
+ "term": "géométriquement réduit ou séparable (module cohérent)",
+ "move": "Transport a stable property from a canonical object to a broader class of coefficients.",
+ "guiding_question": "Can the same stability test be applied to coefficients as well as spaces?",
+ "situation": "Over a field k, one studies coherent modules on a k-scheme X. The structure sheaf of a well-behaved variety over k provides the model: its sections do not change character when one passes to a larger field, and no hidden thickening appears. For a general coherent module, however, the underlying scheme tells only part of the story. The module can carry multiplicities and embedded components that the scheme does not see. The aim is to extend the good behaviour of the structure sheaf to all coherent modules, including their support cycles, so that one obtains a clean pointwise test for these objects. What is missing is a notion P, stable under extension of the ground field, that a coherent module must satisfy before the cycle-theoretic statements apply. Results for modules over a base ring in the same spirit suggest that the same stability should be imposed on the coefficients as well as on the space. Showing that such a P yields a pointwise criterion in terms of lengths and embedded cycles is the target.",
+ "forbidden_terms": [
+  "geometrically reduced",
+  "géométriquement réduit",
+  "geometric reducedness",
+  "separable",
+  "séparable",
+  "reduced"
+ ],
+ "reference": "A coherent O_X-module F on a k-scheme X is called geometrically reduced, or separable, over k if, for every field extension K of k, the base-changed module F⊗_k K satisfies the equivalent conditions of EGA IV 4.6.16. These conditions say that on the base-changed scheme the module has no nonzero local sections that are nilpotent in the appropriate sense, and that its associated points are generic.",
+ "examples": [
+  "The structure sheaf O_X of a smooth k-variety X.",
+  "The structure sheaf of Spec L, where L is a finite separable extension of k.",
+  "A line bundle on a smooth projective curve over k.",
+  "The structure sheaf of Spec k, viewed as a coherent module over itself."
+ ],
+ "nonexamples": [
+  "The module k[x]/(x^2) over k, which has a nonzero nilpotent section even before any extension.",
+  "The field L = k(t^(1/p)) viewed as a k-module, where k = F_p(t): it is reduced over k but not after base change to L."
+ ],
+ "old_notion": "Reducedness of the underlying scheme, checked only on the structure sheaf.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_02#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 124,
+ "term": "topos quasi-séparé, topos cohérent",
+ "move": "Test the terminal object within the algebraic topos.",
+ "guiding_question": "What distinguishes global finiteness from local presentations?",
+ "situation": "We study categories of sheaves on sites that may be presented by a basis of opens. In the model case, a basis consists of opens whose pairwise intersections are again in the basis, and the whole space can be checked separately from the basis. Known examples include the category of sets, sheaves on a finite discrete space, and sheaves on a Noetherian space, where every open is reached from finitely many basic pieces. The goal is to find a condition P on such a category, phrased through its whole space rather than through its basis, so that a category with P has a well-behaved lattice of finitely presented subobjects and a clean classification of finitely presented and constructible sheaves. What is missing is a precise test for when local finiteness of the basis propagates to the global object. In particular, one needs a criterion that separates sheaf categories on the real line and on the closed unit interval, which lack a basis of finitely generated opens, from those that satisfy P. Construct the condition P and verify it on the model cases.",
+ "forbidden_terms": [
+  "quasi-separated topos",
+  "coherent topos",
+  "topos quasi-séparé",
+  "topos cohérent",
+  "quasi-separated",
+  "coherent",
+  "algebraic",
+  "quasi-séparé"
+ ],
+ "reference": "A Grothendieck topos E is quasi-separated (resp. coherent) if E is algebraic and its final object 1 is a quasi-separated (resp. coherent) object of E. Here an object is quasi-separated when its diagonal is quasi-compact, and coherent when it is quasi-compact and quasi-separated and the quasi-compact opens are closed under finite intersections and form a basis.",
+ "examples": [
+  "Set, the category of sets: it is algebraic and its final object is a point, which is coherent.",
+  "Sheaves on a finite topological space: every open is quasi-compact and the quasi-compact opens form a basis closed under intersection.",
+  "Sheaves on a Noetherian topological space: every open is quasi-compact, so the final object is coherent.",
+  "Set^{BG} for a finite group G: it is algebraic and its final object, the trivial G-set, is coherent."
+ ],
+ "nonexamples": [
+  "Sheaves on the real line: not algebraic, since there is no basis of quasi-compact opens.",
+  "Sheaves on an infinite discrete set: algebraic, but the final object is not quasi-compact.",
+  "Sheaves on the closed unit interval [0,1]: the final object is quasi-compact, but the category is not algebraic."
+ ],
+ "old_notion": "Algebraic topos, which imposes no condition on the final object.",
+ "leak": []
+}

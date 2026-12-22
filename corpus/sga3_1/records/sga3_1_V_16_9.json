@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_16#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": "390",
+ "term": "sous-foncteur en groupes invariant (resp. central, caractéristique)",
+ "move": "Extend classical invariance under symmetries to every test object and every induced automorphism.",
+ "guiding_question": "How must an invariance condition be strengthened so it is meaningful for a relative structured family rather than just one group of points?",
+ "situation": "Let S be a base scheme and G a group functor over S, with H a subgroup functor of G. For abstract finite groups there is a familiar family of distinguished subgroups, each selected by how it sits inside the ambient group. Model example: in the abstract permutation group, certain subgroups are singled out by their behaviour relative to the whole group, and one wants an analogous selection for relative objects. The goal is to build a notion P for subfunctors of G, stated uniformly over every base change T to S, that reduces to the classical selection on points and is compatible with morphisms of schemes. The natural subfunctors of G, such as the neutral component on each fibre and subfunctors cut out by a condition on the ambient group, should satisfy P, and P should be expressible through factorization identities of morphisms. What is missing is a condition on the abstract group of global sections alone: a relative group scheme may have very few sections while still exhibiting nontrivial behaviour on test objects over arbitrary base changes. Determine P, state it functorially, and verify it on the model cases.",
+ "forbidden_terms": [
+  "invariant",
+  "invariante",
+  "central",
+  "centrale",
+  "characteristic",
+  "caractéristique",
+  "normal",
+  "normalizer"
+ ],
+ "reference": "Let G be a group scheme over S and H a subgroup functor of G. H is invariant in G if its normalizer NormG(H) equals G, central if its centralizer CentrG(H) equals G, and characteristic if, for every S-scheme T, H_T is stable under every T-group automorphism of G_T. Central subgroups are invariant, and characteristic subgroups are invariant.",
+ "examples": [
+  "The scalar subgroup scheme G_m in GL_n is central in GL_n.",
+  "The group of n-th roots of unity μ_n, embedded as scalars in SL_n, is central in SL_n.",
+  "The identity section {1} of any group scheme G over S is central and characteristic in G.",
+  "The fibrewise neutral component G^0 of a smooth group scheme G over S is characteristic in G."
+ ],
+ "nonexamples": [
+  "The Borel subgroup B of upper triangular matrices in GL_2 is not invariant, since its normalizer is B itself.",
+  "The subgroup {1, (12)} of S_3 is not invariant, since its normalizer is itself.",
+  "A_3 in S_3 is invariant but not central, since its centralizer is A_3, not S_3."
+ ],
+ "old_notion": "Conditions checked only on the abstract group of global sections of G, without requiring compatibility with base change.",
+ "leak": []
+}

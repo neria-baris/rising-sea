@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_01#10",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 194,
+ "term": "donnée de descente",
+ "move": "Impose coherence by equating alternative composites of comparisons.",
+ "guiding_question": "Which higher overlap tests consistency of pairwise identifications?",
+ "situation": "Let X be a space with an open cover {U_i}. For each index i we are given a local object on U_i, together with isomorphisms phi_ij identifying the restrictions of the two local objects to the overlap U_i ∩ U_j. The model example is a family of transition maps on a cover, which one would like to be compatible on triple intersections. The goal is to assemble a single global object from this data, or to show that the local objects are determined by the given identifications alone. At present one knows how to glue along pairs of opens, but pairwise identifications can be inconsistent once three local descriptions meet, and it is unclear which hypothesis on the family {phi_ij} guarantees that the glued object is well behaved. One seeks a notion P that such a family must satisfy so that the gluing is canonical, and one expects that objects pulled back from the base carry a family with this property naturally. Find the notion P that makes the local-to-global passage work, and check it on the standard examples of covers and triple overlaps.",
+ "forbidden_terms": [
+  "descent datum",
+  "donnée de descente",
+  "descent",
+  "cocycle",
+  "condition des cocycles",
+  "gluing datum"
+ ],
+ "reference": "Let S' → S be a morphism, with S'' = S' ×_S S' and S''' = S' ×_S S' ×_S S' equipped with projections pr_{ij}. A gluing datum is an isomorphism c: pr_1^*(X) → pr_2^*(X) on S'' for some object X on S'. The datum c is a descent datum if it satisfies the cocycle condition pr_{31}^*(c) = pr_{32}^*(c) ∘ pr_{21}^*(c) on S'''.",
+ "examples": [
+  "The canonical datum on f^*M for a morphism f: S' → S, given by the identity identification of the two pullbacks of f^*M.",
+  "The identity gluing datum on S' = S, since both pullbacks along the identity are the same object and all required composites are identities.",
+  "Transition functions g_ij of a line bundle on a cover, satisfying g_ik = g_ij g_jk on every triple overlap.",
+  "A quasi-coherent sheaf pulled back along a faithfully flat cover, with its canonical identification of the two pullbacks on the fibre product."
+ ],
+ "nonexamples": [
+  "Transition functions on a cover with g_13 ≠ g_12 g_23 on a triple overlap, even though every pairwise identification is an isomorphism.",
+  "A pairwise isomorphism on the double fibre product of a two-sheeted cover that acts by −1 on one sheet, which fails the triple condition whenever three sheets meet."
+ ],
+ "old_notion": "A gluing datum: pairwise isomorphisms on the double fibre product, without the condition on the triple fibre product.",
+ "leak": []
+}

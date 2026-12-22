@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXII_08#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~2",
+ "page": 167,
+ "term": "type (RC)",
+ "move": "Require root subsets to be closed as well as requiring the fibrewise subgroup condition.",
+ "guiding_question": "What extra condition makes a decomposition valid uniformly across cases?",
+ "situation": "We study subgroup schemes H of a reductive group scheme G over a base S. In each geometric fibre, H is smooth and connected and contains a maximal torus of G, so the known structure theory already produces a common torus. The model example is the block upper triangular subgroup of GL_n. It contains a block diagonal Levi factor and an upper off-diagonal unipotent radical, and both pieces can be read off from the root data of GL_n relative to the diagonal torus. The goal is to decompose an arbitrary such H, in every fibre and uniformly in the residue characteristic, into a reductive part and a unipotent part, using only the root combinatorics of G. Existing arguments work in large characteristic but break down in small characteristic, where the root data of H can fail to interact with that of G in the expected way. What is missing is a notion P: a combinatorial condition on the roots of H relative to a maximal torus of H, expressed inside the roots of G, that is strong enough to make the splitting valid in all characteristics and to descend across S. We seek the weakest such P that still yields the decomposition and that holds for the Levi and parabolic examples.",
+ "forbidden_terms": [
+  "type (RC)",
+  "RC",
+  "RC-type",
+  "closed root subset",
+  "closed subset",
+  "type RC"
+ ],
+ "reference": "A group subscheme H of a reductive S-group G is of type (RC) if it is of type (R), meaning H is smooth with connected fibres and contains a maximal torus of G_s in each fibre. In addition, for every s and every maximal torus T of H_s, the roots of H_s relative to T form a closed subset of the roots of G_s relative to T.",
+ "examples": [
+  "The diagonal torus of GL_n, whose root set relative to itself is empty.",
+  "The Borel subgroup of upper triangular matrices in GL_n, whose roots are all the positive roots.",
+  "The block diagonal Levi subgroup GL_a × GL_b inside GL_(a+b).",
+  "The block upper triangular parabolic subgroup of GL_n, which contains its Levi factor and unipotent radical."
+ ],
+ "nonexamples": [
+  "The group scheme μ_p inside G_m over a field of characteristic p, which is not smooth.",
+  "The upper unipotent subgroup U of SL_2, which is smooth and connected but contains no maximal torus of SL_2."
+ ],
+ "old_notion": "Type (R) alone: smooth with connected fibres and containing a maximal torus in each fibre, without the root closure condition.",
+ "leak": []
+}

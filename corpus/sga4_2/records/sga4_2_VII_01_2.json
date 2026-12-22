@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VII_01#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VII",
+ "page": 201,
+ "term": "topologie étale",
+ "move": "Declare jointly surjective families of the chosen local maps to be covers.",
+ "guiding_question": "How can a familiar covering notion be transported to a new class of maps?",
+ "situation": "Schemes are assembled from local pieces, and a calculus of sheaves on them needs a rule saying when a collection of maps into a scheme X counts as a cover of X. In the model case of a complex manifold, a family of local charts covers every point, and the working rule is that the charts jointly reach X. For schemes, the familiar rule uses Zariski opens, which see only Zariski-local structure. Many schemes have well-behaved local pieces that no Zariski neighbourhood reaches, and a single map from a nicer scheme can have good local behaviour while missing points of X. One wants a rule that keeps the chart analogy, lets base change preserve covers, and allows a finite collection of maps to reach every point of X. The missing ingredient is a notion P of local map into X that is weaker than an open immersion yet still behaves like a local chart. Determine a class of maps with notion P, specify which families of such maps should count as covers, and verify that pullback along any morphism of schemes carries covers to covers.",
+ "forbidden_terms": [
+  "étale topology",
+  "topologie étale",
+  "étale",
+  "étale morphism",
+  "étale cover",
+  "topology"
+ ],
+ "reference": "A family of morphisms {X_i → X} of schemes is a covering family for the étale topology when each X_i → X is an étale morphism and the images of the X_i jointly cover X as a set. These families form a pretopology, and the étale topology is the Grothendieck topology on the category of schemes that it generates.",
+ "examples": [
+  "The identity morphism X → X, a one-member family that is étale and surjective.",
+  "A single finite separable field extension Spec L → Spec K, which is étale and surjective.",
+  "A family of Zariski open immersions U_i → X whose images cover X, since open immersions are étale.",
+  "A finite étale surjection of curves, such as a connected double cover in characteristic not two, viewed as a one-member covering family."
+ ],
+ "nonexamples": [
+  "A single open immersion U → A^1 missing one closed point, which is étale but its image does not cover A^1.",
+  "The Frobenius map A^1 → A^1 sending x to x^p in characteristic p, which is surjective but not étale.",
+  "A closed point Spec k → A^1 included as a closed immersion, which is neither étale nor covering."
+ ],
+ "old_notion": "Zariski covering families: families of open immersions whose images jointly cover X.",
+ "leak": []
+}

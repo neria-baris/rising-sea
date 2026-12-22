@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_IX_01#7",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 33,
+ "term": "type de G en s (type de G_s)",
+ "move": "Define an invariant at each point by passing to any extension where the object becomes standard, after checking that the answer does not depend on the extension.",
+ "guiding_question": "Is there a pointwise invariant, computed after any simplifying extension, that stays locally constant across the family and decides the properties I care about?",
+ "situation": "Let S be a scheme and G a commutative group scheme over S whose fibres are of multiplicative nature. A torus over a connected base has fibres that may split in different ways, yet all of them have the same rank. The group μ_n over Z has fibres that look étale over some points and infinitesimal over others, yet one senses that they carry the same discrete data. Over a field, such data can be read off directly once the group is split. But at a point s of S, the fibre G_s need not be split over its residue field κ(s), and for groups that are not tori the dimension forgets the torsion. The goal is a notion P attached to each point s of S. It should be locally constant on S, and computed after any harmless extension of the residue field it should not depend on which extension is chosen. With such a notion one could decide whether G is finite, smooth, or trivial by inspecting P at each point.",
+ "forbidden_terms": [
+  "type de G en s",
+  "type de G_s",
+  "type of G at s",
+  "type",
+  "splitting field",
+  "diagonalisable"
+ ],
+ "reference": "For a group scheme G of multiplicative type over S and a point s of S, the type of G at s is the type of the diagonalisable group G ×_S Spec(k) over a field extension k of κ(s) over which it becomes diagonalisable. This type does not depend on the choice of k, and it is written type de G_s.",
+ "examples": [
+  "G = G_m over any base S: already diagonalisable, its type at every point is Z.",
+  "G = μ_n over Z: its type at every point is Z/n, even though its fibres are étale over some points and infinitesimal over others.",
+  "G a torus of rank r over a connected base S: its type at every point is Z^r, with trivial Galois action after splitting.",
+  "G = R^1_{K/Q}(G_m), the norm-one torus of a quadratic extension K/Q: over a splitting field its character group is Z with the sign action, which is independent of the chosen splitting field."
+ ],
+ "nonexamples": [
+  "G = G_a over a field of characteristic 0: unipotent, not of multiplicative type, so no such invariant is defined.",
+  "G = α_p over a field of characteristic p: infinitesimal and unipotent, not of multiplicative type.",
+  "The dimension of a torus alone: it is locally constant, but it forgets the torsion of groups such as μ_n, so it does not determine the invariant."
+ ],
+ "old_notion": "The rank (dimension of the character group) of a torus, which is defined only for tori and ignores torsion.",
+ "leak": []
+}

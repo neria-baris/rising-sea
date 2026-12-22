@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_11#3",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 86,
+ "term": "squelette primaire d'un 0_X-Module cohérent F",
+ "move": "Collect individually controlled invariants and their incidence relationships in a single finite structured object.",
+ "guiding_question": "Which finite incidence structure retains relationships that my individually stable numerical statistics forget?",
+ "situation": "Consider a coherent sheaf F on a noetherian scheme X whose support is a curve made of two components meeting at finitely many points, together with extra isolated stray points carried by F. Generic stability is already known: the dimensions of the supports, the lengths of F along each main component, and the cycles of the module are constant on constructible strata of the base. The aim is to refine these constructibility statements into one finite invariant of the module's local structure that is itself locally constructible in families. The model case is a curve with two components meeting at points, where the lengths measure each component while intersections and stray points record how the pieces are incident. The obstacle is that separate numerical statistics forget which components meet and where the stray points lie. One needs a notion P, attached to F, that packages these incidences together with the numerical data into a single finite object whose behaviour under specialization can be controlled.",
+ "forbidden_terms": [
+  "primary skeleton",
+  "squelette primaire",
+  "skeleton",
+  "squelette",
+  "primary structure"
+ ],
+ "reference": "For a coherent O_X-module F, the primary skeleton of F is the tuple (P, Q, ω, d, m), where Q = Ass(F) is the set of associated points of F, P is the saturation of Q, and ω is the inclusion order on P. The function d(x) is the dimension of the closure of {x} in P, and m assigns to each maximal element x of Q for ω its geometric length.",
+ "examples": [
+  "O_X for X integral: Q is the generic point alone, so there is one maximal element and the structure is trivial.",
+  "F = O_C for C the union of two lines meeting at a point: Q consists of the two generic points of the lines, each with its own length.",
+  "F = k(x) for a closed point x: Q = {x}, a single maximal element with length 1.",
+  "F = O_X/(x^2, xy) in k[x,y] at the origin: Q contains the component (x) and an embedded point (x, y) that lies in the order above it."
+ ],
+ "nonexamples": [
+  "A single generic length number for one component: it records m but not the order, saturation, or dimension function.",
+  "The set Ass(F) alone, without its inclusion order or dimension function: it lacks ω and d.",
+  "The support of F alone: it forgets embedded points and the multiplicities of the components."
+ ],
+ "old_notion": "Separate numerical statistics (dimensions, component lengths, and associated cycles) taken individually; they are stable under specialization but lose the incidence data.",
+ "leak": []
+}

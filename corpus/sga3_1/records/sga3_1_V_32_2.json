@@ -1,0 +1,39 @@
+{
+ "id": "sga3_1_V_32#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 516,
+ "term": "A-module pseudocompact",
+ "move": "Extend a finite-approximation condition from an object to its modules.",
+ "guiding_question": "What approximation structure should modules inherit from their base?",
+ "situation": "Consider a ring A that carries a topology making its finite-length discrete quotients the basic building blocks. A familiar model: over a discrete field k, the product of countably many copies of k, with its product topology, is a vector space that behaves like a limit of finite-dimensional pieces; its dual-type structure is rigid and well-behaved. Ordinary A-modules, with their tensor products and direct sums, do not by themselves record any convergence or completeness, so the existing category of modules cannot distinguish a module that is a genuine limit of finite-length quotients from one that merely carries a topology. The goal is to build an abelian category of completed modules suited to formal geometry, in which the objects are closed under the operations one needs and in which kernels, cokernels, and exact sequences behave as expected. What is missing is a notion P for an A-module equipped with a topology, which should force compatibility with the approximation structure already present in A, so that the resulting class is closed under the constructions and forms an abelian category.",
+ "forbidden_terms": [
+  "pseudocompact",
+  "pseudo-compact",
+  "pseudocompacte",
+  "pseudocompact module",
+  "A-module pseudocompact",
+  "linearly compact",
+  "compact",
+  "compacte",
+  "complete",
+  "complet",
+  "separated",
+  "séparé"
+ ],
+ "reference": "A topological A-module M is pseudocompact if it is Hausdorff (separated), complete, and admits a base of neighbourhoods of 0 consisting of submodules M' such that M/M' has finite length as an A-module. Equivalently, M is a limit of discrete finite-length A-modules in the topological sense.",
+ "examples": [
+  "Over a discrete field k, the product of countably many copies of k with the product topology.",
+  "A finite-length discrete A-module, with the discrete topology.",
+  "The completion of A with respect to an ideal I of finite colength, when that quotient is finite length.",
+  "A profinite-type inverse limit of finite-length A-modules with surjective transition maps."
+ ],
+ "nonexamples": [
+  "An infinite-dimensional discrete vector space over k with the discrete topology (not a base of finite-length quotients).",
+  "A non-separated topological module whose neighbourhoods of 0 do not intersect to zero.",
+  "A module that is separated but not complete, such as a dense submodule of a pseudocompact module."
+ ],
+ "old_notion": "Ordinary topological modules without a finite-length approximation condition, which do not form an abelian category under the required operations.",
+ "leak": []
+}

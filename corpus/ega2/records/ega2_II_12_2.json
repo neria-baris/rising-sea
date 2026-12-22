@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_12#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 91,
+ "term": "morphisme quasi-affine",
+ "move": "Relativize a property of objects to a property of maps by asking for it on preimages of an affine cover of the target.",
+ "guiding_question": "What is the smallest stable class containing both my basic good maps and the inclusions of open pieces?",
+ "situation": "Let S be a base scheme and consider morphisms f: X → S of finite type, which one would like to compare with affine morphisms. Affine morphisms are well behaved: they are stable under base change and composition, and the source is determined by a quasi-coherent sheaf of algebras on the base. However, restricting the source of an affine morphism to an open subset destroys affineness in general. The open inclusion of the punctured plane into the plane is the basic example: it is close to affine in spirit, yet not affine. Over an affine base, the absolute analogue of this behaviour is familiar, but no relative version is available over a base that is not affine. The goal is to build a class of morphisms over an arbitrary base that contains open inclusions of pieces of affine-type objects, lies between affine and quasi-projective morphisms, and is stable under restricting the source to open subsets. What is missing is a notion P of morphisms over an arbitrary base that is local on the base in a suitable sense and is preserved when the source is replaced by an open subset. One must decide which conditions on the local pieces make the whole class behave well.",
+ "forbidden_terms": [
+  "quasi-affine",
+  "quasi-affine morphism",
+  "quasi-affine scheme",
+  "morphisme quasi-affine",
+  "quasi-affin",
+  "quasiaffine"
+ ],
+ "reference": "A morphism f: X → Y is quasi-affine if Y admits a covering by open affine subsets U_i such that each restriction f^{-1}(U_i) → U_i is a quasi-affine scheme over U_i, meaning isomorphic to an open subscheme of an affine scheme. Equivalently, X, viewed as a Y-scheme via f, is a quasi-affine Y-scheme.",
+ "examples": [
+  "The open immersion Gm = Spec k[t, t^{-1}] → A^1 = Spec k[t] over a field k, since Gm is an open subscheme of an affine scheme.",
+  "The inclusion Spec K → Spec R, where R is a discrete valuation ring with fraction field K, since Spec K is open in Spec R.",
+  "Any affine morphism X → Y, since each inverse image of an affine open is affine, hence an open subscheme of itself.",
+  "The inclusion of A^2 minus the origin into A^2 over a field k, which is an open immersion into an affine scheme."
+ ],
+ "nonexamples": [
+  "The projective line P^1 → Spec k, since P^1 is proper, not affine, and has only constant global functions, so it is not an open subscheme of any affine scheme.",
+  "An elliptic curve E → Spec k, since E is proper and non-affine, and a proper connected curve admits no nonconstant global functions.",
+  "The affine line with doubled origin over k → Spec k, since it is not separated, while open subschemes of affine schemes are separated."
+ ],
+ "old_notion": "Affine morphism: a morphism f such that the inverse image of every affine open subset of the base is affine, a stronger condition that is not stable under restriction of the source to opens.",
+ "leak": []
+}

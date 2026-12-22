@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_05#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 37,
+ "term": "hyper-recouvrement de X (et de type p de X)",
+ "move": "Apply the hypercover construction in the slice site over the chosen object.",
+ "guiding_question": "How can an absolute covering construction be made relative to a varying object?",
+ "situation": "Consider a site C in which one wants to compute sheaf cohomology by resolving the terminal presheaf with covering data. In the absolute setting, a simplicial resolution is built from arrows that cover objects and from iterated fibre products formed over the whole category, and it augments to the terminal presheaf. Take an ordinary cover of an object X: it consists of arrows with target X and intersections formed relative to X. The goal is to relativize these cohomological calculations from the whole site to an arbitrary object X chosen in advance, so that the resulting theorem computes cohomology on the part of the site lying over X under a standing hypothesis. What is missing is a notion P of covering data attached to a varying object X. It must be compatible with an augmentation to the presheaf represented by X rather than to the terminal presheaf, and it must inherit the fibre product formalism. Determine what P should be, and check that it reproduces the absolute notion when X is terminal.",
+ "forbidden_terms": [
+  "hyper-recouvrement",
+  "hypercover",
+  "hyperrecouvrement",
+  "hypercovering",
+  "type p",
+  "hypercover of type p"
+ ],
+ "reference": "A hypercover of an object X of C is defined to be a hypercover of the localized site C/X, the category of objects of C over X with the induced covering families and relative fibre products. A hypercover of type p of X is defined in the same way, using the definition of type p for the site C/X. Thus the absolute notion is applied verbatim to the slice site, and no separate axioms are imposed on X.",
+ "examples": [
+  "The Čech nerve over X of a covering family {U_i → X} of X, regarded as an object of C/X.",
+  "The Čech nerve of an epimorphism U → X in C, with its fibre products taken over X, viewed as a hypercover of C/X.",
+  "The constant simplicial object X in C/X, which is a hypercover of X via the identity augmentation.",
+  "For X a terminal object of C, the hypercovers of X in this sense coincide with the absolute hypercovers of C."
+ ],
+ "nonexamples": [
+  "A simplicial object over X whose fibre products are formed in C instead of over X, so the components do not lie over X.",
+  "A covering of X by arrows U → Y with Y different from X, which does not map into X and so is not a covering in C/X.",
+  "A simplicial resolution of the terminal presheaf of C that is not augmented to the presheaf represented by X when X is not terminal."
+ ],
+ "old_notion": "The absolute hypercover of the site C, augmented to the terminal presheaf.",
+ "leak": []
+}

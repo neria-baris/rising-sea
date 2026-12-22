@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_V_04#8",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 36,
+ "term": "hyper-recouvrement de type p",
+ "move": "Iterate coverings of matching objects, completing higher data by finite coskeleton.",
+ "guiding_question": "How can covering data in every overlap degree yield a homologically sufficient resolution?",
+ "situation": "Cohomology of a sheaf on a site is computed by resolving it with covers, and for a sheaf on an arbitrary topos one wants a resolution built from covers of every overlap. The model example is the Čech nerve of a covering, built from fiber products of the covering with itself, together with the Kan boundary filling, which completes partial finite-degree data to a full simplicial object. These tools compare covering cohomology with derived cohomology in low degrees, but beyond that comparison they need extra vanishing hypotheses. The goal is to construct, for an arbitrary topos, an augmented resolution of the terminal object in which every overlap degree carries covering data. After sheafification the resolution should be acyclic in positive degrees, with constant homology in degree zero. What is missing is a notion P that forces the object to be determined by its finite-degree data while every matching map remains a covering after sheafification. One wants to know which objects with property P resolve the terminal object well enough to compute cohomology.",
+ "forbidden_terms": [
+  "hyperrecovering",
+  "hypercover",
+  "hypercovering",
+  "hyperrecouvrement",
+  "hyper-recouvrement",
+  "type p"
+ ],
+ "reference": "A semi-simplicial object K of the presheaf category C∧ is a hyperrecovering of type p (p > 0) when each K_n is semi-representable, K is isomorphic to the p-coskeleton cosk_p(K), and each map K_{n+1} → (cosk_n K)_{n+1} is a covering isomorphism. In addition, the augmentation K_0 → e must be a covering.",
+ "examples": [
+  "The Čech nerve of a covering U → e, which satisfies the definition for every p > 0 because it is 0-coskeletal.",
+  "The constant semi-simplicial object equal to e in every degree, with identity face and degeneracy maps, which is p-coskeletal with isomorphic matching maps.",
+  "The Čech nerve of a covering U → e by a disjoint union of two sub-objects that jointly cover e, which is 0-coskeletal and so of every type p > 0."
+ ],
+ "nonexamples": [
+  "The semi-simplicial object that is empty in every degree, since K_0 → e is not a covering.",
+  "The object with K_0 = U, a covering of e, and K_n = e for n ≥ 1, since the matching map K_1 → U × U is not a covering isomorphism.",
+  "The constant object e in every degree with augmentation given by a non-covering sub-presheaf of e, since the augmentation fails to be a covering."
+ ],
+ "old_notion": "The Čech nerve of a covering, whose comparison with derived cohomology holds only in low degrees.",
+ "leak": []
+}

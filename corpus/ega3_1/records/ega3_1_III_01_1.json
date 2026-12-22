@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_III_01#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~1",
+ "page": 79,
+ "term": "complexe de l'algèbre extérieure K.(f)",
+ "move": "Replace a computation that involves unbounded denominators by a family of finite complexes, one for each bound, built directly from the defining elements, and recover the original as their limit.",
+ "guiding_question": "Is my complicated object a limit of simple finite objects built only from the generators or equations, and can each of these be assembled one generator at a time?",
+ "situation": "Let A be a commutative ring, M an A-module, and f_1,…,f_r a finite list of elements of A. One wants to compute the Čech cohomology of a quasi-coherent sheaf on a scheme covered by the open sets D(f_i) where f_i does not vanish. The Čech complex has entries in many localizations of M. These are usually not finitely generated, and its exactness cannot be read from any property of the f_i. Serre's model case is a polynomial ring in variables t_0,…,t_r, where a finite complex of this kind computes the cohomology of the sheaves O(n) on projective space. The goal is to find a complex that involves only M and multiplications by the f_i, so that hypotheses such as regularity of the sequence can act on it directly. Such a construction would give vanishing of higher cohomology on affine schemes and would control the transition maps between the complexes attached to powers of the f_i. What is missing is a notion P: a finite, functorial recipe that produces a complex from the list f and the module M, whose homology is controlled by whether the list is regular.",
+ "forbidden_terms": [
+  "Koszul complex",
+  "complexe de Koszul",
+  "Koszul",
+  "K.(f)",
+  "exterior algebra",
+  "algèbre extérieure",
+  "Koszul resolution"
+ ],
+ "reference": "For a finite sequence f = (f_1,…,f_r) in a commutative ring A, the Koszul complex K.(f) has K_p equal to the p-th exterior power of the free module A^r with basis e_1,…,e_r. Its differential sends e_{i_1}∧…∧e_{i_p} to the alternating sum over k of (-1)^{k+1} f_{i_k} e_{i_1}∧…∧(omit e_{i_k})∧…∧e_{i_p}. Equivalently, K.(f) is the tensor product over i of the two-term complexes A → A given by multiplication by f_i.",
+ "examples": [
+  "K.(3) over Z: the two-term complex Z → Z given by multiplication by 3.",
+  "K.(x, y) over k[x, y]: a complex of free modules of ranks 1, 2, 1 whose homology in degree 0 is k[x, y]/(x, y).",
+  "K.(x, x) over k[x]: the degree-1 homology is nonzero, showing the sequence is not regular.",
+  "K.(0) over a field k: the complex k → k with zero differential."
+ ],
+ "nonexamples": [
+  "The Čech complex of A for the cover by D(x) and D(y): its entries are localizations of A, not modules built from A^r.",
+  "The truncated complex A^2 → A with differential (x, y), with no degree-2 term A → A^2.",
+  "The complex A → A^2 → A with both differentials equal to zero, which does not use the multiplications by x and y."
+ ],
+ "old_notion": "The Čech complex of localizations, which is not finitely generated and is not built from the elements f_i alone.",
+ "leak": []
+}

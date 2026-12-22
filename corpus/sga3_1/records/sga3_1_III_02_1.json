@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_III_02#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~1",
+ "page": 119,
+ "term": "formellement principal homogène sous LX au-dessus de X+",
+ "move": "Separate uniqueness-up-to-a-group from existence, by stating the torsor property as a condition on pairs of solutions that holds even when there are no solutions.",
+ "guiding_question": "If I set aside whether a solution exists, what structure does the set of all solutions necessarily have?",
+ "situation": "Let X be a scheme over a base, and let X+ be a square-zero thickening of X, so that X sits inside X+ cut out by an ideal of square zero. A lifting of a test object over X to X+ is a morphism that restricts correctly, and the aim is to understand the whole collection of such liftings as the test object varies. Over a single point, the liftings of a point form either nothing or a copy of an affine space modelled on a tangent space, and the empty case occurs exactly when an obstruction is nonzero. The problem is to find the right categorical structure on X, relative to X+, that records how all liftings are related to one another. The natural group acting here is LX, a group over X+ whose points are automorphisms of the lifting data. Known results describe the liftings once at least one is available, but they say nothing about whether the set of liftings is empty. One is trying to prove that X carries a notion P relative to LX, and to deduce from it a classification of liftings by abelian data, with existence treated separately as an obstruction. What is missing is a formulation of notion P that remains valid for every test object, including those with no liftings at all, since the standard formulations presuppose that solutions exist locally.",
+ "forbidden_terms": [
+  "formellement principal homogène",
+  "formally principal homogeneous",
+  "principal homogeneous",
+  "principal homogène",
+  "torsor",
+  "torseur"
+ ],
+ "reference": "Let G be a group object over a base S, and let X be an object over S equipped with a left action of G. Then X is formally principal homogeneous under G over S when the morphism G ×_S X → X ×_S X, sending (m, x) to (x, m·x), is an isomorphism over S. Equivalently, it is an isomorphism of S-functors on all test objects, so the condition does not require any local solvability and the empty object qualifies.",
+ "examples": [
+  "G itself, acted on by G through left multiplication, for any group object G over S.",
+  "The empty object over S with any action of G, since both sides of the map are empty.",
+  "The frame bundle of a rank-n vector bundle, with GL_n acting on frames by change of basis.",
+  "The two-element set {0,1} with Z/2 acting freely and transitively by translation."
+ ],
+ "nonexamples": [
+  "A single point with the trivial action of Z/2: the map sends both (0,x) and (1,x) to (x,x), so it is not injective.",
+  "Z ⊔ Z with Z acting by translation on each copy: the action is free but not transitive, so the map misses pairs lying in different copies.",
+  "A nonempty set with a trivial action of a nontrivial group: the map is not injective on the group factor."
+ ],
+ "old_notion": "Principal homogeneous space: the map is required to be an isomorphism only after fppf or étale localization, and X must be locally nonempty, so the empty object is excluded.",
+ "leak": []
+}

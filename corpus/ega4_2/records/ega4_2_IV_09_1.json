@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_09#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 67,
+ "term": "géométriquement réduit (ou séparable) au point x sur k; géométriquement ponctuellement intègre au point x",
+ "move": "Localize a universal property by testing all descendants of a given point.",
+ "guiding_question": "How can a global stability condition be assigned to individual points?",
+ "situation": "A researcher studies schemes X of finite type over a field k and wants a criterion that guarantees the local rings at a point stay well behaved after any change of the base field to a larger field. Known facts: a nonsingular point of a variety over a perfect field satisfies such a criterion, and a finite Galois extension of k, viewed as a scheme, does too. By contrast, the field k(t^{1/p}) over F_p(t) fails it, so the naive condition on the whole scheme is not stable under passing to extensions of the base. The goal is to build a notion P attached to a single point x of X, determined by the local rings lying over x in every extension of k, such that P holds at all points exactly when the scheme is well behaved everywhere. One must also show that the condition at x, checked over k and over an extension, gives the same answer, so that the property can be tested without enlarging the field. What is missing is a formulation that does not depend on a single global yes-or-no test of the whole space, since such a test cannot describe a locus where failure occurs only at some points.",
+ "forbidden_terms": [
+  "geometrically reduced",
+  "geometrically pointwise integral",
+  "géométriquement réduit",
+  "géométriquement ponctuellement intègre",
+  "ponctuellement intègre",
+  "séparable",
+  "reduced",
+  "integral"
+ ],
+ "reference": "For a k-scheme X and a point x of X, X is geometrically reduced at x over k if for every extension k' of k and every point x' of X' = X ⊗_k k' lying over x, the local ring of X' at x' is reduced. Replacing 'reduced' by 'integral' gives the definition of geometrically pointwise integral at x, and X is geometrically pointwise integral when this holds at every point of X.",
+ "examples": [
+  "A smooth point of a variety over a perfect field: its local rings stay regular, hence reduced and integral, after any extension of k.",
+  "Spec L for a finite Galois extension L of k: the base change L ⊗_k k' is a product of fields, so it is reduced for every k'.",
+  "The cuspidal cubic y^2 = x^3 over k: it is irreducible over every extension of k, so its local rings stay integral.",
+  "The affine line Spec k[t]: its local rings are regular, so they stay integral under every extension of k."
+ ],
+ "nonexamples": [
+  "Spec k[t]/(t^2): the local ring is already non-reduced over k.",
+  "Spec F for F = k(t^{1/p}) with k = F_p(t): F is a field over k, but F ⊗_k F = F[x]/(x^p - t) is non-reduced.",
+  "Spec k[x,y]/(y^2 - a x^2) with a not a square in k: reduced over k, but over k(sqrt a) it becomes two crossing lines, so the local ring at the origin is reduced yet not integral."
+ ],
+ "old_notion": "A global condition requiring the whole scheme to be geometrically reduced or geometrically integral, rather than a condition checked at each point.",
+ "leak": []
+}

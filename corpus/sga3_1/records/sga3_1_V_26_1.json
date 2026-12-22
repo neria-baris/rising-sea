@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_26#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 463,
+ "term": "translation à droite",
+ "move": "Extend data at a distinguished point using the multiplication of a symmetry object.",
+ "guiding_question": "Can symmetry transport local data to a global operation?",
+ "situation": "Let G be a group scheme over a base S. The algebra of distributions supported at the identity, U(G), is built from the infinitesimal data of G, and each element records a deviation measured only at the identity. One wants to understand the differential operators acting on all of G, especially those whose behavior is determined entirely by their values at the identity. For a Lie group, a tangent vector at the identity is the basic example: it should be the starting point for an operator defined on the whole group. The group multiplication relates every point of G to the identity, so it moves local structure across the group. The difficulty is that a local datum does not yet determine an operator on G, and no canonical way to spread it is available. What is missing is a notion P that sends a distribution at the identity to a genuine differential operator on the entire group, that is linear over functions on S, and that respects products of distributions in a controlled way. The goal is to show that P exists, is canonical, and gives a comparison with the operators defined from the other side of the group.",
+ "forbidden_terms": [
+  "translation à droite",
+  "right translation",
+  "translation",
+  "right-invariant",
+  "anti-homomorphism",
+  "right-invariant operator"
+ ],
+ "reference": "For a group scheme G over S, each element d of the infinitesimal algebra U(G) determines the differential operator d_G on G obtained by applying d to the second tensor factor of the comultiplication, equivalently by composing d with the multiplication of G. The assignment d -> d_G is an anti-homomorphism of Γ(O_S)-algebras from U(G) to the differential operators Dif G/S, called the right translation.",
+ "examples": [
+  "G = G_a over a field k: the derivative at 0 extends to d/dx on the whole additive group.",
+  "G = G_m over a field k: the tangent vector at 1 extends to the operator x d/dx on the multiplicative group.",
+  "G a finite constant group scheme over a field: each distribution at the identity extends to an operator acting on the functions on the finite set of points.",
+  "G = SO(2) over R, viewed as a Lie group: a tangent vector at the identity extends to a vector field on the entire circle group."
+ ],
+ "nonexamples": [
+  "A tangent vector at the identity taken alone, with no operator defined on the rest of the group.",
+  "The analogous construction using the other side of the group, which yields a homomorphism rather than an anti-homomorphism.",
+  "A linear map from U(G) sending each distribution to multiplication by a function on G, which is zero-order and ignores the group structure."
+ ],
+ "old_notion": "The bare infinitesimal algebra of distributions at the identity, without any extension to differential operators on G.",
+ "leak": []
+}

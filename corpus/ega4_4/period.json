@@ -1,0 +1,296 @@
+{
+ "dates": [
+  {
+   "item": "Published as Publications Mathématiques de l'IHÉS no. 32 (1967), pp. 5-361. Dépôt légal in the 3rd trimester of 1967. This is the last published fascicle of EGA IV and of EGA overall.",
+   "source": "cited (title pages)"
+  },
+  {
+   "item": "Written by Grothendieck with Dieudonné as redactor. The EGA plan dates from about 1959. Chapter IV appeared in four parts: IV_1 = chap. 0_IV plus §§1-7 (PMIHES 20, 1964); IV_2 = §§5-7 (PMIHES 24, 1965); IV_3 = §§8-15 (PMIHES 28, 1966); IV_4 = §§16-21 (PMIHES 32, 1967).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The material of §§16-18 was developed in SGA 1 (1960-61; smooth, étale and unramified morphisms, étale fundamental group), the Bourbaki/FGA talks (1957-62), SGA 3 (1962-64) and SGA 4 (1963-64; henselization, strict henselization, étale neighbourhoods). §19 (regular immersions, local cohomology, depth) draws on SGA 2 (1962). §§20-21 (meromorphic functions, pseudo-morphisms, Cartier/Weil divisors) were developed for the Picard scheme work (FGA, about 1961-62). Final redaction was roughly 1965-67.",
+   "source": "cited ([41]-[43] dated 1962 and 1963-64) + period knowledge"
+  },
+  {
+   "item": "Contents of the fascicle: §16 differential invariants, principal parts, differential operators; §17 smooth, unramified and étale morphisms; §18 complements on étale morphisms (topological invariance of the étale site, finite étale morphisms and traces, henselian rings, henselization and strict henselization, étale local structure of quasi-finite morphisms, unibranch points); §19 regular immersions and relative complete intersections; §20 meromorphic functions and pseudo-morphisms; §21 divisors. The volume ends with Errata et Addenda (Liste 3) correcting EGA II, III, 0_IV and IV.",
+   "source": "cited (index of notations, sample of §17) + period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "EGA chap. 0_IV §§19-23: formally smooth and formally étale algebras for adic topologies, the infinitesimal lifting property, Cohen structure theorems, differentials of topological rings, formal smoothness implies regular (0_IV 19.6.5), and the separability criteria. §17 is the globalization of this material, as the proof of 17.6.1 shows.",
+   "source": "cited (0, 19.6.5; 0_IV references in errata)"
+  },
+  {
+   "item": "EGA IV_1-IV_3: flatness, depth, properties (S_k) and (R_k), regularity and normality under flat base change (§6), excellence (§7), projective limits and finite presentation (§8), constructibility, the fibrewise flatness criterion (§11), geometric unibranchness and normality (§§6, 11), quasi-finite morphisms and Zariski's Main Theorem in Grothendieck's form (§8.12), and the dimension theory of morphisms (§§13-15).",
+   "source": "cited (11.3.13, 11.3.14, 6.1.2, 6.3.2, 6.4.1, 6.5.3, 5.7.2, 5.8.2 in sample)"
+  },
+  {
+   "item": "EGA I-III: preschemes, morphisms of finite type and finite presentation, separatedness and properness, projective morphisms, coherent cohomology, the comparison theorem and formal functions, and EGA III §4 (formal GAGA, Zariski's connectedness theorem) used for finite étale and henselian questions.",
+   "source": "cited (errata to II and III)"
+  },
+  {
+   "item": "SGA 2 (1962): local cohomology of coherent sheaves, depth via Ext and local cohomology, Koszul complexes, and the local and global Lefschetz theorems. This is the background for §19 on regular immersions and depth along subschemes, prof_Y.",
+   "source": "cited ([41])"
+  },
+  {
+   "item": "SGA 3 (Demazure-Grothendieck, 1963-64): group schemes, smoothness of group schemes, infinitesimal methods, Lie algebras as derivations, and fppf/fpqc descent and quotients.",
+   "source": "cited ([42])"
+  },
+  {
+   "item": "SGA 4 (Artin-Grothendieck, 1963-64): the étale topology, points of the étale topos given by geometric points, stalks as strict henselizations, and étale neighbourhoods. §18 provides the commutative-algebra foundations for this.",
+   "source": "cited ([43])"
+  },
+  {
+   "item": "Seshadri, 'Quotient space by an abelian variety' (Math. Ann. 1962): quotients and pseudo-morphisms or rational maps into group varieties, relevant to §20 on extending rational maps.",
+   "source": "cited ([44])"
+  },
+  {
+   "item": "SGA 1 (1960-61): smooth and étale morphisms, the infinitesimal lifting definition, the étale fundamental group, and the Jacobian criterion. These are the first versions of §§17-18.",
+   "source": "period knowledge (very likely cited in EGA IV's full bibliography)"
+  },
+  {
+   "item": "Henselian rings: Hensel's lemma (p-adics), Azumaya (1951) on henselian rings, and Nagata's henselization and his theory of henselian local rings (1953-59, and the book Local Rings, 1962).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's work on simple points (1947, 'The concept of a simple point of an abstract algebraic variety'), the Jacobian criterion, the distinction between regular and smooth in imperfect characteristic, Zariski's Main Theorem (1943/1949), and unibranch points and analytic irreducibility.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, Algèbre locale, multiplicités (1957-58), and Auslander-Buchsbaum-Serre: homological characterization of regular rings, Koszul complexes and regular sequences, depth, Cohen-Macaulay rings.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Auslander-Buchsbaum, 'On ramification theory in noetherian rings' (1959), and Auslander-Goldman (1960) on separable algebras and the Brauer group. These give the notions of unramified and separable that are globalized in 17.4 and 18.2 (traces of finite étale algebras).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kähler differentials (Kähler, 1930s), Hochschild (1945) on separable algebras and the diagonal ideal, and Cartier's hyperalgebras and differential operators in characteristic p (1957-62). Behind §16: principal parts P^n = O_{X×X}/I^{n+1} and differential operators as maps out of P^n.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946): rational maps, domains of definition, divisors on normal varieties. Cartier's notion of locally principal divisors. Chevalley and Samuel on divisors and the Picard variety.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Ehresmann's jets and the implicit function theorem / submersion theorem from differential geometry, as models for principal parts and smooth/étale morphisms.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Bourbaki, Algèbre commutative chapters 1-7 (1961-65): flatness, completions, Krull domains and divisors.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Néron's minimal models (1964) and his smoothening process, concerning smooth group schemes over DVRs and the distinction between regular and smooth.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, FGA: the Bourbaki talks on descent, Hilbert and Picard schemes (1959-62). The Picard functor is defined via invertible sheaves and relative Cartier divisors.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Le groupe de Brauer' I-III (1966-68): uses henselian and strictly henselian rings and étale cohomology. Contemporary with §18.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Schlessinger (thesis 1964, published 1968) and Lichtenbaum-Schlessinger (1967) on deformation functors and the cotangent complex in low degrees. Contemporary with this text, not used by it.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures and the construction of étale (l-adic) cohomology. These require a robust theory of étale morphisms, henselizations and strict henselizations (stalks at geometric points), and topological invariance of the étale site (18.1.2), all of which §18 provides.",
+   "source": "cited ([43]) + period knowledge"
+  },
+  {
+   "item": "The étale fundamental group and an algebraic Riemann existence theorem (SGA 1). Finite étale covers must be the algebraic analogue of covering spaces, so a clean local definition of étale is needed that is stable under base change and has a good descent theory.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Deformation theory and moduli (Hilbert and Picard schemes, FGA). Smoothness had to be defined by infinitesimal lifting (formal smoothness) so that it is a property of the functor of points and can be checked on representable functors.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Group schemes (SGA 3): criteria for smoothness of group schemes and their quotients, Lie algebras via derivations and differential operators (distributions/hyperalgebras in char p), and the need for invariant differential operators.",
+   "source": "cited ([42]) + period knowledge"
+  },
+  {
+   "item": "Lefschetz theorems and local cohomology (SGA 2), together with the intersection theory and Riemann-Roch program (SGA 6, 1966-67). These need regular immersions, relative complete intersections and their stability under base change and flat families (§19).",
+   "source": "cited ([41]) + period knowledge"
+  },
+  {
+   "item": "Theory of the Picard scheme and divisors. Relative Cartier divisors, meromorphic functions on non-integral schemes, and the comparison of Weil and Cartier divisors on locally factorial schemes (§21) are needed to make Pic representable and functorial.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Extension of rational maps, e.g. into abelian varieties and group schemes (Weil's theorem that a rational map from a smooth variety to an abelian variety is a morphism). This motivates pseudo-morphisms, domains of definition (§20) and Seshadri's quotients.",
+   "source": "cited ([44]) + period knowledge"
+  },
+  {
+   "item": "Separating the notions that coincide over a perfect field (regular, smooth, geometrically regular) in arbitrary and mixed characteristic. This is crucial for arithmetic applications such as Néron models and schemes over Z.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "A purely algebraic replacement for analytic local structure: implicit function theorems, local structure of unramified and étale morphisms (as standard étale), and the local structure of quasi-finite morphisms over henselian bases.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Smooth morphism = submersion; étale morphism = local diffeomorphism or local analytic isomorphism; unramified = immersion locally. The Jacobian criterion is an algebraic implicit function theorem.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Finite étale covers correspond to covering spaces, and Galois theory of field extensions corresponds to the fundamental group. Galois theory of infinite extensions corresponds to the profinite étale fundamental group.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Henselian local rings are like rings of convergent power series (germs of analytic functions): Hensel's lemma plays the role of the implicit function and Weierstrass preparation theorems. Étale neighbourhoods replace small analytic open neighbourhoods, and the henselization plays the role of the ring of germs.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Strict henselization corresponds to the stalk at a point of the étale topos, the analogue of a contractible small neighbourhood with no nontrivial coverings. Henselization (non-strict) keeps the residue field's Galois group, like a decomposition group.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Number fields compared with function fields and p-adic numbers with local fields: unramified and étale algebras generalize unramified extensions of local fields, and Hensel's lemma for Z_p generalizes to henselian rings. Inertia and decomposition groups govern the passage from henselization to strict henselization.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Principal parts P^n_{X/S} = O_{X×X}/I^{n+1} play the role of n-jets of functions (Ehresmann). Differential operators of order ≤ n are the linear maps from P^n, and the diagonal and its infinitesimal neighbourhoods replace Taylor expansion.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartier divisors and meromorphic functions are the algebraic analogue of the sheaf of meromorphic functions and Cousin problems in complex analytic geometry. Invertible sheaves correspond to holomorphic line bundles, and Pic = H^1(X, O_X^*).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Regular immersions = submanifolds of codimension r cut out transversally, with normal bundle (I/I^2) locally free. The Koszul complex resolves the structure sheaf like a tubular-neighbourhood picture.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil's rational maps and the Zariski-style 'domain of definition' are reformulated as pseudo-morphisms defined on dense open sets. The analogy is with meromorphic maps in analytic geometry.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Topological invariance of the étale site under universal homeomorphisms (radicial surjective integral maps) is analogous to topological invariance of covering theory. Nilpotent thickenings are invisible to étale questions.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Cotangent complex (André, Quillen 1970; Illusie 1971-72).",
+   "appeared": "1967-1972",
+   "reveals": "Formally smooth means the cotangent complex L_{B/A} is concentrated in degree 0 with Ω_{B/A} projective, and étale means L_{B/A} = 0. The lifting definition works because obstructions to lifting live in Ext^1(L_{B/A}, -) and the choices of lift form a torsor under Hom(Ω, -). Reusable tool: define a property by vanishing of a deformation-obstruction object, and then 'formal' and 'finitely presented' versions follow formally."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Toën-Vezzosi, Lurie 2004-2018): étale maps of E_∞ / simplicial rings, quasi-smooth (derived lci) morphisms, virtual fundamental classes.",
+   "appeared": "2000s",
+   "reveals": "Étale morphisms are rigid even in the derived world: the étale site of a derived ring equals that of π_0, the derived version of 18.1.2. Regular immersions and relative complete intersections (§19) are exactly the places where the derived zero locus is discrete. For non-transverse intersections the correct notion is the derived one, which explains why §19 needs flatness and Koszul-regularity hypotheses."
+  },
+  {
+   "item": "Algebraic stacks (Deligne-Mumford 1969; Artin 1974).",
+   "appeared": "1969-1974",
+   "reveals": "§17 shows that smoothness and étaleness are local on the source and target in the smooth or étale topology. That locality is exactly what allows defining DM and Artin stacks via étale or smooth atlases and transporting properties along atlases. Tool: a definition is good if it is stable under base change and local in a topology fine enough for the intended charts."
+  },
+  {
+   "item": "Points of the étale topos and classifying toposes (SGA 4 VIII; Hakim, Topos annelés et schémas relatifs, 1972).",
+   "appeared": "1964-1972",
+   "reveals": "Strictly henselian local rings are exactly the stalks of the étale structure sheaf, and the 'étale spectrum' classifies strictly henselian local rings. This explains why henselization is defined by a universal property among henselian local rings with local maps: it is the localization of the topos. Tool: choose the local objects as the points of the intended topology."
+  },
+  {
+   "item": "Nisnevich topology (Nisnevich 1989) and A^1-homotopy theory (Morel-Voevodsky 1999).",
+   "appeared": "1989-1999",
+   "reveals": "Henselian (non-strict) local rings are the points of the Nisnevich topology. EGA IV 18.6 thus has two notions of 'local' (henselization vs strict henselization), which correspond to two topologies with different Galois behaviour. Tool: varying the residue-field condition in the universal property gives a family of topologies."
+  },
+  {
+   "item": "Pro-étale topology and w-local rings (Bhatt-Scholze 2015); weakly étale morphisms; condensed mathematics (Clausen-Scholze 2019-).",
+   "appeared": "2013-2019",
+   "reveals": "Ind-étale and weakly étale maps (flat with flat diagonal) make strict henselizations and completions covers themselves. Formulations by colimits of étale algebras (henselization as a filtered colimit of étale neighbourhoods) are the shadows of a site in which these limits are representable. This sharpens the 'étale neighbourhood' tool."
+  },
+  {
+   "item": "Artin approximation (1969), Popescu's general Néron desingularization (1985-86), and Raynaud, Anneaux locaux henséliens (LNM 169, 1970).",
+   "appeared": "1969-1986",
+   "reveals": "A regular morphism of noetherian rings is a filtered colimit of smooth algebras. This explains why the formal-smoothness and geometric-regularity notions (0_IV §19, 22) and smoothness (§17) belong to one theory. Henselian rings are characterized by approximation of formal solutions by algebraic ones, which makes henselization the algebraic analogue of 'analytic germs'."
+  },
+  {
+   "item": "Henselian pairs and Gabber's affine analogue of proper base change (1994); Gabber-Ramero foundations.",
+   "appeared": "1990s",
+   "reveals": "Henselianity is fundamentally a property of pairs (A, I) that guarantees invariance of étale cohomology under passing to A/I. This extends §18's local henselian theory and explains its role as the algebraic substitute for proper base change and tubular neighbourhoods."
+  },
+  {
+   "item": "Kleiman, 'Misconceptions about K_X' (Enseign. Math. 1979).",
+   "appeared": "1979",
+   "reveals": "Points out that some statements about the sheaf of meromorphic functions in EGA IV §20 (stalks of M_X) are wrong for general non-noetherian or non-reduced schemes. Lesson: meromorphic functions should be defined via the sheaf of regular-element localizations with care. Many later treatments (e.g. the Stacks Project) restrict to schemes where associated points behave well."
+  },
+  {
+   "item": "Grothendieck differential operators in positive characteristic vs crystalline (PD) differential operators (Berthelot 1974), D-modules (Bernstein, Kashiwara), Frobenius descent (Katz 1970).",
+   "appeared": "1970s",
+   "reveals": "Grothendieck's definition via P^n (§16) gives the 'full' ring of differential operators, which in char p is not generated by derivations and is non-noetherian. Divided powers explain the discrepancy. Tool: a definition by maps out of infinitesimal neighbourhoods of the diagonal automatically gives the correct invariant notion, while variants with PD-envelopes give crystalline cohomology."
+  },
+  {
+   "item": "Synthetic differential geometry (Kock-Lawvere 1970s) and infinitesimal-site/crystal formalism (Grothendieck 1966 'Crystals and de Rham cohomology').",
+   "appeared": "1966-1980s",
+   "reveals": "Formal smoothness and étaleness are infinitesimal lifting conditions against first-order thickenings, and differential operators are maps on infinitesimal neighbourhoods of the diagonal. This explains why §16-17 definitions transfer to any setting with nilpotent thickenings. Tool: define geometric notions by lifting properties against a chosen class of 'infinitesimal' maps."
+  },
+  {
+   "item": "Fulton's intersection theory (1984) and refined Gysin maps; Hochschild-Kostant-Rosenberg; lci morphisms.",
+   "appeared": "1984",
+   "reveals": "Regular immersions (§19) are exactly what supports Gysin pullbacks and Koszul resolutions. Relative complete intersections are the morphisms for which a functorial intersection and orientation theory exists."
+  },
+  {
+   "item": "Log geometry (Kato 1989), root stacks, and Cartier divisors as maps to [A^1/G_m].",
+   "appeared": "1989-2000s",
+   "reveals": "Effective Cartier divisors are classified by the stack [A^1/G_m], and Pic by BG_m. This explains §21's functoriality and the need for relative effective Cartier divisors (flatness) to get base change. It also suggests generalizing divisors to log structures."
+  },
+  {
+   "item": "Stacks Project (de Jong et al., 2005-).",
+   "appeared": "2005-",
+   "reveals": "Systematically reorganizes §§16-21 into stand-alone chapters (étale, smooth, henselian, divisors, local cohomology) and records which noetherian hypotheses are actually needed. This clarifies that the finite-presentation and limit methods (EGA IV §8) are what make many EGA IV_4 definitions work without noetherian hypotheses."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA I (PMIHES 4, 1960), EGA II (PMIHES 8, 1961), EGA III_1 (PMIHES 11, 1961), EGA III_2 (PMIHES 17, 1963)",
+   "source": "cited (errata, references in text)"
+  },
+  {
+   "item": "EGA IV_1 (chap. 0_IV and §1, PMIHES 20, 1964), EGA IV_2 (PMIHES 24, 1965), EGA IV_3 (PMIHES 28, 1966)",
+   "source": "cited (references to 0_IV, 6.x, 11.x, 17 relies on them)"
+  },
+  {
+   "item": "SGA 2: Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (1962)",
+   "source": "cited ([41])"
+  },
+  {
+   "item": "SGA 3: Schémas en groupes, Demazure-Grothendieck (1962-64)",
+   "source": "cited ([42])"
+  },
+  {
+   "item": "SGA 4: Cohomologie étale des schémas, Artin-Grothendieck (1963-64)",
+   "source": "cited ([43])"
+  },
+  {
+   "item": "SGA 1: Revêtements étales et groupe fondamental (1960-61)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA: Fondements de la Géométrie Algébrique, Bourbaki talks (1957-62), on descent, Hilbert schemes, Picard schemes, formal geometry",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku, 1957)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Le groupe de Brauer' I-III (Bourbaki 1965-66; Dix exposés 1968)",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Artin, Grothendieck Topologies (Harvard notes, 1962)",
+   "source": "period knowledge"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXIII_05#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 211,
+ "term": "système de Chevalley",
+ "move": "Extend generators to all components while imposing compatibility under symmetries.",
+ "guiding_question": "How can choices on generators be extended consistently to all symmetry translates?",
+ "situation": "Let G be a split reductive group over a base scheme S, with maximal torus T and root system R. For each root α, the root space gα is a rank-one locally free module over S. Over a field, one can choose a nonzero generator for each simple root space, and these choices fix the group's presentation on simple roots. The model example: for a split semisimple Lie algebra over the integers, there is a choice of basis vectors for all root spaces whose pairwise brackets have integer coefficients controlled by the root system. The goal is to build, over an arbitrary base S, a choice of sections of every root space gα such that conjugation by the Weyl representatives carries each chosen section to plus or minus the section attached to the reflected root. Currently one has only choices on simple roots, and nothing determines the remaining root sections or their mutual signs. What is missing is a notion P that assigns to G a family of root sections satisfying this compatibility for all pairs of roots.",
+ "forbidden_terms": [
+  "système de Chevalley",
+  "Chevalley system",
+  "Chevalley basis",
+  "Chevalley",
+  "Chevalley-normalized"
+ ],
+ "reference": "Let S be a scheme and G a split S-group with maximal torus T, root system R, and root spaces gα. A Chevalley system of G is a family (Xα) indexed by R, with Xα a global section of gα over S, such that for all roots α and β, Ad(wα(Xα))Xβ equals plus or minus X_{sα(β)}, where wα is a Weyl representative and sα the reflection in α.",
+ "examples": [
+  "For SL_2 over Z, X_α = E_12 and X_{-α} = E_21 in the Lie algebra sl_2.",
+  "For SL_3 over a field, the elementary matrices E_ij (i ≠ j) with signs chosen to satisfy the Weyl compatibility.",
+  "For Sp_4 over Z, a family of root vectors indexed by all roots, with each vector a Z-basis element of its root space and signs matching under Weyl conjugation.",
+  "For GL_2 over a field, the family X_α = E_12, X_{-α} = E_21 on the derived subgroup, with the central torus contributing no root vectors."
+ ],
+ "nonexamples": [
+  "For SL_2 over a field, X_α = E_12 and X_{-α} = 2·E_21: the scaling by 2 breaks the requirement of agreement up to sign under Weyl conjugation.",
+  "A choice of generators only for the simple roots of SL_3, extended to other roots by an arbitrary choice with no sign constraint, violating the Weyl compatibility condition.",
+  "For SL_3, root vectors X_{α+β} scaled by a non-unit integer, so the family is not Z-normalized and its Weyl conjugates differ from plus or minus the reflected vectors."
+ ],
+ "old_notion": "A pinning: a choice of generators for the root spaces of simple roots only, with no constraint on the other roots or their signs.",
+ "leak": []
+}

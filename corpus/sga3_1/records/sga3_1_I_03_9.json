@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_I_03#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 31,
+ "term": "S-schéma affine sur S",
+ "move": "Translate geometry into an equivalent algebraic category.",
+ "guiding_question": "Which equivalent algebraic description makes geometric operations calculable?",
+ "situation": "We study a morphism of geometric objects T → S, where S is a base object covered by pieces of the simplest kind, each piece given by a commutative ring of functions. The model case is a piece Spec A sitting over Spec R, which corresponds contravariantly to an R-algebra A, so geometric maps become algebraic maps of rings. The goal is to build a calculus in which group actions on T translate into comodule structures on a coordinate ring, making geometric operations computable. This translation is known to work when T is glued from pieces of the model type and the structure map behaves uniformly over a cover of S. For general T, however, the dictionary between geometry and algebra breaks down: no ring of functions controls T over each piece of S, so the comodule description is unavailable. We wish to isolate a notion P for T over S that restores the correspondence, so that the base-change behavior of T can be read off from rings. Determine which property P makes the relative coordinate-ring construction well behaved, and what hypotheses on T are needed for it to hold.",
+ "forbidden_terms": [
+  "affine",
+  "aﬃne",
+  "affine over S",
+  "affine morphism",
+  "schéma affine",
+  "affine open"
+ ],
+ "reference": "A S-scheme T is affine over S if, for every affine open subset U of S, the inverse image of U under the structural morphism T → S is an affine scheme.",
+ "examples": [
+  "T = Spec A with A an R-algebra, over S = Spec R, where the whole of S is itself affine.",
+  "T = S for any scheme S, with the identity structural morphism, when S is affine.",
+  "A closed subscheme Spec(R/I) of S = Spec R, since closed immersions preserve affineness over affine bases.",
+  "Spec B over Spec R, where B is a finite free R-algebra, so the structural morphism is finite."
+ ],
+ "nonexamples": [
+  "P^1_k over S = Spec k: the only affine open of S is S itself, and its preimage P^1_k is not affine.",
+  "A^2 minus the origin mapping to S = A^2: the preimage of the affine base A^2 is A^2 minus the origin, which is not affine."
+ ],
+ "old_notion": "Requiring T itself to be an affine scheme, which is a stronger condition that ignores the base; the replacement only demands affineness of the preimage over each affine open of the base.",
+ "leak": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "ega4_4_IV_29#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 230,
+ "term": "pseudo-morphisme (application rationnelle stricte)",
+ "move": "Keep a germ-on-large-subsets construction but redefine 'large' as the property the arguments actually use, namely that restriction loses no information.",
+ "guiding_question": "In my 'defined almost everywhere' construction, what must the exceptional set be unable to hide, and is my notion of negligibility exactly that?",
+ "situation": "One studies partially defined maps between geometric spaces that are allowed to carry nilpotent elements or embedded components. Classically, for varieties in the sense of Weil and Zariski, a rational map is a morphism given on a subset whose complement is topologically thin, with two such maps identified when they agree on a smaller subset of the same kind. Representatives are then determined, agreement is an equivalence relation, and one can talk of a domain of definition, restrict to opens, localize on the source and base change. The aim is to carry this construction over to arbitrary source and target spaces, so as to recover, as the case of maps to the affine line, a good notion of partially defined functions, with a largest domain of definition under separatedness assumptions and compatibility with flat pullback. The difficulty is that with nilpotents a subset that is topologically large can fail to detect functions: a function may vanish on it without vanishing, and two morphisms may agree on it without being equal. Then the classical identification is no longer an equivalence relation with determined representatives, and information is lost. What is missing is a notion P of 'negligible complement' for the source, stable under finite intersection, that replaces topological largeness and makes restriction of functions injective, so that the classical construction works verbatim.",
+ "forbidden_terms": [
+  "schematically dense",
+  "schematic density",
+  "dense",
+  "pseudo-morphism",
+  "rational map",
+  "pseudo-morphisme",
+  "application rationnelle"
+ ],
+ "reference": "A pseudo-morphism (strict rational map) from X to Y is an equivalence class of morphisms U -> Y defined on schematically dense open subsets U of X, where two such morphisms are equivalent if they agree on a smaller schematically dense open subset. Here an open U is schematically dense if the restriction O_X(V) -> O_X(V∩U) is injective for every open V.",
+ "examples": [
+  "A morphism defined on all of X, viewed as a pseudo-morphism",
+  "A rational map between reduced varieties, defined on a topologically dense open",
+  "A pseudo-function on X (pseudo-morphism to the affine line), such as 1/t on the complement of t=0 for a nonzerodivisor t in a ring",
+  "A morphism on the complement of a closed subscheme defined by a locally nonzerodivisor ideal, such as the principal open D(t) in Spec A with t a nonzerodivisor"
+ ],
+ "nonexamples": [
+  "A morphism on the open D(t) in Spec k[t,e]/(e^2, te), which is topologically dense but not schematically dense since e is killed by t",
+  "A morphism on an open that misses an irreducible component of X",
+  "Two morphisms agreeing only on a topologically dense open with nilpotents, which need not be identified"
+ ],
+ "old_notion": "Rational map in the sense of Weil and Zariski, defined on a topologically dense open subset and identified when they agree on a smaller such subset.",
+ "leak": [
+  "rational map"
+ ]
+}

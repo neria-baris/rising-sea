@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_II_05#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 93,
+ "term": "bon S-foncteur en groupes G",
+ "move": "Impose a stability property on an invariant as well as on the original object.",
+ "guiding_question": "What closure property of an invariant makes its further construction possible?",
+ "situation": "Let S be a base scheme and let G be a sheaf of groups on the category of S-schemes. Suppose G/S already satisfies a finiteness-type property (E), and that (E) yields a module attached to G. For a representable group scheme, this module is the linear dual of the cotangent module at the identity, and its bracket behaves well. For a general group functor, however, (E) alone does not guarantee that the module has the infinitesimal comparison properties needed to differentiate the adjoint action and build a bilinear bracket. The aim is to isolate a notion P for group functors that is strong enough for this construction to go through and still covers the representable case. Known: the module inherits (E) from G/S. Missing: a criterion ensuring the module is tame enough for the differential test to be meaningful. One wants to show that the class of group functors satisfying P is closed under the operations used in the construction, and to identify which invariants of the module are actually needed.",
+ "forbidden_terms": [
+  "bon",
+  "good",
+  "bon S-foncteur en groupes",
+  "good group functor",
+  "bon OS-module",
+  "good module"
+ ],
+ "reference": "A group functor G over S is good if G/S satisfies condition (E) and its Lie module Lie(G/S) is a good O_S-module. Here 'good O_S-module' is the module notion defined in the source, and condition (E) is the finiteness condition stated there.",
+ "examples": [
+  "G_a over any base S: the additive group has a Lie module that is free of rank one.",
+  "GL_n over S: the Lie module is the module of n-by-n matrices, locally free of rank n^2.",
+  "A smooth affine group scheme over a field k: the Lie module is a finite-dimensional k-vector space.",
+  "mu_n over Z[1/n]: the Lie module is locally free of rank one."
+ ],
+ "nonexamples": [
+  "A group functor G such that G/S fails condition (E), even when Lie(G/S) is locally free of finite rank.",
+  "A group functor whose Lie module is not finitely generated, such as an infinite product of copies of G_a."
+ ],
+ "old_notion": "",
+ "leak": []
+}

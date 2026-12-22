@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XII_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 142,
+ "term": "tore maximal (groupe algébrique sur k algébriquement clos)",
+ "move": "Single out the inclusion-maximal members of a stable class when symmetry makes them equivalent.",
+ "guiding_question": "Which maximal members of an accessible class are equivalent under my object's own symmetries and can therefore provide canonical structural data?",
+ "situation": "Let G be an algebraic group over an algebraically closed field k, and suppose we want to transport a classical structural invariant from k to arbitrary base schemes. The model case is GL_n over k: its invertible diagonal matrices form a commutative subgroup of rank n, and a theorem of Borel asserts that subgroups of this same kind, chosen in the right way, are all conjugate under G. For a general G, however, subgroups of comparable shape may have different dimensions, and picking one arbitrarily gives no canonical conjugacy class. One wants to isolate a notion P among closed subgroups of G that is stable under algebraic field extension and detects itself geometrically. Such a notion would let us define a relative version later, once a scheme-theoretic framework is available, where nonreduced structure must be separated from the underlying geometric object. What is missing is a precise rule for which of the accessible subgroups should count as P, so that the resulting class is well behaved under extensions and under conjugation by G.",
+ "forbidden_terms": [
+  "maximal torus",
+  "tore maximal",
+  "torus",
+  "tore",
+  "maximal",
+  "maximale",
+  "multiplicative"
+ ],
+ "reference": "A maximal torus of an algebraic group G over an algebraically closed field k is a closed algebraic subgroup T of G that is a torus, meaning isomorphic to G_m^r for some integer r ≥ 0. It is maximal among such subgroups of G with respect to inclusion, so no torus of G properly contains it.",
+ "examples": [
+  "The diagonal matrices in GL_2(k), which are isomorphic to G_m^2 and cannot be enlarged to a larger torus.",
+  "The subgroup {diag(t, t^{-1})} of SL_2(k), a one-dimensional torus that is maximal in SL_2.",
+  "The image of the diagonal matrices in PGL_2(k), a maximal torus of PGL_2.",
+  "G_m itself, viewed as a torus inside the group G_m, which is trivially maximal in itself."
+ ],
+ "nonexamples": [
+  "The one-dimensional subgroup {diag(t, 1)} of GL_2(k): it is a torus but is properly contained in the diagonal torus.",
+  "The trivial subgroup {1} of GL_2(k): it is a torus of rank 0 but is far from maximal.",
+  "The group μ_2 = {±1} in G_m: it is diagonalizable but finite, so it is not isomorphic to any G_m^r."
+ ],
+ "old_notion": "",
+ "leak": []
+}

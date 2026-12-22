@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_12#4",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 97,
+ "term": "quasi-homéomorphisme",
+ "move": "Measure equivalence by invertibility on the structures used in subsequent constructions.",
+ "guiding_question": "When are two spaces equivalent for every construction I use even when their point sets differ?",
+ "situation": "We have a continuous map from one space into another, and we want to know when pulling back along it carries sheaves on the target to sheaves on the source without losing information. The model case is the inclusion of the closed points of a classical variety into the space of all its prime points: the point sets differ, yet the open sets and the sheaves on the two spaces can be matched. A bijection of points is far more than we need, because it would force the two spaces to coincide as point sets, while the constructions we care about only depend on how opens and their sections behave. The goal is to extend the trace correspondence from opens to maps, and to characterize exactly when pulling back gives an equivalence between the categories of sheaves of sets, or of abelian groups, on the two spaces. What is missing is a notion P on the map that is weaker than homeomorphism, transfers sheaf constructions, and still lets us prove restriction results and compactness-type finiteness results for the transported objects. Test cases already show the trouble: constant sheaves on distinct closed supports fail to correspond when the image of the map is not dense enough. We need a condition that is easy to check for a map of spaces and that explains both the success in the model case and the failure in the test cases.",
+ "forbidden_terms": [
+  "quasi-homeomorphism",
+  "quasi-homéomorphisme",
+  "quasi-homeomorphic",
+  "quasi-homéomorphe",
+  "very dense",
+  "inverse image topology"
+ ],
+ "reference": "A continuous map f : X0 → X is a quasi-homeomorphism if the topology of X0 consists exactly of the inverse images f^{-1}(U) of open sets U of X, and f(X0) is very dense in X, meaning it meets every nonempty locally closed subset of X. Equivalently, the pullback f* is an equivalence between the categories of sheaves of sets (or of abelian groups) on X and on X0.",
+ "examples": [
+  "The identity map of any topological space is a quasi-homeomorphism.",
+  "Any homeomorphism between two topological spaces is a quasi-homeomorphism.",
+  "The inclusion of the closed points of a Jacobson scheme into its underlying space, with the induced topology, is a quasi-homeomorphism."
+ ],
+ "nonexamples": [
+  "The inclusion of the rational numbers into the real line: the subspace topology matches, but the locally closed singleton {√2} is missed.",
+  "The inclusion of the punctured real line R \\ {0} into R: it is open and dense, but the locally closed singleton {0} is missed.",
+  "The identity map from the real line with the discrete topology to the real line: it is a bijection, but the source topology is strictly finer than the inverse image of the target topology."
+ ],
+ "old_notion": "A homeomorphism, which additionally requires the map to be a bijection.",
+ "leak": []
+}

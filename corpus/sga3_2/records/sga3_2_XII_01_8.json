@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_01#8",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 143,
+ "term": "tore maximal (sur un préschéma de base S)",
+ "move": "Replace global maximality by maximality in every geometric fibre so the property is intrinsic under parameter changes.",
+ "guiding_question": "When global maximality can conceal a loss of size on some fibres, what condition on each geometric fibre should replace it?",
+ "situation": "Let S be a base scheme and G a group scheme of finite type over S. Over an algebraically closed field, a smooth algebraic group carries a classical family of commutative subgroups built from diagonalizable pieces, and each such piece can be enlarged only until it gets stuck. In the split general linear group, the diagonal subgroups serve as the model: they are stuck in every geometric fibre, and they behave well under extension of the base field. The aim is to carry this behaviour over to families of groups parametrized by S, so that the notion survives arbitrary base change and supports a local existence theorem and a conjugacy theorem. The difficulty is that a naive global version of 'cannot be enlarged further' is too weak. Over a degenerating family such as a G_m-to-G_a deformation, a subgroup can be stuck globally while shrinking to nothing on the generic fibre, so global stuckness does not control the size on each fibre. What is missing is a notion P, imposed fibre by fibre over the geometric points of S, that rules out such jumps in size and that is checked after passing to algebraically closed fields.",
+ "forbidden_terms": [
+  "maximal torus",
+  "tore maximal",
+  "torus",
+  "tore",
+  "tori",
+  "maximal"
+ ],
+ "reference": "For an S-group scheme G of finite type, a subgroup scheme T is a maximal torus if T is a torus and, for every point s of S, the base change of T to the algebraic closure of the residue field κ(s) is a maximal torus of the geometric fibre G_s.",
+ "examples": [
+  "The diagonal subgroup G_m^n of GL_{n,S} over any base S, which is a maximal torus in every geometric fibre.",
+  "A split maximal torus of a smooth connected reductive group over a field k, base-changed to the algebraic closure of k.",
+  "The trivial subgroup {1} of a smooth unipotent group over a field, which is a torus of rank zero and maximal in its only fibre.",
+  "The diagonal subgroup of GL_2 over a Dedekind base S, which is a torus whose base change to every geometric point is a maximal torus."
+ ],
+ "nonexamples": [
+  "The trivial subgroup of a G_m-to-G_a degeneration over a discrete valuation ring: stuck globally, but not maximal on the generic fibre G_m.",
+  "The scalar subgroup G_m of GL_2 over a field: a torus, but enlargeable inside the diagonal torus G_m^2, so not maximal.",
+  "The upper unitriangular subgroup of GL_2: a smooth subgroup that is not a torus at all."
+ ],
+ "old_notion": "A global relative torus of G that is inclusion-maximal among global relative tori, i.e. one that cannot be enlarged inside G as a single subgroup scheme over S.",
+ "leak": []
+}

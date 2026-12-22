@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_02#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 22,
+ "term": "morphisme de C-groupes",
+ "move": "Define structure-preserving maps by testing all components.",
+ "guiding_question": "Which maps preserve the structure at every test object?",
+ "situation": "Let C be a small category, and consider set-valued presheaves on C. Some of these presheaves G carry an operation on each value G(S), so that each G(S) is a set with an associative product, an identity and inverses, and these operations are compatible with restriction along maps of C. Given two such objects G and H, one studies natural transformations u between their underlying presheaves of sets. Known examples include the identity transformation, the projection from a product, and, in algebraic geometry, the determinant from general linear schemes to the multiplicative scheme. The aim is to build a category whose arrows respect the structure on every value, so that a transformation can be read at each test object and used to decompose objects, for instance to obtain a semidirect product from a splitting. At present, a natural transformation may fail to respect the operations at some test object. Translation on an additive presheaf and inversion on a non-commutative one are typical failures. What is missing is a notion P that selects, among natural transformations, those satisfying the required compatibility at every test object.",
+ "forbidden_terms": [
+  "C-groups",
+  "C-groupes",
+  "group homomorphism",
+  "homomorphism",
+  "homomorphisme",
+  "group morphism"
+ ],
+ "reference": "A morphism u: G -> H of C-groups is a natural transformation between the underlying presheaves of sets such that, for every object S of C, the component u(S): G(S) -> H(S) is a group homomorphism. Equivalently, u commutes with the group laws at every test object S of C.",
+ "examples": [
+  "The identity map id_G of a C-group G.",
+  "The determinant GL_n -> G_m from general linear group schemes to the multiplicative group scheme.",
+  "The projection G x H -> G from the product of two C-groups.",
+  "The inclusion of a subgroup scheme into its ambient group scheme."
+ ],
+ "nonexamples": [
+  "The translation x -> x+1 on the additive group scheme G_a, which sends x+y to x+y+1 rather than to (x+1)+(y+1).",
+  "The inversion map g -> g^{-1} on a non-commutative group, which reverses the order of products.",
+  "A natural transformation that respects the group laws over some objects of C but fails over others."
+ ],
+ "old_notion": "A natural transformation between the underlying presheaves of sets of the two objects.",
+ "leak": []
+}

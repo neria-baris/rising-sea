@@ -1,0 +1,33 @@
+{
+ "id": "sga2_VI_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_VI",
+ "page": 66,
+ "term": "OX,Z (OX-Module attaché à Z)",
+ "move": "Represent a restriction condition on a functor by a modified test object, so that varying the condition becomes varying the object.",
+ "guiding_question": "Can the side condition I impose on my maps or measurements be encoded as a single object that they factor through, so that relations between conditions become relations between objects?",
+ "situation": "Let X be a topological space with a sheaf of rings O_X, and let F and G be O_X-modules. For a closed subset Z of X, one considers the sections of an O_X-module H that are concentrated along Z, meaning they are unaffected by what happens away from Z. This operation is left exact, and its derived version is local cohomology. At present the operation is an action on the output of Hom, so the closed set cannot be moved between the arguments of Hom: changing Z means changing the functor. The model case is extension by zero from an open subset, a familiar module that vanishes off the open set and keeps the structure sheaf on it. The goal is to rewrite the sections of Hom(F,G) concentrated along Z purely as a Hom out of a single object, identify the derived version with an ordinary Ext, and obtain a long exact sequence relating a smaller closed subset Z' inside Z to the difference Z minus Z'. What is missing is a notion P: an O_X-module that depends functorially on Z, behaves well in short exact sequences as Z varies, and carries all the dependence on Z, so that the concentrated sections become a Hom from it.",
+ "forbidden_terms": [
+  "O_X,Z",
+  "OX,Z",
+  "attaché à Z",
+  "attached to Z",
+  "Godement",
+  "support"
+ ],
+ "reference": "For a closed subset Z of a ringed space (X, O_X), the O_X-module O_X,Z is the direct image of the restriction of O_X to Z, so it vanishes on X minus Z and coincides with O_X on Z. Its sections over an open set are those sections of O_X on that set whose support lies in Z. It represents the functor of sections with support in Z, so that Γ_Z(H) ≅ Hom(O_X,Z, H) functorially in H.",
+ "examples": [
+  "Z = X: the module is O_X itself.",
+  "Z = the empty set: the zero module.",
+  "Z = a closed point x: the skyscraper sheaf at x with value the stalk O_{X,x}.",
+  "X the real line, Z = {0}: the skyscraper at 0 with value the germ ring of the structure sheaf at 0."
+ ],
+ "nonexamples": [
+  "O_X restricted to a proper closed Z without extension by zero: it is nonzero off Z.",
+  "The ideal sheaf of a closed subscheme Z: it equals O_X off Z, so it does not vanish on X minus Z.",
+  "The structure sheaf O_Z of a closed subscheme: it vanishes off Z but on Z it is O_Z, not O_X restricted to Z."
+ ],
+ "old_notion": "The functor Γ_Z of sections concentrated along Z, which is not a Hom out of any fixed object.",
+ "leak": []
+}

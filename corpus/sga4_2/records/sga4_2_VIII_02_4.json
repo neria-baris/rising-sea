@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VIII_02#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 228,
+ "term": "spécialisation / générisation",
+ "move": "Forget the particular arrow while retaining its existence as a relation.",
+ "guiding_question": "When does existence of a refined arrow reduce to a simpler relation?",
+ "situation": "Consider a scheme X and pairs of geometric points lying over points of X, each carrying a chosen separable closure of its residue field. For an irreducible curve C over an algebraically closed field, the closed point s lies in the closure of a point η that dominates every other point of C, and ordinary topology already records this containment. The model case is the geometric point over s compared with the geometric point over η, asking whether a comparison map exists that respects the chosen separable closures. The goal is to build a notion P that holds exactly when such a comparison map exists between two geometric points, for arbitrary schemes and not only curves. What is missing is a criterion for P that does not depend on the choice of separable closures, since different choices can make it look as though no comparison map exists even when the underlying points are related. Relating P to the closure relation on points, and to the fibres of sheaves at those points, would make P usable in computations. Describe how P should be defined so that it is unambiguous and reduces to a simpler relation.",
+ "forbidden_terms": [
+  "specialization",
+  "spécialisation",
+  "generization",
+  "générisation",
+  "specialization arrow",
+  "generic point"
+ ],
+ "reference": "A geometric point ξ is a specialization of a geometric point ξ' when there exists a specialization arrow from ξ' to ξ, meaning a morphism between the corresponding geometric points (their strict localizations) that is compatible with the given maps to the scheme. Equivalently, ξ' is called a generization of ξ.",
+ "examples": [
+  "The geometric point over the closed point of Spec of a discrete valuation ring, paired with the geometric point over its generic point, in the direction of the closure relation.",
+  "A geometric point paired with itself, where the identity map serves as the arrow.",
+  "The geometric points over the closed point and the generic point of an irreducible curve over an algebraically closed field, with separable closures chosen compatibly.",
+  "Geometric points over two points of a scheme where one point lies in the closure of the other and the separable closures are chosen compatibly."
+ ],
+ "nonexamples": [
+  "Two distinct closed geometric points of a curve over an algebraically closed field, neither of which lies in the closure of the other.",
+  "The closed point paired with the generic point of an irreducible curve, taken in the reverse direction to the closure relation.",
+  "Geometric points over two disjoint open components of a scheme."
+ ],
+ "old_notion": "Ordinary topological specialization: a point is a specialization of another point when it lies in the closure of that point.",
+ "leak": []
+}

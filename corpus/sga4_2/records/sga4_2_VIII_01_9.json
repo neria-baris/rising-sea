@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VIII_01#9",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 222,
+ "term": "localisé strict de X en ξ",
+ "move": "Pass from the pointed étale neighborhoods to their inverse limit of spectra.",
+ "guiding_question": "What object represents a system of increasingly precise neighborhoods?",
+ "situation": "Let X be a scheme and let ξ be a point of X with separably closed residue field. The ordinary local ring of X at the image of ξ records only Zariski neighborhoods of that point, and its residue field is the original one, so it misses the finer neighborhoods that exist over ξ. As a model example, consider a sheaf-theoretic invariant at ξ: its value is obtained as a filtered colimit of sections over a system of neighborhoods, each of which is affine and maps to X, with the neighborhoods forming a directed family. The goal is to construct a single local object, built from X and ξ, that represents this whole directed family of increasingly precise neighborhoods at once, so that the sections at ξ are recovered from its data and no information about the family is lost. Known facts are that each neighborhood is affine and that the family becomes cofiltered when passed to limits. What is missing is a notion P that singles out this limit object intrinsically, independent of the choice of neighborhood system, so that the object can be studied as a scheme in its own right.",
+ "forbidden_terms": [
+  "localisé strict",
+  "strict localization",
+  "strict local ring",
+  "strictly local",
+  "strict henselization",
+  "localisation stricte"
+ ],
+ "reference": "For a scheme X and a point ξ of X with separably closed residue field, the strict local ring of X at ξ is the stalk at ξ of the structure sheaf of the étale site of X, and its spectrum is the strict localization of X at ξ. Equivalently, the strict local ring is the cofiltered limit of affine étale neighborhoods of ξ. The definition is completed from the paraphrase because the verbatim start of the passage is cut off.",
+ "examples": [
+  "Spec of the strict henselization of k[t] at (t), for k algebraically closed: the local scheme at the origin of the affine line.",
+  "Spec of the strict henselization of Z_(p) at p, for a geometric point over an algebraic closure of F_p.",
+  "Spec of a separable closure of a field K, viewed as the strict local scheme of Spec K at its geometric point.",
+  "Spec of the strict henselization of k[x,y] at (x,y), for k algebraically closed: the local scheme at the origin of the plane."
+ ],
+ "nonexamples": [
+  "Spec of the Zariski localization of Z at (p): the residue field F_p is not separably closed and no étale neighborhoods are added.",
+  "Spec of the p-adic integers Z_p: henselian, but the residue field F_p is not separably closed, so it is not strict.",
+  "Spec of the henselization of Z_(p) at p: henselian, but the residue field F_p is not separably closed."
+ ],
+ "old_notion": "The ordinary Zariski local ring at a point, which sees only Zariski neighborhoods and keeps the original residue field.",
+ "leak": []
+}

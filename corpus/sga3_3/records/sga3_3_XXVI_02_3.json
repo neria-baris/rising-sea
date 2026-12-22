@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXVI_02#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 291,
+ "term": "foncteur Par(G) des sous-groupes paraboliques",
+ "move": "Parametrize parabolics and map their functor to the scheme of types.",
+ "guiding_question": "How can separate classification spaces be assembled into one space?",
+ "situation": "Let G be a reductive group scheme over a base S, and consider its base changes G_{S′} along S-schemes S′. For GLₙ, the model example is the family of flags of subspaces of a vector space, which come in every dimension pattern. Each fixed pattern gives a homogeneous space that is the quotient of G by a stabilizer, so one quotient describes exactly one conjugacy class of such objects. Over a base, however, the pattern may change from point to point, so no single quotient covers the situation. The aim is to package all objects of a notion P, over every base change of S, into one object over S with good properties such as smoothness and projectivity, and then to compute a factorization of the associated map. Known constructions treat each fibre separately, identifying it with some G/P, and the missing step is a uniform construction. The guiding question is how separate classification spaces can be assembled into one space.",
+ "forbidden_terms": [
+  "Par(G)",
+  "parabolic",
+  "parabolique",
+  "parabolic subgroup",
+  "parabolic functor",
+  "Bor(G)"
+ ],
+ "reference": "Par(G) is the functor sending an S-scheme S′ to the set Par(G)(S′) of parabolic subgroups of the base change G_{S′}. Its value on each S′ is the set of parabolic subgroups of G_{S′}, and it is functorial in S′ under base change.",
+ "examples": [
+  "G itself, viewed as an element of Par(G)(S), since G is a parabolic subgroup of itself.",
+  "The upper triangular Borel subgroup of GL_2 over a field, which contains a Borel subgroup and is therefore parabolic.",
+  "The stabilizer in GL_3 of a line in k^3, a parabolic subgroup of block type (1,2).",
+  "The upper triangular subgroup of SL_2 over a field, a Borel subgroup of SL_2 and hence parabolic."
+ ],
+ "nonexamples": [
+  "The diagonal torus in GL_2: it is closed and contains no Borel subgroup, and GL_2 divided by it is affine rather than projective.",
+  "The unipotent radical of the upper triangular Borel subgroup of GL_2: it is unipotent and does not contain a Borel subgroup of GL_2.",
+  "The block-diagonal subgroup GL_2 × GL_1 inside GL_3: a Levi subgroup that does not contain a Borel subgroup of GL_3."
+ ],
+ "old_notion": "",
+ "leak": []
+}

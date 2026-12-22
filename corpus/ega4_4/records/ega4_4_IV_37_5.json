@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_37#5",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 295,
+ "term": "image directe f_*(Z') d'un cycle",
+ "move": "Push a formal combination forward along a finite map, weighting each term by the degree with which it covers its image.",
+ "guiding_question": "What weights on a push-forward make it compose correctly, commute with base change and undo pullback up to degree?",
+ "situation": "We study finite morphisms f: X' → X of schemes, where f sends maximal points to maximal points, and cycles of codimension i on X'. For flat morphisms we already have a way to transport cycles backwards, from X to X', so pullback of cycles is available. What we lack is a way to transport cycles forward along a finite morphism. Model example: a finite covering of algebraic curves, where a point upstairs lies over a single point below and the local rings are linked through a finite extension of residue fields. Similarly, for an extension of rings of integers, a prime of the larger ring lies over a prime of the smaller one. In both cases a naive transfer, which records only the set of points involved, loses information about how many times a component covers its image. We want a covariant operation on codimension-i cycles for finite morphisms that sends maximal points to maximal points, is functorial in composition, and commutes with flat base change. The task is to identify a notion P that assigns to each finite morphism and each cycle on the source a cycle on the target, so that the operation composes correctly, respects base change, and recovers the expected multiplicities. Determine P.",
+ "forbidden_terms": [
+  "image directe",
+  "direct image",
+  "push-forward",
+  "pushforward",
+  "pushed forward",
+  "f_*"
+ ],
+ "reference": "For a finite morphism f: X' → X such that f maps maximal points to maximal points, and a cycle Z' = Σ n_{x'}{x'} of codimension i on X', the cycle f_*(Z') of codimension i on X is Σ_x (Σ_{x'∈f^{-1}(x)} n_{x'} [κ(x'):κ(x)]) {x}, where x runs over points of X of codimension i and κ(·) denotes residue fields. The inner sum is finite because f is finite, and each coefficient is the sum of the n_{x'} over the points above x, each weighted by the degree of the residue field extension.",
+ "examples": [
+  "Z[i] → Z with P = (3) over p = 3 (inert): f_*{(3)} = 2{3}, since the residue degree is 2.",
+  "Z[i] → Z with P = (1+i) over p = 2 (ramified, residue degree 1): f_*{(1+i)} = {2}.",
+  "Identity morphism X → X: f_*(Z) = Z, since every residue field extension is trivial.",
+  "Two distinct points x1', x2' over one point x of a curve, both with trivial residue extension, and Z' = {x1'} + {x2'}: f_*(Z') = 2{x}."
+ ],
+ "nonexamples": [
+  "Set-theoretic image: sending {(3)} in Spec Z[i] to {3} in Spec Z forgets the residue degree 2, so the coefficient should be 2, not 1.",
+  "Pullback f^*{p} = Σ e_i{P_i} for the same extension Z → Z[i]: this goes in the opposite direction and is not a transfer of cycles from X' to X.",
+  "Projection A^2 → A^1 onto a line: it is not finite, the fibres are infinite, and no finite sum over the fibre is defined."
+ ],
+ "old_notion": "Pullback of cycles along flat morphisms only; there was no covariant transfer of cycles along finite morphisms.",
+ "leak": []
+}

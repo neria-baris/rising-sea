@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_11#5",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 87,
+ "term": "type primaire géométrique de F",
+ "move": "Normalize a structured invariant in a setting where all its hidden components are exposed.",
+ "guiding_question": "Can I remove the dependence of my invariant on the coefficient field by evaluating it in a canonical enlarged setting?",
+ "situation": "Let k be a field and F a scheme of finite type over k. Its components may fail to be separated from one another over k: the curve x²+y²=0 over the reals looks like a single irreducible piece over R but splits into two conjugate lines over a larger field. Invariants of F computed over k alone change when k is extended. Some components split, and nonreducedness can appear. This breaks the requirement that an invariant of fibres be constructible and compatible with base extension. The aim is to construct a notion P attached to F, computed from its structure, that is unchanged by extension of the base field and that makes local constructibility provable by generic constancy. What is missing is a canonical way to make the invariant independent of the coefficient field, so that P depends only on F and not on the field over which it is evaluated. Show that P is well defined, compatible with base change, and constant on connected families.",
+ "forbidden_terms": [
+  "geometric primary type",
+  "primary type",
+  "type primaire",
+  "géométrique",
+  "geometric",
+  "primary"
+ ],
+ "reference": "For a scheme F of finite type over a field k, the geometric primary type of F is the primary type of F ⊗_k k', where k' is an algebraically closed extension of k. The primary type of F ⊗_k k' does not depend on the choice of k'.",
+ "examples": [
+  "Spec R[x,y]/(x²+y²): over C it is the union of the two conjugate lines x = ±iy, and its value is computed there.",
+  "The affine line over any field k: it is already geometrically irreducible, so its value equals its value over any extension.",
+  "Spec Q(√2) viewed over Q: after base change to an algebraic closure it splits into two points, and this splitting is recorded.",
+  "Spec k[x]/(x²) over any field k: it is geometrically nonreduced, and the nonreducedness persists after extension."
+ ],
+ "nonexamples": [
+  "The ordinary primary type of x²+y²=0 computed over R: a single class that misses the two components that appear after extension.",
+  "Spec R[x]/(x²+1) over R: a single point over R that becomes two points over C, so any invariant computed over R alone misses the splitting.",
+  "The value of F ⊗ k' for k' = Q(i) when F = Spec R[x,y]/(x²+y²): Q(i) is not algebraically closed, so this does not satisfy the defining choice."
+ ],
+ "old_notion": "The ordinary primary type of F over k, computed without extending the base field.",
+ "leak": []
+}

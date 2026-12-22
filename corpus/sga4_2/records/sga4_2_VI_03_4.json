@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_03#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 128,
+ "term": "topos noethérien",
+ "move": "Require local noetherianity and coherence of the terminal object.",
+ "guiding_question": "What turns a local finiteness property into a global one?",
+ "situation": "Consider categories of sheaves that behave like sheaves on a topological space. Suppose every object of the category is locally controlled: it is covered by pieces in which every subobject family satisfies the ascending-chain condition. The model example is a space in which every open set satisfies this condition, where the finiteness can be checked directly on the space. The goal is to find a condition on such a category that forces global finiteness, so that a single condition on the category as a whole recovers the test for spaces. The local property alone is not enough: the terminal object may be covered by infinitely many pieces with no finite selection among them, and nothing local rules this out. One is trying to prove that adding a notion P on the terminal object to the local property yields the global statement. What is missing is the exact form of P and an argument that it matches the test for spaces.",
+ "forbidden_terms": [
+  "topos noethérien",
+  "noetherian topos",
+  "noetherian",
+  "noethérien",
+  "locally noetherian",
+  "coherent",
+  "cohérent",
+  "quasi-separated"
+ ],
+ "reference": "A topos is noetherian if it is locally noetherian and its terminal (final) object is coherent. Equivalently, it is prenoetherian and quasi-separated.",
+ "examples": [
+  "Sheaves on Spec Z, a noetherian scheme's underlying space, with its opens.",
+  "Sheaves on a finite discrete set.",
+  "The classifying topos of a finite group.",
+  "The small étale topos of a noetherian scheme."
+ ],
+ "nonexamples": [
+  "Sheaves on the infinite discrete set: locally fine, but the terminal object is not quasi-compact, so not coherent.",
+  "Sheaves on the real line: the opens already fail the ascending-chain condition, so not locally noetherian.",
+  "Sheaves on the Cantor set: the opens fail the ascending-chain condition, so not locally noetherian."
+ ],
+ "old_notion": "",
+ "leak": []
+}

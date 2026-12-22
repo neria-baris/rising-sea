@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_V_13#6",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 104,
+ "term": "cohomologie singulière d'un schéma S",
+ "move": "Turn a presentation-dependent calculation into an invariant by coherent comparison among all presentations.",
+ "guiding_question": "How can a calculation made using noncanonical resolutions become a functorial invariant?",
+ "situation": "Let k be a field of characteristic zero, and consider schemes locally of finite type over k. For such a scheme X, one can compute graded de Rham-type groups by choosing an augmented simplicial presentation of X by smooth pieces and taking hypercohomology of the resulting complex of differentials. These groups depend on the presentation, so they are not yet invariants of X. Over the complex numbers the situation is well understood: for a complex finite-type scheme, the groups computed from any appropriate presentation agree with the topological cohomology of the associated analytic space, compatibly with morphisms. The goal is to package this into a notion P: an assignment of a graded abelian group to each scheme locally of finite type over k, functorial for morphisms, independent of auxiliary choices, and extending the complex picture. Such a notion would let one compare topological and de Rham invariants through functorial maps. What is missing is a canonical way to turn the presentation-dependent computations into a single functor on all such schemes, together with a proof that the choice disappears.",
+ "forbidden_terms": [
+  "singular cohomology",
+  "cohomologie singulière",
+  "singular",
+  "H•(S, k)",
+  "H•(∗, k)"
+ ],
+ "reference": "For a scheme S locally of finite type over k, the singular cohomology H•(S, k) is the graded abelian group obtained by applying to S the contravariant graded functor H•(∗, k) defined in (5.1.8). Thus the invariant is defined by evaluating that canonical functor on S, so it does not depend on any chosen presentation of S.",
+ "examples": [
+  "Spec k itself, the affine scheme of the base field, whose graded group is the value of the functor at a point.",
+  "The affine line A^1_k, a smooth scheme of finite type over k, for which the invariant is defined and computed by the functor.",
+  "A smooth projective curve over k, where the invariant is defined and matches the topological cohomology of its complex points when k is C.",
+  "The nodal cubic curve y^2 = x^3 + x^2 over k, a finite-type scheme that is not smooth but still receives the invariant from the functor."
+ ],
+ "nonexamples": [
+  "The de Rham groups of one fixed augmented simplicial presentation of S, which change when the presentation changes.",
+  "A contravariant functor defined only on smooth schemes, which gives no value on non-smooth finite-type schemes.",
+  "An unstructured assignment of sets to schemes, which lacks the graded abelian group structure and functoriality."
+ ],
+ "old_notion": "The de Rham cohomology attached to a chosen augmented simplicial presentation of S, which depends on that choice.",
+ "leak": []
+}

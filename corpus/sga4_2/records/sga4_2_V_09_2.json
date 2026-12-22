@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_V_09#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 69,
+ "term": "augmentation de 1-descente cohomologique",
+ "move": "Lift a reconstruction condition to derived full faithfulness.",
+ "guiding_question": "Which derived comparison preserves all higher information?",
+ "situation": "Consider a morphism of ringed topoi from a site E with a sheaf of rings A to a base topos S with structure sheaf O_S, together with the global-sections functor on E. Sheaf cohomology of O_S can be recovered from simplicial resolutions built out of a covering, as in the Čech case for suitable open covers, so one expects such a morphism to transport higher cohomological data. Gluing modules in degree zero, however, does not by itself yield the derived comparison we need: morphisms between objects of the bounded below derived category on S, and their images under the derived pullback to the global sections of E, must agree, and the higher cohomology of an object must survive the passage. We want to identify a notion P of such a morphism, strong enough that the derived pullback preserves all morphisms and all higher cohomological information, yet weak enough to hold for the morphisms arising from coverings. At present we can verify the comparison only in degree zero and for the Čech example. The missing ingredient is a notion P, checkable on the given morphism, that implies the derived comparison in the bounded below derived category.",
+ "forbidden_terms": [
+  "augmentation de 1-descente cohomologique",
+  "augmentation",
+  "1-descente",
+  "cohomological 1-descent",
+  "1-descent",
+  "descent",
+  "fully faithful",
+  "pleinement fidèle",
+  "flat",
+  "plat"
+ ],
+ "reference": "A morphism of ringed topoi theta from (E, A) to (S, O_S) is of cohomological 1-descent if theta is flat and the derived pullback theta*: D+(S, O_S) to D+(Gamma(E), A) is fully faithful, meaning it induces bijections on morphism sets between bounded below derived objects. This is a weaker requirement than cohomological descent in all degrees, since only the comparison of morphisms is demanded, not an isomorphism in every degree.",
+ "examples": [
+  "The identity morphism of any ringed topos, which is flat and has an identity derived pullback.",
+  "An isomorphism of ringed topoi, such as one induced by an equivalence of sites.",
+  "The Čech augmentation of a finite Zariski open cover of a scheme, viewed as a morphism of ringed topoi, where the derived comparison holds for quasi-coherent sheaves."
+ ],
+ "nonexamples": [
+  "The inclusion of a single closed point into the affine line over a field, which is a closed immersion and therefore not flat.",
+  "The reduction morphism Spec F_p to Spec Z, which is not flat because Z has torsion-free but F_p is torsion, so the base change fails to be flat."
+ ],
+ "old_notion": "Cohomological descent in all degrees, the stronger notion requiring the derived pullback to be an isomorphism on the full bounded below derived categories rather than only fully faithful.",
+ "leak": []
+}

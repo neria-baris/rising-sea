@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_04#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 35,
+ "term": "module de Cohen-Macaulay",
+ "move": "Take the defect in a general inequality between two invariants, check its stability, and define the good class as defect zero.",
+ "guiding_question": "Which inequality between my invariants has a defect that is preserved by the reductions I use, and what happens when it is zero?",
+ "situation": "Let (A, m) be a noetherian local ring and consider finitely generated A-modules M. Each such module has an invariant called dimension and another called depth, and a standard inequality relates them, so a numerical gap between two invariants is always available. Polynomial and power series rings, and their quotients by regular sequences, are the model examples. In the simplest cases, modules of finite length, the question is settled trivially. The goal is to single out a class of modules with no embedded components and no lower-dimensional components, one that is stable under cutting by a regular hyperplane section and under completion, so that structure results can be proved for it. Known results do not give this. Depth is only bounded above by dimension, and after cutting by a regular element an arbitrary module can acquire lower-dimensional pieces. Nothing guarantees that the property of having none survives the reduction. What is missing is a notion P: a condition on M that holds for the model examples, is preserved by the reductions used, and makes the class closed under these operations. Find P and show that it behaves well under regular sections and completion.",
+ "forbidden_terms": [
+  "Cohen-Macaulay",
+  "Cohen–Macaulay",
+  "module de Cohen-Macaulay",
+  "Macaulay",
+  "codepth",
+  "coprof",
+  "unmixed"
+ ],
+ "reference": "A finitely generated module M over a local noetherian ring is Cohen-Macaulay if either M = 0, or M is nonzero and dim M = depth M. Equivalently, the codepth dim M - depth M is zero.",
+ "examples": [
+  "The residue field k of A, viewed as a module over A (dimension 0, depth 0).",
+  "A = k[[x,y]] as a module over itself (regular local ring of dimension 2).",
+  "k[[t^2,t^3]] as a module over itself (one-dimensional domain, depth 1).",
+  "k[[x,y,z]]/(xy) as a module over itself (hypersurface of dimension 2)."
+ ],
+ "nonexamples": [
+  "k[[x,y]]/(x^2, xy) as a module over itself: dimension 1, but the class of x is killed by the maximal ideal, so depth 0.",
+  "k[[x,y,z]]/(xy, xz) = k[[x,y,z]]/((x) ∩ (y,z)) as a module over itself: a plane component of dimension 2 and a line component of dimension 1.",
+  "A ⊕ k over A = k[[x,y]]: dimension 2, but depth 0 because the summand k has depth 0."
+ ],
+ "old_notion": "Modules of finite length (dimension zero), which are the special case the new notion generalizes.",
+ "leak": []
+}

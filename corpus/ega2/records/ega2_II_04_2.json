@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_04#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 28,
+ "term": "faisceau associé M~ à un S-module gradué M",
+ "move": "Rerun the construction of the space on any module over its defining algebra, obtaining a functor from global algebraic data to local geometric data.",
+ "guiding_question": "Does the recipe that built my space from an algebra also work on every module over that algebra, and what functor does that give?",
+ "situation": "A graded algebra S generates a projective scheme X = Proj(S), and one wants to attach geometric objects on X to purely algebraic data. The model example is projective space: coherent sheaves on projective space arise from graded modules over the polynomial ring, and their local data over a chart can be read off from degree-zero fractions. For affine schemes there is a clean dictionary that sends modules to sheaves with good exactness and compatibility with limits. A projective scheme is not affine, so that dictionary does not apply directly, and no uniform recipe yet sends an arbitrary graded module to a sheaf on X. The aim is to build such a recipe from the algebra alone, so that it works for every graded module and not only for the structure ring itself. One would like the assignment to be functorial, to respect exact sequences, direct limits and direct sums, and to recover the twisted structure sheaves. What is missing is a notion P: a way to assign to each graded module a sheaf on the projective scheme, agreeing across the standard open cover, that reduces to the known dictionary on affine pieces.",
+ "forbidden_terms": [
+  "associated sheaf",
+  "sheaf associated",
+  "faisceau associé",
+  "associé au",
+  "M~",
+  "quasi-coherent",
+  "quasi-cohérent"
+ ],
+ "reference": "For a graded module M over a graded ring S, the sheaf M~ on X = Proj(S) is the quasi-coherent O_X-module whose sections over each basic open D_+(f), with f homogeneous of positive degree, form the degree-zero part M_(f) of the localization M_f. The restriction maps and gluing are induced by the natural maps between these degree-zero parts on overlaps D_+(fg).",
+ "examples": [
+  "S itself, viewed as a graded module over S, gives the structure sheaf O_X.",
+  "The shifted module S(n) gives the twisted sheaf O_X(n).",
+  "S/(f) for a homogeneous f of positive degree gives the structure sheaf of the closed subscheme V_+(f).",
+  "The ideal (x_0) in S, a nonzero-divisor, gives the invertible sheaf O_X(-1) via its shift."
+ ],
+ "nonexamples": [
+  "The degree-zero ring S_0 alone, which is a ring rather than a sheaf on Proj(S).",
+  "The ungraded module underlying a graded module, which carries no compatible local data on X.",
+  "A sheaf defined only on one chart D_+(f) and not glued across the standard open cover."
+ ],
+ "old_notion": "The affine construction sending a module over a ring to a sheaf on Spec of that ring, valid only when the scheme is affine.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_30#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 243,
+ "term": "graphe d'un pseudo-S-morphisme (Γ_ω)",
+ "move": "Replace a class of partial representatives by the closure of any one of them, which is a canonical global object, and read the original properties from its projection.",
+ "guiding_question": "Can I replace a partially defined object by a total one (a closure or completion) that is independent of choices, so that 'where is it defined?' becomes 'where is this projection invertible?'",
+ "situation": "Let S be a base scheme and let X and Y be schemes over S. A rational map from X to Y is given by a morphism u from a schematically dense open subset U of X into Y, and two such data are identified when they agree on a smaller dense open. So a rational map is an equivalence class of partially defined morphisms, and the basic question is over which open subset of X the class comes from a genuine morphism. In known cases the domain is found by hand. The map (x:y) from the affine plane minus the origin into the projective line extends across the origin only after passing to a different model, and the map x/y from the affine plane to the affine line is defined off the line y=0 with no canonical total replacement. The goal is a general method that attaches to each class a single total object over X and Y, one that does not depend on which representative was chosen, so that the domain of definition can be read off from that object. What is missing is a notion P that assigns such an object to each class and recovers the original map over U.",
+ "forbidden_terms": [
+  "graph",
+  "graphe",
+  "Γ_ω",
+  "closure",
+  "pseudo-S-morphism",
+  "pseudo-S-morphisme",
+  "schematic closure",
+  "fermeture"
+ ],
+ "reference": "For a pseudo-S-morphism ω with representative u: U→Y on a schematically dense open U⊂X, the graph Γ_ω is the scheme-theoretic closure of the graph Γ_u of u in X ×_S Y, when this closure exists. It is independent of the choice of representative, and when Y is separated over S it is a closed subscheme of X ×_S Y, which is called the graph of ω.",
+ "examples": [
+  "The class of x/y on the affine plane over a field k, with U = {y ≠ 0}: the total object is V(yt − x) in A²×A¹.",
+  "The class of 1/t on the affine line over k, with U = G_m: the total object is V(ts − 1) in A¹×A¹.",
+  "The class of the identity on a separated S-scheme X, with U = X: the total object is the diagonal of X over S.",
+  "The class of (x,y) ↦ [x:y] on A² minus the origin into P¹ over k: the total object is the blow-up of A² at the origin, inside A²×P¹."
+ ],
+ "nonexamples": [
+  "The subscheme V(ts − 1) ∪ {(0,0)} in A¹×A¹: it agrees with the graph of 1/t over G_m but has an extra point, so it is strictly larger than the schematic closure.",
+  "The graph of the open immersion from the affine line minus the origin into the affine line with doubled origin: the target is not separated, and the schematic closure picks up extra points over the origin, so the naive object is not closed.",
+  "The graph of a representative u on its own domain U, taken without closing up: it is closed in U × Y but not in X ×_S Y, so it does not determine the class."
+ ],
+ "old_notion": "The graph Γ_u of a chosen representative u on its own domain U, which depends on the choice of U and so is not an invariant of the class.",
+ "leak": []
+}

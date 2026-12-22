@@ -1,0 +1,34 @@
+{
+ "id": "ega4_3_IV_10#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~2",
+ "page": 76,
+ "term": "géométriquement irréductible (polynôme)",
+ "move": "Replace a property that depends on permitted coefficients by its invariance under arbitrary scalar extension, and express failure using a bounded family of finite equations.",
+ "guiding_question": "If a property can fail when the allowed coefficients are enlarged, what invariant test captures its geometric content, and can I control failure through finitely many equations?",
+ "situation": "Let k be a field that need not be algebraically closed, and let F be a non-constant polynomial in several variables with coefficients in k. A standard model case is a plane curve over the real numbers. The polynomial X²+Y² has no decomposition into lower-degree pieces with real coefficients, yet over the complex numbers it splits into two linear pieces, X+iY and X−iY. So the answer to a simple question about F depends on which coefficients are allowed in a decomposition. The aim is to prove that for a family of polynomials over a base scheme, a certain property holds on a nonempty open subset of the base, and that the fibres of such a family form a constructible collection. Testing only the residue field at a point cannot supply the required invariance, because new decompositions can appear after enlarging the scalars. What is missing is a notion P: a property of F, expressed over k alone, that is stable under enlarging the scalars and can be checked using finitely many polynomial equations. Find the notion P and the test that captures it.",
+ "forbidden_terms": [
+  "géométriquement irréductible",
+  "geometrically irreducible",
+  "absolutely irreducible",
+  "irreducible",
+  "irréductible",
+  "géométriquement",
+  "geometric"
+ ],
+ "reference": "A non-constant polynomial F in k[X_1,…,X_n] is geometrically irreducible if F remains irreducible in K[X_1,…,X_n] for every field extension K of k. Equivalently, F is irreducible in k̄[X_1,…,X_n] for an algebraic closure k̄ of k. Here irreducible means non-constant and not a product of two non-constant polynomials.",
+ "examples": [
+  "X + Y over any field k: a degree-one polynomial, so it stays irreducible under every extension.",
+  "Y² − X over any field k: it is irreducible and stays irreducible over every algebraic closure.",
+  "X² + Y² − 1 over R: irreducible over R and still irreducible over C, since the conic is smooth.",
+  "XY − 1 over Q: irreducible over every extension field of Q."
+ ],
+ "nonexamples": [
+  "X² + Y² over R: irreducible over R but splits as (X+iY)(X−iY) over C.",
+  "X² − 2 over Q: irreducible over Q but splits into linear factors over every algebraic closure.",
+  "XY over any field: a product of two non-constant polynomials."
+ ],
+ "old_notion": "Plain irreducibility of F over the base field k, which only allows factorizations with coefficients in k.",
+ "leak": []
+}

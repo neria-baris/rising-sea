@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_VIII_02#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 11,
+ "term": "algèbre graduée de type M",
+ "move": "Translate a symmetry into a decomposition of the object into pieces indexed by the dual of the symmetry group, so that conditions on the action become conditions on each piece.",
+ "guiding_question": "Can the symmetry in my problem be turned into a labelling of components, so that dynamic statements become bookkeeping on labels?",
+ "situation": "Let S be a base scheme and M a commutative group, and let D_S(M) be the diagonalizable group scheme attached to M. The objects of interest are affine S-schemes equipped with an action of D_S(M). In the familiar case, a torus G_m acts on an affine cone by scaling, the coordinate ring splits into eigenspaces for the characters, and every function is an eigenvector for one character. This picture makes the action easy to read. Over a general base, or for infinitesimal groups, no eigenvectors for individual group elements exist. The standard descriptions of an action, either as a family of actions on points over all S-schemes or as a coaction satisfying axioms, give no criterion one can check. The aim is to describe these schemes purely algebraically and to determine which of them are torsors. One needs an algebra over S, carrying an extra structure of type P, that reproduces the eigenspace picture over an arbitrary base. The missing ingredient is a notion P of this kind, one that can be checked component by component and that makes the quotient argument tractable.",
+ "forbidden_terms": [
+  "graduée",
+  "type M",
+  "graded",
+  "graded algebra",
+  "grading",
+  "M-graded",
+  "gradation"
+ ],
+ "reference": "Let S be a scheme and M a commutative group. A quasi-coherent commutative O_S-algebra A, together with a direct-sum decomposition A = ⊕_{m∈M} A_m of A as an O_S-module, such that A_m · A_{m'} ⊆ A_{m+m'} for all m, m' in M.",
+ "examples": [
+  "k[M] = ⊕_{m∈M} k·e_m, the group algebra of M with e_m e_{m'} = e_{m+m'}, over a field k.",
+  "k[x, x^{-1}] over k with x in weight 1 for M = Z (Laurent polynomials).",
+  "M_2(k), with the matrix unit e_{ij} placed in weight i - j in M = Z.",
+  "k[x]/(x^2) over k with x in weight 1 for M = Z."
+ ],
+ "nonexamples": [
+  "k[x] with x in weight 1 but x^2 placed in weight 0 (so A_1 · A_1 is not contained in A_2).",
+  "k[x] where only the constants and x are assigned to summands and x^2 belongs to no summand (the sum does not exhaust A)."
+ ],
+ "old_notion": "A coaction of the group algebra of M over S satisfying coassociativity and counit axioms, which gives no checkable criterion.",
+ "leak": []
+}

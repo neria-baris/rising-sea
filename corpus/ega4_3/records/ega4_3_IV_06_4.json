@@ -1,0 +1,35 @@
+{
+ "id": "ega4_3_IV_06#4",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~2",
+ "page": 49,
+ "term": "catégorie C'",
+ "move": "Form the full subcategory of formal presentations for which a realization theorem and its morphism comparison hold.",
+ "guiding_question": "Which formal presentations can be collected into a full subcategory on which a realization construction preserves all maps and the operations I need?",
+ "situation": "Let C0 be a category of schemes over a field, and consider formal inverse systems of its objects, indexed by cofiltered diagrams. Each such system has a formal Hom-set with other systems, but a system need not be the limit of any scheme, so the formal Hom-sets can be far larger than the Hom-sets between schemes. The motivating family is groups built from algebraic groups over the field: a group arising as the limit of a tower of algebraic groups is the basic example. In practice the towers that matter have transition maps of a restricted kind, and their limits behave like single objects. One wants a class of these formal systems that admits a geometric realization, meaning a scheme whose maps are exactly the formal maps, and that is closed under the group operations the theory needs. A notion P of transition maps, stable under composition and base change, is the natural candidate for the restriction. It is not yet known whether restricting to systems satisfying P yields a fully faithful realization that preserves finite products. What is missing is a precise way to select the systems whose transition maps satisfy P so that the realization preserves all morphisms.",
+ "forbidden_terms": [
+  "C'",
+  "catégorie C'",
+  "category C'",
+  "essentially affine",
+  "affine pro-objects",
+  "pro-objets",
+  "pro-object",
+  "affine"
+ ],
+ "reference": "A pro-object (X_i) of C_0 is essentially affine if it is isomorphic in Pro(C_0) to a cofiltered system whose transition morphisms are all affine. C' is the full subcategory of Pro(C_0) consisting of the essentially affine pro-objects.",
+ "examples": [
+  "A constant system indexed by N with value Spec A for a finitely generated k-algebra A (transition maps are identities, hence affine).",
+  "The system Spec(A/m^(n+1)) over n in N for a complete local ring A, whose transition maps are closed immersions.",
+  "A tower of finite étale Galois covers of a curve, with transition maps finite and hence affine.",
+  "A tower of finite flat group schemes G_n over k whose transition maps are homomorphisms of finite schemes."
+ ],
+ "nonexamples": [
+  "The constant system on P^1 over k: the transition maps are identities, but P^1 is not affine as a scheme over k, so the system is not isomorphic to an affine tower.",
+  "The tower of blow-ups of A^2 at the origin, whose transition maps are proper but not affine.",
+  "The constant system on A^2 minus the origin: the open immersion into A^2 is not an affine morphism, since the complement of a point is not affine."
+ ],
+ "old_notion": "The full pro-category Pro(C_0) with no restriction on the transition morphisms of the systems.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 149,
+ "term": "W(T), groupe de Weyl d'un tore maximal relatif à une base",
+ "move": "Retain the effective symmetry quotient as a relative object with descent data instead of keeping only its geometric isomorphism class.",
+ "guiding_question": "Which relative object retains all local symmetry groups and their descent data, and what condition guarantees they form a finite family?",
+ "situation": "Let G be a smooth affine group scheme over a base S, and let T be a maximal torus of G. Over an algebraically closed field, the symmetries of T induced by G form a finite group that permutes the roots of T. Over a non-closed field, the geometric points of such a symmetry group carry a Galois action, and over a general base a family of tori may carry a symmetry group that varies from point to point without being constant. One wants a single object attached to T that records all these local symmetry groups together with their descent data, so that their variation over S can be studied. At present one has only the abstract finite group at each geometric point, which forgets how these groups glue across base points. Moreover, a locally finite separated object need not be finite over all of S, so local control alone does not suffice. The task is to identify a notion P: a relative object of this kind that retains the symmetry data, behaves well under base change, and is guaranteed to be finite by a concrete hypothesis on S or on G. Which hypothesis works, and what the resulting family looks like, is the open question.",
+ "forbidden_terms": [
+  "W(T)",
+  "Weyl group",
+  "groupe de Weyl",
+  "Weyl",
+  "N(T)/C(T)",
+  "normalizer quotient"
+ ],
+ "reference": "For a smooth affine group scheme G over S and a maximal torus T of G, the Weyl group W(T) is the quotient N(T)/C(T) of the normalizer of T by its centralizer. It is a finite étale separated quasi-finite S-group scheme.",
+ "examples": [
+  "G = GL_n over a field k, T the diagonal torus: W(T) is the constant symmetric group S_n.",
+  "G = SL_2 over Q, T the diagonal torus: W(T) is the constant group Z/2.",
+  "G = PGL_2 over S, T the diagonal torus: W(T) is the constant group Z/2 over S.",
+  "G a split reductive group over S, T a split maximal torus: W(T) is a constant finite étale group over S."
+ ],
+ "nonexamples": [
+  "N(T) itself: an affine group scheme containing T as identity component, not finite.",
+  "mu_p over a field of characteristic p: finite, but not étale.",
+  "G_a, the additive group: not finite."
+ ],
+ "old_notion": "A constant finite group attached to a geometric fibre, without descent data.",
+ "leak": []
+}

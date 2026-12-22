@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_15#3",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 115,
+ "term": "fermeture intégrale de X relativement à une algèbre",
+ "move": "Convert a sheaf-level algebraic closure into a geometric object over the base through the algebra-space correspondence.",
+ "guiding_question": "Given extra algebraic data over my object, what is the largest well-behaved extension inside it, and what universal property does it have?",
+ "situation": "Let X be a scheme and let A be a quasi-coherent sheaf of commutative algebras over O_X, so A is extra algebraic data sitting over X. A model case is the Riemann surface of an algebraic function: a curve lying over the projective line, arising from a finite extension of the function field, that gives a branched covering. Over a general base the picture is less clear. If one tries to build a canonical object over X from A by working chart by chart, the local pieces need not agree on overlaps, and their compatibility with morphisms is unclear. The aim is to produce, from A alone and without auxiliary choices, a canonical X-scheme that maps to X and satisfies a universal property, so that dominant morphisms from well-behaved source schemes factor through it uniquely. What is missing is a notion P that singles out which sections of A are admissible over X and makes the resulting construction stable under restriction to opens and under base change. Find such a construction and prove that it has the universal property.",
+ "forbidden_terms": [
+  "integral closure",
+  "fermeture intégrale",
+  "integral",
+  "intégrale",
+  "closure",
+  "relative integral"
+ ],
+ "reference": "Let X be a prescheme and A a quasi-coherent O_X-algebra. Let B be the O_X-subalgebra of A consisting of local sections that are integral over O_X, which is again a quasi-coherent O_X-algebra. The X-prescheme Spec(B) is called the integral closure of X relative to A.",
+ "examples": [
+  "X = Spec k and A = L, a finite field extension of k: the result is Spec L, since L is integral over k.",
+  "X = the affine line over k (char k ≠ 2) and A = k(t)[y]/(y^2 - t): the result is the affine line Spec k[y] mapping to X by y ↦ y^2.",
+  "X = Spec k[x,y]/(y^2 - x^3) (the cuspidal cubic) and A = its function field: the result is Spec k[u] mapping to the cusp by x ↦ u^2, y ↦ u^3.",
+  "X = Spec Z and A = Q: the result is Spec Z, since the integral elements of Q over Z are exactly Z."
+ ],
+ "nonexamples": [
+  "X = the affine line over k and A = k(t): the result is Spec k[t], not the generic point Spec k(t), because k[t] is the subalgebra of integral elements.",
+  "X = Spec F and A = F(t) with t transcendental over F: the result is Spec F, not Spec F(t), since t is not integral over F."
+ ],
+ "old_notion": "Normalization of an integral scheme in a finite extension of its function field, built chart by chart (the Riemann-surface construction).",
+ "leak": []
+}

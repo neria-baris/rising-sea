@@ -1,0 +1,195 @@
+{
+ "moves": [
+  {
+   "name": "Derive the fragile operation",
+   "trigger": "An operation preserves the structure your method relies on (such as long exact sequences) only under a special hypothesis, and the general case is wanted. Basis: stated (III_01#2; III_03#1 states that the naive functors fail).",
+   "guiding_question": "Which single step is exact only because of an extra hypothesis, and what do I get if I first replace the inputs by ones for which that step is automatically exact?",
+   "template": "Operation exact only on special inputs -> the same operation on special replacements (resolutions) of arbitrary inputs, with whole complexes allowed as arguments, plus comparison sequences back to the naive values.",
+   "how": "Hypertor replaces G -> R^n f_*(F⊗G), which stops being cohomological without flatness. It is a homological bifunctor with two spectral sequences, invariant under maps that are isomorphisms on homology. Global hypertor then applies it to Čech complexes (composes with 'Model, combine, then take the invariant').",
+   "modern_lens": "Derived functors on derived categories. When a formula needs flatness, look for the derived object for which it holds unconditionally.",
+   "evidence": [
+    "ega3_2_III_01#2",
+    "ega3_2_III_03#1"
+   ]
+  },
+  {
+   "name": "Model, combine, then take the invariant",
+   "trigger": "You want an invariant of a combination of objects, but knowing each object's invariant is not enough, or the invariant is defined too abstractly to manipulate. Basis: inferred for the choice of models; the failure of the naive formula is stated in III_03#1.",
+   "guiding_question": "Can I represent each object by a concrete model that computes its invariant, operate on the models, and only then extract the invariant?",
+   "template": "Objects -> concrete complexes computing their invariants -> operate on the complexes -> take homology, then show that the choice of model does not matter.",
+   "how": "A Čech complex on an affine cover turns each geometric factor into algebra. Tensoring these in the derived sense gives the global hypertor, which contains hypercohomology and local hypertor as special cases. The same kind of model later lets base change act on one complex tensored with a variable module.",
+   "modern_lens": "The perfect (Grothendieck) complex representing Rf_*F controls every base change by linear algebra.",
+   "evidence": [
+    "ega3_2_III_01#3",
+    "ega3_2_III_03#1",
+    "ega3_2_III_08#2"
+   ]
+  },
+  {
+   "name": "Coarsen sameness to absorb choices",
+   "trigger": "A construction depends on auxiliary choices, so it is not strictly well defined or functorial. Basis: stated for the cover dependence (III_05#2); inferred for homotopisms (III_01#1).",
+   "guiding_question": "Up to what relation are two outputs from different choices the same, and does my invariant ignore that relation?",
+   "template": "Choice-dependent objects and maps -> an equivalence relation (homotopy) that every invariant of interest ignores -> a construction that is functorial up to that relation.",
+   "how": "Homotopisms induce isomorphisms on hypercohomology. Taking morphisms of tricomplexes to be homotopy classes makes the Čech-built object functorial in each input, which the local structure theorem needs.",
+   "modern_lens": "Homotopy and derived categories, and later infinity-categories that keep the homotopies as data.",
+   "evidence": [
+    "ega3_2_III_01#1",
+    "ega3_2_III_05#2"
+   ]
+  },
+  {
+   "name": "Let functoriality carry structure to the output",
+   "trigger": "The output of a construction is described with less structure than its inputs have, so it cannot be localized or compared where it should be. Basis: shown.",
+   "guiding_question": "Which actions or symmetries of my inputs pass automatically to the output, and where does the output therefore naturally live?",
+   "template": "Construction functorial in its inputs + extra actions on the inputs -> the same actions on the output (or linear comparison maps) -> output reread as an object over the richer base.",
+   "how": "Actions of B and C make Tor over A a module over B⊗C, hence a sheaf on the product. Functoriality in elements likewise yields a comparison T(N)⊗M -> T(N⊗M) whose linearity is used for change of rings.",
+   "modern_lens": "Enrichment and base change of functors; the Tor sheaves are homotopy sheaves of the derived product.",
+   "evidence": [
+    "ega3_2_III_02#1",
+    "ega3_2_III_06#2"
+   ]
+  },
+  {
+   "name": "Globalize by commuting with restriction",
+   "trigger": "A construction works only where special global data exist (coordinates, resolutions), while the general object has them only on pieces. Basis: inferred.",
+   "guiding_question": "Does my construction commute with restriction to smaller pieces, so that the choice of pieces drops out?",
+   "template": "Construction on special pieces + canonical isomorphisms under restriction -> glued global object agreeing with the local one.",
+   "how": "Affine hypertor commutes with localization and open immersions, so it glues to sheaves on an arbitrary product. Global hypertor is likewise made independent of covers and glued over an arbitrary base.",
+   "modern_lens": "Descent. Derived constructions that are defined globally from the start replace the hand-made gluing.",
+   "evidence": [
+    "ega3_2_III_02#2",
+    "ega3_2_III_03#1"
+   ]
+  },
+  {
+   "name": "Define at points, recover the global",
+   "trigger": "A property is wanted for a whole space, but it is not evidently local, or is naturally checked one point at a time. Basis: shown for homological flatness (III_09#2); inferred or unstated for the dimension and quasi-finiteness definitions.",
+   "guiding_question": "Should my global condition be 'holds near every point', with the naive global formulation proved afterwards?",
+   "template": "Property of an object -> property at a point (stalk or neighbourhood) -> 'global' means at all points -> theorem comparing with the direct global version.",
+   "how": "Homological flatness is defined at y, so locality is automatic, and equivalence with exactness of the global functor is proved under mild hypotheses. Cohomological dimension of a sheaf of rings and local quasi-finiteness follow the same stalkwise or pointwise pattern.",
+   "modern_lens": "Properties local for a topology and stable under base change are the usable conditions on families and moduli problems.",
+   "evidence": [
+    "ega3_2_III_09#2",
+    "ega3_2_III_02#3",
+    "ega3_2_III_02#4",
+    "ega3_2_III_11#3",
+    "ega3_2_III_11#4"
+   ]
+  },
+  {
+   "name": "State it for any finite family",
+   "trigger": "A binary construction cannot even express how bracketings or sub-collections relate, because iterating it loses information. Basis: inferred; the extension itself is stated to be routine.",
+   "guiding_question": "If I define the operation directly on finitely many inputs, do associativity and unit laws become comparisons I can state?",
+   "template": "Binary construction that never used 'two' -> n-ary construction -> one-input case, unit deletion and block-wise associativity as statements inside the theory.",
+   "how": "The n-fold global hypertor recovers hypercohomology for one factor and serves as the common abutment for associativity, which computes the whole from partial blocks.",
+   "modern_lens": "Symmetric monoidal and operadic formulations, where coherent associativity is part of the structure.",
+   "evidence": [
+    "ega3_2_III_04#1",
+    "ega3_2_III_04#2"
+   ]
+  },
+  {
+   "name": "Compute one object in two orders",
+   "trigger": "The wanted quantity and the known quantities have no direct formula relating them in general. Basis: inferred; the resulting comparisons are shown.",
+   "guiding_question": "Is there a larger object computable in two or more orders, one reaching what I want and another what I know, and when do they collapse?",
+   "template": "Common total object -> several filtrations or groupings -> comparison sequences sharing one abutment -> exact formula under vanishing hypotheses.",
+   "how": "Global hypertor read factors-first or local-Tor-first gives the Künneth sequences, whose joint collapse is the Künneth formula. Grouping factors into blocks gives associativity. Both rest on the single all-at-once object.",
+   "modern_lens": "The sequences are shadows of one derived isomorphism; state the isomorphism of complexes first and read degeneration conditions afterwards.",
+   "evidence": [
+    "ega3_2_III_03#2",
+    "ega3_2_III_04#2"
+   ]
+  },
+  {
+   "name": "Open a parameter slot",
+   "trigger": "A single invariant says nothing about how it behaves after specialization or change of context, and no exactness property can even be stated for it. Basis: inferred for the need; that all base changes are values of one functor is shown.",
+   "guiding_question": "Where does the context enter my computation only as a factor, and what functor do I get by letting that factor be an arbitrary test object?",
+   "template": "Invariant H(X) -> functor M -> H(X with coefficients M) -> specializations are particular values, and questions about them become exactness properties of one functor.",
+   "how": "R^q f_*F becomes a homological functor of modules on the base, computed as homology of P⊗M. This turns geometry into module theory, from which semicontinuity and exchange follow.",
+   "modern_lens": "Coherent functors, and the tangent and obstruction functors of deformation theory.",
+   "evidence": [
+    "ega3_2_III_08#2",
+    "ega3_2_III_08#3",
+    "ega3_2_III_07#2"
+   ]
+  },
+  {
+   "name": "Change base by precomposing",
+   "trigger": "Results proved over one base must be reused over another (extension, quotient, localization) without rebuilding the theory. Basis: stated for quotients and localization (III_06#3, III_07#2); unstated for III_05#1.",
+   "guiding_question": "Can the theory over the new context be obtained by viewing each new test object as an old one and applying the same functor?",
+   "template": "Functor on old test objects + change of base -> composite with restriction of scalars -> functor of the same kind on the new base, inheriting its exactness and limit properties.",
+   "how": "T_B is T applied to B-modules viewed as A-modules. It stays homological, computes geometric base change in the affine case, and allows reduction to quotients and localizations.",
+   "modern_lens": "Stability of a class of functors under base change, the principle behind base-change reductions and dévissage.",
+   "evidence": [
+    "ega3_2_III_05#1",
+    "ega3_2_III_06#3",
+    "ega3_2_III_07#2",
+    "ega3_2_III_08#3"
+   ]
+  },
+  {
+   "name": "Build the canonical comparison map",
+   "trigger": "You want to say an unknown object 'is' of a simple form, or that two operations commute, but have only an existential or case-by-case statement. Basis: inferred; the construction and criterion are shown.",
+   "guiding_question": "Is there an always-defined map from the simple model, built on the value at the simplest input, so that my property means 'this one map is invertible'?",
+   "template": "Functor T -> evaluate on the generator -> natural map model(T(generator)) -> T, with no hypotheses -> prove bijectivity on the generator, then free objects, then all.",
+   "how": "t_M: M⊗T(A) -> T(M) makes 'T is a tensor product' equivalent to right exactness and to bijectivity of one arrow. Its variant with a general N gives comparisons for change of rings, and the base-change map is what the exchange property tests.",
+   "modern_lens": "Eilenberg-Watts theorem and assembly maps; integral kernels in derived Morita theory.",
+   "evidence": [
+    "ega3_2_III_06#1",
+    "ega3_2_III_06#2",
+    "ega3_2_III_08#4"
+   ]
+  },
+  {
+   "name": "Name the commutation as a property of the functor",
+   "trigger": "A desired compatibility has only sufficient global hypotheses, while several equivalent characterizations have appeared for the associated functor. Basis: inferred for the gap; the equivalences are shown.",
+   "guiding_question": "Which intrinsic exactness property of the coefficient functor is exactly the good behaviour I want, degree by degree and point by point?",
+   "template": "Desired behaviour -> equivalent exactness conditions on the functor -> one named property (borrowing the classical word) -> verify the easiest form, obtain all the others.",
+   "how": "The exchange property bundles one-sided exactness, representability and base change. 'Homologically flat' transfers flatness from an object to its cohomology and works on non-reduced bases, where constancy of fibre dimension does not suffice. Composes 'Open a parameter slot', 'Build the canonical comparison map' and, in III_09#1, pointwise definition.",
+   "modern_lens": "Tor-amplitude and local splitting of a perfect complex.",
+   "evidence": [
+    "ega3_2_III_08#4",
+    "ega3_2_III_09#1"
+   ]
+  },
+  {
+   "name": "Measure fibrewise and test on small degenerations",
+   "trigger": "Global modules do not restrict correctly to individual fibres, so variation across the parameter space cannot be read from them. Basis: shown.",
+   "guiding_question": "Which number computed at each point is unchanged by harmless scalar extension, and how does it move along the smallest one-parameter degeneration?",
+   "template": "Family -> numerical function of the point, stable under field extension -> reduce to simple bases (a domain, a line with one special point) -> semicontinuity or local constancy.",
+   "how": "The fibre rank d_p is invariant under residue field extension, so semicontinuity can be tested over a discrete valuation ring. Rank at a prime does the same for projective modules. Over one-dimensional regular rings the exactness criteria reduce to torsion-freeness.",
+   "modern_lens": "Semicontinuity of matrix rank; determinantal ideals give the jump loci a scheme structure.",
+   "evidence": [
+    "ega3_2_III_08#1",
+    "ega3_2_III_09#4",
+    "ega3_2_III_07#1"
+   ]
+  },
+  {
+   "name": "Cancel instability by signed sums",
+   "trigger": "Each individual quantity can jump, yet all come from one finite model with stable terms. Basis: shown.",
+   "guiding_question": "Is there a signed combination that depends only on the terms of the model and not on the maps between them?",
+   "template": "Unstable quantities q_i from a finite complex -> alternating sum = alternating sum of term ranks -> locally constant and additive invariant -> reduce to one-term cases.",
+   "how": "The Euler-Poincaré characteristic is locally constant although each d_i is only semicontinuous. Additivity reduces complexes to single sheaves. Composes with fibrewise ranks and finite modelling.",
+   "modern_lens": "The class of a perfect complex in K_0, computed by Grothendieck-Riemann-Roch and refined by the determinant of cohomology.",
+   "evidence": [
+    "ega3_2_III_09#4",
+    "ega3_2_III_10#1",
+    "ega3_2_III_10#2"
+   ]
+  },
+  {
+   "name": "Probe with a whole tower of tests",
+   "trigger": "One evaluation is too coarse or too hard to decide the property, but a canonical indexed family of simpler evaluations is available. Basis: inferred.",
+   "guiding_question": "Which natural index (order of approximation, degree of twist) can I run over so that the sequence of answers determines what I need?",
+   "template": "Object -> family of tests indexed by n -> limit, uniform identity or polynomial in n -> information about the original object.",
+   "how": "Completion compares T with its values on the finite quotients modulo m^(n+1), and lengths over those quotients test cohomological flatness. Applying the Euler characteristic to every twist yields the Hilbert polynomial, a rigid invariant that also gives a flatness criterion.",
+   "modern_lens": "Pro-systems and formal deformation theory; Hilbert polynomials index the pieces of Quot schemes and flattening stratifications.",
+   "evidence": [
+    "ega3_2_III_07#3",
+    "ega3_2_III_09#1",
+    "ega3_2_III_10#3"
+   ]
+  }
+ ]
+}

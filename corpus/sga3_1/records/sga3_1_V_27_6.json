@@ -1,0 +1,36 @@
+{
+ "id": "sga3_1_V_27#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 475,
+ "term": "X(p/S) (tordu de Frobenius de X)",
+ "move": "Change the target by pulling it back along the induced base operation.",
+ "guiding_question": "Can changing the target restore compatibility with a base operation?",
+ "situation": "Let S be a scheme of characteristic p and let X be an S-functor, such as a smooth S-scheme of finite type. Over the prime field F_p, the natural self-map of any scheme in characteristic p is the identity on the base, so every object over F_p is unchanged by it. This is the model case where all constructions are trivially compatible. Over a general base, the natural self-map of every scheme in characteristic p, applied to the total space, also moves the base. The resulting square of maps commutes, but its diagonal need not be a morphism over S. The goal is to build, from X and S alone, a new S-functor X' with a morphism from X that is genuinely S-linear and that stays compatible with every morphism of bases. What is missing is a notion P: an operation that takes X and returns an object over S, together with a canonical S-morphism from X, and that behaves well under all such changes of base. One would like to know whether such a notion P exists, how the base map constrains it, and which property of X' makes later constructions in the theory compatible with it.",
+ "forbidden_terms": [
+  "Frobenius",
+  "twist",
+  "pullback",
+  "base change",
+  "change of base",
+  "X(p/S)",
+  "X(p)",
+  "tordu de Frobenius",
+  "image réciproque",
+  "changement de base"
+ ],
+ "reference": "For an S-functor X, X(p/S) (also written X(p)) is the fiber product X ×_{S, fr(S)} S of X with S along the absolute Frobenius fr(S): S → S, with structure map to S given by the second projection. Equivalently, it is the inverse image of X under fr(S), so it is the Frobenius twist of X over S.",
+ "examples": [
+  "X an S-scheme with S = Spec F_p: X(p/S) equals X, since the absolute Frobenius of F_p is the identity.",
+  "X = Z/nZ over any S, a constant finite group scheme: X(p/S) equals X, since the constant scheme is defined over Z.",
+  "X = Spec k[x] over a non-perfect field k of characteristic p: X(p/S) is Spec of k ⊗ over the Frobenius of k with k[x], a different k-scheme from X.",
+  "X = A^1_S, the affine line over S: X(p/S) is A^1_S again, since it is defined over Z."
+ ],
+ "nonexamples": [
+  "X viewed over S via the identity map of S: this is X itself, which is not the twist unless the base is already defined over F_p.",
+  "X an S-scheme where S = Spec Q: the construction through the Frobenius of S is undefined in characteristic zero, so no twist exists in that sense."
+ ],
+ "old_notion": "",
+ "leak": []
+}

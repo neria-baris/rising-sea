@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_08#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 324,
+ "term": "A′ assez grande",
+ "move": "State extension-dependent conditions eventually, so any further enlargement keeps previously established data available.",
+ "guiding_question": "How can I formulate a property achieved after enlargement so I can continue to enlarge without losing earlier choices?",
+ "situation": "Let A be a local ring and let X be an A-scheme with a finite group action whose quotient one wants to describe. Over a residue field that is not closed, a finite set of closed points need not be rational, but after a finite extension of the residue field they can become rational. The model case concerns a finite set of closed points of the quotient: one would like each of them to lift to a local finite free A-algebra so that the points arise as sections. The aim is to organize the proof of the quotient theorem as a sequence of finite extensions, each producing new rational points and quasi-sections, which are needed before a descent argument can be applied. The difficulty is that an assertion valid over one extension may fail once a further extension is chosen, because later steps require several rational sections and comparisons under additional finite faithfully flat base changes. What is missing is a notion P, stated for a local finite free A-algebra, that survives further finite local free extensions and so keeps the earlier choices of sections usable at every later stage.",
+ "forbidden_terms": [
+  "A′ assez grande",
+  "assez grande",
+  "sufficiently large",
+  "large",
+  "enlarge",
+  "threshold"
+ ],
+ "reference": "A property R(A′) of local finite free A-algebras A′ holds when A′ is large if there exists a local finite free A-algebra A1 such that R(A′) holds for every local finite free A-algebra A′ over A1. Thus the property is required only on the algebras lying over one fixed base A1, and it is not asserted for all extensions of A.",
+ "examples": [
+  "R(A′) = the residue field of A′ contains a fixed finite separable extension K of the residue field of A; take A1 whose residue field already contains K.",
+  "R(A′) = a fixed monic polynomial f over A has a root in the residue field of A′; take A1 whose residue field contains a root of f.",
+  "R(A′) = the A-rank of A′ is at least n; take A1 of rank n, since a free A′ over A1 has rank at least n.",
+  "R(A′) = the residue field of A′ is finite; take A1 with finite residue field, since finite extensions of a finite field are finite."
+ ],
+ "nonexamples": [
+  "R(A′) = A′ has A-rank exactly 2; every A1 of rank 2 has extensions of larger rank, so no A1 works.",
+  "R(A′) = the residue field of A′ is algebraically closed; finite extensions of a non-closed field stay non-closed, so no finite A1 works in general.",
+  "R(A′) = the residue field of A′ equals the residue field of A; any A1 with residue field k admits finite local extensions with larger residue field, so it fails."
+ ],
+ "old_notion": "A relation holding for one fixed local finite free A-algebra, with no guarantee that it persists under further finite extensions.",
+ "leak": []
+}

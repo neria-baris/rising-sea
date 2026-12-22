@@ -1,0 +1,35 @@
+{
+ "id": "ega3_1_III_01#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~1",
+ "page": 80,
+ "term": "modules d'homologie et de cohomologie H.(f,M) et H^.(f,M)",
+ "move": "Turn an explicit complex depending on chosen data into an exact functor of the coefficients, and record its range of degrees, its extreme terms and its symmetry.",
+ "guiding_question": "Which invariants of my explicit construction are functorial and exact in the input, so that I can reason with them without reopening the construction?",
+ "situation": "Let A be a commutative ring, f = (f_1, ..., f_r) a finite sequence of elements of A, and M an A-module. In the guiding case, A is a polynomial ring and f consists of coordinates, which form a regular sequence. There, degree 0 reads off the part of M annihilated by every f_i, and the quotient of M by the ideal they generate. Only the top degree carries the lasting information, and this is what produces the sheaf-theoretic groups of projective space. The goal is a functor of M, living in degrees 0 through r and built from the sequence itself rather than from a resolution of the quotient A/(f). Such a functor would allow Čech computations for quasi-coherent sheaves, and would show that certain groups vanish. The existing tools, Ext and Tor of A/(f), depend only on that quotient, require infinite resolutions in general, and carry no explicit transition maps for powers of the f_i. What is missing is a notion P: a construction from the sequence f that is explicit for arbitrary elements, has length r, is exact in the module variable, and agrees with the older invariants when f is regular.",
+ "forbidden_terms": [
+  "homology",
+  "cohomology",
+  "homologie",
+  "cohomologie",
+  "Koszul complex",
+  "chain complex",
+  "cochain complex",
+  "H.(f,M)"
+ ],
+ "reference": "Let A be a commutative ring, f = (f_1, ..., f_r) a finite sequence in A, and M an A-module. Let K.(f) be the Koszul complex of f, a finite free complex of length r. The modules H_i(f,M) are the homology of K.(f) tensored with M, and the modules H^i(f,M) are the cohomology of Hom_A(K.(f), M).",
+ "examples": [
+  "A = k[x], f = (x), M = k[x]: H_0 = k[x]/(x) = k and H_1 = 0.",
+  "A = Z, f = (2), M = Z/4: H_0 = Z/2 and H_1 = Z/2, the kernel of multiplication by 2 on Z/4.",
+  "A = k[x], f = (0), M = k[x]: H_0 = k[x] and H_1 = k[x], since the differential is zero.",
+  "A = k[x,y], f = (x,y), M = A: the modules vanish in all degrees except degree 0, where H_0 = k."
+ ],
+ "nonexamples": [
+  "M to M/(f)M: this is only degree 0 of the construction and has no higher degrees.",
+  "M to the annihilator of (f) in M: this is only the degree 0 cohomology, with nothing in degrees 1 through r.",
+  "M to the direct limit of M/(f^n)M along multiplication by f: this is a limit over powers, not a degreewise construction from f itself."
+ ],
+ "old_notion": "Ext and Tor of the quotient A/(f) with M, which depend only on A/(f) and generally require infinite resolutions.",
+ "leak": []
+}

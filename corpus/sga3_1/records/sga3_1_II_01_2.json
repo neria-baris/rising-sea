@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_II_01#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 62,
+ "term": "DOS(M), IS(M), schéma des nombres duaux",
+ "move": "Replace a one-dimensional test object by a functorial family of square-zero extensions.",
+ "guiding_question": "What part of a test object carries the infinitesimal information?",
+ "situation": "Over a field k, the simplest infinitesimal test object is the scheme attached to a single first-order direction at a point. Maps out of it detect tangent data, and it is the basic probe for deformation questions. Over a general base S, one wants a family of such probes whose infinitesimal part carries coefficients from a quasi-coherent sheaf of modules rather than from a fixed line of scalars. Given a base S and a sheaf M on S, the goal is to build an S-scheme that encodes first-order displacements with values in M, functorially in M and compatible with base change. Known constructions handle a single fixed direction well, but they do not directly accommodate a varying coefficient module. What is missing is a notion P: a construction attached to M that is additive in M, commutes with base change, and whose maps from an S-scheme X recover first-order data with values in M after applying Hom(−,X). One would like to prove that P turns direct sums of coefficient modules into cartesian squares. The task is to identify the right object that carries the infinitesimal information.",
+ "forbidden_terms": [
+  "DOS(M)",
+  "D_OS(M)",
+  "I_S(M)",
+  "dual numbers",
+  "nombres duaux",
+  "square-zero",
+  "trivial extension",
+  "dual number scheme"
+ ],
+ "reference": "For a scheme S and a quasi-coherent O_S-module M, D_OS(M) := O_S ⊕ M is the quasi-coherent O_S-algebra whose multiplication is (a, m)(b, n) = (ab, an + bm), so that M is an ideal with M·M = 0. The S-scheme I_S(M) := Spec D_OS(M) is then the scheme of dual numbers with coefficients in M, and I_S := I_S(O_S) is the scheme of dual numbers over S.",
+ "examples": [
+  "S = Spec k, M = k: the scheme Spec k[x]/(x^2), the dual-number test scheme over a field.",
+  "S = Spec A, M = A^n free: Spec(A ⊕ A^n) with the multiplication above, a split square-zero object with n-dimensional coefficients.",
+  "S = Spec Z, M = Z/p: Spec(Z ⊕ Z/p), a split object whose coefficient module is torsion.",
+  "M = 0 over any S: the S-scheme I_S(0) is just S itself, since D_OS(0) = O_S."
+ ],
+ "nonexamples": [
+  "k[x]/(x^3) over a field: the ideal (x) is not of square zero, since x^2 ≠ 0.",
+  "Spec(k × k) over a field: two reduced points with no first-order direction at all.",
+  "Spec Z/4 over Z/2: a square-zero extension of Z/2 by Z/2 that is not split, since Z/4 is not isomorphic to Z/2 ⊕ Z/2 as a ring."
+ ],
+ "old_notion": "",
+ "leak": []
+}

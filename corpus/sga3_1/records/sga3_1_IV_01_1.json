@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_01#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 189,
+ "term": "épimorphisme",
+ "move": "Replace elementwise surjectivity by a universal cancellation test.",
+ "guiding_question": "How can surjectivity be recognized by its effect on maps?",
+ "situation": "We work in an arbitrary category C whose objects need not have underlying points, so the usual way of describing a quotient-like map, by asking whether every element of its target is reached, is unavailable. The model case is the category of sets, where a map that reaches every element of its target is well behaved and composes with other such maps. We want to describe maps u from T to S in C in a way that refers only to the structure of C. Known facts: in sets such maps are abundant, and in groups and rings there are maps of the same flavor that do not come from points in any obvious way, such as the passage from the integers to the rationals. Our goal is to find a notion P of morphisms of C that captures this covering behavior, that is stable under composition, and that recovers the set-theoretic picture when C is sets. What is missing is a formulation of notion P in purely categorical terms, expressed through how u acts on morphisms that leave the target, which would let us prove that notion P is closed under composition and check it on rings and groups.",
+ "forbidden_terms": [
+  "épimorphisme",
+  "epimorphism",
+  "epimorphisms",
+  "epi",
+  "right-cancellable",
+  "cancellable"
+ ],
+ "reference": "A morphism u: T → S in a category C is an epimorphism if, for every object X of C, the map Hom(S, X) → Hom(T, X) given by precomposition with u is injective. Equivalently, u is right-cancellable: two morphisms g, h: S → X with g∘u = h∘u must satisfy g = h.",
+ "examples": [
+  "The surjective map of sets from a set onto its quotient by an equivalence relation.",
+  "The inclusion of the integers into the rationals, as a morphism of rings.",
+  "A surjective group homomorphism, such as the quotient map from Z onto Z/nZ.",
+  "The identity morphism of any object in any category."
+ ],
+ "nonexamples": [
+  "The inclusion of {0} into {0, 1} in the category of sets, which is injective but not covering.",
+  "The inclusion of the integers into the polynomial ring Z[x] in the category of rings, which is injective but not covering.",
+  "The inclusion of the natural numbers into the integers as monoids, which is injective but not covering."
+ ],
+ "old_notion": "Surjectivity of a map, defined by requiring that every element of the target is the image of some element of the source.",
+ "leak": []
+}

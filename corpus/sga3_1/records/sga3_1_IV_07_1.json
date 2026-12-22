@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_07#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 237,
+ "term": "conditions (a) à (eT) sur une famille (M) de morphismes",
+ "move": "Replace a specific kind of map in an argument by any class satisfying exactly the closure properties the argument uses.",
+ "guiding_question": "Which properties of my particular maps or objects does the proof really use, and at which step is each one used?",
+ "situation": "Let C be a category of schemes equipped with a Grothendieck topology T, and let X and R be representable objects with two maps from R to X that form an equivalence relation on X. The sheaf quotient of X by R always exists as a sheaf, and in the category of sheaves the relation is always realised by a quotient. In C, however, the sheaf quotient may fail to be representable, so one cannot assume it is an object of C. The model case is a finite étale Galois cover X → Y with a finite group acting on X, where R is the graph of the action and Y is the quotient. Here the projection is well behaved and R is the fibre product of X with itself over Y. The goal is to decide, for an arbitrary such relation in C, whether its sheaf quotient belongs to C and whether R is then the fibre product of X with itself over that quotient, with a projection of the right kind. A notion P of maps is needed that identifies exactly which projections guarantee this. The notion P must survive the fibre product and composition constructions used in the argument, must include all isomorphisms, and must be checkable locally on the target. Without a suitable notion P, the criterion for representability in C remains unstated, and each situation must be treated by hand.",
+ "forbidden_terms": [
+  "covering",
+  "couvrant",
+  "effective epimorphism",
+  "épimorphisme effectif",
+  "local on target",
+  "base change",
+  "(eT)"
+ ],
+ "reference": "A family M of morphisms in C satisfies the conditions (a) to (eT) when: (a) M is stable under base change; (b) the composite of two morphisms in M lies in M; (c) M contains all isomorphisms; (d) every morphism in M is a covering for T; and (eT) a morphism of C lies in M whenever its pullback along some covering of its target lies in M.",
+ "examples": [
+  "The identity morphism of any scheme, which is an isomorphism and lies in the class.",
+  "A finite étale surjective morphism of schemes, as in a finite étale Galois cover, for the étale topology.",
+  "A faithfully flat quasi-compact morphism of schemes, for the fpqc topology.",
+  "A surjective étale morphism of schemes, for the étale topology."
+ ],
+ "nonexamples": [
+  "The closed immersion of a point into the affine line, which is not surjective and so is not covering.",
+  "The open immersion of the punctured affine line into the affine line, which misses the origin.",
+  "The blow-up of the affine plane at the origin, which is proper and surjective but not flat."
+ ],
+ "old_notion": "A fixed class of faithfully flat quasi-compact morphisms, tied to the fpqc topology alone.",
+ "leak": []
+}

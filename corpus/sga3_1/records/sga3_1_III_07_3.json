@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_III_07#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~2",
+ "page": 162,
+ "term": "obstruction c(X, Y, f)",
+ "move": "Replace a yes-or-no condition that holds to lower order by the linear element that measures its failure at the next order.",
+ "guiding_question": "If my desired property holds approximately, what exact object records the residual error, and in what linear space does it live?",
+ "situation": "Consider a scheme X over a base, a closed subscheme Y of X, and a flat deformation setting in which one works with artinian or nilpotent thickenings of a base T_0 inside T. Given a morphism f from a thickening T to X whose reduction modulo a nilpotent ideal J already lands in Y_J, one would like to know whether f lands in Y itself. Over dual numbers the picture is concrete: if Y is cut out by equations g_i = 0 and f satisfies them only up to the nilpotent ideal, then the values g_i(f) are not zero but are small, linear in the deviation, and determined by the first-order behaviour of f along its reduction. So the question is one of approximate satisfaction. Any useful answer must measure a residual, not merely decide membership. What is missing is a notion P that assigns to such a morphism, relative to Y and to the ideal J, a canonical object recording exactly how far f is from factoring through Y, with values in a module where it can be added, composed and compared. Without such a notion, flat lifts of a subgroup can only be compared to one another, and their stability under the group law cannot be tested as a vanishing condition.",
+ "forbidden_terms": [
+  "obstruction",
+  "obstruction class",
+  "obstructions",
+  "c(X, Y, f)",
+  "Hom",
+  "factorises",
+  "factorizes",
+  "factors through"
+ ],
+ "reference": "Let f: T → X be an S-morphism such that the reduction f_J: T_J → X_J factors through the closed subscheme Y_J. The obstruction c(X, Y, f) is the element of Hom_{O_{T_0}}(f_0^*(N_{Y/X} ⊗ O_{Y_0}), J ⊗ O_T) obtained by measuring the failure of f to factor through Y; it vanishes if and only if f factors through Y.",
+ "examples": [
+  "A morphism f from a first-order thickening of a point whose reduction lies in Y and whose equations vanish modulo the square-zero ideal, so the obstruction is the linear form g_i(f)/ε.",
+  "The trivial case where Y = X, for which the conormal module is zero and the obstruction vanishes for every f.",
+  "A point of a smooth Y inside a smooth X, lifted to a thickening T with the lift landing in Y, giving zero obstruction.",
+  "A morphism through Y_J that is already a factorisation through Y over T, so its obstruction is zero by definition."
+ ],
+ "nonexamples": [
+  "A morphism over T whose reduction misses Y_J entirely, which does not satisfy the hypothesis and so has no defined obstruction.",
+  "A morphism f whose values g_i(f) are nonzero but not in J ⊗ O_T, so that they do not define an element of the required Hom group.",
+  "Two flat lifts of Y compared through their deviation d(Y, Y'), which measures a difference of subschemes and not the failure of one morphism to land in one lift."
+ ],
+ "old_notion": "Mere factorisation through Y, a yes-or-no property that cannot be added, composed or placed in a cohomology class.",
+ "leak": []
+}

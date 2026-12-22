@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_39#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 571,
+ "term": "k-schéma en groupes de type multiplicatif",
+ "move": "Define a class by becoming a standard model after a cover.",
+ "guiding_question": "Which objects become a standard model after a suitable change of base?",
+ "situation": "Let k be a field and consider affine commutative group schemes over k. A well-understood family consists of groups whose representations split into one-dimensional pieces indexed by a finitely generated abelian group of characters. The model example is the full multiplicative group together with the groups of n-th roots of unity, where the character group determines the structure completely. The aim is to classify a wider class of such groups by an arithmetic invariant, namely an étale formal dual attached to their character data. The difficulty is that some groups in question do not have the standard form over k itself, so any criterion must survive passage to a suitable extension. One wants a notion P, checkable locally on some covering object, that singles out exactly the groups for which this classification holds and includes every group that becomes standard after such an enlargement. It is not yet known which uniform local condition captures this, nor whether it is stable under base change and descent.",
+ "forbidden_terms": [
+  "multiplicative type",
+  "type multiplicatif",
+  "multiplicative-type",
+  "diagonalizable",
+  "diagonalisable",
+  "faithfully flat",
+  "fidèlement plat"
+ ],
+ "reference": "A k-group scheme H is of multiplicative type if there exists a faithfully flat quasi-compact k-scheme S such that the base change H_S is diagonalizable. Equivalently, H is of multiplicative type if it becomes diagonalizable after extension to some field K containing k.",
+ "examples": [
+  "G_m over k, the split one-dimensional torus.",
+  "μ_n = Spec k[x]/(x^n − 1) for any integer n ≥ 1, as a diagonalizable group.",
+  "The norm-one torus R^1_{L/k} G_m for a separable quadratic extension L/k, which is non-split over k but splits over L.",
+  "G_m^r, a split torus of rank r, as a product of split tori."
+ ],
+ "nonexamples": [
+  "G_a, the additive group, which is unipotent and never becomes diagonalizable after any base change.",
+  "The constant group Z/p over a field of characteristic p, which is étale but has trivial character group.",
+  "α_p in characteristic p, an infinitesimal unipotent group scheme."
+ ],
+ "old_notion": "A diagonalizable group over k, which requires the standard split form to already hold over k itself without any base change.",
+ "leak": []
+}

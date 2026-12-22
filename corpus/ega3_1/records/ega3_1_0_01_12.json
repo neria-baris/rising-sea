@@ -1,0 +1,32 @@
+{
+ "id": "ega3_1_0_01#12",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 8,
+ "term": "partie constructible",
+ "move": "Close the basic pieces under the operations actually performed, keeping finiteness, and then derive a normal form.",
+ "guiding_question": "What is the smallest class of 'finitely describable' sets that survives every operation my proofs apply?",
+ "situation": "Let A^2 be the affine plane over an algebraically closed field, and consider the morphism f: A^2 to A^2 given by (x,y) to (x,xy). Its image is the open set where x is nonzero, together with the origin. This image is neither open, nor closed, nor locally closed, yet it is built from simple pieces of the plane. One wants a class of subsets of a space that contains loci defined by properties of points and images of morphisms, so that openness and semicontinuity arguments can be run on them, as they are for images of morphisms of schemes. The class should be closed under the operations one actually performs on loci, and it should be small enough that membership can be checked by hand. The familiar families of open, closed and locally closed sets fail: they do not survive taking complements, finite unions or images. Over noetherian spaces, one expects that a set in the class is open exactly when, for each irreducible closed set it meets, it contains a nonempty open part of that set, but no family with this property has been identified. What is missing is a notion P that captures these loci and reduces openness to a checkable condition.",
+ "forbidden_terms": [
+  "constructible",
+  "partie constructible",
+  "constructible set",
+  "retrocompact",
+  "constructibility"
+ ],
+ "reference": "A subset of a topological space X is constructible if it belongs to the smallest family S of subsets of X that contains all retrocompact open subsets of X and is stable under finite intersections and complements. Equivalently, it is the smallest Boolean subalgebra of the power set of X containing every retrocompact open set. On a noetherian space every open set is retrocompact, so the constructible sets there are the finite unions of locally closed sets.",
+ "examples": [
+  "The open set {x != 0} in A^2, which is retrocompact because A^2 is noetherian.",
+  "The origin {0} in A^2, the complement of the open set A^2 minus {0}.",
+  "The image of (x,y) to (x,xy) in A^2, namely {x != 0} together with the origin.",
+  "A finite union of locally closed subsets of A^2, such as a line minus a point together with a separate closed point."
+ ],
+ "nonexamples": [
+  "An infinite set of closed points of A^1 over C whose complement is also infinite, such as the integers embedded in C; it is not a finite union of locally closed sets.",
+  "A subset of A^1 that is infinite and coinfinite but not cofinite, such as the even integers together with the points of a countable set chosen so that neither it nor its complement is finite.",
+  "The open unit disk in C with the Euclidean topology: it is open but not retrocompact, and it is not produced from retrocompact opens by the allowed operations."
+ ],
+ "old_notion": "Open, closed and locally closed sets; Chevalley's notion of a constructible set, which for noetherian spaces is a finite union of locally closed sets.",
+ "leak": []
+}

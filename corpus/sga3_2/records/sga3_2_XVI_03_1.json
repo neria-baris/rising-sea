@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XVI_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVI",
+ "page": 341,
+ "term": "groupe réductif (S-préschéma en groupes)",
+ "move": "Combine stable fibre geometry with the relative geometric conditions needed to apply the structural theorem uniformly.",
+ "guiding_question": "Which additional relative conditions turn a well-behaved fibre type into a class of families that admits an openness and rigidity theory?",
+ "situation": "Consider a base scheme S and a family of group objects G over S, each with fibres G_s over points s of S. In the classical case of GL_n, the fibres are connected linear groups with trivial unipotent parts, and their maximal tori and finite Weyl groups give a structural model for how they behave. The research aim is to prove that the locus of good fibrewise behaviour in such families is open in S, and to obtain this openness even when global properties of G over S are not yet known, by reading everything off the special fibre. The difficulty is that good behaviour of individual fibres does not propagate automatically. A family may have well-behaved fibres at one point and degenerate fibres nearby, as in the jump from G_m to G_a in a degenerating family. To build a rigidity theory for finite normal subgroups and an immersion criterion, one needs a notion P imposed on the whole family, strong enough to control how tori and centralizers spread across S, yet expressible relative to the base. Identify what notion P is.",
+ "forbidden_terms": [
+  "réductif",
+  "réductive",
+  "reductive",
+  "reductive group",
+  "smooth",
+  "affine",
+  "semi-simple"
+ ],
+ "reference": "A group prescheme G over S is reductive if it is smooth and affine over S and each of its fibres over points of S is a reductive group. Equivalently, the fibres G_s over all points s of S are reductive groups, which together with smoothness and affineness over S forces the good fibrewise behaviour to hold uniformly over the base.",
+ "examples": [
+  "GL_{n,S} over any base S, for n at least 1.",
+  "A split torus G_m^r over S, with trivial unipotent part on every fibre.",
+  "SL_{n,S} over S, whose fibres are simply connected semi-simple groups.",
+  "PGL_{n,S} over S, the quotient of GL_{n,S} by its centre, with reductive fibres."
+ ],
+ "nonexamples": [
+  "G_a over S: smooth and affine, but its fibres are unipotent rather than reductive.",
+  "A smooth affine family over A^1 with fibre G_m at each t not equal to 0 and fibre G_a at t = 0, since one fibre is not reductive.",
+  "An elliptic curve E viewed as a group over S: smooth and with connected fibres, but not affine over S."
+ ],
+ "old_notion": "",
+ "leak": []
+}

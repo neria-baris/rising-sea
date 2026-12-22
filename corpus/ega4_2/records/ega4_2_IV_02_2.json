@@ -1,0 +1,31 @@
+{
+ "id": "ega4_2_IV_02#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 11,
+ "term": "morphisme quasi-plat",
+ "move": "Replace a condition on a canonical object by the existence of a sufficiently pervasive witness.",
+ "guiding_question": "Can a global consequence follow from a witness that reaches every point?",
+ "situation": "Let f: X -> Y be a morphism of schemes. In the model case, the structure sheaf of X, viewed as a module over Y, has a property P that forces f to be universally open, so the topology of f is governed by algebra. The aim is to extend these topological consequences to a wider class of morphisms, for which the structure sheaf itself need not carry property P. Requiring P of the structure sheaf is stronger than the topology demands, so it is too restrictive. A plausible route is to replace the structure sheaf with an auxiliary sheaf of finite type on X that is spread across the whole space, and to ask whether P on that sheaf still yields openness. What is missing is a notion P for sheaves that can be checked on such an auxiliary object instead of on O_X, together with a proof that, for locally finitely presented morphisms, the resulting condition gives universal openness. One must also decide whether the condition is strong enough to produce a global consequence from an auxiliary sheaf that reaches every point of X.",
+ "forbidden_terms": [
+  "quasi-flat",
+  "quasi-plat",
+  "flat",
+  "plat",
+  "flatness",
+  "support"
+ ],
+ "reference": "A morphism f: X -> Y of schemes is quasi-flat if there exists a quasi-coherent O_X-module F of finite type, flat over Y via f, whose support equals X. The module F need not be the structure sheaf O_X itself; it only has to be flat over Y and to meet every point of X.",
+ "examples": [
+  "Finite free ring map A -> B, giving Spec B -> Spec A, with F the structure sheaf of Spec B.",
+  "Identity morphism X -> X of any scheme, with F the structure sheaf.",
+  "Projection A^n_k -> Spec k for a field k, with F the structure sheaf."
+ ],
+ "nonexamples": [
+  "Closed immersion Spec k -> Spec k[x]: a sheaf flat over k[x] and killed by x is zero, so its support is empty.",
+  "Closed immersion Spec k[x]/(x^2) -> Spec k[x]: the same torsion argument leaves no flat sheaf with full support."
+ ],
+ "old_notion": "Flatness of the structure sheaf O_X over Y, which asks the canonical sheaf itself to be flat.",
+ "leak": []
+}

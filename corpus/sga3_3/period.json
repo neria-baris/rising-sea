@@ -1,0 +1,233 @@
+{
+ "dates": [
+  {
+   "item": "Seminar: SGA 3, 'Schémas en groupes', Séminaire de Géométrie Algébrique du Bois Marie, IHÉS, 1962–64, directed by M. Demazure and A. Grothendieck. Exposés XIX–XXVI (the theory of reductive group schemes over an arbitrary base) were written by Demazure and correspond roughly to the 1963–64 part of the seminar.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Parallel development: Demazure's thesis, 'Schémas en groupes réductifs', Bull. Soc. Math. France 93 (1965), 369–413. It announces the main results: splitting étale-locally, the isomorphism, existence and uniqueness theorems over arbitrary bases, and the Dyn(G) and Aut scheme.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "First publication: Springer Lecture Notes in Math. 151, 152, 153 (1970). This text is vol. III, LNM 153, containing Exp. XIX–XXVI.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Revised edition by P. Gille and P. Polo: SMF Documents Mathématiques 8 (2011). The 'N.D.E.' notes (notes des éditeurs) and the post-1970 references ([Ch05], [TO70], [De80], [Ta83], [Lu09], [BT84], [Ja87], [Sp98], etc.) date from this edition, not from 1962–64.",
+   "source": "cited (N.D.E. notes, bibliography footnotes such as 'références additionnelles citées dans cet Exposé')"
+  },
+  {
+   "item": "Original 1964-era references that can be identified in the bibliographies: the Séminaire Chevalley 1956–58 [Bible]; Chevalley's Tôhoku paper 1955; Bourbaki Lie Ch. I (1960); Chevalley, Théorie des groupes de Lie II (1951); Dieudonné's 1957 hyperalgebras paper; Borel–Tits 1965 [BT65] in Exp. XXVI. Bourbaki Lie IV–VI (1968), Serre, Cohomologie galoisienne (1964) and Demazure–Gabriel (1970) appear as cross-references that may stem from the 1970 printing.",
+   "source": "cited"
+  }
+ ],
+ "available": [
+  {
+   "item": "Chevalley's classification of semisimple algebraic groups over an algebraically closed field ('Bible', Séminaire Chevalley 1956–58, with Cartier, Grothendieck, Lazard). It provides Borel subgroups, maximal tori, the density theorem, connectedness of centralizers of tori, the radical and unipotent radical, the isomorphism and existence theorems over k = k̄, and the observation that the classification is independent of the characteristic. Exp. XIX §1 says all results of the Bible extend verbatim to reductive groups. This is the fibrewise input that the whole text 'spreads out' over a base S.",
+   "source": "cited ([Bible], [Ch05])"
+  },
+  {
+   "item": "Chevalley, 'Sur certains groupes simples' (Tôhoku 1955). It gives the Chevalley basis, integral structure constants, and groups of Lie type over arbitrary fields built from exp(tX_α). This is the template for the elements wα(X) = exp(X)exp(−X⁻¹)exp(X), for the formula (F), and for épinglages (pinnings).",
+   "source": "cited ([Tô55])"
+  },
+  {
+   "item": "Chevalley's construction of semisimple group schemes over Z (Séminaire Bourbaki 219, 1961, 'Certains schémas de groupes semi-simples'). This is the existence of 'Chevalley groups' over Z that Exp. XXV re-proves and that Exp. XXIII 'Systèmes de Chevalley' formalizes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Earlier exposés of SGA 3, used throughout:\n- VI_A, VI_B: generalities on group schemes, quotients, smoothness, connected components.\n- VIII–X: diagonalizable groups, Cartier duality Aut(T) ≅ Aut(M)_S, rigidity and isotriviality of tori.\n- XI: representability and smoothness of Centr_G(Q) and Norm_G(Q), the Weyl group scheme.\n- XII–XVI: Cartan subgroups, generic regularity, the 'big cell'.\n- XVII: unipotent groups.\n- XVIII: Weil's theorem extending a generic homomorphism (XVIII 2.3, used in XXII 4.1.11, XXIII, XXIV) and constructing a group from a group germ (XVIII 3.7, used in XXV).",
+   "source": "cited (references 'Exp. VIII 1.5', 'Exp. XI 6.11', 'Exp. XI 2.4', 'VI_B 5.6.1', N.D.E. on XVIII 2.3 and 3.7)"
+  },
+  {
+   "item": "EGA I–IV, notably EGA II 6.7.1 (finite morphisms) and EGA IV_2 2.7.1 (fpqc descent of properties of morphisms). Also EGA IV §18 on henselian rings and étale neighbourhoods, which underlies the appendix XXIV §8 (cohomology of a smooth group over a henselian ring).",
+   "source": "cited (EGA II, EGA IV_2 explicitly); §18 period knowledge"
+  },
+  {
+   "item": "Grothendieck's descent theory and the functor-of-points method: representable functors, fpqc/fppf/étale topologies, torsors, twisted forms (FGA 1959–62, SGA 1 1960–61). Reductive groups are defined as functors, and the key theorems are representability statements: Aut_{S-gr}(G), Hom_{S-gr}(G,H), the scheme of Borels and parabolics.",
+   "source": "period knowledge (used throughout, e.g. 'localement pour la topologie étale', 'foncteur en O_S-modules qu'il représente')"
+  },
+  {
+   "item": "Non-abelian H¹ and Galois cohomology: classification of forms by H¹(S, Aut), Serre's Cohomologie galoisienne (1964), and the torsor/form dictionary. This is used for 'forme de G sur S', quasi-split groups, and the isotriviality of G-torsors.",
+   "source": "cited ([Se64]); later systematized by Giraud [Gi71] (cited, later)"
+  },
+  {
+   "item": "Bourbaki's theory of root systems, Weyl groups and Coxeter presentations. Exp. XXI rebuilds this as 'données radicielles' (root data with coroots, over Z, not over R). Bourbaki Lie IV–VI appeared only in 1968; in 1963–64 the material circulated via Bourbaki drafts, Serre's 1966 Lie algebra notes and Chevalley's seminar.",
+   "source": "cited ([BLie] IV–VI 1968, Ch. I 1960, VII–VIII 1975; [Se66]); circulation in drafts is period knowledge"
+  },
+  {
+   "item": "Bruhat decomposition and Tits' BN-pairs (Tits 1962–64). They underlie Exp. XXII 5 (Bruhat decomposition) and XXVI 4 (relative position of parabolics).",
+   "source": "period knowledge (Bruhat decomposition is indexed in the text)"
+  },
+  {
+   "item": "Borel–Tits, 'Groupes réductifs' (Publ. IHÉS 27, 1965): relative theory over a non-closed field (k-parabolics, k-split tori, relative root system). Exp. XXVI §6–7 ('donnée radicielle relative') transposes it to schemes.",
+   "source": "cited ([BT65], original reference of Exp. XXVI)"
+  },
+  {
+   "item": "Theory of algebraic groups over arbitrary fields by Borel (1956 Annals), Rosenlicht and Weil. This includes Borel's fixed point theorem, the conjugacy of Borel subgroups, and Lang's theorem (connected groups over finite fields have trivial H¹).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Dieudonné's hyperalgebras and Lie theory in characteristic p, used to control infinitesimal structure, the Frobenius endomorphisms F_n of SL_2 (Exp. XXIV 7.4), and inseparable isogenies.",
+   "source": "cited ([Di57])"
+  },
+  {
+   "item": "Kostant's Z-form of the enveloping algebra (1966) and Tits' constants de structure (1966): integral Chevalley bases and existence of split groups over Z. These appear in the bibliographies as complements to Exp. XXV.",
+   "source": "cited ([Ko66], [Ti66])"
+  },
+  {
+   "item": "Serre's 'Espaces fibrés algébriques' (Séminaire Chevalley 1958) and Grothendieck's 'Torsion homologique et sections rationnelles' (same seminar). They introduce isotrivial and locally isotrivial principal bundles, the background of XXIV §4 ('isotrivialité des groupes réductifs et des fibrés principaux').",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Henselian rings (Azumaya, Nagata, EGA IV §18): lifting of sections of smooth schemes and Hensel's lemma for torsors. These are used to prove that maximal tori exist étale-locally (XIX 6) and in the appendix XXIV 8.",
+   "source": "period knowledge (the appendix title is cited)"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Chevalley's discovery that the classification of semisimple groups over k̄ is characteristic-free, and that Chevalley groups are defined over Z, together called for a theory of reductive groups over Z, and then over an arbitrary base scheme. Expected outcome: a split reductive group is determined by its root datum, every root datum arises (XXIII uniqueness, XXV existence), and every reductive group is étale-locally split (XXII 2).",
+   "source": "cited (Bible, [Tô55]); program as stated in the table of contents"
+  },
+  {
+   "item": "Grothendieck's program to recast all algebraic group theory scheme-theoretically and functorially. The aim is to treat families of groups and forms over non-algebraically-closed or non-reduced bases uniformly, by representability (Aut_{S-gr}(G), Hom_{S-gr}(G,H), schemes of tori, Borels and parabolics) and by descent.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Classification of forms of reductive groups over arbitrary fields and rings: Galois cohomology H¹(k, Aut G), the Satake–Tits classification (Tits, Boulder 1965), quasi-split forms, and the Tits index. XXIV §3 (Dyn(G), quasi-split groups) and XXVI §7 (relative root datum) address this.",
+   "source": "period knowledge; partly cited ([BT65], [Se64])"
+  },
+  {
+   "item": "Arithmetic of algebraic groups: arithmetic subgroups, Tamagawa numbers (Weil 1959–61), strong approximation, reduction mod p of groups over Q. All of these need integral models and smooth reductive group schemes over Z or Z[1/N].",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Principal bundles under reductive groups over a base, in particular their local triviality (isotriviality, XXIV §4). This was needed for the étale cohomology being built at the same time (SGA 4, 1963–64) and for moduli of bundles. Serre's question of which bundles are locally trivial for the Zariski topology belongs here (Serre–Grothendieck conjecture).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Families of groups arising in moduli theory, for example automorphism groups of polarized abelian schemes and group schemes of level structures. Here fibres can change, and one needs openness and closedness of the locus where a fibre is reductive or of a given type (XXII 2.8).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Finite groups of Lie type: twisted and untwisted Chevalley groups and Steinberg's generators and relations. These motivate presentations of G(S) by the U_α(S) (XXII 5, XXIII 2) and the extended Weyl group (XXIII 6, Tits).",
+   "source": "cited ([St62], [St67], [Ti66]); period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Compact Lie groups and complex semisimple Lie algebras versus algebraic groups. The Killing–Cartan–Weyl classification by root systems, the Weyl group as N(T)/T, and Weyl's character theory all carry over to algebraic groups. Chevalley's insight that the classification survives in characteristic p made 'root datum' (lattice + roots + coroots) the right invariant rather than 'root system'. In the topological setting, compact connected Lie groups are classified by root data up to isomorphism.",
+   "source": "period knowledge (Chevalley 1951 cited; Bourbaki cited)"
+  },
+  {
+   "item": "Fibre bundles in topology versus torsors and forms in algebraic geometry: locally trivial bundles correspond to étale-locally trivial torsors, structure group reduction to non-abelian H¹, and the classifying space BG to the classification of twisted forms. A reductive S-group is a 'bundle of groups' with structure group Aut(G_0), and the épinglage plays the role of a local trivialization.",
+   "source": "period knowledge (used implicitly: 'fibré principal homogène localement trivial', isotriviality)"
+  },
+  {
+   "item": "Rigidity and discreteness. Combinatorial invariants (type, root datum) are locally constant on S because tori and diagonalizable groups are rigid, just as in topology discrete invariants of a continuous family are locally constant. Compare 'the type of G at s is locally constant' (XXII 2.8) and the semicontinuity of w(s) (XIX).",
+   "source": "period knowledge (results cited in the text)"
+  },
+  {
+   "item": "Splitting fields versus étale-local splitting. A group over k splits after a finite separable extension, and a reductive S-group splits étale-locally on S. The analogy 'Galois extension ↔ étale cover' comes from Grothendieck's Galois theory in SGA 1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lie algebra and exponential as a substitute for the Lie correspondence. One cannot exponentiate in characteristic p in general, but on root spaces g_α (vector bundles W(g_α)) there is a canonical isomorphism exp: W(g_α) → U_α. This replaces the Lie correspondence by 'vector group schemes' (Exp. XIX 4, XX 1).",
+   "source": "period knowledge (exp in text)"
+  },
+  {
+   "item": "Number fields versus function fields, and fields versus rings: classical results over fields (Borel–Tits) are expected to hold over local rings or arbitrary bases. Henselian local rings behave like fields for lifting problems (appendix XXIV 8).",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Langlands dual group and geometric Satake (Langlands 1967–70; Lusztig 1983; Ginzburg; Mirković–Vilonen 2007).",
+   "appeared": "1967–2007",
+   "reveals": "The root datum symmetric in roots and coroots (XXI 'donnée radicielle duale') is not just bookkeeping. Exchanging (M, R) and (M*, R*) produces the dual group, and the integral lattice data (not only the root system) control center, fundamental group and isogenies. This explains why Demazure insists on coroots α* and on lattices over Z. Tool: when classifying, look for the self-dual combinatorial datum that remembers both a structure and its dual."
+  },
+  {
+   "item": "Moduli stack of reductive groups / torsors under Out (stacky reformulation of XXIV).",
+   "appeared": "implicit in Giraud 1971; standard in later work (e.g. Conrad 2014)",
+   "reveals": "The exact sequence 1 → G_ad → Aut(G) → Out(G) → 1, with Out(G) the constant (or twisted) group of automorphisms of the pinned root datum, says: the stack of reductive groups of type R is the classifying stack B Aut(G_0). Pinnings (épinglages) are exactly the rigidification that splits this sequence. Tool: when objects have automorphisms, find extra structure that kills the 'inner' part. That is the reason épinglages and quasi-épinglages are defined."
+  },
+  {
+   "item": "Conrad, 'Reductive group schemes' (Luminy SGA 3 summer school 2011, publ. 2014), and the dynamic method of Conrad–Gabber–Prasad (Pseudo-reductive groups, 2010/2015).",
+   "appeared": "2010–2014",
+   "reveals": "Parabolics, unipotent radicals and root groups can be defined intrinsically from a cocharacter λ: G_m → G as attracting loci P_G(λ), U_G(λ), without choosing tori or roots. This explains why the parabolic subgroups of XXVI are exactly 'subgroups of type (R)' and why smoothness plus fibrewise reductivity is the right definition: over imperfect fields pseudo-reductive groups show what fails. Tool: define substructures as limits under a G_m-action (Białynicki-Birula style)."
+  },
+  {
+   "item": "Bruhat–Tits theory of parahoric group schemes ([BT84], cited by editors), and integral models in general.",
+   "appeared": "1972–1984",
+   "reveals": "SGA 3 treats only the reductive (fibrewise reductive, smooth affine) case. Bruhat–Tits shows that the right integral models over a DVR are often non-reductive smooth models attached to facets of the building. This clarifies why 'reductive over S' is a strong, rigid condition: deformation-theoretically unobstructed, and étale-locally constant. Tool: relax a fibrewise condition at special fibres to get a richer, building-indexed family of models."
+  },
+  {
+   "item": "Grothendieck–Serre conjecture and torsors over regular rings (Nisnevich 1984, Fedorov–Panin 2015, Česnavičius 2022 survey).",
+   "appeared": "1958–2022",
+   "reveals": "This continues XXIV §4 (isotriviality) and appendix §8 (henselian rings). Torsors under reductive groups over regular local rings that are trivial generically are trivial. It shows that the étale-local splitting proved in SGA 3 is the 'cheap half' of a deeper Zariski-local phenomenon. Tool: separate étale-local statements (descent plus combinatorics) from Zariski-local ones (purity, geometry)."
+  },
+  {
+   "item": "Moduli of G-bundles Bun_G, affine Grassmannians, and the geometric Langlands program (Beilinson–Drinfeld 1990s).",
+   "appeared": "1990s onward",
+   "reveals": "Representability of Aut, Hom, and the scheme of Borels and parabolics (G/P projective and smooth) over arbitrary bases is exactly what makes Bun_G, flag varieties in families, and loop groups LG over arbitrary rings work. This shows the payoff of working over non-noetherian, non-reduced bases. Tool: prove the theory over arbitrary bases so that functors of points of moduli problems stay inside the theory."
+  },
+  {
+   "item": "Perfectoid and condensed geometry: B_dR^+-affine Grassmannians, local Shimura varieties, Fargues–Scholze classification of G-bundles on the Fargues–Fontaine curve (Scholze–Weinstein 2020, Fargues–Scholze 2021).",
+   "appeared": "2017–2021",
+   "reveals": "Reductive group schemes over huge non-noetherian rings (W(R^+) for perfectoid R, B_dR^+) are needed, and SGA 3's arbitrary-base theory applies verbatim. The Kottwitz set B(G) and the isocrystal classification rest on the root-datum combinatorics of XXI–XXII. Tool: definitions built from fibrewise conditions plus smoothness are robust under base change to any ring."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Lurie, 'Elliptic cohomology' series and DAG; spectral reductive groups via Chevalley groups over the sphere spectrum, discussed by various authors).",
+   "appeared": "2010s",
+   "reveals": "Because split reductive groups are determined by combinatorial data (root datum) and are defined over Z, they can be extended over 'brave new' bases where the combinatorics survives. This shows that the existence and uniqueness theorems are essentially statements about a combinatorial classifying object. Tool: when a structure is rigid and classified by discrete data, expect it to extend to derived or spectral bases."
+  },
+  {
+   "item": "Tannakian and hyperalgebraic reconstructions (Takeuchi 1975, 1983; Jantzen 1987; Lusztig 2009 Z-forms of coordinate rings; quantum groups).",
+   "appeared": "1975–2009",
+   "reveals": "There are proofs of the isomorphism and isogeny theorems purely via hyperalgebras or distribution algebras, and an integral coordinate ring determined by the root datum. These show that the Z-form of the coordinate ring is canonical, explaining why the existence theorem works over Z, and connect it to canonical bases. Tool: define integral objects through their distribution algebra or coordinate ring."
+  },
+  {
+   "item": "Tits' extended Weyl group and Coxeter-group viewpoint (Tits 1966, [Ti66] cited).",
+   "appeared": "1966",
+   "reveals": "The elements wα(X) = exp(X)exp(−X⁻¹)exp(X) lift Weyl reflections to N(T). Their relations, wα(X)² = α*(−1) and braid relations, give a canonical extension of W by T[2]. This explains the choices in XX 3 and XXIII 6 (Chevalley systems). Tool: after pinning, discrete symmetries lift canonically to 2-torsion extensions."
+  },
+  {
+   "item": "Buildings and spherical buildings over rings; Θ-stratifications and Harder–Narasimhan theory for G-bundles (Halpern-Leistner 2014+).",
+   "appeared": "1970s–2010s",
+   "reveals": "The scheme of parabolics of XXVI, its connected components indexed by types (Dyn(G)), and relative position (XXVI 4) form a 'building over S'. Parabolic reductions of G-bundles indexed by cocharacters underlie instability theory. Tool: types of parabolics form a finite étale scheme, which is the right invariant instead of a set."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "SGA 3, Exp. I–XVIII (Demazure, Gabriel, Grothendieck, Raynaud, Serre, 1962–64). Especially VI_A/VI_B (generalities, quotients), VIII–X (diagonalizable groups, tori, rigidity), XI (centralizers, normalizers, Weyl group scheme), XII–XVI (maximal tori, Cartan subgroups, regularity), XVII (unipotent groups), XVIII (Weil's theorem on generic homomorphisms and group germs).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I–IV (Grothendieck–Dieudonné, 1960–67).",
+   "source": "cited (EGA II 6.7.1, EGA IV_2 2.7.1)"
+  },
+  {
+   "item": "Séminaire Chevalley 1956–58, 'Classification des groupes de Lie algébriques' ('Bible'), with Grothendieck among the collaborators.",
+   "source": "cited ([Bible], [Ch05])"
+  },
+  {
+   "item": "SGA 1 (1960–61): descent theory, étale morphisms, fundamental group and Galois theory of étale covers.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA (Grothendieck, Séminaire Bourbaki talks 1957–62): descent, representability, Hilbert and Picard schemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Torsion homologique et sections rationnelles' and Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958, Anneaux de Chow). These provide principal bundles, isotriviality and special groups.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Demazure, 'Schémas en groupes réductifs', Bull. SMF 93 (1965), the thesis version of these exposés. Also Demazure–Gabriel, 'Groupes algébriques' I (1970), the functorial textbook companion.",
+   "source": "period knowledge (thesis); cited ([DG70])"
+  },
+  {
+   "item": "Giraud, 'Cohomologie non abélienne' (1971), Grothendieck school. It systematizes the gerbes and non-abelian H¹ used informally in XXIV.",
+   "source": "cited ([Gi71]), later than the seminar"
+  }
+ ]
+}

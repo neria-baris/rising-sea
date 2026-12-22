@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_21#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 423,
+ "term": "sous-module G-stable",
+ "move": "Require the structure map to restrict to the chosen subobject.",
+ "guiding_question": "When does an ambient operation restrict to a smaller object?",
+ "situation": "Let S be a base scheme and G a flat affine group scheme over S acting on a quasi-coherent O_S-module E, with the action recorded as a map from E into the pullback of the module of functions on G. Over a field, the familiar case is a linear representation of a group: one can ask which subspaces behave well with respect to every group element, and such subspaces form a rich family. In the relative setting, the natural goal is to take a given coherent submodule of E and enlarge it to a coherent piece of E that still carries the group action, so that the enlarged piece is again an object of the same kind as E. The difficulty is that an arbitrary coherent submodule need not inherit the action at all. The structure map may not respect it, so the restricted data does not define an action on the submodule, and coherence alone does not control this. One is trying to prove a placement result: every coherent submodule of E should sit inside a coherent piece with a notion P, and the construction must be functorial enough to produce such pieces under flatness hypotheses. What is missing is a criterion that identifies which submodules of E admit the induced structure, expressed purely in terms of how the action on E interacts with the submodule. Call this missing criterion a notion P, and determine which submodules have it.",
+ "forbidden_terms": [
+  "G-stable",
+  "stable",
+  "G-stable submodule",
+  "sous-module G-stable",
+  "sous-module stable",
+  "invariant",
+  "coaction"
+ ],
+ "reference": "Let G be a flat affine group scheme over S with structure map f: G -> S, and let E be a G-O_S-module with coaction delta: E -> f*f*(E). A sub-O_S-module E0 of E is G-stable when the restriction of delta to E0 factors through the subsheaf f*f*(E0) of f*f*(E), so that E0 becomes a G-O_S-module under the induced coaction. Because G is flat, f*f*(E0) embeds in f*f*(E), so the factorization condition is a genuine condition on E0.",
+ "examples": [
+  "The zero submodule of any G-O_S-module E, whose restriction of the coaction is trivially zero.",
+  "Any sub-O_S-module of a G-O_S-module on which G acts trivially, since the coaction then lands in the image of the submodule.",
+  "A subspace of a linear representation of a finite group over a field that is carried into itself by every group element.",
+  "The whole module E, which is trivially a submodule of itself and inherits the coaction."
+ ],
+ "nonexamples": [
+  "The line spanned by (1,0) inside the standard two-dimensional representation of Z/2 over a field, where the swap sends it to the line spanned by (0,1).",
+  "A rank-one sublattice of Z_p^2 under an order-p automorphism that moves its generator to a different lattice point, so the coaction does not factor through the corresponding submodule."
+ ],
+ "old_notion": "",
+ "leak": []
+}

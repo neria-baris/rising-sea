@@ -1,0 +1,32 @@
+{
+ "id": "sga2_XIV_05#6",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIV~1",
+ "page": 206,
+ "term": "profondeur géométrique de A",
+ "move": "Define a computable surrogate from a presentation (size of an ambient good object minus the number of relations), prove it independent of the presentation, and use it to bound the hard invariant.",
+ "guiding_question": "If my invariant is hard to compute, what lower bound can I read from a presentation by good objects and relations, and is that bound independent of the presentation?",
+ "situation": "The étale depth of a local noetherian ring A is defined through the vanishing of étale local cohomology, so it has no direct algebraic test in terms of sequences. Regular rings have large étale depth, by purity. Local Lefschetz theory shows that cutting by one equation lowers the étale depth bound by at most one, because the complement of a hypersurface is affine. The model case is a hypersurface or complete intersection singularity cut out by q equations in a regular germ of dimension d. Its link is highly connected, and one expects a bound of d − q. The aim is to attach to a local ring a number, computable from some description of it, that is a lower bound for étale depth at the points of an open set U, so that the depth hypotheses of the main theorem can be verified in concrete cases. What is missing is a notion P attached to A that is known for good objects, behaves well under the elementary construction steps, and whose value can be compared with étale depth through the Lefschetz result.",
+ "forbidden_terms": [
+  "geometric depth",
+  "profondeur géométrique",
+  "géométrique",
+  "geometric invariant",
+  "dim B − q"
+ ],
+ "reference": "For a local noetherian ring A, let gprof(A) be the supremum of dim B − q over all presentations A ≅ B/(f_1,…,f_q), where B is a regular local noetherian ring and f_1,…,f_q ∈ B generate the kernel of B → A. The supremum is taken over all such presentations, with q the number of generators used.",
+ "examples": [
+  "A regular local ring of dimension n: take B = A and q = 0, giving the value n.",
+  "k[[x,y,z]]/(xy − z^2): a hypersurface singularity, one equation in a 3-dimensional regular germ, value 2 = dim A.",
+  "A complete intersection of dimension n cut out by q equations in a regular germ of dimension n + q, so the value is n = dim A.",
+  "The localization at the origin of a complete intersection cone over a smooth plane cubic: three-variable hypersurface, value 2 = dim A."
+ ],
+ "nonexamples": [
+  "The cone over the twisted cubic, k[[x,y,z,w]] modulo the 2×2 minors of [[x,y,z],[y,z,w]]: three equations in dimension 4 give 1, strictly below dim A = 2.",
+  "A nonlocal ring such as k[x]/(x) × k[y]/(y): there is no local presentation to take a supremum over.",
+  "The localization of k[x_1,x_2,…] at the ideal (x_1,x_2,…): local but not noetherian, so the presentation-based value is not available."
+ ],
+ "old_notion": "",
+ "leak": []
+}

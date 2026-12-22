@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_III_01#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~1",
+ "page": 112,
+ "term": "Y-foncteur (resp. Y-schéma, etc.)",
+ "move": "Extend relative notions from bases that are genuine objects to bases that are only presheaves, by working in the slice category over the presheaf.",
+ "guiding_question": "Is there a parameter my construction depends on that is not yet an object of my theory, and can I still do relative geometry or algebra over it?",
+ "situation": "Let X be a scheme and J a nilpotent ideal, so that for each ring T there is a set X+(T) of points of X modulo J. This assignment is a functor but in general not a scheme. For a morphism g_J between such reductions, the liftings of g_J form a family of groups indexed by the points of X+. One would like to describe the set of all liftings as a single fibre over the reduction. The model case is familiar: a scheme S with a structure morphism to a base scheme, where a group scheme acts on a fibre and its structure is studied. Here the base is the functor X+ rather than a scheme, and the group L_X lives over it. The goal is to state one isomorphism of such parametrised families that holds at once for every base, and to deduce the classical statement for each individual scheme. What is missing is a notion P that lets functors, schemes and group objects be considered together with a comparison map to a base that need not be a scheme. Without P, the statement is available only when the base is representable, and the parameter space X+ cannot be used as a base in the present framework.",
+ "forbidden_terms": [
+  "Y-functor",
+  "Y-foncteur",
+  "Y-scheme",
+  "Y-schéma",
+  "functor over Y",
+  "scheme over Y"
+ ],
+ "reference": "For a functor Y from schemes to sets, a Y-functor is a functor F together with a natural transformation F → Y. The analogous notions Y-scheme and so on are obtained by requiring such a natural transformation from a scheme, or from an object of another category of functors, to Y. When Y is the functor of points of a scheme, this recovers the earlier notion for schemes over that scheme.",
+ "examples": [
+  "A scheme X with a morphism X → Y, where Y is the functor of points of a scheme, viewed through Yoneda.",
+  "The product functor Y × F for any functor F, with projection to Y.",
+  "Spec R together with a ring homomorphism S → R, giving Spec R → Spec S when Y = Spec S.",
+  "The functor T ↦ Y(T) ⊔ Y(T) with the fold map to Y."
+ ],
+ "nonexamples": [
+  "A scheme Spec k of a field k with no morphism to Y, for instance when Y(k) is empty.",
+  "A scheme that maps only to a different base Y' with no compatible map to Y."
+ ],
+ "old_notion": "The Exposé I notion of an object over a scheme Y, which only covered representable Y.",
+ "leak": []
+}

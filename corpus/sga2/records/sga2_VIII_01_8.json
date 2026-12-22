@@ -1,0 +1,33 @@
+{
+ "id": "sga2_VIII_01#8",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_VIII",
+ "page": "81",
+ "term": "condition d)",
+ "move": "Rewrite the hypothesis in dual terms and transport it to the locus where the proof's main tool reads its input, creating an intermediate condition equivalent to the original.",
+ "guiding_question": "What would my main tool need to know, in its own variables, and can I prove that this requirement is equivalent to the hypothesis I want to state?",
+ "situation": "We work on an affine regular scheme X with a closed subset Y and a coherent sheaf F. The local cohomology sheaves H^i_Y(F) are to be shown coherent. Hypothesis a) controls the local cohomology of the stalks of F at points of an open set U, and the problem is to transfer this control to the sheaves Ext^q(F, O_X), whose supports S_q are coherent. A spectral sequence with terms Ext^p_Y(Ext^q(F, O_X), O_X) reduces the question to coherence of each term, and that coherence is tested at points of Y, where local rings carry an invariant measuring their size. A model case is X an affine space, F = O_Z with Z Cohen-Macaulay of codimension r, and Y a point of Z, where only Ext^r is nonzero. The goal is to find a notion P, stated pointwise on Y in terms of the degrees q and i and the supports S_q, that is equivalent to hypothesis a), implies coherence term by term, and yields a reduction to points where the invariant takes one fixed value. It is not yet known whether such a notion P can be formulated so that both directions go through. The proposed approach is to dualize hypothesis a), match the result against the coherence requirement on the E_2 terms, and check that the two conditions agree at a point realizing the minimal value and at a generizing point of U.",
+ "forbidden_terms": [
+  "condition d)",
+  "condition d",
+  "Krull dimension",
+  "dim O",
+  "q + i",
+  "dimension of local rings"
+ ],
+ "reference": "Let X be a regular scheme, Y a closed subset, U an open set, and Z_q = closure(S_q ∩ U) ∩ Y for each integer q, where S_q is the support of Ext^q(F, O_X). For a fixed index i, the condition requires that for every q in Z and every point y in Z_q, the sum q + i equals the Krull dimension of the local ring O_{X,y}.",
+ "examples": [
+  "X = Spec k[x,y] with Y the origin and F = O_X, with i = 2: the only nonempty Z_q is Z_0 = Y, and dim O_{X,0} = 2 = 0 + 2.",
+  "X = A^3, Y the origin, F = O_X, with i = 3: Z_0 = Y and dim O_{X,0} = 3 = 0 + 3.",
+  "X = A^3, Z a plane through the origin, Y the origin, F = O_Z, with i = 2: Ext^1(O_Z, O_X) is supported on Z, Z_1 = Y, and dim O_{X,0} = 3 = 1 + 2.",
+  "X = A^3, Z a line through the origin, Y the origin, F = O_Z, with i = 1: Ext^2(O_Z, O_X) is supported on Z, Z_2 = Y, and dim O_{X,0} = 3 = 2 + 1."
+ ],
+ "nonexamples": [
+  "X = A^3, Y a line through the origin, F = O_X: points of Y have local rings of different dimensions (3 at the origin, 2 at the generic point of Y), so no single i works.",
+  "X = A^3, Z a line through the origin, Y the origin, F = O_Z, with i = 0: 2 + 0 = 2 differs from dim O_{X,0} = 3.",
+  "X = A^2, Y the origin, F = O_X, with i = 1: Z_0 = Y and 0 + 1 = 1 differs from dim O_{X,0} = 2."
+ ],
+ "old_notion": "",
+ "leak": []
+}

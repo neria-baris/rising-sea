@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXI_04#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 93,
+ "term": "isogénie",
+ "move": "Restrict structural maps to those that are invertible rationally and measure their remaining integral discrepancy by a finite quotient.",
+ "guiding_question": "When two structures have the same rational geometry, how can I isolate and measure the finite differences in their integral realizations?",
+ "situation": "We study root data, each consisting of a character lattice together with a finite set of roots and coroots, and the semisimple groups they determine. Known example: the simply connected and adjoint root data of type A1 have the same rational root span and the same semisimple geometry. Their character lattices are nested, with the root lattice sitting inside the weight lattice with a quotient of order two. The aim is to decide, for an arbitrary morphism of root data between such objects, when it preserves the rational geometry while controlling the integral discrepancy between the two lattices. A second aim is to classify the extreme cases in which no nontrivial such morphism exists in one direction. What is missing is a notion P on morphisms of root data that holds for the example above, forces the rational root span to be carried isomorphically, and measures the residual discrepancy on the lattice level. Without P, one cannot state a duality between the discrepancies of two morphisms, nor characterize the adjoint and simply connected data through the absence of morphisms with property P.",
+ "forbidden_terms": [
+  "isogénie",
+  "isogeny",
+  "isogenous",
+  "finite cokernel",
+  "cokernel",
+  "injective map of lattices"
+ ],
+ "reference": "A morphism f : R′ → R of root data is an isogeny when its underlying lattice map f : M′ → M is injective and has finite cokernel. Equivalently, f is injective and becomes an isomorphism after tensoring with Q.",
+ "examples": [
+  "The identity morphism on any root datum.",
+  "Multiplication by n ≠ 0 on the character lattice Z of the one-dimensional torus with no roots, whose cokernel is Z/nZ.",
+  "The inclusion of the root lattice Zα into the weight lattice Zω for type A1, where α = 2ω and the cokernel is Z/2Z."
+ ],
+ "nonexamples": [
+  "The inclusion Z → Z² onto the first coordinate axis, which is injective but has infinite cokernel Z.",
+  "The zero map Z → Z, which has nonzero kernel and so is not injective.",
+  "The projection Z² → Z onto the first factor, which is surjective but has a nonzero kernel."
+ ],
+ "old_notion": "An isomorphism of root data, meaning a lattice isomorphism that carries roots to roots and coroots to coroots.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_IV_04#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 246,
+ "term": "topologie constructible",
+ "move": "Recognise that a family of subsets satisfies the axioms of a topology, and restate the lemmas about that family as compactness, openness and continuity.",
+ "guiding_question": "Do the closure properties I keep proving for a class of sets amount to a topology or another standard structure whose general theorems I could then use for free?",
+ "situation": "Let X be a preschema. One works with a family of subsets of X built from finite unions of locally closed pieces, together with their limits along filtered systems in either direction. Several facts about these families are already known. Morphisms of finite presentation send them to such families, and images of quasi-compact morphisms behave like closed sets. In the model case of the spectrum of the integers, each closed point is simultaneously open and closed once the right viewpoint is taken, and the generic point is a limit of the closed points. Working only with the Zariski topology, each finiteness or image statement about these families has to be proved separately, because the Zariski topology is not Hausdorff and does not make these families open or closed. The aim is to find one structure on X in which these facts become standard general topology: continuity of every morphism, closedness of quasi-compact morphisms, openness of finitely presented ones, and a characterisation of quasi-compactness and quasi-separatedness through compactness and Hausdorffness. What is missing is a notion P on X that makes this possible.",
+ "forbidden_terms": [
+  "constructible topology",
+  "topologie constructible",
+  "constructible",
+  "ind-constructible",
+  "pro-constructible",
+  "X^cons",
+  "cons"
+ ],
+ "reference": "For a preschema X, the constructible topology on X is the topology whose open sets are the ind-constructible subsets of X and whose closed sets are the pro-constructible subsets of X. The space X with this topology is written X^cons.",
+ "examples": [
+  "Spec of a field k: a single point, on which the topology is forced.",
+  "Spec of a finite product of fields: a finite discrete space.",
+  "Spec of a discrete valuation ring: a two-point space in which the closed point is both open and closed.",
+  "Spec of the integers: every closed point is both open and closed."
+ ],
+ "nonexamples": [
+  "Spec of a discrete valuation ring with its Zariski topology: the closed point is closed but not open.",
+  "The affine line over an algebraically closed field with its Zariski topology: closed points are not open.",
+  "Spec of the integers with its Zariski topology: the closed point (p) is closed but not open."
+ ],
+ "old_notion": "The Zariski topology on X, whose open sets are the open subsets of X; for noetherian X the new topology is strictly finer.",
+ "leak": []
+}

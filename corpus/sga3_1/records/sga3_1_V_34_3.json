@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_34#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 528,
+ "term": "k-algèbre de longueur finie",
+ "move": "Select finite test objects that detect completed structures.",
+ "guiding_question": "Which finite test objects recover a completed object?",
+ "situation": "Fix a commutative base ring k and consider complete topological k-algebras, which arise as limits of systems of simpler algebras. Algebras of bounded rank over a field are a good model: they are small, well-behaved modules, and one can detect properties of a general algebra by mapping it into them. The aim is a duality: to show that a class of such completed algebras is anti-equivalent to left-exact functors defined on a class of test objects. The obstacle is that when the base k is itself large, it need not be an admissible test object, so the standard argument that continuous maps detect everything breaks down. One needs a notion P of a complete k-algebra, satisfied by the small test objects, such that every complete algebra can be recovered from the test objects it admits. Which class of test objects should replace the bounded-rank algebras, and what property P makes the recovery work?",
+ "forbidden_terms": [
+  "profinite k-algebra",
+  "k-algèbre profinie",
+  "profinite",
+  "finite length",
+  "finite-length",
+  "longueur finie",
+  "de longueur finie",
+  "discrete"
+ ],
+ "reference": "A profinite k-algebra C is of finite length if its underlying k-module has finite length, meaning it admits a composition series of finite length as a k-module. In that case C is discrete as a topological space.",
+ "examples": [
+  "A finite-dimensional algebra over a field k, with the discrete topology.",
+  "Z/p^nZ viewed as a Z-algebra, with the discrete topology.",
+  "F_p[x]/(x^n) as an F_p-algebra, with the discrete topology.",
+  "Z/p^nZ viewed as a Z-algebra, with the discrete topology."
+ ],
+ "nonexamples": [
+  "Z_p, the p-adic integers, as a Z-algebra: profinite, but its underlying module has infinite length.",
+  "k[[t]] as a k-algebra: profinite, but infinite-dimensional as a k-module.",
+  "Z with the discrete topology: discrete, but not profinite because it is not compact."
+ ],
+ "old_notion": "Finite-dimensional algebras over a field: the classical test objects, but they do not exhaust the class needed here.",
+ "leak": []
+}

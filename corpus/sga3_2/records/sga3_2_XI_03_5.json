@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XI_03#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XI",
+ "page": 126,
+ "term": "foncteur F (sous-groupes de type multiplicatif de G lisse affine)",
+ "move": "Instead of parametrizing the orbit of a chosen example, define the functor of all subobjects of a rigid class in every base change and prove that it is representable.",
+ "guiding_question": "Can I replace 'all translates of the example I happen to have' by the space of all objects of this rigid kind, which exists even where no example is chosen?",
+ "situation": "Let G be a smooth affine group scheme over a base S. For each S-scheme T, consider the collection of subgroup schemes of G_T that are of the simplest linear kind: after a suitable base change, they become tori or finite groups of commuting semisimple elements inside GL_n. Over an algebraically closed field the model examples are clear. Tori in a linear group, and finite groups of commuting semisimple matrices, can be moved by conjugation, and the conjugates of one such subgroup H form a homogeneous variety G/N(H). The difficulty is that over a general base there need be no given subgroup to start from, the kinds of such subgroups can vary from point to point, and conjugacy classes need not form a single orbit. Moreover the collection of all such subgroups over all base changes is not of finite type, so the standard method of building a parameter space as a closed subscheme of a projective Hilbert scheme does not apply. One wants to show that the whole assignment T to the set of such subgroups of G_T is itself governed by one geometric object over S, and that this object is well behaved. What is missing is a notion P, expressing the rigidity of these subgroups under infinitesimal deformation, which would let the full collection be treated as a single scheme with good properties even where no particular subgroup has been chosen.",
+ "forbidden_terms": [
+  "multiplicative type",
+  "type multiplicatif",
+  "multiplicative",
+  "diagonalizable",
+  "representable",
+  "representability"
+ ],
+ "reference": "Let G be a smooth affine S-group scheme. For each S-scheme T, let F(T) be the set of subgroup schemes of G_T of multiplicative type. Then the functor F is representable by a smooth and separated S-scheme.",
+ "examples": [
+  "G_m^r over any base S: the split torus of rank r is of multiplicative type.",
+  "mu_n over S when n is invertible on S: the group of n-th roots of unity is of multiplicative type.",
+  "The trivial subgroup over any base S, which is of multiplicative type.",
+  "Over a field k, the group of diagonal matrices in GL_n(k) is a split torus, hence of multiplicative type."
+ ],
+ "nonexamples": [
+  "Z/pZ over F_p: a finite constant group of order p that is not of multiplicative type, since its characters do not form a diagonalizable structure in characteristic p.",
+  "alpha_p over F_p: an infinitesimal group scheme that is unipotent rather than of multiplicative type.",
+  "G_a over a field of characteristic p: a unipotent group that is not of multiplicative type."
+ ],
+ "old_notion": "The orbit G/N(H) of one chosen subgroup H, taken as a model for all subgroups of its kind, with each subgroup treated as a translate of that example.",
+ "leak": []
+}

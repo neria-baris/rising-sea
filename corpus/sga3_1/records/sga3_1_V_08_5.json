@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_08#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 321,
+ "term": "composante neutre",
+ "move": "Replace an unavailable open restriction by the limit of compatible neighbourhood restrictions, retaining the original local structure.",
+ "guiding_question": "When a canonical component is no longer open, can I recover it as a limit of tractable neighbourhoods with its original local structure?",
+ "situation": "A group scheme G over a field k is given, and one wants to attach to it a canonical closed subgroup scheme that captures the piece of G containing the identity section. For a group of finite type, this piece is open and closed, so it can be cut out directly by restricting to an open set. A model example is the orthogonal group of the plane over the reals: it has two pieces, and the one through the identity is the group of rotations. The difficulty appears for arbitrary group schemes, including affine or inverse-limit groups, where this piece need not be open and the restriction construction fails. Known tools provide an affine neighbourhood of the generic point of the relevant irreducible piece, which can be saturated to a clopen neighbourhood, and a projective limit of such neighbourhoods suggests a candidate subgroup. What is missing is a notion P: a property of a closed subgroup scheme of G that picks out exactly this piece, admits a unique such subgroup, and remains compatible with the local structure of G along that piece. Once a notion P is fixed, one would like to prove existence, uniqueness, geometric irreducibility and quasi-compactness, and then transfer these results to homogeneous spaces.",
+ "forbidden_terms": [
+  "composante neutre",
+  "neutral component",
+  "neutre",
+  "identity component",
+  "G0",
+  "G^0"
+ ],
+ "reference": "For a group scheme G over a field k, the neutral component G^0 is the unique closed subgroup scheme of G whose underlying topological space is the irreducible component of G containing the identity section. The closed immersion G^0 -> G is required to be flat.",
+ "examples": [
+  "Z/2Z over any field: the neutral component is the trivial subgroup scheme, a single identity point.",
+  "O(2) over the reals: the neutral component is the subgroup SO(2) of rotations.",
+  "mu_2 over a field of characteristic 2: the neutral component is mu_2 itself, an infinitesimal connected group.",
+  "GL_n over a field: the group is connected, so the neutral component is the whole group."
+ ],
+ "nonexamples": [
+  "Z/2Z over any field: the whole group is not the neutral component, since the group has two components.",
+  "The closed subgroup consisting only of the identity point of O(2) over the reals: its underlying space is not the identity's irreducible component, which is SO(2).",
+  "O(2) over the reals: the whole group is not its own neutral component, since it is disconnected."
+ ],
+ "old_notion": "The open connected component containing the identity, which exists only for locally noetherian group schemes and is obtained by restricting to an open subscheme.",
+ "leak": []
+}

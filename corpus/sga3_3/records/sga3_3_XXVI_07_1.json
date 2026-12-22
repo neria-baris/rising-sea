@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXVI_07#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~2",
+ "page": 329,
+ "term": "type relatif de H (tr(H))",
+ "move": "Transport the standard subset to the canonical relative simple-root set.",
+ "guiding_question": "How can classification labels survive changes of standard coordinates?",
+ "situation": "Consider a split reductive group G over a base ring S, with a fixed standard Borel subgroup and its root datum. Every parabolic subgroup containing the Borel is determined by the simple roots it keeps or omits, and the standard parabolics P_A are indexed by subsets A of the simple roots. A model example is GL_n: a block upper triangular parabolic containing the standard Borel is specified by the flag steps it omits, and the block sizes record exactly which simple roots are kept. The conjugacy theorems show that any parabolic H can be moved by an element of G(S) to exactly one standard form P_A. The difficulty is that this move is not canonical: different conjugating elements send H to standard forms whose coordinates differ. The aim is to build a notion P that assigns to each parabolic H a single label drawn from a fixed set of simple roots, so that the label is stable under changes of standard coordinates and classifies parabolics up to conjugacy. We currently have the conjugacy classification and a canonical identification of simple roots, but no criterion for which subset of simple roots should serve as the label.",
+ "forbidden_terms": [
+  "relative type",
+  "type relatif",
+  "tr(H)",
+  "relative",
+  "invariant subset"
+ ],
+ "reference": "For a parabolic subgroup H of G, choose a pair P ⊃ Q as in the setting and conjugate H by an element of G(S) to the unique standard parabolic P_A, where A is a subset of the simple relative roots Δ. The relative type tr(H) is the image f(A) ⊂ Δ' under the canonical isomorphism f of simple roots. By the conjugacy theorems, tr(H) does not depend on the choice of the pair P ⊃ Q.",
+ "examples": [
+  "GL_3 parabolic stabilizing a line, with block sizes (1,2): its standard form omits exactly one simple root.",
+  "The Borel subgroup B of G, whose standard form P_A has A empty.",
+  "G itself, whose standard form P_A has A equal to all simple roots.",
+  "GL_4 parabolic with block sizes (2,2), whose label is the set of the first and third simple roots."
+ ],
+ "nonexamples": [
+  "A Levi subgroup of a parabolic: reductive and containing no Borel, so it has no standard parabolic form and no label.",
+  "The unipotent radical of a parabolic: not a parabolic subgroup, so the definition does not apply.",
+  "A maximal torus of GL_n: reductive, not parabolic."
+ ],
+ "old_notion": "",
+ "leak": []
+}

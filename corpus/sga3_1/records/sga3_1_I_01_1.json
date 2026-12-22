@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_I_01#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 11,
+ "term": "catégorie des préfaisceaux sur C (notée C^)",
+ "move": "Enlarge a category to compatible families of observations.",
+ "guiding_question": "What larger category contains objects as their compatible responses to tests?",
+ "situation": "Let C be a small category of test objects, and consider geometric objects that one wishes to study only through their responses to tests. In the model case, the data of a space over its open sets gives, for each open set, a collection of local responses, and shrinking the open set transports responses from larger regions to smaller ones. The goal is an ambient setting in which every test object of C is paired with a collection of responses, linked across tests so that the responses respect the passage between tests. Within such a setting the objects of C should be recoverable as the idealized responses they induce. At present C may lack the internal comparison objects and quotients that the theory requires, so the needed limits and colimits cannot be formed inside C alone. What is missing is a notion P that would give each test object its own collection of responses and link these collections through the maps between tests, in a way compatible with composition and identities. One aims to show that the original objects embed faithfully into the collection of all such P-assignments, and that this larger collection is closed under the constructions the theory needs.",
+ "forbidden_terms": [
+  "presheaf",
+  "presheaves",
+  "préfaisceau",
+  "préfaisceaux",
+  "functor",
+  "contravariant",
+  "C^"
+ ],
+ "reference": "A presheaf on a category C is a functor from the opposite category C^op to the category of sets: it assigns a set F(X) to each object X of C and a map F(f): F(Y) → F(X) to each morphism f: X → Y, with F(id) the identity and F(g∘f) = F(f)∘F(g). Morphisms are natural transformations, and the presheaves on C form the functor category Hom(C^op, Set), denoted Ĉ.",
+ "examples": [
+  "The representable assignment X' ↦ Hom_C(X', X) for a fixed object X of C, with maps given by precomposition.",
+  "The assignment of section sets to open subsets of a topological space, with restriction maps for inclusions of opens.",
+  "The constant assignment sending every object to a fixed one-point set, with all transition maps the identity.",
+  "The empty assignment sending every object to the empty set."
+ ],
+ "nonexamples": [
+  "The covariant assignment X ↦ Hom_C(X, Y) for a fixed Y, whose maps run in the wrong direction.",
+  "An assignment of sets to objects that has maps going the correct way but fails to respect composition of morphisms.",
+  "An assignment of sets to objects with no transition maps at all, so that nothing links the responses across different tests."
+ ],
+ "old_notion": "The original category C itself, which need not contain every internal comparison object or quotient the theory requires.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_09#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 66,
+ "term": "système projectif limité intérieurement",
+ "move": "Impose a starting point on an infinite tower so that every level decomposes into finitely many successive increments.",
+ "guiding_question": "What boundedness lets me treat every stage of my infinite process as built in finitely many steps?",
+ "situation": "We work with a tower of objects A_k in an abelian category, indexed by all integers k, together with transition maps from each level to the next lower one. The model example is the tower of truncations M/I^{k+1}M of a module over a ring with ideal I, which vanishes for negative k, so that each level is assembled in finitely many layers from a fixed starting point. We want to filter each A_k by the kernels of its maps to the lower levels and study the associated graded pieces, so that a spectral sequence for a finite filtration and an induction that climbs one layer at a time can be applied. For a general tower indexed by all integers, the kernel filtration need not exhaust A_k or stop after finitely many steps, so neither the spectral sequence argument nor the layer-by-layer induction applies. In the later proof, for each fixed k only finitely many stabilization indices should matter, so that they can be controlled uniformly. What is missing is a notion P of a condition on the tower, satisfied by truncation towers, that guarantees every level is a finite stack of its successive differences. We seek the precise requirement on the tower that makes this work.",
+ "forbidden_terms": [
+  "projective system",
+  "système projectif",
+  "limité intérieurement",
+  "bounded below",
+  "bounded",
+  "vanishing for small indices"
+ ],
+ "reference": "A projective system (A_k) in an abelian category is limited from below (limité intérieurement, i.e. bounded below) if there exists an integer k_0 such that A_k = 0 for all k < k_0.",
+ "examples": [
+  "The tower M/I^{k+1}M for k ≥ 0, extended by zero for k < 0",
+  "A tower of truncations A/m^{k+1} of a local ring, zero in negative degrees",
+  "Any tower with A_k = 0 for k < 0, such as the stages of a Postnikov-type truncation of a connective object",
+  "A constant tower A_k = B for k ≥ 5 and A_k = 0 for k < 5"
+ ],
+ "nonexamples": [
+  "The constant tower A_k = B ≠ 0 for all integers k",
+  "A tower with A_k = Z/2 for every k ≤ 0 and zero for k > 0",
+  "A tower with A_k ≠ 0 for infinitely many negative k, even if the maps between them are zero"
+ ],
+ "old_notion": "Towers indexed by the non-negative integers (or required to vanish in negative degrees), where the starting level is fixed in advance.",
+ "leak": []
+}

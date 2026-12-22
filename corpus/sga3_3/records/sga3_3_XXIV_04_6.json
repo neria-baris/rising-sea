@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXIV_04#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 247,
+ "term": "type d'une donnée radicielle adjointe ou d'un groupe semi-simple adjoint",
+ "move": "Group diagram components by simple type and record their multiplicities.",
+ "guiding_question": "How can a collection of components be summarized for classification?",
+ "situation": "We study objects built from finitely many irreducible building blocks, each labelled by a symbol drawn from a fixed catalogue of labels, with no block whose label lies outside that catalogue. A model case is a product of two copies of the simplest rank-one block, so the object has two blocks sharing one label. The aim is to attach to every such object a formal combination of labels, recording how many blocks carry each label, so that objects with the same combination can be grouped and decomposed into factors indexed by labels. What is missing is a notion P that turns the bare list of blocks into this summary. Without P, a list of labels alone cannot separate a collection of identical blocks from a mixture of different ones, and the decomposition statement cannot be formulated. We want to name P and prove that every object in the class carries exactly one such combination.",
+ "forbidden_terms": [
+  "type",
+  "adjoint",
+  "Dynkin",
+  "isotypic",
+  "donnée radicielle adjointe",
+  "groupe semi-simple adjoint"
+ ],
+ "reference": "A split adjoint root datum R (resp. adjoint semisimple group G) is said to be of type sum over t of n(t)·t if, for each irreducible Dynkin type t, exactly n(t) of the irreducible components of its Dynkin diagrams have type t, with n(t) = 0 for all but finitely many t. Thus the multiset of component types of R is determined by the function n.",
+ "examples": [
+  "PGL_2 × PGL_2: two components of type A1, so of type 2·A1.",
+  "PGL_3: one component of type A2, so of type A2.",
+  "PGL_2 × PGL_3: one component of type A1 and one of type A2, so of type A1 + A2.",
+  "PSp_4 (adjoint of type C2): one component of type B2, so of type B2."
+ ],
+ "nonexamples": [
+  "PGL_2 × PGL_3 tested against 2·A1: the A2 component has no place in that pattern.",
+  "SL_2 × SL_2: not adjoint, so the adjoint condition fails even though its components are of type A1.",
+  "A split group whose components are A1 and A1 but whose listed multiplicity is 1 for A1: the count is wrong."
+ ],
+ "old_notion": "A bare list of the Dynkin types of the components, without multiplicities.",
+ "leak": []
+}

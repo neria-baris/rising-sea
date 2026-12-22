@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_02#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 22,
+ "term": "structure de C-groupe",
+ "move": "Lift algebraic structure pointwise while requiring naturality.",
+ "guiding_question": "How can an algebraic structure be imposed consistently on every observation?",
+ "situation": "Let C be a category of test objects, and let G be a functor that sends each test object S to a set G(S), as in the model example where the points of a scheme over each test scheme T form a set. Every arrow f between test objects induces a map between the corresponding sets, so G is an assignment of observations that moves along changes of test object. Each set G(S) is already studied on its own, and the induced maps are known to be functorial. The aim is to build internal operations on the whole family so that algebraic reasoning can be transported along arbitrary changes of test object, and so that constructions such as internal actions and semidirect products can be formed directly from G. What is missing is a notion P that equips every observation set with the required algebraic shape while controlling the transition maps at every stage. Without P, a structure chosen on one set G(S) cannot be carried to the others, and the constructions above are not well defined across the category. The question is which notion P makes this coherent for all observations at once.",
+ "forbidden_terms": [
+  "structure de C-groupe",
+  "C-groupe",
+  "C-group",
+  "group structure",
+  "group",
+  "homomorphism"
+ ],
+ "reference": "A C-group structure on a functor G from C to sets is, for each object S of C, a group structure on the set G(S). These structures must be compatible with restriction: every arrow f: S′ → S″ of C induces a map G(S″) → G(S′) that is a group homomorphism.",
+ "examples": [
+  "T ↦ GL_n(T), the invertible n×n matrices over the test ring T, with the usual matrix multiplication on each T-value set.",
+  "S ↦ O(S), the additive group of global sections of the structure sheaf, for affine test schemes S.",
+  "S ↦ μ_n(S), the n-th roots of unity in the test ring, under multiplication.",
+  "A constant functor S ↦ H for a fixed group H, with arrows inducing the identity map on H."
+ ],
+ "nonexamples": [
+  "S ↦ O(S) under multiplication alone: each value is a monoid, but not every element is invertible, so the values are not groups.",
+  "A family of group structures chosen independently on each G(S), where some induced map fails to preserve the chosen operations.",
+  "S ↦ the two-element set {0, 1} with no operation assigned at all, so the values carry no group structure."
+ ],
+ "old_notion": "A group structure on the value at one fixed test object only, with no compatibility imposed across arrows of the category.",
+ "leak": []
+}

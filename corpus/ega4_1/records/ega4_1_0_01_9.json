@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_01#9",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 10,
+ "term": "condition des chaînes, espace caténaire",
+ "move": "Turn a property tacitly assumed in the classical cases into a named axiom, with equivalent formulations.",
+ "guiding_question": "Which equality do I use by habit that is only an inequality in general?",
+ "situation": "Working with noetherian topological spaces and noetherian rings, one wants to measure how the dimension of a space is distributed between its irreducible closed subsets. For varieties over a field, the dimension of a closed subset inside a larger one behaves additively: the gap between two irreducible closed subsets is the same however one routes through an intermediate one. Quotients of Cohen-Macaulay local rings appear to share this behaviour, and the text is meant to prove that they do. In general, however, the codimension function on a noetherian space is only superadditive, so the additive formula used by geometric intuition is not guaranteed. The goal is to isolate a property P that a space must have for this additive behaviour to hold, to check which classes of rings satisfy P, and to derive dimension additivity from P for a large family of local rings. What is missing is a precise formulation of P that is both checkable on a ring and strong enough to yield the dimension formula.",
+ "forbidden_terms": [
+  "catenary",
+  "caténaire",
+  "catenarity",
+  "chain condition",
+  "condition des chaînes",
+  "chains",
+  "saturated chain"
+ ],
+ "reference": "A topological space X is catenary if, for any two irreducible closed subsets Y ⊆ T of X, all maximal (saturated) sequences of irreducible closed subsets running from Y to T have the same length. Equivalently, for any irreducible closed subsets Y ⊆ Z ⊆ T, the codimension satisfies codim(Y,T) = codim(Y,Z) + codim(Z,T). A ring is catenary when its spectrum is catenary.",
+ "examples": [
+  "The affine space A^n over a field, whose irreducible closed subsets all have additive codimension.",
+  "The spectrum of Z, or of any Dedekind domain, where every maximal chain of primes has length one.",
+  "The spectrum of a regular local ring, such as k[[x,y]], where dimension is additive.",
+  "The quotient k[[x,y]]/(xy), a quotient of a Cohen-Macaulay local ring, which inherits the additive property."
+ ],
+ "nonexamples": [
+  "Nagata's noetherian local domain, whose saturated sequences of primes between two given primes can have different lengths.",
+  "A noetherian domain built by Nagata's construction, in which maximal sequences of primes through the generic point do not all have the same length."
+ ],
+ "old_notion": "",
+ "leak": []
+}

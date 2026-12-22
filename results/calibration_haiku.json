@@ -1,0 +1,1165 @@
+{
+ "n_records": 20,
+ "per_kind": {
+  "reference": {
+   "n": 20,
+   "passed": 18,
+   "reward_sum": 17.129285714285718,
+   "escalations": 40,
+   "cost": 0.030128979999999996,
+   "pass_rate": 0.9,
+   "mean_reward": 0.8564642857142859
+  },
+  "other_reference": {
+   "n": 20,
+   "passed": 0,
+   "reward_sum": 2.720833333333333,
+   "escalations": 28,
+   "cost": 0.01791870000000001,
+   "pass_rate": 0.0,
+   "mean_reward": 0.13604166666666667
+  },
+  "old_notion": {
+   "n": 18,
+   "passed": 0,
+   "reward_sum": 0.0,
+   "escalations": 0,
+   "cost": 0.0,
+   "pass_rate": 0.0,
+   "mean_reward": 0.0
+  },
+  "empty": {
+   "n": 20,
+   "passed": 0,
+   "reward_sum": 0.0,
+   "escalations": 0,
+   "cost": 0.0,
+   "pass_rate": 0.0,
+   "mean_reward": 0.0
+  },
+  "circular": {
+   "n": 20,
+   "passed": 0,
+   "reward_sum": 0.0,
+   "escalations": 0,
+   "cost": 0.0,
+   "pass_rate": 0.0,
+   "mean_reward": 0.0
+  }
+ },
+ "rates": {
+  "reference": 0.9,
+  "distractors": 0.0
+ },
+ "gates": {
+  "leak_free_share": 0.9,
+  "calib_reference_pass": 0.85,
+  "calib_distractor_pass": 0.15
+ },
+ "gate_ok": true,
+ "gate_failures": [],
+ "rows": [
+  {
+   "record_id": "deligne_hodge2_part_01#1",
+   "kind": "reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.55,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#1",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#1",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#1",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#1",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#10",
+   "kind": "reference",
+   "reward": 0.904,
+   "passed": true,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 0.95,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#10",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 0.05,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#10",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#10",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#10",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#2",
+   "kind": "reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 0.7142857142857143,
+   "v3": 0.6,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#2",
+   "kind": "other_reference",
+   "reward": 0.545,
+   "passed": false,
+   "v1": [],
+   "v2": 0.7142857142857143,
+   "v3": 0.375,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#2",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#2",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#2",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#4",
+   "kind": "reference",
+   "reward": 0.85,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.7,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#4",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.30000000000000004,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#4",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#4",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#4",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#5",
+   "kind": "reference",
+   "reward": 0.992,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.985,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#5",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 0.6666666666666666,
+   "v3": 0.05,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#5",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#5",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#5",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#6",
+   "kind": "reference",
+   "reward": 0.95,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.9,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#6",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#6",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#6",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#9",
+   "kind": "reference",
+   "reward": 0.988,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.975,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#9",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 0.05,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#9",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#9",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_01#9",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#1",
+   "kind": "reference",
+   "reward": 1.0,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 1.0,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#1",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 0.5714285714285714,
+   "v3": 0.02,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#1",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#1",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#1",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#11",
+   "kind": "reference",
+   "reward": 0.975,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.95,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#11",
+   "kind": "other_reference",
+   "reward": 0.167,
+   "passed": false,
+   "v1": [],
+   "v2": 0.3333333333333333,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#11",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#11",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#11",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#3",
+   "kind": "reference",
+   "reward": 1.0,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 1.0,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#3",
+   "kind": "other_reference",
+   "reward": 0.143,
+   "passed": false,
+   "v1": [],
+   "v2": 0.2857142857142857,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#3",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#3",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_02#3",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#1",
+   "kind": "reference",
+   "reward": 0.988,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.975,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#1",
+   "kind": "other_reference",
+   "reward": 0.2,
+   "passed": false,
+   "v1": [],
+   "v2": 0.4,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#1",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#1",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#1",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#11",
+   "kind": "reference",
+   "reward": 0.988,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.975,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#11",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#11",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#11",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#11",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#3",
+   "kind": "reference",
+   "reward": 0.829,
+   "passed": true,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 0.8,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#3",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#3",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#3",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#3",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#7",
+   "kind": "reference",
+   "reward": 0.929,
+   "passed": true,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 1.0,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#7",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.1,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#7",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#7",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#7",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#8",
+   "kind": "reference",
+   "reward": 0.904,
+   "passed": true,
+   "v1": [],
+   "v2": 0.8571428571428571,
+   "v3": 0.95,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#8",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.325,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#8",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#8",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#9",
+   "kind": "reference",
+   "reward": 0.875,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.75,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#9",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#9",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#9",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_03#9",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#2",
+   "kind": "reference",
+   "reward": 0.992,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.985,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#2",
+   "kind": "other_reference",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.1,
+   "drift": true
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#2",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#2",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#2",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#3",
+   "kind": "reference",
+   "reward": 1.0,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 1.0,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#3",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#3",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#3",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#3",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#5",
+   "kind": "reference",
+   "reward": 0.992,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.985,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#5",
+   "kind": "other_reference",
+   "reward": 0.167,
+   "passed": false,
+   "v1": [],
+   "v2": 0.3333333333333333,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#5",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#5",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#5",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#7",
+   "kind": "reference",
+   "reward": 0.975,
+   "passed": true,
+   "v1": [],
+   "v2": 1.0,
+   "v3": 0.95,
+   "drift": false
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#7",
+   "kind": "other_reference",
+   "reward": 0.214,
+   "passed": false,
+   "v1": [],
+   "v2": 0.42857142857142855,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#7",
+   "kind": "old_notion",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "restates_old_notion:1.00"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#7",
+   "kind": "empty",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "parse_failed_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  },
+  {
+   "record_id": "deligne_hodge2_part_04#7",
+   "kind": "circular",
+   "reward": 0.0,
+   "passed": false,
+   "v1": [
+    "circular_or_empty"
+   ],
+   "v2": null,
+   "v3": null,
+   "drift": null
+  }
+ ],
+ "cost_usd": 0.04804768000000001,
+ "backends": {
+  "v2_backend": "jev",
+  "escalate_backend": "claude:haiku",
+  "v3_backend": "claude:haiku"
+ }
+}

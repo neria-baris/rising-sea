@@ -1,0 +1,307 @@
+{
+ "moves": [
+  {
+   "name": "Keep only the structure the argument uses",
+   "trigger": "The same argument serves several kinds of object, or an invariant of a rich object depends only on a poorer object attached to it. Basis: stated for the order-theoretic case (the proof never uses topology); inferred for the transfer of dimension.",
+   "guiding_question": "What is the weakest structure my proof actually touches, and is my invariant really an invariant of that?",
+   "template": "Invariant or proof on a particular carrier -> the same notion on the minimal carrier, plus a dictionary that sends each old object to it.",
+   "how": "Chain counting is stripped to a partial order. Krull dimension is read as a property of the spectrum's topology. Ring and module versions of dimension, catenarity and equidimensionality are then defined by transport. Quotient, localisation and component statements follow without new proofs.",
+   "modern_lens": "This is the dimension of the order complex of a poset. For spectral spaces it is intrinsic to the specialisation order.",
+   "evidence": [
+    "ega4_1_0_01#1",
+    "ega4_1_0_01#2",
+    "ega4_1_0_03#3",
+    "ega4_1_0_03#6",
+    "ega4_1_0_03#8"
+   ]
+  },
+  {
+   "name": "Turn a habitual identity into a definition plus a tested property",
+   "trigger": "An equality used by habit in the familiar cases is only an inequality in general, or a quantity computed as a difference can be wrong in bad cases. Basis: inferred (the text shows the inequalities and the conditions; the counterexamples that motivate them are reconstructed).",
+   "guiding_question": "Which formula do I use as if it were a definition, and what exactly must hold for it to be true?",
+   "template": "Formula Q = A - B -> define Q directly; name the condition(s) under which equality holds; find one statement equivalent to all of them.",
+   "how": "Codimension is counted from chains above Y instead of subtracted. Additivity becomes catenarity, with equivalent tests. The hypotheses for dim Y + codim Y = dim X are bundled into biequidimensionality. Theorems then say which classes satisfy them.",
+   "modern_lens": "Biequidimensionality is purity of the order complex. Later theory of excellent rings builds universal catenarity into the definition of a good ring.",
+   "evidence": [
+    "ega4_1_0_01#5",
+    "ega4_1_0_01#9",
+    "ega4_1_0_01#10"
+   ]
+  },
+  {
+   "name": "Make the defect an object and define the good case as its vanishing",
+   "trigger": "A general inequality between two invariants, or a sequence that fails to be exact, marks the difference between good and bad cases, but the failure has no name and cannot be computed with. Basis: shown (stability of the difference, equivalence of separability with a vanishing kernel); partly inferred.",
+   "guiding_question": "Can I measure how badly my property fails by a number or a module that behaves well under my reductions?",
+   "template": "Inequality or non-injective map -> defect (difference, kernel, cokernel rank) -> its functoriality and additivity -> good class = defect zero.",
+   "how": "Dimension minus depth is preserved by regular cuts, and its vanishing is Cohen-Macaulay. The kernel of a map of differentials becomes the imperfection module, whose vanishing is separability. A yes/no admissibility condition gets a numerical defect with additivity formulas.",
+   "modern_lens": "Deriving the functor gives every failure of exactness a home: the imperfection module is a first homology of the cotangent complex. Coprofondeur measures the spread of the dualising complex.",
+   "evidence": [
+    "ega4_1_0_04#3",
+    "ega4_1_0_04#4",
+    "ega4_1_0_17#1",
+    "ega4_1_0_21#2"
+   ]
+  },
+  {
+   "name": "Promote a classical conclusion to the defining property of a class",
+   "trigger": "Later arguments keep needing a conclusion that holds in the familiar examples and follows from an ideal hypothesis, but fails in general or is lost under the operations performed. Basis: stated for non-Japanese rings; inferred for why the wider classes are needed.",
+   "guiding_question": "Which consequence do I really consume, and what class do I get by assuming exactly that and checking closure?",
+   "template": "Theorem 'ideal objects satisfy P', with P false in general -> class defined by P (quantified over the needed extensions) -> closure and recognition criteria.",
+   "how": "Finite normalisation in every finite extension becomes 'Japanese', then 'universally Japanese' for finite-type algebras. Depth = dimension, the part of regularity that survives cutting, becomes Cohen-Macaulay. Equal lengths of saturated chains becomes catenary. The work then splits into proving membership and using it.",
+   "modern_lens": "Excellence replaces a list of desired conclusions by more structural conditions, stable under finite type, that imply them.",
+   "evidence": [
+    "ega4_1_0_27#1",
+    "ega4_1_0_27#2",
+    "ega4_1_0_04#5",
+    "ega4_1_0_01#9"
+   ]
+  },
+  {
+   "name": "Replace an ambient finiteness assumption by a relative condition on the map",
+   "trigger": "Proofs rely on a strong assumption on the ambient object (noetherian, separated) that does not survive base change, although they use only a small consequence of it. Basis: stated that noetherian hypotheses are unstable under base change; inferred for which consequence each definition captures.",
+   "guiding_question": "Where does the proof extract something finite, and can I ask it of the map or of its self-overlap instead of the whole space?",
+   "template": "Strong absolute hypothesis H -> the consequence actually used, stated for a morphism, local on the target and stable under base change and composition.",
+   "how": "Finite subcovers become quasi-compact morphisms. Finite covering of overlaps becomes quasi-compactness of the diagonal (quasi-separated). Finitely many relations, formerly free from noetherianness, becomes finite presentation of an algebra.",
+   "modern_lens": "These are coherence and compactness conditions. Finitely presented algebras are the compact objects, and iterated diagonals give a hierarchy of such conditions.",
+   "evidence": [
+    "ega4_1_IV_01#1",
+    "ega4_1_IV_01#2",
+    "ega4_1_IV_02#1"
+   ]
+  },
+  {
+   "name": "Require finite data at every layer of the presentation",
+   "trigger": "One wants to reduce a general case to a small well-behaved one, but the object may need infinitely much data to write down. Basis: stated goal of removing noetherian hypotheses; the counting of data is inferred.",
+   "guiding_question": "If I wrote my object out completely (pieces, generators, relations, gluings), which lists must be finite so that it comes from a small base?",
+   "template": "Object presented by charts and gluing -> finiteness clause for each layer -> object is a base change from a finitely generated stage, where strong theorems hold.",
+   "how": "Composes the previous move: locally finitely presented (generators and relations), quasi-compact (pieces) and quasi-separated (overlaps) together give finite presentation. This buys stability under base change and Chevalley's theorem without noetherian hypotheses, and prepares reduction by limits.",
+   "modern_lens": "Finite presentation is characterised intrinsically by the functor of points commuting with filtered limits of affines, with no charts.",
+   "evidence": [
+    "ega4_1_IV_02#1",
+    "ega4_1_IV_02#3",
+    "ega4_1_IV_02#5",
+    "ega4_1_IV_01#2"
+   ]
+  },
+  {
+   "name": "Factor local from global: define at a point, then glue",
+   "trigger": "A compound condition mixes what can be tested near a point with how the pieces fit together, or a property known only for local models is needed on global objects. Basis: stated for the two kinds of finiteness; shown for globalising regularity and Cohen-Macaulayness.",
+   "guiding_question": "Which half of my hypothesis is checkable near one point, and does the property pass to all smaller localities?",
+   "template": "Down: global property -> existence of one good neighbourhood at each point. Up: local property inherited by further localisation -> 'holds at every point', agreeing with the old meaning.",
+   "how": "Finite type splits into locally of finite type and quasi-compactness. Finite type and finite presentation at x are defined by one good chart. Regular and Cohen-Macaulay rings are globalised only after localisation stability is proved, so the new definition does not clash with the local one.",
+   "modern_lens": "A property can be defined on stalks and glued when it is local and stable under generisation. Whether its locus is open is the next question.",
+   "evidence": [
+    "ega4_1_IV_01#4",
+    "ega4_1_IV_01#5",
+    "ega4_1_IV_02#2",
+    "ega4_1_0_05#1",
+    "ega4_1_0_06#2"
+   ]
+  },
+  {
+   "name": "Strengthen a property until it survives change of base",
+   "trigger": "A property holds for the object but can be destroyed by extending the ground field or base. Basis: shown (regularity after every finite extension follows from formal smoothness); inferred for the residue-field clause in unibranchness.",
+   "guiding_question": "Does my property still hold after enlarging the base, and what residual datum causes it to fail?",
+   "template": "Property P -> 'P after every admissible extension of the base', or P plus a condition that the residual extension can never split.",
+   "how": "Regular becomes geometrically regular, matching formal smoothness over a field. Unibranch gains a purely inseparable residue extension, so that the normalisation map is universally injective. Japanese is required of all finite-type domains.",
+   "modern_lens": "Test at geometric points. Geometric unibranchness is irreducibility of the strict henselisation.",
+   "evidence": [
+    "ega4_1_0_09#2",
+    "ega4_1_0_13#2",
+    "ega4_1_0_26#1",
+    "ega4_1_0_27#4",
+    "ega4_1_0_27#2"
+   ]
+  },
+  {
+   "name": "Ask for the good property only after a bounded repair",
+   "trigger": "A hypothesis in a theorem is stronger than needed: important cases fail it but satisfy it after a finite, controlled modification. Basis: stated (the separability hypothesis can be weakened).",
+   "guiding_question": "Is there a small, harmless extension after which my hypothesis holds, and can the conclusion be brought back down?",
+   "template": "Hypothesis P too strong -> 'there exists a finite modification after which P holds' -> prove by reducing to the P case.",
+   "how": "Separability of a residue field is relaxed to finite radicial multiplicity: separable after a finite purely inseparable extension. The formal smoothness and Jacobian criterion equivalences survive.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_1_0_13#1",
+    "ega4_1_0_26#2"
+   ]
+  },
+  {
+   "name": "Define the property by extending approximate solutions",
+   "trigger": "A regularity property is described through presentations, coordinates or finiteness, so it cannot be tested for an object known only through maps into it. Basis: stated that it is a lifting property testable before representability is known; the failure of older criteria is inferred.",
+   "guiding_question": "Can my property be said using only maps from test objects: does every solution to first order extend? Is there at most one extension?",
+   "template": "Characterisation theorem -> definition: existence of lifts across nilpotent thickenings (smooth), uniqueness (unramified), both (étale); finiteness kept as a separate condition; relative variants by restricting which problems count.",
+   "how": "The lifting criterion becomes the definition. Splitting existence from uniqueness and adding a relative version yields a family with closure under composition, base change and localisation. It can be checked on a functor.",
+   "modern_lens": "A lifting property against square-zero thickenings. It is equivalent to conditions on the cotangent complex and is the unobstructedness of deformation theory.",
+   "evidence": [
+    "ega4_1_0_09#1",
+    "ega4_1_0_14#5",
+    "ega4_1_0_14#6",
+    "ega4_1_0_14#7"
+   ]
+  },
+  {
+   "name": "Restate a property at finite precision",
+   "trigger": "Objects are completed, infinite or topologised, and the exact notion (surjective, split, projective, liftable) asks for more than finite-stage data can give or ignores the topology. Basis: shown that only discrete quotients are used; the failure of the set-theoretic notions is inferred.",
+   "guiding_question": "Which version of my property can be tested with observations of bounded precision, with no compatibility between levels?",
+   "template": "Exact property -> one quantified over discrete or bounded test objects (lift or inverse may be found at a deeper level); single out the base-induced structure, where it reduces to each level separately.",
+   "how": "Injective and surjective become formal mono and epi. Left and right inverses become solvability of each finite test. Projective and smooth get formal versions. When the topology comes from the base, all reduce to levelwise statements and are stable under completion.",
+   "modern_lens": "These are properties of pro-objects. Condensed and solid formalisms repair the failure of abelianness that forces them.",
+   "evidence": [
+    "ega4_1_0_09#3",
+    "ega4_1_0_09#4",
+    "ega4_1_0_09#6",
+    "ega4_1_0_10#1",
+    "ega4_1_0_10#2",
+    "ega4_1_0_10#4"
+   ]
+  },
+  {
+   "name": "Cut to elementary steps with fixed ends and classify up to equivalence",
+   "trigger": "An extension or lifting problem has an unknown middle whose added part depends on the unknown itself, so solutions cannot be parametrised. Basis: shown (square-zero makes the kernel a module over the base); the need is inferred.",
+   "guiding_question": "What is the smallest enlargement whose added part is described wholly by the base object, and what must an identification of two solutions keep fixed?",
+   "template": "Unknown E over B -> restrict to kernels determined by (B, L) -> identify solutions by isomorphisms that are the identity on B and L -> classes T(B, L), functorial by pullback and pushout.",
+   "how": "Square-zero extensions have fixed ends. Equivalence over the ends makes pull-backs and push-outs well defined on classes, with a trivial class as base point. Product preservation in L then gives a group law with no cocycle formula.",
+   "modern_lens": "Square-zero extensions are maps from the cotangent complex to L shifted by one. Keeping the groupoid explains why derivations (automorphisms) and extension classes sit in one sequence.",
+   "evidence": [
+    "ega4_1_0_07#2",
+    "ega4_1_0_07#3",
+    "ega4_1_0_07#4",
+    "ega4_1_0_07#6"
+   ]
+  },
+  {
+   "name": "Restrict a general theory to the objects you care about by closure",
+   "trigger": "A general classification includes objects outside the category of interest (lacking commutativity, centrality or splitting). Basis: shown.",
+   "guiding_question": "Is my extra axiom preserved by the operations that give the general theory its structure?",
+   "template": "General theory with operations + extra axiom closed under them -> sub-theory inheriting group law, functoriality and exact sequences.",
+   "how": "Ring extensions are specialised to algebra, commutative algebra and additively split (Hochschild) extensions. Each is a subgroup, so results carry over with little new proof.",
+   "modern_lens": "Each category of algebras has its own cohomology theory and cotangent complex.",
+   "evidence": [
+    "ega4_1_0_08#5",
+    "ega4_1_0_08#6",
+    "ega4_1_0_08#2"
+   ]
+  },
+  {
+   "name": "Extract the linear object from pairs of nearby solutions and represent it",
+   "trigger": "A problem has many solutions and nothing measures the ambiguity, or statements are repeatedly proved 'for every coefficient object L'. Basis: shown (the difference of two lifts satisfies Leibniz; universality); inferred for the representability motive.",
+   "guiding_question": "What identity does the difference of two solutions satisfy, and what is the universal pair of infinitely close solutions?",
+   "template": "Two solutions agreeing to lower order -> their difference (a torsor group) -> universal pair (double the object, truncate near the diagonal) -> one object representing all such differences.",
+   "how": "Differences of lifts are derivations, and lifts form a torsor under them. The universal pair gives principal parts, then the differential module and d. Generators and formal projectivity follow from the universal property with no coordinates.",
+   "modern_lens": "The first infinitesimal neighbourhood of the diagonal. Higher orders give jets and differential operators; the derived version of the universal property gives the cotangent complex.",
+   "evidence": [
+    "ega4_1_0_15#1",
+    "ega4_1_0_15#3",
+    "ega4_1_0_15#4",
+    "ega4_1_0_16#1"
+   ]
+  },
+  {
+   "name": "Give a construction the structure that keeps its universal property",
+   "trigger": "Objects acquire extra structure (a topology, continuity), but a universal or free construction lives only in the bare category, so comparison maps cannot even be said to be continuous. Basis: inferred for the gap; shown for the universal property being checked.",
+   "guiding_question": "What structure must my free object carry so that a map out of it is good exactly when its restriction to the generators is good?",
+   "template": "Bare universal object + enriched category -> the unique natural enrichment making the same universal property hold there.",
+   "how": "The symmetric algebra is given a linear topology so that it is free among topological algebras, ready for comparison with associated graded rings. Continuous derivations are matched similarly with the topology of the differential module.",
+   "modern_lens": "A left adjoint in the enriched category; pro-object and condensed formalisms supply it automatically.",
+   "evidence": [
+    "ega4_1_0_11#1",
+    "ega4_1_0_15#5",
+    "ega4_1_0_16#1"
+   ]
+  },
+  {
+   "name": "Replace a choice-dependent description by an invariant over all test objects",
+   "trigger": "A property or number is read from chosen generators or a greedy sequence, so it is unclear that it is well defined or passes to localisations. Basis: shown for depth; inferred for global dimension.",
+   "guiding_question": "If every valid choice gives the same answer, which choice-free behaviour of all modules or maps over the object is it reading?",
+   "template": "Count or property from chosen generators -> vanishing degree or uniform bound of a functor on all objects over it -> stability under operations.",
+   "how": "The length of maximal regular sequences is the first nonvanishing Ext degree, giving depth. The length of the resolution by a regular system of parameters becomes a bound on global homological dimension, from which regularity of localisations follows in one line.",
+   "modern_lens": "Regularity means every coherent object is perfect; depth is the first nonvanishing degree of local cohomology.",
+   "evidence": [
+    "ega4_1_0_04#2",
+    "ega4_1_0_06#1"
+   ]
+  },
+  {
+   "name": "Allow all auxiliary choices and prove the result independent of them",
+   "trigger": "A construction needs an auxiliary ideal, filtration or presentation; fixing a canonical one is too rigid, and different ones give different raw outputs. Basis: shown (independence of the degree); stated that the complex, first a technical device, is an invariant.",
+   "guiding_question": "Which features survive every admissible choice, and under what equivalence do the outputs become the same?",
+   "template": "Construction C(x, choice) -> class of admissible choices -> the invariant (growth degree, homotopy type) identical across the class; pick the convenient choice in each proof.",
+   "how": "Any ideal of definition serves, and the Hilbert-Samuel degree does not depend on it, which gives the dimension theorem. A presentation-dependent two-term complex, taken up to homotopy, becomes a conormal substitute finer than its homology.",
+   "modern_lens": "The complex is the two-term truncation of the cotangent complex. The class of ideals presents one topology.",
+   "evidence": [
+    "ega4_1_0_03#9",
+    "ega4_1_0_03#10",
+    "ega4_1_0_18#3",
+    "ega4_1_0_17#2"
+   ]
+  },
+  {
+   "name": "Turn a choice-laden test into a canonical obstruction map",
+   "trigger": "A class or criterion is expressed by choosing a splitting, normal form or representatives, and appears to depend on them. Basis: shown (the restriction is independent of the choice); inferred for reading the normal-form test as a connecting map.",
+   "guiding_question": "On which subobject (relations, kernel) do the choices cancel, and what map to first-order errors does that define?",
+   "template": "Extension or relations + choices -> canonical map from the defect or relation module to the error module -> criterion: the map is injective, or its image is the unknown kernel.",
+   "how": "Restricting a splitting-dependent derivation to the imperfection module gives the characteristic map of an extension. That map then describes the kernel of the conormal map, and sends residue relations to their errors in m/m² to decide whether p-th root extensions keep embedding dimension.",
+   "modern_lens": "A connecting homomorphism of the transitivity triangle; the universal coefficient map from extension classes to maps on homology.",
+   "evidence": [
+    "ega4_1_0_17#3",
+    "ega4_1_0_18#2",
+    "ega4_1_0_25#1"
+   ]
+  },
+  {
+   "name": "Treat the base as a movable parameter",
+   "trigger": "Over the given base an invariant is hard to compute: objects are too large, or a sequence does not split. Basis: stated for differentials that are too large; shown for descending to a splitting base.",
+   "guiding_question": "Which smaller base makes the obstruction vanish, or which larger base makes things finite without changing my invariant?",
+   "template": "Invariant over k0 -> exact sequence for a tower of bases -> choose the base where terms split or shrink -> name the condition or map recording the change.",
+   "how": "Going down to a base where an extension splits, such as the prime field, identifies an unknown kernel. Going up to an admissible intermediate field replaces huge differential modules by manageable ones with the same imperfection module, with a numerical defect for other choices. Composes with the defect move.",
+   "modern_lens": "The Jacobi-Zariski transitivity sequence, together with finite-level approximation of a large base.",
+   "evidence": [
+    "ega4_1_0_18#2",
+    "ega4_1_0_21#1",
+    "ega4_1_0_21#2",
+    "ega4_1_0_21#3"
+   ]
+  },
+  {
+   "name": "Recover absolute classics as relative theory over an initial base",
+   "trigger": "A classical theorem about special objects is treated case by case, while a relative theorem exists whose hypothesis is automatic over a smallest base. Basis: stated (analogy with prime fields, immediate application of general theorems); inferred for the earlier case splitting.",
+   "guiding_question": "Is there an initial object under all my objects, and what do my relative notions and theorems become over it or over the simplest fibre?",
+   "template": "Relative notion or theorem + initial base or one-point fibre -> named absolute objects with existence, uniqueness and lifting; attributes defined by a map from a prime object.",
+   "how": "Cohen algebras are the case of a field as special fibre. Cohen rings are these over the local prime rings, covering all characteristics at once. 'Characteristic p' becomes receiving a map from the prime field, hence inherited by all algebras.",
+   "modern_lens": "Work in slice categories over prime objects; unobstructed deformations of fields give Cohen rings and, for perfect fields, Witt vectors.",
+   "evidence": [
+    "ega4_1_0_14#1",
+    "ega4_1_0_14#2",
+    "ega4_1_0_14#3",
+    "ega4_1_0_19#1"
+   ]
+  },
+  {
+   "name": "Lift first-order criteria back to the original object",
+   "trigger": "A property of generators or coordinates is hard to check directly but has a linear or associated-graded shadow, and the two agree only under conditions. Basis: stated for quasi-regular versus regular and for parameters versus coordinates; shown for p-bases.",
+   "guiding_question": "What is the leading-order version of my condition, what is invisible to it, and what closes the gap?",
+   "template": "Object-level condition <-> condition on its linearisation (graded module, m/m², differentials); name both, record hypotheses for equivalence, then use linear algebra.",
+   "how": "Regular and quasi-regular sequences are separated. Regularity is equality of cotangent dimension and dimension, and regular parameters are lifts of a basis of m/m². In characteristic p, p-bases are the elements whose differentials form a basis, after factoring out p-th powers, which d cannot see.",
+   "modern_lens": "Coordinate charts; Koszul-type regularity hierarchies; regularity detected by flatness of Frobenius.",
+   "evidence": [
+    "ega4_1_0_02#1",
+    "ega4_1_0_02#2",
+    "ega4_1_0_05#3",
+    "ega4_1_0_05#4",
+    "ega4_1_0_19#2"
+   ]
+  },
+  {
+   "name": "Close a finite class under limits, then recognise the standard structure",
+   "trigger": "A theorem holds for finitely defined sets, limit constructions lead outside the class, and the same closure and finite-subfamily lemmas are proved repeatedly. Basis: stated that the closure properties define a topology; inferred for the need for the limit classes.",
+   "guiding_question": "What do I get by passing to arbitrary intersections or unions, and do the closure laws amount to a structure whose general theorems I can use for free?",
+   "template": "Finite Boolean class -> pro and ind closures, characterised through limits of source objects -> they are the closed and open sets of a new topology -> lemmas become compactness and continuity.",
+   "how": "Constructible sets extend to pro- and ind-constructible sets, which handle images of non-finitely-presented maps. These form the constructible topology, in which finiteness properties of spaces and maps read as compactness, Hausdorffness, open and closed maps.",
+   "modern_lens": "The patch topology makes a spectral space profinite, the Stone space of constructible sets; in model theory this is type-definability and compactness.",
+   "evidence": [
+    "ega4_1_IV_03#1",
+    "ega4_1_IV_04#1"
+   ]
+  }
+ ]
+}

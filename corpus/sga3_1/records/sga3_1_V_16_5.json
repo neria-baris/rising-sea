@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_16#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": "384",
+ "term": "normalisateur de H dans G, NormG H",
+ "move": "Specialize the equality-preserving transporter to inner symmetries of the original object.",
+ "guiding_question": "When a transformation preserves a subobject, how can I express the full symmetry group as the intersection of two tractable containment tests?",
+ "situation": "Let G be a group scheme over a base ring, and let H be a closed subscheme of G. For reduced groups over an algebraically closed field, a classical picture already exists. Take the diagonal torus T in GL(V): the larger group of elements of GL(V) that permute the eigenlines of T shows that a subgroup can have a symmetry group strictly bigger than itself. The aim is to build, for arbitrary base schemes and arbitrary closed subschemes, a subgroup functor of G that is representable, and to prove that representability. What is missing is a notion P that selects exactly those elements of G that carry H onto itself as a scheme, on every test scheme and not merely on points, so that the scheme structure is kept rather than forgotten. Pointwise containment is too weak here: it does not force equality of subfunctors and does not control non-reduced structure, so representability for relative or non-reduced objects cannot yet be established.",
+ "forbidden_terms": [
+  "normalizer",
+  "normalisateur",
+  "NormG",
+  "normaliser",
+  "transporter",
+  "transporteur"
+ ],
+ "reference": "The normalizer NormG H of a closed subscheme H of G is the strict transporter of H into itself under the action of G on itself: its T-points are the g in G(T) such that for every T-scheme T' and every h in H(T'), the element g h g^{-1} lies in H(T'), and the same holds for g^{-1}. Equivalently, g H_T g^{-1} = H_T as subfunctors of G_T, checked on all test schemes.",
+ "examples": [
+  "The diagonal torus T of GL_n, whose normalizer consists of the monomial matrices.",
+  "A Borel subgroup B of a reductive group G, which is its own normalizer.",
+  "The trivial subgroup {e} of G, whose normalizer is all of G.",
+  "A finite constant subgroup of GL_n that is stable under permutation of its generators, such as the group of signed permutation matrices acting on diagonal matrices."
+ ],
+ "nonexamples": [
+  "The unipotent matrix [[1,1],[0,1]] in GL_2 with respect to the diagonal torus T, since its conjugate of diag(a,b) is not diagonal.",
+  "The centralizer of the diagonal torus T in GL_2, which equals T and is strictly smaller than the normalizer of T.",
+  "An element of G(k) that carries the reduced points of a non-reduced H into H but moves the nilpotent scheme structure, so it fails the scheme-theoretic condition."
+ ],
+ "old_notion": "The classical normalizer of a subgroup of a reduced algebraic group over an algebraically closed field, defined only by conjugation-invariance on k-points.",
+ "leak": []
+}

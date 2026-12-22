@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XX_04#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 56,
+ "term": "GL_L (groupe des matrices 2×2 à coefficients dans L)",
+ "move": "Twist a matrix construction by using dual line bundles as paired entries.",
+ "guiding_question": "How can a coordinate construction be glued when its coordinates form a line bundle?",
+ "situation": "Over a base scheme S, one studies two-dimensional linear groups whose off-diagonal entries are governed by a fixed rank-one sheaf rather than by the structure sheaf alone. When that sheaf is trivial, the group is the classical general linear group of rank two, and the whole theory reduces to familiar computations. The open problem is to construct, for an arbitrary root line attached to a unipotent subgroup, a family of elementary rank-one transformations that generate the relevant unipotent radicals and behave well under base change. A natural first attempt uses one global scalar coordinate, but such a coordinate exists only when the sheaf is trivial, so the attempt breaks down for a nontrivial twisting object. What is missing is a notion P that assembles the entries of these transformations locally, keeps the product structure compatible across overlaps, and recovers the classical picture in the trivial case. Local isomorphism with the classical group is already known, yet no global object encoding the required gluing has been identified. If a notion P is established, the opposite root spaces could be identified with the twisting data, letting commutation relations be read off uniformly. The goal is to define P and verify that it is compatible with the Chevalley-type relations.",
+ "forbidden_terms": [
+  "GL_L",
+  "GL of L",
+  "twisted linear group",
+  "groupe GL_L",
+  "GL_L group",
+  "W(L)",
+  "Weil restriction"
+ ],
+ "reference": "For an invertible O_S-module L, GL_L is the S-group functor sending S' to the group of matrices (a b; c d) with a and d in G_a(S'), b in W(L)(S'), c in W(L^{-1})(S'), and ad - bc in G_m(S'), under the usual matrix multiplication. When L is trivial it is the ordinary GL_2 over S, and in general it is locally isomorphic to GL_2 over S.",
+ "examples": [
+  "L = O_S (trivial): GL_L is the ordinary general linear group GL_2 over S.",
+  "S a Dedekind scheme with nontrivial Picard group and L a nontrivial invertible module: GL_L is locally isomorphic to GL_2 but not globally isomorphic to it.",
+  "S = Spec of a field k: every invertible module is trivial, so GL_L is isomorphic to GL_2 over k.",
+  "S = Spec of a local ring: invertible modules are free, so GL_L is isomorphic to GL_2 over that ring."
+ ],
+ "nonexamples": [
+  "The upper-triangular Borel subgroup of GL_2 over S: the lower-left entry is forced to vanish, so there is no c-coordinate.",
+  "The diagonal torus G_m x G_m over S: the off-diagonal entries are absent, so no b or c coordinates exist.",
+  "Ordinary GL_2 over S when L is nontrivial: the off-diagonal entries are untwisted, so it does not match the twisted entries of GL_L."
+ ],
+ "old_notion": "The ordinary general linear group GL_2 over S, which is recovered only when the twisting module is trivial.",
+ "leak": []
+}

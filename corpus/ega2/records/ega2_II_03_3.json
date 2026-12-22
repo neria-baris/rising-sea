@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_03#3",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 20,
+ "term": "idéal premier gradué (de S_+)",
+ "move": "Discard the part of the data that is forced by the rest, and define the object by what survives after removing the degenerate case.",
+ "guiding_question": "Which part of my data is already determined by its behaviour 'far out', and which degenerate elements must be excluded for that to hold?",
+ "situation": "Let S be a commutative ring written as a direct sum of pieces S_n indexed by nonnegative integers n, with S_0 a base ring A, and let S_+ be the sum of all pieces of positive index. The model is a projective variety: its points are determined by data in the coordinate ring, and the space is the set of those points with a topology. Working directly with S, one can list candidate points as ideals of S, but this list depends on the low-degree pieces, including S_0. Different choices of A, or changes in finitely many components, produce the same geometric space, so the list carries information that does not matter. The goal is to fix the set of points using only data living in S_+, so that the space depends only on the positive-degree pieces and A can be replaced by another base ring without changing it. Take a positive-degree element f of S_+ that lies outside a candidate. Membership of a low-degree element x should then be controlled by high powers of f, which suggests that each point is determined by its behaviour far out. What is missing is a notion P: a condition on ideals of S_+ that singles out exactly the points, excludes the degenerate elements that would break this determinacy, and yields a set of points that depends only on positive degrees.",
+ "forbidden_terms": [
+  "graded prime ideal",
+  "graded prime",
+  "idéal premier gradué",
+  "premier gradué",
+  "prime ideal",
+  "homogeneous prime",
+  "idéal premier"
+ ],
+ "reference": "Let S = ⊕_{n≥0} S_n be a graded ring and S_+ = ⊕_{n>0} S_n. A graded ideal 𝔭 of S_+ is a graded prime of S_+ if there is a graded prime ideal 𝔮 of S with S_+ ⊄ 𝔮 such that 𝔭 = S_+ ∩ 𝔮. The ideal 𝔮 is then unique, so 𝔭 determines it.",
+ "examples": [
+  "In k[x,y] with k a field: the zero ideal of S_+, the trace of the zero ideal of S.",
+  "In k[x,y]: x·S_+, the trace of the prime (x), which does not contain S_+.",
+  "In k[x,y]: (x−y)·S_+, the trace of the prime (x−y).",
+  "In k[x,y,z]: (x²−yz)·S_+, the trace of the irreducible prime (x²−yz)."
+ ],
+ "nonexamples": [
+  "S_+ itself: it is the trace of no prime of S, since every prime containing S_+ is excluded.",
+  "x·y·S_+ in k[x,y]: the trace of the non-prime ideal (xy), and no prime trace equals it.",
+  "x²·S_+ in k[x,y]: a graded ideal of S_+ that is not the trace of any prime not containing S_+."
+ ],
+ "old_notion": "All prime ideals of S, including those containing S_+, which record low-degree data irrelevant to the projective space.",
+ "leak": []
+}

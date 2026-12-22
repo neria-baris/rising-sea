@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_12#3",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 96,
+ "term": "morphisme quasi-projectif",
+ "move": "Replace 'there is an embedding into a standard model' by 'there exists an intrinsic datum from which such embeddings can be built', and keep finiteness as a separate condition.",
+ "guiding_question": "Which extra structure makes an embedding into the standard model possible, and can I require only its existence rather than a chosen embedding?",
+ "situation": "Over a base scheme Y, one studies morphisms f: X -> Y whose fibers look like locally closed pieces of a standard model: a locally closed subset of some P^n, varying with the base. Over a field, such models are well understood: one chooses a single embedding into P^n and works in coordinates. The goal is a theory of constructions over Y, closed under composition, base change and products, for a class of morphisms that behaves like these models. The difficulty is that a chosen embedding requires coordinates, and over a general base a global embedding may fail to exist even when local embeddings do. One wants a notion P of morphism that is stable under composition, base change and products, and that still supports later construction theorems. Which extra structure on X over Y would make an embedding into the standard model possible, and can one require only that such structure exist rather than a chosen embedding? Decide which morphisms satisfy notion P, and identify what further hypotheses turn them into the morphisms needed for construction theorems.",
+ "forbidden_terms": [
+  "quasi-projective",
+  "quasi-projectif",
+  "quasi projective",
+  "ample",
+  "f-ample",
+  "invertible sheaf"
+ ],
+ "reference": "A morphism f: X -> Y is quasi-projective if f is of finite type and there exists an invertible O_X-module that is f-ample (EGA II, 5.3.1). Equivalently, X is quasi-projective over Y when such a relatively ample invertible sheaf exists, and this existence replaces a chosen embedding into a projective space over Y.",
+ "examples": [
+  "Any quasi-projective variety X over a field k, viewed as a morphism X -> Spec k.",
+  "The projective space P^n_Y -> Y, or any closed subscheme of P^n_Y, over an arbitrary base Y.",
+  "The affine line A^1_k -> Spec k, as an open subscheme of P^1_k with one point removed.",
+  "The blow-up of P^2_k at a closed point, mapping to Spec k."
+ ],
+ "nonexamples": [
+  "The line with doubled origin over a field: it is not separated, so it admits no relatively ample invertible sheaf.",
+  "Hironaka's smooth proper threefold over C that is not projective: it is proper but has no ample invertible sheaf."
+ ],
+ "old_notion": "Quasi-projective variety in the sense of Weil and Serre: a locally closed subvariety of P^n over a field, with a chosen embedding.",
+ "leak": []
+}

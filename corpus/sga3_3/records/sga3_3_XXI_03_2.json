@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXI_03#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 84,
+ "term": "chambre de V",
+ "move": "Represent a region by independent sign constraints so its intrinsic boundary structure can be recovered from them.",
+ "guiding_question": "Which independent inequalities recover the true boundaries and intersections of my region without redundant constraints?",
+ "situation": "We work in a finite-dimensional real vector space V and study the regions of V that a finite collection of strict sign conditions carves out. In the real plane, two non-parallel lines through the origin divide the space into four open regions, and fixing strict positive values for both coordinates singles out one of them. The aim is to establish the general geometry of such regions, including their closures, their boundary pieces, and how they meet, before interpreting the positive roots of a root system as regions of the dual real space. The difficulty is that a naive list of sign constraints may contain many redundancies, which hides which bounding hyperplanes truly matter for a given region. What is missing is a notion P that tells us when a set cut out by strict sign conditions is one of these basic regions, so that its genuine boundaries can be read off from a non-redundant list of inequalities.",
+ "forbidden_terms": [
+  "chambre de V",
+  "chamber",
+  "chambre",
+  "chambers",
+  "sector",
+  "wall",
+  "half-space",
+  "independent"
+ ],
+ "reference": "A chamber of V is any subset of V that can be written as the intersection of finitely many open half-spaces {x : f_i(x) > 0}, where the f_i are linearly independent linear forms on V. This is the definition in Bourbaki (Lie Groups and Lie Algebras, ch. VI, via the construction of 3.6.1), completed from the paraphrase given.",
+ "examples": [
+  "In R^2, the open quadrant {x : x1 > 0, x2 > 0}, cut out by the independent forms x1 and x2.",
+  "In R^2, the open half-plane {x : x1 - x2 > 0}, cut out by a single nonzero form.",
+  "In R^3, the open octant {x : x1 > 0, x2 > 0, x3 > 0}, cut out by three independent forms.",
+  "In R^2, the open angular region {x : x1 > 0, x1 + x2 > 0}, cut out by two independent forms whose boundary rays differ."
+ ],
+ "nonexamples": [
+  "In R^2, the closed quadrant {x : x1 >= 0, x2 >= 0}, which uses non-strict inequalities.",
+  "In R^2, the union {x : x1 > 0} union {x : x2 > 0}, which is not an intersection of open half-spaces.",
+  "In R^2, the open unit disk, which is not an intersection of open half-spaces defined by linear forms."
+ ],
+ "old_notion": "",
+ "leak": []
+}

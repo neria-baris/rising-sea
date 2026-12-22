@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_11#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~3",
+ "page": 89,
+ "term": "topologie linéaire de l'algèbre symétrique S_C(V)",
+ "move": "Enrich a free construction with exactly the structure that keeps its universal property true in the enriched category.",
+ "guiding_question": "When my objects carry extra structure, what structure must a free or universal construction carry so that the old universal property survives unchanged?",
+ "situation": "Let B be a formally smooth topological algebra over a topological ring C, with C = B/J for an ideal J that carries no prescribed topology. The model case is a smooth subvariety inside a smooth variety, where the associated graded ring of B with respect to J is the polynomial algebra on the conormal module J/J², so the normal cone is a normal bundle. In the topological setting, B, C and J/J² each carry their own topology, for instance an adic one coming from another ideal. One wants to compare the free commutative C-algebra on the topological C-module V = J/J² with gr_J(B), including as objects with topology. A map from the free construction is continuous only if its restriction to V is continuous, and such maps should be built and checked on V alone. At present the free construction has only its algebraic universal property, so the statement that the canonical map is continuous, or is a formal isomorphism, has no meaning. A notion P is needed: a way of equipping the free construction with topology so that the universal property survives with continuity added on both sides. Once P is in place, graded-ring criteria can be stated and proved.",
+ "forbidden_terms": [
+  "linear topology",
+  "topologie linéaire",
+  "symmetric algebra",
+  "algèbre symétrique",
+  "fundamental neighbourhoods",
+  "open ideals",
+  "S_C(V)",
+  "Sym_C"
+ ],
+ "reference": "For a topological C-module V, the free commutative C-algebra S_C(V) carries the linear topology whose fundamental neighbourhoods of 0 are the sums a.S_C(V) + U.S_C(V), where a runs over a fundamental system of open ideals of C and U runs over open submodules of V. With this topology, a C-algebra map out of S_C(V) is continuous exactly when its restriction to V is continuous.",
+ "examples": [
+  "C = k[[t]] with the t-adic topology and V = k[[t]]^n with the t-adic topology: S_C(V) gets the t-adic topology.",
+  "C = Z_p with the p-adic topology and V = Z_p^n with the p-adic topology: S_C(V) = Z_p[x_1,...,x_n] gets the p-adic topology.",
+  "C and V both discrete: the discrete topology on S_C(V).",
+  "C = Z_p with the p-adic topology and V = Z_p with the discrete topology, where open submodules of V are the whole of V and the zero submodule is not open."
+ ],
+ "nonexamples": [
+  "k[x] with the (x²)-adic topology, when V = kx: the ideal (x²) is not of the form a.S + U.S for open a of C and open submodule U of V.",
+  "Z[x] with the discrete topology, when V = Z has the p-adic topology: the neighbourhoods are p^n-multiples, so the topology is p-adic, not discrete."
+ ],
+ "old_notion": "An algebra with only its algebraic universal property and no topology, or the adic topology of a single ideal of the algebra.",
+ "leak": []
+}

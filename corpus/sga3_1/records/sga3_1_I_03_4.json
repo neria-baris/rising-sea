@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_I_03#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 27,
+ "term": "noyau d'un morphisme de C-groupes, Ker f",
+ "move": "Form a structure-preserving fibre over the identity.",
+ "guiding_question": "How can a kernel be defined uniformly in all parameter spaces?",
+ "situation": "Consider a morphism f: G → G′ of group-valued functors on the category of schemes over a base C, where G and G′ are C-groups and each G(S) is an ordinary group varying functorially in S. For a single fibre one knows how to handle elements of a group that map to the identity in a target group, and this is the model example: among ordinary group homomorphisms, the elements sent to the neutral element form a subgroup. The goal is to attach to f a sub-object of G that behaves well under base change, so that it can be used as a building block in a semidirect-product decomposition and in structure results where morphisms split. The difficulty is that a construction carried out only on global sections of G may miss families of elements that are trivial locally on test objects, so the naive object is not stable under change of parameter space. One must therefore find a construction that is uniform in every parameter space S, compatible with pullback along arbitrary morphisms of test objects, and that still recovers a subgroup at each S. What is missing is a notion P that assigns to f such a uniformly defined sub-object and makes the identity-fibre test compatible with naturality in S.",
+ "forbidden_terms": [
+  "noyau",
+  "Ker",
+  "kernel",
+  "sous-C-groupe",
+  "invariant sub-C-group"
+ ],
+ "reference": "For a morphism f: G → G′ of C-groups, the kernel Ker f is the sub-C-group of G whose value on each C-scheme S is the subgroup (Ker f)(S) = {x ∈ G(S) : f(S)(x) = 1}, where 1 denotes the identity section of G′(S). The assignment S ↦ (Ker f)(S) is a sub-functor of G, and it is an invariant (normal) sub-C-group, stable under base change along any morphism of C-schemes.",
+ "examples": [
+  "The trivial morphism G → 1 has kernel equal to all of G.",
+  "The identity morphism G → G has kernel the trivial sub-C-group.",
+  "The projection G₁ × G₂ → G₂ has kernel G₁ × {1}.",
+  "For a split morphism in a semidirect product G = N ⋊ H → H, the kernel is N."
+ ],
+ "nonexamples": [
+  "A sub-C-group defined only by its global sections G(C) that omits elements trivial on each test scheme S.",
+  "An arbitrary subgroup of G(C) that is not stable under base change along C-schemes.",
+  "The image of f, which is a sub-object of G′ rather than of G."
+ ],
+ "old_notion": "A kernel computed only on global sections, i.e. the set of x in G(C) with f(x) = 1, which is not stable under base change.",
+ "leak": []
+}

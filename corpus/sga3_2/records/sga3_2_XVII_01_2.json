@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XVII_01#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~1",
+ "page": 348,
+ "term": "groupe algébrique unipotent (sur un corps quelconque)",
+ "move": "Define the class geometrically by extension to an algebraically closed field and prove independence of that choice.",
+ "guiding_question": "How can a class described by split geometric composition factors descend to a field on which the factors may be twisted?",
+ "situation": "Consider a linear algebraic group G defined over a field k. Over an algebraically closed field, the structure of such groups is well understood. A model example is the class of groups admitting a finite composition series whose successive quotients are copies of the additive line, and for these groups there is a clean criterion in terms of geometric composition factors. The research problem is to extend this picture to an arbitrary base field, where the geometric factors need not be defined over k. Some groups over k that look like iterated extensions of additive lines admit no split series over k at all, because their factors appear only as twisted forms. The goal is to build a notion P attached to G over k that depends only on G itself, not on any auxiliary closed field used to test it, and that is preserved under extension of scalars. What is missing is a way to pass from split geometric composition factors to a statement over k that survives twisting. Show that P is stable under any field extension, and identify the descent argument that makes it independent of the auxiliary closed field.",
+ "forbidden_terms": [
+  "unipotent",
+  "unipotence",
+  "unipotente",
+  "groupe unipotent",
+  "unipotent group",
+  "algebraically closed extension"
+ ],
+ "reference": "An algebraic group G over an algebraically closed field K is unipotent if every element of G(K) is unipotent, equivalently if G admits a composition series whose quotients are isomorphic to G_a or to finite groups of p-power order. An algebraic group G over an arbitrary field k is unipotent if there exists an algebraically closed extension K of k such that the base change G_K is unipotent over K.",
+ "examples": [
+  "G_a, the additive group over any field k.",
+  "The group U_3 of 3x3 upper unitriangular matrices over Q.",
+  "A non-split k-form of G_a, whose base change to k-bar is G_a but which has no split G_a-series over k.",
+  "The constant finite group Z/pZ over F_p."
+ ],
+ "nonexamples": [
+  "G_m, the multiplicative group, whose elements can be semisimple.",
+  "The constant group Z/2Z over Q, whose nontrivial element is semisimple.",
+  "A non-split torus over R, such as the norm-one group of C over R."
+ ],
+ "old_notion": "A split-series notion: an algebraic group over k admitting a finite composition series over k itself, with quotients isomorphic to G_a, which fails for twisted forms.",
+ "leak": []
+}

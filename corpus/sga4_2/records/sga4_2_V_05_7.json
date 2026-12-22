@@ -1,0 +1,31 @@
+{
+ "id": "sga4_2_V_05#7",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 42,
+ "term": "H^q(K∙, F) pour un hyper-recouvrement K∙",
+ "move": "Take cohomology of the cochain complex of maps from a hypercover into the coefficients and then refine.",
+ "guiding_question": "How can cover complexes compute derived cohomology beyond the low degrees accessible to ordinary Čech theory?",
+ "situation": "In a site equipped with covering families, the cohomology of an abelian presheaf is classically computed from the nerve of a single covering: one applies the coefficient presheaf to the iterated intersections of the covering members and takes the cohomology of the resulting cochain complex. This recovers the derived functors of sections in low degrees, and it gives the expected answer whenever the intersections behave well. The aim is to compute derived sheaf cohomology on an arbitrary topos, in every degree, using not one covering but a richer family of covering-type objects that can be refined. What is missing is a notion P of such a covering-type object, together with a proof that the naive nerve computation can be replaced by a complex indexed by such objects. One must show that the resulting invariant is independent of the chosen objects, that it vanishes in the right degrees for acyclic data, and that taking the colimit over all admissible objects yields derived sheaf cohomology in every degree. Without P, the nerve approach stalls beyond low degrees because a single covering does not record the higher relations among its members.",
+ "forbidden_terms": [
+  "hyper-recouvrement",
+  "hypercover",
+  "hypercovering",
+  "H^q(K∙, F)",
+  "δ-foncteur",
+  "simplicial presheaf"
+ ],
+ "reference": "For a hypercovering K of an object of a site C, that is, a simplicial object of presheaves whose matching maps are covering maps, and an abelian presheaf F on C, H^q(K, F) is the q-th cohomology of the cochain complex Hom_{C^}(K, F), whose degree-n term is Hom(K_n, F) with differential the alternating sum of the pullbacks along the coface maps. The assignment F ↦ H^q(K, F) is a δ-functor on the category of abelian presheaves on C.",
+ "examples": [
+  "The Čech nerve of a covering family of X, paired with any abelian presheaf F: H^q is ordinary Čech cohomology of that covering.",
+  "The constant simplicial object on X (every term equal to X, every face map the identity), paired with F: H^0 is F(X) and all higher cohomology vanishes.",
+  "A hypercovering of X whose higher terms repair the failure of the nerve to be acyclic, paired with the zero presheaf: every H^q vanishes."
+ ],
+ "nonexamples": [
+  "A simplicial object whose matching maps are not covering maps, such as the Čech nerve of a morphism that fails to cover, paired with F.",
+  "The presheaf F viewed as a complex concentrated in degree zero, with no simplicial object involved, since its higher cohomology is not computed by any hypercovering."
+ ],
+ "old_notion": "Čech cohomology H^q(U, F) computed from a single covering family U of X.",
+ "leak": []
+}

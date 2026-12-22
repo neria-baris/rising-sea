@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_03#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 21,
+ "term": "dimension de Krull d'un anneau",
+ "move": "Redefine an established algebraic invariant as a special case of a geometric one through a dictionary of objects.",
+ "guiding_question": "Is my algebraic invariant the value of a general geometric invariant on a space built from the algebraic object?",
+ "situation": "Let A be a commutative noetherian local ring. An integer-valued invariant of A is already well understood for several classes of rings: fields and artinian rings take the value 0, while the integers Z and the polynomial ring k[T] take the value 1. The treatise aims to build a theory of noetherian local rings in which this invariant equals the Hilbert-Samuel degree of A and the minimal number of parameters generating an ideal of definition. The invariant itself is not new, since a version of it is already in use. What is missing is a notion P that identifies it with a general geometric invariant computed on a space built from A, so that statements about quotients, localisations and components follow from the general theory. Finiteness of the invariant cannot be assumed for arbitrary noetherian rings, and the identification must account for this. Is the algebraic invariant the value of a general geometric invariant on a space built from the algebraic object?",
+ "forbidden_terms": [
+  "Krull dimension",
+  "dimension de Krull",
+  "Krull",
+  "dimension",
+  "dim",
+  "Spec",
+  "spectrum",
+  "prime ideal"
+ ],
+ "reference": "For a commutative ring A, the Krull dimension of A is the supremum of the lengths n of strictly increasing chains P_0 ⊊ P_1 ⊊ ... ⊊ P_n of prime ideals of A. Equivalently, it is the combinatorial (topological) dimension of the prime spectrum Spec(A), where the value is taken to be -∞ (or -1 by convention) when A is the zero ring.",
+ "examples": [
+  "A field k: its only prime ideal is (0), so the value is 0.",
+  "The artinian ring k[T]/(T^2): every prime ideal is maximal, so the value is 0.",
+  "The integers Z: the chain (0) ⊊ (p) has length 1 and no longer chain exists, so the value is 1.",
+  "The polynomial ring k[X,Y]: the chain (0) ⊊ (X) ⊊ (X,Y) has length 2, so the value is 2."
+ ],
+ "nonexamples": [
+  "The zero ring: it has no prime ideals, so it has no nonnegative finite value.",
+  "Nagata's noetherian ring: it contains chains of arbitrarily large length, so its supremum is infinite and it has no finite value."
+ ],
+ "old_notion": "The Hilbert-Samuel degree, a length-growth invariant that agrees with the target only for noetherian local rings.",
+ "leak": []
+}

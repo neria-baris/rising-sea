@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_01#2",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 5,
+ "term": "dimension combinatoire d'un espace topologique",
+ "move": "Transport an algebraic invariant to the geometric object that encodes exactly the data it depends on.",
+ "guiding_question": "Which of my invariants depends only on a coarser underlying object than the one I defined it on?",
+ "situation": "We study schemes through their underlying topological spaces, since statements about local and global structure should not depend on coordinates. For a ring A, the spectrum Spec(A) carries the Zariski topology, whose closed sets are cut out by ideals, so the points of Spec(A) are the prime ideals of A. The smallest instructive case is the spectrum of a discrete valuation ring, which has exactly two points, one closed and one generic. The Zariski space of an affine plane over a field is much richer, yet it is still a topological space with a definite shape. We want a numerical invariant of such spaces that counts how many successive levels of nesting their subsets can have, and that makes a ring's value equal to the value of its spectrum. Hausdorff-type notions fail here because the Zariski topology is far from separated. Transcendence degree needs a ground field, which an arbitrary scheme does not have. What is missing is a notion P that depends only on the space and sees its specialisations. We aim to show that P is monotone, behaves well under finite closed covers, and is upper semicontinuous in families.",
+ "forbidden_terms": [
+  "dimension combinatoire",
+  "combinatorial dimension",
+  "dimension",
+  "dimc",
+  "Krull dimension",
+  "irreducible closed",
+  "chain length"
+ ],
+ "reference": "The combinatorial dimension of a topological space X is the supremum of the lengths n of chains Z_0 strictly contained in Z_1 strictly contained in ... strictly contained in Z_n of irreducible closed subsets of X. Here the supremum ranges over all such chains, and the value lies in the non-negative integers together with infinity.",
+ "examples": [
+  "Spec of a discrete valuation ring: two points, with the chain {closed point} strictly contained in {whole space}, so the value is 1.",
+  "A one-point space: the only irreducible closed set is the point, so the value is 0.",
+  "The affine plane Spec k[x,y] over a field k in the Zariski topology: the value is 2.",
+  "The Sierpinski space {0,1} with open set {1}: the value is 1."
+ ],
+ "nonexamples": [
+  "The real line R with its usual topology: every irreducible closed set is a single point, so the value is 0 although R is one-dimensional in the Euclidean sense.",
+  "The closed unit interval [0,1] with its usual topology: the same argument gives value 0, so the notion cannot detect the length of an interval."
+ ],
+ "old_notion": "Hausdorff or covering dimension of the underlying topological space, and transcendence degree of the function field over a ground field.",
+ "leak": []
+}

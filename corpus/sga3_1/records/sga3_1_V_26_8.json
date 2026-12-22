@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_26#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 469,
+ "term": "Spec* U",
+ "move": "Define points through maps out of a distinguished test object.",
+ "guiding_question": "What maps from a simple test object recover the intended points?",
+ "situation": "Let A be a finite locally free algebra over a base scheme S. Its ordinary spectrum Spec A can be read off from test data: for each S-scheme T, the algebra maps from A to the structure sheaf of T determine the points of Spec A over T. This gives a clean functorial picture of a finite scheme. The dual of A is a coalgebra U, and one would like to recover the same picture from U alone. Yet an arbitrary coalgebra over S need not have a dual algebra suitable for defining an ordinary spectrum, so the standard construction is unavailable. The aim is to turn the coalgebra data of U into a functor on S-schemes that returns finite schemes by duality, with Spec A as the test case. A promising idea is to look for a simple test object inside the sections of U_T that behaves like a point. What is missing is a notion P that, applied to a section of U over T, selects exactly the generalized points needed, and that reproduces Spec A when U is the dual of A.",
+ "forbidden_terms": [
+  "Spec* U",
+  "Spec*",
+  "group-like",
+  "grouplike",
+  "S-functor",
+  "functor of points",
+  "coalgebra morphism",
+  "foncteur des points"
+ ],
+ "reference": "For an OS-coalgebra U over a base S, the S-functor sends an S-scheme T to the set of elements x of the global sections of U_T satisfying ε(x) = 1 and Δ(x) = x ⊗ x. Equivalently, these are the morphisms of coalgebras from the unit coalgebra O_T to U_T. The construction is written as a definition by abuse of notation, and it is a functor in T.",
+ "examples": [
+  "The unit OS-coalgebra O_S, whose functor is represented by S itself, since x = 1 is the only qualifying section.",
+  "The dual A^∨ of a split finite locally free algebra A = O_S^n, whose functor recovers the n disjoint copies of S forming Spec A.",
+  "The dual of the group algebra k[Γ] of a finite abelian group Γ over a field k, whose functor over k returns the characters Hom(Γ, k^×).",
+  "The dual A^∨ of a finite locally free algebra A over S, whose functor recovers Spec A by the duality statement for finite locally free algebras."
+ ],
+ "nonexamples": [
+  "The primitive element x of the polynomial coalgebra k[x], where Δ(x) = x ⊗ 1 + 1 ⊗ x and ε(x) = 0, fails the counit condition ε(x) = 1.",
+  "The zero element of any coalgebra U satisfies Δ(0) = 0 ⊗ 0 but has ε(0) = 0, so it is excluded.",
+  "The element 1 + x of k[x] with x primitive has ε(1 + x) = 1, but Δ(1 + x) differs from (1 + x) ⊗ (1 + x) by x ⊗ x."
+ ],
+ "old_notion": "The ordinary affine spectrum Spec(U^∨) of the dual algebra, which only makes sense when U is the dual of a finite locally free algebra.",
+ "leak": []
+}

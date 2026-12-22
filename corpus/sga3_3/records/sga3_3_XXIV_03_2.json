@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXIV_03#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 239,
+ "term": "groupe réductif localement isotrivial (et semi-localement isotrivial)",
+ "move": "Require splitting after finite étale surjective base changes near points or finite sets.",
+ "guiding_question": "Which local triviality condition preserves the finite nature of field extensions?",
+ "situation": "Over a field, a connected reductive group is well understood: it becomes a product-like object built from a maximal torus and root subgroups after passing to a finite separable extension of the base. Over a general base scheme S, one studies smooth affine group schemes whose geometric fibres are connected reductive, and wants to extend this finite-extension phenomenon. Torsors under such groups are already controlled by a condition requiring local trivialization on finite covers. The available tool for groups is local triviality of the standard form for the étale topology, but this alone gives only étale neighbourhoods of each point, which need not be finite over any open neighbourhood. This is a real gap: finiteness is what makes norms, Weil restrictions, and descent arguments for such groups behave as they do over fields. One wants a condition on a reductive group over S, formulated point by point on the base, that mirrors the field case by asking for covers that are finite, étale and surjective over a Zariski neighbourhood, and that also admits a version for finite sets of points inside an affine open, as needed for gluing. Such a condition should recover the known one for tori and admit a usable criterion. What is the missing notion P, and how should it be stated?",
+ "forbidden_terms": [
+  "isotrivial",
+  "isotriviality",
+  "localement isotrivial",
+  "locally isotrivial",
+  "déployable",
+  "split",
+  "splitting",
+  "trivialisé"
+ ],
+ "reference": "A reductive S-group G is locally isotrivial if every point s of S has an open neighbourhood U and a finite étale surjective morphism S' → U such that the base change G_{S'} is split (has a maximal torus that is split, with a Chevalley-type root datum, i.e. is déployable). It is semi-locally isotrivial if the same holds for every finite subset F of S contained in an affine open, with U an open neighbourhood of F.",
+ "examples": [
+  "A reductive group over a field, which is split by a finite separable extension",
+  "A split reductive group over any base S, using the cover S' = S",
+  "A torus over S that is split by a finite étale Galois cover locally on S",
+  "A reductive group over a normal noetherian scheme, which is locally isotrivial (e.g. the tori and groups arising from the standard classification)"
+ ],
+ "nonexamples": [
+  "A torus over a nodal curve glued from a nontrivial sign twist, which is split only by an étale cover that is not finite over any neighbourhood of the node",
+  "A reductive group that is split only by an infinite or non-finite étale cover locally on the base",
+  "A non-reductive group such as a unipotent or nonreduced-fibre group scheme, for which the condition is not defined"
+ ],
+ "old_notion": "Local triviality (splitting) of the group for the étale topology, with no finiteness requirement on the covers; for tori, the earlier notion of local isotriviality.",
+ "leak": []
+}

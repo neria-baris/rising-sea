@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_28#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 485,
+ "term": "p-algèbre de Lie sur R",
+ "move": "Add an operation constrained by identities observed in a model.",
+ "guiding_question": "Which additional operation survives in the examples and obeys universal identities?",
+ "situation": "Consider Lie algebras over a commutative ring R of characteristic p, equipped so far only with their ordinary bracket. Such algebras arise naturally as Lie algebras of group schemes and as algebras of derivations of commutative algebras. In the model case of derivations of a commutative algebra over a ring of characteristic p, iterating a derivation p times yields another derivation, a fact the bracket alone does not reflect. The goal is to enrich the Lie algebra with a structure that records this repeated iteration, so that it interacts with the bracket and with scalar multiplication through universal identities, and so that derivations form a subalgebra of the algebra of differential operators under the enriched structure. At present, nothing in the bracket-only framework captures the iterate. One needs a notion P: an additional operation on the Lie algebra, compatible with scalars, with the bracket, and with the sum of two elements through a universal formula, and realized in every example of interest.",
+ "forbidden_terms": [
+  "p-Lie algebra",
+  "p-algèbre de Lie",
+  "p-Lie",
+  "restricted Lie algebra",
+  "Jacobson formula",
+  "p-th power"
+ ],
+ "reference": "Let R be a commutative ring in which p = 0, and let g be a Lie algebra over R. A p-Lie algebra structure on g is a map x ↦ x^(p) from g to g such that (λx)^(p) = λ^p x^(p) for λ in R, and ad(x^(p)) = (ad x)^p as endomorphisms of g for all x in g. Moreover, (x+y)^(p) = x^(p) + y^(p) + Σ_{i=1}^{p-1} s_i(x,y), where the s_i(x,y) are the universal Lie polynomials given by Jacobson's formula, namely i·s_i is the coefficient of t^(i-1) in ad(tx+y)^(p-1)(x).",
+ "examples": [
+  "The Lie algebra Der_R(A) of derivations of a commutative R-algebra A, where D^(p) is the p-fold composite of D.",
+  "The Lie algebra gl_n(R) of n×n matrices over R, with X^(p) the matrix p-th power of X.",
+  "Any abelian Lie algebra over R with the zero map, since every term in the axioms vanishes.",
+  "The Lie algebra of an affine group scheme over a field of characteristic p, with its natural operation on invariant derivations."
+ ],
+ "nonexamples": [
+  "The 2-dimensional nonabelian Lie algebra over F_2 with basis x, y and [x,y] = y, equipped with the zero map: ad(0) = 0 but (ad x)^2 = ad x ≠ 0.",
+  "The Lie algebra sl_2 over F_p for p odd, equipped with the zero map: for h = diag(1,-1), (ad h)^p = ad h ≠ 0 by Fermat's little theorem."
+ ],
+ "old_notion": "An ordinary Lie algebra over R, defined by the bracket alone, with no additional operation.",
+ "leak": []
+}

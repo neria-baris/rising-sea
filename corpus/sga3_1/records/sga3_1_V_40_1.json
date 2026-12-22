@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_40#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 575,
+ "term": "monoïde formel",
+ "move": "Weaken a structure to isolate the missing operation as a theorem.",
+ "guiding_question": "Can a missing operation be derived from weaker structure and a completeness condition?",
+ "situation": "Consider an infinitesimal geometric object M over a field, equipped with a binary operation given by a morphism from its square back to itself. Its points over every test algebra are sets with an operation, and the question is which such structures force the existence of inverses. The familiar model is a set with an associative operation and an identity element, where inverses need not exist. The goal is to show that an infinitesimal, topologically flat object carrying the appropriate structure automatically possesses inverses, with the inverse map built from the infinitesimal filtration. The obstacle is that any standard definition of a group would assume the very inverse one hopes to construct. What is missing is a notion P that describes how the operation behaves on all test algebras at once, not only on points, and that is weak enough not to presuppose inversion. Once a notion P is identified, the antipode can be constructed by successive approximation along the filtration, and completeness should guarantee convergence. Determine which weaker hypotheses on the operation across all test algebras suffice for this construction.",
+ "forbidden_terms": [
+  "formal monoid",
+  "monoïde formel",
+  "monoid",
+  "monoïde",
+  "formal variety",
+  "formal"
+ ],
+ "reference": "A formal monoid over k is a pair (M, m) consisting of a formal variety M over k and a morphism m: M × M → M such that for every object C of Alf/k, m(C) makes M(C) an associative monoid with a unit. Here Alf/k is the category of local artinian k-algebras with residue field k.",
+ "examples": [
+  "The additive formal group law (x,y) ↦ x+y with unit 0.",
+  "The affine line A^1 under multiplication (x,y) ↦ xy with unit 1.",
+  "The matrix scheme M_n under matrix multiplication with the identity matrix as unit.",
+  "The formal line with (x,y) ↦ x+y+xy, which is associative with unit 0."
+ ],
+ "nonexamples": [
+  "The formal line with (x,y) ↦ x+2y, which fails associativity.",
+  "The affine line with (x,y) ↦ 0, which is associative but has no unit."
+ ],
+ "old_notion": "Formal group: the same kind of structure with inverses assumed as axioms.",
+ "leak": []
+}

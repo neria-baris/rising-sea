@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_01#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 112,
+ "term": "morphisme quasi-compact",
+ "move": "Require quasi-compactness after pullback to each quasi-compact test object.",
+ "guiding_question": "How can an absolute finiteness condition be made relative?",
+ "situation": "Let E be a topos and consider a morphism f: X → Y between objects of E. One knows how to test the behaviour of f by restricting it along arbitrary maps into Y, and in the classical setting of spaces this testing is controlled by a finiteness property of open subsets. The model example is a map of spaces whose source behaves well under every test restriction, so that the good behaviour is visible on a single generating family of test objects. What one is trying to build is a relative version of the finiteness of the source: a condition on arrows of E that governs how the source looks when seen over an arbitrary target, rather than over a fixed base. The obstacle is that finiteness of X alone says nothing about what happens to test objects once the target is allowed to vary. The diagnosis points to base change as the essential operation, since the test can be reduced to base changes over a covering by coherent objects. What is missing is a notion P on arrows of E that is stable under base change, reduces to the absolute finiteness of the source when Y is terminal, and can be checked against a generating family. Find the notion P that makes the finiteness of the source survive every base change.",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasi-compacte",
+  "morphisme quasi-compact",
+  "quasi-compact morphism",
+  "compact",
+  "compacte"
+ ],
+ "reference": "A morphism f: X → Y in a topos E is quasi-compact if, for every quasi-compact object Y' with a morphism Y' → Y, the fibre product X ×_Y Y' is quasi-compact. Here an object is quasi-compact if every covering family of it has a finite subfamily that still covers it. Testing against all quasi-compact Y' over Y is what makes the condition relative to the target.",
+ "examples": [
+  "The identity morphism of any object X, since the pullback of any test object along it is that test object itself.",
+  "Any morphism X → Y in the topos of sets where X and Y are finite sets.",
+  "The morphism from the empty object to any object Y, since every pullback of the empty object is empty.",
+  "Any morphism between finite sets viewed in the topos of sheaves on a finite discrete space."
+ ],
+ "nonexamples": [
+  "The inclusion of the open interval (0,1) into R, whose pullback along the closed interval [-1,1] is (0,1), which is not quasi-compact.",
+  "The map from an infinite set to a point in the topos of sets, whose pullback along the point is the infinite set itself."
+ ],
+ "old_notion": "The absolute notion of a quasi-compact object, i.e. finiteness of the source alone with no control over base change; it is recovered when the target is terminal.",
+ "leak": []
+}

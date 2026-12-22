@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XVII_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~1",
+ "page": 367,
+ "term": "k-résoluble",
+ "move": "Strengthen geometric unipotence by requiring the additive composition factors themselves to be split over k.",
+ "guiding_question": "When does a geometrically solvable additive filtration provide rational sections of torsors over the ground field?",
+ "situation": "Consider a linear algebraic group over a field k that is built by successive extensions from pieces which become unipotent over the algebraic closure. A classical analogue in the theory of algebraic groups provides a well-behaved model: a group admitting a chain of pieces, each of the simplest unipotent type over the base. The goal is to prove that an extension of a group of multiplicative type by such a unipotent group admits a section over k, and that the resulting extension splits. The natural route is induction on the length of the extension. The obstacle is that geometric unipotence alone supplies only twisted forms of the basic unipotent object, and a torsor under such a piece need not acquire a rational point merely because it is trivial over the algebraic closure. One would like a notion P of a group over k, weaker than requiring a rational structure on every factor yet strong enough that first cohomology of the factors vanishes over extensions of k, so that rational sections of torsors can be constructed step by step. It is not yet clear which filtration condition ensures this.",
+ "forbidden_terms": [
+  "k-résoluble",
+  "résoluble",
+  "k-resoluble",
+  "solvable",
+  "composition series",
+  "successive quotients"
+ ],
+ "reference": "A k-group G is k-résoluble if it admits a composition series 1 = G_0 ⊂ G_1 ⊂ ... ⊂ G_n = G by closed normal k-subgroups whose successive quotients are isomorphic over k to the additive group G_a, or equivalently if it has a characteristic composition series (G_i) whose quotients G_i/G_{i+1} are commutative and each admit a composition series with quotients isomorphic over k to G_a.",
+ "examples": [
+  "G_a over k: the additive group itself, a single quotient isomorphic to G_a.",
+  "G_a^n over k: a finite product of copies of the additive group, with the obvious composition series.",
+  "The group U_3 of upper unitriangular 3x3 matrices over k, with centre and quotient both isomorphic to G_a.",
+  "The vector group V_a of a finite-dimensional k-vector space V, which is isomorphic to G_a^(dim V) over k."
+ ],
+ "nonexamples": [
+  "G_m over k: a group of multiplicative type with no composition series having G_a quotients.",
+  "Z/2Z over k: a finite constant group, not unipotent and with no G_a factors.",
+  "SL_2 over k: a non-solvable group with no nontrivial normal subgroup isomorphic to G_a."
+ ],
+ "old_notion": "Geometric unipotence over the algebraic closure, which allows twisted additive factors and does not guarantee rational sections of torsors.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XIX_03#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 21,
+ "term": "normalisé par T avec le multiplicateur α",
+ "move": "Require a map to intertwine two actions of the same symmetry group.",
+ "guiding_question": "Which character makes a proposed subgroup map equivariant for conjugation?",
+ "situation": "We study homomorphisms from vector groups W(L), attached to a line bundle L over a base scheme S, into a reductive group G over S. A split maximal torus T of G acts on G by inner automorphisms, and the basic question is how a given homomorphism p sits relative to this action. The model case is a root subgroup of a reductive group over an algebraically closed field, which is conjugated by a maximal torus through its root character, so the torus action on the unipotent piece is governed by a single weight. Our goal is to build a systematic dictionary between torus characters and vector-group morphisms over an arbitrary base, so that the differential of a suitable monomorphism can be identified with a root weight space. At present, a homomorphism from a vector group does not determine which torus weight governs conjugation on its image, and the way the torus acts on the source is not linked to conjugation in G. What is missing is a notion P that relates these two actions on W(L) and G and that can be checked on a given homomorphism.",
+ "forbidden_terms": [
+  "normalisé par T",
+  "normalized by T",
+  "normalisé",
+  "normalized",
+  "multiplicateur",
+  "multiplier",
+  "équivariant",
+  "equivariant"
+ ],
+ "reference": "A morphism p : W(L) → G of S-group functors is normalized by a subgroup T of G with multiplier α if T acting on W(L) through α and on G by inner automorphisms makes p equivariant, i.e. t·p(x)·t⁻¹ = p(α(t)·x) for all t ∈ T and x ∈ W(L). Equivalently, the product map T ⋉_α W(L) → G, (t, x) ↦ t·p(x), is a group morphism.",
+ "examples": [
+  "The zero morphism W(L) → G, whose image is trivial, for any torus T and any multiplier α.",
+  "Any morphism W(L) → T into the torus itself, with trivial multiplier, since T centralizes its own image.",
+  "The upper unipotent embedding x ↦ [[1, x], [0, 1]] in GL₂ with diagonal torus T and multiplier α(t) = t₁/t₂.",
+  "Any morphism W(L) → C_G(T) into the centralizer of T, with trivial multiplier."
+ ],
+ "nonexamples": [
+  "The lower unipotent embedding x ↦ [[1, 0], [x, 1]] in GL₂ with diagonal torus T and multiplier α(t) = t₁/t₂, since conjugation by T scales x by t₂/t₁.",
+  "The upper unipotent embedding in GL₂ with diagonal torus T and multiplier α(t) = (t₁/t₂)², since conjugation scales x by t₁/t₂, not its square."
+ ],
+ "old_notion": "Normalization by T with trivial multiplier, i.e. T centralizing the image of p.",
+ "leak": []
+}

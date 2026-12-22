@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIV_03#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 239,
+ "term": "fibré principal homogène localement isotrivial (et semi-localement isotrivial)",
+ "move": "Require finite étale trivializations on neighbourhoods of points or finite sets.",
+ "guiding_question": "What does it mean for a local solution to be achievable by a finite cover?",
+ "situation": "Consider a space S and a group scheme G over S, together with a sheaf of sets P on the big fppf or étale site of S that carries a free transitive action of G. Such an object is known to become trivial after a fppf base change, and over fields it is often trivialized by a finite separable extension, much as a quaternion algebra splits after a finite separable extension of its base field. The task is to isolate, from this data, a condition that can be checked point by point on S: at each point one should be able to find a neighbourhood on which P becomes trivial after pulling back along some cover. The difficulty is that an arbitrary étale cover of a neighbourhood need not be finite, and finiteness is exactly what makes the trivialization controllable and what one needs to transfer the condition to torsors over local or semi-local schemes. One is trying to build a notion P of this kind, stated in terms of covers that are both finite and étale, and to understand what it means for a local trivialization to be realized by such a cover. What is missing is a precise formulation of the finiteness requirement and of how it behaves when one passes to finite sets of points inside an affine open.",
+ "forbidden_terms": [
+  "isotrivial",
+  "isotriviality",
+  "localement isotrivial",
+  "semi-localement isotrivial",
+  "locally isotrivial",
+  "semi-locally isotrivial",
+  "isotrivialité"
+ ],
+ "reference": "A torsor P under a group scheme G over S is locally isotrivial if every point s of S has an open neighbourhood U and a finite étale surjective morphism S' → U such that the base change P_{S'} is trivial. It is semi-locally isotrivial if the same holds for every finite set of points of S lying in an affine open, with a single such U and S' serving the whole finite set.",
+ "examples": [
+  "A constant torsor G × S under any group scheme G over S, which is trivial on S itself.",
+  "A torsor under a finite étale group scheme over a field that splits over a finite separable extension of that field.",
+  "A torsor under G = GL_n over a local ring, which is trivial by Hensel-type arguments when the residue fields are separable over the base.",
+  "A torsor under a smooth affine group scheme over a normal noetherian base that is trivial over a finite étale cover of each local neighbourhood."
+ ],
+ "nonexamples": [
+  "A torsor under a non-split form of PGL_2 over a field, such as one coming from a quaternion algebra that does not split over any finite separable extension of that field.",
+  "A torsor over a scheme whose local trivializations exist only after an étale cover that cannot be refined to a finite one over any neighbourhood of a given point.",
+  "A torsor over a non-normal base where the finite étale covers available near a singular point fail to trivialize the torsor."
+ ],
+ "old_notion": "A torsor that is trivial after a fppf or étale base change with no finiteness requirement on the cover.",
+ "leak": []
+}

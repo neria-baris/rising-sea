@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_04#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 134,
+ "term": "morphisme cohérent de topos",
+ "move": "Require preservation of both compact and quasi-separated objects.",
+ "guiding_question": "How can preservation of a class extend to maps between its members?",
+ "situation": "Geometric morphisms between categories of sheaves on sites form a rich family, and one wants to isolate a subclass governed by finiteness. In the model case of spectral spaces, a continuous map can carry the basic finitely built open sets to sets of the same kind, and it respects how those sets overlap. Transporting this behaviour to sheaf categories is not automatic. Knowing how an inverse image treats individual finitely built objects says nothing about how it treats the arrows joining them, or the overlaps between two such objects. One is trying to build a notion P for geometric morphisms that forces finiteness to propagate to these arrows, so that a single verdict covers every pair of members of the class. What is missing is a formulation of P that is stated for the morphism itself, checkable from its inverse image functor, and strong enough that the propagation holds in general rather than only in special cases. The aim is a clean criterion that a reader can apply to any given morphism and that matches the behaviour seen in the spectral model.",
+ "forbidden_terms": [
+  "coherent",
+  "cohérent",
+  "coherence",
+  "quasi-compact",
+  "quasi-separated",
+  "quasi-séparé",
+  "quasicompact",
+  "topoi"
+ ],
+ "reference": "A geometric morphism f from F to E is coherent if it is both quasi-compact and quasi-separated. Here f is quasi-compact when its inverse image f^*(X) is quasi-compact for every quasi-compact object X of E, and quasi-separated when f^*(X) is quasi-separated for every quasi-separated object X of E.",
+ "examples": [
+  "The identity geometric morphism of a sheaf category, whose inverse image is the identity functor.",
+  "The point of a finite topological space, viewed as a geometric morphism to the category of sets.",
+  "The restriction along an open inclusion of a finite space, where restricting a quasi-compact sheaf to the open part stays quasi-compact."
+ ],
+ "nonexamples": [
+  "A morphism whose inverse image preserves quasi-compact objects but sends some quasi-separated object to one that is not quasi-separated.",
+  "A morphism that preserves quasi-separated objects but whose inverse image sends a quasi-compact object to a non-quasi-compact object, as with restriction to a non-quasi-compact open subset."
+ ],
+ "old_notion": "Preservation of compact objects alone, which does not control their overlaps.",
+ "leak": []
+}

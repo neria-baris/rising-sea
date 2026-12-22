@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_31#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": "251",
+ "term": "faisceau des germes de fonctions méromorphes relatives à S",
+ "move": "Shrink the multiplicative set being inverted to the elements that remain admissible after every specialisation.",
+ "guiding_question": "Which of the objects I formally invert or divide by become degenerate at some parameter value, and what happens if I allow only those that never do?",
+ "situation": "Let S be a parameter line and let X over S be a flat, finitely presented family of curves. On X we have quotients a/b of regular functions, and we want to restrict such a quotient to every fibre X_s and to compare the restrictions under base change, so that divisors on the individual fibres can be produced uniformly. Consider the quotient x/(x-1) on the family: its denominator is nonzero on every fibre, so the quotient restricts to each curve. The quotient 1/t, with t the parameter, fails, because its denominator vanishes identically on the fibre over t = 0 and nothing can be restricted there. What is missing is a notion P of admissible quotient on X: a class of quotients that is closed under restriction to fibres and under base change, and that behaves well on each fibre. The aim is a sheaf of rings on X whose global sections yield the canonical homomorphism needed for divisors on the fibres. Determine which quotients should satisfy P, and how the condition is checked fibre by fibre.",
+ "forbidden_terms": [
+  "meromorphic",
+  "meromorphic functions",
+  "fonctions méromorphes relatives",
+  "faisceau des germes",
+  "relative to S",
+  "M_{X/S}",
+  "germs of"
+ ],
+ "reference": "The sheaf M_{X/S} of rings whose sections over an open subset U of X are the meromorphic functions f on U such that, for every point s of S, the restriction of f to the fibre X_s is regular. Its sections over X are the meromorphic functions on X relative to S, forming the set M(X/S).",
+ "examples": [
+  "x/(x-1) on the family Spec k[t,x] over Spec k[t]: the denominator x-1 is nonzero on every fibre, so the quotient restricts to each one.",
+  "1/(x-t) on the family Spec k[t,x] over Spec k[t]: on the fibre over s it becomes 1/(x-s), whose denominator is a nonzero element of k[x].",
+  "1/(1+tx) on the family Spec k[t,x] over Spec k[t]: on the fibre over s the denominator becomes 1+sx, which is nonzero in k[x].",
+  "Any regular function on X, viewed as a quotient with denominator 1, restricts to every fibre."
+ ],
+ "nonexamples": [
+  "1/t on the family Spec k[t,x] over Spec k[t]: the denominator t vanishes identically on the fibre over t = 0.",
+  "1/x on Spec k[t,x]/(tx) over Spec k[t]: the denominator x vanishes identically on each fibre over s nonzero, so the quotient has no restriction there."
+ ],
+ "old_notion": "The ordinary sheaf of meromorphic functions on X, whose sections are quotients with arbitrary denominators that are nonzero divisors on X, without any condition on the fibres.",
+ "leak": []
+}

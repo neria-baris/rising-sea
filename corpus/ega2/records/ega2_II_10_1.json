@@ -1,0 +1,30 @@
+{
+ "id": "ega2_II_10#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~2",
+ "page": 76,
+ "term": "très ample (relativement à q)",
+ "move": "Turn the existence of an embedding into a property of the object that induces it, then remove the auxiliary choice by testing with the canonical maximal datum.",
+ "guiding_question": "My property is stated as 'there exists an embedding'. Which piece of data on the object remembers that embedding, and is there a canonical choice that works whenever any choice does?",
+ "situation": "Let q: X → Y be a morphism of schemes and let L be an invertible sheaf on X. The standard model is projective space P^n over a field k with its twisting sheaf O(1): global sections of O(1) map the space into projective space and separate its points, so the whole structure is captured by one finite-dimensional linear system. Over a general base Y, the pushforward q_*L need not be of finite type, so there is no fixed projective space to map into and no finite list of sections to use. One wants a condition on the pair (X, L) relative to q that does not depend on any chosen quasi-coherent sheaf or any chosen embedding, so that a single canonical test decides it. Such a notion should hold for the twisting sheaf on a closed subscheme of a projective space over Y, and it should be checkable without searching over possible embeddings. What is missing is a notion P of L relative to q that is intrinsic in this way, together with a proof that it can be tested on one canonical choice.",
+ "forbidden_terms": [
+  "très ample",
+  "very ample",
+  "ample",
+  "très ample pour",
+  "relatively ample"
+ ],
+ "reference": "An invertible sheaf L on X is very ample for q: X → Y if there exist a quasi-coherent sheaf ℰ on Y and a Y-immersion i: X → P(ℰ) such that L is isomorphic to i*(O_P(1)). Thus L is very ample for q when X is realized as a Y-immersed subscheme of a projective bundle over Y with L equal to the pullback of the twisting sheaf.",
+ "examples": [
+  "O(1) on P^n_k with q: P^n_k → Spec k, the standard case where ℰ can be taken as the dual of the space of global sections.",
+  "O_X(1) on a closed subscheme X of P^n_Y with q the structure map of X over Y, where the closed immersion gives the required Y-immersion.",
+  "The trivial sheaf O_Y on Y with q the identity of Y, using ℰ = O_Y so that P(ℰ) = Y and the immersion is the identity."
+ ],
+ "nonexamples": [
+  "The trivial sheaf O on P^1_k with q: P^1_k → Spec k: its only global sections are constants, so any induced map to projective space is constant and not an immersion.",
+  "The trivial sheaf O on the line with doubled origin over k with q its structure map: an immersion into a projective bundle over k would force the scheme to be separated, and it is not."
+ ],
+ "old_notion": "Over a field, L is very ample if X admits a closed immersion into some P^n_k with L the pullback of O(1), which requires finitely many sections of L and a fixed embedding.",
+ "leak": []
+}

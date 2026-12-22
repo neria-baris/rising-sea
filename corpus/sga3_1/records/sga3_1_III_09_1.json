@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_III_09#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~2",
+ "page": 176,
+ "term": "foncteur en groupes commutatifs N0 (défini par Hom(n_{Y0/X0}, J))",
+ "move": "Give the coefficient object the symmetry action that appears when choices are varied, and pass to the quotient by those variations.",
+ "guiding_question": "Which part of my obstruction depends on a choice I could vary, and what differential describes that dependence?",
+ "situation": "A subgroup H of a group G deforms infinitesimally into a subalgebra h of g. Its first-order deformations are classified by 1-cocycles with values in g/h, where H acts by the adjoint action, and obstructions live in degree 2. Here one works over a base S0 with a closed subscheme Y0 inside a scheme X0, and a flat subscheme Y_J of X lying over it. The goal is to decide whether a flat subgroup of X lifting Y_J exists, and to describe all such subgroups. A naive approach fails: the obstruction D_Y is computed from an arbitrary flat lift Y, so a nonzero value for one lift says nothing about the others. What is missing is a notion P, a coefficient object built from the geometry of the pair (X0, Y0) and carrying a natural action of Y0, such that the obstruction becomes a class independent of the lift. One must identify which part of the obstruction moves with the choice of lift and what differential describes that motion.",
+ "forbidden_terms": [
+  "N0",
+  "foncteur en groupes commutatifs",
+  "commutative group functor",
+  "conormal module",
+  "groupes commutatifs",
+  "Hom"
+ ],
+ "reference": "For each S0-scheme T, let N0(T) be the group of O_T-linear homomorphisms from the pullback of the conormal sheaf n_{Y0/X0} to O_T to the pullback of the ideal sheaf J to O_T, that is, Hom_{O_T}(n_{Y0/X0} tensor O_{S0} O_T, J tensor O_{S0} O_T). This makes N0 a commutative group functor on S0-schemes. Y0 acts on it through inner automorphisms of X0.",
+ "examples": [
+  "S0 = Spec k, n free of rank 2 and J = O: N0 is the vector group G_a^2.",
+  "S0 = Spec k, n = k and J = k: N0 is the additive group G_a over k.",
+  "n locally free of rank r and J locally free of rank s over S0: N0 is the vector group of r-by-s matrices.",
+  "n = 0: N0 is the trivial group functor."
+ ],
+ "nonexamples": [
+  "T maps to the set of all additive but not O_T-linear maps from n tensor O_T to J tensor O_T: a group, but not O_T-linear, so not N0.",
+  "T maps to Hom_{O_T}(J tensor O_T, n tensor O_T), the reversed direction, which generally has the wrong variance and action.",
+  "T maps to the set of all set-theoretic maps from n tensor O_T to J tensor O_T: a set, not a group, and not linear at all."
+ ],
+ "old_notion": "",
+ "leak": []
+}

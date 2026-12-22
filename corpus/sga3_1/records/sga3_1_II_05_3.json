@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_II_05#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 95,
+ "term": "crochet [x, y] sur Lie(G/S)",
+ "move": "Differentiate a symmetry action and evaluate the resulting operator on a second infinitesimal element.",
+ "guiding_question": "How can the interaction of two independent infinitesimal directions be isolated?",
+ "situation": "Let S be a base scheme and G a smooth group functor over S satisfying the goodness conditions, so that its infinitesimal neighbourhood of the identity is controlled by a module of first-order directions. The known structure is additive: these directions can be added, scaled, and transported along morphisms of groups. One also has a model example in which G consists of invertible matrices over a ring, where one can study how two infinitesimal deformations interact by multiplying their expansions and examining the leftover term. The problem is to produce, from the group itself and without choosing coordinates, an operation on this module that records how far G fails to be commutative to first order. Any such operation must be bilinear over the base, compatible with base change, and functorial in morphisms of groups. Currently the module carries no such operation, since addition and scalar multiplication are blind to the order in which two directions are applied. The goal is to isolate a notion P that captures this order dependence, using two independent square-zero variables, and to show that it satisfies the Jacobi identity.",
+ "forbidden_terms": [
+  "bracket",
+  "crochet",
+  "commutator",
+  "Lie bracket",
+  "adjoint action",
+  "ad map",
+  "[x, y]",
+  "ad(x)"
+ ],
+ "reference": "For a good S-group G, the bracket on Lie(G/S) is the map Lie(G/S) ×_S Lie(G/S) → Lie(G/S), (x, y) ↦ [x, y] = ad(x)·y, where ad: Lie(G/S) → End_{OS-mod.}(Lie(G/S)) is the map induced by the adjoint action Ad: G → Aut_{OS-mod.}(Lie(G/S)). This operation is OS-bilinear.",
+ "examples": [
+  "gl_n(R) for a commutative ring R: the Lie module of GL_n over R, where the operation sends (X, Y) to XY − YX.",
+  "sl_2 over a field k: the trace-zero part of the Lie module of SL_2, with the operation given by the matrix commutator.",
+  "The additive group G_a over S: its Lie module with the zero operation, since the group is commutative.",
+  "A split torus G_m over S: its Lie module with the zero operation, since the group is commutative."
+ ],
+ "nonexamples": [
+  "R^3 with the cross product: bilinear and alternating, but not induced by any adjoint action of a group.",
+  "Matrices with the Jordan product XY + YX: bilinear and symmetric, so not alternating, and not functorial in group morphisms.",
+  "A free module with an arbitrary bilinear map defined coordinatewise: bilinear, but not compatible with base change or group morphisms."
+ ],
+ "old_notion": "The first-order module with only addition and scalar multiplication, and no bilinear operation.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_38#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 559,
+ "term": "bialgèbre (covariante) de G",
+ "move": "Use a universal test object to compress a compatible family.",
+ "guiding_question": "When does one test object determine an entire compatible family?",
+ "situation": "Let k be an artinian ring and let G be a formal group over k whose associated functor is topologically flat. For each finite-length test k-algebra A, G yields an ordinary algebra of distributions, and these algebras form a family compatible with the maps between test algebras. The model case is a finite locally free group: there the dual of the coordinate ring is a single honest algebra, and the whole family collapses to one object. For an artinian base one would like the same economy, a single algebra that encodes G in place of a family of coalgebras indexed by all test algebras. The difficulty is that for a non-artinian base the base itself need not be a finite-length test object, so a single evaluation no longer obviously determines the family. What is missing is a notion P that recovers the compatible family from one piece of data, is preserved under base change, and is compatible with flatness and cocommutativity. The goal is to construct such an object and to show that it classifies topologically flat formal groups.",
+ "forbidden_terms": [
+  "bialgebra",
+  "bialgèbre",
+  "covariant bialgebra",
+  "H(G)",
+  "Hopf algebra",
+  "covariant"
+ ],
+ "reference": "For an artinian ring k and a topologically flat k-formal group G, the covariant bialgebra of G is the value H(G)(k) of the functor H(G) at k itself. Because the functor H(G) is determined by this value, H(G)(k) carries the full structure of G and is a bialgebra over k.",
+ "examples": [
+  "The dual Hopf algebra of the coordinate ring of a finite locally free commutative k-group scheme, which is its distribution algebra.",
+  "The formal completion of a smooth commutative k-group along its identity section, with its covariant object given by the dual of the power series ring.",
+  "A finite flat k-group scheme of multiplicative type, whose dual algebra is spanned by the characters of the group.",
+  "The formal group of a p-divisible group over a perfect field, whose covariant object is the value at the base field."
+ ],
+ "nonexamples": [
+  "The coordinate ring of a formal group itself, which is a contravariant object of functions rather than the dual object of distributions.",
+  "The value at a finite-length test algebra A different from k, which does not by itself determine the compatible family over all bases.",
+  "A formal group that fails topological flatness, so that the functor has no value at k with the required structure."
+ ],
+ "old_notion": "A compatible family of coalgebras H(G)(A) indexed by all finite-length test k-algebras A, as in the earlier treatment of formal groups.",
+ "leak": []
+}

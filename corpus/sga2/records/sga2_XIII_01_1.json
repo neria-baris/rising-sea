@@ -1,0 +1,31 @@
+{
+ "id": "sga2_XIII_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 144,
+ "term": "J cofini",
+ "move": "Replace a finiteness property that fails by finiteness of the object as seen by a test object attached to the support, chosen so that it recovers the known notion at both extremes.",
+ "guiding_question": "When the finiteness I want is false, what weaker finiteness holds in both degenerate cases where I already know the answer, and is it closed under the operations I need?",
+ "situation": "Let A be a noetherian ring and J an ideal of A. For a module M of finite type over A, the local cohomology modules H^i_J(M) are generally not finitely generated, so the naive finiteness statement is false, and the available finiteness theorem only identifies when these modules are finite. Two degenerate situations are already understood. When A is complete local and J is its maximal ideal, the local cohomology modules are Artinian, and a suitable test-module computation returns finite answers. When J is zero, the required property reduces to finite generation of M. The aim is a second affine finiteness theorem valid for every ideal J, expected to follow from an affine duality theory in which the dual of a finite complex is controlled by a notion P of smallness for J-torsion modules. A notion P should specialise to Artinian when J is maximal and to finite type when J is zero, and it should be closed under the operations the duality requires. No candidate for P with these properties is currently known, so the conjectures cannot yet be formulated precisely.",
+ "forbidden_terms": [
+  "J cofini",
+  "J-cofinite",
+  "cofinite",
+  "cofiniteness"
+ ],
+ "reference": "A module M is J-cofinite if its support is contained in V(J) and, for every integer i, the module Ext^i_A(A/J, H^i_J(M)) is finitely generated, where H^i_J(M) denotes the local cohomology module with support in V(J). The support condition is what distinguishes this from a bare Ext finiteness requirement.",
+ "examples": [
+  "Any finitely generated module M over A, with J = 0, since the support condition is vacuous and Ext^0(A, M) = M.",
+  "The residue field k of a complete local ring A, with J the maximal ideal, since Hom(k, k) = k is finite.",
+  "The injective hull E of the residue field of a complete local ring A, with J the maximal ideal, since Hom(k, E) is one-dimensional and higher Ext vanish.",
+  "A module of finite length over a local ring A, with J the maximal ideal, since its support lies in V(J) and its Hom from the residue field is finite."
+ ],
+ "nonexamples": [
+  "The fraction field of a domain A, with J a nonzero proper ideal, since its support is {(0)}, which is not contained in V(J).",
+  "Q/Z over Z with J = (p), since its support contains every nonzero prime q other than p, so the support condition fails.",
+  "A countable direct sum of copies of the residue field of a complete local ring A, with J the maximal ideal, since its Hom from the residue field is an infinite direct sum that is not finitely generated."
+ ],
+ "old_notion": "Artinian modules (the notion for J maximal), and finite-type modules (the notion for J = 0); neither covers arbitrary ideals.",
+ "leak": []
+}

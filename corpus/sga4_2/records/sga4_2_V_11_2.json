@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_V_11#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 88,
+ "term": "théorème du changement de base relativement à G",
+ "move": "Isolate the diagrams for which two relevant operations commute up to a canonical isomorphism.",
+ "guiding_question": "For which diagrams can two operations be interchanged without changing the resulting invariant?",
+ "situation": "Consider a simplicial object together with its augmentation, where each term of the diagram carries a sheaf valued in a fixed abelian setting, and one wants to understand when the cohomology of the augmented object reflects that of its terms. A model case is a proper continuous map: there, the cohomology of a pulled-back sheaf can be compared with the pullback of the derived direct image, and the comparison is an isomorphism. The goal is a localization criterion for G-cohomological descent: a property of the augmented object that can be verified by checking degreewise conditions on suitable squares of maps. The difficulty is that pulling back and taking derived pushforward do not commute automatically, so for a given square one must decide whether the comparison morphism between the two composites is invertible. The natural candidate is a notion P of squares for which this comparison is an isomorphism. Once such squares are identified, the degreewise comparisons should assemble into a comparison for the whole augmented object. What remains open is which diagrams admit notion P, and whether this property is stable under the operations used to build the augmented object. For which diagrams can two operations be interchanged without changing the resulting invariant?",
+ "forbidden_terms": [
+  "base change theorem",
+  "base change",
+  "changement de base",
+  "flat",
+  "plat",
+  "ξ_G"
+ ],
+ "reference": "A commutative square (3.2.2.1) satisfies the base change theorem relative to G if all of its arrows are flat and the base change morphism ξ_G associated to the square is an isomorphism. The flatness requirement is part of the definition, so a square whose arrows are not all flat never satisfies it, even when ξ_G happens to be invertible.",
+ "examples": [
+  "The identity square on a scheme, where all four arrows are identity morphisms, which are flat and give an invertible comparison.",
+  "A cartesian square whose base morphism is flat and whose other arrows are open immersions, so the fiber product is an open subscheme and ξ_G is an isomorphism.",
+  "The square Spec(B) → Spec(A), with A → B flat, base changed along a flat morphism Spec(A') → Spec(A), where the tensor product A' ⊗_A B gives a flat cartesian square.",
+  "A cartesian square of vector spaces over a field k, where every arrow is a linear map, hence flat, and the comparison is an isomorphism."
+ ],
+ "nonexamples": [
+  "A cartesian square in which one arrow is the closed immersion of the origin into the affine line over k, which is not flat, so the square fails even if the comparison is invertible.",
+  "A non-cartesian commutative square of flat morphisms whose comparison morphism is not an isomorphism."
+ ],
+ "old_notion": "",
+ "leak": []
+}

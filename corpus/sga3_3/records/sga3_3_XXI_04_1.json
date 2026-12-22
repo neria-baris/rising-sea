@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXI_04#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 92,
+ "term": "morphisme de données radicielles",
+ "move": "Define structure-preserving maps by requiring compatibility with both a discrete invariant and its dual.",
+ "guiding_question": "What should a map between dual invariants preserve so it automatically transports the symmetry operations and their classification?",
+ "situation": "Known: a root datum consists of a free abelian group of characters with a finite set of roots, paired with a dual lattice carrying coroots. Each root has a reflection built from its pairing with the corresponding coroot, and the reflections generate a Weyl group acting on the lattice. The model example is the pair SL₂ and PGL₂: their maximal tori have character lattices and dual lattices that are related in a controlled way, and their root and coroot identifications line up across the two groups. One wants to organize these root structures into a framework where root geometry and Weyl actions can be carried from one structure to another. What is missing is a notion P relating two such structures. Notion P should tell when a comparison between their lattices is compatible with the roots and with the coroots at the same time. Matching the roots alone does not settle the question, because the reflections involve coroots as well. Matching only over the rationals also loses the integral lattice information that matters. The goal is a notion P under which the symmetry operations and their classification transfer automatically.",
+ "forbidden_terms": [
+  "morphisme de données radicielles",
+  "morphism of root data",
+  "root datum morphism",
+  "morphisme",
+  "morphism",
+  "bijection",
+  "transpose"
+ ],
+ "reference": "Let R′ = (M′, R′, M′∨, R′∨) and R = (M, R, M∨, R∨) be root data, with M′ and M their character lattices. A morphism f: R′ → R is a homomorphism of lattices f: M′ → M such that f maps the roots R′ bijectively onto the roots R, and its transpose tf: M∨ → M′∨ maps the coroots R∨ bijectively onto the coroots R′∨.",
+ "examples": [
+  "The identity map on any root datum R, viewed as a morphism R → R.",
+  "The inverse of an isomorphism of root data, which is again a morphism in the reverse direction.",
+  "The composite of two morphisms of root data, which is again a morphism.",
+  "An isomorphism of root data given by a lattice isomorphism that carries roots to roots and coroots to coroots, such as relabeling a root datum by an automorphism of its lattice."
+ ],
+ "nonexamples": [
+  "A lattice map that sends the roots bijectively onto the roots but whose transpose sends the coroots to a different set, so the reflections do not correspond.",
+  "A lattice map that sends the roots onto the roots bijectively but is not surjective onto the target lattice, for example a map onto an index-2 sublattice.",
+  "A rational linear isomorphism that matches roots and coroots over the rationals but is not an isomorphism of integral lattices."
+ ],
+ "old_notion": "A linear map between root systems that preserves the set of roots, ignoring the coroots and the integral lattice.",
+ "leak": []
+}

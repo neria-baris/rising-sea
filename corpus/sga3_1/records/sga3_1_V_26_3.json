@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_V_26#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 463,
+ "term": "invariant à droite",
+ "move": "Require an identity to persist under all changes of test object.",
+ "guiding_question": "Which universal tests capture a symmetry independently of available points?",
+ "situation": "Let G be a group scheme over a base S, and consider differential operators acting on its functions. In the classical case of a Lie group, one has a rich family of operators that behave well under the group's own action on itself, and these are determined by their values at the identity. Over a general base, however, a group scheme may have few rational points, and checking a condition only on sections defined over S misses how the operator behaves on points with values in other rings. The goal is to build a notion P that singles out exactly those global operators on G that are controlled by data at the identity, and to prove that such operators correspond bijectively to deviations determined at the origin. What is missing is a formulation of P that is checked uniformly against all base changes and all points of G, rather than against the points that happen to exist over S. Such a formulation should not depend on which points are available, and it should reduce to the familiar classical picture when S is a point and G is a Lie group.",
+ "forbidden_terms": [
+  "invariant à droite",
+  "right-invariant",
+  "invariant",
+  "invariance",
+  "invariant differential operator"
+ ],
+ "reference": "A differential operator D of G over S is right-invariant if, for every base change T → S and every section g: T → G × T, the conjugate of D_T by g equals D_T again, i.e. (D_T)^g = D_T. The condition must hold on the base change T for all such g, not only on sections over S.",
+ "examples": [
+  "d/dx on the additive group G_a = Spec Z[x] over Z, which commutes with every translation x ↦ x + t.",
+  "The divided-power operators ∂^(n) = (1/n!) d^n/dx^n on G_a, which are stable under all base changes.",
+  "x·d/dx on the multiplicative group G_m = Spec Z[x, x^{-1}], which is unchanged under scaling x ↦ tx.",
+  "The operator obtained from a tangent vector at the identity of a smooth group by extending it through its own translations."
+ ],
+ "nonexamples": [
+  "x·d/dx on G_a: the coefficient x becomes x + t under translation, so the operator changes.",
+  "Multiplication by the coordinate x on the coordinate ring of G_a: a zero-order operator that is not stable under shifting x ↦ x + t."
+ ],
+ "old_notion": "Stability tested only on sections over the base S itself, without requiring it after every base change.",
+ "leak": []
+}

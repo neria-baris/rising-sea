@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_13#4",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 104,
+ "term": "préschéma régulier en codimension >= k, propriété (R_k)",
+ "move": "Restrict a global property by bounding the size of its failure locus.",
+ "guiding_question": "How small must the exceptional locus be for the desired theorem?",
+ "situation": "A researcher studies locally noetherian schemes and wants a normality criterion for them. The model example is a scheme that is regular at every point, which is well behaved but too strong for the theorem under study. That theorem only needs control over the small-dimensional part of the scheme. The known tool is a normality criterion built from a depth-type condition together with a weaker regularity-type condition that is required only in low dimension. The researcher is trying to build a notion P, a property of a scheme X that is weak enough to hold for schemes that fail to be regular only on a small set of points, yet strong enough to feed the criterion. Test cases include cones over smooth varieties, whose singular point is isolated but whose dimension varies. What is missing is a precise way to say how small the bad set of points must be, relative to the dimension at which the regularity requirement applies. Formulate notion P so that the desired theorem follows without assuming regularity everywhere.",
+ "forbidden_terms": [
+  "régulier en codimension",
+  "regular in codimension",
+  "R_k",
+  "codimension",
+  "regularity in codimension",
+  "non-regular locus"
+ ],
+ "reference": "A locally noetherian prescheme X satisfies (R_k) if the set of points at which X is not regular has codimension greater than k; equivalently, every point x whose local ring O_{X,x} has dimension at most k is a regular point. Regularity at every point is the case in which this holds for all k.",
+ "examples": [
+  "The affine line over a field: regular everywhere, so it satisfies the property for every k.",
+  "Spec k[x,y,z]/(xz - y^2), the quadric cone surface: its only nonregular point is the vertex, of codimension 2, so it satisfies the property for k = 1 but not k = 2.",
+  "Spec k[x,y,z,w]/(xw - yz), the cone over a smooth quadric threefold: its only nonregular point is the vertex, of codimension 3, so it satisfies the property for k = 2 but not k = 3.",
+  "The spectrum of a regular local ring of dimension 2 localized at its closed point: regular, hence satisfies the property for all k."
+ ],
+ "nonexamples": [
+  "The nodal plane cubic y^2 = x^2(x + 1): its singular point has codimension 1, so it satisfies the property for k = 0 but fails it for k = 1.",
+  "The cuspidal cubic y^2 = x^3: its singular point has codimension 1, so it fails the property for k = 1.",
+  "Spec k[x]/(x^2): nonreduced, so every point is nonregular, and the nonregular locus has codimension 0, which fails the property already for k = 0."
+ ],
+ "old_notion": "Regularity at every point of the scheme, which is the stronger condition that all local rings are regular local rings.",
+ "leak": []
+}

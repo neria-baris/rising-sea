@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXI_03#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 84,
+ "term": "C(R+)",
+ "move": "Realize a discrete sign choice as the entire region of parameters producing it.",
+ "guiding_question": "Can I interpret each combinatorial choice as the region of all continuous parameters that produce it?",
+ "situation": "Let V be a finite-dimensional real Euclidean space with a finite set R of vectors called roots, closed under the reflections they generate. Each root defines a hyperplane in the dual space V* where its pairing with a vector vanishes. In the dual plane of the rank-two case A2, these lines cut the plane into six sectors, and along each sector the sign of every root is constant. A consistent choice of one half of the roots selects one of these sectors, but the choice is currently described only as a finite list of roots obeying certain algebraic relations. This list hides how different choices connect through adjacent sectors, and it does not say which constraints are genuinely needed to bound a sector. The aim is to realize every such algebraic choice as a geometric object: a region of the complement of the root hyperplanes, so that these regions cover the complement without overlap, each region is convex, and each is cut out by a minimal set of walls. What is missing is a notion P that turns each algebraic choice into such a region.",
+ "forbidden_terms": [
+  "C(R+)",
+  "C (R+)",
+  "Weyl chamber",
+  "chamber",
+  "positive system",
+  "racines positives",
+  "chambre de Weyl"
+ ],
+ "reference": "For a positive system R+ of roots in a root system R in V, C(R+) is the set of vectors x in V* such that the pairing of x with every root alpha in R+ is strictly positive. It is an open convex cone in V*, and it is empty of any root hyperplane because the strict inequalities exclude the hyperplanes.",
+ "examples": [
+  "A1 with R+ = {alpha}: the open half-line of x in V* with <x, alpha> > 0.",
+  "A1 with R+ = {-alpha}: the open half-line of x in V* with <x, alpha> < 0.",
+  "A2 with R+ = {alpha1, alpha2, alpha1+alpha2}: vectors with <x, alpha1> > 0 and <x, alpha2> > 0, where the third inequality follows from the first two.",
+  "A2 vector x with <x, alpha1> = 1 and <x, alpha2> = 1, the point (1,1) in simple-root coordinates."
+ ],
+ "nonexamples": [
+  "A2 vector x with <x, alpha1> = 2 and <x, alpha2> = -1: alpha1 is positive but alpha2 is negative, so x lies in an adjacent sector.",
+  "A1 vector x = 0: all pairings vanish, so the strict inequality fails.",
+  "A2 vector x with <x, alpha1> = 0 and <x, alpha2> = 1: x lies on a root hyperplane, so alpha1 is not strictly positive."
+ ],
+ "old_notion": "A bare combinatorial list of positive roots, with no associated subset of V*.",
+ "leak": []
+}

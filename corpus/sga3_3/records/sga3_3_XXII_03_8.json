@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_03#8",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 133,
+ "term": "sous-groupe de type (R)",
+ "move": "Require a smooth connected subgroup to contain a Cartan subgroup on each fibre.",
+ "guiding_question": "What condition lets a smaller object retain the coordinates of its ambient object?",
+ "situation": "Let G be a smooth, finitely presented group scheme over a base S, with connected fibres, whose fibres are reductive groups of the kind studied in the ambient text. Consider closed subgroup schemes H of G. The model example is the block diagonal subgroup GL_p × GL_q inside GL_{p+q}, which visibly carries much of the structure of GL_{p+q}: it shares its diagonal coordinates and its root-theoretic arguments. The goal is to show that such subgroups inherit the structural arguments available for the ambient group, namely the properties (RR) and (RA) established in the preceding section. An arbitrary closed subgroup can fail to be smooth, can have disconnected fibres, or can lose the coordinates of G altogether. For instance, the scalar matrices in GL_2 have a sensible dimension but miss the ambient coordinates completely. What is missing is a notion P that singles out the subgroups which keep these coordinates uniformly over the base, so that the transfer results apply to them. One would formulate P as a fibrewise condition on H relative to G, and then prove the transfer.",
+ "forbidden_terms": [
+  "type (R)",
+  "de type (R)",
+  "type R",
+  "Cartan subgroup",
+  "Cartan",
+  "torus",
+  "sous-groupe de Cartan"
+ ],
+ "reference": "A closed subgroup scheme H of a smooth, finitely presented group scheme G over S with connected fibres is of type (R) if H is smooth, of finite presentation, and has connected fibres, and each fibre H_s contains a Cartan subgroup of G_s. The smoothness, finite presentation and connected-fibre conditions are imposed on H itself, and the Cartan condition is checked fibrewise over every point s of S.",
+ "examples": [
+  "The diagonal subgroup of invertible diagonal matrices in GL_n over a field, which is itself a Cartan subgroup of GL_n.",
+  "The block diagonal subgroup GL_p × GL_q inside GL_{p+q}, which contains the diagonal subgroup of GL_{p+q}.",
+  "The Borel subgroup of invertible upper triangular matrices in GL_n, which contains the diagonal subgroup."
+ ],
+ "nonexamples": [
+  "The scalar subgroup G_m inside GL_2, which contains no Cartan subgroup of GL_2.",
+  "The group of upper unitriangular matrices in GL_n, which is unipotent and contains no Cartan subgroup of GL_n.",
+  "The finite group of permutation matrices in GL_n, which is not connected."
+ ],
+ "old_notion": "",
+ "leak": []
+}

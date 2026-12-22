@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_18#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 143,
+ "term": "anneau strictement local",
+ "move": "Strengthen a local notion until every cover in the chosen class splits, by also trivializing the covers that live on the residue field.",
+ "guiding_question": "What are the objects on which every cover I allow has a section, that is, what are the points of my notion of locality?",
+ "situation": "Let A be a commutative local ring with maximal ideal m and residue field k, and let S = Spec A with closed point s. Work with the étale topology, whose covers are families of étale morphisms. A recurring question is which local rings behave like points for this topology: on such a ring, every étale morphism X → S that has a point over s should admit a section passing through that point. The ring of germs of holomorphic functions at a point of the complex line is a model case, and so is the stalk of the structure sheaf at a geometric point of a scheme, taken in the étale topology, which is the natural local object of that topology. The goal is to describe the rings on which this section property holds, and to show that for such a ring a local map from an étale-local algebra is unique once a map on residue fields is fixed. What is missing: a local ring can have the property that simple roots of polynomials lift and still carry nontrivial étale covers coming from finite separable extensions of k, so the section property is not captured by the residue-field condition alone. Determine a notion P on local rings that is exactly the condition under which every étale cover of S splits through s, and check that the model cases satisfy P while the real numbers and the p-adic integers do not.",
+ "forbidden_terms": [
+  "strictly local",
+  "strictement local",
+  "anneau strictement local",
+  "strictly local scheme",
+  "henselian",
+  "separably closed",
+  "strict henselization",
+  "henselization"
+ ],
+ "reference": "A local ring is strictly local if it is henselian and its residue field is separably closed; equivalently, every étale covering of its spectrum is trivial. A scheme is strictly local if it is isomorphic to the spectrum of a strictly local ring.",
+ "examples": [
+  "C, or an algebraic closure of F_p, viewed as a local ring over itself.",
+  "C[[x]], the formal power series ring over C: complete, with algebraically closed residue field.",
+  "The ring of germs of holomorphic functions at 0 in C.",
+  "The stalk at a geometric point of a scheme of finite type over an algebraically closed field, in the étale topology."
+ ],
+ "nonexamples": [
+  "R, the real numbers: its residue field is itself, but C is a nontrivial separable extension of it.",
+  "Z_p, the p-adic integers: complete, but the residue field F_p is not separably closed.",
+  "k[x] localized at (x), for algebraically closed k: the étale cover y^2 = 1 + x has a point over the closed point but no section through it."
+ ],
+ "old_notion": "A henselian local ring: keeps the lifting of roots but does not require the residue field to be separably closed.",
+ "leak": []
+}

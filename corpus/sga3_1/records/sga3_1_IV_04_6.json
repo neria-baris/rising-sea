@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_04#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 215,
+ "term": "préfaisceau d'ensembles",
+ "move": "Separate the assignment of local data from the requirement that it glue.",
+ "guiding_question": "What local data can be specified before enforcing global compatibility?",
+ "situation": "Consider a space whose open subsets are ordered by inclusion, and assign to each open subset a collection of local data, such as continuous real-valued functions defined on it. Whenever one open subset lies inside another, the data on the larger set can be restricted to the smaller one, and successive restrictions agree with a single direct restriction. The aim is to build a theory of such assignments that can be studied before any requirement about global objects is imposed. The difficulty is that the assignment alone does not tell us whether local data specified on overlapping pieces can be combined into one object on their union, or whether such a combination is unique. For an arbitrary indexed family of such assignments over a general test category, one wants a canonical way to attach to each one a well-behaved object that remains faithful to the original data. Identify the notion P that describes exactly the structure needed to specify local data on arbitrary test objects, together with restriction along maps between test objects and the compatibility of successive restrictions, before global compatibility is enforced.",
+ "forbidden_terms": [
+  "préfaisceau d'ensembles",
+  "presheaf",
+  "préfaisceau",
+  "contravariant functor",
+  "foncteur contravariant",
+  "functor"
+ ],
+ "reference": "A presheaf of sets on a category C is a contravariant functor from C to the category of sets. It assigns to each object U of C a set F(U) and to each morphism f: V → U a map F(f): F(U) → F(V), with F(id_U) = id_{F(U)} and F(f∘g) = F(g)∘F(f) for composable morphisms.",
+ "examples": [
+  "U ↦ {continuous functions U → ℝ} on the open sets of a topological space, with restriction along inclusions of smaller open sets.",
+  "X ↦ Hom_C(X, A) for a fixed object A of a category C, with precomposition along morphisms.",
+  "X ↦ P(X), the power set of X, on the category of sets, with preimage along maps.",
+  "The constant assignment U ↦ S for a fixed set S, with every restriction map equal to the identity of S."
+ ],
+ "nonexamples": [
+  "U ↦ Hom_C(A, U), a covariant assignment on C, which restricts along maps in the wrong direction.",
+  "An assignment of sets to open sets with restriction maps F(f∘g) ≠ F(g)∘F(f), so that successive restrictions disagree with the direct restriction.",
+  "U ↦ {continuous functions on U} with extension maps from smaller opens to larger ones, which reverses the direction of the restriction maps."
+ ],
+ "old_notion": "",
+ "leak": []
+}

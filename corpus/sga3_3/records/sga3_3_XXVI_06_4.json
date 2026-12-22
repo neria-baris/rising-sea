@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_06#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~2",
+ "page": 328,
+ "term": "donnée radicielle relative épinglée",
+ "move": "Retain the nonzero weights for the split torus and their spaces.",
+ "guiding_question": "Which observable components remain after restricting the reference action?",
+ "situation": "Let G be a reductive group over a base S, and suppose one wants to describe G relative to a maximal split torus over an arbitrary base, not only over a field. Over a field, for a diagonal split torus in the general linear group GL_n, the natural characters of the torus give a clean combinatorial picture: the directions in which the torus acts on the Lie algebra, and the reflections they generate. Over a general base, the characters appearing in the Lie algebra decomposition need not remain distinct and nonzero when restricted to the split torus, so the naive picture breaks. Known inputs are the decomposition of the Lie algebra into the centralizer and weight spaces for the split torus, and the action of the Weyl group on these weight spaces. What is missing is a notion P attached to the pair (G, S) that collects the lattice of characters, its dual, the reflection data, and a choice of half of the characters, and that is canonical: it must not depend on the auxiliary choices made in producing the decomposition. With such a notion P one could construct coroots and identify the Weyl group with a concrete group. Without it, the identification remains only conjectural.",
+ "forbidden_terms": [
+  "pinned relative root datum",
+  "relative root datum",
+  "donnée radicielle",
+  "épinglée",
+  "pinned",
+  "root datum",
+  "positive root system"
+ ],
+ "reference": "A pinned relative root datum R(G/S) of G over S is a tuple (M, M*, R, R*, R+), where (M, M*, R, R*) is a relative root datum of G over S and R+ is a positive system in R. The tuple is required to be identified canonically across all pairs (P, Q), so that the choice of R+ does not depend on the pair used to define it.",
+ "examples": [
+  "GL_n over S with the diagonal split torus: M = Z^n modulo the diagonal, R = {e_i - e_j : i != j}, and R+ = {e_i - e_j : i < j}.",
+  "SL_2 over S with the diagonal split torus: M = Z, R = {alpha, -alpha}, and R+ = {alpha}.",
+  "PGL_2 over S with the diagonal split torus: the same R as for SL_2 but with a different lattice M and dual M*, so the datum is an isogeny-variant of the SL_2 case.",
+  "A split torus T over S: R is empty, M is its character group, and R+ is the empty set."
+ ],
+ "nonexamples": [
+  "The bare relative datum (M, M*, R, R*) of SL_2 with no positive system chosen.",
+  "A datum in which R+ is chosen separately for each pair (P, Q), so that the identifications across pairs fail to be canonical.",
+  "The data (M, R) of a torus alone with R restricted to the zero weight space, which carries no nontrivial reflection structure."
+ ],
+ "old_notion": "The bare relative datum (M, M*, R, R*) of G over S, without a chosen positive system or canonical identification.",
+ "leak": []
+}

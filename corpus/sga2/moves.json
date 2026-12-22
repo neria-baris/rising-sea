@@ -1,0 +1,263 @@
+{
+ "moves": [
+  {
+   "name": "Make the loss under restriction an object",
+   "trigger": "One keeps comparing an object on the whole with its restriction away from a special locus, and what restriction kills or cannot recover has no name. Basis: inferred (I#1); shown (I#5, XIII_02#3).",
+   "guiding_question": "What becomes invisible once I look away from the locus I care about, and can I study that lost part in its own right, including its higher obstructions?",
+   "template": "(object, locus, restriction to the complement) -> the invariant supported on the locus (kernel or fibre of restriction), its higher terms, and a long exact sequence linking whole, locus and complement.",
+   "how": "Sections supported in Z are exactly those vanishing on the complement. Deriving this functor turns the failure of extension into a sequence of invariants, and excision follows. XIII copies the construction for homotopy by taking the limit of invariants over punctured neighbourhoods, with the degree shift of a relative group.",
+   "modern_lens": "Recollement: the supported part is the fibre of the unit from the whole to the pushforward of its restriction. Wherever there is a closed/open decomposition, excision and localization sequences follow formally.",
+   "evidence": [
+    "sga2_I_01#1",
+    "sga2_I_01#5",
+    "sga2_XIII_02#3"
+   ]
+  },
+  {
+   "name": "Derive from the intrinsic degree-zero operation",
+   "trigger": "An operation is only half exact, or a theory is being approximated by limits that depend on auxiliary choices while its lowest term is intrinsic. Basis: shown (I#5); inferred (VI#1).",
+   "guiding_question": "What is the choice-free lowest-order operation here, on which objects is it exact, and what do its derived terms measure?",
+   "template": "(left-exact composite of known operations) -> define the whole theory as its derived functors; prove the approximation-by-limits formula as a theorem.",
+   "how": "Supported cohomology is the derived functor of supported sections. Two-variable Ext with supports derives 'supported sections of Hom'. Its two factorizations give spectral sequences for free, and the limit over thickenings becomes a theorem proved by universality.",
+   "modern_lens": "Define the complex (RGamma, RHom) and read the spectral sequences as composites. The comparison with limits is the torsion side of Greenlees-May duality.",
+   "evidence": [
+    "sga2_I_01#5",
+    "sga2_VI_01#1"
+   ]
+  },
+  {
+   "name": "Represent the operation or condition by an object",
+   "trigger": "A functor or side condition behaves well but exists only as a bare operation: it cannot be moved between arguments, composed, or transported to new cases. Basis: shown (I#3, IV#3); inferred (VI#2).",
+   "guiding_question": "Is there an object (possibly in a larger category) or an adjoint that encodes this operation, so that its properties and variations become properties and maps of objects?",
+   "template": "(well-behaved operation or restriction condition) -> representing object or adjoint to a simpler exact operation; then study the object.",
+   "how": "The supported-sections operation is found as the right adjoint of extension by zero, so it preserves injectives. The support condition becomes a modified unit object, whose short exact sequences give long exact sequences in changing supports. A dualizing functor becomes a module, giving change-of-ring formulas and a duality beyond the small objects.",
+   "modern_lens": "Exceptional inverse image defined by adjunction; Brown representability produces dualizing objects where no formula exists.",
+   "evidence": [
+    "sga2_I_01#3",
+    "sga2_VI_01#2",
+    "sga2_IV_01#3"
+   ]
+  },
+  {
+   "name": "Turn a characterization into the definition",
+   "trigger": "The original construction relies on choices, finiteness hypotheses or structure that the new setting lacks, but a theorem characterizes it using more primitive operations. Basis: shown (III#7: the theorem 'invites' the generalization); inferred (XIV_01#1, XIII_03#7).",
+   "guiding_question": "Which equivalent form of my invariant mentions no choices and uses only operations that still exist where I want to go?",
+   "template": "(definition D, theorem D iff C, with C more portable) -> define by C; D becomes a theorem under the old hypotheses.",
+   "how": "Depth by regular sequences becomes depth by Ext vanishing. Its cohomological form then defines étale depth, where modules and sequences do not exist. The same vanishing-range pattern is copied for homotopical depth (in a conjectural setting). Associated primes are likewise defined by witnesses, not by a chosen decomposition.",
+   "modern_lens": "Depth at least n is a coconnectivity bound on the supported part, meaningful in any recollement; it is the co-support half of a perversity condition.",
+   "evidence": [
+    "sga2_III_01#7",
+    "sga2_III_01#3",
+    "sga2_XIV_01#1",
+    "sga2_XIII_03#7"
+   ]
+  },
+  {
+   "name": "Define by the behaviour wanted, then find who has it",
+   "trigger": "A familiar construction or classical theorem gives a needed behaviour, but its formula or hypotheses do not reach the cases at hand. Basis: inferred (IV#1, X#3); shown (XI#1).",
+   "guiding_question": "Which properties of the familiar case do my proofs actually use, and what if anything with those properties counts, whether or not the original formula or hypothesis applies?",
+   "template": "(conclusion of a construction or theorem) -> property-defined class, with a minimal test; then prove existence, uniqueness and membership criteria.",
+   "how": "A dualizing functor is any exact involutive duality, testable on the simple object. Purity names the conclusion of a classical theorem and then holds beyond its regular hypothesis, for complete intersections. Parafactoriality is the same pattern applied to line bundles.",
+   "modern_lens": "Purity and parafactoriality are depth conditions for non-abelian or multiplicative coefficients; dualities checked on generators are standard in stable categories.",
+   "evidence": [
+    "sga2_IV_01#1",
+    "sga2_X_01#3",
+    "sga2_XI_01#1"
+   ]
+  },
+  {
+   "name": "Name the one fact the proof consumes",
+   "trigger": "A comparison argument needs one bridging statement that is not automatic, while everything else follows formally. Basis: shown (X#1, XI#1); inferred for why the step is hard.",
+   "guiding_question": "What is the weakest statement about the simplest objects from which my conclusion follows formally, and can it be named now and verified later?",
+   "template": "(proof with one hard step) -> named hypothesis on the pair; formal consequences on one side, verification criteria on the other.",
+   "how": "The Lefschetz condition asks only that sections of vector bundles agree on a neighbourhood and on the formal completion; full faithfulness for covers follows because a cover is linear data plus maps. Depth criteria verify it separately.",
+   "modern_lens": "A statement about a tensor functor passes automatically to every structure built from tensor and Hom (Tannakian transfer).",
+   "evidence": [
+    "sga2_X_01#1",
+    "sga2_X_01#2",
+    "sga2_XI_01#1",
+    "sga2_XII_01#2"
+   ]
+  },
+  {
+   "name": "Split equivalence into uniqueness and existence",
+   "trigger": "Morphisms can be compared but objects cannot yet be produced on the side where they are wanted. Basis: shown.",
+   "guiding_question": "After full faithfulness, what is the smallest class of underlying objects I must show to exist for all structured objects to follow?",
+   "template": "(comparison functor) -> condition for full faithfulness + separate lifting condition on bare objects; extra structure descends by full faithfulness.",
+   "how": "The effective Lefschetz condition adds algebraization of bundles only, and algebraic covers follow. Parafactoriality splits into depth at least 2 (full faithfulness, already known) and surjectivity on line bundles (the new content). This composes with naming the consumed fact.",
+   "modern_lens": "Algebraization theorems of formal-GAGA type, proved on coherent or perfect objects and then extended Tannakially.",
+   "evidence": [
+    "sga2_X_01#1",
+    "sga2_X_01#2",
+    "sga2_XI_01#1"
+   ]
+  },
+  {
+   "name": "Reduce a relative property to its local atom",
+   "trigger": "A property or invariant is stated for pairs and quantifies over all open pieces, so it cannot be tested or attacked by induction. Basis: inferred; the pointwise proposition itself is stated.",
+   "guiding_question": "Can this be checked point by point, and what is the smallest object on which the test makes sense?",
+   "template": "(property of a pair) -> intrinsic property of the basic local object + theorem that the global property is the conjunction of the local ones.",
+   "how": "Purity and parafactoriality of pairs become properties of local rings, where regularity, completion, hypersurface cuts and descent apply. Étale depth of a ring is depth at its closed point, giving a single quantity to bound.",
+   "modern_lens": "These are invariants of the link of a point: its covers, line bundles or cohomological connectivity.",
+   "evidence": [
+    "sga2_X_01#4",
+    "sga2_XI_01#2",
+    "sga2_XIV_05#5"
+   ]
+  },
+  {
+   "name": "Close the domain under the operations used",
+   "trigger": "Arguments decompose, take complements, pass to limits or move to many points, and leave the class where the definition lives. Basis: stated (I#2); inferred (IV#2, IV_02#5).",
+   "guiding_question": "Which operations in my arguments take me outside the definition's domain, and what reduction to the known case (independent of choices) or limit would bring them inside?",
+   "template": "(notion on a restricted class) -> notion on the closure of the class under cuts, limits or many base points; old facts become special cases or theorems.",
+   "how": "Supports extend from closed to locally closed sets, giving one exact sequence for a decomposition. Local duality is globalized by keeping the condition that names no point. A finite-length duality extends by limits and colimits into an anti-equivalence of two named classes, one the transform of the other.",
+   "modern_lens": "Ind- and pro-completion of a duality; torsion versus complete objects (MGM equivalence).",
+   "evidence": [
+    "sga2_I_01#2",
+    "sga2_IV_01#2",
+    "sga2_IV_02#5"
+   ]
+  },
+  {
+   "name": "Keep only the locus, then grade it",
+   "trigger": "Many different objects behave identically in a vanishing statement, so the finer data is irrelevant. Basis: inferred (III#2); shown (XIV_03#3, XIV_05#2).",
+   "guiding_question": "Does my statement depend on the object, or only on where it is non-trivial and on the worst weight found there?",
+   "template": "(object) -> its support; optionally the supremum of a weight over the support as a single number controlling vanishing.",
+   "how": "Any test module with the right support detects the same depth. The affine vanishing bound is then governed by one number, the supremum of the point weight over the support of the sheaf.",
+   "modern_lens": "Support classification of thick subcategories: objects with equal support generate each other.",
+   "evidence": [
+    "sga2_III_01#2",
+    "sga2_XIV_03#3",
+    "sga2_XIV_05#2"
+   ]
+  },
+  {
+   "name": "Make the threshold depend on position",
+   "trigger": "A uniform local hypothesis is too strong, and the naive global numerical one is wrong: points differ in how they sit relative to the bad locus or how generic they are. Basis: inferred (VIII, XIV); stated that generic points are missing (XIII_03#8).",
+   "guiding_question": "How much of the property does each point really need, and which dimension or distance function makes the local condition match the global conclusion?",
+   "template": "(uniform bound P at least n) -> P(x) at least n minus w(x), with w a dimension or distance function read off the proof; optionally imposed stratum by stratum.",
+   "how": "Coherence of local cohomology needs depth greater than n minus the codimension of the bad locus in the point's closure, and only the adjacent points need testing. The affine étale criterion needs depth at least n minus a relative dimension. Rectified homotopical depth subtracts stratum dimension to replace absent generic points.",
+   "modern_lens": "Dimension functions and perversity conditions (dualizing complexes, BBD, stratified Morse theory).",
+   "evidence": [
+    "sga2_VIII_01#5",
+    "sga2_XIV_04#2",
+    "sga2_XIII_03#8",
+    "sga2_VIII_01#6"
+   ]
+  },
+  {
+   "name": "Dualize the hypothesis into the tool's language",
+   "trigger": "The hypothesis is phrased in one place or variable, while the main tool (spectral sequence, vanishing theorem) reads its input in another. Basis: shown (VIII#8, XIV_05#1); the order of discovery is inferred.",
+   "guiding_question": "What does my tool need to know, in its own variables, and is that equivalent under duality to what I want to assume?",
+   "template": "(hypothesis H, tool needing input K) -> dual reformulation H' equivalent to H and matching K; prove H iff H', then H' implies the conclusion.",
+   "how": "An intermediate condition on the supports of Ext sheaves links depth away from the locus to coherence near it, and yields the reduction to adjacent points as a by-product. A depth hypothesis becomes vanishing for the dual complex, where affine vanishing applies.",
+   "modern_lens": "Verdier duality exchanges support and co-support conditions.",
+   "evidence": [
+    "sga2_VIII_01#8",
+    "sga2_XIV_05#1",
+    "sga2_V_01#6"
+   ]
+  },
+  {
+   "name": "Package the recurring composite",
+   "trigger": "Every term of a needed exact sequence has the same composite shape, which has no name, and the familiar invariant does not match it. Basis: inferred (the gap), shown (the sequence).",
+   "guiding_question": "Which composite appears in every term, and what does the sequence say if it is treated as one invariant?",
+   "template": "(operation A after operation B applied to a decomposition) -> one mixed invariant; the decomposition triangle becomes a comparison sequence.",
+   "how": "Proper support along the fibres combined with local support on the base turns a depth bound on the base into a Lefschetz comparison upstairs. Ext with supports likewise merges two known operations into one theory.",
+   "modern_lens": "Composites in a six-functor formalism carry their exact triangles with them.",
+   "evidence": [
+    "sga2_XIV_04#1",
+    "sga2_VI_01#1"
+   ]
+  },
+  {
+   "name": "Find the step that lowers the problem by one, and iterate",
+   "trigger": "A condition on a whole family or ideal gives nothing to induct on, or a hypothesis must be checked at infinitely many levels. Basis: shown.",
+   "guiding_question": "Is there a single lossless operation that produces a smaller problem with the same kind of hypothesis, or that makes all levels copies of the first?",
+   "template": "(collective or infinite condition) -> one non-degenerate operator giving a short exact sequence; iterate on quotients, or collapse all layers to the base object.",
+   "how": "A regular element witnesses non-degeneracy of a whole ideal; iterating gives regular sequences and depth. Regularity of one equation makes every filtration layer isomorphic to the original, so graded finiteness follows from finiteness of one object.",
+   "modern_lens": "Regularity means the naive quotient equals the derived one; bounded torsion and weak proregularity are the robust weakenings.",
+   "evidence": [
+    "sga2_III_01#5",
+    "sga2_III_01#6",
+    "sga2_IX_01#1"
+   ]
+  },
+  {
+   "name": "Grade a property so that each cut costs one",
+   "trigger": "A yes/no property is wanted after several operations but is not reproduced by one of them, so induction fails. Basis: stated (XIII_01#2: hypotheses not of the right nature); inferred (XIV_06#1).",
+   "guiding_question": "What numerical strengthening is necessary for the iterated statement and drops by at most one per step?",
+   "template": "(qualitative property P) -> level-k property P_k, with one constraint sending P_k to P_(k-1).",
+   "how": "Connectedness becomes connectedness in dimension k, which one hyperplane section lowers by one, giving a sharp induction. For étale depth, each defining equation costs at most one level.",
+   "modern_lens": "Connectivity estimates: each equation or cell changes connectivity by at most one.",
+   "evidence": [
+    "sga2_XIII_01#2",
+    "sga2_XIV_05#6",
+    "sga2_XIV_06#1"
+   ]
+  },
+  {
+   "name": "Compute a surrogate from a presentation and prove it intrinsic",
+   "trigger": "The important invariant cannot be read from the object, and results are known only for good ambient objects or for objects cut out by exactly the expected number of constraints. Basis: stated (XIV_05#6 needs a practical criterion); inferred (XIV_06#1).",
+   "guiding_question": "Does the proof use only the number of constraints, and what bound does it give for any presentation, independently of the choice?",
+   "template": "(hard invariant I, presentation as good object B modulo q relations) -> size(B) minus q, independent of presentation, with I at least that number.",
+   "how": "Geometric depth replaces the yes/no hypothesis of complete intersection by a number, bounds étale depth through one application of local Lefschetz, and makes global Lefschetz hypotheses checkable. It composes with grading by cost per cut.",
+   "modern_lens": "Expected (virtual) dimension: generators minus relations, as in deformation theory and derived geometry.",
+   "evidence": [
+    "sga2_XIV_05#6",
+    "sga2_XIV_06#1"
+   ]
+  },
+  {
+   "name": "Finiteness as seen by a probe",
+   "trigger": "The natural outputs are not finite in the usual sense, yet in solved extreme cases they are clearly small. Basis: stated goal of a common generalization (XIII_01#1); inferred (IV_02#5).",
+   "guiding_question": "What finiteness survives in every solved case when I test the object against the support, or take its dual?",
+   "template": "(failing finiteness) -> finiteness of Hom or Ext from a test object, matching the dual of ordinary finiteness and recovering it at the extremes.",
+   "how": "Under duality, finite generation of complete objects becomes finite socle of torsion objects. Cofiniteness relative to an ideal extends this so that conjectures covering both extremes can be stated; they are not proved in the text.",
+   "modern_lens": "Hartshorne showed the module-level class is not well behaved and that the right notion lives on complexes, as duals of finite ones.",
+   "evidence": [
+    "sga2_XIII_01#1",
+    "sga2_IV_02#5"
+   ]
+  },
+  {
+   "name": "Pin the object by minimality or universality",
+   "trigger": "A condition is satisfied by many oversized candidates, or a canonical local germ is needed with no formula for it. Basis: shown (IV_02#1); stated (XIII_03#2).",
+   "guiding_question": "Is what I want the smallest or universal object with this property over a simple piece, so that general theory gives existence and uniqueness?",
+   "template": "(property + seed object) -> minimal essential or universal enlargement of the seed.",
+   "how": "The dualizing module is the injective envelope of the residue field, which gives existence without computation; essentiality tests minimality. The strictly local closure is defined by its universal property.",
+   "modern_lens": "Injective envelopes indexed by points assemble into residual and dualizing complexes.",
+   "evidence": [
+    "sga2_IV_02#1",
+    "sga2_IV_02#2",
+    "sga2_XIII_03#2"
+   ]
+  },
+  {
+   "name": "Stabilize a property under refined localness",
+   "trigger": "A pointwise property is lost under extensions that should count as local, or the notion of neighbourhood has changed, so openness and comparison results cannot be expected. Basis: stated.",
+   "guiding_question": "What is the germ in the finer topology, and does my property survive on it?",
+   "template": "(property P, refined notion of neighbourhood) -> 'geometric P': P required on the universal germ for the new neighbourhoods.",
+   "how": "Étale localization leads to strictly local rings; factorial and parafactorial are replaced by their geometric versions, which are stable under finite étale covers and give better cohomological behaviour. Openness statements remain questions.",
+   "modern_lens": "Strict henselizations are the stalks of the étale topos, so the site dictates on which germ a property should be tested.",
+   "evidence": [
+    "sga2_XIII_02#1",
+    "sga2_XIII_02#2",
+    "sga2_XIII_03#2",
+    "sga2_XIII_03#4"
+   ]
+  },
+  {
+   "name": "Embed in a rigid larger invariant and read the gap",
+   "trigger": "An invariant fails to extend across small sets, although the underlying raw data always extends; or it is undefined in low degrees. Basis: shown (XI#4).",
+   "guiding_question": "Is there a larger version of my invariant that never obstructs, so that the whole difficulty is the discrepancy?",
+   "template": "(invariant J) -> J inside a larger insensitive invariant K; the obstruction is K/J, and target properties become vanishing statements.",
+   "how": "Line bundle classes embed in divisor classes, which ignore removal of high-codimension sets; factoriality then becomes an extension statement comparable with parafactoriality. The class group is classical and only recalled here.",
+   "modern_lens": "Divisor classes are rank-one reflexive objects, the colimit of line bundles over large opens.",
+   "evidence": [
+    "sga2_XI_01#4",
+    "sga2_XI_01#5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_IX_01#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 32,
+ "term": "tore",
+ "move": "Transport a classical notion to families by requiring the classical normal form only after a covering, letting its numerical parameter vary from place to place.",
+ "guiding_question": "What is the family version of my pointwise notion if I require the standard form only locally, after whatever extensions are needed to see it?",
+ "situation": "Consider a connected reductive group scheme over a base S, and the commutative subgroups inside it that should play the role of maximal commutative subgroups in the classical theory. Over an algebraically closed field k, the model case is a maximal commutative subgroup of a connected reductive group over k. It is isomorphic to a product of copies of the group of units of k, and its rank is the dimension of the subgroup. Over an arbitrary base the picture is less rigid. Fibres over different points need not match a fixed model, and the subgroup need not admit a global product presentation. One wants to build, over any base, objects that play the role of these subgroups, with an integer rank that behaves well in families. Nobody has yet identified a notion P that (i) can be verified for a family once one allows extensions of the base, (ii) recovers the algebraically closed model on each fibre, and (iii) forces the rank to be locally constant, so that over a connected base it is a single integer. Pointwise conditions on fibres alone do not control how the fibres glue together. The task is to find the condition on a group scheme over a base that does this job.",
+ "forbidden_terms": [
+  "torus",
+  "tore",
+  "tori",
+  "G_m",
+  "multiplicative type",
+  "split form"
+ ],
+ "reference": "A flat group scheme G over a base S is called a torus if, for the fpqc quasi-compact topology on S, there exists a covering of S over whose members G becomes isomorphic to a product (G_m)^r for some integer r ≥ 0. The integer r may vary from one member of the covering to another, and it is locally constant on S. Over a connected base the rank is a single integer.",
+ "examples": [
+  "G_m over any base S, the case r = 1 with trivial covering.",
+  "The trivial group scheme over S, the case r = 0.",
+  "The norm-one group of a quadratic étale algebra L over a field K, which becomes isomorphic to G_m after base change to L.",
+  "A twisted form of G_m^2 over Q that becomes isomorphic to G_m^2 after base change to a finite Galois extension."
+ ],
+ "nonexamples": [
+  "G_a, the additive group over any base, which is not locally a product of copies of G_m.",
+  "μ_p over a field of characteristic p, which is of multiplicative type but is finite and not a product of copies of G_m.",
+  "A group whose fibres over a field are all isomorphic to G_m but which fails to be flat over the base."
+ ],
+ "old_notion": "Split tori: groups isomorphic to a product of copies of G_m over the base itself, with no covering needed.",
+ "leak": []
+}

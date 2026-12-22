@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_02#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 198,
+ "term": "morphisme compatible avec R; objet-quotient X/R",
+ "move": "Define an object by the maps that respect specified identifications.",
+ "guiding_question": "What universal mapping property characterizes the desired quotient?",
+ "situation": "Work in a category C in which sets of elements are not always available as objects. Given an object X and a relation R on X, one knows the model example: in Set, the collection of classes of R is an object, and any map out of X that is constant on classes factors uniquely through it. The problem is to build the analogous object inside C, where R is given only by two arrows p1, p2 from an object R into X. Which maps out of X should be the ones that factor, and how do they interact with the pair of arrows? A known obstacle is that in some categories, such as Hausdorff spaces, the natural candidate is not an object of C at all, so any construction may fail to exist. The goal is to define the desired object by a notion P that singles out the target among all objects equipped with a map from X, and then to show that a map between relations induces a unique map between such targets. What universal property should this object satisfy, and in which categories does it exist?",
+ "forbidden_terms": [
+  "quotient",
+  "compatible",
+  "cokernel",
+  "coequalizer",
+  "conoyau",
+  "objet-quotient",
+  "X/R"
+ ],
+ "reference": "A morphism u: X → Z is compatible with R if u∘p1 = u∘p2, where p1, p2: R → X are the two projections of R. The quotient X/R is the cokernel of the pair (p1, p2) in C: an object of C with a morphism X → X/R that equalizes p1 and p2 and is universal among such morphisms, whenever such an object exists in C.",
+ "examples": [
+  "Set: X = Z and R = {(a,b) : a ≡ b mod 3}; X/R is Z/3Z.",
+  "Groups: X = G and R the kernel pair of a surjective homomorphism G → H; X/R is H.",
+  "Topological spaces: X = [0,1] and R identifying 0 with 1; X/R is a circle.",
+  "Abelian groups: X = Z and R the kernel pair of the reduction map Z → Z/2Z; X/R is Z/2Z."
+ ],
+ "nonexamples": [
+  "Set: X = {0,1}, R the full relation X×X, and u the identity map on X; u∘p1 ≠ u∘p2, so u is not compatible with R.",
+  "Hausdorff spaces: R a relation whose natural quotient is not Hausdorff, so no cokernel of (p1, p2) exists in this category.",
+  "Set: X = R and u(x) = x²-free injection u(x) = x; u separates points of a nontrivial R-class, so it is not compatible with R."
+ ],
+ "old_notion": "The set-theoretic quotient, defined as the set of equivalence classes with an induced structure, which requires classes to be representable in the ambient category.",
+ "leak": []
+}

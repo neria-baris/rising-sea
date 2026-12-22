@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_10#7",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 78,
+ "term": "défini sur K' (corps de définition)",
+ "move": "Define descent by membership in the image of a change-of-context map.",
+ "guiding_question": "Which smallest context already contains a given object?",
+ "situation": "We work with a field extension K over a smaller ground field, and with objects such as closed subschemes, modules, morphisms and K-points that are given over K. Take the affine line over the reals and the closed subscheme cut out by x squared minus two. Its equation has rational coefficients, so one expects it to come from a smaller ground field rather than from the full real numbers. The model example is an equation with coefficients in a small ground field, which still describes the same closed subscheme after the ground field is enlarged. The aim is to show that every such object over the large field has a canonical smallest ground field from which it comes. We need a notion P that says exactly when an object given over the large field is produced from a smaller field, and that behaves well under passing to intermediate fields. The object itself does not reveal which smaller field carries it. Canonical maps between the objects over the two fields are injective, so comparisons are possible, but the criterion for choosing the smaller field is still missing. Sub-modules, homomorphisms, subschemes, morphisms and sets of rational points all need the same treatment, so the notion must apply uniformly to each of these cases.",
+ "forbidden_terms": [
+  "défini sur K'",
+  "corps de définition",
+  "field of definition",
+  "defined over",
+  "definition field",
+  "subfield"
+ ],
+ "reference": "Let K' be a subfield of K. An object over K (a quasi-coherent sub-module, a homomorphism, a closed subprescheme, a K-morphism, or a subset of K-points) is defined over K' if it lies in the image of the canonical map from the corresponding object over K'. In that case K' is called a field of definition.",
+ "examples": [
+  "The closed subscheme V(x^2 - 2) of the affine line over R is defined over Q, since its equation has rational coefficients.",
+  "The R-linear map R^2 to R sending (a, b) to a + 2b is defined over Q.",
+  "The K-point (0, 0) of the affine plane over R is defined over Q, because it comes from the prime field.",
+  "The R-submodule of R^2 spanned by (1, 1) is defined over Q."
+ ],
+ "nonexamples": [
+  "The point sqrt(2) of the affine line over R is not defined over Q; it is defined over Q(sqrt(2)) but not over Q.",
+  "The line in R^2 spanned by (1, pi) is not defined over Q, because the coefficient pi is transcendental over Q.",
+  "The closed subscheme V(x - pi) of the affine line over R is not defined over Q."
+ ],
+ "old_notion": "",
+ "leak": []
+}

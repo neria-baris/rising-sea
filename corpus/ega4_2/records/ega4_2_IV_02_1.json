@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_02#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 16,
+ "term": "morphisme universellement ouvert (resp. universellement bicontinu, resp. homéomorphisme universel)",
+ "move": "Require a property to persist under every permitted change of context.",
+ "guiding_question": "Which property should be required after every allowable change of context?",
+ "situation": "Let f: X→Y be a morphism of preschemes. The topological behaviour of f itself is already understood, and an earlier property of the same shape shows how a condition on a single morphism can be strengthened by quantifying over a whole class of related situations. What is missing is a condition that makes the topology of every family derived from f predictable, not only the topology of f. Such a family arises when one changes the base of f in an allowable way. One wants to build a notion P, defined for f alone, that guarantees this control. A good notion P should also be preserved under composition, so that it can be used in later results. Several basic morphisms are known to behave well, but the requirement that forces the derived families to behave well has not been isolated. The problem is to identify which topological property must persist across all these derived families, and to verify that the resulting notion P is stable under the operations needed later.",
+ "forbidden_terms": [
+  "universally open",
+  "universally bicontinuous",
+  "universal homeomorphism",
+  "universally",
+  "universellement ouvert",
+  "universellement bicontinu",
+  "homéomorphisme universel",
+  "universel"
+ ],
+ "reference": "A morphism f: X→Y of preschemes is universally open if, for every morphism Y'→Y, the base change X×_Y Y'→Y' is an open map. It is universally bicontinuous if every such base change is a homeomorphism onto its image, and a universal homeomorphism if every such base change is a homeomorphism onto Y'.",
+ "examples": [
+  "The identity morphism of any prescheme satisfies all three properties.",
+  "The nilpotent thickening Spec k[ε]/(ε²) → Spec k, for a field k, is a universal homeomorphism.",
+  "The absolute Frobenius of a prescheme over F_p is a universal homeomorphism.",
+  "The finite free morphism Spec k[t] → Spec k[t²] (characteristic not 2) is flat and of finite presentation, hence universally open."
+ ],
+ "nonexamples": [
+  "An open immersion of a dense proper open subset is universally open but not surjective, so it is not a universal homeomorphism.",
+  "The closed immersion Spec k → A¹_k is a homeomorphism onto its image after every base change, but not onto the target, so it is not a universal homeomorphism."
+ ],
+ "old_notion": "An open morphism of preschemes: openness of f alone, with no condition on base changes.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XVII_06#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~2",
+ "page": 389,
+ "term": "Extalg(G, A)",
+ "move": "Classify extensions as isomorphism classes with prescribed conjugation action, supporting pushout and pullback.",
+ "guiding_question": "How can extension classes retain both the action and the geometric obstruction to a section?",
+ "situation": "Classical group theory describes groups built from a given quotient and a given normal subgroup by a second cohomology class, and this is the model we want to follow. Let k be a field, and let G and A be algebraic groups over k, with A commutative and already carrying a structure of G-object. We want to classify algebraic groups E that map onto G with kernel identified with A, and to attach to each such group a class that is functorial under pushout in A and pullback in G. The difficulty is that the usual algebraic second cohomology only sees groups whose underlying scheme admits a section over G. A general group of this kind may have a nontrivial underlying torsor, so the classical description does not cover it. The aim is to build a set of classes that keeps track of the fixed G-structure on A and of the geometric obstruction to a section, and to show that it fits into a canonical exact sequence. For this we need a notion P, a condition on the group E relating it to the structure already fixed on A, that selects exactly the groups to which the classification applies.",
+ "forbidden_terms": [
+  "Extalg",
+  "Extalg(G, A)",
+  "extension",
+  "extensions",
+  "algebraic extension",
+  "extension algébrique",
+  "extensions algébriques",
+  "Ext"
+ ],
+ "reference": "Extalg(G, A) is the set of isomorphism classes of algebraic extensions E of G by A, meaning exact sequences 1 → A → E → G → 1 of algebraic groups, for which the G-action on A induced by conjugation in E agrees with the given object structure of A in (Ab)_G. Isomorphisms are taken over G and under A.",
+ "examples": [
+  "G × A with the product structure, when the given G-structure on A is trivial.",
+  "The sequence 1 → μ_n → G_m → G_m → 1 given by the n-th power map, with G = G_m, A = μ_n, and trivial action.",
+  "The semidirect product G_a ⋊ G_m, where G_m acts on G_a by scaling, when that scaling is the given G-structure on G_a."
+ ],
+ "nonexamples": [
+  "G_m × G_a with trivial action on G_a, when the given G-structure on G_a is scaling of weight one, since the induced action disagrees with it.",
+  "G_m ⋉ G_a with G_m acting by t·x = x/t, when the given G-structure on G_a is scaling of weight one.",
+  "An abstract group E with a surjection onto G and kernel A whose underlying functor is not representable by an algebraic group scheme."
+ ],
+ "old_notion": "Classical Hochschild second cohomology H^2 of algebraic groups, which only classifies groups whose underlying scheme admits a section over G.",
+ "leak": []
+}

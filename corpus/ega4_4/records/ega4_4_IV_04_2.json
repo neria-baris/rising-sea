@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_04#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 29,
+ "term": "fibré tangent T_{X/S} = V(Ω_{X/S})",
+ "move": "Represent the dual geometrically, as a space of linear forms on the good object, instead of dualising the object itself.",
+ "guiding_question": "If taking a dual destroys compatibility, can I keep the dual as a representing space whose points are the linear functionals in every context?",
+ "situation": "Let S be a base scheme and X an S-scheme. Over a smooth manifold M, one has a total space over M whose fibres are copies of R^n and whose sections are the vector fields on M. This object packages every direction of motion at every point and transforms well under smooth maps. One would like the analogous object for an arbitrary S-scheme X: a scheme over X whose points record all first-order directions of motion through each point, relative to S, functorial in X, with induced maps for morphisms of S-schemes and compatibility with arbitrary base change S' → S. The sheaf of relative differentials is quasi-coherent and commutes with base change, but the naive candidate, built from the sheaf of sections of all first-order motions, fails when the differentials are not locally free. It loses fibrewise information and does not commute with base change. What is missing is a notion P that produces a scheme over X for every S-scheme, without freeness hypotheses, and whose formation gives an unconditional base change isomorphism. Establish such a notion P and show that it has these properties.",
+ "forbidden_terms": [
+  "tangent bundle",
+  "fibré tangent",
+  "T_{X/S}",
+  "V(Ω_{X/S})",
+  "tangent",
+  "vector bundle",
+  "derivation"
+ ],
+ "reference": "For an S-scheme X, the relative tangent bundle T_{X/S} is the X-scheme V(Ω^1_{X/S}) = Spec Sym(Ω^1_{X/S}), in the EGA II convention for V(E). It represents the functor sending an X-scheme T to Hom_{O_X}(Ω^1_{X/S}, O_T), which is the set of S-derivations O_X → O_T. Its sheaf of sections is the dual sheaf of Ω^1_{X/S}, namely the sheaf of S-derivations of O_X, and no freeness hypothesis on Ω^1_{X/S} is needed.",
+ "examples": [
+  "A smooth curve C over a field k: the total space of its tangent bundle, an affine line bundle over C.",
+  "An étale morphism X → S: the bundle is X itself, since Ω = 0 and V(0) = X.",
+  "X = A^n_S over S: the bundle is the trivial bundle A^n_X.",
+  "X = Spec k[x]/(x^2) over a field k of characteristic not 2: the bundle is A^1_k, since Ω = k·dx."
+ ],
+ "nonexamples": [
+  "The cotangent total space of a smooth curve, whose sections are 1-forms rather than their duals.",
+  "The sheaf of derivations of a non-smooth X regarded only as a quasi-coherent sheaf, with no total space over X."
+ ],
+ "old_notion": "The sheaf of S-derivations Der_S(O_X) used as a stand-in for the tangent object; it forgets fibrewise information where Ω is not locally free and does not commute with base change.",
+ "leak": []
+}

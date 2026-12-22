@@ -1,0 +1,35 @@
+{
+ "id": "ega4_1_0_05#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 40,
+ "term": "système régulier de paramètres",
+ "move": "Strengthen a set-theoretic cutting condition to an ideal-theoretic one that is detected to first order.",
+ "guiding_question": "Which of my generating families are good to first order, so that they can be completed to a basis as in linear algebra?",
+ "situation": "Let A be a noetherian local ring with maximal ideal m and residue field k. The model case is a power series ring k[[t_1,...,t_n]] over a field, where the variables t_1,...,t_n are natural coordinates at the closed point and every element of m is a power series in them. The question is which finite families of elements of A can be used to cut A down to a quotient while keeping A close to this model, in the sense needed for the criterion 17.1.7. Families that isolate the closed point set-theoretically form one natural class, and their basic properties are well understood. However, isolation alone does not suffice. In k[[x,y]], the pair x^2, y isolates the point and forms a sequence of length two, yet it does not recover the coordinate x. What is missing is a notion P that a family must satisfy so that it behaves like coordinates at the level of first-order information. Identifying such a notion P would let one extend independent first-order data to full coordinates and deduce the criterion 17.1.7 in a short argument.",
+ "forbidden_terms": [
+  "regular system of parameters",
+  "système régulier de paramètres",
+  "regular system",
+  "système régulier",
+  "system of parameters",
+  "système de paramètres",
+  "regular parameters",
+  "generates the maximal ideal"
+ ],
+ "reference": "For a noetherian local ring (A, m), a regular system of parameters is a system of parameters x_1,...,x_d of A, that is, elements whose quotient A/(x_1,...,x_d) has finite length (equivalently, they generate an m-primary ideal, with d = dim A), such that x_1,...,x_d generate the maximal ideal m itself.",
+ "examples": [
+  "k[[t_1,...,t_n]] with the variables t_1,...,t_n, where n = dim A.",
+  "Z_(p) with the single element p.",
+  "k[[x,y]] with the pair x, y+x^2, which is a change of coordinates.",
+  "k[x]_(x) with the single element x."
+ ],
+ "nonexamples": [
+  "k[[x,y]] with the pair x^2, y: it isolates the point but does not generate m, since x is not in the ideal they generate.",
+  "Z_(p) with the element p^2: it generates an m-primary ideal but not m.",
+  "k[[x,y]]/(xy) with the element x+y: it is a system of parameters but does not generate m."
+ ],
+ "old_notion": "A system of parameters (16.3.5): d elements generating an m-primary ideal, without requiring that they generate m itself.",
+ "leak": []
+}

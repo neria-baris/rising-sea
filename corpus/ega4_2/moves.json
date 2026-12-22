@@ -1,0 +1,295 @@
+{
+ "moves": [
+  {
+   "name": "Stabilize under all change of base",
+   "trigger": "A property holds in the given setting but can be lost when the ground parameters are enlarged or the object is pulled back or extended, so it cannot be transported. Basis: stated or shown for the regular/normal case (counterexamples under field extension) and for geometric properties; inferred for universally open.",
+   "guiding_question": "If I change the base, enlarge the scalars or form a finitely generated extension of my object, does the property survive? If not, what do I get by demanding that it does?",
+   "template": "Takes: property P and a class of admissible changes E. Returns: 'universally / geometrically P', meaning P holds after every change in E.",
+   "how": "Open and homeomorphism become universally open and universal homeomorphism. Irreducible, connected, reduced, integral, regular and normal acquire geometric versions. Catenary becomes universally catenary (all finite-type algebras) and Japanese becomes universally Japanese. The strengthened notions are stable under base change or finite-type extension, and some become checkable or classifiable: universal homeomorphisms are exactly the finite surjective radicial maps.",
+   "modern_lens": "Stack theory makes stability and descent along a chosen topology the test of whether a property is intrinsic. Derived geometry asks whether the required stability is really a condition ensuring that base change computes the right fibres.",
+   "evidence": [
+    "ega4_2_IV_02#1",
+    "ega4_2_IV_08#2",
+    "ega4_2_IV_08#5",
+    "ega4_2_IV_08#6",
+    "ega4_2_IV_18#1",
+    "ega4_2_IV_12#1",
+    "ega4_2_IV_26#1",
+    "ega4_2_IV_24#4"
+   ]
+  },
+  {
+   "name": "Shrink the universal test family",
+   "trigger": "A definition quantifies over all extensions or base changes and so cannot be checked directly. Basis: shown (the equivalence propositions that accompany the definitions).",
+   "guiding_question": "Which small, special family of changes already detects every failure: one saturated object, all finite ones, or only the 'bad direction' ones?",
+   "template": "Takes: a property quantified over all changes. Returns: an equivalent test on one maximal object or a small class (finite, purely inseparable, perfect, algebraically closed), used as the working definition.",
+   "how": "Component counts are independent of the algebraically closed field chosen. Geometric reducedness can be tested over a perfect extension or at residue fields of generic points. The local module version uses only finite radicial extensions for reducedness and finite ones for integrality, and geometric regularity uses finite extensions. The comparison of the statements Q(k') over different classes of extension is itself studied as a proposition.",
+   "modern_lens": "Ratliff's theorem that universally catenary equals formally catenary for local rings is the same move: a property over all finite-type algebras is tested on one faithfully flat model, the completion.",
+   "evidence": [
+    "ega4_2_IV_08#1",
+    "ega4_2_IV_08#2",
+    "ega4_2_IV_08#5",
+    "ega4_2_IV_09#4",
+    "ega4_2_IV_18#1",
+    "ega4_2_IV_19#3",
+    "ega4_2_IV_25#3"
+   ]
+  },
+  {
+   "name": "Relativize through fibres",
+   "trigger": "A good property is known for objects over a fixed base point, but one needs it for families or maps, including comparison maps. Basis: mostly inferred; stated for P-morphisms (a relative version of P is needed to study fibres).",
+   "guiding_question": "What should it mean for a map, not just an object, to have my property: what is required of each fibre, and what continuity between fibres?",
+   "template": "Takes: a property P of objects over a base point. Returns: a property of maps f: each fibre has P (often geometrically), usually together with a coherence condition such as flatness or finite presentation.",
+   "how": "Geometrically irreducible or connected objects give irreducible or connected morphisms, stable under base change, from which product theorems follow. P-morphism is flatness plus P on fibres and localizes well. Smooth is finite presentation plus regular, which gives formal smoothness criteria and an open smooth locus. Flatness relative to f serves as the continuity condition.",
+   "modern_lens": "Popescu's theorem shows that flat with geometrically regular fibres (a regular morphism) means a filtered colimit of smooth algebras, so the fibrewise definition also gives an approximation theorem.",
+   "evidence": [
+    "ega4_2_IV_01#1",
+    "ega4_2_IV_01#3",
+    "ega4_2_IV_08#4",
+    "ega4_2_IV_19#1",
+    "ega4_2_IV_24#3",
+    "ega4_2_IV_26#2"
+   ]
+  },
+  {
+   "name": "Localize to a point, then say 'everywhere'",
+   "trigger": "A property is stated globally, or only for one special kind of object such as a domain, so one cannot say where it fails, glue it or use it on general objects. Basis: stated for pointwise geometric reducedness and for global localization of coherent-module properties; otherwise inferred.",
+   "guiding_question": "Can my property be asked at a single point or piece, and does asking it everywhere give back, or usefully extend, the global notion?",
+   "template": "Takes: a global or special-case property. Returns: 'P at x', defined on the local piece at x, with 'P' meaning at every x (independent of the chosen cover).",
+   "how": "Flatness, geometric reducedness, Z-purity, smoothness, unibranchness, normality of arbitrary rings, universal catenarity and excellence are defined or re-read on local pieces. This yields local criteria, spreading from a point to a neighbourhood, and reduction of global questions to local rings. A normal ring no longer has to be a domain, and the product decomposition in the noetherian case follows.",
+   "modern_lens": "The later practice is to choose the topology (Zariski, etale, smooth, fpqc) in which a property is local, and to check descent in it before adopting the definition.",
+   "evidence": [
+    "ega4_2_IV_01#1",
+    "ega4_2_IV_09#1",
+    "ega4_2_IV_09#4",
+    "ega4_2_IV_12#2",
+    "ega4_2_IV_14#3",
+    "ega4_2_IV_17#1",
+    "ega4_2_IV_22#1",
+    "ega4_2_IV_27#2"
+   ]
+  },
+  {
+   "name": "Extend from the object to coefficients on it",
+   "trigger": "A property is defined for the space or ring itself, but the arguments (filtrations, decompositions, subobjects) pass through modules or other structures living on it, for which there is no word. Basis: inferred; partly stated as a translation of module theory to geometry.",
+   "guiding_question": "Is my property secretly a property of the structure object 1, and what does it say for any coefficient object over my space?",
+   "template": "Takes: a property or invariant of X. Returns: the same for a coefficient object F on X (often through its support or local pieces), recovering the old notion when F is the structure object.",
+   "how": "Associated points, reducedness, integrality, dimension, equidimensionality, geometric reducedness and geometric length are defined for coherent modules. The scheme versions come back by taking F = O_X. Modules allow devissage by finite filtrations and subquotients, and a dimension can be read off the support.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_04#1",
+    "ega4_2_IV_04#4",
+    "ega4_2_IV_05#1",
+    "ega4_2_IV_09#2",
+    "ega4_2_IV_09#3",
+    "ega4_2_IV_10#5",
+    "ega4_2_IV_11#3",
+    "ega4_2_IV_11#4"
+   ]
+  },
+  {
+   "name": "Split into single-centre pieces",
+   "trigger": "A general object mixes several behaviours, some of them hidden inside others, so statements and proofs cannot treat it as one thing. Basis: stated for irredundant decompositions and for the coherence reduction; inferred for embedded cycles.",
+   "guiding_question": "What are the atomic pieces of my object, what labels them, which labels are principal and which are buried, and can I prove the statement one label at a time?",
+   "template": "Takes: a composite object. Returns: a set of distinguished labels (maximal or embedded), 'pure' objects with exactly one label, and a reduced decomposition or filtration into them.",
+   "how": "Associated points and cycles separate components from embedded parts. Irredundant modules give primary submodules and reduced decompositions, unique when nothing is embedded. Coherence of a closure is reduced to modules with a single associated prime by a finite filtration.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_04#2",
+    "ega4_2_IV_04#3",
+    "ega4_2_IV_05#2",
+    "ega4_2_IV_05#3",
+    "ega4_2_IV_05#4",
+    "ega4_2_IV_15#5"
+   ]
+  },
+  {
+   "name": "Turn a yes/no failure into a number",
+   "trigger": "A property fails in degrees, and one needs to compare failures, track them under change of base or ask where they jump. Basis: inferred; stated only that component counts are independent of the chosen closed field.",
+   "guiding_question": "What number is 0 or 1 exactly when my property holds, and is it stable after passing to a large enough extension?",
+   "template": "Takes: a property P. Returns: an invariant m (length, count, defect), taken as a supremum over test changes, with P equivalent to m being trivial.",
+   "how": "Radicial, separable and total multiplicity equal 1 exactly for geometrically reduced, irreducible and integral. Radicial multiplicity collapses to one integer, the exponent of inseparability, and total multiplicity satisfies a sum formula. Codepth 0 is Cohen-Macaulay, and codepth has constructibility and semicontinuity properties.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_08#1",
+    "ega4_2_IV_10#1",
+    "ega4_2_IV_10#2",
+    "ega4_2_IV_10#3",
+    "ega4_2_IV_10#4",
+    "ega4_2_IV_13#1"
+   ]
+  },
+  {
+   "name": "Factor a property into independent atoms",
+   "trigger": "A strong property behaves as several weaker ones that fail for different reasons and are proved by different tools. Basis: shown (equivalence statements); inferred as motivation.",
+   "guiding_question": "Which independent weaker conditions multiply or intersect to give my property, and can each be handled separately?",
+   "template": "Takes: a compound property P. Returns: P defined or characterized as A and B (and C), with stability and criteria proved atom by atom.",
+   "how": "Geometrically integral equals separable plus geometrically irreducible, mirrored numerically by total multiplicity as radicial times separable. Integral modules are irredundant and reduced. Smooth is finite presentation plus regularity. Excellence is three separate conditions.",
+   "modern_lens": "Later examples showing that the excellence axioms are independent (Ferrand-Raynaud, Nishimura and others) are the check that a factorization has no redundant factor.",
+   "evidence": [
+    "ega4_2_IV_08#6",
+    "ega4_2_IV_10#3",
+    "ega4_2_IV_05#2",
+    "ega4_2_IV_19#1",
+    "ega4_2_IV_27#1"
+   ]
+  },
+  {
+   "name": "Grade a property by how deep it must hold",
+   "trigger": "A theorem needs a strong property only in low dimension or low codimension, and demanding it everywhere is too much. Basis: stated (the levels k = 1, 2 are the important ones; level 2 was introduced for the normality criterion).",
+   "guiding_question": "Up to what level do I actually need this property, and which combination of truncated conditions is equivalent to my target?",
+   "template": "Takes: a property P stratified by a size function. Returns: a ladder P_k (P required up to level k, or outside codimension k), with P the limit over all k.",
+   "how": "Cohen-Macaulay becomes the ladder (S_k) and regular becomes (R_k). Reduced is then (R_0)+(S_1) and normal is (R_1)+(S_2). The sets Z^(n) turn (S_1) and (S_2) into purity and closedness conditions.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_13#2",
+    "ega4_2_IV_13#3",
+    "ega4_2_IV_13#4",
+    "ega4_2_IV_15#2"
+   ]
+  },
+  {
+   "name": "Axiomatize the exceptional sets",
+   "trigger": "An argument about what happens away from a bad set uses only a few closure properties of the sets allowed to be discarded, not the particular set. Basis: inferred, shown by the lemmas the families serve.",
+   "guiding_question": "What exactly does my proof use about the set I throw away, and which whole family of sets has those closure properties?",
+   "template": "Takes: a particular negligible locus. Returns: an abstract family of negligible sets (closed under unions, subsets or specialization), over which the construction is a limit.",
+   "how": "Specialization-stable sets, expressed as increasing unions of closed sets, make the complements a decreasing system of opens and allow one limit construction. Antifilters reduce connectedness in codimension to a topological lemma. 'Dimension at least n' is one instance that feeds the general closure theory.",
+   "modern_lens": "This is the pattern later formalized as localization with respect to a family of supports: a class of negligible objects followed by a quotient or closure functor.",
+   "evidence": [
+    "ega4_2_IV_14#1",
+    "ega4_2_IV_14#6",
+    "ega4_2_IV_15#2"
+   ]
+  },
+  {
+   "name": "Repair by a universal closure and test the canonical map",
+   "trigger": "An object may miss data, or carry spurious data, supported on a small set, and one wants to know whether it is determined by the complement. Basis: inferred; the universal factorization is shown.",
+   "guiding_question": "What is the canonical object rebuilt from the good part only, and is the map from my object to it injective, bijective or finite?",
+   "template": "Takes: object F and negligible set Z. Returns: closure c(F) with map F -> c(F), universal among closed objects; properties of F become properties of this map (injective = pure, bijective = closed).",
+   "how": "The Z-closure is the universal Z-closed envelope, Z-purity and Z-closedness are read off the map, and the closure of the structure sheaf gives a new space over X. The intersection of localizations in height 1 is used the same way to decide when integral closure is finite. The conditions reduce to depth inequalities.",
+   "modern_lens": "A reflective localization: defining the closure by its universal property, then asking separately when it stays in the finite (coherent) world.",
+   "evidence": [
+    "ega4_2_IV_14#2",
+    "ega4_2_IV_14#4",
+    "ega4_2_IV_15#1",
+    "ega4_2_IV_23#4"
+   ]
+  },
+  {
+   "name": "Promote the good locus to an object and ask its shape",
+   "trigger": "A property is defined point by point, and applications need it on a whole neighbourhood or need the bad set to be small. Basis: stated for Reg and Sing; inferred for the others.",
+   "guiding_question": "What is the set of points where my property holds, and is it open, constructible or at least stable under generization?",
+   "template": "Takes: a pointwise property P. Returns: the locus U_P as a named object, with the theorem sought being its openness, reduced to tests at generic points and on sub-objects.",
+   "how": "Reg(X), Sing(X), Nor(X) and the set of geometrically regular fibres are named, so openness can be studied and transferred between them (Nor is open when Reg is). The last shows the limit: generization stability is proved while openness is recorded as unknown.",
+   "modern_lens": "Resolution and local-uniformization results for quasi-excellent schemes (Temkin, Gabber) confirm openness of good loci, built into the definition, as the right boundary for such theorems.",
+   "evidence": [
+    "ega4_2_IV_20#1",
+    "ega4_2_IV_20#2",
+    "ega4_2_IV_21#1",
+    "ega4_2_IV_28#1",
+    "ega4_2_IV_09#1"
+   ]
+  },
+  {
+   "name": "Ask only for generic goodness, but on every sub-object",
+   "trigger": "Requiring a property everywhere excludes too many objects, while openness or semicontinuity arguments only need somewhere to start on each closed piece. Basis: shown (the hypothesis under which the openness results are proved); inferred as motivation.",
+   "guiding_question": "Would it be enough that every closed sub-object is good on some nonempty open part, and is that condition inherited by finite-type constructions?",
+   "template": "Takes: property P. Returns: a hereditary weak form: every integral sub-object (or its finite extensions) has a nonempty open set with P; noetherian induction then globalizes.",
+   "how": "(CMU) suffices for semicontinuity of codepth and openness of loci and is stable under finite-type morphisms. The third excellence axiom asks the same generic regularity of finite purely inseparable extensions of every integral quotient.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_20#3",
+    "ega4_2_IV_27#1",
+    "ega4_2_IV_20#1"
+   ]
+  },
+  {
+   "name": "Replace a property of the object by existence of a witness",
+   "trigger": "The conclusion does not need the structure object itself to be good: any auxiliary object with full support and the property would drive the proof. Basis: inferred.",
+   "guiding_question": "Could my hypothesis on X be replaced by 'there exists some auxiliary object, supported on all of X, that has P'?",
+   "template": "Takes: property P of X's structure object. Returns: weak-P: there is a finite F with Supp F = X having P; check which theorems and stabilities survive.",
+   "how": "Quasi-flat and quasi-faithfully flat keep base-change stability, universal openness and the quotient topology while covering more morphisms than flatness. The same shape appears around (CMU) and formal catenarity, related to the existence of Cohen-Macaulay modules with full support.",
+   "modern_lens": "Dualizing complexes and Kawasaki's theorems recast catenarity-type ring axioms as existence statements about an auxiliary object or presentation.",
+   "evidence": [
+    "ega4_2_IV_02#2",
+    "ega4_2_IV_02#3",
+    "ega4_2_IV_20#3",
+    "ega4_2_IV_24#1"
+   ]
+  },
+  {
+   "name": "Name the cluster of equivalent conditions",
+   "trigger": "A theorem shows that several conditions of different flavours (intrinsic, after extension, numerical, on completions) are equivalent and stable. Basis: stated.",
+   "guiding_question": "Have I proved that several differently motivated conditions coincide, and which closure properties does the common notion then enjoy?",
+   "template": "Takes: a theorem 'a iff b iff c'. Returns: one named property, checked by whichever form is easiest and used through whichever is strongest.",
+   "how": "Universally catenary, separable, geometrically reduced or integral modules, formally catenary and strictly formally catenary are all named right after equivalence theorems. Inheritance by quotients, localizations and finite-type algebras is then proved once for the name.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_12#1",
+    "ega4_2_IV_08#5",
+    "ega4_2_IV_09#2",
+    "ega4_2_IV_23#2",
+    "ega4_2_IV_24#1"
+   ]
+  },
+  {
+   "name": "Make the property a variable and list the axioms the proofs use",
+   "trigger": "The same argument would be repeated for many properties (normal, regular, reduced, Cohen-Macaulay and so on). Basis: stated (a uniform framework is needed).",
+   "guiding_question": "If I replace my property by a letter P, which closure conditions on P does the proof really use, and which simpler conditions imply them?",
+   "template": "Takes: parallel theorems. Returns: a schema P with axioms (locality, transitivity, descent, stability under extension), derived notions P-morphism and P-object, and one theorem for all P.",
+   "how": "P(Z,k) is built from a local property Q. P-morphisms, geometric properties, properties of the first type (which reduce the axioms to ones on a single ring property) and P-rings, semi-local then arbitrary, follow. Permanence results and a Nagata-Zariski criterion become instances, the latter with P = geometrically reduced.",
+   "modern_lens": "This is the later style of theorems about any property of rings or morphisms satisfying ascent, descent and locality, which extends to algebraic spaces and stacks.",
+   "evidence": [
+    "ega4_2_IV_24#2",
+    "ega4_2_IV_24#3",
+    "ega4_2_IV_24#4",
+    "ega4_2_IV_24#5",
+    "ega4_2_IV_24#7",
+    "ega4_2_IV_26#3"
+   ]
+  },
+  {
+   "name": "Control transfer to an ideal model through the comparison fibres",
+   "trigger": "A completed or idealized model of the object is well understood, but its properties do not automatically pass to or from the original. Basis: stated as a recurring problem (transmission to the completion).",
+   "guiding_question": "What are the fibres of the map from the ideal model back to my object, and which property of those fibres makes transfer automatic?",
+   "template": "Takes: object A, model A^ and map A^ -> A on spectra. Returns: a class of A defined by conditions on the comparison fibres (or on the model), under which properties move both ways.",
+   "how": "Naming the formal fibres allows reduction to generic points of integral quotients. P-rings impose P on them, formal catenarity imposes equidimensionality on completions of quotients, and excellence requires geometrically regular formal fibres. Resolvability is shown to force regularity of the maximal formal fibres.",
+   "modern_lens": "Artin approximation and Popescu's theorem give the operational meaning: with good formal fibres, solutions in the completion can be approximated by solutions over the original ring (for henselian rings).",
+   "evidence": [
+    "ega4_2_IV_24#6",
+    "ega4_2_IV_24#7",
+    "ega4_2_IV_23#2",
+    "ega4_2_IV_27#1",
+    "ega4_2_IV_27#3"
+   ]
+  },
+  {
+   "name": "Bundle the permanent good behaviours into a tame class",
+   "trigger": "A list of recurring pathologies (bad completions, non-open good loci, non-finite closures) each has its own partial hypothesis, and theorems keep needing several at once. Basis: stated (7.8.1).",
+   "guiding_question": "Which minimal set of conditions, closed under the constructions I use, rules out all the pathologies and contains my basic examples?",
+   "template": "Takes: a list of desired theorems and operations. Returns: a class of objects defined by a few axioms, closed under localization and finite-type extension, carrying all the theorems.",
+   "how": "Universal catenarity, good formal fibres and generic regularity are assembled into excellence, after which completion transfer, open loci and finite normalization are properties of one class. Universally Japanese is the single-axiom precursor, itself closed under the operations.",
+   "modern_lens": "Excellent and quasi-excellent bases became the standard hypothesis for resolution, etale finiteness and six-functor formalisms. Perfectoid theory shows that the descent part survives outside the class while the finiteness part does not.",
+   "evidence": [
+    "ega4_2_IV_27#1",
+    "ega4_2_IV_27#2",
+    "ega4_2_IV_26#1"
+   ]
+  },
+  {
+   "name": "Turn a characterization into the definition to widen its domain",
+   "trigger": "The existing definition works only for special inputs (irreducible sets, finitely many components, semi-local rings), but an equivalent formula or local test makes sense for all inputs. Basis: stated for codimension and birational maps; shown for P-rings.",
+   "guiding_question": "Is there a formula or piecewise test equivalent to my definition that never mentions the restrictive hypothesis?",
+   "template": "Takes: a definition on a restricted class plus a characterization (infimum, supremum or piecewise test). Returns: the characterization as definition on all inputs, agreeing on the old ones.",
+   "how": "Codimension of any subset is the infimum of local dimensions, and becomes a local invariant. Depth along a set is the infimum of pointwise depths. Birational morphisms are defined through maximal points without finiteness of components. P-rings become arbitrary noetherian rings through localizations. Dimension of an algebraic scheme is defined by transcendence degrees and later matched with topological dimension.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_2_IV_11#2",
+    "ega4_2_IV_14#5",
+    "ega4_2_IV_22#3",
+    "ega4_2_IV_25#1",
+    "ega4_2_IV_06#1"
+   ]
+  }
+ ]
+}

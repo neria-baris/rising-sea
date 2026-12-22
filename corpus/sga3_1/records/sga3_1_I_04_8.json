@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_04#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 41,
+ "term": "cochaînes standard (complexe standard C^n(G,F))",
+ "move": "Build a complex measuring the higher failure of an invariant construction to be exact.",
+ "guiding_question": "What complex measures the failure of an invariant operation to be exact?",
+ "situation": "Let G be a group object acting on a module F in a category C with a suitable ring structure. Known: the functor sending F to its G-invariant sections is left exact, so it preserves kernels but can fail to preserve surjections, and the failures are not visible from the invariants alone. The model example: for a finite group acting linearly on a vector space, the fixed subspace is the degree-zero piece of a larger collection of objects, and its higher behaviour carries real information. One wants to build a construction that produces a sequence of higher objects, one for each nonnegative integer, each determined functorially by the group and the module, with maps between consecutive terms whose successive composites vanish, so that the first term recovers the invariants and the homology of the whole sequence recovers the derived functors of invariants. What is missing is a notion P: a way to assemble such a sequence from the group and the module that is natural in the test object and compatible with the ring structure.",
+ "forbidden_terms": [
+  "cochaînes standard",
+  "standard cochains",
+  "complexe standard",
+  "standard complex",
+  "cochain",
+  "coboundary"
+ ],
+ "reference": "For each n ≥ 0, the n-th term is C^n(G,F) = Hom(G^n, F), where G^0 is the final object, so that C^0(G,F) = Hom(1,F) is the group of invariant sections of F. The coboundary ∂ : C^n(G,F) → C^{n+1}(G,F) is the alternating sum of the maps induced on Hom by the face maps G^{n+1} → G^n of the group structure, and these terms with ∂ form a complex C^*(G,F) whose n-th homology is H^n(G,F).",
+ "examples": [
+  "The Z/2-module Z with the sign action, viewed in the category of abelian groups: its sequence of terms with the induced differential is defined and computes its cohomology.",
+  "The trivial group G acting on any module F: the sequence is F in degree zero and zero in all higher degrees.",
+  "The group Z acting on an abelian group F through a fixed automorphism, in the category of abelian groups, with the induced differential.",
+  "A finite group G acting on a Z-module F in the category of abelian groups, where the homology of the resulting sequence gives group cohomology."
+ ],
+ "nonexamples": [
+  "The invariant subgroup F^G alone, which has no higher terms and no maps between them.",
+  "The family of Hom(G^n, F) for all n with no map between consecutive terms, a graded object rather than a sequence with a differential.",
+  "The bar-type family with G^{⊗n} replaced by a single copy of G in each degree, which gives only one term per degree and no interaction between degrees."
+ ],
+ "old_notion": "The invariants functor F^G, which records only degree-zero sections and is only left exact, with no higher information.",
+ "leak": []
+}

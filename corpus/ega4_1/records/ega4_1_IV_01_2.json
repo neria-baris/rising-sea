@@ -1,0 +1,31 @@
+{
+ "id": "ega4_1_IV_01#2",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 225,
+ "term": "morphisme quasi-séparé",
+ "move": "Weaken a property of the self-overlap map to the minimal finiteness the gluing arguments consume, and keep the formulation through that map so that the formal stabilities carry over.",
+ "guiding_question": "When I glue local data, what do I need to know about the overlaps, and can I state it as a property of the map that compares two copies of the object?",
+ "situation": "We are building schemes by gluing affine pieces, and the local data we glue must agree on the overlaps of the charts. Two familiar cases work well. The projective line is glued from two affine lines, and each overlap is a single affine piece. Any affine scheme has a single chart, so no gluing is needed. A third example is affine space of infinite dimension with its origin doubled. Here the two charts meet in a set that cannot be covered by finitely many affine pieces, so the gluing arguments fail. We want a property P of a morphism, with no finiteness of the base and no noetherian hypothesis, that controls how the overlaps of charts behave. It should be phrased as a condition on the map that compares two copies of the source with each other over the target. Our goals are to show that finite presentation is stable under composition, and to characterise when the constructible sets of a space are Hausdorff. The hypotheses currently available are each far stronger than what we need, and they are unrelated to each other. Is there a notion P, stated for morphisms, that captures exactly the overlap condition needed for gluing?",
+ "forbidden_terms": [
+  "quasi-separated",
+  "quasi-séparé",
+  "quasi-séparés",
+  "quasi-separatedness",
+  "diagonal morphism",
+  "diagonale"
+ ],
+ "reference": "A morphism f: X → Y is quasi-separated if its diagonal morphism Δ: X → X ×_Y X is quasi-compact. A scheme X is quasi-separated if it is quasi-separated as a morphism over Spec(Z), that is, if X → Spec(Z) is quasi-separated.",
+ "examples": [
+  "Any affine scheme Spec(A), for example Spec of the polynomial ring in infinitely many variables over a field.",
+  "The projective line P^1 over the integers.",
+  "The affine line over a field with its origin doubled, whose two charts meet in an affine open.",
+  "Any scheme of finite type over a field, for example a projective variety over k."
+ ],
+ "nonexamples": [
+  "Infinite-dimensional affine space over a field with its origin doubled, whose two charts meet in the complement of the origin, which is not quasi-compact."
+ ],
+ "old_notion": "Separated morphisms, where the diagonal is required to be a closed immersion, a much stronger condition.",
+ "leak": []
+}

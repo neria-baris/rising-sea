@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XVII_03#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~1",
+ "page": 366,
+ "term": "P(G, H)",
+ "move": "Package subgroup exclusion as a predicate and vary the forbidden multiplicative subgroup over prime orders.",
+ "guiding_question": "Can a class defined by composition factors be characterized by excluding a small family of possible subgroups?",
+ "situation": "Over an algebraically closed field k, one studies affine algebraic groups through their structure. Chevalley's decomposition splits a connected group into an affine part, an abelian variety part and an étale part, and each piece obstructs a certain kind of behaviour in a different way. For radicial groups, a single 'notion P' already separates the well-behaved case from the rest, but the argument depends on working one component at a time. The aim is to extend this to an arbitrary algebraic group G, so that for a fixed test object H one can decide whether 'a notion P' holds for G by a single uniform check. What is missing is a formulation that does not depend on the decomposition. One needs a notion P, defined for any pair of algebraic groups G and H over k, which agrees with the component-wise criteria in the known cases and can be verified by inspecting G directly. Ideally the verification should reduce to a small family of test objects, since torsion in the successive components should be liftable to the whole group.",
+ "forbidden_terms": [
+  "P(G, H)",
+  "property",
+  "propriété",
+  "isomorphic",
+  "isomorphe",
+  "subgroup",
+  "sousgroupe"
+ ],
+ "reference": "For algebraic groups G and H over an algebraically closed field k, P(G, H) holds if and only if G has no closed subgroup scheme isomorphic to H. Equivalently, there is no algebraic subgroup of G that is isomorphic to H.",
+ "examples": [
+  "G = G_a over char 0, H = G_m: the additive group has no multiplicative-type subgroup, so P(G, H) holds.",
+  "G = a finite group such as Z/2 (as a constant group scheme), H = G_m: a finite group cannot contain a connected torus.",
+  "G = a nontrivial abelian variety E, H = G_m: E is proper, while G_m is affine, so E has no subgroup isomorphic to G_m.",
+  "G = G_a in characteristic p, H = mu_p: the p-torsion of G_a is alpha_p, not mu_p, so P(G, H) holds."
+ ],
+ "nonexamples": [
+  "G = G_m x G_a, H = G_m: G contains a copy of G_m, so P(G, H) fails.",
+  "G = mu_p in characteristic p, H = mu_p: G is itself isomorphic to H, so P(G, H) fails.",
+  "G = SL_2, H = G_a: the upper unitriangular matrices form a closed subgroup isomorphic to G_a, so P(G, H) fails."
+ ],
+ "old_notion": "Component-by-component obstruction analysis using Chevalley's decomposition into affine, abelian variety and étale parts.",
+ "leak": []
+}

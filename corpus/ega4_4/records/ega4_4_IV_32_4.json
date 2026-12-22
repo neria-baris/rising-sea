@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_32#4",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 254,
+ "term": "faisceau des diviseurs",
+ "move": "Define an invariant as the quotient of the objects by exactly the ambiguity that leaves it unchanged, and take the quotient as a sheaf.",
+ "guiding_question": "What is the smallest ambiguity under which my invariant is unchanged, and can I define the invariant as the quotient by it, locally and then glued?",
+ "situation": "Consider a ringed space X on which rational functions are given. In a model case, the zeros and poles of a rational function on a normal variety, or on a Dedekind ring, are recorded as an integer combination of codimension-one primes, each locally cut out by a single equation up to an invertible factor. Counting these orders along subvarieties is the central bookkeeping tool, and it works because normality and discrete valuations at codimension-one points are available. The aim is to build, on any ringed space, an intrinsic group of such bookkeeping objects, one that is well defined without those hypotheses and that can be compared with codimension-one cycles and with invertible modules. What is missing is a notion P: a construction that does not depend on the choices that naive counting depends on, that is stable under pullback along morphisms, and that remains meaningful on non-reduced and singular spaces. Experience with the model case suggests that two regular meromorphic functions produce the same bookkeeping output exactly when they agree up to an ambiguity already visible in the local rings. One would like to package this observation as an object defined locally and then glued into a global group, from which the order of positive objects, the map to cycles, and the dictionary with fractional ideals should follow formally.",
+ "forbidden_terms": [
+  "divisor",
+  "divisors",
+  "diviseur",
+  "diviseurs",
+  "faisceau des diviseurs",
+  "sheaf of divisors",
+  "Div",
+  "Cartier"
+ ],
+ "reference": "Let X be a ringed space with sheaf K^* of invertible meromorphic (total quotient) functions and sheaf O^* of units of its structure sheaf. The sheaf of divisors on X is the quotient sheaf K^*/O^* of abelian groups, and Div(X) is its group of global sections.",
+ "examples": [
+  "The spectrum of a Dedekind domain: global sections are the free abelian group on its nonzero primes.",
+  "The affine line over a field k: global sections are finite integer combinations of closed points.",
+  "A nodal cubic curve: the quotient is defined locally even though the local rings are not normal.",
+  "A normal integral scheme of finite type over a field: the quotient recovers its codimension-one data locally."
+ ],
+ "nonexamples": [
+  "The sheaf K^* of invertible meromorphic functions itself: no quotient is taken, so no bookkeeping arises.",
+  "The structure sheaf O_X: a sheaf of rings, not a quotient of invertible functions by units.",
+  "The free abelian group on codimension-one points of a non-normal surface, where discrete valuations are unavailable and the counting is not defined by local equations."
+ ],
+ "old_notion": "Weil divisors: the free abelian group on codimension-one primes, defined only under normality or with discrete valuations at codimension-one points.",
+ "leak": []
+}

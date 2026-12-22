@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIII_01#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 181,
+ "term": "donnée radicielle épinglée",
+ "move": "Enrich a classification invariant by the discrete choice carried by the objects.",
+ "guiding_question": "Which choice must an invariant remember to classify structured objects?",
+ "situation": "One studies reductive algebraic groups over an algebraically closed field through their combinatorial invariants. To each split reductive group with a chosen maximal torus there is attached a root datum: a lattice of characters, a lattice of cocharacters, roots, and coroots. The model example is a classical root datum together with a basis of simple roots, which is the standard combinatorial model in the classification theory. The goal is to build a functor from reductive groups equipped with extra structure (a Borel subgroup containing the torus, together with a choice of nontrivial root-subgroup generators for the simple roots) to combinatorial objects, in such a way that the functor is fully faithful on the relevant isomorphisms and has trivial automorphism contributions from the torus action. The difficulty is that the plain root datum does not record which roots were selected as positive or simple by the extra structure; two such groups with different choices can have the same root datum, and automorphisms of the root datum can permute the simple roots even though no automorphism of the structured group does so. Morphisms between root data therefore fail to match morphisms between the structured groups. What is missing is a notion P: a refinement of the root datum that retains the choice of simple roots and a corresponding notion of morphism, so that the functor from structured groups to these data is well defined and can be shown to be an equivalence on isomorphism classes. One wants the definition to be compatible with the existing root-datum morphisms and to make the construction of the functor direct.",
+ "forbidden_terms": [
+  "pinned",
+  "épinglée",
+  "pinning",
+  "épinglage",
+  "root datum with simple roots",
+  "based root datum",
+  "donnée radicielle"
+ ],
+ "reference": "A pinned root datum is a root datum together with a system (basis) of simple roots. A morphism between two such data is a morphism of root data that sends the chosen simple roots of the source to the simple roots of the target.",
+ "examples": [
+  "The root datum of GL_n with the standard simple roots e_i - e_{i+1}",
+  "The root datum of SL_2 with its unique simple root",
+  "The root datum of PGL_n with the standard simple roots",
+  "The root datum of a torus, with the empty system of simple roots"
+ ],
+ "nonexamples": [
+  "The root datum of GL_n with no chosen simple roots, which is only an unbased root datum",
+  "A root datum with a set of roots that is not a basis of the root system, such as all positive roots",
+  "A morphism of root data of SL_3 that swaps the two simple roots, which does not preserve the chosen system if only one ordering is fixed on the target"
+ ],
+ "old_notion": "The ordinary root datum, which does not record a choice of simple roots.",
+ "leak": []
+}

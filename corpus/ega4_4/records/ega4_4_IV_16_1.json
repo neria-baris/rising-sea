@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_16#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 128,
+ "term": "couple hensélien",
+ "move": "Turn a property of a point into a property of a pair (space, subspace), stated as invariance of a discrete invariant under restriction along all finite covers.",
+ "guiding_question": "Which property that I prove for a point really only says that some discrete data over the whole space is determined by its restriction to a subspace, stably under a class of covers?",
+ "situation": "A scheme S comes with a closed subscheme S0, and one wants to know when the geometry of S near S0 is controlled by S0 alone. The model case is S = Spec A with A complete for an ideal J and S0 = V(J). There, a finite A-algebra B splits into pieces determined by its reduction modulo JB, and the lifting of discrete data from S0 is unique. For a general pair (S, S0), no such statement is available. One wants a notion P attached to the pair such that, for every finite morphism S' → S, discrete data on S' (for example, a splitting into clopen pieces) is determined by its restriction to the preimage of S0. The notion should also be stable under base change along S-schemes and checkable summand by summand. Known statements about local rings with a single closed point do not supply this, because they require a chosen point and chosen elements, and they say nothing about an arbitrary closed subscheme of an arbitrary base. The task is to identify the right property of the pair and to show that it is equivalent to the lifting statement for finite covers.",
+ "forbidden_terms": [
+  "henselian pair",
+  "hensélien",
+  "couple hensélien",
+  "henselian",
+  "Hensel",
+  "hensel"
+ ],
+ "reference": "A pair (S, S0), where S0 is a closed subscheme of S, is a henselian pair if for every finite morphism g: S' → S, the restriction map from the idempotents of Γ(S', O_{S'}) to the idempotents of Γ(S' ×_S S0, O) is bijective. This is condition a) of EGA IV 18.5.4, and the equivalent formulations there use sections over étale separated S-schemes instead of idempotents.",
+ "examples": [
+  "Spec Z_p with S0 = Spec F_p, since Z_p is complete for the ideal (p).",
+  "Spec A for a noetherian ring A that is complete for an ideal J, with S0 = V(J).",
+  "Spec R for a henselian local ring R, with S0 its closed point.",
+  "S = S0 for any scheme S, since the restriction map is then the identity."
+ ],
+ "nonexamples": [
+  "Spec Z_(p) with S0 = Spec F_p: the ring is local but not complete, and the algebra Z_(p)[t]/(t^2 - t - p) has no nontrivial idempotents while its reduction mod p does.",
+  "Spec k[x] with S0 = V(x): the algebra k[x][t]/(t^2 - t - x) has discriminant 1 + 4x, which is not a square in k[x], so it has no nontrivial idempotents, while its reduction at x = 0 does."
+ ],
+ "old_notion": "J-adic completeness of the affine ring of S along the ideal of S0 (S = Spec A with A complete for J, S0 = V(J)); the newer notion is strictly more general and does not require S to be affine or S0 to be the zero locus of a complete ring.",
+ "leak": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "sga4_2_V_01#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 8,
+ "term": "Module plat (A-Module à droite ou à gauche plat)",
+ "move": "Define module flatness by exactness of internal tensor.",
+ "guiding_question": "How can flatness be expressed on a space without pointwise tests?",
+ "situation": "Over a commutative ring, a familiar class of modules admits several equivalent descriptions, and one would like the same kind of description for module sheaves on a ringed topos (E, A). The model example is the internal tensor-Hom adjunction: for a fixed module, an internal tensor operation acts on A-modules, and one can ask how that operation interacts with the short sequences of modules that arise in the topos. The target is to develop pointwise and base-change criteria for module sheaves of this kind, so that for a given module sheaf M one can decide whether a notion P holds by examining its behaviour under base change to other topoi. The difficulty is that a general topos may lack enough points, so a test on stalks cannot be applied directly and needs a separate hypothesis that the topos has a conservative family of points. Internal tensor products and localization are available on the topos and are compatible with the projection formula, which suggests the right approach. What is missing is a way to express a notion P on the space itself, without reference to pointwise tests, that is preserved under base change and detected by points when they exist. How can a notion P be expressed on a space without pointwise tests?",
+ "forbidden_terms": [
+  "flat module",
+  "flatness",
+  "flat",
+  "module plat",
+  "Module plat",
+  "plat"
+ ],
+ "reference": "For a ringed topos (E, A), a right A-module M is flat if the functor M ⊗_A − from left A-modules to abelian sheaves on E is exact. A left A-module M is flat if the functor − ⊗_A M from right A-modules to abelian sheaves on E is exact.",
+ "examples": [
+  "The structure sheaf A, regarded as a module over itself, is flat.",
+  "A direct sum of copies of A (a free A-module) is flat.",
+  "A locally free A-module of finite rank is flat."
+ ],
+ "nonexamples": [
+  "Z/2Z as a Z-module: multiplication by 2 is not injective, so tensoring with the inclusion 2Z → Z fails to remain injective.",
+  "The residue field k = A/m of a local ring A with nonzero maximal ideal m: tensoring the inclusion m → A with k is not injective."
+ ],
+ "old_notion": "",
+ "leak": []
+}

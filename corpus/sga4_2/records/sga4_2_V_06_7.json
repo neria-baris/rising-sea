@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_06#7",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 52,
+ "term": "champ e des couples (U, ℱ) (cadre des systèmes inductifs locaux)",
+ "move": "Assemble objects over changing bases into a category of compatible pairs.",
+ "guiding_question": "How can objects over different bases be gathered with restriction maps?",
+ "situation": "Consider a continuous map p from a space X to a base space S. For each open set U of the base, the preimage p^{-1}(U) is an open of X, and one can study sheaves on it. Known facts: for any single fixed open of X, the sheaves on it form a well-understood collection, and restriction along inclusions of opens gives maps between these collections. The model example is a map of topological spaces: the sheaves over the inverse images of opens of the base form a family that changes as the base open changes. The goal is to build one organized object that collects every such sheaf together with the base open it sits over, so that sheaves living over different bases can be compared and transported along morphisms of base opens. What is missing is a notion P that assembles these sheaves over varying bases into a single structure in which a morphism between base opens induces a compatible transition map between the sheaves above them. Without notion P, a category of sheaves on one fixed site cannot hold transition maps between sheaves over different bases, so the varying family has no unified home for the systems of sheaves that later constructions require.",
+ "forbidden_terms": [
+  "champ e",
+  "champ",
+  "stack",
+  "fibred category",
+  "couples",
+  "couple",
+  "pairs"
+ ],
+ "reference": "Let p: X → S be a continuous map of spaces with inverse image functor p*. The fibred category over S has as objects pairs (U, F), where U is an open of S and F is a sheaf on p*U = p^{-1}(U). A morphism (U, F) → (V, G) consists of a morphism f0: U → V in S together with a map of sheaves on p*U, p*(f0)*G → F.",
+ "examples": [
+  "(U, F) with U an open of S and F the constant sheaf of sets on p^{-1}(U).",
+  "(U, 0) with U any open of S and 0 the zero sheaf on p^{-1}(U).",
+  "(S, F) with F any sheaf on X, since p^{-1}(S) = X.",
+  "(V, G) with V ⊆ U open in S and G the restriction to p^{-1}(V) of a sheaf F on p^{-1}(U)."
+ ],
+ "nonexamples": [
+  "A sheaf F on X alone, with no base open recorded, so there is no base over which F lies.",
+  "(U, F) where F is a sheaf on U itself rather than on p^{-1}(U), when p is not the identity.",
+  "(U, P) where P is only a presheaf on p^{-1}(U) that fails the sheaf gluing condition."
+ ],
+ "old_notion": "A single category of sheaves on one fixed site X, with no transition maps between sheaves over different bases.",
+ "leak": []
+}

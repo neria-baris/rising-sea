@@ -1,0 +1,34 @@
+{
+ "id": "sga2_X_01#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_X",
+ "page": 102,
+ "term": "couple pur (X, Z)",
+ "move": "Turn the conclusion of a classical theorem into a property of pairs, required on every open set, and then ask which objects have it.",
+ "guiding_question": "Which classical theorem supplies the step I need, and if I take its conclusion as a definition, for which objects beyond its hypotheses does it still hold?",
+ "situation": "Let X be a scheme with a closed subset Z, and let U be the complement of Z in X. In topology, removing a closed subset of real codimension at least four from a manifold does not change its fundamental group, and one hopes the same heuristic holds for étale fundamental groups. Results are known that describe the fundamental group of U in the limit over shrinking neighbourhoods of a subvariety Y, but they only reach the germ of X along Y and say nothing about the complement of Z itself. The target is a Lefschetz-type statement for X: the fundamental group of U should match that of X, which would close the final link of the argument. The difficulty is that the classical tool for such comparisons assumes a regular ambient scheme and is phrased through ramification of normalisations, while the applications concern singular X, such as complete intersections. What is needed is a notion P attached to the pair (X, Z), stable under restriction to open subsets, that holds in these singular cases and forces the covering behaviour of U to agree with that of X. One must identify which pairs have property P, verify it on local rings, and show that it is strong enough to yield the comparison of fundamental groups.",
+ "forbidden_terms": [
+  "pure pair",
+  "purity",
+  "pure",
+  "pur",
+  "pureté",
+  "Zariski-Nagata",
+  "couple pur"
+ ],
+ "reference": "For a scheme X with closed subset Z and U = X − Z, the pair (X, Z) is pure if, for every open subset V of X, the functor Et(V) → Et(V ∩ U) sending V′ to V′ ×_V (V ∩ U) is an equivalence of categories, where Et denotes the category of étale covers. Equivalently, every étale cover of V ∩ U extends uniquely to an étale cover of V. The condition is local on X and is preserved under restriction to open subsets.",
+ "examples": [
+  "A regular scheme X with a closed subset Z of codimension at least two, such as A² over a field with Z a closed point.",
+  "Any scheme X with Z empty, where U = X and the functor is trivially an equivalence.",
+  "A smooth complex variety X with a closed subvariety Z of complex codimension at least two.",
+  "A local complete intersection of dimension at least three, with Z a closed point, in the singular setting the comparison is designed for."
+ ],
+ "nonexamples": [
+  "X = A² over a field with Z a line: the complement A¹ × G_m has Kummer or Artin–Schreier covers that do not extend across Z, since Z has codimension one.",
+  "X the affine cone over an elliptic curve with Z its vertex: X is normal and Z has codimension two, but the complement has étale covers pulled back from the elliptic curve that do not extend over the vertex.",
+  "A normal surface singularity with nontrivial local fundamental group at Z: the complement carries covers that cannot be extended to X."
+ ],
+ "old_notion": "Codimension-at-least-two removal for regular schemes, which requires X to be regular and is typically phrased through ramification of normalisations.",
+ "leak": []
+}

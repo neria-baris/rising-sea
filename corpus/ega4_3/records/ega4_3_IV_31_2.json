@@ -1,0 +1,34 @@
+{
+ "id": "ega4_3_IV_31#2",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~7",
+ "page": 244,
+ "term": "morphisme universellement submersif",
+ "move": "Abstract a quotient-topology condition that allows descent of saturated subsets after any parameter change.",
+ "guiding_question": "Which property of a quotient ensures that the topology of every changed parameter space can still be tested on its covering space?",
+ "situation": "Consider a morphism of schemes f: X → Y, and a class of morphisms whose behavior under arbitrary base change we wish to control. The simplest models are ordinary topological quotient maps, which are surjective open or closed continuous maps: the saturated open or closed subsets of the target are exactly the images of open or closed subsets of the source. In scheme theory, a faithfully flat quasi-compact morphism behaves similarly after any base change, and a morphism admitting a section gives another elementary example. One aims to prove a local-properness criterion for a family whose geometrically connected fibres can be controlled. The strategy is to pass to local and complete local base rings, and to valuation rings, and to argue there. The difficulty is that surjectivity by itself does not allow saturated open or closed sets upstairs to be pushed down to open or closed sets downstairs. Nor does a quotient condition on the original spaces help once the family has been base-changed, unless that condition persists through the change. What is missing is a stable condition P on a morphism, closed under every change of parameters, which lets one test the topology of the changed parameter space on its covering space. Proper surjections, faithfully flat quasi-compact maps, and maps with a section should all satisfy P.",
+ "forbidden_terms": [
+  "universellement submersif",
+  "universally submersive",
+  "submersif",
+  "submersive",
+  "submersion",
+  "quotient topology",
+  "quotient map"
+ ],
+ "reference": "A morphism f: X → Y of schemes is universally submersive if, for every base change Y' → Y, the induced morphism X ×_Y Y' → Y' is submersive, that is, its target carries the quotient topology from its source. Equivalently, the property of being submersive is stable under all base changes of f.",
+ "examples": [
+  "A proper surjective morphism of schemes, such as a finite surjective map of affine schemes.",
+  "A faithfully flat quasi-compact morphism, such as Spec of a faithfully flat ring extension.",
+  "A morphism admitting a section, such as the projection X × Y → Y.",
+  "An open continuous surjection of topological spaces viewed as the base of a trivial scheme-theoretic situation."
+ ],
+ "nonexamples": [
+  "The open immersion of an open subscheme U ⊂ X into X, which is not surjective and so not submersive.",
+  "A surjective morphism whose base change fails to be surjective onto the changed base, for instance a surjection that is not stable under base change in the relevant sense.",
+  "The map from the disjoint union of two copies of Spec k onto Spec k, if one only checks the quotient property on the original spaces and not after base change."
+ ],
+ "old_notion": "Submersive morphism (surjective and carrying the quotient topology), which is only required on the original morphism and not stable under base change.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_01#11",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 195,
+ "term": "morphisme de descente",
+ "move": "Measure reconstruction through full faithfulness or equivalence of a comparison functor.",
+ "guiding_question": "Which comparison functor expresses unique reconstruction and actual existence?",
+ "situation": "Consider schemes over a base S and the pullback functor that sends an object X over S to its base change along a map f: S′ → S. Objects over S′ equipped with a gluing datum relative to f form a category that one wants to compare with the category of objects over S. The model case is a faithfully flat quasi-compact ring map, which lets one reconstruct a quasi-coherent sheaf on S from its pullback and gluing. Existing results address objects, and the criteria for when the comparison works are stated in terms of the base-change functor and its gluing structure. The open problem is to isolate which maps f make the comparison behave well at the level of morphisms, so that compatible morphisms upstairs come from morphisms downstairs without ambiguity. What is missing is a notion P of the map f that controls how morphisms reconstruct from their pullbacks. One wants to prove that P holds for a given class of covers and to build the comparison functor that realises it. Throughout, assume all schemes are quasi-compact and separated.",
+ "forbidden_terms": [
+  "morphisme de descente",
+  "descent morphism",
+  "descent",
+  "descente",
+  "fully faithful",
+  "pleinement fidèle",
+  "donnée de descente"
+ ],
+ "reference": "A morphism f: S′ → S is a descent morphism if it is quarrable and the base-change functor from objects over S to objects over S′ equipped with descent data relative to f is fully faithful. A descent effective morphism instead requires this base-change functor to be an equivalence of categories.",
+ "examples": [
+  "Spec(k′) → Spec(k) for a finite field extension k′/k, since k′ is a free, hence faithfully flat, k-module.",
+  "Spec(k[t]) → Spec(k), since k[t] is free over k and the map is faithfully flat.",
+  "The open immersion Spec(k[t, 1/t]) → Spec(k[t]).",
+  "An isomorphism of schemes Spec(B) → Spec(A) induced by a ring isomorphism A ≅ B."
+ ],
+ "nonexamples": [
+  "The empty scheme → Spec(k): the base-change functor lands in a trivial category, so it cannot be fully faithful on nonempty objects.",
+  "The closed immersion Spec(k) → A¹_k of the origin: morphisms A¹_k → A¹_k restrict to the point non-injectively, so full faithfulness fails."
+ ],
+ "old_notion": "Descent effective morphisms, where the base-change functor must be an equivalence of categories rather than merely fully faithful.",
+ "leak": []
+}

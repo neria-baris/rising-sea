@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_04#5",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 35,
+ "term": "différentielle extérieure",
+ "move": "Characterise an operator by a few laws and its values on generators, then prove existence only on the first nontrivial level.",
+ "guiding_question": "Which few laws would determine my operator completely from its values on generators, so that uniqueness does the gluing?",
+ "situation": "Let X be a scheme over a base S, and let Ω be the graded sheaf of relative one-forms and their exterior powers, a sheaf of algebras whose degree-zero part is the structure sheaf. On a smooth manifold, or on affine space over a field, there is a natural way to attach a one-form to each function, and the assignment is visible in coordinates: one writes a formula using partial rates of change along coordinate directions. The model example is a smooth manifold, where every degree-one form is a finite sum of functions times coordinate one-forms. One is trying to build a single operator on the whole graded algebra, of degree plus one, that recovers the given assignment on functions and is compatible with base change along S. The obstacle is that a general scheme has no coordinates, and such an operator is not linear over functions, so it cannot be glued from local linear data. What is missing is a notion P: a short list of structural laws that pins down the operator uniquely from its values on functions, so that uniqueness alone guarantees that local definitions agree.",
+ "forbidden_terms": [
+  "différentielle extérieure",
+  "exterior differential",
+  "exterior derivative",
+  "anti-derivation",
+  "Leibniz rule",
+  "graded Leibniz",
+  "de Rham"
+ ],
+ "reference": "For a morphism X → S, the exterior differential is the unique additive endomorphism d of the graded sheaf Ω_{X/S} of degree +1 such that d∘d = 0, d(f) = df for local sections f of the structure sheaf, and d(α∧β) = dα∧β + (−1)^p α∧dβ for α of degree p (a graded anti-derivation). Such a d exists and is unique, and it is compatible with base change.",
+ "examples": [
+  "The de Rham complex of a smooth manifold, where d(x dy) = dx∧dy in local coordinates.",
+  "The Kähler differentials Ω_{A/k} of the polynomial ring A = k[x_1, ..., x_n] over a field k, with the coordinate formula on monomial forms.",
+  "The top-degree forms on an n-dimensional smooth manifold, where the operator is zero because degree n+1 forms vanish."
+ ],
+ "nonexamples": [
+  "The zero map on Ω: additive, degree +1, and squares to zero, but it fails d(f) = df on functions.",
+  "The map α ↦ ω∧α for a fixed one-form ω: degree +1 and linear over functions, but it fails d(f) = df.",
+  "The operator equal to df on functions and zero in degree one and higher: it fails the graded Leibniz condition on f·dg."
+ ],
+ "old_notion": "The coordinate formula d = Σ (∂f/∂x_i) dx_i, extended by hand in a chosen local coordinate system.",
+ "leak": []
+}

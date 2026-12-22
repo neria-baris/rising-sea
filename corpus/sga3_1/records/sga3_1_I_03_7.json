@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_I_03#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 28,
+ "term": "O-module (module sur un C-anneau)",
+ "move": "Lift a coefficient-dependent structure to a compatible family.",
+ "guiding_question": "How can coefficients vary while preserving the usual algebraic formalism?",
+ "situation": "Consider a small category C whose objects index local pieces of a geometric space, together with algebraic coefficient data assigned to each object. A typical model is a sheaf on a space whose sections over each open set carry algebraic operations from that open set's own coefficients, and whose restriction maps respect those operations. One wants an abelian theory of such objects: a setting where kernels, cokernels, and extensions behave as in ordinary algebra, so that the category is abelian and has enough injectives when C is small. The difficulty is that classical algebraic structures are tied to a single fixed coefficient system, which cannot vary as one moves between objects of C. Standard constructions therefore fail to give a well-behaved category when the coefficients change along arrows. What is missing is a notion P that lets the coefficients vary from object to object while keeping the usual formalism of linear algebra intact. Find the notion P, prove that objects satisfying it form an abelian category, and show that enough injectives exist for small C.",
+ "forbidden_terms": [
+  "O-module",
+  "O-modules",
+  "module",
+  "modules",
+  "C-ring",
+  "C-anneau",
+  "module structure",
+  "ring structure"
+ ],
+ "reference": "Let C be a category and O a C-ring, meaning that for each object S of C, O(S) is a ring, and each arrow of C induces a ring homomorphism between the rings at its endpoints. An O-module is a functor F assigning to each object S of C an abelian group F(S) with a structure of O(S)-module on it, such that for every arrow u: S' → S'' of C the restriction map F(u): F(S'') → F(S') is compatible with scalars, that is, F(u)(a·x) = O(u)(a)·F(u)(x). The compatibility is required for every arrow, not only for identities.",
+ "examples": [
+  "The structure functor O itself, viewed as an O-module over itself at each object.",
+  "The zero functor, assigning the zero group to every object of C.",
+  "For a constant coefficient ring Z and a fixed abelian group A, the constant functor with F(S) = A and identity restriction maps.",
+  "A sheaf of abelian groups on a space X with fibrewise scalar action by its structure sheaf, where restrictions commute with the action."
+ ],
+ "nonexamples": [
+  "A functor with F(S) = Z for all S, where O(u) is multiplication by 2 on one arrow but F(u) is the identity; restriction is additive but scalars are not transported correctly.",
+  "A functor assigning abelian groups F(S) with no O(S)-action given on one object, so the scalar structure is missing there.",
+  "A sheaf of abelian groups with no scalar action at all, even though its restriction maps are additive homomorphisms."
+ ],
+ "old_notion": "Ordinary modules over a single fixed ring, where the coefficient ring does not vary with the object.",
+ "leak": []
+}

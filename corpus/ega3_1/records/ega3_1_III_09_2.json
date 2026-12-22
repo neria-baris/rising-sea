@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_III_09#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~2",
+ "page": 148,
+ "term": "module algébrisable (provisoire)",
+ "move": "Name the image of a comparison functor, prove that the image is closed under the available operations, then show that generators of the target lie in it.",
+ "guiding_question": "If I want to show that every object of the larger world comes from the smaller one, what is closed under my operations among those that do, and can generators be found there?",
+ "situation": "Let A be a complete noetherian adic ring with Y = Spec(A), and let X be a scheme of finite type over Y. Its formal completion along the closed fiber is a formal scheme, and the completion functor sends coherent sheaves on X to coherent sheaves on that formal scheme. In Serre's GAGA theorem, one compares analytic coherent sheaves on a projective variety with algebraic ones and finds that every analytic sheaf is of algebraic origin. Here the formal completion plays the role of analytification. Over the present base, the completion functor is known to be exact and fully faithful on the relevant sheaves, but the collection of formal sheaves it actually reaches is not described. The goal is to show that every coherent sheaf on the formal side, under a suitable support condition, satisfies a notion P, which would reduce much of the geometry over A to its artinian quotients. The natural strategy is to isolate the class of objects satisfying a notion P, check that this class is closed under kernels, images and cokernels, and enlarge it step by step from the projective case to the general one. What is missing is a precise statement of a notion P, together with a supply of generators that obviously satisfy it.",
+ "forbidden_terms": [
+  "algebrisable",
+  "algébrisable",
+  "algebraizable",
+  "algebraisable",
+  "algebraization",
+  "algebrisation"
+ ],
+ "reference": "A coherent O-module on the formal completion X̂ of X along Y = Spec(A) is called algebrisable if it is isomorphic to the completion F̂ of a coherent O_X-module F whose support is proper over Y. This notion is provisional in the source and is later shown to hold for every coherent formal sheaf under the stated hypotheses.",
+ "examples": [
+  "O_X̂ itself, the completion of the structure sheaf O_X of a scheme X proper over Y.",
+  "O_X̂(n) for any integer n, the completion of the twist O_X(n) on a projective X over Y.",
+  "The completion of O_Z for a closed subscheme Z of X with proper support over Y.",
+  "The completion of a coherent sheaf F on X supported on the proper closed fiber over the closed point of Y."
+ ],
+ "nonexamples": [
+  "⊕_{n≥0} O_X̂, a direct sum of infinitely many copies, which is not coherent and so is outside the scope of the definition.",
+  "The completion of a coherent sheaf on an open subscheme U of X whose support is not proper over Y.",
+  "A coherent formal sheaf whose restriction to each artinian quotient is algebraic but which is not itself the completion of any coherent sheaf on X with proper support."
+ ],
+ "old_notion": "",
+ "leak": []
+}

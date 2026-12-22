@@ -1,0 +1,31 @@
+{
+ "id": "ega4_4_IV_12#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~3",
+ "page": 92,
+ "term": "couple de morphismes transversaux au point t, relativement à S",
+ "move": "Turn a one-sided condition into a symmetric two-sided one by writing the fibre product as the pullback of the diagonal.",
+ "guiding_question": "Can a relation between two arbitrary objects over a third be recast as the already-understood relation between one object and the diagonal?",
+ "situation": "Let S be a base scheme and let X, Y, Z be smooth S-schemes with S-morphisms f: Y -> X and g: Z -> X. Form the fibre product T = Y x_X Z and ask whether T is smooth over S at each point, with relative dimension equal to dim Y + dim Z - dim X. Over smooth manifolds this is familiar: when two maps into a common target meet well, their fibre product is a manifold of the expected dimension, and its tangent space is determined by the two maps. Over a general base, the available tool covers only the case where one map is the inclusion of a closed subscheme, because then the fibre product is a pullback of that subscheme and the question reduces to a known regularity computation. Two arbitrary maps supply no distinguished subobject, so that tool does not apply. One can rewrite the problem: T is the preimage of the diagonal of X x_S X under the map Y x_S Z -> X x_S X induced by f and g, and the diagonal is already understood. What is missing is a notion P, attached to the pair (f, g) at a point of T, that is intrinsic and local and guarantees the expected smoothness of T.",
+ "forbidden_terms": [
+  "transversal",
+  "transversaux",
+  "transversality",
+  "transverse",
+  "couple de morphismes"
+ ],
+ "reference": "A pair of S-morphisms f: Y -> X and g: Z -> X is transversal at a point t of T = Y x_X Z, relative to S, when T is smooth over S at t of relative dimension dim Y + dim Z - dim X at t. Equivalently, the map of cotangent fibres at t is injective, or equivalently the induced map T -> X x_S X is transversal to the diagonal at t.",
+ "examples": [
+  "The inclusions of the x-axis and the y-axis into R^2: their fibre product is the origin, of dimension 1 + 1 - 2 = 0.",
+  "Any pair of maps in which f is the identity of X and g is an arbitrary smooth map Z -> X: the fibre product is Z, of the expected dimension.",
+  "A surjective submersion f: Y -> X together with any smooth map g: Z -> X: the fibre product is smooth of the expected dimension, since it is a base change of a submersion.",
+  "Two smooth curves in R^3 meeting at a point with distinct tangent lines, with the fibre product taken over R^3 and the tangent spans filling a 2-plane: the fibre product is a point of expected dimension."
+ ],
+ "nonexamples": [
+  "The x-axis mapped to R^2 twice: the fibre product is the whole x-axis, of dimension 1, but the expected dimension is 1 + 1 - 2 = 0.",
+  "A point p mapped into R^2 and a line through p mapped into R^2: the fibre product is the point p, of dimension 0, but the expected dimension is 0 + 1 - 2 = -1, so the expected dimension is not attained."
+ ],
+ "old_notion": "The one-sided notion of (17.13.3), in which one of the two morphisms must be a closed immersion, so that the fibre product is a pullback of a subscheme.",
+ "leak": []
+}

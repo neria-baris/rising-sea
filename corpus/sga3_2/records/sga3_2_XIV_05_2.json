@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIV_05#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 251,
+ "term": "élément de Coxeter",
+ "move": "Compose elementary symmetries into a global transformation whose orbits each meet a simple generating set.",
+ "guiding_question": "Can I compose elementary transformations so that every orbit intersects an independent generating set, making a global avoidance problem tractable?",
+ "situation": "Let Φ be a reduced root system in a Euclidean space, with a fixed base of roots, and let W be its Weyl group acting on the lattice spanned by the roots. Serre's regular-element argument over a finite field requires an element of W, lying in a prescribed outer class, whose orbits on the roots can be controlled by a single independent basis. In type A_n, a natural candidate is a permutation of n+1 letters that moves all letters in one long cycle; its orbits on the roots are each represented by a small basis, which is exactly the behavior needed. The open task is to produce, uniformly for every root system and every outer class, a distinguished element of W with this orbit property, so that the avoidance problem for linear forms becomes tractable. The known data are the base, the Weyl group, and the diagram symmetries that realize the outer automorphisms. What is missing is a notion P that singles out such an element canonically, so that it does not depend on the choice of base or on the ordering of its elements. Find P and verify that elements with P cover all orbits.",
+ "forbidden_terms": [
+  "Coxeter",
+  "élément de Coxeter",
+  "Coxeter element",
+  "simple reflections",
+  "product of reflections"
+ ],
+ "reference": "Given a simple system a_1, ..., a_n of roots with corresponding reflections r_1, ..., r_n, the Coxeter element is c = r_1 r_2 ... r_n, the product of the simple reflections taken in order. Its conjugacy class does not depend on the choice of simple system or of the ordering of the reflections.",
+ "examples": [
+  "Type A_2 with simple roots a_1, a_2: c = r_1 r_2, a 3-cycle in S_3.",
+  "Type A_n: the product of the adjacent transpositions in order, an (n+1)-cycle in S_{n+1}.",
+  "Type B_2: c = r_1 r_2, a rotation of order 4 in the dihedral group of order 8.",
+  "Type G_2: c = r_1 r_2, a rotation of order 6 in the dihedral group of order 12."
+ ],
+ "nonexamples": [
+  "The single simple reflection r_1 in type A_2, which uses only one of the two simple reflections.",
+  "The longest element s_1 s_2 s_1 in type A_2, which uses r_1 twice and r_2 once.",
+  "The identity element, which is the empty product and includes no simple reflections."
+ ],
+ "old_notion": "",
+ "leak": []
+}

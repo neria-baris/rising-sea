@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_39#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 568,
+ "term": "k-groupe formel étale",
+ "move": "Record descent information as an action on a simpler model.",
+ "guiding_question": "What symmetry data must accompany a simpler model after base extension?",
+ "situation": "Let k be a field, and consider group objects G over k whose coordinate ring is a complete topological k-algebra, equivalently group functors pro-represented on Artin local k-algebras. Over a separably closed field, the model case is well understood: such a group whose underlying space is a single point is a constant group, determined by an abstract discrete group. The aim is to describe all such groups over an arbitrary field by discrete groups carrying a continuous Galois action. Over a general field, however, the group of rational points alone loses the descent data needed to reconstruct G after base extension. Finite separable points form a Galois-acted set, and finite products preserve group objects, which suggests that the right class of groups is cut out by a notion P that is stable under base extension and checkable after passing to a separable closure. What is missing is an intrinsic condition P on G that guarantees this description and can be verified over the field itself.",
+ "forbidden_terms": [
+  "étale",
+  "etale",
+  "formal group",
+  "groupe formel",
+  "k-groupe formel",
+  "formal variety",
+  "variété formelle"
+ ],
+ "reference": "A k-formal group is étale when its underlying formal variety is étale over k, that is, it is formally smooth of relative dimension zero over k. Equivalently, after base change to a separable closure of k, the group becomes a constant group attached to a discrete abstract group.",
+ "examples": [
+  "The constant formal group attached to Z/2Z over any field k.",
+  "The twisted form of Z/3Z over Q whose Galois action by a quadratic extension acts by inversion.",
+  "The formal group of a finite Galois-stable abelian group scheme with trivial Galois action, such as (Z/2Z)^2 over F_3.",
+  "The group of finite separable points of a finite abelian Galois module, viewed as a discrete group over k."
+ ],
+ "nonexamples": [
+  "The formal additive group over k, whose underlying formal variety has dimension one.",
+  "The formal multiplicative group over F_p, which is connected of positive dimension.",
+  "The formal group of a supersingular elliptic curve over F_p, which is connected of height two."
+ ],
+ "old_notion": "Constant formal group: a group with trivial Galois action on a discrete group, valid only over separably closed fields.",
+ "leak": []
+}

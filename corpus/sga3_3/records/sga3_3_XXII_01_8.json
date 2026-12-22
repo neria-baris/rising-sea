@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_01#8",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 115,
+ "term": "groupe réductif déployable relativement à T",
+ "move": "Name the property that a collection of compatible trivializations exists.",
+ "guiding_question": "When a construction needs choices, can existence be stated independently of the choices?",
+ "situation": "Let S be a base scheme and G a reductive group scheme over S, with a maximal torus T contained in G. Over a field, a reductive group with a maximal torus whose character group is constant has a rigid explicit structure: root subgroups are copies of the additive group and the root data can be written down. One wants to know which reductive groups over a general base S share this rigidity, and how to certify it. The model case is a reductive group over a field with a torus of constant character group. Over a general base, the data attached to T do not by themselves determine the root lines or their bases. The problem is to determine when a notion P of G relative to T holds, and to show that P can be checked étale-locally. A key step is to show that the weight lines are free over an open subset and that the coroot labels are constant before any particular trivialization is chosen. Can the existence of such a notion be asserted independently of the choices made in the argument?",
+ "forbidden_terms": [
+  "déployable",
+  "deployable",
+  "déploiement",
+  "splittable",
+  "splitting",
+  "split",
+  "déployé"
+ ],
+ "reference": "Let G be a reductive group over a base scheme S and let T be a maximal torus of G. G is deployable relative to T if there exists a splitting of G relative to T, that is, a family of data over S (an identification of the character group of T with a constant lattice, compatible with the roots, together with isomorphisms of the root groups with the additive group) that makes the root datum constant. This is the notion in SGA 3, Exp. XXII.",
+ "examples": [
+  "GL_n over a field k, with the diagonal torus.",
+  "SL_2 over Z, with the diagonal torus.",
+  "Sp_4 over a field k, with its standard diagonal torus.",
+  "A split torus G_m^r over any base S, with T = G."
+ ],
+ "nonexamples": [
+  "The norm-one torus R^1_{L/k} G_m of a quadratic extension L/k, which is a torus with a nontrivial Galois action on its characters.",
+  "SO(3) over R, whose maximal torus is anisotropic and not split."
+ ],
+ "old_notion": "A splitting fixed in advance as part of the given data, rather than merely the existence of one.",
+ "leak": []
+}

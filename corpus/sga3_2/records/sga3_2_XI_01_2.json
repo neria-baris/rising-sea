@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XI_01#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XI",
+ "page": 111,
+ "term": "morphisme de foncteurs formellement lisse (resp. formellement non ramifié, resp. formellement étale)",
+ "move": "Restate a property of objects over a base as a lifting property of arrows, checkable after pulling back along every map from a test object.",
+ "guiding_question": "Is my property really about an object, or about a map, and can it be tested fibre by fibre after pulling back to the objects I understand?",
+ "situation": "Consider a morphism of set-valued functors F → G on affine schemes over a base S, where G need not be representable, so there is no ambient scheme on which a property of G could be checked directly. A familiar model is a submersion of complex varieties X → Y: given a point of Y over a thickening of an affine scheme, together with a compatible point of X over the closed part, one can always extend the point of X over the full thickening. The aim is to find an analogous notion P for arbitrary morphisms of functors. P should be preserved under base change, be testable after pulling back along maps from affine test schemes, and reduce to the usual property when both functors are representable. What is missing is the precise form of the test: one must decide which extensions across nilpotent thickenings of test schemes must exist, and how the answer should behave when the target is itself a functor rather than a scheme. A candidate P should also allow a fibrewise check, so that a structure map F → S can be shown to be a monomorphism and an open immersion by examining only the smallest test rings.",
+ "forbidden_terms": [
+  "formally smooth",
+  "formellement lisse",
+  "formally unramified",
+  "formellement non ramifié",
+  "formally étale",
+  "formellement étale",
+  "lifting square",
+  "lifting property"
+ ],
+ "reference": "A morphism of functors f: F → G over S is formally smooth (resp. formally unramified, resp. formally étale) if for every affine S-scheme S' and every nilpotent thickening S0 → S' over S, and every element of G(S'), the induced map F(S') → F(S0) ×_{G(S0)} G(S') is surjective (resp. injective, resp. bijective). The property is tested by the pullback of f along each morphism S' → G, which is why it applies even when G is not representable.",
+ "examples": [
+  "The identity morphism of any functor, which satisfies all three variants trivially.",
+  "A projection A^n_Y → Y of schemes over a base, which is formally smooth.",
+  "An open immersion U → X of schemes, which is formally étale.",
+  "The inclusion Spec L → Spec K of a finite separable field extension, which is formally étale."
+ ],
+ "nonexamples": [
+  "The inclusion of a closed point Spec k → A^1_k, which is formally unramified but not formally smooth.",
+  "The map Spec k[x]/(x^2) → Spec k, which fails injectivity on lifts and so is not formally unramified.",
+  "The squaring map A^1 → A^1, x ↦ x^2, over a field of characteristic not 2, which is not formally unramified at the origin."
+ ],
+ "old_notion": "Smoothness, unramifiedness or étaleness of a morphism of schemes (EGA IV), defined only for morphisms between schemes over S and not for morphisms of functors.",
+ "leak": []
+}

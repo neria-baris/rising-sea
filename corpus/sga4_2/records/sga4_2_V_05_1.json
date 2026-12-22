@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_05#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 37,
+ "term": "catégorie des hyperrecouvrements de type p (et catégorie des hyper-recouvrements)",
+ "move": "Organize hypercovers of bounded and unbounded types as categories of refinements.",
+ "guiding_question": "How can different covering resolutions form a coherent comparison system?",
+ "situation": "On a site with a category of presheaves, one wants to compute a derived invariant of a presheaf by resolving it through successive covers. In the simplest case, a single covering family of an object already gives a usable approximation, and any two such families can be compared through a common refinement. The aim is to pass a computation of this kind to a limit taken over every such resolution at once, so that the limit does not depend on choices. What is missing is a notion P that gathers resolutions of arbitrary depth into one indexed system, with comparison maps between them that are coherent enough for the limit to exist. Refinements of covering families are filtered in the degree-zero case, but nothing yet says how resolutions of higher complexity should be compared, or whether the collection of all of them is filtered up to homotopy. One must decide which comparison data to keep, and which parallel arrows to identify, before any limit argument can run.",
+ "forbidden_terms": [
+  "hypercover",
+  "hypercovers",
+  "hypercovering",
+  "hyper-recouvrement",
+  "hyperrecouvrement",
+  "type p",
+  "semi-simplicial"
+ ],
+ "reference": "HR_p is the category whose objects are semi-simplicial objects U of the presheaf category C^ satisfying the type p condition, namely that for each n ≤ p the map from U_n to the n-th matching object of U is a covering, and whose morphisms are morphisms of semi-simplicial objects. HR is the analogous category in which the objects are all such semi-simplicial objects, with no bound on the type p.",
+ "examples": [
+  "The constant semi-simplicial object on a single covering family U → X, which is a hyper-cover of degree zero and therefore of every type p.",
+  "The Čech nerve of a covering morphism in C^, whose terms are iterated fibre products and which satisfies the condition for all n.",
+  "A semi-simplicial object over X whose degree-zero term covers X and whose degree-one term is a covering of the fibre product of the degree-zero term with itself, of type 1.",
+  "The constant semi-simplicial object on the identity of X, which satisfies the condition trivially for every p."
+ ],
+ "nonexamples": [
+  "A semi-simplicial object whose degree-zero term is a covering of X but whose degree-one term fails to cover the fibre product of the degree-zero term with itself, so it fails the type 1 condition.",
+  "A family of covering maps indexed by two different objects of C^ with no single base, which is not a semi-simplicial object over one presheaf.",
+  "A simplicial presheaf that is a product of coverings without any covering condition on its matching objects."
+ ],
+ "old_notion": "Covering families of a fixed object, ordered by refinement (the degree-zero case).",
+ "leak": []
+}

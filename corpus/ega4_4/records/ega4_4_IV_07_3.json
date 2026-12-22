@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_07#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~2",
+ "page": 55,
+ "term": "morphisme formellement lisse / non ramifié / étale",
+ "move": "Define a geometric property by existence, uniqueness, or both, of extensions of test maps across infinitesimal thickenings.",
+ "guiding_question": "Can my property be stated as: every approximate solution, known up to a negligible error, can be corrected to an exact one (at least once, at most once, exactly once)?",
+ "situation": "We are given a morphism of schemes f: X → Y and a body of algebra about the rings that appear in its local description. Several model cases are understood: the identity, open immersions, the spectrum of a finite separable field extension mapped to the spectrum of its base, and the affine line over a field mapped to a point. For each case one can ask how maps from a test scheme Y' over Y into X behave when restricted along a thin closed subscheme of Y' whose ideal is nil-type. The aim is a global property P of morphisms of schemes that is visibly stable under composition and base change and can be checked directly on the functor of points, with no choice of presentation. The existing tools fall short. Jacobian criteria depend on coordinates, and a fibrewise condition does not see how test schemes behave along thin subschemes at all. Known facts: the double point over a field fails the desired property, and the cusp fails it as well. Missing: one intrinsic definition of P, a family of three variants of P that differ by how much uniqueness they demand, and a verification that each variant survives base change. Propose the notion P and its variants.",
+ "forbidden_terms": [
+  "formally smooth",
+  "formally unramified",
+  "formally étale",
+  "formellement lisse",
+  "formellement non ramifié",
+  "formellement étale",
+  "smooth",
+  "étale"
+ ],
+ "reference": "A morphism f: X → Y is formally smooth if for every affine scheme Y' over Y and every closed subscheme Y_0 of Y' defined by a nilpotent ideal, the map Hom_Y(Y', X) → Hom_Y(Y_0, X) is surjective. It is formally unramified, resp. formally étale, if this map is injective, resp. bijective, for the same data. These conditions are stable under composition and base change, and they are independent of any chosen presentation.",
+ "examples": [
+  "The identity morphism of any scheme: formally étale.",
+  "An open immersion U → X: formally étale.",
+  "Spec L → Spec K for a finite separable field extension L/K: formally étale.",
+  "The affine line A^1_k → Spec k over a field k: formally smooth, not formally étale."
+ ],
+ "nonexamples": [
+  "Spec k[ε]/(ε²) → Spec k: not formally unramified, since all maps ε ↦ cε restrict to the same map on the reduced subscheme.",
+  "Spec k[x,y]/(y² − x³) → Spec k (the cusp): not formally smooth, as it is not smooth over k.",
+  "Spec k[ε]/(ε²) → Spec k, compared with the cusp: formally smooth in the sense that all lifts exist, but already fails the uniqueness demanded for formal unramifiedness."
+ ],
+ "old_notion": "Formal smoothness of algebras in the sense of 0_IV §19, checked on algebra maps, together with Jacobian smoothness relative to a chosen presentation.",
+ "leak": []
+}

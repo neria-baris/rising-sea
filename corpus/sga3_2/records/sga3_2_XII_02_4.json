@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_02#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 152,
+ "term": "centre réductif d'un S-préschéma en groupes",
+ "move": "Promote a largest central subobject to a universal one by requiring it to dominate all corresponding images after any parameter change.",
+ "guiding_question": "How can I define a maximal central component so that no larger hidden component appears under a change of parameters?",
+ "situation": "Consider a family of affine group schemes over a base S, with G a member of the family. Over a field, a connected group such as SL_n contains a canonical finite subgroup scheme, possibly non-reduced: the group μ_n sits inside SL_n and records a piece of its arithmetic structure. In a smooth commutative affine group over an algebraically closed field, one can split off one part from a unipotent part, and this splitting is the classical model we want to generalize. The goal is to single out, inside an arbitrary S-group G, a canonical subgroup capturing the largest piece of this kind, and to show that it is compatible with fpqc descent and with passage to fibres. The difficulty is that a subgroup that is maximal in one fibre need not stay maximal in a degeneration: a family may have a trivial generic torus over the special point yet a nontrivial torus over the generic point. One therefore needs a notion P of a subgroup that is canonical, stable under arbitrary base change, and detects every such piece appearing after any change of parameters. What is missing is a definition of P that is both universal and checkable fibrewise.",
+ "forbidden_terms": [
+  "reductive centre",
+  "centre réductif",
+  "reductive",
+  "centre",
+  "central",
+  "multiplicative type"
+ ],
+ "reference": "A subgroup scheme Z of G is a reductive centre of G if Z is central and of multiplicative type, and, after any base change, every central homomorphism from a finite-type group H of multiplicative type into G factors through Z. The condition is stated for all base changes, so the subgroup is canonical and compatible with base change.",
+ "examples": [
+  "μ_n inside SL_n, the centre of SL_n as a finite non-reduced subgroup scheme",
+  "G_m scalars inside GL_n, which is central, of multiplicative type, and contains every central torus map",
+  "a split torus T viewed as a subgroup of itself, where every central map from a multiplicative-type group lands in T",
+  "μ_2 inside the group GL_1 with its standard action, central and of multiplicative type"
+ ],
+ "nonexamples": [
+  "the trivial subgroup of GL_n, which is central and of multiplicative type but does not contain the image of the central torus G_m",
+  "the group G_m inside GL_1 viewed through μ_n, which is multiplicative in type yet fails to absorb all central maps after base change",
+  "the centre of the Heisenberg group, which is central but isomorphic to G_a, hence not of multiplicative type"
+ ],
+ "old_notion": "The ordinary centre of G, the largest subgroup commuting with all of G, which need not be of multiplicative type or stable under base change.",
+ "leak": []
+}

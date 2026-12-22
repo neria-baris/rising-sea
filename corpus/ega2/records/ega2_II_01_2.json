@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_01#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 5,
+ "term": "spectre d'une O_S-algèbre quasi-cohérente (Spec)",
+ "move": "Invert an invariant that determines objects faithfully by solving the problem locally and gluing the solutions along their canonical isomorphisms.",
+ "guiding_question": "My construction assigns data to each object faithfully: can every admissible piece of data be realized, by building it locally and gluing with canonical identifications?",
+ "situation": "Consider a base scheme S, not necessarily affine, and a sheaf of commutative algebras A on S that is quasi-coherent as an O_S-module. Over an affine base with ring R, every R-algebra B determines a geometric object whose ring of functions is B, and algebra homomorphisms correspond to morphisms of these objects over the base. The model case is a finite cover of the base described by a finite algebra. For a general S, one wants to attach to A a geometric object over S whose structure sheaf pushes forward to A, and to do so uniquely up to a unique isomorphism. Over each affine open of S, the required object is already known from the algebra restricted there. What is missing is a notion P ensuring that these local objects agree on overlaps and can be combined into one object over S. Without P, one cannot produce new geometric objects over a non-affine base from purely algebraic data on that base, and the first-order thickenings and total spaces of locally free sheaves have no uniform algebraic description. Determine whether the local constructions are canonically compatible on overlaps, and identify the condition under which the combined object is well defined.",
+ "forbidden_terms": [
+  "spectre",
+  "spectrum",
+  "Spec",
+  "affine over S",
+  "gluing",
+  "glued"
+ ],
+ "reference": "For a quasi-coherent O_S-algebra A, the S-scheme Spec(A) is obtained by gluing the affine schemes Spec(A(U)) over affine opens U of S along their canonical identifications on overlaps. It is affine over S, its direct image of the structure sheaf is A, and it is unique up to unique isomorphism over S.",
+ "examples": [
+  "S = Spec R and A = B for an R-algebra B: the affine R-scheme with ring of functions B.",
+  "Any scheme S and A = O_S: the identity morphism S → S.",
+  "S = Spec k with k of characteristic not 2 and A = k[x]/(x^2 - 1): two reduced k-points.",
+  "A = O_S ⊕ F with F coherent and F·F = 0: the first-order thickening of S defined by F."
+ ],
+ "nonexamples": [
+  "P^1_k → Spec k: the structure sheaf pushes forward to k, but the morphism is not affine.",
+  "A^2_k minus the origin → A^2_k: an open immersion that is not affine over the base.",
+  "The blow-up of A^2_k at the origin → A^2_k: proper and birational, but not affine over the base."
+ ],
+ "old_notion": "Constructing a scheme from an algebra only over an affine base Spec R, with no construction over a non-affine base.",
+ "leak": []
+}

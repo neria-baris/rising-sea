@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_VIII_01#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 1,
+ "term": "D(G) (groupe dual)",
+ "move": "Replace a construction given by an explicit formula on special inputs with the internal mapping object into a fixed target, defined by its values under every change of base.",
+ "guiding_question": "Is my explicit construction secretly the object of all maps into some fixed target, and what does it give when applied to other inputs, including its own outputs?",
+ "situation": "Let C be a category of commutative group schemes over varying bases, with a fixed target object used to test them. For constant groups M, an earlier construction builds a group over each base S from the group algebra of M. For M = Z^n it yields the split torus, and its output can be fed back to recover Z^n. The goal is a single contravariant assignment on all C-groups, not only constant ones. It should restrict to the earlier construction on constant groups and should run in reverse, returning from the torus to the original lattice. What is missing is a notion P that records the relevant maps over every base S. With P, the assignment carries a scheme structure, can be applied again, and commutes with base change. Without P, the algebra-based construction works only for constant groups, and the abstract maps over one fixed base lose the functorial information needed for the reverse direction.",
+ "forbidden_terms": [
+  "D(G)",
+  "groupe dual",
+  "dual group",
+  "Cartier dual",
+  "dual",
+  "characters",
+  "character group"
+ ],
+ "reference": "For G in C, D(G) is the subobject of the internal Hom sheaf Hom(G, I), where I is the fixed target (the multiplicative group G_m in the classical setting). For each S in C, its S-points are the group homomorphisms G_S → I_S of S-groups. This gives a contravariant functor on C that is compatible with base change.",
+ "examples": [
+  "Constant group Z/nZ over S: its D is μ_n, the group of n-th roots of unity.",
+  "G_m over S: its D is the constant group Z.",
+  "μ_n over S: its D is the constant group Z/nZ.",
+  "Constant group Z^n over S: its D is the split torus G_m^n."
+ ],
+ "nonexamples": [
+  "The abstract group of homomorphisms G(k) → k^× for a field k, with no scheme structure and no base change.",
+  "The set of homomorphisms G → G_m over one fixed base S, with no data over other bases.",
+  "The algebra-based construction applied only to constant groups, with no extension to non-constant G."
+ ],
+ "old_notion": "The abstract group of homomorphisms over a fixed base, which has no scheme structure and does not commute with base change.",
+ "leak": []
+}

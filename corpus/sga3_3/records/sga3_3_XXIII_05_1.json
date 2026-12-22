@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIII_05#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 211,
+ "term": "Chevalley group scheme of type R (Ép(R))",
+ "move": "Name a uniquely characterized structured object and transport it by base change.",
+ "guiding_question": "When does uniqueness turn local realizations into a canonical global representative?",
+ "situation": "Let R be a radicial datum, and suppose that over a base S there exists a reductive S-group realizing R. Over the integers there is a classical model: split groups of this type can be written down explicitly from the root data, with generators attached to each root. The aim is to single out a canonical representative of this realization that exists over every base S and is compatible with base change, so that the choice of a particular group is no longer arbitrary. At present one knows only that reductive groups of type R are determined up to ordinary isomorphism, and such isomorphisms carry choices. Different identifications can produce different groups over a non-trivial base, and it is unclear whether these objects can be glued or descended canonically along coverings. One wants to prove that a notion P picks out exactly one group of the given type together with its structure, and that this group is the one obtained from the integral model by base change. What is missing is a criterion ensuring that the chosen structure is forced rather than selected, so that local realizations assemble into a single global object.",
+ "forbidden_terms": [
+  "Chevalley group scheme",
+  "Chevalley",
+  "Ép(R)",
+  "ÉpS(R)",
+  "épinglé",
+  "pinned group",
+  "pinning"
+ ],
+ "reference": "For a radicial datum R, a reductive S-group of type R equipped with a chosen maximal torus, Borel subgroup, and isomorphisms from G_a onto the simple root groups, compatible with R, is called pinned of type R. When such a group exists it is unique up to unique isomorphism respecting these choices, and ÉpS(R) denotes it. Over Spec Z this group is the Chevalley group scheme of type R, and ÉpS(R) equals its base change to S for every S.",
+ "examples": [
+  "SL_2 over Z, with its diagonal torus, upper and lower unipotent root groups, and the standard root generators.",
+  "Sp_4 over Z, split of type C_2, with the standard symplectic basis data and root generators.",
+  "G_2 over Z, split of type G_2, with its integral torus and root group parametrizations.",
+  "The base change to a field F of the integral split SL_3, with its standard torus and root generators."
+ ],
+ "nonexamples": [
+  "SL_1(D) over a field F, for a non-split quaternion algebra D: its root data match, but it is a non-split form.",
+  "The unitary group SU_3 over a field: it has type A_2 over a quadratic extension but is not split over the base.",
+  "SL_2 over Z with the upper root group generator multiplied by 2: the generator fails to be an isomorphism over Z."
+ ],
+ "old_notion": "A split reductive group of the given type, determined only up to ordinary isomorphism, with no canonical choice of representative.",
+ "leak": []
+}

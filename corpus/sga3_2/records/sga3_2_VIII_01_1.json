@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_VIII_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 2,
+ "term": "réflexif (relativement à I)",
+ "move": "Carry out the formal part of a duality in full generality, then define the good objects as those on which the canonical double-dual map is an isomorphism.",
+ "guiding_question": "Which objects in my setting are completely recovered from their maps into one fixed test object, applied twice?",
+ "situation": "Fix a base S and the multiplicative group I = G_m as dualizing object, so that each commutative group M over S has a dual D(M), the internal Hom into I. Over a field, the character group of an algebraic group is well understood, but over an arbitrary base the functor of characters need not be representable, and rational points can lose information: μ_p over an algebraically closed field of characteristic p has a single point. Nor is M assumed finite, so classical finite Cartier duality does not apply. The model cases are the constant group Z, with dual G_m, and Z/n, with dual μ_n. The goal is to show that constant commutative groups, and hence diagonalizable groups, are recovered when D is applied twice, so that D exchanges the two classes and questions about D(M) reduce to questions about M. Pairings G × G' → I and homomorphisms G' → D(G) are the same data, which gives a natural comparison from any commutative group to its image after two applications of D. What is missing is a notion P of commutative group that presupposes neither representability nor finiteness, holds for the constant and diagonalizable groups, and makes D an anti-equivalence on the P-groups.",
+ "forbidden_terms": [
+  "réflexif",
+  "réflexive",
+  "réflexivité",
+  "reflexive",
+  "reflexivity",
+  "bidual",
+  "biduality",
+  "double dual"
+ ],
+ "reference": "A commutative group G in the category C is called reflexive relative to I when the canonical homomorphism G → D(D(G)), where D(X) denotes the group of homomorphisms from X to I, is an isomorphism.",
+ "examples": [
+  "Z_S (constant group): D(Z_S) = G_m, and D(G_m) = Z_S, so the canonical map is an isomorphism.",
+  "Z/n_S (finite constant group): D(Z/n) = μ_n and D(μ_n) = Z/n.",
+  "G_m over S (diagonalizable): D(G_m) = Z_S and D(Z_S) = G_m.",
+  "μ_n over S (diagonalizable, not constant): D(μ_n) = Z/n and D(Z/n) = μ_n."
+ ],
+ "nonexamples": [
+  "G_a over a field: every homomorphism G_a → G_m is trivial, so D(G_a) = 0 and D(D(G_a)) = 0 ≠ G_a.",
+  "An elliptic curve E over a field: E is proper, so every homomorphism E → G_m is trivial, and D(D(E)) = 0 ≠ E."
+ ],
+ "old_notion": "",
+ "leak": []
+}

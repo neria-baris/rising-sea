@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_15#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 116,
+ "term": "normalisé d'un préschéma réduit",
+ "move": "Specialize a relative closure to the canonical generic datum of the object, giving an intrinsic repair that changes nothing generically.",
+ "guiding_question": "Is there a canonical improved version of my object that agrees with it generically and maps onto it?",
+ "situation": "A reduced scheme X of finite type over a field may have several irreducible components, and it may be less well behaved than a smooth variety. A nodal or cuspidal plane curve has a singular point where its branches meet, yet its function field is the same as that of a nonsingular curve, which is a much nicer object. Working with X directly is awkward because its local rings can differ from the rings of functions on the nonsingular model, so properties such as finiteness and surjectivity of maps are hard to transfer. One wants a canonical improved scheme X' attached to X, with a morphism to X that agrees with X generically, so that the generic structure is unchanged. Such an X' should be built from X functorially, without choices, and its image should be all of X. What is missing is a notion P that produces this improved scheme for every reduced X with finitely many components, and that can be checked on an example such as the nodal cubic. Establishing a notion P would let one reduce questions about curves to the case of nonsingular models.",
+ "forbidden_terms": [
+  "normalisé",
+  "normalization",
+  "normal scheme",
+  "normalisation",
+  "integral closure",
+  "birational",
+  "normal model"
+ ],
+ "reference": "Let X be a reduced scheme with finitely many irreducible components. The normalization of X is the integral closure of X in its sheaf of rational functions (the total ring of fractions), which is a scheme X' with a morphism X' → X. This morphism is birational and integral, hence surjective.",
+ "examples": [
+  "The nodal cubic y^2 = x^2(x+1), whose normalization is the affine line A^1 via t ↦ (t^2 - 1, t(t^2 - 1)).",
+  "The cuspidal cubic y^2 = x^3, whose normalization is A^1 via t ↦ (t^2, t^3).",
+  "The union of the two coordinate axes in the plane, Spec k[x,y]/(xy), whose normalization is the disjoint union of two lines.",
+  "The affine plane A^2, which is already normal and so is its own normalization."
+ ],
+ "nonexamples": [
+  "The double point Spec k[x]/(x^2), which is not reduced, so the construction does not apply.",
+  "Spec of an infinite product of copies of k, which is reduced but has infinitely many components."
+ ],
+ "old_notion": "",
+ "leak": []
+}

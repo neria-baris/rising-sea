@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_14#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": "107",
+ "term": "entier au-dessus de S (morphisme entier)",
+ "move": "Globalize an algebraic condition on extensions by imposing it on the sheaf of algebras that encodes an affine morphism.",
+ "guiding_question": "Which property of extensions of the local algebraic objects is preserved by localization, so that it defines a property of global maps?",
+ "situation": "Consider a base scheme S and a morphism of preschemes f: X -> S. Several familiar constructions over rings guide the picture. The ring of integers of a number field is a finitely generated module over Z. The normalization of an affine curve inside an extension of its function field can be built as a sheaf of algebras, and the extension may be infinite algebraic. The goal is to carry such constructions out globally over an arbitrary base, so that over each open of S one gets a relative construction of algebras, glued from affine pieces. Current tools handle only the affine case cleanly. A ring map gives a quasi-coherent algebra, and one can ask for a relative closure of the structure sheaf inside a larger algebra. But the resulting object need not be of finite type, so requiring the algebra to be finitely generated over the base is too restrictive. What is missing is a notion P on the morphism f that can be checked locally on the base, that passes to the affine pieces, and that makes the relative closure of the structure algebra an X-scheme with the expected permanence properties under base change and composition. One must decide which property of algebra extensions is stable under localization, so that P descends to a property of the global map.",
+ "forbidden_terms": [
+  "integral",
+  "entier",
+  "integral morphism",
+  "integral algebra",
+  "integral over",
+  "integrality",
+  "morphisme entier"
+ ],
+ "reference": "A morphism f: X -> S of preschemes is integral (X is integral over S) if S has an open affine covering {V_j} such that each f^{-1}(V_j) is affine and the ring O_X(f^{-1}(V_j)) is an integral algebra over O_S(V_j). This means every element of O_X(f^{-1}(V_j)) is a root of a monic polynomial with coefficients in O_S(V_j). The condition is local on S and equivalent to requiring the same property for every affine open of S.",
+ "examples": [
+  "Spec of the ring of integers of Q(i) mapping to Spec Z, which is a finite free algebra over Z.",
+  "Spec Z[t]/(t^2 - 2) mapping to Spec Z, where t satisfies a monic polynomial over Z.",
+  "Spec k[t] mapping to Spec k[t^2, t^3] over k, the normalization of the cusp.",
+  "Spec A[x]/(x^2 - a) mapping to Spec A for any ring A and any element a of A."
+ ],
+ "nonexamples": [
+  "Spec k[x] mapping to Spec k, since x satisfies no monic polynomial with coefficients in k.",
+  "The open immersion Spec Z[1/2] to Spec Z, since 1/2 is not a root of any monic polynomial over Z."
+ ],
+ "old_notion": "Finite morphism: a morphism of finite type whose structure algebra is a finitely generated module over the base. This is stronger than needed, because integral closures need not be of finite type.",
+ "leak": []
+}

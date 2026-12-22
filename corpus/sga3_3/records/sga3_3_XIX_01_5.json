@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XIX_01#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 9,
+ "term": "groupe semi-simple",
+ "move": "Specialize a broader class by removing its remaining invariant component.",
+ "guiding_question": "What residual structure remains after the maximal solvable normal part is removed?",
+ "situation": "Consider affine algebraic groups over a field k, with the model example SL_n: a smooth, connected group whose structure is rigid, built from non-commutative pieces, and whose representation theory is well understood. General groups are messier. Some are connected but carry continuous commutative pieces that behave like multiplicative tori. Others have a non-commutative part that is itself built from pieces that can be broken down further. One wants to build a notion P such that any group satisfying P is a clean generalization of SL_n, and such that a natural quotient of any connected affine smooth group produces a group satisfying P. Known facts: the model SL_n satisfies P, and the group of scalar matrices G_m does not. Missing: a precise test that separates the rigid, non-commutative core from the commutative continuous parts, that is stable under the natural quotient construction, and that can be checked from the group's Lie algebra or root data.",
+ "forbidden_terms": [
+  "semi-simple",
+  "semisimple",
+  "groupe semi-simple",
+  "reductive",
+  "radical",
+  "finite centre"
+ ],
+ "reference": "A k-group G is semi-simple if it is smooth, affine and connected, and its radical rad(G), the maximal connected solvable normal closed subgroup, is trivial. Equivalently, G is reductive with finite centre.",
+ "examples": [
+  "SL_n over k, n >= 2: smooth, connected, with trivial radical and finite centre (the mu_n scheme of n-th roots of unity).",
+  "PGL_n over k, n >= 2: the quotient of SL_n by its finite centre, reductive with finite centre.",
+  "Sp_{2n} over k, n >= 1: smooth, connected, with trivial radical.",
+  "SO_3 over k: smooth, connected, with trivial radical and finite centre."
+ ],
+ "nonexamples": [
+  "G_m over k: connected and reductive, but its centre is the whole group, which is infinite.",
+  "GL_n over k, n >= 1: reductive, but its centre G_m is infinite and is part of the radical.",
+  "The upper-triangular Borel subgroup of SL_2: connected and smooth, but solvable, so its radical is the whole group."
+ ],
+ "old_notion": "Reductive k-groups: the same smooth, affine, connected conditions, but with the radical allowed to be a torus, so the centre may be infinite.",
+ "leak": []
+}

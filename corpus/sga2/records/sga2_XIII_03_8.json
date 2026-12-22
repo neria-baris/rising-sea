@@ -1,0 +1,34 @@
+{
+ "id": "sga2_XIII_03#8",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 163,
+ "term": "profondeur homotopique rectifiée",
+ "move": "Impose a local bound on every stratum, shifted by the stratum's dimension, to make a pointwise invariant behave as if generic points existed.",
+ "guiding_question": "My invariant is checked point by point: what must hold on every subfamily, with what dimension correction, so that the condition survives where generic points are unavailable?",
+ "situation": "Let X be a complex analytic space. Lefschetz-type theorems for X are expected to control the topology of links and of complements of subvarieties, and the strength of such statements should be governed by how closely X resembles a smooth space or a complete intersection of dimension n. The model case is a space that is locally a complete intersection of dimension n: near any point it looks like an ambient smooth germ cut out by n-dimensional constraints, so along a subvariety Y one expects the connectivity of links to rise by an amount tied to the dimension of Y. The goal is to find a hypothesis on analytic spaces, replacing local complete intersection, that is strong enough to yield corrected Lefschetz-type conjectures but weak enough to be stated topologically. Algebraic conditions checked at points are too crude for this purpose, and analytic spaces have no generic points at which conditions on subvarieties can be tested. What is missing is a notion P that can be checked on every analytic subset of X, with the correct dimension correction, and that reduces to the expected behaviour for complete intersections.",
+ "forbidden_terms": [
+  "rectified homotopical depth",
+  "profondeur homotopique rectifiée",
+  "homotopical depth",
+  "profondeur homotopique",
+  "depth",
+  "rectified",
+  "rectifiée",
+  "prof_htp"
+ ],
+ "reference": "A complex analytic space X has rectified homotopical depth n when, for every locally closed analytic subset Y of X, the homotopical depth of X along Y is at least n minus dim Y. The condition is imposed on every such Y, so it constrains X on all subfamilies, not only at individual points.",
+ "examples": [
+  "C^n, or any smooth complex manifold of dimension n, with the stratification by Y giving the expected connectivity at every Y.",
+  "The hypersurface {xy = 0} in C^2, a locally complete intersection curve with two lines meeting at the origin.",
+  "The surface {x^2 + y^3 + z^5 = 0} in C^3, a hypersurface singularity of dimension 2.",
+  "A complete intersection in C^4 cut out by two quadrics, which is of dimension 2 and locally a complete intersection everywhere."
+ ],
+ "nonexamples": [
+  "Two planes in C^4 meeting transversally at one point: the link of the point is disconnected, so the expected connectivity fails at Y equal to the origin.",
+  "A plane and a line in C^3 meeting at a point: the space is not pure-dimensional, so no single n works for all Y."
+ ],
+ "old_notion": "Local complete intersection: an algebraic hypothesis checked pointwise, stronger than needed for the topological conclusion.",
+ "leak": []
+}

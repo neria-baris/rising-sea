@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_19#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~4",
+ "page": 148,
+ "term": "morphisme lisse au point x",
+ "move": "Combine a fibrewise regularity condition with a finiteness condition.",
+ "guiding_question": "Which finiteness condition makes a local geometric property usable in families?",
+ "situation": "Over a field, a variety is well behaved at each point when its local structure is as clean as possible, and this gives a clear picture of its geometry. One wants a relative analogue for a morphism of schemes X → S, so that a family of such varieties parametrised by a base S can be studied fibre by fibre and across nearby points. The simplest model is the affine line over a field k, projecting to Spec k, which behaves perfectly at every point. The aim is to build a relative version of this good local behaviour that survives passage to nearby fibres. Looking at the fibre over one point of S is not enough: a family can have each fibre looking good while the total space misbehaves near a point where the fibres degenerate, because the morphism gives no local control over how it is described. Geometric constructions, such as showing that the locus where the property holds is open, need a local finiteness control on the morphism. The problem is to identify the extra condition that, added to a geometric condition on the fibres, yields a local notion P usable in families. What is missing is a precise notion P of local behaviour at a point that is stable under base change and gives openness of the good locus.",
+ "forbidden_terms": [
+  "smooth",
+  "smoothness",
+  "lisse",
+  "morphisme lisse",
+  "finite presentation",
+  "présentation finie",
+  "regular",
+  "régulier"
+ ],
+ "reference": "A morphism f: X → S is smooth at a point x of X if f is locally of finite presentation at x and there exist open neighbourhoods U of x and V of f(x) with f(U) ⊆ V such that the restriction U → V is flat and the fibre of f over f(x) is smooth at x over the residue field κ(f(x)). The morphism f is smooth if it is smooth at every point of X.",
+ "examples": [
+  "The projection A^n_k → Spec k for a field k, with n ≥ 0.",
+  "The open immersion Spec Z[1/p] → Spec Z for a prime p.",
+  "The morphism Spec L → Spec k for a finite separable field extension L/k.",
+  "The projection A^1_Z → Spec Z."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^2) → Spec k: flat over k, but the fibre is non-reduced at the origin.",
+  "Spec k[x,y]/(y^2 − x^3) → Spec k: the fibre is singular at the origin.",
+  "Spec k(t_1, t_2, ...) → Spec k: the fibre is a field, but the k-algebra is not finitely presented."
+ ],
+ "old_notion": "Fibrewise nonsingularity of a flat morphism without finiteness control, the notion used for varieties over a field.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_26#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~6",
+ "page": 209,
+ "term": "anneau universellement japonais",
+ "move": "Require a finiteness property throughout a class of derived objects.",
+ "guiding_question": "Which finiteness property must survive all constructions of interest?",
+ "situation": "Consider a commutative ring A and the family of all integral domains B that are finitely generated as A-algebras. For a single domain, one can ask whether some finiteness property holds for the extensions it sits inside, and this holds in the model case of Dedekind domains with fraction field of characteristic zero, such as the integers Z. The aim is to find a notion P of the base ring A that forces this finiteness for every such B at once, so the conclusion is uniform across the whole family. The difficulty is that a finiteness statement about one ring A says nothing direct about its quotients or about finitely generated algebras built from it, and those are exactly the objects that must be controlled. Complete noetherian local rings are a natural source of test cases, and reducing the problem to quotients and to local finite extensions looks promising, but the right notion P has not yet been identified. Which finiteness property must survive all of these constructions?",
+ "forbidden_terms": [
+  "universally Japanese",
+  "Japanese",
+  "universellement japonais",
+  "anneau japonais",
+  "integral closure",
+  "normalization"
+ ],
+ "reference": "A ring A is universally Japanese if every integral domain B that is a finitely generated A-algebra is Japanese. Here a Japanese domain B is one whose integral closure in its field of fractions is a finite B-module.",
+ "examples": [
+  "Z: every finitely generated integral domain over Z has finite normalization.",
+  "Any field k: all finitely generated domains over k are Japanese by Noether's finiteness theorem.",
+  "Z_p, the p-adic integers: a complete noetherian local ring, which by Corollary 7.7.4 is universally Japanese.",
+  "k[[x]] for a field k: a complete noetherian local ring, universally Japanese."
+ ],
+ "nonexamples": [
+  "Nagata's noetherian local domain whose integral closure is not a finite module: not even Japanese.",
+  "A noetherian ring that is Japanese but has a finitely generated integral domain extension that fails to be Japanese."
+ ],
+ "old_notion": "Japanese ring: the finiteness condition imposed on A alone, without requiring it for finitely generated algebras over A.",
+ "leak": []
+}

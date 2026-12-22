@@ -1,0 +1,36 @@
+{
+ "id": "ega4_3_IV_12#3",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 96,
+ "term": "très dense",
+ "move": "Strengthen sampling until every locally described difference is detected and uniquely recoverable from its trace.",
+ "guiding_question": "What stronger density would ensure that everything I need to distinguish is detected by the chosen sample?",
+ "situation": "In the study of constructible sets on schemes, one wants to replace a space by a smaller sample of its points and still run arguments about constructible sets, sheaves and dimension. The model example contrasts the closed-point picture of classical varieties with the spectrum of a complete discrete valuation ring, whose open generic point contains no closed point of the whole space. A subset that is merely dense is enough to detect nonempty opens, but it can miss a closed singleton in a T1 space. Consequently two distinct closed subsets can have identical traces on the sample. Comparing two unequal open sets with the same trace shows that their difference is a locally closed set. So the sample must detect every such difference, not only the open ones. The aim is to find a condition on a subset X0 of a topological space X that makes passage to traces injective, in fact bijective, on open sets and on constructible sets, and that is local on open covers, so that it can be checked and used locally. Dense subsets are too weak, since they only see nonempty opens. What is missing is a notion P of a distinguished subset, stronger than density, that guarantees the sample detects everything one needs to distinguish.",
+ "forbidden_terms": [
+  "très dense",
+  "very dense",
+  "dense",
+  "trace",
+  "locally closed"
+ ],
+ "reference": "A subset X0 of a topological space X is very dense in X if the equivalent conditions of (10.1.2) hold. Equivalently, X0 has nonempty intersection with every nonempty locally closed (or locally quasi-constructible) subset of X, so that open subsets of X, and constructible sets, are determined by their traces on X0. In particular X0 is dense in X.",
+ "examples": [
+  "The set of closed points of a scheme of finite type over a field (a Jacobson scheme)",
+  "The whole space X, as a subset of itself",
+  "The closed points of an affine variety over an algebraically closed field",
+  "Any subset containing all closed points of a Jacobson scheme"
+ ],
+ "nonexamples": [
+  "The generic point of the spectrum of a complete discrete valuation ring: dense, but misses the closed point, a nonempty locally closed set",
+  "The set of generic points of a scheme with a closed point not in it: dense but misses a closed singleton",
+  "The empty set in a nonempty space"
+ ],
+ "old_notion": "Ordinary density (every nonempty open set is met), which is too weak to separate closed or locally closed sets.",
+ "leak": [
+  "dense",
+  "trace",
+  "locally closed"
+ ]
+}

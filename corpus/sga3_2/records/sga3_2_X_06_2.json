@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_06#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~2",
+ "page": 103,
+ "term": "cône C(f) d'un morphisme d'ensembles simpliciaux",
+ "move": "Replace an object equipped with a chosen trivialization by an object on a cone.",
+ "guiding_question": "Can a relative condition be encoded by adjoining a distinguished point?",
+ "situation": "Let f: E′ → E be a simplicial map of simplicial sets, and let L be a locally constant sheaf on E. Over E′ the pullback f*L carries a trivialization, but L on E records nothing about that trivialization, so a sheaf on E alone cannot carry the relative datum. A familiar topological device handles a similar problem: a relative question about a space over a subspace becomes an absolute question once the subspace is absorbed into a distinguished element of a larger, enlarged object. The goal is to build from f a single pointed simplicial object X such that locally constant sheaves on X correspond to pairs consisting of a locally constant sheaf on E and a chosen trivialization of its pullback over E′, and such that descent data on X recovers that pair. What is missing is a notion P that turns the relative condition into an absolute one on the enlarged object, in a way compatible with the simplicial structure in every degree. One needs to know which construction realizes this correspondence as an equivalence of categories.",
+ "forbidden_terms": [
+  "cone",
+  "cône",
+  "mapping cone",
+  "coning",
+  "C(f)",
+  "cône de f"
+ ],
+ "reference": "For a simplicial map f: E′ → E, the cone C(f) is the pointed simplicial set whose set of n-simplices is E_n ⊔ (⊔_{i<n} E′_i) ⊔ {⋆} for each n ≥ 0, where {⋆} is a singleton. Face and degeneracy maps act on the E_n summand as in E, on the E′_i summands via f and the simplicial structure of E′, and send the new summands to ⋆ where the simplicial identities require it.",
+ "examples": [
+  "f: ∅ → E with E′ empty, giving E with one extra isolated point added in each degree.",
+  "f: Δ[0] → Δ[0] the identity of a point, which has n+2 simplices in degree n.",
+  "f: E′ → * from any simplicial set E′ to the terminal simplicial set.",
+  "f: the inclusion of the two vertices of Δ[1] into Δ[1]."
+ ],
+ "nonexamples": [
+  "E itself, with no distinguished point and no extra simplices added.",
+  "The quotient E/E′ collapsing E′ to a point, which identifies simplices instead of keeping the E′-simplices as separate summands.",
+  "The mapping cylinder of f, built from E and E′ × Δ[1], which uses a product with Δ[1] rather than a single extra point."
+ ],
+ "old_notion": "The quotient E/E′ obtained by collapsing the subobject E′ to a point, which loses the simplices mapping into E′.",
+ "leak": []
+}

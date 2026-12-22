@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_III_02#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~1",
+ "page": 92,
+ "term": "module gradué M = Γ_*(F) (somme des sections Γ(X, F(n)))",
+ "move": "Collect all twisted versions of a global object into one graded algebraic object, so that its local pieces become localizations and the local theory applies.",
+ "guiding_question": "If the global sections lose information, what family of twisted or weighted sections, taken together, restores an algebraic description to which my local methods apply?",
+ "situation": "Let X be a prescheme with an invertible sheaf fixed, and let U be the union of finitely many open subsets of the form X_{f_i}, where each f_i is a section of a power of that invertible sheaf. One wants the cohomology of U with values in every twist of a quasi-coherent sheaf F at once, expressed as a limit of Koszul cohomology of a single algebraic object. The model case is projective space over a field, where the homogeneous coordinate ring S is a polynomial ring and all the constructions reduce to modules over S. In the general case, however, the global sections of F on X do not determine F. The f_i are not functions, so localizing the global sections at them is not available, and the local affine computation cannot be transported directly. What is missing is a notion P that, attached to F, produces an algebraic object over S on which the localization step is valid, and whose degree-preserving pieces recover the cohomology of every twist. Once such an object exists, the Čech cochains of all twists should become a limit of Koszul cochains with degrees preserved. The task is to identify P, state its basic property, and check that it reduces to the familiar construction when X is affine or projective.",
+ "forbidden_terms": [
+  "Γ_*(F)",
+  "Γ_*",
+  "graded module",
+  "module gradué",
+  "Gamma",
+  "sum of global sections",
+  "twisted sections"
+ ],
+ "reference": "For a quasi-coherent sheaf F on a prescheme X with an invertible sheaf O(1) and S = ⊕_n Γ(X, O(n)), the module Γ_*(F) = ⊕_{n∈Z} Γ(X, F(n)) is the graded S-module whose degree-n component is the global sections of F ⊗ O(n). The S-action is induced by multiplying sections of F(n) by sections of O(m), which lands in F(n+m). This construction is defined for any prescheme with any invertible sheaf.",
+ "examples": [
+  "Γ_*(O_{P^n_k}) = k[x_0, ..., x_n], the homogeneous coordinate ring itself, for projective space over a field k.",
+  "Γ_*(O_{P^n_k}(d)) = S(d), the shifted coordinate ring, for any integer d.",
+  "Γ_*(O_X) for X = Spec A affine with O(1) trivial, which is the A-module A placed in every degree.",
+  "Γ_*(F) for F a quasi-coherent sheaf on P^1_k, which has finitely many nonzero components in negative degrees only when F is a line bundle of negative degree."
+ ],
+ "nonexamples": [
+  "The single module Γ(X, F) with no grading, which forgets the twists F(n) entirely.",
+  "The sheaf ⊕_n F(n) on X, which is a sheaf on the space rather than a module of global sections.",
+  "The truncated module ⊕_{n≥0} Γ(X, F(n)), which discards all negative twists and so loses the information needed for cohomology in all degrees."
+ ],
+ "old_notion": "The single module Γ(X, F) of global sections, which determines F only on affine schemes and carries no information about twists.",
+ "leak": []
+}

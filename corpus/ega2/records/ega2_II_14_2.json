@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_14#2",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": "107",
+ "term": "fini au-dessus de S (morphisme fini)",
+ "move": "Add a finite-generation condition to a closure-type property to obtain the class controlled by coherent data.",
+ "guiding_question": "When can my map be encoded completely by a finitely generated linear object on the target?",
+ "situation": "We study maps X → S between schemes, where S is a base such as the spectrum of a field, of the integers, or of a discrete valuation ring. The guiding picture is the branched covering z ↦ z^n of curves, and the ring of integers of a number field sitting over Z: in both cases each point of the base has only a bounded collection of points above it, and nothing escapes to infinity. Yet counting fibres is not enough. Open immersions have small fibres and still fail to be what we want, because the functions on X need not be generated over the base by a small set of elements. We want to understand when all of the function data of such a map can be packaged by a linear object on the base with a small set of generators, so that coherent sheaf techniques apply. Our goal is to identify a notion P on maps that is preserved under base change and composition, forces fibres to be discrete, and guarantees that normalization of algebraic varieties over a field or over Z stays within the class. What is missing is a clean criterion for P that separates bounded, small-fibred maps from open immersions and from projections such as the affine line over a field mapping to a point.",
+ "forbidden_terms": [
+  "finite morphism",
+  "morphisme fini",
+  "fini au-dessus",
+  "finite",
+  "integral",
+  "entier",
+  "finite type"
+ ],
+ "reference": "A morphism f: X → S is finite if it is integral and of finite type. Equivalently, for every affine open Spec A ⊂ S, the preimage f^{-1}(Spec A) is affine, equal to Spec B, where B is a finitely generated A-module. When S is locally noetherian, this is equivalent to f being affine with f_*O_X a coherent O_S-module.",
+ "examples": [
+  "Spec C[z] → Spec C[t] with t ↦ z^n, where C[z] is generated as a C[t]-module by 1, z, ..., z^{n-1}.",
+  "Spec O_K → Spec Z for a number field K, where O_K is a free Z-module of rank [K:Q].",
+  "The closed immersion Spec k[x]/(x^2) → Spec k[x], since k[x]/(x^2) is generated as a k[x]-module by the single element 1.",
+  "Spec k[x] → Spec k[x^2] with x^2 ↦ t, since k[x] is generated as a k[x^2]-module by 1 and x."
+ ],
+ "nonexamples": [
+  "The open immersion Spec k[x, x^{-1}] → Spec k[x], whose source is not generated over the base by a finite set of elements.",
+  "The projection Spec k[x] → Spec k, whose fibre over the point is the entire affine line.",
+  "The projection Spec k[x, y] → Spec k[x], whose fibres are lines and not discrete."
+ ],
+ "old_notion": "",
+ "leak": []
+}

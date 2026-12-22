@@ -1,0 +1,235 @@
+{
+ "moves": [
+  {
+   "name": "Demand survival under every change of context",
+   "trigger": "A property holds where you stand, but your arguments move the object to other bases or settings, and the property need not follow it there. Basis: stated (11.9.14 needs separation preserved under base change); inferred for the submersive variants.",
+   "guiding_question": "If I pull my data back along an arbitrary change of parameters, does my property still hold? If not, should the hypothesis I really mean include all those pullbacks?",
+   "template": "Takes a property P and a class of context changes -> returns 'universally P': P holds after every such change; then looks for a cheap test for it (pointwise, fibrewise, or a splitting).",
+   "how": "Openness, separation, injectivity, schematic dominance and submersiveness each get a universal version. The quantifier over all changes looks expensive, but it often collapses to a check on fibres (11.9.17, 11.10.9, 11.10.10) or to local split injectivity, and it lets reductions to local bases go through (15.7.10, 15.7.11). The move is composed with localization (universally open at a point), with families (universally separating) and with subsets (universally submersive subset).",
+   "modern_lens": "A property of the form 'universally P' often defines a class of coverings and hence a site. Universally submersive maps are, under finiteness conditions, the coverings of the h-topology (Voevodsky; Rydh).",
+   "evidence": [
+    "ega4_3_IV_25#1",
+    "ega4_3_IV_21#1",
+    "ega4_3_IV_21#2",
+    "ega4_3_IV_21#3",
+    "ega4_3_IV_21#6",
+    "ega4_3_IV_21#7",
+    "ega4_3_IV_31#2",
+    "ega4_3_IV_31#4"
+   ]
+  },
+  {
+   "name": "Judge after maximal enlargement of the ground",
+   "trigger": "An answer depends on an accident of the ground you work over: something irreducible, isomorphic or of a given type may split or change once more quantities are available. Basis: shown (primary types change under field extension); inferred for geometric unibranchness and geometric isomorphism.",
+   "guiding_question": "Would my classification change if I were allowed more scalars, resolution or information? What is the version that no further enlargement can change?",
+   "template": "Takes a property or invariant relative to a ground k -> returns its value after passing to a saturated extension, with a proof that the choice of extension does not matter.",
+   "how": "Irreducibility of polynomials, unibranchness, isomorphism of objects, primary type and properties of morphisms are all redefined 'geometrically'. The invariant then belongs to the object rather than to the presentation over k, so it can be compared across the fibres of a family and shown constructible. 8.1 composes it with existential quantification: some extension admits a morphism with property Q.",
+   "modern_lens": "Model theory: over algebraically closed fields, constructibility matches quantifier elimination, so the enlarged ground is where uniform definability becomes available.",
+   "evidence": [
+    "ega4_3_IV_10#1",
+    "ega4_3_IV_10#2",
+    "ega4_3_IV_11#5",
+    "ega4_3_IV_07#3",
+    "ega4_3_IV_08#1"
+   ]
+  },
+  {
+   "name": "Axiomatize the property, then prove spreading once",
+   "trigger": "Many different properties must each be shown to behave well in families, and the proofs have the same shape. Basis: shown (the text says most usual properties qualify); the wish to avoid repeated proofs is inferred.",
+   "guiding_question": "What two or three checks does each of my case-by-case proofs actually use, and can I make those the definition of a class of properties?",
+   "template": "Takes a list of properties of objects over varying grounds -> returns a meta-property (invariance under ground extension plus a generic-or-nowhere alternative on integral bases) and one theorem about the locus where it holds.",
+   "how": "'Constructible / ind-constructible property' is a property of properties. Verifying its two conditions once per property yields local constructibility of the good locus (9.2.3). The same template is re-instantiated for subsets in place of sheaves and for properties of morphisms. It composes 'judge after enlargement' (condition i) with a test at the generic point (condition ii).",
+   "modern_lens": "Stacks Project treatment: many openness results follow one pattern: descend along limits, verify in the finite-type case, show constructibility and stability under generization, conclude openness.",
+   "evidence": [
+    "ega4_3_IV_07#1",
+    "ega4_3_IV_07#2",
+    "ega4_3_IV_08#1"
+   ]
+  },
+  {
+   "name": "Localize the property to a point",
+   "trigger": "A global property is too strong or too coarse: it fails for the whole object although it holds near the places of interest, or one wants to study the set where it holds. Basis: inferred (the texts mostly give no motivation).",
+   "guiding_question": "Where exactly does my property hold, and what is its meaning at one point or in one neighbourhood?",
+   "template": "Takes a global property -> returns 'P at x' (on a neighbourhood or a germ); the global property becomes 'at every point', and the locus of good points becomes an object of study.",
+   "how": "Universal openness, equidimensionality, properness, normal flatness and quasi-constructibility are all given pointwise or local forms. This buys pointwise criteria (valuative tests for properness at y, 15.7), open loci (11.3.5, 13.3) and the freedom to use a property on the part of the base where it holds (15.6.8).",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_30#1",
+    "ega4_3_IV_25#1",
+    "ega4_3_IV_24#1",
+    "ega4_3_IV_24#2",
+    "ega4_3_IV_17#1",
+    "ega4_3_IV_12#2"
+   ]
+  },
+  {
+   "name": "Restrict the property from the whole to a part",
+   "trigger": "The hypothesis or conclusion concerns only a piece of the object (a subset or a chosen substructure), but the notion exists only for whole objects or maps. Basis: stated (constructible parts are 'needed later'); shown or inferred elsewhere.",
+   "guiding_question": "Do I really need the property of the whole, or only of the part that carries the phenomenon?",
+   "template": "Takes a property of maps or objects -> returns the same property for a part Z, defined intrinsically or through the structures supported on Z, preferably with proof that the choice of structure is irrelevant.",
+   "how": "Constructibility, properness, submersiveness and schematic density are moved to subsets or families of subobjects. Proposition 15.7.9 can then assume something only about Z. Properness of a subset reduces back to morphisms because it may be tested on the closed subschemes with that underlying set.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_07#2",
+    "ega4_3_IV_30#2",
+    "ega4_3_IV_31#3",
+    "ega4_3_IV_31#4",
+    "ega4_3_IV_21#5"
+   ]
+  },
+  {
+   "name": "Require that a varying quantity does not jump",
+   "trigger": "A numerical invariant of the members of a family is only semicontinuous, so special members can be bigger than generic ones and control is lost. Basis: stated in part (13: upper semicontinuity raises the question of local constancy); inferred for why it matters.",
+   "guiding_question": "Which number can jump at special members of my family, and what do I gain if I name the condition that it does not?",
+   "template": "Takes a semicontinuous invariant of fibres -> returns the property 'locally constant, or equal to the generic value', stated per component and per point.",
+   "how": "Equidimensionality is met first as a consequence of flatness, is then named, and is then used as the criterion for universal openness (14.4). The absolute notion of biequidimensionality likewise forces local dimension to agree at all closed points and yields dimension formulas. The text notes that equidimensionality is not stable under base change, so universal openness is preferred for many questions: a defect that calls for the universalizing move.",
+   "modern_lens": "Suslin-Voevodsky and Kollár: families of cycles are governed by equidimensionality together with openness conditions, rather than by flatness.",
+   "evidence": [
+    "ega4_3_IV_22#1",
+    "ega4_3_IV_23#2",
+    "ega4_3_IV_24#1",
+    "ega4_3_IV_26#1",
+    "ega4_3_IV_13#5",
+    "ega4_3_IV_13#4"
+   ]
+  },
+  {
+   "name": "Reformulate so that a special hypothesis can be dropped",
+   "trigger": "A notion or construction is available only under a restriction (noetherian, irreducible and dominant, filtered index, an earlier narrower definition), and the next theorem lives outside it. Basis: stated (quasi-constructible sets; general equidimensionality; non-filtered limits).",
+   "guiding_question": "Which hypothesis is built into my definition rather than into my theorem, and which equivalent description still makes sense without it?",
+   "template": "Takes a notion defined under hypothesis H -> returns a formulation meaningful without H that agrees with the old one whenever H holds.",
+   "how": "Finite unions of locally closed sets replace constructible sets and coincide with them in the noetherian case. Equidimensionality is rewritten as a local criterion (quasi-finite map to an affine space over the base) that needs no irreducibility or dominance. Colimits of algebras are built as amalgamated sums so that the index need not be filtered. Normal flatness is generalized from an earlier definition.",
+   "modern_lens": "Noetherian approximation (Thomason-Trobaugh) and compact objects (Gabriel-Ulmer): the finiteness that survives is finite presentation, the condition that commutes with filtered colimits.",
+   "evidence": [
+    "ega4_3_IV_12#1",
+    "ega4_3_IV_24#2",
+    "ega4_3_IV_01#2",
+    "ega4_3_IV_17#1"
+   ]
+  },
+  {
+   "name": "Replace one detector by a jointly detecting family",
+   "trigger": "No single map or subobject sees everything, but a collection of them together might. Basis: inferred (the text calls on the joint-injectivity condition without a separate motivation).",
+   "guiding_question": "If no one test distinguishes my elements, do all of them together? What should 'nothing escapes all of them' mean?",
+   "template": "Takes a one-map property (injective, dense) -> returns a family property: whatever vanishes under every member is zero.",
+   "how": "Injectivity becomes a separating family, and density becomes a schematically dominant family of maps or dense family of subobjects. Finite families reduce to the single case through the direct sum, and arbitrary families cover infinitesimal or pointwise tests that no single map provides. It is then composed with universalization and restricted back to one element when useful (universally injective).",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_20#1",
+    "ega4_3_IV_21#4",
+    "ega4_3_IV_21#5",
+    "ega4_3_IV_21#2"
+   ]
+  },
+  {
+   "name": "Name the finitely specified pieces at each stage and compare with the limit",
+   "trigger": "An object is a limit of simpler stages, and one needs to know that each feature of the limit (subobject, quotient, equation, axiom) already exists at some stage. Basis: stated (the sets are named to define the comparison map); the reduction to finitely generated data is stated in §8.",
+   "guiding_question": "Is every finitely described thing on my limit object already present at a finite stage, and is it unique there up to going further?",
+   "template": "Takes a limit of stages -> names, at each stage, the (ordered) set of finitely presented pieces and builds the map colim(stage sets) -> limit set, to be proved bijective and structure-preserving.",
+   "how": "Spr, Spro, Sprf and Q(F), with an order on the colimit, turn 'comes from a finite level' into bijectivity of one map. It buys reduction from arbitrary bases to noetherian or finite-type ones over Z, and lets properties such as integrality be read off the stages.",
+   "modern_lens": "Compact objects: finitely presented data are exactly those whose maps commute with filtered colimits.",
+   "evidence": [
+    "ega4_3_IV_01#1",
+    "ega4_3_IV_03#1",
+    "ega4_3_IV_03#2",
+    "ega4_3_IV_03#3",
+    "ega4_3_IV_03#4",
+    "ega4_3_IV_03#5"
+   ]
+  },
+  {
+   "name": "Recast a condition as an object or set the machinery already handles",
+   "trigger": "A theorem transfers or bounds certain kinds of things (subobjects, finite limits, constructible sets), but your condition is phrased as an equation, axiom or relation. Basis: shown.",
+   "guiding_question": "Can my condition be rewritten as 'this subobject is everything' or 'this point lies in that set', so that an existing theorem applies?",
+   "template": "Takes an equality, axiom or fibrewise condition -> returns an equivalent subobject, finite limit or subset of a kind already known to descend or be constructible.",
+   "how": "Equality of two maps becomes their kernel (pullback of the diagonal), and finite systems of such give finite limits, so group axioms pass to a finite level. A fibrewise relation between X and Y becomes a property of points over the base. Flatness of a composite above all generizations is phrased so that constructible-set theorems give openness. The diagonal's closedness similarly expresses separatedness intrinsically.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_04#1",
+    "ega4_3_IV_04#2",
+    "ega4_3_IV_08#1",
+    "ega4_3_IV_15#1",
+    "ega4_3_IV_14#8"
+   ]
+  },
+  {
+   "name": "Make the formal system an object, then carve out the tame part",
+   "trigger": "You keep manipulating systems of approximations whose limit is awkward or loses information, and fully general systems are too wild to compare with actual objects. Basis: stated for the recall of pro-objects and for essentially affine groups being the only ones met in practice; the gap for category C is not stated (inferred).",
+   "guiding_question": "Should the approximating system itself be my object, with morphisms defined stagewise, and which mild condition on its transitions makes it behave like a genuine object?",
+   "template": "Takes a category C -> returns systems in C with Hom = lim colim Hom; then a subclass 'essentially good' (transitions eventually tame) with a realization functor shown fully faithful.",
+   "how": "Pro(C), essentially affine pro-objects and essentially affine spaces over S are matched by a functor L, fully faithful and an equivalence over a noetherian base (8.13.5). Full faithfulness names the exact sense in which no information is lost. The same tameness condition picks out the practical class of pro-algebraic groups, an extension of an algebraic group by an affine pro-group.",
+   "modern_lens": "Ind/Pro-categories and the pro-étale site treat such limits as first-class geometric objects.",
+   "evidence": [
+    "ega4_3_IV_06#1",
+    "ega4_3_IV_06#2",
+    "ega4_3_IV_06#4",
+    "ega4_3_IV_06#5",
+    "ega4_3_IV_06#6",
+    "ega4_3_IV_06#7"
+   ]
+  },
+  {
+   "name": "Certify when a small set of test points suffices",
+   "trigger": "You would like to check things only on special, concrete points, but ordinary density does not justify it. Basis: stated (closed points of a discrete valuation ring are dense yet miss essential information).",
+   "guiding_question": "Which subset meets every piece that my statements can distinguish, not merely every open set?",
+   "template": "Takes a heuristic 'check on special points' -> returns a strengthened density (meet every nonempty locally closed piece), the maps that preserve all the structure concerned, and the class of objects where the special points qualify.",
+   "how": "'Very dense' leads to 'quasi-homeomorphism' (same topology lattice, equivalent sheaf categories), then to Jacobson spaces, schemes and rings. The last recovers a classical algebraic definition as a case. Proofs can then be restricted to closed points, and stability under finite type supplies a large supply of examples (10.4).",
+   "modern_lens": "Quasi-homeomorphisms are continuous maps inducing equivalences of sheaf toposes: identify spaces by the topos, then choose the most convenient point set.",
+   "evidence": [
+    "ega4_3_IV_12#3",
+    "ega4_3_IV_12#4",
+    "ega4_3_IV_13#1",
+    "ega4_3_IV_13#2",
+    "ega4_3_IV_13#3"
+   ]
+  },
+  {
+   "name": "Rebuild the theory on the reduced data and prove a dictionary",
+   "trigger": "A leaner or older description (only concrete points) appears to carry the same information as the richer one, but the two are different kinds of objects. Basis: stated for translating Serre's varieties; inferred for the ultra-preschemes.",
+   "guiding_question": "If I throw away the auxiliary points or structure, can I define the objects and morphisms intrinsically on what remains and recover everything?",
+   "template": "Takes rich objects with a sufficient core -> returns intrinsically defined core objects (charts, morphisms) and an equivalence of categories; old notions become special cases cut out by simple conditions.",
+   "how": "Quasi-isomorphism of ringed spaces leads to Spm, ultra-affine opens, ultra-preschemes and their morphisms, equivalent to Jacobson preschemes. Serre's prealgebraic, algebraic (closed diagonal) and reduced spaces are then located inside the new language, which also shows what the older restriction to reduced spaces was doing. It is the constructive follow-up to certifying test points.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_12#5",
+    "ega4_3_IV_14#3",
+    "ega4_3_IV_14#4",
+    "ega4_3_IV_14#5",
+    "ega4_3_IV_14#6",
+    "ega4_3_IV_14#7",
+    "ega4_3_IV_14#8",
+    "ega4_3_IV_14#9"
+   ]
+  },
+  {
+   "name": "Compress to a closed finite skeleton, up to isomorphism",
+   "trigger": "You want to say that two members of a family have the same internal structure, but that structure is spread over many separate invariants attached to labelled points. Basis: inferred from the construction and its later constructibility.",
+   "guiding_question": "What finite set of distinguished features, closed under their interactions, plus which orders and numbers, determines the 'type' of my object?",
+   "template": "Takes an object -> distinguished features, their closure under intersection-like operations, decorated with order and numerical data; the type is its isomorphism class, computed after enlargement.",
+   "how": "Associated points are saturated into P, decorated with specialization order, dimension and multiplicity, then labels are forgotten and the ground is enlarged. The resulting geometric primary type is a single discrete invariant whose constancy can be proved constructible over the base (9.8.9.1). It composes closure, decoration, quotient by isomorphism and 'judge after enlargement'.",
+   "modern_lens": "A combinatorial type that is constructible over the base gives a finite stratification of the family by type.",
+   "evidence": [
+    "ega4_3_IV_11#1",
+    "ega4_3_IV_11#2",
+    "ega4_3_IV_11#3",
+    "ega4_3_IV_11#4",
+    "ega4_3_IV_11#5"
+   ]
+  },
+  {
+   "name": "Name the bundle of equivalent conditions",
+   "trigger": "Several differently flavoured conditions turn out to be equivalent, each convenient for a different use. Basis: stated or shown (the definitions follow the equivalence propositions).",
+   "guiding_question": "Have I proved that several tests agree? Which is easiest to verify, which is most useful to apply, and what single name covers them?",
+   "template": "Takes an equivalence theorem among conditions -> returns one concept that can be verified by whichever condition is cheapest and used through whichever is strongest.",
+   "how": "Pseudo-finite (a factorization with equivalent characterizations), universally injective (base-change, pointwise and split-summand forms), schematically dominant, equidimensional at a point and very dense are each defined by such a bundle. The payoff is switching freely between a structural, a pointwise and a universal formulation.",
+   "modern_lens": "",
+   "evidence": [
+    "ega4_3_IV_05#1",
+    "ega4_3_IV_21#3",
+    "ega4_3_IV_21#4",
+    "ega4_3_IV_24#2",
+    "ega4_3_IV_12#3"
+   ]
+  }
+ ]
+}

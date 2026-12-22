@@ -1,0 +1,30 @@
+{
+ "id": "ega4_1_0_09#6",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 72,
+ "term": "formellement inversible à gauche",
+ "move": "Weaken the existence of one global inverse to the solvability of every finite-precision test problem that an inverse would solve.",
+ "guiding_question": "Do I need a single solution, or only a solution for each test of bounded precision, with no compatibility between them?",
+ "situation": "Let A be a topological ring and let M and N be topological A-modules, with a continuous A-linear map u: M → N. In the differential theory of smooth points, the Jacobian computation at a point of a subvariety produces a map from the conormal module of the ambient space into the module of differentials of the subvariety. In the model case this map is an inclusion of a direct factor of vector bundles, so the desired behaviour is clean. For general topological modules, the natural test is not a global recovery of M from N. It is a family of finite-precision checks: given any discrete module E and any continuous map v from M into E, one would like to pass v to N. The obstacle is that a continuous global recovery of this kind need not exist. One may only have approximate recoveries, valid modulo smaller and smaller open submodules, with no coherence among them. The task is to isolate a notion P, weaker than ordinary direct-summand behaviour, that captures exactly what the differential criteria of the following sections require, and that holds whenever a genuine continuous recovery exists. What must be established is whether approximate solutions, one for each test, suffice without any compatibility between them.",
+ "forbidden_terms": [
+  "formally invertible",
+  "formellement inversible",
+  "inversible à gauche",
+  "left inverse",
+  "formal monomorphism"
+ ],
+ "reference": "A continuous A-linear map u: M → N is formally invertible on the left if, for every discrete topological A-module E and every continuous A-linear map v: M → E, there exists a continuous A-linear map w: N → E with v = w∘u. This is equivalent to condition b) of 19.1.5, and the defining property is required only for discrete targets, not for a single universal map.",
+ "examples": [
+  "The identity map of any topological A-module.",
+  "The inclusion R → R × S of a factor into a product of topological modules, with the product topology.",
+  "The zero map from the zero module into any topological module."
+ ],
+ "nonexamples": [
+  "The inclusion Z → Z_p with Z discrete: taking E = Z and v = identity, no continuous w: Z_p → Z can restrict to v, since a continuous map from the compact group Z_p to Z has finite image.",
+  "A continuous injection whose image is dense but not a direct factor, such as an inclusion into a module where no continuous left-inverse-type map to a discrete module can be chosen compatibly."
+ ],
+ "old_notion": "A continuous left inverse of u (a continuous retraction N → M with w∘u = identity), which is stronger than the required property.",
+ "leak": []
+}

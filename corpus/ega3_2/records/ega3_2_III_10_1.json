@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_10#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 76,
+ "term": "Caractéristique d'Euler-Poincaré d'un complexe de Modules (relativement à f ou à Y)",
+ "move": "Combine individually unstable quantities with alternating signs so that their variations cancel, using a finite model whose terms are stable.",
+ "guiding_question": "If each of my quantities jumps, is there a signed combination that depends only on the terms of a model and not on the maps between them?",
+ "situation": "Let f be a proper morphism from a scheme X to a base Y, and let F. be a finite complex of coherent sheaves on X, flat over Y. For each point y of Y, the fibre complex carries cohomological data whose dimensions generally vary with y. A familiar model is the arithmetic genus of a coherent sheaf on a projective variety, which remains fixed throughout flat families of projective varieties. Individual cohomology dimensions of the fibres, however, can jump: at special points they increase, and no single one of them is a deformation invariant. One would like an integer attached to the whole complex, computable from its terms, that does not change as y moves through a connected base Y. The aim is to show that such a quantity exists and to derive its additivity in short exact sequences and a formula for the rank of the direct image when higher cohomology vanishes. What is missing is a notion P that produces this stable integer over arbitrary noetherian bases, without any cohomological flatness hypothesis on the individual terms.",
+ "forbidden_terms": [
+  "Euler-Poincaré characteristic",
+  "caractéristique d'Euler-Poincaré",
+  "Euler characteristic",
+  "Euler",
+  "Poincaré",
+  "EP"
+ ],
+ "reference": "Let F. be a finite complex of coherent sheaves on X, flat over Y, satisfying the hypotheses of EGA III, 7.9.4. Then for each y in Y the function y ↦ Σ(-1)^i rank T_i(f_*(F_y)) is locally constant. When Y is connected and nonempty this function is constant, and its common value is the Euler-Poincaré characteristic of the complex relative to f (or to Y), denoted EP(f, F.), EP(Y, F.) or EP(F.).",
+ "examples": [
+  "A locally free sheaf F on a projective flat family over a connected base, with vanishing higher cohomology on the fibres; the invariant equals the rank of f_*F.",
+  "The complex 0 → O_X(-1) → O_X → 0 on a relative projective space P^n_Y with n ≥ 2, where the map is multiplication by a relative linear form; the invariant is 1.",
+  "A finite complex of finite locally free sheaves on X, flat over a connected Y, whose terms have fibre cohomology concentrated in degree zero; the invariant is the alternating combination of the ranks of the direct images of its terms.",
+  "A finite complex of free O_Y-modules pulled back along f from a connected base Y; the invariant is constant in y by construction."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf of a closed point of one fibre of a family, which is not flat over Y.",
+  "An infinite complex of coherent sheaves, which falls outside the finiteness hypothesis.",
+  "A single coherent sheaf whose fibre cohomology dimension jumps at a point of a connected base, with no flatness hypothesis to control the jump."
+ ],
+ "old_notion": "Constancy of each individual fibre cohomology dimension, valid only under cohomological flatness.",
+ "leak": []
+}

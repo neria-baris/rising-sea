@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_07#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~2",
+ "page": "160",
+ "term": "position générale (sous-groupes de Borel en position générale)",
+ "move": "Specify the intersection as the common maximal torus.",
+ "guiding_question": "How can a geometric position be detected by an open condition?",
+ "situation": "Let G be a reductive group over a base scheme S, and let B and B′ be two Borel subgroups of G. In the split case, the upper and lower triangular Borel subgroups of GL_n meet in the diagonal subgroup, which contains no unipotent elements and is as small as a subgroup of this kind can be. For an arbitrary pair of Borel subgroups, however, the intersection can be large and can carry nontrivial unipotent parts, and it is not clear which pairs behave like the model. One wants a family-level statement: over the base, the set of pairs that satisfy a notion P should be open, so that such pairs can be detected fibrewise by an open condition. Current results give pointwise tests for the shape of the intersection and show that its unipotent factors control the behaviour, but they do not identify which intersection shape singles out the desired geometric position. What is missing is an intrinsic characterization of the notion P, stated purely in terms of the intersection of the two Borel subgroups, so that it can be checked on fibres and spread over the base. Once this is available, openness on the base should follow from the open-immersion tests already in hand.",
+ "forbidden_terms": [
+  "position générale",
+  "en position générale",
+  "general position",
+  "in general position",
+  "tore",
+  "torus",
+  "maximal torus"
+ ],
+ "reference": "Two Borel subgroups B and B′ of a reductive S-group G are said to be in general position if their intersection B ∩ B′ is a torus of G. Such a torus is necessarily a maximal torus of G.",
+ "examples": [
+  "Upper and lower triangular Borel subgroups of GL_2 over a field: their intersection is the diagonal torus.",
+  "Two distinct Borel subgroups of SL_2 over a field (stabilizers of two distinct lines in the standard representation): their intersection is a conjugate of the diagonal torus.",
+  "A Borel subgroup B of GL_3 and its opposite Borel subgroup with respect to a split maximal torus: their intersection is that maximal torus.",
+  "A Borel subgroup of a split reductive group and its image under the longest Weyl element: the intersection is the split maximal torus."
+ ],
+ "nonexamples": [
+  "A Borel subgroup paired with itself: the intersection is the whole Borel subgroup, which is not a torus.",
+  "Two Borel subgroups of GL_3 whose defining flags share the first line but not the plane: the intersection contains nontrivial unipotent elements, so it is not a torus.",
+  "Two Borel subgroups of GL_3 whose defining flags share a full line and differ only in the second plane: the intersection is strictly larger than any torus."
+ ],
+ "old_notion": "Opposite Borel subgroups relative to a fixed maximal torus, which are defined through a chosen torus rather than intrinsically from the pair.",
+ "leak": []
+}

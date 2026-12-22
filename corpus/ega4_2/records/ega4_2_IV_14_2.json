@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_14#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 109,
+ "term": "Z-pur (module)",
+ "move": "Classify objects by whether a canonical comparison map loses or gains information.",
+ "guiding_question": "What do the kernel and cokernel of a natural comparison reveal?",
+ "situation": "Let X be a scheme and Z a closed subset with open complement U. For a quasi-coherent O_X-module F, the sections of F over U carry information about F away from Z. The model example is a sheaf with no sections supported on Z, whose behaviour under passage to U is well controlled. The goal is to characterize, for a general quasi-coherent module, when the data of F over U determines F itself, so that sections are forced by their behaviour away from an exceptional locus. Two obstructions appear immediately. Sections supported on Z can disappear when one passes to U, and sections defined over U may fail to extend across Z. Existing tools handle locally free modules or the case where Z is a divisor, but not the general quasi-coherent situation. No single property separates the modules where both obstructions vanish from those where one of them persists. What is missing is a notion P, attached to the pair consisting of F and Z, that tracks exactly when both obstructions are absent.",
+ "forbidden_terms": [
+  "Z-pur",
+  "Z-pure",
+  "Z-closed",
+  "Z-clos",
+  "purity",
+  "pur",
+  "pure"
+ ],
+ "reference": "Let j: X \\ Z → X be the open immersion. A quasi-coherent O_X-module F is Z-pure if the canonical map F → j_*j^*F is injective. It is Z-closed if this canonical map is bijective.",
+ "examples": [
+  "O_X when X is integral and Z is a proper closed subset: O_X → j_*O_U is injective.",
+  "A locally free O_X-module of finite rank on an integral scheme, for any closed Z: it is torsion-free, so the canonical map is injective.",
+  "The ideal sheaf I_Z of a closed subscheme Z of an integral scheme X: it has no nonzero sections supported on Z.",
+  "The module O_X(D) of a Cartier divisor D on an integral scheme, for Z contained in the complement of D's support: the canonical map is injective."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf k(z) at a point z lying in Z: its restriction to X \\ Z is zero, so the canonical map has nonzero kernel.",
+  "The pushforward of O_Z along the closed immersion of Z into X: its restriction to X \\ Z is zero, so the kernel is the whole module.",
+  "The quotient O_X/(x) on Spec k[x,y] with Z = V(x): every section is supported on Z, so the canonical map has nonzero kernel."
+ ],
+ "old_notion": "",
+ "leak": []
+}

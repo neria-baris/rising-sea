@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_12#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 95,
+ "term": "anneau universellement caténaire",
+ "move": "Strengthen a property by requiring it throughout a class of constructions.",
+ "guiding_question": "Which stronger property guarantees stability under the constructions a proof uses?",
+ "situation": "Let A be a noetherian ring, and consider the finitely generated A-algebras that a proof must produce, such as polynomial extensions of A and localizations of those extensions. The model example is a polynomial ring over a field: it is regular, and polynomial rings over it remain regular, so every construction stays inside the class. The aim is to secure a dimension count for local integral algebras that are essentially of finite type over A, a count the argument needs to compare heights of primes across such an algebra. Knowing that A itself has notion P does not settle this. Finite-type algebras over A are built by adjoining variables, passing to quotients, and localizing, and nothing guarantees that these steps preserve notion P. One must identify a stronger property of A that is stable under polynomial extension, under finite-type extension, and under localization at primes. A useful test is whether one condition on A already forces every one of these constructions to carry notion P, and whether that condition is equivalent to requiring it separately for each construction. Which notion P, imposed on the base and inherited by all such algebras, makes the dimension count available?",
+ "forbidden_terms": [
+  "universally catenary",
+  "universellement caténaire",
+  "catenary",
+  "caténaire",
+  "universal catenarity",
+  "dimension formula"
+ ],
+ "reference": "A noetherian ring A is universally catenary if every finitely generated A-algebra is catenary. Equivalently (EGA IV 5.6.1), every polynomial ring over A is catenary, and A is catenary and satisfies the dimension formula for all local integral finitely generated A-algebras.",
+ "examples": [
+  "Z, the integers, since every finitely generated Z-algebra is catenary.",
+  "k[x_1, ..., x_n], a polynomial ring over a field k, which is regular and hence universally catenary.",
+  "A complete noetherian local ring, since completion forces every finite-type algebra to be catenary.",
+  "A regular noetherian ring, which is universally catenary by Grothendieck's theorem."
+ ],
+ "nonexamples": [
+  "Nagata's normal noetherian domain that is not catenary, so it fails the condition already for its own algebras.",
+  "A catenary noetherian local domain whose polynomial ring is not catenary (Nagata's construction), which shows that catenarity of A alone does not suffice."
+ ],
+ "old_notion": "Catenary noetherian ring: A itself is catenary, without requiring that its finitely generated algebras or polynomial rings are catenary.",
+ "leak": []
+}

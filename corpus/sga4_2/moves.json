@@ -1,0 +1,336 @@
+{
+ "moves": [
+  {
+   "name": "Relativize: from a property of things to a property of maps",
+   "trigger": "A good property is defined for single objects, but the work constantly passes along maps and changes of base, and nothing says which maps preserve or transmit it. Basis: inferred (the text mostly states only the stability results that follow).",
+   "guiding_question": "What must a map do so that the good property survives pulling back or transporting along it?",
+   "template": "Property P of objects → property of f: whenever a test object with P is pulled back (or pushed) along f, the result has P; or f induces an exact or property-preserving operation.",
+   "how": "Quasi-compactness of objects becomes quasi-compactness of morphisms, tested by base change. The same notion for morphisms of topoi asks the inverse image to preserve quasi-compact objects. Flatness of a module becomes flatness of a morphism of ringed topoi, then of D-objects. This bought stability under composition and base change, reduction to generators, and, for flat D-objects, a componentwise check.",
+   "modern_lens": "Define a class of morphisms by stability under base change; such classes are the input for descent and for six-functor formalisms.",
+   "evidence": [
+    "sga4_2_VI_01#2",
+    "sga4_2_VI_04#1",
+    "sga4_2_V_01#2",
+    "sga4_2_V_09#7"
+   ]
+  },
+  {
+   "name": "Internalize: an object has P when its slice or structure map has P",
+   "trigger": "A property of whole worlds or of maps exists, but individual objects have either no version of it or a naive one that behaves badly. Basis: stated for noetherian objects (the naive notion was judged too weak to match intuition); inferred elsewhere.",
+   "guiding_question": "Can I regard this object as a world of its own, or as a map to the terminal object, and ask the property there?",
+   "template": "Property of categories or maps → object X has it iff the category over X, or the map X → terminal, has it.",
+   "how": "Constructible means the map to the final object is coherent. Algebraic and noetherian objects are those whose induced topos is algebraic or noetherian. A special semi-simplicial object is one whose map to the terminal object is special. Property Q of a scheme is property P of its structure map. Objects inherit the closure and stability theorems already proved, with no new proofs.",
+   "modern_lens": "",
+   "evidence": [
+    "sga4_2_VI_01#5",
+    "sga4_2_VI_02#3",
+    "sga4_2_VI_03#5",
+    "sga4_2_V_05#6",
+    "sga4_2_V_13#5"
+   ]
+  },
+  {
+   "name": "Probe separation through the diagonal or through overlaps",
+   "trigger": "Finiteness of the pieces is controlled, but two good pieces can still overlap in an uncontrolled way, so gluing and intersections escape the class. Basis: inferred.",
+   "guiding_question": "When two good things map into X, is the locus where they agree still good?",
+   "template": "Finiteness condition F → X (or f) is well-separated iff its diagonal satisfies F, equivalently overlaps of F-objects over X satisfy F.",
+   "how": "Quasi-separated morphisms are those with quasi-compact diagonal. Quasi-separated objects are those where fibre products of quasi-compacts stay quasi-compact. This is a second-order condition manufactured from a first-order one (composed with Relativize), and it gives coherence criteria and control of quotients.",
+   "modern_lens": "Iterating on higher diagonals gives the n-coherent conditions of higher topos theory.",
+   "evidence": [
+    "sga4_2_VI_01#3",
+    "sga4_2_VI_01#6",
+    "sga4_2_VI_04#2"
+   ]
+  },
+  {
+   "name": "Bundle complementary halves into the stable notion",
+   "trigger": "Each of two conditions gives only half of what is needed (covering and overlaps; fidelity and existence), and the theorems require both. Basis: shown (the text defines the conjunction right after the two halves).",
+   "guiding_question": "Which pair of partial properties, held together, is closed under my operations and supports the main theorem?",
+   "template": "Properties P1 (one side) and P2 (other side) → name P1∧P2 and verify its closure and its theorems.",
+   "how": "Coherent means quasi-compact plus quasi-separated, for morphisms, objects and morphisms of topoi. Cohomological effective descent means effective descent plus 1-cohomological descent, also relative to a class G. The package is stable under base change and composition, and it identifies the essential image of pullback.",
+   "modern_lens": "In coherent logic, coherence is the finitary condition behind completeness and compactness.",
+   "evidence": [
+    "sga4_2_VI_01#4",
+    "sga4_2_VI_01#7",
+    "sga4_2_VI_04#2",
+    "sga4_2_V_09#3",
+    "sga4_2_V_10#2"
+   ]
+  },
+  {
+   "name": "Grade reconstruction: name each level of recovery from a cover",
+   "trigger": "One wants to rebuild data on a base from data upstairs plus gluing, but faithfulness, full faithfulness and existence hold under different hypotheses. Basis: shown (one level is proved first, then a stronger one with extra hypotheses).",
+   "guiding_question": "Does pulling back merely detect, fully remember, or also allow me to construct? Which maps give which level?",
+   "template": "Comparison functor base → (upstairs data + compatibility) → level 1: fully faithful; level 2: also essentially surjective; name the maps achieving each.",
+   "how": "Descent and effective descent for étale sheaves, then 1- and 2-cohomological descent in derived categories. A cohomological descent datum is defined by asking the gluing condition only of the cohomology sheaves. Recovery splits into an adjunction unit being an isomorphism (the thing actually proved in practice) and an image description.",
+   "modern_lens": "Descent as a limit: D(X) ≃ lim D(X_n). The full coherent data removes the gap between the cohomology-sheaf condition and a true descent datum.",
+   "evidence": [
+    "sga4_2_VIII_03#2",
+    "sga4_2_VIII_03#3",
+    "sga4_2_V_09#1",
+    "sga4_2_V_09#2",
+    "sga4_2_V_09#4",
+    "sga4_2_V_10#1"
+   ]
+  },
+  {
+   "name": "Name the hypothesis, then let the good maps become the coverings",
+   "trigger": "The same invertibility or recovery condition is what every argument needs, and it is stable under composition, base change and sums. Basis: shown (the stability proposition precedes the topology).",
+   "guiding_question": "Which maps make my comparison morphism an isomorphism, and do they behave like a notion of covering?",
+   "template": "Desired comparison is invertible → class of maps (or squares) where it is; prove stability universally → declare them coverings; get reduction criteria.",
+   "how": "Equivalences for G-descent and squares satisfying base change are defined as exactly where a comparison map is an isomorphism. Universal descent morphisms then generate a topology whose covering morphisms are precisely those maps. Descent questions become site theory and can be checked locally.",
+   "modern_lens": "This is the pattern behind h-, v- and arc-topologies: enlarge the coverings to every map the invariant cannot distinguish from a cover.",
+   "evidence": [
+    "sga4_2_V_11#1",
+    "sga4_2_V_11#2",
+    "sga4_2_V_11#5",
+    "sga4_2_V_10#3"
+   ]
+  },
+  {
+   "name": "Change what counts as local",
+   "trigger": "The existing notion of neighbourhood is too coarse: objects that should be locally trivial are not, or an invariant comes out wrong. Basis: stated for fpqc (étale is too coarse for radicial groups); inferred for étale over Zariski.",
+   "guiding_question": "For which enlarged class of local pieces would the objects I care about become locally trivial?",
+   "template": "Fixed coverings + a failing local triviality → admit a wider class of maps as covers; keep the old definitions verbatim; compare the two.",
+   "how": "Étale and fpqc topologies replace open immersions. Torsors and sheaves are then defined as before but for the new coverings, so H^1 gets an interpretation by bundles and the right values for more group schemes. Comparison theorems record what is unchanged (quasi-coherent cohomology).",
+   "modern_lens": "Choose a topology by specifying which local objects should be its points; pro-étale enlarges further so that limits become coverings.",
+   "evidence": [
+    "sga4_2_VII_01#2",
+    "sga4_2_VII_01#4",
+    "sga4_2_VII_01#6",
+    "sga4_2_VII_01#10",
+    "sga4_2_VII_01#9"
+   ]
+  },
+  {
+   "name": "Redefine the point to fit the new notion of local",
+   "trigger": "After changing the coverings, the old points no longer test anything: evaluation at them is not exact or does not see local structure. Basis: stated (usual points do not suffice for the étale topology).",
+   "guiding_question": "What probe can every covering be lifted through, and what behaviour must evaluation at it have?",
+   "template": "Point as element of a set → point as a probe (or functor) preserving finite limits and arbitrary colimits; build it from a sufficiently closed object or a system of neighbourhoods.",
+   "how": "Geometric points (separably closed field) give fibre functors. A point of a topos is defined purely by exactness properties. In the existence theorem it is built from a projective system that eventually splits every cover. Pointwise testing then returns.",
+   "modern_lens": "Points are models of the theory the topos classifies; Deligne's theorem on enough points is completeness for coherent logic.",
+   "evidence": [
+    "sga4_2_VIII_01#1",
+    "sga4_2_VIII_01#2",
+    "sga4_2_VIII_02#6",
+    "sga4_2_VI_12#1",
+    "sga4_2_VI_12#2"
+   ]
+  },
+  {
+   "name": "Turn the limit of all neighbourhoods into an object",
+   "trigger": "Local arguments repeatedly say 'after shrinking enough', and there is no single object on which the statement lives. Basis: stated for strictly local rings and schemes; inferred for local topoi.",
+   "guiding_question": "What would the smallest possible neighbourhood look like, and what intrinsic property characterizes it?",
+   "template": "System of neighbourhoods of a probe → its limit object; isolate the intrinsic property (every admissible cover of it splits); give it a universal property.",
+   "how": "Henselian and strictly local rings, the strict localization at a geometric point, the localized topos Loc_p(E), and local topoi whose global sections form a fibre functor with a centre. Stalks are computed on one object where covers are trivial.",
+   "modern_lens": "w-contractible objects of the pro-étale site make this literal inside the site.",
+   "evidence": [
+    "sga4_2_VIII_01#5",
+    "sga4_2_VIII_01#7",
+    "sga4_2_VIII_01#8",
+    "sga4_2_VIII_01#9",
+    "sga4_2_VI_10#1",
+    "sga4_2_VI_10#3",
+    "sga4_2_VIII_02#2"
+   ]
+  },
+  {
+   "name": "Keep the non-invertible maps between probes",
+   "trigger": "Probes were matched with local objects using isomorphisms only, but there are other natural maps that carry information about how points degenerate into one another. Basis: stated (the equivalence fails if all maps are allowed).",
+   "guiding_question": "Which maps between my test points am I discarding, and what relation do they encode?",
+   "template": "Set or groupoid of probes → category of probes whose arrows are maps between their localizations; read off a specialization order.",
+   "how": "Specialization arrows make geometric points a category, equivalent in shape to the points of the étale topos, and specialization reduces to closure of images. For localized topoi the points are exactly the generizations of p.",
+   "modern_lens": "Exit-path categories and exodromy: constructible sheaves are representations of this category.",
+   "evidence": [
+    "sga4_2_VIII_02#3",
+    "sga4_2_VIII_02#4",
+    "sga4_2_VI_10#3"
+   ]
+  },
+  {
+   "name": "Test on a generating or conservative family",
+   "trigger": "A property is quantified over all objects or all base changes and cannot be checked directly. Basis: inferred; stated partly for conservative families used in proofs.",
+   "guiding_question": "What small family of tests already detects failure?",
+   "template": "Property over all objects → property relative to a family S; demand that S generates or is conservative; separately ask when the answer is independent of S.",
+   "how": "S-acyclic and C-acyclic sheaves check vanishing on generators, and flasque is the absolute case S = all objects. Conservative fibre functors and sufficient families of base changes detect isomorphisms. Coherence of a glued topos becomes the statement that a specific subcategory generates.",
+   "modern_lens": "Define on a basis of nice objects and extend by descent.",
+   "evidence": [
+    "sga4_2_V_03#1",
+    "sga4_2_V_03#3",
+    "sga4_2_VIII_01#3",
+    "sga4_2_V_11#4",
+    "sga4_2_VI_05#3"
+   ]
+  },
+  {
+   "name": "Name the objects on which the obstruction vanishes",
+   "trigger": "An exactness or higher-invariant failure obstructs computation, and one needs to know where it is absent. Basis: inferred.",
+   "guiding_question": "On which objects is my operation exact or my higher invariant zero, so they can serve as building blocks?",
+   "template": "Obstruction (higher cohomology, homology, non-exactness) → class where it vanishes, possibly relative to test objects; also worlds where it vanishes everywhere.",
+   "how": "Flat modules, S-acyclic and flasque sheaves, acyclic semi-simplicial objects and totally acyclic topoi. Flasque sheaves contain the injectives and are acyclic for every generating family, so they replace injectives in computations. The totally acyclic topos is left as an open problem.",
+   "modern_lens": "",
+   "evidence": [
+    "sga4_2_V_01#1",
+    "sga4_2_V_03#2",
+    "sga4_2_V_04#6",
+    "sga4_2_V_03#6"
+   ]
+  },
+  {
+   "name": "Compute through covering data, iterated until it is exact",
+   "trigger": "The invariant is defined abstractly (derived functors) and is hard to compute, while the naive computation from one cover and its intersections fails in general. Basis: stated (the explicit complex computes; the aim is to compute cohomology in any topos without paracompactness).",
+   "guiding_question": "Can I compute from explicit data on a cover, and if overlaps are not fine enough, may I re-cover them at every level?",
+   "template": "Abstract invariant → complex built from a cover; then allow each level to be a fresh cover of the matching data from below; take the limit over all such resolutions.",
+   "how": "Čech groups and complex for a sieve or family, relative Čech cohomology for descent spectral sequences, then hypercoverings with H^q(K,F) and special morphisms to control composition and base change. Čech-style explicit computation is recovered with full sheaf cohomology.",
+   "modern_lens": "Čech descent is the sheaf condition; hypercovering descent is hypercompleteness.",
+   "evidence": [
+    "sga4_2_V_02#3",
+    "sga4_2_V_02#5",
+    "sga4_2_VIII_03#1",
+    "sga4_2_V_04#8",
+    "sga4_2_V_05#5",
+    "sga4_2_V_05#7"
+   ]
+  },
+  {
+   "name": "Split each level into inherited part and new part",
+   "trigger": "An infinite tower with compatibility conditions must be constructed with prescribed properties, and the conditions entangle the levels. Basis: inferred (the text shows only the inductive construction it enables).",
+   "guiding_question": "At step n+1, what is forced by lower levels and what is genuinely free to choose?",
+   "template": "Tower object → forced (degenerate/coskeletal) part + new summand N with a map to the matching object; impose the property only on that map; build by induction.",
+   "how": "Split simplicial objects and the triple (lower truncation, new part, map to coskeleton). Condition (APQ) asks property P only of the new-part map, so objects with good local models can be constructed level by level.",
+   "modern_lens": "Reedy cofibrancy and latching and matching objects.",
+   "evidence": [
+    "sga4_2_V_12#1",
+    "sga4_2_V_12#3",
+    "sga4_2_V_13#1",
+    "sga4_2_V_04#5"
+   ]
+  },
+  {
+   "name": "Define on good models, then descend to everything",
+   "trigger": "A theory is easy on well-behaved objects, but general objects are bad and any chosen resolution seems to affect the answer. Basis: shown (the functor is verified on resolved objects and factored through the base).",
+   "guiding_question": "Can every object be resolved by good ones in a way that the invariant cannot tell apart?",
+   "template": "Invariant on good objects + enough resolutions (with fibre products and surjectivity) → category of pairs (object, resolution) → invariant factoring through the base.",
+   "how": "Properties P and Q select smooth models, or complements of normal-crossings divisors inside compactifications, supplied by resolution of singularities. The de Rham functor on APQ objects descends to a cohomology of all schemes of finite type, independent of choices. This composes level splitting with cohomological descent.",
+   "modern_lens": "h-topology descent with resolutions or alterations; Deligne's mixed Hodge theory.",
+   "evidence": [
+    "sga4_2_V_13#4",
+    "sga4_2_V_13#6",
+    "sga4_2_V_13#7",
+    "sga4_2_V_13#8",
+    "sga4_2_V_13#9"
+   ]
+  },
+  {
+   "name": "Do everything in families over an index, then fold the family into one object",
+   "trigger": "The argument needs many structures at once, linked by transition maps (diagrams, resolutions, gluings), and handling them one at a time loses the links. Basis: stated for D-topoi (families of spaces indexed by simplicial systems are needed); inferred for total sites and gluing.",
+   "guiding_question": "Can the whole diagram be treated as a fibred object, and can it then be repackaged as a single object of the original kind?",
+   "template": "Structure X → X fibred over an index category with fibrewise maps, rings and augmentations → total object of the same type whose data are compatible families.",
+   "how": "D-topoi, fibred topoi and fibred sites, ringed versions, then the total topology and total topos (sheaf conditions checked fibrewise), and gluing two topoi along one functor. All existing theorems apply to the total object, and properties of the glued object reduce to the gluing functor.",
+   "modern_lens": "Total and glued topoi are lax and oplax (co)limits.",
+   "evidence": [
+    "sga4_2_V_08#1",
+    "sga4_2_V_08#4",
+    "sga4_2_VI_07#5",
+    "sga4_2_VI_07#8",
+    "sga4_2_VI_08#1",
+    "sga4_2_VI_05#1"
+   ]
+  },
+  {
+   "name": "Ask for it only locally",
+   "trigger": "A global condition or construction (finiteness, filteredness, limits, supports) fails in natural examples although it holds on the members of some cover. Basis: stated partly (morphisms met in practice are locally coherent while coherent ones are rarer; indexing systems are only locally filtered).",
+   "guiding_question": "Is my hypothesis needed globally, or only after passing to a cover?",
+   "template": "Global property or index → same required on a covering, with arrows and objects chosen locally; check locality, and recover the global case by adding finiteness at the top.",
+   "how": "Locally coherent morphisms, locally perfect and locally noetherian topoi, locally cofinal functors, local inductive limits over varying indices, and supports of local character. The broader class covers real examples while keeping the key stability results, and Lazard's theorem extends to sheaves.",
+   "modern_lens": "Stackify the hypothesis as well as the data.",
+   "evidence": [
+    "sga4_2_VI_04#3",
+    "sga4_2_VI_03#2",
+    "sga4_2_V_06#3",
+    "sga4_2_V_06#9",
+    "sga4_2_V_07#2",
+    "sga4_2_V_04#2"
+   ]
+  },
+  {
+   "name": "Restrict to finitary pieces so that infinite operations commute",
+   "trigger": "One needs an invariant to commute with filtered colimits or limits, and in general it does not. Basis: stated (finiteness is the announced aim; commutation theorems follow).",
+   "guiding_question": "For which objects and worlds does every covering, presentation or relation need only finitely much data?",
+   "template": "Failing interchange → finiteness on objects (finite subcovers, finite presentation up to degree q, Hom commutes with colimits) → worlds generated by such objects and closed under finite operations.",
+   "how": "Quasi-compact objects, coherent topoi, pretopoi, q-finite presentation, the restricted étale site, and objects with Hom commuting with filtered colimits. Cohomology and Ext commute with colimits, and limit topoi stay coherent.",
+   "modern_lens": "Compactness and pro/ind-completion; a coherent topos is determined by its pretopos of coherent objects.",
+   "evidence": [
+    "sga4_2_VI_01#1",
+    "sga4_2_VI_01#8",
+    "sga4_2_VI_04#4",
+    "sga4_2_VI_06#1",
+    "sga4_2_VII_01#8",
+    "sga4_2_VI_05#2",
+    "sga4_2_VI_10#4"
+   ]
+  },
+  {
+   "name": "Specify the wanted object by its universal property, then realise it concretely",
+   "trigger": "A completion, limit or envelope is needed in a setting where the naive formula does not exist or has the wrong compatibility. Basis: shown (definition by representability or adjunction, followed by a construction).",
+   "guiding_question": "What should maps into or out of the object I need be, and which concrete presentation represents that?",
+   "template": "Desired behaviour → functor to represent (universal map, adjoint, localization) → explicit model (filtered colimit, site, generated category).",
+   "how": "Henselization and strict henselization as universal maps and filtered colimits, the additive category generated by D, inductive limits of fibred categories by inverting cartesian arrows, projective limits of fibred topoi realised by a limit site, and local limits as adjoints to constant systems.",
+   "modern_lens": "Limits of ∞-topoi computed through sites.",
+   "evidence": [
+    "sga4_2_VIII_01#6",
+    "sga4_2_VIII_01#10",
+    "sga4_2_V_09#5",
+    "sga4_2_VI_06#11",
+    "sga4_2_VI_08#2",
+    "sga4_2_VI_09#1",
+    "sga4_2_V_06#2"
+   ]
+  },
+  {
+   "name": "Replace equalities by specified, coherent isomorphisms",
+   "trigger": "Operations compose only up to canonical isomorphism, so strict diagrams and strict limits give wrong or choice-dependent answers. Basis: stated (the strict limit is said to differ).",
+   "guiding_question": "Am I treating a chosen operation as strictly functorial when it is defined only up to unique isomorphism?",
+   "template": "Strict family indexed by I → fibred object defined by universal (cartesian) lifts; choices give cocycle isomorphisms; limits and maps are taken in the 2-categorical sense.",
+   "how": "Cartesian morphisms, fibred categories and fibred topoi, biscindages with cocycle isomorphisms, and 2-categorical projective limits. Constructions become independent of choices and limits get a correct universal property.",
+   "modern_lens": "Straightening and unstraightening; homotopy-coherent limits.",
+   "evidence": [
+    "sga4_2_VI_06#4",
+    "sga4_2_VI_06#8",
+    "sga4_2_VI_07#2",
+    "sga4_2_VI_09#2",
+    "sga4_2_VI_06#13"
+   ]
+  },
+  {
+   "name": "Identify whatever the invariant cannot distinguish",
+   "trigger": "Different presentations, maps or indexing systems give the same answer, and the redundancy blocks comparison or independence of choices. Basis: inferred; stated for cofinality (limits should not change under a sufficiently large replacement).",
+   "guiding_question": "Which changes of input leave the output unchanged, and can I declare them equivalences?",
+   "template": "Invariant F → class of changes it ignores (homotopies, cofinal reindexing, universal homeomorphisms, graded quasi-isomorphisms) → quotient or localize by it.",
+   "how": "Homotopy of semi-simplicial maps and the homotopy category, cofinal functors, universal homeomorphisms leaving the étale topos unchanged, and the filtered derived category obtained by inverting maps that are quasi-isomorphisms on all graded pieces. One may then replace an input by a convenient equivalent one.",
+   "modern_lens": "Topological invariance extends to derived structure and perfection.",
+   "evidence": [
+    "sga4_2_V_05#3",
+    "sga4_2_V_05#4",
+    "sga4_2_V_06#3",
+    "sga4_2_VIII_01#4",
+    "sga4_2_V_10#5",
+    "sga4_2_V_10#6"
+   ]
+  },
+  {
+   "name": "Replace one chosen parameter by a closed family",
+   "trigger": "The theory is built for one fixed choice (one closed support), but applications let the choice vary or grow. Basis: stated (families of supports generalize a single closed set).",
+   "guiding_question": "Which set of choices, closed under which operations, should replace my single choice, and does the old case sit inside it?",
+   "template": "Single parameter Z → family Φ closed under finite unions and subobjects → invariants as direct limits over Φ; add restriction and gluing conditions for Φ.",
+   "how": "Families of supports, their induced families on covers, the local-character condition and cohomology with supports in Φ. Results for one Z are recovered and spectral sequences pass to the limit.",
+   "modern_lens": "Specify the class of proper supports to obtain an exceptional pushforward.",
+   "evidence": [
+    "sga4_2_V_04#1",
+    "sga4_2_V_04#3",
+    "sga4_2_V_04#9",
+    "sga4_2_V_04#2"
+   ]
+  }
+ ]
+}

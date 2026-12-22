@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_35#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 535,
+ "term": "Γ∗(M)",
+ "move": "Reconstruct a global dual from compatible finite-level duals.",
+ "guiding_question": "Can a global dual be assembled from compatible finite-level duals?",
+ "situation": "Over a topological commutative ring k, a module M is specified only through its values on finite test algebras, the quotients k/l by open ideals l, and these values are linked by transition maps forming a flat compatible family. When the base is artinian, a pseudocompact counterpart of such a module is recovered by an ordinary pointwise correspondence, since every value is available at the base itself. For a general topological base, however, there is no single value M(k) when k is not of finite length, so the pointwise recipe has nothing to act on. The goal is to recover a pseudocompact module from its flat compatible family of finite-level modules, and to prove that this recovery is well behaved under base change for flat families. What is missing is a notion P that builds one global object over k out of the finite-level data and the transition maps among those levels, without evaluating anything at k itself.",
+ "forbidden_terms": [
+  "Γ∗(M)",
+  "Γ∗",
+  "projective limit",
+  "inverse limit",
+  "limite projective",
+  "dual",
+  "duality",
+  "dualize"
+ ],
+ "reference": "For a module M over the topological ring k, indexed by the finite test algebras k/l for open ideals l of k with transition maps induced by the inclusions l' ⊆ l, Γ∗(M) is the projective limit over the open ideals l of the pseudocompact k-modules M(k/l)∗, where each M(k/l)∗ is the Pontryagin-type dual of the finite-length module M(k/l). The transition morphisms of the system are induced by the compatibility maps of M, so Γ∗(M) = lim_l M(k/l)∗, taken in the category of pseudocompact k-modules.",
+ "examples": [
+  "M with M(k/l) = 0 for every open ideal l: Γ∗(M) = 0.",
+  "M with M(k/l) = k/l for every open ideal l, with the quotient maps as transitions: Γ∗(M) is the pseudocompact module whose finite pieces are the duals of the quotients k/l.",
+  "M with M(k/l) = F/lF for a fixed finite free k-module F: Γ∗(M) is the pseudocompact module built from the duals of F/lF.",
+  "M with M(k/l) = N/lN for a fixed finitely generated k-module N: Γ∗(M) is the pseudocompact module built from the duals of N/lN, with the transitions induced by the quotient maps."
+ ],
+ "nonexamples": [
+  "A single finite-length module N with no system over the open ideals: its ordinary dual is discrete, not the limit of a compatible family.",
+  "The naive value M(k)∗ on a non-artinian base, where M(k) is not defined and no pointwise recipe applies.",
+  "The dual of M(k/l) for one fixed open ideal l, with no passage to the limit over all open ideals."
+ ],
+ "old_notion": "The pointwise dual of M(k) on an artinian base, where the value at the base itself exists and ordinary duality applies.",
+ "leak": []
+}

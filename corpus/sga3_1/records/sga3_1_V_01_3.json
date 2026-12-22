@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_01#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 268,
+ "term": "couple d’équivalence",
+ "move": "Identify the special case where arrow data are uniquely determined by their endpoints on every test object.",
+ "guiding_question": "Which uniqueness criterion lets me replace a category of transformations with a relation without losing its composition?",
+ "situation": "Consider a groupoid internal to a category of test objects T, given by an object of objects X0 and an object of arrows X1 with source and target maps. In a well-studied case, a group acts freely on X0, and the resulting action groupoid has at most one arrow between any two objects, so the groupoid is fully determined by its endpoints. This is the model example. In general, however, stabilizers create several arrows joining the same pair of objects. Recording only which pairs of objects are joined discards the choice of arrow, so the groupoid cannot be reconstructed from its endpoints. One wants to isolate the situation in which the groupoid is determined by the pair of source and target maps, and then to deduce stronger conclusions about the quotient, including flatness of the map to the quotient when the source map is flat. What is missing is a notion P, stated for the joint map from the arrow object to the product of the object of objects with itself at every test object, that guarantees this determination and is compatible with composition of arrows. Find a property P that makes the groupoid recoverable from its endpoints.",
+ "forbidden_terms": [
+  "couple d’équivalence",
+  "equivalence couple",
+  "équivalence",
+  "equivalence",
+  "equivalence relation"
+ ],
+ "reference": "A pair of arrows d0, d1: X1 → X0 is an equivalence couple if, for every test object T, the joint map (d0, d1): X1(T) → X0(T) × X0(T) is a bijection of X1(T) onto the graph of an equivalence relation on X0(T). Thus each related pair of objects is joined by exactly one arrow, and the graph is reflexive, symmetric, and transitive.",
+ "examples": [
+  "The identity pair d0 = d1 = id on any object X0: the joint map is the diagonal, the graph of equality, which is an equivalence relation.",
+  "The action groupoid of a group G acting freely on X0, with X1 = G × X0, source the projection to X0 and target the action: each pair (x, y) has exactly one arrow when the action is free.",
+  "The pair of projections from a subobject R of X0 × X0 that is reflexive, symmetric, and transitive, so that the joint map is the inclusion of R.",
+  "The pair of projections from the kernel pair of a monomorphism X0 → Y, whose graph is the diagonal of X0 × X0."
+ ],
+ "nonexamples": [
+  "The action groupoid of Z/2 acting trivially on a single point: two arrows both map to the pair (pt, pt), so the joint map is not injective.",
+  "A single arrow from object 1 to object 2 with no identity arrows on a two-object set: the image {(1,2)} is not reflexive.",
+  "The pair of projections from a subobject of X0 × X0 that is symmetric but not transitive, such as {(1,2), (2,1)} on a three-object set."
+ ],
+ "old_notion": "A subobject of X0 × X0 given as a graph of an ordinary equivalence relation, with no arrow data retained.",
+ "leak": []
+}

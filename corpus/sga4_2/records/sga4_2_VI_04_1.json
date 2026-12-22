@@ -1,0 +1,31 @@
+{
+ "id": "sga4_2_VI_04#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 134,
+ "term": "morphisme quasi-compact de topos",
+ "move": "Require the inverse-image functor to preserve compact objects.",
+ "guiding_question": "Which part of a map should preserve a finiteness property?",
+ "situation": "Let f: E' → E be a morphism of topoi, and ask how a property of objects in the target topos E can be transported through f into E'. The model case is a continuous map between topological spaces, where one tests behaviour on open sets and asks which open sets of the source are controlled by open sets of the target. An arbitrary topos has no space of points on which to test opens, so any test must be stated intrinsically, through objects and the action of f on them. One is trying to build a notion P of morphisms that is stable under base change and that recovers the space-level behaviour when both topoi are sheaf topoi on spaces. Known cases should satisfy P: identity morphisms, and proper maps of spaces. A naive candidate fails for maps from infinite discrete spaces. What is missing is a formulation of P that uses only the given finiteness property of objects and the action of f on objects, with a test that can be checked on a generating family of objects rather than on points.",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasicompact",
+  "quasi-compact morphism",
+  "morphisme quasi-compact",
+  "quasi-compacité",
+  "quasi-compact objects"
+ ],
+ "reference": "A morphism of topoi f: E' → E is quasi-compact if the inverse image functor f* sends every quasi-compact object X of E to a quasi-compact object f*(X) of E'. Here an object is quasi-compact when every covering family of it has a finite subfamily that still covers it.",
+ "examples": [
+  "The identity morphism of any topos E → E, since its inverse image functor is the identity.",
+  "The morphism of sheaf topoi induced by the projection [0,1] × [0,1] → [0,1], which is a proper map of spaces.",
+  "Any base change of a morphism already known to satisfy the property, such as the pullback of the projection above along a morphism of topoi."
+ ],
+ "nonexamples": [
+  "The open inclusion of R ∖ {0} into R, since the preimage of the open interval (-1,1) is (-1,1) ∖ {0}, which has no finite subcover.",
+  "The map from the infinite discrete space ℕ to a point, since the preimage of the point is ℕ, which has no finite subcover of itself."
+ ],
+ "old_notion": "",
+ "leak": []
+}

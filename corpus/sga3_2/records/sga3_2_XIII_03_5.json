@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIII_03#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 206,
+ "term": "rang nilpotent de g",
+ "move": "Define a minimal value as a property of the universal instance instead of a minimum over available instances.",
+ "guiding_question": "What value does my invariant take on the generic instance, independently of which instances happen to be available?",
+ "situation": "Let g be a finite-dimensional Lie algebra over a field k. For an element a of g, write Nil(a) for the generalized eigenspace of ad(a) at eigenvalue 0, and consider the function a ↦ dim Nil(a). Over the complex numbers, the model case is a complex semisimple Lie algebra, where a numerical invariant of g equals the dimension of a Cartan subalgebra and controls the smallest value that dim Nil(a) takes. One wants a numerical invariant of g that bounds dim Nil(a) from below for every a and that can be used to define regularity over an arbitrary field, not only over algebraically closed ones. The obstacle is that the minimum of dim Nil(a) over rational elements can jump when k is replaced by a finite extension, since all rational elements may happen to be special. The natural approach is to study the generic instance: let a be a formal variable and examine the characteristic polynomial of ad(a), whose coefficients lie in the symmetric algebra on g. What is missing is a notion P extracted from this generic polynomial that is stable under extension of scalars and that is detected by a single coefficient, rather than by sampling elements.",
+ "forbidden_terms": [
+  "nilpotent rank",
+  "rang nilpotent",
+  "nilpotent",
+  "rank",
+  "Killing polynomial",
+  "order of vanishing"
+ ],
+ "reference": "The nilpotent rank of a finite-dimensional Lie algebra g over a field k is the largest integer r such that t^r divides the generic characteristic polynomial P_g(t) = det(t·id − ad x), where x is treated as an indeterminate so that P_g has coefficients in Sym(g∨); equivalently, r is the order of vanishing of P_g at t = 0. This integer is invariant under extension of the base field.",
+ "examples": [
+  "The abelian Lie algebra of dimension n over k: ad is zero, so P_g(t) = t^n and r = n.",
+  "The Heisenberg Lie algebra of dimension 3: ad(a) is nilpotent for every a, so P_g(t) = t^3 and r = 3.",
+  "gl_2(k): the four eigenvalues of ad(a) are 0, 0 and the two roots of a quadratic, so r = 2, matching the dimension of a Cartan subalgebra.",
+  "sl_2(C): the eigenvalues of ad(a) are 0 and plus or minus 2 times a root, so P_g(t) = t(t^2 − c) with c nonzero generically, giving r = 1."
+ ],
+ "nonexamples": [
+  "sl_2(C) assigned the value 3, its full dimension: the definition gives r = 1, since t divides P_g but t^2 does not.",
+  "The two-dimensional nonabelian Lie algebra with [x, y] = y: P_g(t) = t(t − α) for a generic coefficient α, so r = 1, not 2."
+ ],
+ "old_notion": "The classical rank of a Lie algebra, defined as the dimension of a maximal toral (Cartan) subalgebra, which is well behaved only over algebraically closed fields or for semisimple algebras.",
+ "leak": []
+}

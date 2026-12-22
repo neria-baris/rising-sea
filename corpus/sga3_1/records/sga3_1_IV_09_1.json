@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_09#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 259,
+ "term": "espace formellement homogène sous G (relativement à la topologie T)",
+ "move": "Replace existence of a solution on the nose by existence after passing to a cover.",
+ "guiding_question": "Where am I demanding that a witness exist immediately, when it would be enough for it to exist after a controlled extension?",
+ "situation": "Let G be a group scheme over a base S, acting on an S-scheme X. When the action is free, the map sending a pair (g, x) to the pair (gx, x) is an isomorphism, and principal bundles are well understood. Without freeness this breaks down. The multiplicative group over the reals acts on itself by t·x = t²x, and the points 1 and −1 are not related by any real element of G, although an étale extension supplies such an element. One wants a notion P of an action, relative to a chosen topology on S-schemes, that captures when the orbit structure is locally that of a quotient G/H, and that allows non-trivial stabilisers. The notion should hold in the principal case, should be checkable locally on X over the base, and should be equivalent to local quotient structure. What is missing is a precise formulation of P that works for the example above, together with proofs of these properties and of the equivalence.",
+ "forbidden_terms": [
+  "formally homogeneous",
+  "formellement homogène",
+  "homogeneous",
+  "homogène",
+  "homogeneous space",
+  "espace homogène",
+  "epimorphism",
+  "épimorphisme"
+ ],
+ "reference": "For a group G over S acting on an S-scheme X, and a topology T on (Sch/S) coarser than the canonical topology, X is formally homogeneous under G relative to T if the morphism G × X → X × X, (g, x) ↦ (gx, x), is an epimorphism of sheaves for T. Equivalently, for every T-scheme T′ → S and every x, y ∈ X(T′) there exist a T-covering T″ → T′ and g ∈ G(T″) with y = g·x over T″.",
+ "examples": [
+  "The multiplicative group G_m over R acting on itself by t·x = t²x, relative to the étale topology: 1 and −1 become related after the étale extension R(i).",
+  "Any G-torsor X over S with its given action, relative to the fppf topology.",
+  "The quotient G/H, with G acting by translation, for a smooth closed subgroup H of a smooth group G over a field of characteristic zero, relative to the étale topology."
+ ],
+ "nonexamples": [
+  "G_m over a field acting on the affine line by scaling: the origin is fixed and cannot be moved to a nonzero point.",
+  "The multiplicative group over R acting on itself by t·x = t²x, relative to the Zariski topology: 1 and −1 are not related over any Zariski covering.",
+  "The trivial group acting on a disjoint union of two copies of S: no covering relates points in different components."
+ ],
+ "old_notion": "Principal homogeneous space (torsor): the map (g, x) ↦ (gx, x) is an isomorphism, so the action is free and transitive.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_37#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 557,
+ "term": "morphisme de k-groupes formels",
+ "move": "Require maps to commute with the structure operations.",
+ "guiding_question": "What equation ensures a map preserves the structure?",
+ "situation": "We study groups in the category of formal varieties over a field k. Each object carries a group law, and the classical case of ordinary groups gives a model: a map between groups that respects multiplication automatically preserves the identity and inverses, so the group structure transfers without extra checking. We want to compare two such formal objects and decide which maps between them are the natural ones. A map of the underlying formal varieties need not respect the group laws, so a naive choice of maps is too weak to support the usual constructions. The missing ingredient is a notion P that selects, among maps of underlying formal varieties, exactly those compatible with the two group laws, and that can be tested algebraically on the rings of functions. The goal is to define a notion P, show that it is stable under composition and identities, and check that it recovers the expected behavior in the classical case, including examples such as multiplication by an integer.",
+ "forbidden_terms": [
+  "k-groupes formels",
+  "formal k-groups",
+  "groupes formels",
+  "formal groups",
+  "morphisme",
+  "morphism"
+ ],
+ "reference": "Let A and B be the coordinate algebras of formal k-varieties K and G, and let f: A → B be the induced map of algebras. A morphism of formal k-groups θ: K → G is a morphism of formal k-varieties compatible with the group structures, which on affine algebras means (f⊗f)∘Δ_A = Δ_B∘f, where Δ_A and Δ_B are the coproducts of the coordinate algebras (completed tensor products where needed). Equivalently, f intertwines the comultiplications of A and B.",
+ "examples": [
+  "The identity map of any formal k-group G.",
+  "The natural map from the formal completion of an algebraic group at its identity into the algebraic group, viewed as formal varieties.",
+  "The multiplication-by-n map [n]: G → G on a commutative formal group, for an integer n.",
+  "The relative Frobenius of a formal group over a field of characteristic p, mapping G to its Frobenius twist."
+ ],
+ "nonexamples": [
+  "The map x ↦ x + x² on the additive formal group: it is an automorphism of the underlying formal variety but does not respect addition, since (x+y)+(x+y)² differs from x+x²+y+y².",
+  "The constant map sending every point to a fixed nonzero point: it is a map of formal varieties but does not send the identity to the identity."
+ ],
+ "old_notion": "Plain maps of the underlying formal varieties, with no compatibility condition imposed on the group laws.",
+ "leak": []
+}

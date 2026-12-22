@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_03#2",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 26,
+ "term": "suites spectrales de Künneth",
+ "move": "Evaluate one intermediate object in two different orders and single out the two resulting comparisons whose joint collapse gives the desired formula.",
+ "guiding_question": "Is there a larger object that can be computed in two orders, one giving what I want to know and the other what I already know, and when do both computations collapse?",
+ "situation": "Let X and Y be schemes over a base S, let F and G be bounded complexes of sheaves on X and Y, and consider the external tensor product F ⊠ G on the fibre product X ×_S Y. Over a field, the cohomology of such a product is governed by a clean formula in terms of the cohomology of each factor, and this model example is well understood. Over a general base S, however, no direct formula is known. The higher direct images of F ⊠ G along the projection to S are not determined by the higher direct images of F and G alone. The goal is to express these higher direct images of the external product in terms of the higher direct images of each factor, in a way that remains valid over an arbitrary base. Each factor contributes two layers of data, and the tensor product can be organized by treating one layer first or the other. One would like a notion P attached to this organization that makes both orders of computation agree and that forces the resulting approximations to split under suitable hypotheses on the base and on the sheaves. Determine a precise notion P that accomplishes this, and explain which conditions guarantee the splitting.",
+ "forbidden_terms": [
+  "Künneth",
+  "Kunneth",
+  "Kûnneth",
+  "spectral sequence",
+  "spectral sequences",
+  "hypertor"
+ ],
+ "reference": "The Künneth spectral sequences are the two spectral sequences (a) and (b) of the global hypertor theorem (6.7.3), chosen from the six named spectral sequences in that theorem. Together they carry the Künneth-type decomposition of the global hypertor of a tensor product of complexes. Sequence (a) computes cohomology of each factor first and yields Tor of the direct images, while sequence (b) takes local Tor first and yields cohomology of the local hypertors.",
+ "examples": [
+  "The two spectral sequences of the global hypertor theorem (6.7.3) for bounded complexes of coherent sheaves on X × Y, where X and Y are varieties over a field k.",
+  "Sequence (a) of 6.7.3 for flat bounded complexes of modules over a ring A, obtained by taking cohomology of each factor first.",
+  "Sequence (b) of 6.7.3 for the same flat complexes, obtained by taking local Tor first.",
+  "The pair (a), (b) for bounded complexes on X ×_S Y with X and Y flat over S and all local Tor vanishing, where both sequences collapse to the Künneth formula."
+ ],
+ "nonexamples": [
+  "The classical universal-coefficient short exact sequence over a field or PID, which is a single short exact sequence rather than a pair of spectral sequences.",
+  "The Leray spectral sequence of the projection X ×_S Y → S for one factor alone, which involves only one factor and no tensor product.",
+  "The degree-0 comparison sequences (c) and (d) of 6.7.3, which are among the six named sequences but carry no information when the inputs are in degree 0."
+ ],
+ "old_notion": "The classical universal-coefficient short exact sequence of Künneth type, valid over a field or hereditary base, giving the cohomology of a product as a direct sum of tensor products.",
+ "leak": []
+}

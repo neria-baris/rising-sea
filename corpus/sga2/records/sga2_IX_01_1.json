@@ -1,0 +1,33 @@
+{
+ "id": "sga2_IX_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IX",
+ "page": 91,
+ "term": "F-régulier",
+ "move": "Impose the condition that turns a canonical surjection from the base object onto each graded layer into an isomorphism, so that a finiteness hypothesis on an infinite family reduces to one on a single object.",
+ "guiding_question": "My hypothesis concerns every level of an infinite filtration or iteration: what condition would make all levels isomorphic to the first, so that I only have to check one?",
+ "situation": "Let X be a scheme with structure sheaf O_X, let F be a coherent sheaf on X, and let f: X → S be a morphism to a base that may be complete. Consider a section t of O_X whose zero locus Y = V(t) is a hypersurface section of X. The sheaves F/t^{k+1}F describe the successive infinitesimal neighbourhoods of Y, and one wants to understand how the cohomology of these thickenings behaves as k grows. As a model, take F to be the structure sheaf of a smooth variety and t a local equation of a general hyperplane section, where the thickenings behave as expected. The goal is a checkable sufficient condition guaranteeing that the graded direct images are of finite type over the graded base, so that a comparison theorem applies to non-proper morphisms. For proper f this finiteness is automatic. For general f it must be assumed, and the assumption concerns every power of the ideal at once. What is missing is a notion P, attached to the pair consisting of F and t, that deduces this graded finiteness from data about F alone, so that only one level of the filtration has to be checked.",
+ "forbidden_terms": [
+  "F-régulier",
+  "F-regular",
+  "régulier",
+  "regular",
+  "monomorphism",
+  "injective"
+ ],
+ "reference": "A section t of O_X is F-regular, for a coherent sheaf F, when multiplication by t on F is injective, that is, the homothety of ratio t on F is a monomorphism. Equivalently, t is not a zero divisor on the stalks of F. This is the module-theoretic notion of a non-zero-divisor applied locally on X.",
+ "examples": [
+  "O_X on an integral scheme X, with t any nonzero section of O_X (multiplication on a domain is injective).",
+  "A locally free sheaf of rank r on an integral scheme, with t a nonzero section of O_X.",
+  "O_X on the affine line over a field k, with t = x.",
+  "A torsion-free coherent sheaf on an integral variety, with t a nonzero function."
+ ],
+ "nonexamples": [
+  "F = k[x]/(x) as a k[x]-module, with t = x, since multiplication by x is zero.",
+  "F = Z/4Z as a Z-module, with t = 2, since 2 times 2 is zero.",
+  "F = O_X/(t) itself, since multiplication by t is the zero map on it."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_II_04#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 85,
+ "term": "foncteur des homomorphismes croisés Z1_S(X, L)",
+ "move": "Translate a homomorphism condition through a split extension into an action-twisted condition.",
+ "guiding_question": "What compatibility equation appears in the kernel component of a split extension?",
+ "situation": "Let X be a group acting by automorphisms on a group L, and consider all maps from X into L. When the action is trivial and L is abelian, the classical maps of interest are those that respect the group law of X, and their structure is well understood. Here the action is nontrivial, so the naive condition is no longer natural. A simple family of examples is known: fixing an element l of L produces the map x ↦ l^{-1}(x·l), which respects the group law in an appropriately adjusted sense. The goal is to build a notion P that isolates exactly this kind of map as a functorial object over a base scheme, so that its sections can be computed, compared with the trivial-action case, and restricted along base change. What is missing is a precise definition of P whose sections form a subfunctor of the functor of all maps from X to L, with the correct behaviour under further base change.",
+ "forbidden_terms": [
+  "crossed homomorphism",
+  "homomorphismes croisés",
+  "Z1",
+  "Z¹",
+  "cocycle",
+  "1-cocycle",
+  "crossed",
+  "twisted homomorphism"
+ ],
+ "reference": "Let S be a base scheme and let X and L be S-groups, with X acting on L by group automorphisms. Z1_S(X, L) is the subfunctor of Hom_S(X, L) that assigns to each S-scheme S' the set of morphisms φ: X_{S'} → L_{S'} such that φ(x1 x2) = φ(x1)·(x1·φ(x2)) for all points x1, x2 of X over every S''-valued point with S'' → S'.",
+ "examples": [
+  "X arbitrary, L with trivial X-action and L abelian: the morphisms in P are exactly the ordinary morphisms X → L.",
+  "For any point l of L, the map x ↦ l^{-1}(x·l) satisfies the condition.",
+  "X = Z acting on L = Z by inversion: the map n ↦ a·(n mod 2) with a ∈ Z satisfies the condition for every a.",
+  "X = S (trivial group) with any L: the zero morphism is the only morphism and it satisfies the condition."
+ ],
+ "nonexamples": [
+  "X = Z acting on L = Z by inversion, with φ(n) = a·n for a ≠ 0: the condition fails at x1 = 1, x2 = 1.",
+  "X = Z/2 acting on L = Z/4 by inversion, with φ(x) = x^2 type maps: these fail the condition for generic values, since they are not compatible with the action.",
+  "A map X → L that is a morphism of schemes but not compatible with multiplication in X: fails the condition at generic pairs of points."
+ ],
+ "old_notion": "Ordinary morphisms of groups X → L, i.e. the case of trivial action.",
+ "leak": []
+}

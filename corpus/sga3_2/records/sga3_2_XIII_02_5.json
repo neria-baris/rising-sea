@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIII_02#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 202,
+ "term": "sous-groupe de Cartan universel de G",
+ "move": "Replace a construction based on a chosen auxiliary object by the tautological family over the space of all such choices.",
+ "guiding_question": "Which part of my argument depends on a choice, and can I run it once over the parameter space of all choices?",
+ "situation": "Let G be a smooth affine group scheme over a base S, with connected reductive fibres. Over a field, one studies the locus of elements of G whose centralizer has minimal dimension, and one wants to relate that locus to a space of pairs consisting of a subgroup and an element of it. The model case is GL_n: the tori of GL_n are parametrized by unordered decompositions of the space into n lines, so each torus varies in a family over the variety of such decompositions. The goal is to show that, over an arbitrary base, the locus of elements with minimal-dimensional centralizer is open, and that it is the largest open subset over which the projection from pairs to elements is an isomorphism. The obstacle is that the natural pair-space depends on a chosen subgroup. Over a general base or a non-closed field there may be no such subgroup, or none conjugate to all the others without further localization. What is missing is a notion P that would let the construction be run once over the parameter space of all choices, rather than for one chosen subgroup.",
+ "forbidden_terms": [
+  "universal Cartan subgroup",
+  "sous-groupe de Cartan universel",
+  "Cartan subgroup scheme",
+  "Cartan subgroup",
+  "universal Cartan",
+  "Cartan"
+ ],
+ "reference": "The universal Cartan subgroup X of G is the closed sub-group-scheme of G_C over the moduli scheme C of Cartan subgroups of G, whose S'-points are pairs (C, g) with C a Cartan subgroup of G_S' and g a section of C. Its fibre over each point of C is the corresponding Cartan subgroup.",
+ "examples": [
+  "GL_n over a field k: the family over the variety of decompositions of k^n into n lines, whose fibre at a decomposition is the diagonal torus for that decomposition.",
+  "G = G_m over any base S: the moduli of Cartan subgroups is a point, and X is G_m itself.",
+  "The trivial group over S: the moduli is S, and X is the trivial group scheme over S.",
+  "PGL_2 over a field k: the family over the moduli of its maximal tori, with fibre at each torus equal to that torus."
+ ],
+ "nonexamples": [
+  "The centre G_m of GL_2 (scalar matrices), a torus of dimension 1, which is smaller than the rank 2 of GL_2 and so is not maximal.",
+  "The upper-triangular Borel subgroup B of GL_2, which is not a torus at all.",
+  "A single fixed torus T in G over a field, regarded as a constant family, when the Cartan subgroups over the base are not all conjugate to T."
+ ],
+ "old_notion": "A chosen maximal torus fixed in advance over a field, with no family over the moduli of such tori.",
+ "leak": []
+}

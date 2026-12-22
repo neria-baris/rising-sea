@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_36#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 550,
+ "term": "famille surjective topologiquement plate",
+ "move": "Combine local maps into one map and impose the desired properties on it.",
+ "guiding_question": "Can a family be tested by combining its members into one map?",
+ "situation": "We work with formal varieties over a field k and want to build a topology on them that supports descent. In classical scheme theory, descent works well for collections of maps into a base whose members jointly reach every point of that base, so the base can be reassembled from pieces. The difficulty is that a single local map may miss points, and checking each member separately does not guarantee that data can be glued. We wish to find a notion P that can be checked on an entire collection of maps at once, so that the collection behaves like a single map into the base. A natural approach is to combine the members into one map from the disjoint union of their sources to the base and then test a property of that combined map. What is missing is a precise form of notion P for families of morphisms, one that is preserved under this combination and that yields a pretopology on formal varieties.",
+ "forbidden_terms": [
+  "famille surjective topologiquement plate",
+  "surjective topologically flat family",
+  "topologically flat",
+  "topologiquement plate",
+  "faithfully flat",
+  "flat",
+  "surjective"
+ ],
+ "reference": "A family of morphisms f_i: X_i → X in the category of formal varieties over k is surjective and topologically flat if the induced morphism from the disjoint union ⊔X_i → X is surjective and topologically flat, in Grothendieck's sense for topological flatness. Equivalently, each f_i is topologically flat and every point of X lies in the image of some X_i.",
+ "examples": [
+  "The identity morphism X → X, viewed as a one-member family, for any formal variety X.",
+  "An open cover of a formal variety X by open formal subvarieties, each with its open immersion.",
+  "The one-member family Spec L → Spec K for a finite field extension L/K.",
+  "The one-member family Spec k[x] → Spec k."
+ ],
+ "nonexamples": [
+  "The single open immersion of a proper open subset U ⊊ X: topologically flat, but it misses points of X.",
+  "The family {Z → A^1, U → A^1} with Z the origin and U the complement: jointly surjective, but the map from Z is not topologically flat.",
+  "The single closed immersion of a closed point into the affine line: neither surjective nor topologically flat."
+ ],
+ "old_notion": "",
+ "leak": []
+}

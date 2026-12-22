@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_I_01#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 13,
+ "term": "catégorie C/S (objets au-dessus de S)",
+ "move": "Add a fixed target to objects and require maps to respect it.",
+ "guiding_question": "How can a theory be relativized to a chosen base?",
+ "situation": "Consider a category of geometric objects in which one wants to develop constructions such as fibre products, presheaves, and moduli problems uniformly for every choice of a fixed reference object S. Ordinary constructions in the ambient category forget which morphisms respect the chosen reference, so a morphism between two objects may silently pass between different references. One would like a setting where each construction is carried out once and then specialized to any reference, with the reference kept in view throughout. The model case is the familiar one in which geometric objects are considered together with a fixed reference, and everything is required to respect it. Known results show that presheaves on such a setting coincide with presheaves attached to the represented reference, which suggests the right framework. What is missing is a notion P that keeps track of the reference attached to each object and of which morphisms are compatible with it, so that the uniform theory can be stated and the identification can be proved.",
+ "forbidden_terms": [
+  "C/S",
+  "catégorie C/S",
+  "objets au-dessus de S",
+  "au-dessus de S",
+  "slice category",
+  "over S",
+  "structural arrow",
+  "relative category"
+ ],
+ "reference": "Given a category C and an object S of C, the category C/S has as objects the morphisms f: T -> S of C. A morphism from f: T -> S to f': T' -> S is a morphism u: T -> T' of C with f = f' ∘ u, so the set Hom(f, f') consists of those u for which the triangle formed with the structural arrows commutes.",
+ "examples": [
+  "Schemes T with structure morphism T -> Spec k, for C the category of schemes and S = Spec k: the k-schemes.",
+  "Continuous maps T -> X into a fixed topological space X, for C the category of topological spaces and S = X.",
+  "Functions T -> {0,1} for C the category of sets and S = {0,1}: the two-coloured sets.",
+  "The identity morphism of S, viewed as an object id_S: S -> S, which is the terminal object of C/S."
+ ],
+ "nonexamples": [
+  "The object S\\C of arrows S -> T leaving the fixed object, which is the coslice and not the category of arrows into S.",
+  "The ambient category C itself, where objects are not paired with any arrow to S and the reference is forgotten.",
+  "The arrow category of C, whose morphisms are arbitrary commutative squares and need not commute with the arrows to S."
+ ],
+ "old_notion": "The ambient category C, in which the reference S is forgotten and morphisms need not preserve it.",
+ "leak": []
+}

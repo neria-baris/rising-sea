@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_21#6",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 171,
+ "term": "famille universellement schématiquement dominante relativement à S",
+ "move": "Require structural detection after every parameter change and transfer fibrewise criteria for detection.",
+ "guiding_question": "When is a family that determines all structural information guaranteed to retain this property on every changed parameter space?",
+ "situation": "Let S be a base scheme and let X be an S-scheme carrying a family of S-morphisms from further S-schemes. A model case is a dense open subscheme U of an integral variety X over a field k, regarded as a family consisting of the single open immersion U -> X. Passing to any field extension K of k keeps U dense in the extended variety, so this structure survives extension of the ground field. Plain density of the open, however, gives no control over specializations. Take X = Spec k[t] over itself, with U = D(t). The open U is dense overall, yet its fibre over the point t = 0 is empty, so a single special fibre can lose the whole open. The goal is to build a notion P, defined on families of morphisms with the structure sheaves of the sources in view, that persists under arbitrary changes of the base S. The same notion should yield a criterion checkable one fibre at a time, valid for locally noetherian X and for sources flat over S. What is missing is the right notion P, together with its fibrewise criterion and its application to opens in flat finitely presented families.",
+ "forbidden_terms": [
+  "universellement schématiquement dominante",
+  "schématiquement dominante",
+  "universally schematically dominant",
+  "schematically dominant",
+  "schematic dominance",
+  "dominant",
+  "dominance"
+ ],
+ "reference": "A family of S-morphisms x_λ : X_λ -> X is schematically dominant if the canonical map O_X -> ∏_λ f_λ* O_{X_λ} is injective. It is universally schematically dominant relative to S if, for every base change S' -> S, the base-changed family (over X' = X ×_S S') is schematically dominant.",
+ "examples": [
+  "The identity morphism X -> X of any S-scheme X, as a one-member family.",
+  "A dense open U in an integral k-variety X, as the family {U -> X}, under any extension of the field k.",
+  "An isomorphism X' -> X of S-schemes, as a one-member family."
+ ],
+ "nonexamples": [
+  "D(t) = Spec k[t,1/t] -> Spec k[t], viewed over S = Spec k[t]: injective on structure sheaves, but base change to t = 0 gives the empty scheme.",
+  "A closed immersion Z -> X, with Z a proper nowhere dense closed subscheme of an integral k-variety X: the kernel of O_X -> O_Z is nonzero.",
+  "Spec K -> Spec R for a discrete valuation ring R with fraction field K, over S = Spec R: base change to the residue field gives the empty scheme."
+ ],
+ "old_notion": "Plain schematic dominance of the family relative to S, which is not required to survive changes of base.",
+ "leak": []
+}

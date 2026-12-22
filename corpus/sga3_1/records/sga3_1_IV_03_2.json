@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_03#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 205,
+ "term": "relation d'équivalence (M)-effective",
+ "move": "Constrain a universal quotient by a property of its quotient map.",
+ "guiding_question": "Which extra property must the quotient map retain?",
+ "situation": "Let X be a scheme and let R be a relation on X that is reflexive, symmetric and transitive, so it splits X into classes. One would like an object whose points are these classes, so that data on X constant along R can descend to it. In the model case, a faithfully flat surjection from X onto a scheme Y identifies Y with the classes of the fibre product X times_Y X, and descent along it works. The open problem is to determine, for a fixed class M of morphisms with good stability under base change and composition, which relations R admit such an object whose canonical map from X lies in M. Existing results handle relations that are well behaved in a naive sense, but they do not guarantee that the canonical map has the required geometric property. What is missing is a notion P, stated in terms of the canonical map and the relation, that singles out exactly those relations for which descent in class M goes through and that is preserved under base change.",
+ "forbidden_terms": [
+  "(M)-effective",
+  "M-effective",
+  "effective",
+  "effectif",
+  "effective equivalence relation",
+  "relation d'équivalence (M)-effective"
+ ],
+ "reference": "An equivalence relation R on X is (M)-effective if R is effective, meaning R is the kernel pair of some morphism X → X/R that is a quotient of X by R, and the canonical morphism X → X/R belongs to the class M. Both conditions must hold: effectiveness alone does not force the canonical morphism into M.",
+ "examples": [
+  "R = X ×_Y X for a faithfully flat, quasi-compact morphism X → Y, with M the faithfully flat morphisms; then X/R = Y and the canonical map is X → Y, which is faithfully flat.",
+  "R = the diagonal of X, with X/R = X and canonical map the identity, which lies in any class M containing isomorphisms.",
+  "R = X ×_Y X for a finite étale covering X → Y, with M the étale morphisms; the canonical map X → Y is finite étale.",
+  "R the orbit relation of a free action of a finite group G on an affine scheme X, with M the finite étale morphisms; the canonical map X → X/G is finite étale."
+ ],
+ "nonexamples": [
+  "R = X ×_Y X for the finite flat map x ↦ x² from the affine line to itself, with M the étale morphisms: R is effective, but the canonical map is not étale.",
+  "An equivalence relation on the affine line that identifies a single pair of points without being the kernel pair of any morphism; it is not effective, so the condition on the canonical map is never reached."
+ ],
+ "old_notion": "Effective equivalence relations: R is the kernel pair of its quotient, with no condition on the canonical morphism X → X/R.",
+ "leak": []
+}

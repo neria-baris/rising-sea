@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_35#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 538,
+ "term": "X/S",
+ "move": "Replace an object by the local completions detected by a chosen family of probes.",
+ "guiding_question": "What completion retains exactly the information seen by finite probes?",
+ "situation": "Let S be a scheme and let X be an S-scheme of finite type. Over the field k determined by S, the scheme X has points whose residue fields are too large relative to the base, and these points, together with the local data around them, are invisible to tests that probe X with schemes of finite length over k. Work on the closed points is well understood, since their finite-length neighborhoods are concrete and controllable. The aim is to build a notion P attached to X that retains exactly the information visible to finite-length probes, so that maps from finite-length test schemes into the new object agree with maps into X on those probes. No such construction is currently available that also respects finite limits. The missing piece is a rule for selecting which points of X to keep, together with an operation on the local rings at those points that discards the rest while preserving the behavior of finite-length probes. Describe a notion P that accomplishes this, and check that it agrees with X on the relevant test functors.",
+ "forbidden_terms": [
+  "X/S",
+  "formal variety",
+  "variété formelle",
+  "formal",
+  "completion",
+  "complété",
+  "completed local ring"
+ ],
+ "reference": "For an S-scheme X with k = A(S), X/S is the formal k-variety whose underlying points are the points x of X with [κ(x) : κ(s)] finite, where s is the image of x in S. Its local ring at such a point is the completion of O_{X,x} for the linear topology given by ideals I with O_{X,x}/I of finite length.",
+ "examples": [
+  "Spec k with S = Spec k: the single point has residue field k, so its local ring is already complete.",
+  "Spec F_p[t] over S = Spec F_p: every closed point has finite residue degree, while the generic point does not qualify.",
+  "Spec k[t]/(t^2) over S = Spec k: one point with residue field k, and its local ring is nilpotent-complete.",
+  "Spec F_p[t, t^{-1}] over S = Spec F_p: the closed points of the torus have finite residue fields and are kept."
+ ],
+ "nonexamples": [
+  "Spec F_p(t) over S = Spec F_p: the only point has residue field F_p(t), infinite over F_p, so no point qualifies.",
+  "Spec of the algebraic closure of F_p over S = Spec F_p: the single point has an infinite algebraic residue extension, so it is excluded."
+ ],
+ "old_notion": "The scheme X itself, which retains points whose residue fields are infinite over the base.",
+ "leak": []
+}

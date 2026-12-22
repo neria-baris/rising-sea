@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXIV_02#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 231,
+ "term": "quasi-déployable (S-groupe réductif)",
+ "move": "Require a Killing couple and a nonvanishing section over the Dynkin scheme.",
+ "guiding_question": "What structure can descend even when individual labels cannot?",
+ "situation": "Let S be a base scheme and G a reductive group scheme over S. Over a field, the structure of a reductive group is well understood when it has a Borel subgroup defined over the base field: a maximal torus sits inside that Borel, and the root datum can be read off from it. Consider the model case of a semisimple group over a field that admits a Borel subgroup defined over that field, so that every simple root is individually rational. The goal is to build a framework over a general base S that captures this property even when the simple roots are permuted by the Galois action and no individual simple root can be identified globally. Over semi-local bases the Picard group vanishes, which suggests the relevant data should be localized rather than made global. What one is trying to build is a notion P: a condition on G over S that holds in the model case, survives the permutation of simple roots, and can be checked without splitting G. What is missing is an intrinsic formulation of P that does not require labeling individual simple roots or choosing a global identification of root groups.",
+ "forbidden_terms": [
+  "quasi-déployable",
+  "quasi-deployable",
+  "quasi-split",
+  "quasi-pinning",
+  "quasi-épinglage",
+  "S-reductive",
+  "pinning",
+  "épinglage"
+ ],
+ "reference": "A reductive group G over a base scheme S is quasi-split (quasi-déployable) if it admits a quasi-pinning. A quasi-pinning consists of a Borel subgroup B of G and a maximal torus T contained in B, together with isomorphisms of the root groups attached to the simple roots with G_a, defined over an fppf cover of S. These isomorphisms are required to be compatible with the action of automorphisms of the root datum that permute the simple roots, rather than fixing each simple root individually.",
+ "examples": [
+  "GL_n over any base scheme S, with the standard upper triangular Borel and its simple root isomorphisms (the split case).",
+  "The special unitary group SU_3 attached to a quadratic étale extension of a field and a Hermitian form of Witt index 1.",
+  "SO(q) for a quadratic form q of dimension 2n over a field whose Witt index is n-1 and whose discriminant is nontrivial (an outer form of type D_n).",
+  "Sp_{2n} over a Dedekind domain, which is split and hence quasi-split."
+ ],
+ "nonexamples": [
+  "SL_1(D) for a quaternion division algebra D over a field, an anisotropic inner form with no Borel subgroup defined over the base.",
+  "SO(q) for an anisotropic quadratic form q of dimension 4 over a field, which has no proper parabolic defined over the base."
+ ],
+ "old_notion": "Split reductive group: a group that admits a pinning (Borel, torus, and a root-group isomorphism for every simple root) defined over S.",
+ "leak": []
+}

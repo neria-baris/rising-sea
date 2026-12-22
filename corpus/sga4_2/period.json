@@ -1,0 +1,352 @@
+{
+ "dates": [
+  {
+   "item": "Seminar: SGA 4 (Séminaire de Géométrie Algébrique du Bois-Marie), held at IHES in 1963–1964. Exposés V–VIII grew out of Grothendieck's talks of that year. The étale part (VII–VIII) builds on M. Artin's Harvard notes 'Grothendieck topologies' (spring 1962).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Authorship within Tome 2: V (cohomology in topoi) by A. Grothendieck. V §7 (Čech cohomology, hypercoverings) is generally credited to Verdier's hypercovering theorem. V §8 (local inductive limits) by P. Deligne. Vbis (cohomological descent) by B. Saint-Donat. VI (finiteness conditions, fibred topoi, limits) by A. Grothendieck, with the appendix VI §9 on existence of points due to Deligne. VII–VIII (étale site, fibre functors, strictly local rings) by A. Grothendieck.",
+   "source": "cited (title page, table of contents) + period knowledge for the finer attributions"
+  },
+  {
+   "item": "Circulated as IHES mimeographed notes in 1963–64. Revised and expanded for publication by 1969–1971: Vbis cites Blum–Herrera (Inventiones 1969), Segal (IHES 34, 1968), Sullivan's MIT notes (1970) and Deligne's Hodge III as a preprint, so it was written circa 1969–71. VI cites EGA I 2nd edition (1971) and Giraud's non-abelian cohomology.",
+   "source": "cited (bibliographies) + period knowledge"
+  },
+  {
+   "item": "Publication: Springer Lecture Notes in Mathematics 270 (Tome 2), 1972. Tome 1 is LNM 269 (1972) and Tome 3 is LNM 305 (1973).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The version string '71766d9 2024-07-30' refers to the modern community retypesetting (LaTeX transcription) of SGA 4, not to the original text.",
+   "source": "cited (title page)"
+  }
+ ],
+ "available": [
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957). Provides abelian categories, AB5 with a generator implies enough injectives, derived functors, spectral sequences of composite functors and δ-functors. This is the basis of V §0 and of defining H^q and R^q u_* on any topos.",
+   "source": "cited"
+  },
+  {
+   "item": "Cartan–Eilenberg, 'Homological Algebra' (1956): derived functors, flatness, Ext, spectral sequences of double complexes.",
+   "source": "cited"
+  },
+  {
+   "item": "Godement, 'Théorie des faisceaux' (1958; 1964 ed.): canonical flasque resolution, Leray spectral sequence of a covering (open, or closed and locally finite), Čech cohomology. Vbis starts from Godement II 5.2.4 and 5.4.1.",
+   "source": "cited"
+  },
+  {
+   "item": "Séminaire Cartan, esp. 1950–51 (sheaf theory, Cartan–Leray spectral sequence for coverings and Galois coverings). This is the model for V §3 and V §5.",
+   "source": "cited (ref. [16] in V) + period knowledge"
+  },
+  {
+   "item": "Leray's sheaves and spectral sequences (1945–50).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956): Čech methods for coherent cohomology, comparison algebraic/analytic.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958): isotriviality, i.e. local triviality only after finite étale base change. This is the seed of the étale topology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Galois theory of infinite extensions and Galois cohomology (Krull; Tate; Serre, 'Cohomologie galoisienne', LNM 5, 1964). Underlies VIII §2: sheaves on Spec k are continuous G_k-sets and étale cohomology of Spec k is Galois cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 1 (1960–61), esp. Exposé VI (fibred categories) and the étale fundamental group/Galois categories. Gives the model for VI §6–8 and for VII's étale coverings.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I (2nd ed. 1971) and EGA IV (1964–67). Used for: quasi-compact/quasi-separated morphisms (VI §1–2); limits of schemes and Noetherian approximation (EGA IV §8, used in VII §5); henselian and strictly henselian rings, strict henselization and universal homeomorphisms (EGA IV §18, used in VIII §1, §4).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 3, Exposé IV §6.3 (Demazure): topologies on categories of schemes, fpqc/fppf descent, sheaf-theoretic properties of representable functors.",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, 'Méthode de la descente' (Mém. SMF 2, 1964): descent data for fibred categories over a site. Used for the descent of étale sheaves in VIII §9 and for fibred topoi in VI.",
+   "source": "cited"
+  },
+  {
+   "item": "Giraud, 'Cohomologie non abélienne' (1971): torsors, gerbes, liens, H^1 and H^2 non-commutative. Invoked for limit theorems on H^1 of non-abelian sheaves (VII 5.14).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4 Tome 1 (Exposés I–IV): universes, presheaves, sites, the comparison lemma, topoi, morphisms of topoi, points, gluing (recollement), induced topoi E/X.",
+   "source": "period knowledge (same work; constantly referenced internally)"
+  },
+  {
+   "item": "Gabriel–Popescu theorem (CRAS 1964): a Grothendieck abelian category is a localization of a module category.",
+   "source": "cited"
+  },
+  {
+   "item": "Gabriel–Zisman, 'Calculus of fractions and homotopy theory' (Ergebnisse 35, 1967): simplicial sets, localization of categories. Used for hypercoverings and cohomological descent.",
+   "source": "cited"
+  },
+  {
+   "item": "Verdier, 'Catégories dérivées, état 0' (IHES 1963) and Hartshorne, 'Residues and Duality' (LNM 20, 1966): derived categories, the triangulated formalism and total derived functors Rf_*. This is the language of Vbis.",
+   "source": "cited"
+  },
+  {
+   "item": "Illusie, SGA 6 Exposé I: perfect complexes, finiteness conditions in the derived category.",
+   "source": "cited"
+  },
+  {
+   "item": "Simplicial methods and classifying spaces: Segal, 'Classifying spaces and spectral sequences' (IHES 34, 1968); Kan, Dold–Kan correspondence.",
+   "source": "cited (Segal) + period knowledge (Kan, Dold–Kan)"
+  },
+  {
+   "item": "Artin–Mazur, 'Étale homotopy' (LNM 100, 1969): hypercoverings as a pro-homotopy type.",
+   "source": "cited"
+  },
+  {
+   "item": "Sullivan, 'Geometric topology I' (MIT notes 1970): profinite completion, étale homotopy applications.",
+   "source": "cited"
+  },
+  {
+   "item": "Lubkin, 'On a conjecture of André Weil' (Amer. J. Math. 89, 1967): a Čech-type p-adic cohomology. This is the context for Čech versus derived-functor cohomology (V §7).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'On the de Rham cohomology of algebraic varieties' (IHES 29, 1966): algebraic de Rham cohomology via embeddings and Čech methods. Motivates cohomological descent for de Rham-type complexes.",
+   "source": "cited"
+  },
+  {
+   "item": "Blum–Herrera, 'De Rham cohomology of an analytic space' (Invent. Math. 7, 1969) and Deligne, 'Théorie de Hodge II/III' (IHES 40, 1971; 44, 1974). They use simplicial resolutions and proper hypercoverings, a principal application of Vbis.",
+   "source": "cited"
+  },
+  {
+   "item": "Hironaka's resolution of singularities (1964). This is what makes proper hypercoverings by smooth schemes exist in characteristic 0, used in Deligne's Hodge III via Vbis.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Henselian local rings (Azumaya 1951; Nagata, 'Local rings', 1962) and henselization.",
+   "source": "period knowledge (EGA IV §18 cited)"
+  },
+  {
+   "item": "Zariski's main theorem (EGA III 4.4, EGA IV 8.12, 18.12). Used for the structure of quasi-finite and étale morphisms and the local description of étale neighborhoods.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Artin's Harvard seminar 'Grothendieck topologies' (1962): first systematic treatment of the étale topology, including cd of curves.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Continuity theorems for cohomology of limits in topology: Čech / Alexander–Spanier cohomology of an inverse limit of compacta equals the colimit (Eilenberg–Steenrod). This is the model for VI §8 and VII §5.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "The Weil conjectures (1949): the need for a Weil cohomology, ℓ-adic, in characteristic p with a Lefschetz trace formula. The étale topos and its cohomology (VII–VIII) are the vehicle.",
+   "source": "period knowledge (Lubkin's paper on a conjecture of Weil is cited)"
+  },
+  {
+   "item": "Making cohomology work for arbitrary topoi rather than spaces. The goal is one formalism (H^q, R^q f_*, Ext, supports, Čech and Cartan–Leray spectral sequences) usable for the étale, fppf, crystalline and other topologies alike (V).",
+   "source": "cited (structure of V) + period knowledge"
+  },
+  {
+   "item": "Computing stalks of R^q f_*. Stalks at geometric points must be expressed as cohomology of the strict henselization (VIII §4–5). This is the prerequisite for proper and smooth base change (SGA 4 XII, XVI) and for cd and finiteness theorems.",
+   "source": "cited (VIII table of contents) + period knowledge"
+  },
+  {
+   "item": "Reduction to the Noetherian / finite-type case by passage to the limit (EGA IV §8). This requires knowing when H^i commutes with filtered colimits of sheaves and with projective limits of schemes (VI §5, §8; VII §3, §5). The text explicitly aligns with EGA IV references.",
+   "source": "cited"
+  },
+  {
+   "item": "Topological invariance: étale cohomology should not see nilpotents or radicial (universally homeomorphic) maps (VIII §1), as needed for comparison with topology and for reductions to reduced or perfect situations.",
+   "source": "cited (VIII §1 title) + period knowledge"
+  },
+  {
+   "item": "Comparison with classical cohomology over ℂ (Artin comparison theorem, SGA 4 XVI) and the Riemann existence theorem (SGA 1 XII). These require the étale site to behave like small open sets.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cohomological descent for non-open coverings, i.e. proper surjective maps and hypercoverings. Wanted for de Rham and Hodge theory of singular varieties (Grothendieck IHES 29, Blum–Herrera, Deligne Hodge III) and for étale homotopy (Artin–Mazur). This drives Vbis.",
+   "source": "cited"
+  },
+  {
+   "item": "Comparing Čech and derived-functor cohomology. Čech cohomology is computable but fails in general beyond H^1; Verdier's hypercoverings repair this (V §7). Lubkin's approach also motivates this.",
+   "source": "cited"
+  },
+  {
+   "item": "Non-abelian cohomology (torsors, gerbes) in limit theorems and descent (VII 5.14, Giraud).",
+   "source": "cited"
+  },
+  {
+   "item": "The Brauer group of schemes (Grothendieck's 'Le groupe de Brauer', 1966–68) and Galois cohomology of fields: concrete demands for étale H^1, H^2 and their behaviour under limits.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topological space ↔ topos. Open coverings become covering families of a site. Points become fibre functors / geometric points. Stalks become fibre functors at geometric points (VIII §3). Sheaves are the space.",
+   "source": "cited (structure of V–VIII) + period knowledge"
+  },
+  {
+   "item": "Small open neighbourhood ↔ étale neighbourhood; germ ↔ local ring. A henselian local ring is a 'sufficiently small neighbourhood'. A strictly henselian ring is a 'simply connected small neighbourhood' of a geometric point. Hence stalk = cohomology of Spec of the strict henselization (VIII §4).",
+   "source": "period knowledge (made precise in VIII)"
+  },
+  {
+   "item": "Galois covering ↔ étale covering, and Galois group ↔ fundamental group (SGA 1). Spec of a field is a 'point with a fundamental group': its étale topos is BG_k (VIII §2).",
+   "source": "cited (SGA 1) + period knowledge"
+  },
+  {
+   "item": "Compact ↔ quasi-compact, and Hausdorff-like separation ↔ quasi-separated; compact objects ↔ objects whose Hom commutes with filtered colimits. This guides VI's notion of coherent objects and topoi and the commutation of H^i with filtered colimits (VI §5).",
+   "source": "cited (VI) + period knowledge"
+  },
+  {
+   "item": "Continuity of Čech cohomology for inverse limits of compacta ↔ cohomology of a projective limit of schemes (VII §5) and of a limit of fibred topoi (VI §8).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Covering ↔ simplicial nerve: the Čech nerve of a covering is a simplicial space X_• (Vbis 2.1). Hypercoverings generalize nerves as Kan-type 'resolutions' of the point. This is analogous to simplicial resolutions in homotopy theory (Kan, Segal, Artin–Mazur).",
+   "source": "cited"
+  },
+  {
+   "item": "Open coverings and closed locally finite coverings in topology (Mayer–Vietoris, Leray spectral sequence) ↔ étale coverings and proper surjective maps in algebraic geometry. Cohomological descent unifies both (Vbis Introduction).",
+   "source": "cited"
+  },
+  {
+   "item": "Number fields ↔ function fields, and arithmetic ↔ geometric: Galois cohomology of fields as étale cohomology of Spec k, and Spec of a ring of integers as a 'curve'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Groups ↔ classifying spaces ↔ classifying topoi BG; torsors ↔ principal bundles (H^1 non-abelian).",
+   "source": "cited (Giraud, Segal) + period knowledge"
+  },
+  {
+   "item": "Homological algebra of modules ↔ abelian sheaves on a topos (flatness, Ext, Tor in V §0–1, §6), modelled on Cartan–Eilenberg and Tôhoku.",
+   "source": "cited"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Higher topoi and hyperdescent (Joyal 1984; Jardine 1987; Dugger–Hollander–Isaksen 2004; Lurie, HTT 2009).",
+   "appeared": "1984–2009",
+   "reveals": "Verdier's hypercovering theorem says derived-functor cohomology satisfies descent along hypercoverings, not just Čech nerves. In ∞-topos terms, Čech descent is the sheaf condition while hyperdescent is hypercompleteness. The original definitions work because truncated (bounded below) abelian cohomology cannot tell the two apart. Tool: when defining cohomology on a new site, decide whether you want the ∞-topos or its hypercompletion, and test the sheaf condition on simplicial resolutions."
+  },
+  {
+   "item": "Cohomological descent as an ∞-categorical limit: D(X) ≃ lim_{Δ} D(X_n) for suitable augmented simplicial objects (Deligne Hodge III; Conrad's notes; Lurie HA/SAG; Liu–Zheng).",
+   "appeared": "1974–2017",
+   "reveals": "Saint-Donat's spectral-sequence criteria are shadows of descent for the stable ∞-category of sheaves. Tool: define a cohomology theory by its value on a basis of 'nice' objects plus descent along a topology generated by the morphisms you want to be coverings."
+  },
+  {
+   "item": "h-, cdh-, v- and arc-topologies (Voevodsky 1996; Suslin–Voevodsky; Bhatt–Scholze 2017; Bhatt–Mathew 2021).",
+   "appeared": "1996–2021",
+   "reveals": "The proper surjective descent of Vbis is exactly descent for the h-topology (étale cohomology with torsion coefficients is an h-sheaf, even a v- and arc-sheaf). Tool: enlarge the topology until all 'cohomologically invisible' morphisms are coverings. Resolution of singularities or alterations then reduce to smooth objects."
+  },
+  {
+   "item": "Coherent topoi and logic: Deligne's completeness theorem (VI §9), Makkai–Reyes (1977), classifying topoi of coherent theories, Lurie's ultracategories (2018).",
+   "appeared": "1977–2018",
+   "reveals": "VI's coherence conditions are exactly the topos-theoretic form of finitary first-order (coherent) logic. Enough points is Gödel completeness, and coherent objects are the compact ones. This explains why coherence is the right hypothesis for commuting H^i with filtered colimits and for limits of topoi. Tool: identify the finitary 'theory' a topos classifies to predict finiteness properties."
+  },
+  {
+   "item": "Spectral spaces (Hochster 1969) and the topos-theoretic Stone duality for coherent spaces.",
+   "appeared": "1969",
+   "reveals": "Coherent topological spaces are exactly the spaces underlying qcqs schemes, and limits of them stay coherent. This explains why the qcqs + affine-transition hypotheses of VII 5.11 are natural."
+  },
+  {
+   "item": "Hakim, 'Topos annelés et schémas relatifs' (1972), and Lurie, DAG V 'Structured spaces' (2009).",
+   "appeared": "1972–2009",
+   "reveals": "The étale topos of X classifies strictly henselian local X-algebras. The points are geometric points with stalk the strict henselization, which explains VIII §3–4 conceptually. Tool: choose a topology by specifying which local objects should be its points (local, henselian, strictly henselian ...)."
+  },
+  {
+   "item": "Pro-étale topology and condensed mathematics (Bhatt–Scholze 2015; Clausen–Scholze 2019–).",
+   "appeared": "2015–",
+   "reveals": "Strictly henselian local rings and limits of étale neighbourhoods become actual objects: w-local, w-contractible affines. Limit arguments (VI §8, VII §5) are built into the site, and the topos is replete. Tool: when stalk or limit arguments recur, enlarge the site by pro-objects so limits become coverings and enough projective objects exist."
+  },
+  {
+   "item": "Topological invariance in derived and spectral algebraic geometry (Lurie, SAG; Toën–Vezzosi HAG II).",
+   "appeared": "2004–2018",
+   "reveals": "VIII §1 generalizes: the étale ∞-topos of a derived scheme equals that of its classical truncation, and is invariant under universal homeomorphisms (e.g. perfection). Hence étale data is 'topological' and insensitive to nilpotent or derived structure. Tool: put structure that étale cohomology cannot see into the structure sheaf, not the topos."
+  },
+  {
+   "item": "Limits of ∞-topoi and fibred topoi (Lurie HTT §6.3; Moerdijk's classifying topoi of groupoids; simplicial topoi).",
+   "appeared": "1990s–2009",
+   "reveals": "VI §6–8 (inductive and projective limits of fibred topoi) are instances of limits in the (∞,2)-category of topoi. The total topos of a fibred site is an oplax colimit. Tool: build topoi of stacks, simplicial schemes and diagrams as (op)lax limits of topoi."
+  },
+  {
+   "item": "Topoi of algebraic stacks: lisse-étale (Laumon–Moret-Bailly 2000; Olsson 2007; Laszlo–Olsson 2008).",
+   "appeared": "2000–2008",
+   "reveals": "The cohomological descent of Vbis along smooth atlases is the definition of cohomology of stacks. The failure of functoriality of the lisse-étale topos shows why one needs the ∞-categorical descent version, not just topos morphisms."
+  },
+  {
+   "item": "Six-functor formalisms (Liu–Zheng 2012–17; Mann 2022; Scholze's lectures 2022).",
+   "appeared": "2012–2022",
+   "reveals": "Local Ext and cohomology with supports (V §6, VIII §6) are pieces of a six-functor formalism. Supports correspond to f_!/j_! and i^!. Tool: specify the class of morphisms with an exceptional pushforward and extend by descent."
+  },
+  {
+   "item": "Approximation and continuity results (Thomason–Trobaugh absolute Noetherian approximation 1990; Gabber's affine analogue of proper base change 1994; Fujiwara–Gabber; Stacks Project).",
+   "appeared": "1990–",
+   "reveals": "This sharpens VII §5: every qcqs scheme is a limit of finite-type ℤ-schemes with affine transitions, so the qcqs hypotheses suffice. Henselian pairs behave like strictly local rings for cohomology. Tool: Noetherian approximation plus continuity of cohomology reduces many statements to finite type."
+  },
+  {
+   "item": "Étale homotopy and profinite shapes (Artin–Mazur 1969; Friedlander 1982; Hoyois 2018; Barwick–Glasman–Haine 'exodromy' 2018–).",
+   "appeared": "1969–2020s",
+   "reveals": "Hypercoverings define the shape of a topos. Constructible sheaves correspond to representations of a stratified profinite homotopy type. Specialization maps of fibre functors (VIII §7) are exit paths, which explains VIII §7 geometrically."
+  },
+  {
+   "item": "Motivic viewpoint (Voevodsky, Morel–Voevodsky 1999; Ayoub; Cisinski–Déglise).",
+   "appeared": "1990s–2010s",
+   "reveals": "The topos-theoretic machinery of V–VI (sites, hypercovers, descent) becomes the foundation of motivic homotopy theory via Nisnevich/étale localization of simplicial presheaves. Grothendieck's choice to work in general topoi makes the definitions portable to these new topologies."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku Math. J. 1957).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, FGA Bourbaki talks on descent ('Technique de descente et théorèmes d'existence', 1959–62).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA I (1960; 2nd ed. 1971) and EGA IV (1964–67), Grothendieck–Dieudonné.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1 (1960–61), 'Revêtements étales et groupe fondamental', esp. Exp. VI (fibred categories).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 2 (1962): local cohomology and cohomology with supports.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 3 (1962–64), Demazure–Grothendieck, esp. Exp. IV (topologies and descent).",
+   "source": "cited"
+  },
+  {
+   "item": "M. Artin, 'Grothendieck topologies' (Harvard notes, 1962).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Giraud, 'Méthode de la descente' (Mém. SMF 2, 1964) and 'Cohomologie non abélienne' (1971).",
+   "source": "cited"
+  },
+  {
+   "item": "Verdier, 'Catégories dérivées, état 0' (1963) and his thesis on derived categories.",
+   "source": "cited"
+  },
+  {
+   "item": "Hartshorne, 'Residues and Duality' (LNM 20, 1966), from Grothendieck's ideas.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'On the de Rham cohomology of algebraic varieties' (IHES 29, 1966).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 4 Tome 1 (Exposés I–IV): universes, sites, topoi, morphisms and points of topoi.",
+   "source": "period knowledge (same seminar; referenced internally)"
+  },
+  {
+   "item": "SGA 6 (Illusie, Exposé I), roughly contemporaneous with the final redaction.",
+   "source": "cited"
+  }
+ ]
+}

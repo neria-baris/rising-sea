@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_27#3",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~6",
+ "page": 215,
+ "term": "morphisme résolvant",
+ "move": "Replace a singular object by a regular model preserving its generic structure.",
+ "guiding_question": "Can a defective object be replaced by a regular model preserving its essential generic content?",
+ "situation": "Consider a reduced, locally Noetherian prescheme X whose local rings may be badly behaved. The model case is a one-dimensional Japanese domain: its finite normalization is a well-behaved model, because normal local rings of dimension one are discrete valuation rings, and the passage from the original domain to this model keeps the same generic information. The goal is to understand how a similar passage, applied to an arbitrary singular X, could control excellence-type conditions, in particular the behaviour of formal fibres at maximal points. An arbitrary singular scheme need not contain a dense open subset with well-behaved local rings, so a replacement is needed that supplies one. What is missing is a notion P that says when such a replacement of X by a model with a controlled relationship to X can be built, and that links the existence of such a model to the behaviour of formal fibres after completion. Determine what property P should be, and test it on the model case and on basic examples such as curves with a node or a cusp.",
+ "forbidden_terms": [
+  "resolving morphism",
+  "morphisme résolvant",
+  "résolvant",
+  "resolvable",
+  "resolution",
+  "birational",
+  "proper",
+  "regular"
+ ],
+ "reference": "For a reduced locally Noetherian prescheme X, a resolving morphism for X is a proper birational morphism f: X' -> X such that X' is regular. X is said to admit a resolving morphism, or equivalently its singularities can be resolved, when such an f exists.",
+ "examples": [
+  "The normalization Spec k[t] -> Spec k[t^2, t^3] of the cusp: finite, birational, and the source is regular.",
+  "The blow-up of the node Spec k[x,y]/(xy) at the origin, whose strict transform is two disjoint lines, which are regular.",
+  "The identity morphism of a regular prescheme X -> X, which is proper, birational, and has regular source.",
+  "The finite normalization of a one-dimensional Japanese domain, as in the model example."
+ ],
+ "nonexamples": [
+  "The inclusion of the regular locus of the cusp into the cusp: birational with regular source, but not proper.",
+  "The identity morphism of the cusp: proper and birational, but the source is not regular.",
+  "The map A^1 -> A^1 given by t -> t^2: proper, but not birational."
+ ],
+ "old_notion": "",
+ "leak": []
+}

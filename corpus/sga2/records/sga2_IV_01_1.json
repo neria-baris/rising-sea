@@ -1,0 +1,33 @@
+{
+ "id": "sga2_IV_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IV",
+ "page": 47,
+ "term": "foncteur dualisant pour un anneau local A",
+ "move": "Take the properties that make a familiar duality work as the definition, show that several of them are equivalent, and only afterwards look for objects that realize it.",
+ "guiding_question": "Which properties of my favourite construction do my proofs actually use, and can I define the thing as anything that has them, with a test on the simplest objects only?",
+ "situation": "Let A be a noetherian local ring with maximal ideal m, and let C be the category of finite-length A-modules. When A is a field k, the assignment M ↦ Hom_k(M,k) reverses arrows on C, preserves length, sends the residue field to itself, and returns the original module after being applied twice. The same pattern holds for finite abelian p-groups, using Hom(M, Q_p/Z_p). Over an artinian ring, a similar exchange appears between submodules and quotients of an injective hull of the residue field. For a general local ring, such as one of mixed characteristic, no coefficient field is available, and the natural candidate Hom_A(-,A) is neither exact nor length-preserving on C in general. The goal is to isolate an intrinsic notion P of contravariant additive functor on C, to prove that a functor with property P exists, that it is unique up to isomorphism, and that it is given by a single module. Such an object is the coefficient module that local duality requires. Which properties of the field-case construction are actually used, and what is the smallest check on the simplest objects that would secure them, remains to be determined.",
+ "forbidden_terms": [
+  "dualizing functor",
+  "foncteur dualisant",
+  "dualizing",
+  "dualisant",
+  "dualizing module",
+  "dualizing object"
+ ],
+ "reference": "A dualizing functor on the category of finite-length A-modules is an additive contravariant functor T from that category to abelian groups such that T is exact, each T(M) is of finite type, and the canonical map M → T(T(M)) is an isomorphism for every finite-length M. By dévissage along composition series, exactness together with the single condition T(k) ≅ k already forces length preservation and the double-dual isomorphism. The paraphrase's equivalent conditions in Proposition 3.1 are taken as the definition here.",
+ "examples": [
+  "A = k a field, T(M) = Hom_k(M,k) on finite-dimensional vector spaces.",
+  "A = Z_p, T(M) = Hom(M, Q_p/Z_p) on finite abelian p-groups.",
+  "A = k[x]/(x^2), T(M) = Hom_A(M,A), which is exact because A is self-injective and satisfies T(k) ≅ k.",
+  "A artinian local, T(M) = Hom_A(M,E) with E the injective hull of the residue field (Matlis duality)."
+ ],
+ "nonexamples": [
+  "A = Z/p^2, T(M) = Hom_A(M, F_p): not exact, since restriction to pZ/p^2 is zero on the sequence 0 → F_p → Z/p^2 → F_p → 0.",
+  "A = k[x,y]/(x,y)^2, T(M) = Hom_A(M,A): T(k) = socle of A has dimension 2, not 1, so T(k) ≇ k and length is not preserved.",
+  "M ↦ M ⊗ k: covariant rather than contravariant, so it is not a functor of the required form."
+ ],
+ "old_notion": "Matlis duality Hom_A(-,E) with E the injective hull of the residue field, which is only available for artinian rings.",
+ "leak": []
+}

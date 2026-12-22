@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_09#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 71,
+ "term": "catégorie additive engendrée par D",
+ "move": "Freely add finite additive combinations to a category of generators.",
+ "guiding_question": "How can a nonadditive index category support additive resolutions?",
+ "situation": "Let D be a small category and F a functor from D to abelian groups. One wants to compute the derived sections of F by a resolution built from the Yoneda images of objects of D, since such resolutions record how each object of D maps into F. The model case is a one-object category, where the relevant resolutions are finite free modules over the endomorphism ring. In general D has no sums, no zero object, and no chain complexes of its own, so resolutions cannot be formed directly inside D or its presheaf category without first enlarging the setting. The goal is an ambient setting P in which the needed generators exist canonically, in which the derived sections of F can be computed as an explicit complex, and in which morphisms between such complexes are controlled. What is missing is a notion P that supplies these generators from D, so that functors on D are recovered from functors on the enlarged setting and the derived computation transfers back. Show that a notion P of this kind exists, and identify the minimal enlargement that makes the resolutions possible.",
+ "forbidden_terms": [
+  "catégorie additive engendrée",
+  "additive category generated",
+  "Add(D)",
+  "Add(𝐷)",
+  "additive envelope",
+  "finite direct sums"
+ ],
+ "reference": "Add(D) is the full subcategory of the opposite of Hom(D, Ab) whose objects are the representable functors and their finite direct sums. It is an additive category, and every functor from D into an additive category extends, uniquely up to natural isomorphism, to an additive functor on Add(D).",
+ "examples": [
+  "A one-object category whose morphisms form a ring R: the result is finite free right R-modules.",
+  "The monoid N viewed as a one-object category: the result is finitely generated free Z[t]-modules.",
+  "A finite group G as a one-object category: the result is finite free Z[G]-modules.",
+  "A discrete category on a finite set S: the result is finitely generated free abelian groups graded by S."
+ ],
+ "nonexamples": [
+  "The Yoneda images of D alone, with no finite sums: not closed under sums, so not the enlarged category.",
+  "All presheaves of abelian groups on D: includes infinite sums and non-representable functors.",
+  "Finitely generated abelian groups as a whole: includes torsion groups, which are not finite sums of representables."
+ ],
+ "old_notion": "The Yoneda image of D without finite sums, which is not additive.",
+ "leak": []
+}

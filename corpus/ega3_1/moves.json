@@ -1,0 +1,271 @@
+{
+ "moves": [
+  {
+   "name": "Specify by all probes, then ask whether it exists",
+   "trigger": "Many objects are characterised case by case by what they must do, and there is nothing to reason with before existence is known. Basis: the text states that limits are a special case of representability; the sense of a gap is inferred.",
+   "guiding_question": "Can I specify what the thing I want must do, for all test objects at once, before I know it exists?",
+   "template": "Takes a universal requirement on an unknown object. Returns a system of responses indexed by all test objects, with existence reframed as 'is this system realised by some object?'.",
+   "how": "Representable functors (0_01#1) absorb final objects (#4) and projective limits (#5), and uniqueness is proved once for all of them. Full faithfulness of the embedding (#3) guarantees that nothing is lost in the translation.",
+   "modern_lens": "This separates definition from existence: write down the moduli problem first, then test representability (gluing, deformation theory, effectivity). If no object exists, enlarge the category to spaces or stacks and keep the functor.",
+   "evidence": [
+    "ega3_1_0_01#1",
+    "ega3_1_0_01#3",
+    "ega3_1_0_01#4",
+    "ega3_1_0_01#5"
+   ]
+  },
+  {
+   "name": "Transport structure through generalised elements",
+   "trigger": "A familiar structure is defined on elements, but the new objects have no usable elements, or the diagrammatic form needs constructions that may not exist. Basis: inferred.",
+   "guiding_question": "What plays the role of an element here, and does the familiar structure make sense on all such elements compatibly?",
+   "template": "Takes a structure on sets and an object in another category. Returns the same structure on every set of maps into the object, natural in the source.",
+   "how": "Internal and external laws, homomorphisms and group objects (0_01#6 to #9) are each defined objectwise. Identities such as unit and inverse laws come from ordinary set identities and are then rewritten as diagrams. This composes with 'Specify by all probes'.",
+   "modern_lens": "Structures defined by finite-limit axioms are presheaves of structures with representable underlying presheaf. The same recipe gives group sheaves and stacks when representability fails.",
+   "evidence": [
+    "ega3_1_0_01#6",
+    "ega3_1_0_01#7",
+    "ega3_1_0_01#8",
+    "ega3_1_0_01#9"
+   ]
+  },
+  {
+   "name": "Turn a silent global hypothesis into a condition on the pieces",
+   "trigger": "A global assumption (on the whole space or the whole map) silently supplies finiteness or compactness, while the argument only needs it for certain subobjects or supports. Basis: inferred; the text shows the conditions but does not argue for them.",
+   "guiding_question": "Which property did my global hypothesis give for free, and can I demand it only of the pieces I actually use?",
+   "template": "Takes a theorem proved under a global hypothesis. Returns a relative property of an inclusion, subset or support, under which the argument still runs.",
+   "how": "Retrocompactness, defined through quasi-compact maps (0_01#10, #11), isolates what noetherianity supplied to constructibility. Properness is moved from the morphism to a subset (III_05#5) and to the support of a sheaf (III_10#2), so a sheaf on a non-proper space can still be handled and algebraized.",
+   "modern_lens": "Quasi-compact quasi-separated (coherent) objects in spectral spaces and topoi; compactly supported cohomology and pushforward with proper support.",
+   "evidence": [
+    "ega3_1_0_01#10",
+    "ega3_1_0_01#11",
+    "ega3_1_III_05#5",
+    "ega3_1_III_10#2"
+   ]
+  },
+  {
+   "name": "Close under the operations performed and accept piecewise regularity",
+   "trigger": "The sets or invariants that keep appearing are not stable under the operations used, and are not continuous, yet are regular on large parts of every subfamily. Basis: inferred from the definitions and the test criteria that follow them.",
+   "guiding_question": "What is the smallest finitely describable class that survives my operations, and can membership be checked generically, one irreducible piece at a time?",
+   "template": "Takes basic pieces and the operations applied to them (or an irregular invariant). Returns the generated class with a normal form (or finite stratification), plus a generic test.",
+   "how": "Constructible sets are the closure of retrocompact opens under intersection and complement, with a normal form (0_01#12). Constructible functions replace continuity by finitely many constructible level sets (0_02#2). Local versions (0_02#1, #3) are then separated and compared with the global ones. Verification goes by noetherian induction.",
+   "modern_lens": "Quantifier elimination and tame geometry; constructible sheaves over stratifications. A hard openness claim splits into constructibility plus stability under generization.",
+   "evidence": [
+    "ega3_1_0_01#12",
+    "ega3_1_0_02#1",
+    "ega3_1_0_02#2",
+    "ega3_1_0_02#3"
+   ]
+  },
+  {
+   "name": "Unbundle the data from the good properties",
+   "trigger": "A classical notion builds finiteness or convergence into its definition, and new cases satisfy only parts of it. Basis: the need for a more general notion is stated; which properties to split off is shown.",
+   "guiding_question": "Which parts of my notion are data that always exist, and which are assumptions I should name and impose only where a theorem uses them?",
+   "template": "Takes an all-in-one definition. Returns a bare object plus a graded list of named properties (and their duals), each theorem citing only what it needs.",
+   "how": "Spectral sequences are redefined with the limit terms as separate data (0_03#1). Then weak convergence, regularity, coregularity, biregularity and degeneracy are defined (#2 to #6), the classical notion reappearing as the biregular case. Boundedness of graded objects (#7) supplies sufficient conditions.",
+   "modern_lens": "Conditional convergence; filtered objects, where convergence is completeness plus exhaustiveness.",
+   "evidence": [
+    "ega3_1_0_03#1",
+    "ega3_1_0_03#2",
+    "ega3_1_0_03#3",
+    "ega3_1_0_03#4",
+    "ega3_1_0_03#5",
+    "ega3_1_0_03#6"
+   ]
+  },
+  {
+   "name": "Demand stabilisation or bounded-delay agreement, not exactness",
+   "trigger": "A strict condition (vanishing on representatives, surjectivity at every step, equality with a standard filtration) fails in natural examples, although the conclusion only reads an eventual or coarse feature. Basis: inferred; the sufficiency of the weaker condition is shown.",
+   "guiding_question": "Does my proof need this at every step and on the nose, or only eventually, up to a uniform shift, or only for what I compute from it?",
+   "template": "Takes a rigid hypothesis. Returns the weakest form the proof reads: vanishing of the derived invariant, stabilising images, stabilising layers, or agreement after a bounded delay.",
+   "how": "Regular filtrations require vanishing of cohomology of deep steps rather than of cochains (0_04#1). Mittag-Leffler requires stable images rather than surjections (0_08#2, with a dense-image variant, #3). Essential constancy takes each layer's limit at a finite stage (0_09#2). Good filtrations agree with the adic one only for large degrees (0_10#2). Together these give what is needed to pass cohomology through limits.",
+   "modern_lens": "Pro-isomorphism and vanishing of the first derived limit: the right hypotheses are invariant under replacing a tower by an equivalent pro-object.",
+   "evidence": [
+    "ega3_1_0_04#1",
+    "ega3_1_0_08#2",
+    "ega3_1_0_08#3",
+    "ega3_1_0_09#2",
+    "ega3_1_0_10#2"
+   ]
+  },
+  {
+   "name": "Canonically replace the input so the good hypothesis holds",
+   "trigger": "A theorem works for a well-behaved case, the general case fails it, and the failure can be collected into a canonical core or a small separate factor. Basis: inferred; the constructions are shown.",
+   "guiding_question": "What can I discard or factor out, without changing what I care about, so that the hypothesis becomes true by construction?",
+   "template": "Takes a general system or map. Returns a canonical good part with the same essential behaviour, plus (if needed) a simple residue carrying the obstruction.",
+   "how": "A Mittag-Leffler tower is replaced by its universal images, which form a strict tower (0_08#1, 0_09#3), and the associated graded is defined through it (#4). A proper map is factored through the spectrum of its direct-image algebra, leaving connected fibres on one side and a finite map that counts components on the other (III_07#3, #5).",
+   "modern_lens": "Reflections and factorization systems (relative affinization or relative connected components); choosing a good representative of a pro-object.",
+   "evidence": [
+    "ega3_1_0_08#1",
+    "ega3_1_0_09#3",
+    "ega3_1_0_09#4",
+    "ega3_1_III_07#3",
+    "ega3_1_III_07#5"
+   ]
+  },
+  {
+   "name": "Make the invariant relative to a map",
+   "trigger": "An absolute invariant of a total object loses how it varies over a base, although it can be formed over every open part of the base compatibly. Basis: inferred; compatibility of the two derivations is shown in the text.",
+   "guiding_question": "If I compute my global invariant over every part of a parameter space at once, what structured object on the base do I get?",
+   "template": "Takes an invariant of objects and a map. Returns an object on the target, local over it, carrying the base's operations.",
+   "how": "Higher direct images turn cohomology into modules on the base (0_07#1). The degree-zero case, the direct-image algebra, then provides the finite object over the base that organises the components of all fibres at once (III_07#3).",
+   "modern_lens": "The derived pushforward as a functor between derived categories, with composition and finiteness as formal properties.",
+   "evidence": [
+    "ega3_1_0_07#1",
+    "ega3_1_III_07#3"
+   ]
+  },
+  {
+   "name": "Require persistence under change of context",
+   "trigger": "A property holds as stated but can be destroyed by extending scalars or changing base, so it is not intrinsic. Basis: stated for strengthening the connectedness conclusion; shown for the independence of the count.",
+   "guiding_question": "Would my property survive if I enlarged the coefficients or changed the base, and are my hypotheses preserved by that change?",
+   "template": "Takes a property P. Returns 'P after every admissible base change', proved free of charge when the theorem's hypotheses are stable under the change.",
+   "how": "Geometrically connected fibres and the geometric number of components (III_07#4, #5) follow by reapplying the theorem after a flat base change. Universally open morphisms (#2) build stability into the definition and then yield geometric connectedness.",
+   "modern_lens": "The passage from P to 'geometrically P' or 'universally P'; testing on geometric points; Galois action on the set of geometric components.",
+   "evidence": [
+    "ega3_1_III_07#2",
+    "ega3_1_III_07#4",
+    "ega3_1_III_07#5"
+   ]
+  },
+  {
+   "name": "Test a limit object on its first approximation",
+   "trigger": "A classical property must be given meaning for an object that is a compatible system of ordinary ones. Basis: inferred; the equivalence of formulations is shown.",
+   "guiding_question": "Which properties can be checked on the lowest level alone, provided the levels are compatible, and does this agree with checking every level or the local algebra?",
+   "template": "Takes a property of ordinary objects and a tower or completion. Returns the property imposed on the reduction plus a compatibility condition, with equivalences to other formulations.",
+   "how": "Properness of formal morphisms (III_05#4) and of subsets (#5) is defined on the reduced level. Finiteness (III_09#1) is shown equivalent on the first level, on all levels and on local rings. Permanence properties then reduce to the ordinary case.",
+   "modern_lens": "Derived Nakayama: finiteness of complete objects is tested modulo the ideal.",
+   "evidence": [
+    "ega3_1_III_05#4",
+    "ega3_1_III_05#5",
+    "ega3_1_III_09#1"
+   ]
+  },
+  {
+   "name": "Pack an infinite family into one graded object with shift operators",
+   "trigger": "Infinitely many twists, layers or levels are treated one at a time: a single member loses information, or finiteness of each gives no uniform bound. Basis: shown for the twists; inferred for the need for uniformity.",
+   "guiding_question": "What operations move me from one member of my family to another, and is the whole family finitely generated or local over the algebra they form?",
+   "template": "Takes a family indexed by degrees. Returns one graded module over a graded ring of operators, where local or noetherian tools apply once for all degrees.",
+   "how": "Summing all twisted sections makes the local pieces localizations, so the affine computation repeats (III_02#1 to #3, keeping track of degrees). A filtered ring action (0_09#6, 0_10#1) makes all layers one graded module over a noetherian graded ring, so one stabilisation bound serves every degree. This composes with 'Demand stabilisation' to control the limit.",
+   "modern_lens": "Rees algebra, or sheaves on the quotient of the line by the multiplicative group; the affine cone over a projective object; noetherianity under symmetries (representation stability).",
+   "evidence": [
+    "ega3_1_III_02#1",
+    "ega3_1_III_02#2",
+    "ega3_1_III_02#3",
+    "ega3_1_0_09#6",
+    "ega3_1_0_10#1"
+   ]
+  },
+  {
+   "name": "Slice an infinite system into finite stages and layers",
+   "trigger": "A computation or limit involves unbounded denominators or infinitely many levels that cannot be handled directly. Basis: inferred.",
+   "guiding_question": "Can I write my object as a limit of finite stages built from the generators, each made of finitely many increments that eventually stop changing?",
+   "template": "Takes an infinite object. Returns explicit finite stages or a bounded-below filtration with transition maps, studied one at a time and then reassembled.",
+   "how": "Cochains with denominators are rebuilt from finite exterior-algebra complexes on powers of the generators (III_01#1), giving exact functors (#2) that are analysed one generator at a time. A tower that starts from zero has finite filtrations on each level (0_09#1), whose layers stabilise (#2).",
+   "modern_lens": "Ind- and pro-objects; local cohomology as a colimit of Koszul cohomology; the associated graded of a complete filtration.",
+   "evidence": [
+    "ega3_1_III_01#1",
+    "ega3_1_III_01#2",
+    "ega3_1_0_09#1",
+    "ega3_1_0_09#2"
+   ]
+  },
+  {
+   "name": "Take the additive combination so unknown maps cancel",
+   "trigger": "Individual numerical quantities depend on unknown differentials or behave well only asymptotically, and they fail to add in exact sequences. Basis: invariance along pages is stated; the diagnosis of non-additivity is inferred.",
+   "guiding_question": "Which signed sum or correction of my quantities is unaffected by the maps I do not know and is additive everywhere?",
+   "template": "Takes a graded family of measurements. Returns their alternating sum in an additive measure, which is computable from any stage and reducible to simple pieces.",
+   "how": "The alternating sum of lengths is the same for a complex, its cohomology and every page (0_06#3). Applied to cohomology over an artinian base (III_04#1), it is additive in short exact sequences. It yields one polynomial valid for all twists (III_04#2), proved by filtering down to the simplest case.",
+   "modern_lens": "The invariant factors through the Grothendieck group: find the universal additive invariant first and evaluate it afterwards.",
+   "evidence": [
+    "ega3_1_0_06#3",
+    "ega3_1_III_04#1",
+    "ega3_1_III_04#2"
+   ]
+  },
+  {
+   "name": "Isolate the closure property and check generators",
+   "trigger": "An induction over all objects uses only how a property passes along a few constructions, while the property is directly available only for special objects. Basis: inferred; the dévissage itself is shown.",
+   "guiding_question": "Which closure properties does my statement really have, and which few test objects generate everything under them?",
+   "template": "Takes a property to prove for all objects. Returns a closure condition on the class of good objects plus one generator per irreducible piece; a general lemma gives the rest.",
+   "how": "Exact subsets (III_05#1) with induction on closed supports (#3) reduce a statement about all coherent sheaves to exhibiting one suitable sheaf on each irreducible set. The conductor (#2) serves the same induction by confining the discrepancy to a smaller piece. In the algebraization argument (III_09#2), closure under kernels and cokernels plus twisted generators does the same job.",
+   "modern_lens": "Generation of thick subcategories; dévissage in K-theory.",
+   "evidence": [
+    "ega3_1_III_05#1",
+    "ega3_1_III_05#2",
+    "ega3_1_III_05#3",
+    "ega3_1_III_09#2"
+   ]
+  },
+  {
+   "name": "Name the image of a comparison functor",
+   "trigger": "A passage from concrete to idealised objects is faithful and full, but it is unknown or false that everything arises this way. Basis: stated (some formal schemes are not algebraizable).",
+   "guiding_question": "Which idealised objects come from the concrete world, what is that class closed under, and what extra data would force membership?",
+   "template": "Takes a fully faithful comparison functor. Returns the property 'lies in its image', to be enlarged by closure and generators, or characterised by criteria.",
+   "how": "For sheaves the adjective 'algebraizable' is provisional: closure and generators show that it is automatic in the proper-support setting (III_09#2, III_10#2). For spaces it is a genuine property (III_10#1), with criteria obtained by anchoring to an object that is already algebraic. This composes with 'Isolate the closure property and check generators'.",
+   "modern_lens": "Effectivity of formal deformations and algebraization criteria; algebraizing categories of sheaves in order to algebraize spaces and maps.",
+   "evidence": [
+    "ega3_1_III_09#2",
+    "ega3_1_III_10#1",
+    "ega3_1_III_10#2"
+   ]
+  },
+  {
+   "name": "Substitute an adapted model and prove the choice immaterial",
+   "trigger": "An operation does not preserve the exactness or structure needed when applied to the object directly. Basis: inferred; independence of the choices is shown.",
+   "guiding_question": "What equivalent presentation, respecting all the structure I want to read afterwards, makes my operation behave well, and what property of its pieces makes the answer independent of choices?",
+   "template": "Takes an object (possibly filtered or a complex) and a non-exact operation. Returns a model with suitable pieces and compatible splittings, a value independent of the model, and comparison sequences.",
+   "how": "Resolutions (0_04#4) are restricted to projective, injective or flat terms (#7, #8). Cartan-Eilenberg resolutions also resolve cycles, boundaries and cohomology (#9), giving hypercohomology (#10). For filtered objects each step is made a split summand (0_09#5). Bounds on length (0_04#6) secure convergence.",
+   "modern_lens": "Total derived functors, adapted classes, model structures and filtered derived categories; the spectral sequences are shadows of one derived object.",
+   "evidence": [
+    "ega3_1_0_04#4",
+    "ega3_1_0_04#7",
+    "ega3_1_0_04#9",
+    "ega3_1_0_04#10",
+    "ega3_1_0_09#5"
+   ]
+  },
+  {
+   "name": "Merge directions into one total object and read it several ways",
+   "trigger": "Data vary in two or more independent directions, so iterated computations in different orders have no common object to be compared through. Basis: inferred.",
+   "guiding_question": "What single object are both orders of computation approximations to?",
+   "template": "Takes a multi-indexed array with commuting operations. Returns a total object, one filtration per grouping of indices, and hence several computations of the same answer.",
+   "how": "A bicomplex becomes a simple complex with two filtrations (0_04#2). The same regrouping handles two complexes (#11) and bicomplexes, producing six spectral sequences (0_05#4, #5). Comparing them shows when resolving one variable suffices.",
+   "modern_lens": "Total objects as (co)limits of multi-simplicial diagrams; balancing of derived bifunctors.",
+   "evidence": [
+    "ega3_1_0_04#2",
+    "ega3_1_0_04#11",
+    "ega3_1_0_05#4",
+    "ega3_1_0_05#5"
+   ]
+  },
+  {
+   "name": "Swap between equivalent models of different sizes",
+   "trigger": "The model suited to general arguments is too large or too opaque for explicit calculation or comparison, or the reverse. Basis: inferred; the comparisons are shown.",
+   "guiding_question": "Is there a leaner or more explicit model with the same invariants, and can I give the maps that prove it?",
+   "template": "Takes a complex or construction. Returns a reduced or explicit variant (quotient by degenerate elements, alternating or diagonal terms) with comparison maps and homotopies.",
+   "how": "Degenerate chains are divided out (0_05#6), bi-alternating cochains replace all cochains with the same cohomology (#9), and paired-simplex complexes are compared with tensor products by explicit maps (0_06#1, #2).",
+   "modern_lens": "Normalized chains and the Eilenberg-Zilber equivalence: choose the model per task and transport results along equivalences.",
+   "evidence": [
+    "ega3_1_0_05#6",
+    "ega3_1_0_05#9",
+    "ega3_1_0_06#1",
+    "ega3_1_0_06#2"
+   ]
+  },
+  {
+   "name": "Generate the companion theory by symmetry",
+   "trigger": "A construction exists in one variance or arity, and later arguments need its dual or many-variable counterpart. Basis: shown; the text mostly states the variants without argument.",
+   "guiding_question": "What do I get by reversing the arrows or adding an argument, and which hypotheses must be dualised for it to exist?",
+   "template": "Takes a definition and its theorems. Returns the dual, external or multivariable version, with the existence conditions correspondingly changed.",
+   "how": "External laws parallel internal ones (0_01#7). Left resolutions mirror right ones (0_04#5), left and projective Cartan-Eilenberg resolutions give hyperhomology (0_05#1, #2), and coregularity is introduced as the dual of regularity (0_03#4). This supplies variants cheaply more than it creates new ideas.",
+   "modern_lens": "Duality through the opposite category; note that duality can break when limits are less exact than colimits.",
+   "evidence": [
+    "ega3_1_0_01#7",
+    "ega3_1_0_03#4",
+    "ega3_1_0_04#5",
+    "ega3_1_0_05#1",
+    "ega3_1_0_05#2"
+   ]
+  }
+ ]
+}

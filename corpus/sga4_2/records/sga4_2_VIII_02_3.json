@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VIII_02#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 228,
+ "term": "flèche de spécialisation",
+ "move": "Use X-morphisms between strict localizations as specialization arrows.",
+ "guiding_question": "How can a relation between points be refined to actual maps?",
+ "situation": "Let X be a scheme, and let ξ and ξ′ be geometric points of X, each lying over a point of X with algebraically closed residue field. Each geometric point determines a local object of X built from the étale neighbourhoods of its point, and the two points are related by a containment of their residue closures. In the model case, for primes x′ ⊂ x in an affine scheme, the localization homomorphism O_{X,x} → O_{X,x′} gives a map of spectra running from the localization at the more generic point to the localization at the more closed point. The goal is to build maps between geometric points that respect this ordering and carry the relevant data along them. The obstacle is that the naive morphisms between these local objects are too numerous: they include maps that are not isomorphisms and that do not reflect the containment of residue closures. What is missing is a notion P that selects, among all maps between these local objects, exactly those that encode the containment of residue closures.",
+ "forbidden_terms": [
+  "specialization arrow",
+  "flèche de spécialisation",
+  "specialization map",
+  "specialization",
+  "spécialisation",
+  "strict localization",
+  "X-morphism"
+ ],
+ "reference": "Let X be a scheme and let ξ′ and ξ be geometric points of X. A specialization arrow from ξ′ to ξ is any morphism of X-schemes X(ξ′) → X(ξ) between the corresponding strict localizations of X.",
+ "examples": [
+  "For a discrete valuation ring R with fraction field K, the localization map from Spec K^sh to Spec R^sh, where R^sh is the strict henselization and K^sh the corresponding strict localization at the generic point.",
+  "The identity morphism X(ξ) → X(ξ) for any geometric point ξ of X.",
+  "For a closed point x of an affine scheme with local ring O_{X,x}, the map from the localization at a generic point of an irreducible component through x to the localization at x, when that generic point lies in the closure relation of x.",
+  "For a scheme X over a field, the map induced by a localization O_{X,x} → O_{X,x′} for primes x′ ⊂ x, viewed as an X-morphism of the associated strict localizations."
+ ],
+ "nonexamples": [
+  "A map from the strict localization at the closed point of a DVR to the strict localization at its generic point: no X-morphism exists, since it would be a ring map from K^sh into R^sh, which is impossible for a field.",
+  "A morphism between the local objects at two distinct closed points a and b of a scheme: no X-morphism exists, because the closed point of the source lies over a while the target has no points over a."
+ ],
+ "old_notion": "The bare relation that one point lies in the closure of another, with no map between local objects realizing that relation.",
+ "leak": []
+}

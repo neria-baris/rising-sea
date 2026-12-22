@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_10#5",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 74,
+ "term": "longueur géométrique de 𝒢 en x (relative à k), ou multiplicité radicielle de x pour 𝒢",
+ "move": "Correct a local measurement by a factor measuring the change of context.",
+ "guiding_question": "How should a local count be corrected when its reference field changes?",
+ "situation": "Let X be a scheme over a base field k, and let x be a point of X. For coherent O_X-modules of finite support at x, one can count their size locally by the ordinary length of the stalk at x. This count behaves well when the residue field at x is trivial over k, but over a non-perfect base the residue field k(x) may be an extension that the stalk count does not see. The model example is the structure sheaf at the generic point of an integral scheme, where a suitable count recovers the degree of the function field over the base field. The goal is to build a notion P that assigns to each such module at x a single integer. P should be additive along short exact sequences of modules supported at x, and it should be compatible with base change to a larger field. It is not yet known which combination of the local stalk length and some field-theoretic factor attached to k(x) gives such an integer, or whether that combination is additive.",
+ "forbidden_terms": [
+  "geometric length",
+  "longueur géométrique",
+  "radicial multiplicity",
+  "multiplicité radicielle",
+  "radicial",
+  "purely inseparable"
+ ],
+ "reference": "For a coherent O_X-module G of finite length at x, relative to k, the geometric length of G at x is the product of the ordinary length of the stalk G_x over O_{X,x} and the radicial multiplicity of the residue field k(x) over k, that is, the degree [k(x):k]_i of the purely inseparable part of k(x)/k. Thus the ordinary length is corrected by a factor that equals 1 exactly when k(x)/k has no purely inseparable part.",
+ "examples": [
+  "O_X/m_x at a closed point x with k(x) = k: the stalk length is 1 and the factor is 1, so the value is 1.",
+  "O_{X,x}/m_x^2 at a rational point x with k(x) = k: the stalk length is 2 and the factor is 1, so the value is 2.",
+  "k(x) viewed as an O_{X,x}-module, where k = F_p(t) and k(x) = k(t^{1/p}): the stalk length is 1 and the factor is p, so the value is p.",
+  "A length-2 module over a point with k(x) = k(t^{1/p}) and k = F_p(t): the value is 2p."
+ ],
+ "nonexamples": [
+  "O_X/m_x at a point x with k(x) = k(√(t+1)) over k = Q(t), where the extension is separable: the stalk length is 1 and the value is 1, not affected by the residue field's degree.",
+  "The structure sheaf of a smooth irreducible curve restricted to its generic point: it is not of finite length at any point, so the notion does not apply."
+ ],
+ "old_notion": "The ordinary length of the stalk G_x over the local ring O_{X,x}, which ignores the residue-field factor.",
+ "leak": []
+}

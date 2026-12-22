@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_03#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 162,
+ "term": "préschéma des tores maximaux de G (T)",
+ "move": "Recognize the desired moduli space as the part of a more general parameter space singled out by a stable maximal-rank condition.",
+ "guiding_question": "Can a difficult parameter space be identified as a clopen finite-type portion of a broader space with a tractable affine description?",
+ "situation": "Let S be a base scheme and G a reductive group scheme over S. Over a field, the parameter space of split diagonal subgroups of GL_n is the homogeneous space GL_n / N(D), where N(D) is the normalizer of the diagonal subgroup D. This quotient is affine and records every such subgroup after base change. For G, one already knows that the attached parameter space is smooth, separated and of finite presentation over S. The goal is to show that it is affine over S. The obstacle is that a quotient by a normalizer need not be affine just because G is affine. The natural parameter space of commutative multiplicative subgroups of G can also contain components of smaller rank, which blocks a direct affineness argument. What is missing is a notion P that picks out, inside this broader parameter space, a clopen piece of finite type on which the expected affine description applies. Identify the notion P and show that the parameter space of G is affine over S.",
+ "forbidden_terms": [
+  "maximal tori",
+  "maximal torus",
+  "scheme of maximal tori",
+  "préschéma des tores maximaux",
+  "tores maximaux",
+  "tori"
+ ],
+ "reference": "For a reductive S-group scheme G whose reductive rank is locally constant on S, the S-scheme of maximal tori T of G is the S-scheme representing the functor that sends an S-scheme S' to the set of maximal tori of G_{S'}. It is smooth and affine over S.",
+ "examples": [
+  "GL_n over any base scheme S, where the rank is the constant n.",
+  "SL_2 over Spec Z.",
+  "PGL_2 over Spec Z[1/2].",
+  "SO_3 over a field of characteristic not 2."
+ ],
+ "nonexamples": [
+  "The Borel subgroup of GL_2 over a field: it is not reductive.",
+  "G_a over a field: it is unipotent and has no positive-rank multiplicative subgroups.",
+  "A flat family of groups over k[t] whose reductive rank jumps at t = 0."
+ ],
+ "old_notion": "The S-scheme of maximal tori, known only to be smooth, separated and of finite type over S, without the affineness conclusion.",
+ "leak": []
+}

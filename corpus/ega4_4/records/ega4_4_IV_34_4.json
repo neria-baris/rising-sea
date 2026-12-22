@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_34#4",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 270,
+ "term": "cycle purement de codimension p",
+ "move": "Grade formal objects by a local invariant of their generic points.",
+ "guiding_question": "Which grading of my objects is computed locally and is compatible with the operations I want to apply?",
+ "situation": "Consider a prescheme X, possibly non-separated and not of finite type, in which one studies formal integer combinations of closed irreducible subschemes. In classical algebraic geometry over a field, the model example is a surface carrying finitely many curves and points, and the hypersurfaces of a variety, which a principal equation cuts out. One wants to separate the part of this free abelian group where divisors live from the rest, and to organize the whole group into layers indexed by an integer p, so that divisors sit in layer one and classes modulo principal objects can be formed there. The difficulty is that the naive dimension of a closed subset is not local. It is not stable under restriction to open subsets, and it behaves poorly on arbitrary preschemes. A notion P is needed that survives passage to open subsets and can be read off at the generic point of each irreducible closed set, where the local ring is available. The grading must also interact well with intersection with divisors and with proper pushforward. At present one can form the group of all formal sums, but one cannot yet say which of them are compatible with the operations one needs. Find a notion P that is local, computable from the local ring at the generic point, and compatible with restriction to opens and with intersection by a principal divisor.",
+ "forbidden_terms": [
+  "cycle",
+  "codimension",
+  "purely",
+  "pure",
+  "purement de codimension",
+  "codimension p",
+  "Z^p",
+  "codimensional"
+ ],
+ "reference": "A cycle on a prescheme X is purely of codimension p if its support is purely of codimension p in X, meaning every irreducible component of the support has codimension p in X. These cycles form the subgroup Z^p(X) of the group of all cycles. By abuse of language, a cycle with this property is also called a p-codimensional cycle.",
+ "examples": [
+  "2[C] + 3[D] on a smooth surface, where C and D are distinct irreducible curves: every component has codimension 1.",
+  "5[P] on a surface, where P is a closed point: the single component has codimension 2, so this is purely of codimension 2.",
+  "The zero cycle, whose support is empty, which satisfies the condition for every p.",
+  "A cycle [H] on a variety V, where H is an irreducible hypersurface cut out by a single nonzero-divisor equation: codimension 1."
+ ],
+ "nonexamples": [
+  "[C] + [P] on a surface, where C is a curve (codimension 1) and P is a closed point (codimension 2): the components have different codimensions.",
+  "[L] on affine 3-space, where L is a line: the component has codimension 2, so it fails to be of codimension 1.",
+  "[X] on X itself: the component X has codimension 0, so it fails for every p at least 1."
+ ],
+ "old_notion": "Cycles of fixed dimension r (formal sums of subvarieties of dimension r), graded by dimension rather than codimension, as in classical algebraic geometry over varieties.",
+ "leak": []
+}

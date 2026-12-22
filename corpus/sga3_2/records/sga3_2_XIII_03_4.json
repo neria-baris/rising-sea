@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XIII_03#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 206,
+ "term": "W(g)",
+ "move": "Replace a set of elements by the space representing those elements over all extensions, so that formulas become functions with a generic value.",
+ "guiding_question": "Are my invariants formulas that make sense with coefficients in any extension, and if so what is the universal element on which to evaluate them?",
+ "situation": "Let g be a finite-dimensional Lie algebra over a field k. In the model case over the complex numbers, g is simply a finite-dimensional space, and an element is general when it lies in some nonempty Zariski open subset. One wants to study the coefficients of the characteristic polynomial of ad(a), and the locus of regular elements, geometrically: over an arbitrary field and after any extension of scalars, with the same formulas valid for every coefficient extension. Over a finite field, however, the functions on g do not determine the coefficients c_i, and the set of rational elements may be too small to contain a general element at all. The goal is to build a notion P attached to g that lets the characteristic data be read as honest formulas, stable under base change, so that density arguments and normality results can later be applied on the regular locus. What is missing is a construction of such a notion P, one that works uniformly over any field, interacts correctly with extensions, and allows invariant formulas to be evaluated at a universal element.",
+ "forbidden_terms": [
+  "W(g)",
+  "schéma",
+  "scheme",
+  "k-algebra",
+  "points",
+  "affine space",
+  "functor of points",
+  "vector group"
+ ],
+ "reference": "W(g) is the k-scheme whose value on each commutative k-algebra A is the set g ⊗_k A, functorially in A. Equivalently, W(g) is Spec of Sym(g∨), so that its A-valued points are exactly the elements of g ⊗_k A.",
+ "examples": [
+  "W(k) for g = k: the affine line over k, the one-dimensional case.",
+  "For g = k^n: affine n-space over k, whose A-valued points are A^n.",
+  "For g = sl_2 over Q: affine 3-space over Q, with coordinate ring a polynomial ring in three variables.",
+  "For g = F_q^2 over a finite field F_q: its F_{q^2}-valued points are g ⊗ F_{q^2}, which functions on the rational elements alone cannot see."
+ ],
+ "nonexamples": [
+  "The multiplicative group G_m, whose A-valued points are the units of A, not all of A.",
+  "The closed subscheme x^2 = 0 of the affine line, whose A-valued points are the square-zero elements of A, not all of A.",
+  "The finite set of rational elements of g over F_q, which carries no data over extensions of scalars."
+ ],
+ "old_notion": "The plain set of k-valued elements of g, or the variety g(k) considered without its behavior under extensions of scalars.",
+ "leak": []
+}

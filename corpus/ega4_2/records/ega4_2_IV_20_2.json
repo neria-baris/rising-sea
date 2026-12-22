@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_20#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~4",
+ "page": 160,
+ "term": "Reg(X) (lieu régulier)",
+ "move": "Replace a failure locus by its complementary success locus.",
+ "guiding_question": "Can a local property be organized into an open region?",
+ "situation": "Take a scheme X of finite type over a field and consider the points of X at which the local geometry is as well-behaved as possible. For curves there is a familiar picture: under suitable hypotheses, the locus of such well-behaved points is open, so a property holding at one point persists in a neighbourhood of it. The model example is a plane curve whose badly behaved points form a finite set, away from which everything is controlled. The target is to determine, for a general X, when the well-behaved points form an open subset of X, and to build a systematic criterion for this. What is missing is a notion P attached to each point of X that singles out the well-behaved points in a way that can be tested algebraically and that is stable under passing to generizations. Without such a notion P, the good local behaviour cannot be organized into an open region, and the openness question stays out of reach. The natural strategy is to isolate the set where P fails, show that this set is closed, and reduce openness to a condition on generic points.",
+ "forbidden_terms": [
+  "Reg(X)",
+  "lieu régulier",
+  "régulier",
+  "regular locus",
+  "regular",
+  "singular",
+  "Sing(X)"
+ ],
+ "reference": "For a locally noetherian scheme X, Reg(X) is the set of points x of X at which X is regular, that is, the complement in X of Sing(X), the closed set of points where X is not regular. Equivalently, x lies in Reg(X) exactly when the local ring O_{X,x} is a regular local ring.",
+ "examples": [
+  "A closed point of the affine line over a field k, whose local ring is a discrete valuation ring.",
+  "The generic point of the nodal cubic y^2 = x^2(x+1), whose local ring is a field.",
+  "Every point of Spec Z, since every local ring of Spec Z is a discrete valuation ring or a field.",
+  "Every point of a smooth variety over a field k."
+ ],
+ "nonexamples": [
+  "The origin of the plane curve xy = 0, whose local ring is not regular.",
+  "The origin of the cuspidal cubic y^2 = x^3 over a field, whose local ring is not regular.",
+  "The unique closed point of Spec k[x]/(x^2), whose local ring k[x]/(x^2) is not regular."
+ ],
+ "old_notion": "The smooth locus, the set of points at which X is smooth over the base; this is a stronger condition than regularity, since smoothness imposes conditions beyond the regularity of the local rings.",
+ "leak": []
+}

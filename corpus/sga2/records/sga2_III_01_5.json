@@ -1,0 +1,33 @@
+{
+ "id": "sga2_III_01#5",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_III",
+ "page": 30,
+ "term": "élément M-régulier",
+ "move": "Witness a collective non-degeneracy condition by a single operator that is injective and therefore yields a short exact sequence for induction.",
+ "guiding_question": "Is there a single operation that loses no information and passes my problem to a strictly smaller quotient?",
+ "situation": "Let A be a commutative noetherian ring, I an ideal of A, and M and N finitely generated A-modules, with every element of N killed by some power of I. One knows that Hom_A(N, M) vanishes and wants to conclude that all higher groups Ext^i_A(N, M) vanish as well. The natural route is induction on i. The model case is a polynomial ring in several variables with I the ideal of the origin, where a single coordinate function is the obvious candidate for a suitable element of I. The difficulty is that the available hypothesis concerns the whole ideal I, namely that no nonzero element of M is annihilated by all of I. This hypothesis yields no exact sequence to work with, so it cannot drive the induction directly. What is missing is a notion P of a single element f of A, relative to M, such that the operation f determines on M is well behaved, loses no information, and passes the problem to a strictly smaller quotient. Constructing such a notion P, and showing that a suitable f with property P can always be found inside I, is the open problem.",
+ "forbidden_terms": [
+  "M-regular",
+  "M-régulier",
+  "élément M-régulier",
+  "regular element",
+  "non-zero-divisor",
+  "homothétie"
+ ],
+ "reference": "An element a of a commutative ring A is called M-regular, for an A-module M, when the homothety m ↦ am from M to M is injective. Equivalently, for every m in M, am = 0 implies m = 0.",
+ "examples": [
+  "A = k[x], M = A: the element x is M-regular, since multiplication by x on k[x] is injective.",
+  "A = k[x, y], M = A/(x): the element y is M-regular, since k[y] has no nonzero y-torsion.",
+  "A = Z, M = Z/4Z: the element 3 is M-regular, since it is a unit and multiplication by it is bijective.",
+  "A = Z, M = Z: the element 7 is M-regular, since 7m = 0 forces m = 0."
+ ],
+ "nonexamples": [
+  "A = Z, M = Z/6Z: the element 2 is not M-regular, since 2 · 3 = 0 in Z/6Z with 3 nonzero.",
+  "A = k[x, y], M = A/(x): the element x is not M-regular, since x acts as zero on M.",
+  "A = k[x]/(x^2), M = A: the element x is not M-regular, since x · x = 0 with x nonzero."
+ ],
+ "old_notion": "A condition on the whole ideal I: that no nonzero element of M is annihilated by all of I, which gives no single element to work with.",
+ "leak": []
+}

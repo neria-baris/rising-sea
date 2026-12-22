@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_05#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 299,
+ "term": "stabilisateur de la section diagonale F",
+ "move": "Collect pointwise symmetry subobjects by pulling the arrow map back along the diagonal of the varying object space.",
+ "guiding_question": "How can I package the varying symmetry groups of all objects into one geometric object whose properties control a quotient?",
+ "situation": "Consider a group scheme G acting on a scheme X over a base S, together with the associated action groupoid whose objects are the points of X. Each point x carries a symmetry subgroup Gx of elements of G that fix x, and as x varies these subgroups form a family over X. The goal is to construct a quotient of X by G. Experience with examples suggests that the existence and good behaviour of such a quotient depend on how this family of symmetry subgroups varies over the base. Pointwise information alone does not capture this variation. The subgroups may fail to be flat over X, their infinitesimal structure may jump, and finite versus trivial symmetry at individual points have different consequences. Known results show that when a notion P holds for the family, one obtains a quotient on a dense saturated open subset, and that a stronger form of the condition gives representability of the orbit relation. What is missing is a single geometric object over X that packages all these symmetry groups together, so that notion P can be formulated and checked on it.",
+ "forbidden_terms": [
+  "stabilisateur",
+  "section diagonale",
+  "stabilizer",
+  "diagonal section",
+  "stabilizer scheme"
+ ],
+ "reference": "Let G be an S-group scheme acting on an S-scheme X, with d0, d1: G ×_S X → X ×_S X given by (g,x) ↦ (x, gx), and let Δ: X → X ×_S X be the diagonal. The stabilizer of the diagonal section is the X-group scheme F = (G ×_S X) ×_{X ×_S X} X, obtained by pulling back Δ along (d0,d1) and regarded as a closed subscheme of G ×_S X over X. Its fibre over a point x is the stabilizer of x.",
+ "examples": [
+  "Trivial action of G on X: F is the whole product G ×_S X.",
+  "Free action of Z/2 on a scheme X: F is the identity section, isomorphic to X.",
+  "Scaling action of G_m on the affine line over a field: the fibre over 0 is all of G_m, and the fibre over any other point is trivial.",
+  "Conjugation action of a group scheme on itself: F is the centralizer group scheme over the base."
+ ],
+ "nonexamples": [
+  "The orbit relation, i.e. the image of (d0,d1) in X ×_S X, which is a subscheme of X ×_S X rather than of G ×_S X.",
+  "The product G ×_S X itself for a nontrivial action, since it contains pairs (g,x) with gx ≠ x.",
+  "The quotient X/G, which is not a group scheme over X."
+ ],
+ "old_notion": "",
+ "leak": []
+}

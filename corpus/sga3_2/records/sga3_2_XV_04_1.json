@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XV_04#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~1",
+ "page": 280,
+ "term": "famille cohérente de sous-groupes M(n)",
+ "move": "Connect finite approximations by the transition maps forced by the model.",
+ "guiding_question": "Which compatibility must approximations satisfy to come from one object?",
+ "situation": "Let T be an algebraic torus over a field whose characteristic does not divide q, and for each power n of q let M(n) be a finite subgroup scheme of T. The model example is the family of q-power torsion subgroup schemes nT of a torus, which fit together as n grows. The goal is to reconstruct a relative subtorus of T from a given collection of finite subgroup schemes, under the fiber and affine-containment hypotheses assumed in the payoff theorem. The difficulty is that each subgroup M(n) can be studied on its own, yet knowing the individual subgroups does not tell us whether they are the levels of one single subtorus. Each level looks reasonable in isolation, but the levels do not yet constrain one another. We are looking for a notion P that such a family must satisfy in order to come from one object, and identifying P is exactly what is missing.",
+ "forbidden_terms": [
+  "famille cohérente",
+  "coherent family",
+  "cohérente",
+  "coherent",
+  "coherence",
+  "compatible family"
+ ],
+ "reference": "A family (M(n)) indexed by the powers n of q is coherent if, for every m dividing n, the image of M(n) under multiplication by n/m equals M(m), that is, (n/m)·M(n) = M(m). For the torsion family of a torus this says that the image of T[n] under the map [n/m] is T[m].",
+ "examples": [
+  "G_m over a field, with M(n) = μ_n, the group of n-th roots of unity.",
+  "Any torus T, with M(n) = T[n], its n-torsion subgroup scheme.",
+  "G_m^2, with M(n) = μ_n × μ_n.",
+  "Any torus T, with M(n) the trivial subgroup for every n."
+ ],
+ "nonexamples": [
+  "M(n) = μ_n for n odd and trivial for n even: for n = 6 and m = 3, the image of M(6) under multiplication by 2 is trivial, but M(3) = μ_3.",
+  "M(n) = μ_n × 1 for n even and 1 × μ_n for n odd: for n = 6 and m = 3, the image of M(6) under multiplication by 2 is μ_3 × 1, but M(3) = 1 × μ_3."
+ ],
+ "old_notion": "An individual finite subgroup scheme of level n, considered separately, with no constraint linking the subgroups at different levels.",
+ "leak": []
+}

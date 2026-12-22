@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_13#3",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 101,
+ "term": "morphisme projectif",
+ "move": "Replace the fixed coordinate model by the family of models attached to arbitrary finitely generated data on the base.",
+ "guiding_question": "Is my standard model tied to a choice of coordinates, and what is its coordinate-free version that varies with arbitrary data over the base?",
+ "situation": "Let Y be a base scheme and consider Y-schemes X whose structure over Y we want to control. Over a field there is a familiar model: a closed subscheme of a fixed space with homogeneous coordinates, cut out by homogeneous polynomial equations. Such varieties are complete and are easy to handle. Over an arbitrary base, however, the natural data are not coordinates. One has a quasi-coherent module E of finite type on Y, or a graded quasi-coherent algebra of finite type generated in degree one, and neither need be free. We want to attach to each such Y-scheme X a property of its morphism to Y that is stable under base change and implies properness. We also want the converse: over noetherian or quasi-compact bases, proper morphisms with the right local data should have this property. What is missing is a notion P that is coordinate-free, does not depend on a chosen presentation, and gives the same class whether one describes X as a closed subscheme of a bundle of hyperplanes or through a graded algebra.",
+ "forbidden_terms": [
+  "projective",
+  "projectif",
+  "projective morphism",
+  "morphisme projectif",
+  "Proj",
+  "projective bundle"
+ ],
+ "reference": "A Y-scheme X is projective over Y if X is Y-isomorphic to a closed subscheme of P(E) for some quasi-coherent module E of finite type on Y, equivalently to Proj of a quasi-coherent graded algebra over Y that is of finite type and generated in degree one. A morphism f: X -> Y is projective if it makes X a projective Y-scheme.",
+ "examples": [
+  "P^n_Y over any base Y, the case E = O^(n+1).",
+  "A plane conic over Z, a closed subscheme of P^2_Z cut out by one homogeneous quadratic polynomial.",
+  "Proj of Y[x_0,...,x_n]/I over Y, for a homogeneous ideal I of a polynomial ring over Y.",
+  "A conic bundle over a curve B: a closed subscheme of P(E) with E a locally free module of rank 3 on B."
+ ],
+ "nonexamples": [
+  "The affine line A^1_Y over Y: of finite type, but not proper, so it fails.",
+  "P^1 over a field minus one rational point: quasi-projective but not proper, so it fails.",
+  "A non-algebraic complex torus of dimension 2: proper over C but admitting no closed embedding into a projective space, so it fails."
+ ],
+ "old_notion": "Closed subscheme of P^n_Y for a fixed n, requiring global homogeneous coordinates over the base.",
+ "leak": []
+}

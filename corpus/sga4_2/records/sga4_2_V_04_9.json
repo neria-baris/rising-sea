@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_04#9",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 33,
+ "term": "cohomologie à supports dans une famille Φ (ℋ_Φ, H_Φ, Ext_{A,Φ})",
+ "move": "Derive the filtered colimits of fixed-support degree-zero functors.",
+ "guiding_question": "How do derived invariants persist when supports vary over an entire family?",
+ "situation": "Let (E, A) be a ringed topos, N a left A-module, and X an object of E. When a single closed subobject Z of X is fixed, the sections of N concentrated on Z, together with their higher derived functors and the Ext groups they produce, form a well-behaved theory. The model example is the classical case where Z is the only closed piece under consideration. The aim is to run the same construction not for one closed piece but for an entire collection of closed pieces, so that the resulting invariants reflect how the collection as a whole sits inside X. The difficulty is that such a collection has no single largest member, so there is no obvious object against which to take sections, and it is unclear whether local and global versions of these sections agree. One expects that a notion P, imposed on the collection, would make its indexing well behaved enough for the operations used in higher derived functors to commute with the passage from single pieces to the whole collection. The open question is how derived invariants behave when the pieces vary over the entire collection, and what structure the collection must carry for the theory to be stable.",
+ "forbidden_terms": [
+  "family of supports",
+  "famille de supports",
+  "cohomology with supports",
+  "cohomologie à supports",
+  "support family",
+  "Φ-cohomology"
+ ],
+ "reference": "A family of supports Φ on E is a set of closed subobjects of X that is stable under finite unions and under passage to closed subobjects. For such Φ, ℋ^0_Φ(N) is the limit over Z in Φ of ℋ^0_Z(N), and H^0_Φ(E,N) is the limit over Z in Φ of H^0_Z(E,N). The groups Hom_{A,Φ} and Ext^0_{A,Φ} are defined as direct limits over Z in Φ of the corresponding fixed-Z groups, and the cohomology functors with supports in Φ are the right derived functors of these.",
+ "examples": [
+  "The set of all closed subobjects of a fixed closed Z: recovers the fixed-Z theory, since every member lies under Z.",
+  "The set of all closed subobjects of X: gives the global cohomology of X with coefficients in N.",
+  "For a locally compact Hausdorff space, the set of all compact closed subsets: stable under finite unions and closed subsets, so it yields compactly supported cohomology.",
+  "The set {∅}: stable under all operations, and gives zero in every degree above 0."
+ ],
+ "nonexamples": [
+  "The two-element set {Z1, Z2} of closed subobjects with Z1 ∪ Z2 not in the set: fails stability under finite unions.",
+  "The singleton {X} in a space with proper nonempty closed subsets: stable under unions but not under passage to closed subobjects.",
+  "The collection of all open subsets: the right kind of indexing, but the members are not closed, so the construction does not apply."
+ ],
+ "old_notion": "Cohomology and Ext with supports in a single fixed closed subobject Z, i.e. ℋ^0_Z and H^0_Z for one Z.",
+ "leak": []
+}

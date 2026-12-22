@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_06#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 45,
+ "term": "foncteur cofinal (entre catégories localement cofiltrantes sur 𝒮)",
+ "move": "Localize the domination and equalization conditions for cofinality.",
+ "guiding_question": "Which local refinement conditions leave a limit unchanged?",
+ "situation": "We study diagrams indexed by categories that are filtered locally on a site 𝒮, where local limits of a system are computed as sections of a sheaf of limits. On the one-point site, the setting reduces to the classical theory of filtered diagrams, where a reindexing map leaves limits unchanged whenever it meets a familiar criterion. The goal is to reindex a local system along a comparison functor F between two such indexing categories without changing its local limit. The difficulty is that a single global index dominating a given object need not exist, even though after passing to a covering of 𝒮, suitable indices do exist and can be compared. One wants a notion P of a functor F, local on 𝒮, that holds automatically in the one-point case when the classical criterion holds, and that guarantees the local limit is preserved under restriction along F. What is missing is a precise local formulation of P that works on coverings. Find a notion P that does this.",
+ "forbidden_terms": [
+  "cofinal",
+  "cofinal functor",
+  "foncteur cofinal",
+  "cofinalité",
+  "cofinality",
+  "locally cofiltrant",
+  "local domination"
+ ],
+ "reference": "A 𝒮-functor F: ℒ → ℳ between locally cofiltrant 𝒮-categories is cofinal if (CF1) for every object μ of ℳ over U in 𝒮 there is a covering {U_i → U} and, over each U_i, an object λ_i of ℒ together with a morphism F(λ_i) → μ|U_i over U_i. It is also required that (CF2) for every pair of parallel arrows α, β: μ ⇉ μ' lying over the same morphism of 𝒮, there is a covering on which, for some object λ of ℒ and some arrow γ: F(λ) → μ, one has αγ = βγ.",
+ "examples": [
+  "The identity 𝒮-functor on any locally cofiltrant 𝒮-category.",
+  "On the one-point site, the inclusion of ℕ into the poset of nonnegative reals, which is cofinal in the classical sense.",
+  "On the one-point site, the inclusion of the poset of initial segments {1,...,n} into the poset of finite subsets of ℕ ordered by inclusion.",
+  "On the one-point site, the inclusion of ℕ into the poset of finite subsets of ℕ, sending n to {1,...,n}, viewed as a cofinal reindexing."
+ ],
+ "nonexamples": [
+  "On the one-point site, the inclusion of the two-element chain {0 < 1} into ℕ, which fails to dominate the object 2.",
+  "On the one-point site, the inclusion of the discrete two-point category into a filtered poset, which dominates no common upper bound of its objects."
+ ],
+ "old_notion": "The classical reindexing condition for filtered diagrams, requiring a single global dominating index and global equalization of parallel arrows, which may fail for sheaf-valued diagrams over a non-trivial site.",
+ "leak": []
+}

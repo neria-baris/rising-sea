@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_39#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 315,
+ "term": "anneau local parafactoriel",
+ "move": "Specialize a relative extension property to the closed point of a local object and express it through invariants of the punctured neighbourhood.",
+ "guiding_question": "What does my global extension property say at a single point, in terms of the punctured neighbourhood of that point?",
+ "situation": "Let A be a noetherian local ring with maximal ideal m and residue field k. Write X for its spectrum, with closed point a. Among regular local rings of dimension at least two, the behaviour away from the closed point is unusually tame, and this tameness is what one would like to exploit. A discrete valuation ring behaves differently: rational data defined off the closed point can fail to come from A itself. The open problem is to find a property of A that is expressed at the closed point alone, so that it can be tested on one local ring at a time. Such a property would have to capture the extension behaviour of functions and invertible sheaves on neighbourhoods of the point, without quantifying over every open subset of X and every invertible sheaf on each of them. If it existed, it would support induction on the dimension of A. What is missing is a ring-theoretic characterization of a notion P that is equivalent to the global statement, together with a proof that this characterization splits into a depth condition and a vanishing condition on a Picard group, so that each part can be studied with its own tools.",
+ "forbidden_terms": [
+  "parafactoriel",
+  "parafactorial",
+  "parafactoriality",
+  "factoriel",
+  "factorial",
+  "factoriality",
+  "unique factorization"
+ ],
+ "reference": "A local ring A is parafactorial if, with X = Spec(A) and a its closed point, the pair (X, {a}) is parafactorial. Equivalently, for every open U of X, restriction from U to U minus {a} induces bijections on global sections of the structure sheaf and on isomorphism classes of invertible sheaves (Picard groups).",
+ "examples": [
+  "k[[x, y]]: the power series ring in two variables over a field is regular of dimension two.",
+  "k[x, y] localized at the maximal ideal (x, y): a regular local ring of dimension two.",
+  "The local ring at a smooth point of a smooth affine surface over a field: regular of dimension two.",
+  "A regular local ring of dimension three, such as k[[x, y, z]]."
+ ],
+ "nonexamples": [
+  "k[[t]], a discrete valuation ring: rational functions on the punctured spectrum do not all extend to the whole spectrum.",
+  "The local ring at the vertex of the affine cone over a plane cubic curve: it is normal of dimension two, but the punctured spectrum carries a nontrivial invertible sheaf."
+ ],
+ "old_notion": "Factorial local ring (every nonzero nonunit is a product of primes, i.e. a unique factorization domain). It is stronger than parafactoriality: a factorial local ring is parafactorial, but not conversely.",
+ "leak": []
+}

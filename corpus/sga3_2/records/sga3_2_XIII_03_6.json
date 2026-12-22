@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIII_03#6",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 207,
+ "term": "élément régulier de g",
+ "move": "Select the objects where a semicontinuous invariant takes its generic minimum, expressed as the non-vanishing of one universal function.",
+ "guiding_question": "At which instances is my invariant as small as it can generically be, and what rigidity does that force on their neighbours?",
+ "situation": "Let g be a finite-dimensional Lie algebra over an infinite field, with g = gl_n as the model. For an element a of g, the map ad(a) acts on g, and one can attach to a a subspace of elements killed by high powers of ad(a). The question is how large this attached subspace must be. In gl_n, a matrix with n distinct eigenvalues is the model example: its attached subspace is exactly its centralizer, of dimension n, which is as small as it gets for a matrix of that size. For an arbitrary element, however, the attached subspace can be large, and for a = 0 it is all of g. We want to single out elements whose attached subspace is nilpotent and as small as possible, so that the selected elements form an open set stable under extension of the base field, and so that each such element lies in a unique maximal such subspace. What is missing is a notion P of elements, defined by an explicit numerical condition on the attached subspace, that produces exactly these elements and survives passage to finite fields. Find the condition that characterizes P.",
+ "forbidden_terms": [
+  "régulier",
+  "élément régulier",
+  "regular",
+  "regular element",
+  "rank"
+ ],
+ "reference": "An element a of g is regular if the coefficient c_{n-r}(a) of t^r in det(t·1 − ad a) is nonzero, where n = dim g and r = rank g. Equivalently, the nilspace Nil(a, g) = ker (ad a)^n has dimension exactly r, its minimal possible value.",
+ "examples": [
+  "In gl_2, diag(1, 2): distinct eigenvalues, centralizer of dimension 2 = r.",
+  "In gl_n, the nilpotent Jordan block J_n: its centralizer is the polynomials in J_n, of dimension n.",
+  "In sl_2, the element h = diag(1, -1): its centralizer is span(h), of dimension 1 = r.",
+  "In sl_2, the nilpotent element e = [[0,1],[0,0]]: its centralizer is span(e), of dimension 1 = r."
+ ],
+ "nonexamples": [
+  "In gl_2, the zero matrix: its centralizer is all of gl_2, of dimension 4 > 2.",
+  "In sl_3, the minimal nilpotent e_12: its centralizer has dimension 4 > 2.",
+  "In sl_3, diag(1, 1, -2): its centralizer is gl_2 intersected with sl_3, of dimension 3 > 2."
+ ],
+ "old_notion": "An element whose attached subspace has minimal dimension only among rational points of g, a condition that is not stable under finite fields.",
+ "leak": []
+}

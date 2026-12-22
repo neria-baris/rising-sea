@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_38#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 303,
+ "term": "enveloppe affine du X-préschéma U, notée Aff(U/X)",
+ "move": "Replace a yes-or-no property by the universal approximation having that property, together with its comparison map.",
+ "guiding_question": "If my object lacks a property, is there a universal object with the property that receives it, and does its formation commute with localization?",
+ "situation": "Let X be a base scheme and let U be an X-scheme that is quasi-compact and quasi-separated over X, but not known to be affine over X. The model case is the plane over X with its origin removed: every regular function on this open subset extends across the removed point, so the functions alone recover the whole plane, a phenomenon of Hartogs type. For a birational morphism whose exceptional set must be controlled, one needs to decide, for open subsets of the total space, when they behave as affine schemes over X, in order to prove a purity theorem of van der Waerden type for the ramification locus. At present, affineness of U over X is only a yes-or-no property. There is no object attached to U over X that can be compared with U, localized over the local rings of X, and used to measure how far U is from being affine. What is missing is a notion P: an affine X-scheme built from U, together with a canonical X-morphism from U to it, whose formation is stable under localization on X. With such a notion P, one could ask whether the non-affine locus of U has high codimension and whether the comparison map is surjective onto X when that locus is small.",
+ "forbidden_terms": [
+  "affine envelope",
+  "enveloppe affine",
+  "Aff(U/X)",
+  "envelope",
+  "enveloppe",
+  "Spec(f_*O_U)",
+  "U°"
+ ],
+ "reference": "For a quasi-compact, quasi-separated X-scheme U, the affine envelope U° = Aff(U/X) is the affine X-scheme Spec(f_*O_U), where f_*O_U is the pushforward of the structure sheaf, together with the canonical X-morphism U → U°. It is the affine X-scheme representing the functor V ↦ Hom_X(U, V) on affine X-schemes.",
+ "examples": [
+  "U = A^2_k minus the origin over a field k: its affine envelope is A^2_k itself.",
+  "U = P^1_k over a field k, which is proper: its affine envelope is Spec k, since the global functions are k.",
+  "U = the affine line over k with doubled origin: its affine envelope is A^1_k, since the global functions are k[x].",
+  "U = any affine X-scheme V: its affine envelope is V itself, with the identity morphism."
+ ],
+ "nonexamples": [
+  "The punctured plane A^2_k minus the origin with its structure morphism to Spec k: the affine envelope is A^2_k, so Spec k does not represent the functor.",
+  "The plane over k with doubled origin: it is not quasi-separated, so the construction does not apply to it."
+ ],
+ "old_notion": "Affineness of U over X (U being an affine X-scheme), a yes-or-no property.",
+ "leak": []
+}

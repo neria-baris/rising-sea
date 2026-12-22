@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_11#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 86,
+ "term": "ample relativement à f (f-ample)",
+ "move": "Turn an absolute property into a property of maps by requiring it over each member of an affine cover of the target, then check that the choice of cover does not matter.",
+ "guiding_question": "Which property have I defined for a single object, and what is its version for a family over a parameter space, testable locally on the parameters?",
+ "situation": "One works with morphisms f: X→Y of schemes with X quasi-compact over Y, and an invertible sheaf L on X. For a single quasi-compact scheme there is a good positivity condition on L, tested through global sections: powers of L have enough sections to give a basis of the topology by non-vanishing loci of affine type. The model example is a family of projective varieties over a parameter space T, sitting as a closed or locally closed subscheme of P^n x T, with L the restriction of O(1); here L embeds each fibre, at least locally over T. One wants to define quasi-projective and projective morphisms over an arbitrary base, and to show that for a graded algebra of finite type over a quasi-compact Y some twist of the structure sheaf is invertible and positive in the relevant sense, with X mapping as a dense open into the Proj of the direct image algebra. The difficulty is that over a general base Y there are too few global sections, so the absolute condition on X cannot be tested, and it says nothing specific about the fibres of f. Over an affine base, the condition is known to be equivalent to some power of L being very positive relative to the morphism, and that latter condition is local on Y. What is missing is a notion P for the pair (f, L) that reduces to the absolute condition when Y is affine, is checkable locally on the base, and allows proofs to reduce to affine Y.",
+ "forbidden_terms": [
+  "ample",
+  "f-ample",
+  "relatively ample",
+  "ample relativement",
+  "Y-ample",
+  "ampleness",
+  "relative ampleness"
+ ],
+ "reference": "Let f: X→Y be a quasi-compact morphism and L an invertible O_X-module. L is f-ample (ample relative to f, or to Y) if there exists a covering of Y by affine open sets U_α such that, for every α, the restriction of L to X_α = f^{-1}(U_α) is ample on X_α in the absolute sense.",
+ "examples": [
+  "O(1) restricted to a closed subscheme X of P^n x T, relative to the projection to T",
+  "O(1) on P^n_Y relative to the structure morphism P^n_Y→Y",
+  "Any invertible sheaf on X when Y is affine and X carries an ample sheaf, e.g. X projective over a field, relative to X→Spec k",
+  "A suitable twist O(d) on Proj of a finite-type graded algebra over a quasi-compact Y, relative to the structure map"
+ ],
+ "nonexamples": [
+  "The trivial sheaf O_X on a positive-dimensional projective variety X over a field, relative to X→Spec k",
+  "A sheaf of negative degree, such as O(-1) on P^1, relative to P^1→Spec k",
+  "A sheaf on a family whose restriction to a fibre has no positivity, such as one with degree 0 on a curve fibre, relative to the family map"
+ ],
+ "old_notion": "Absolute ampleness of an invertible sheaf on a quasi-compact scheme X (EGA II 4.5), tested by global sections on X itself.",
+ "leak": []
+}

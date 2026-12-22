@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_39#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 570,
+ "term": "voisinage infinitésimal de l’origine (G0)",
+ "move": "Take the kernel of an approximation to isolate what it forgets.",
+ "guiding_question": "What part of an object disappears under a simplifying quotient?",
+ "situation": "A formal group G over a perfect field of characteristic p is given, together with a morphism p from G to an étale formal group G_e that simplifies it. What is known: the points of G over the field form a discrete set, and G_e records only that discrete information. The model example is a connected formal group, where the identity is the only underlying point and all the structure is local. One wants to separate the part of G that the simplification destroys from the part it keeps, so that the two can be studied independently. The goal is to construct a sub-object of G that captures exactly the local structure at the identity, the structure that no étale quotient can see. What is missing is a notion P: a way to name the portion of G that lies over the points which p sends to the identity of G_e. Once P is available, one expects an exact sequence 1 → (P-part) → G → G_e → 1 for a topologically flat G. Currently one can describe G_e and the points of G, but not the local rings sitting over those points. Decide what the right object is, and show that it is determined by p alone, without choosing coordinates.",
+ "forbidden_terms": [
+  "G0",
+  "infinitesimal neighbourhood",
+  "voisinage infinitésimal",
+  "infinitesimal",
+  "infinitésimal",
+  "kernel",
+  "Ker(p)"
+ ],
+ "reference": "Let G be a formal group over a field, and let p: G → G_e be a morphism to an étale formal group G_e. The subobject G0 := Ker(p) is the fibre of p over the identity section of G_e, and it is called the infinitesimal neighbourhood of the origin of G. Its underlying structure is local at the identity, so that G0 is the part of G lost under passage to the étale quotient.",
+ "examples": [
+  "The formal additive group over F_p: it is connected, so G0 equals all of G and G_e is trivial.",
+  "The p-divisible group μ_{p^∞} over F_p: it is connected, so its G0 is the whole group.",
+  "The p-divisible group μ_{p^∞} × Q_p/Z_p over F_p: here G0 = μ_{p^∞} and G_e = Q_p/Z_p.",
+  "The formal group of an ordinary elliptic curve over F_p, where the connected part is the formal group and the étale part is the étale quotient."
+ ],
+ "nonexamples": [
+  "The étale quotient G_e itself: it carries no local structure at the identity, so it is not G0.",
+  "The reduced subscheme of points of G over the field: it keeps the points but discards the local rings at the identity.",
+  "The full group G without any quotient: it contains both the local and the étale parts, so it is not the local part alone."
+ ],
+ "old_notion": "The reduced set of identity points, which keeps no local ring structure at the identity.",
+ "leak": []
+}

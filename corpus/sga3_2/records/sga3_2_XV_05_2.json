@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XV_05#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~1",
+ "page": 292,
+ "term": "sous-tore, sous-tore maximal, sous-groupe de Cartan, sous-groupe de Borel, sous-groupe parabolique (sur une base S quelconque)",
+ "move": "Extend a classical notion by testing it on the appropriate geometric component of each fiber.",
+ "guiding_question": "Which fiberwise core preserves the classical notion in a more general family?",
+ "situation": "Let S be a base scheme and G a group scheme over S. The fibres G_s need not be smooth, connected, or even reduced. Over an algebraically closed field, for a smooth connected linear algebraic group, there is a well-developed theory of distinguished subgroups, built from root data and characterised by how each subgroup sits inside the ambient group. The aim is to carry a notion P of distinguished subgroup over to an arbitrary base S, so that a subgroup scheme of G over S is P-type whenever its fibres behave as expected, and so that the loci in S where the fibrewise properties hold are constructible. The difficulty is that G_s may have several connected components, may be nonreduced, and may be nonsmooth. The classical characterisation therefore cannot be applied fibre by fibre without first choosing a suitable substitute for the identity component. One also needs the family itself, not only its fibres, to be well behaved over S, and the naive fibrewise definition does not guarantee this. Over fields, the classical notion survives in special cases, but no uniform construction over a general base is currently available for the notion P. Find a notion P that restricts to the classical one on smooth connected fibres and yields a constructible fibrewise criterion.",
+ "forbidden_terms": [
+  "torus",
+  "tore",
+  "sous-tore",
+  "maximal torus",
+  "Cartan",
+  "Borel",
+  "parabolic",
+  "parabolique"
+ ],
+ "reference": "For a group scheme G over a base S, a monomorphism H → G making H a subgroup is a torus, maximal torus, Cartan, Borel or parabolic subgroup of G over S if H is smooth over S and, for each geometric point s of S, the fibre H_s is the corresponding classical object inside the reduced neutral component of G_s.",
+ "examples": [
+  "The diagonal torus of GL_n over S, with H = G_m^n embedded as diagonal matrices, where each fibre is a split torus in the identity component.",
+  "G_m over S embedded in itself, where H = G is smooth and each fibre is a torus equal to the reduced identity component.",
+  "The upper triangular Borel subgroup of GL_2 over S, smooth over S with connected fibres that are Borel subgroups of GL_2.",
+  "The diagonal torus of SL_2 over S, smooth with fibres that are split tori inside the identity component of SL_2."
+ ],
+ "nonexamples": [
+  "The closed subgroup mu_p inside G_m over a field of characteristic p, which is diagonalisable but nonsmooth, so its fibre fails smoothness.",
+  "The subgroup G_m times {-1} inside G_m times Z/2 over S, which is smooth with torus fibres but lies outside the reduced identity component.",
+  "The constant group Z/2 over S, which is smooth but finite, so its fibres are not tori."
+ ],
+ "old_notion": "The classical notion for smooth connected linear algebraic groups over an algebraically closed field, which does not extend to nonsmooth or disconnected fibres over a general base.",
+ "leak": []
+}

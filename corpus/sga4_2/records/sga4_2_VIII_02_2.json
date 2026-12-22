@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VIII_02#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 228,
+ "term": "localisé strict (of X)",
+ "move": "Name the schemes isomorphic over X to spectra of the strict local rings.",
+ "guiding_question": "Which part of a test object survives enlarging its field?",
+ "situation": "Let X be a scheme and let x be a point of X at which one wants to understand how X looks in a small neighbourhood, as seen from a separably closed background. The model case is an arithmetic curve over a finite field, where the local ring at a closed point is a discrete valuation ring with finite residue field, and finite étale covers of the curve are already well understood. One is trying to prove that finite étale covers of X split as expected when pulled back along a canonical family of X-schemes, each built from a chosen point of X together with a choice of separable residue data. The construction works, but the resulting objects are described only through that choice of point and data, so their behaviour across different points and different choices cannot be compared directly. What is missing is a notion P: an intrinsic characterization of these X-schemes as objects of the category of X-schemes, one that does not refer to the chosen point or to the choice of separable data, so that the family can be recognized from its own properties and compared uniformly.",
+ "forbidden_terms": [
+  "localisé strict",
+  "strict localization",
+  "strict localisation",
+  "strict henselization",
+  "strictly henselian",
+  "geometric point",
+  "strict local scheme"
+ ],
+ "reference": "Let X be a scheme. An X-scheme Z is a strict localization of X if there exists a geometric point x̄ of X, with underlying point x, such that Z is X-isomorphic to Spec of the strict henselization O^{sh}_{X,x̄} of the local ring O_{X,x} at x, where the residue field is extended by a separable closure. Equivalently, Z is isomorphic over X to Spec O^{sh}_{X,x̄} for some geometric point x̄ of X.",
+ "examples": [
+  "Spec of the separable closure k^sep of a field k, viewed over Spec k (the strict localization at the generic geometric point).",
+  "Spec of the strict henselization of Z_(p) at the prime p, with separable closure of F_p taken as residue data.",
+  "Spec of the strict henselization of k[t] at the origin, for k algebraically closed.",
+  "Spec of the strict henselization of a DVR at its closed point, with separable closure of the finite residue field."
+ ],
+ "nonexamples": [
+  "Spec of the ordinary local ring Z_(p) at the prime p (a localization, not strictly henselian).",
+  "Spec of the henselization of Z_(p) at p (henselian, but the residue field F_p is not separably closed).",
+  "Spec of the completion Z_p of Z_(p) at p (complete, but not a strict henselization)."
+ ],
+ "old_notion": "The henselization of the local ring O_{X,x} at a point x, which requires no separable-closure condition on the residue field.",
+ "leak": []
+}

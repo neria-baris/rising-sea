@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_29#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 228,
+ "term": "section méromorphe régulière (d'un Module inversible)",
+ "move": "Transport to a twisted object any property that is invariant under its structure group, by testing it in local trivializations.",
+ "guiding_question": "Which properties of the untwisted objects are invariant under the changes of chart, and therefore make sense on the twisted ones?",
+ "situation": "Let X be an integral complex variety, and let L be an invertible sheaf on X. Every nonzero rational section of L has a divisor, the formal sum of its zeros and poles, and these divisors form a group that controls the isomorphism classes of line bundles. A section of L is not a function, so the ring of functions on X does not act on it directly. A trivialization over an open set turns each section into a function there, but the construction then depends on a choice of trivialization. The model case is a nonzero rational section of a line bundle, whose divisor records its zeros and poles. The goal is a class of sections for which the divisor construction works without a chosen trivialization. Such sections should be closed under tensor product, should have inverses in the dual bundle, and should identify the sheaf of rational functions on X with the sheaf of these sections of L. The missing notion P is the condition on a section that makes this identification hold chart by chart and compatible with changes of trivialization. Determine P, and show that it is local and intrinsic.",
+ "forbidden_terms": [
+  "regular meromorphic",
+  "meromorphic section",
+  "section méromorphe régulière",
+  "méromorphe",
+  "meromorphic",
+  "régulière",
+  "invertible meromorphic"
+ ],
+ "reference": "A section s of an invertible module L over X is called a regular meromorphic section if, for every open subset U of X over which L is isomorphic to O_X, the image of s restricted to U under such an isomorphism is an invertible element of the ring of meromorphic functions on U. The condition is local, and it is checked on any trivializing cover.",
+ "examples": [
+  "the constant section 1 of the trivial bundle O_X on an integral variety X",
+  "a nowhere-vanishing holomorphic section of an invertible sheaf on a connected complex manifold",
+  "x^{-1} viewed as a rational section of the trivial bundle on the affine line, with a single pole at 0",
+  "a nonzero rational section of a line bundle on a smooth projective curve, whose divisor has a simple zero at one point"
+ ],
+ "nonexamples": [
+  "the zero section of any invertible sheaf",
+  "the section given by the nilpotent element epsilon of the ring k[epsilon]/(epsilon^2), which is a zero divisor",
+  "the section equal to 1 on one component and 0 on the other of two disjoint lines"
+ ],
+ "old_notion": "",
+ "leak": []
+}

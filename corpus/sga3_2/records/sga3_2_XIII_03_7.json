@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XIII_03#7",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 208,
+ "term": "sous-algèbre de Cartan de g",
+ "move": "Among formerly equivalent characterizations, adopt the one that keeps the needed theorems and is stable under extension, and define the general case by descent.",
+ "guiding_question": "Which of the classically equivalent definitions still supports my theorems when hypotheses are dropped, and which implications break?",
+ "situation": "Let g be a finite-dimensional Lie algebra over a field k of arbitrary characteristic, possibly finite. For the general linear algebra gl_n over an infinite field, the diagonal matrices form an abelian subalgebra that serves as the basic tool for diagonalising linear operators and for studying the structure of the algebra. One wants a canonical subalgebra of an arbitrary g that plays the same role: it should be determined by a well-chosen element, it should be unique in a controlled sense, and it should be preserved by automorphisms of g. Over the complex numbers, several natural characterisations of such a subalgebra coincide, and the proofs rely on characteristic zero and algebraic closedness. In arbitrary characteristic these characterisations separate. Some subalgebras with the expected algebraic properties contain no element with the expected minimality property, and over a finite field the element may not be defined over the base field at all. The goal is to find a notion P of subalgebra that is valid over every field, singles out a unique subalgebra containing each suitable element, is stable under extension of scalars, and yields conjugacy for Lie algebras of algebraic groups. What is missing is a choice of P over an arbitrary field k that reduces to the classical notion over infinite fields and is compatible with base change.",
+ "forbidden_terms": [
+  "Cartan subalgebra",
+  "sous-algèbre de Cartan",
+  "Cartan",
+  "regular element",
+  "élément régulier",
+  "Chevalley"
+ ],
+ "reference": "Over an infinite field k, a subalgebra d of g is Cartan if it satisfies condition (i) or (i bis) of Proposition 4.4, that is, d is a nilpotent maximal subalgebra of g that contains a regular element. Over an arbitrary field k, d is Cartan if its extension d ⊗ K is a Cartan subalgebra of g ⊗ K for some infinite extension K of k.",
+ "examples": [
+  "The diagonal matrices in gl_n(k) for an infinite field k.",
+  "The trace-zero diagonal matrices in sl_2(k) for an infinite field k of characteristic not 2.",
+  "The Lie algebra of a maximal torus of SL_n over an infinite field k."
+ ],
+ "nonexamples": [
+  "The upper triangular matrices in gl_2(k): they form a solvable subalgebra that is not nilpotent.",
+  "The scalar matrices kI in gl_2(k): they are abelian but properly contained in the diagonal matrices, which are also nilpotent.",
+  "The zero subalgebra of gl_2(k): it is nilpotent but not maximal among nilpotent subalgebras."
+ ],
+ "old_notion": "The classical characteristic-zero definition over algebraically closed fields: a nilpotent self-normalising subalgebra.",
+ "leak": []
+}

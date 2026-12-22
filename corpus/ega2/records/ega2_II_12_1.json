@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_12#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 91,
+ "term": "schéma quasi-affine",
+ "move": "Specialize a general positivity notion to its trivial datum, and recognize the resulting class as the subobjects of the simplest models.",
+ "guiding_question": "If my object is defined as a piece of some nice ambient object, is there a canonical ambient built from the object's own observables?",
+ "situation": "Let X be a scheme given only as an abstract geometric object. We can form its global regular functions, and sometimes these separate its points. A model case is the plane with the origin deleted: its points are separated by functions defined on the whole plane, yet X is not recovered as the spectrum of its global functions. A second case, the line with a doubled origin, shows that pathologies can occur even when X is locally well behaved. The goal is an intrinsic class of schemes, where membership is decided by looking at X alone and not by choosing a surrounding object containing it. Current descriptions depend on a chosen ambient space, and different choices can disagree about which points are separated. What is missing is a notion P, phrased only in terms of the sections of X and its structure sheaf, that holds exactly for the schemes one wants, that survives passing to suitable pieces, and that forces the global sections to generate the quasi-coherent sheaves on X.",
+ "forbidden_terms": [
+  "quasi-affine",
+  "schéma quasi-affine",
+  "quasi-affine scheme",
+  "quasi-affineness",
+  "quasi-compact open",
+  "induced closed subscheme"
+ ],
+ "reference": "A scheme is quasi-affine if it is isomorphic to an induced closed subscheme of a quasi-compact open subscheme of some affine scheme. Every affine scheme is quasi-affine, and an equivalent intrinsic formulation is that the scheme is quasi-compact and its structure sheaf is ample.",
+ "examples": [
+  "Spec Z, an affine scheme, which is trivially a closed subscheme of itself.",
+  "V(x) inside the affine line over a field, a closed subscheme of an affine scheme.",
+  "The open subscheme D(x) of the affine line over a field, which is itself affine and therefore quasi-affine.",
+  "Spec k[x,y]/(xy), a closed subscheme of the affine plane, which is affine and hence quasi-affine."
+ ],
+ "nonexamples": [
+  "The affine plane minus the origin: its open subset is not quasi-compact, so it cannot be a closed subscheme of a quasi-compact open of an affine scheme.",
+  "The projective line: it is proper and not affine, so it cannot sit as a closed subscheme of an open piece of an affine scheme.",
+  "The affine line with a doubled origin: it is not separated, while every subscheme of an affine scheme is separated."
+ ],
+ "old_notion": "A quasi-compact open subscheme of some affine scheme, which depends on the chosen ambient affine scheme and is not intrinsic to the scheme itself.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_41#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~9",
+ "page": 587,
+ "term": "morphisme de Frobenius Fr(X/k)",
+ "move": "Change the target by a base twist to make an operation relative.",
+ "guiding_question": "Can a twisted target make a natural operation compatible with its base?",
+ "situation": "We study formal k-varieties X whose coordinate rings are complete topological algebras over a pseudocompact base field k of characteristic p. The model case is classical: over a finite field F_p, an affine scheme with polynomial coordinate ring carries a canonical self-map that raises each coordinate to a fixed exponent, and this map interacts well with the rest of the structure. Our goal is to transport a construction of this kind to formal varieties over pseudocompact bases, producing a morphism that respects the base and can be used to show that a natural operation is a homomorphism of formal groups. The difficulty is that the obvious candidate does not respect the base: exponentiation of the coefficients changes the base as well, so the result is not a map over k. We are looking for a notion P that would let us produce, for each formal k-variety, a morphism to a suitably adjusted version of itself, compatible with the base and natural in X. Nothing in the existing theory supplies such a notion for pseudocompact bases, and we need it to prove the homomorphism property.",
+ "forbidden_terms": [
+  "Frobenius",
+  "Fr(X/k)",
+  "morphisme de Frobenius",
+  "Frobenius morphism",
+  "relative Frobenius",
+  "X^(p/k)",
+  "Fr"
+ ],
+ "reference": "For a formal k-variety X with complete topological coordinate algebra A over a field k of characteristic p, the relative Frobenius Fr(X/k): X → X^(p/k) is the morphism induced by the continuous map A ⊗_π k → A sending a ⊗ λ to a^p λ, where X^(p/k) is the formal variety whose coordinate algebra is A ⊗_π k with the base twisted by the Frobenius of k. It is a morphism over the base in the sense that it is compatible with the structure maps to k after twisting.",
+ "examples": [
+  "Spf k[[t]] over a perfect field k of characteristic p, where the comorphism sends t ⊗ λ to t^p λ.",
+  "The formal completion of the affine line over F_p at the origin, with its p-th power comorphism.",
+  "Spf k[[t_1, ..., t_n]] over k of characteristic p, with the coordinatewise p-th power comorphism.",
+  "A formal group Spf k[[t]] over a perfect field of characteristic p, whose relative Frobenius is a homomorphism of formal groups."
+ ],
+ "nonexamples": [
+  "The absolute p-th power endomorphism of Spf k[[t]], which is not a morphism over k because it changes the base.",
+  "The identity morphism X → X over k, which is k-linear but is not built from exponentiation of coordinates.",
+  "A formal variety over a field of characteristic zero, where no nonzero p-th power comorphism compatible with the base exists."
+ ],
+ "old_notion": "The absolute Frobenius endomorphism x ↦ x^p, which is an endomorphism of the variety but not a morphism over the base k.",
+ "leak": []
+}

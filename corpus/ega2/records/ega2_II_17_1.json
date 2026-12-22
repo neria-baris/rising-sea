@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_17#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 135,
+ "term": "anneau de valuation",
+ "move": "Choose as universal test objects the maximal elements of the order that encodes the phenomenon to be tested.",
+ "guiding_question": "What is the smallest family of probe objects such that testing my property on them is equivalent to testing it everywhere?",
+ "situation": "We study properness and separatedness of morphisms of schemes. Both are defined by closedness conditions that must hold after every base change, so they cannot be checked one base at a time. Classically, one tests a morphism by lifting points from a generic point to a special one, using an auxiliary spectrum. The model example is the local ring at a smooth point of a curve, where the order of vanishing records how a function behaves near the special point. Inside a fixed field K, one wants a small universal family of probe objects: testing a morphism on these probes should be equivalent to testing it everywhere. The probes should be determined by a single specialization of points. A notion P of this kind, attached to subrings of K, would reduce separatedness and properness to statements about those subrings, and would identify the points of a complete normal curve with the probes inside its function field. We have concrete examples but no uniform criterion selecting them.",
+ "forbidden_terms": [
+  "valuation ring",
+  "anneau de valuation",
+  "valuation",
+  "valuations",
+  "dominates",
+  "domination",
+  "dominating"
+ ],
+ "reference": "An integral domain A that is not a field, with fraction field K, is a valuation ring if it is maximal among local rings contained in K and different from K for the domination relation. Concretely, if B is a local ring with A contained in B, B different from K, and the maximal ideal of B intersected with A equal to the maximal ideal of A, then B equals A.",
+ "examples": [
+  "Z_(p), the localization of Z at a prime p, inside Q",
+  "k[[t]], the power series ring, inside k((t))",
+  "k[x]_(x), the localization of k[x] at x, inside k(x)",
+  "{f/g in k(x) : deg f <= deg g}, the local ring at infinity, inside k(x)"
+ ],
+ "nonexamples": [
+  "k[x,y]_(x,y) inside k(x,y): local and noetherian, but neither x/y nor y/x lies in it",
+  "k[x^2,x^3]_(x^2,x^3) inside k(x): local but not integrally closed, since x and x^{-1} both fail to lie in it",
+  "Z inside Q: an integral domain that is not local"
+ ],
+ "old_notion": "The local ring of a smooth point of a curve, i.e. a discrete valuation ring, which is a noetherian special case",
+ "leak": []
+}

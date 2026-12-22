@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_18#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": "145",
+ "term": "courbe algébrique sur k",
+ "move": "Define a class by a cluster of equivalent field-theoretic, local and topological conditions, without waiting for the general invariant behind them.",
+ "guiding_question": "Which equivalent formulations of this classical notion survive once I drop its tacit assumptions?",
+ "situation": "Classical geometry studies plane cubics, the projective line, and the compact Riemann surfaces attached to them. One wants to rebuild this theory in the language of schemes of finite type over a field k, where the objects of study may be reducible, singular, or non-reduced. The model is the classical picture: objects with a well-behaved topology, and the goal is to show that normal complete irreducible members of the class are exactly those on which rational maps extend and which are quasi-projective. General dimension theory for such schemes is not yet available, so the expected size of an object cannot be read off from a standard dimension function. Several candidate measurements of this size come from algebra and from topology, and one would like them to agree. Consider a notion P that picks out the schemes of the expected size inside the class of schemes of finite type over k, is stable under the operations used in the classical proofs, and does not depend on which measurement one starts from. Which formulation of P should be taken as the definition, and which candidate measurements survive when the tacit assumptions of the classical setting are dropped?",
+ "forbidden_terms": [
+  "algebraic curve",
+  "courbe algébrique",
+  "courbe",
+  "curve",
+  "one-dimensional",
+  "transcendence degree"
+ ],
+ "reference": "A algebraic curve over k is a nonempty algebraic k-scheme such that the function field of each irreducible component has transcendence degree 1 over k. Equivalently, the local rings at closed points have dimension 1, or equivalently, every irreducible closed subset that is not an irreducible component is a closed point.",
+ "examples": [
+  "Spec k[t], the affine line over k.",
+  "The projective line P^1_k over k.",
+  "Spec k[x,y]/(y^2 - x^3 - x), an irreducible plane cubic when this polynomial is irreducible over k.",
+  "Spec k[x,y]/(y^2), a non-reduced scheme whose only irreducible component is the affine line with function field k(x)."
+ ],
+ "nonexamples": [
+  "The affine plane A^2_k, whose irreducible component has function field of transcendence degree 2.",
+  "Spec k, which is nonempty but has dimension 0 at its closed point.",
+  "The disjoint union of the affine line and the affine plane, since the plane component has function field of transcendence degree 2."
+ ],
+ "old_notion": "The classical irreducible, reduced, complete variety of dimension one over an algebraically closed field, which assumes irreducibility, reducedness, and algebraic closedness.",
+ "leak": []
+}

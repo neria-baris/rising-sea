@@ -1,0 +1,34 @@
+{
+ "id": "ega3_2_III_09#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 71,
+ "term": "homologiquement plat sur Y au point y en dimension p (ou cohomologiquement plat en dimension -p)",
+ "move": "Extend a property of an object to a property of a derived invariant by phrasing it as exactness of the associated coefficient functor, localised at a point.",
+ "guiding_question": "Which classical good-behaviour property of a single object can be rephrased as exactness of a functor, and then demanded of an invariant that is not an object of the original kind?",
+ "situation": "A proper morphism f: X -> Y of schemes is given, together with a bounded complex of quasi-coherent sheaves on X whose terms are the simplest kind one can hope for. One studies the homology of this complex after tensoring with arbitrary quasi-coherent modules on the base. The model case is a proper family near a point y of the base in which the cohomology of the fibres in a fixed degree varies like the sections of a vector bundle: its dimension does not jump, and taking cohomology commutes with base change. In degree zero the picture is classical: the direct image f_*O_X commutes with every change of base, which is exactly what is needed to construct Picard schemes. The goal is to find criteria, stated in terms of the base and the fibres, that guarantee this good behaviour for every module on some neighbourhood of y. At present one knows that the terms of the complex have the good property of the sheaves themselves, and this is not enough, since fibre dimensions can jump even when every term is well behaved. A reduced base, where constant fibre dimensions characterise good behaviour, is too restrictive. What is missing is a notion P, defined directly by the functor and not by any single object, that captures the good behaviour of the cohomology and can be tested by lengths over the infinitesimal neighbourhoods of y.",
+ "forbidden_terms": [
+  "homologically flat",
+  "homologiquement plat",
+  "cohomologically flat",
+  "cohomologiquement plat",
+  "flat in dimension",
+  "flatness",
+  "flat"
+ ],
+ "reference": "Let K. be a bounded complex of quasi-coherent O_Y-modules whose terms are flat, and let y be a point of Y. For an integer p, K. is homologically flat at y in dimension p if there is an open neighbourhood U of y such that the functor M -> T_p(M) = H_p(K. tensor M), from quasi-coherent O_Y-modules on U to O_U-modules, is exact. The cohomological version, flat in dimension -p, is the same condition written with the indexing reversed.",
+ "examples": [
+  "A locally free O_Y-module placed in degree 0 on U, with p = 0, where T_0 = M tensor - is exact and the notion reduces to ordinary flatness.",
+  "A bounded exact complex of locally free modules, for every p, since tensoring a bounded exact complex of flat modules keeps it exact.",
+  "The cone of an isomorphism between locally free modules on U, for every p, since its tensor products with any module are again exact.",
+  "A short exact complex 0 -> L -> L' -> Q -> 0 of locally free modules with Q locally free, for p = 0 near y, where T_0 is right exact and preserves the injections involved."
+ ],
+ "nonexamples": [
+  "The complex [O --t--> O] over k[t] at y = 0 in dimension 1: its terms are free, but T_1(M) = M[t] is only left exact in M, so it fails to be exact on the sequence 0 -> O -> O -> k -> 0.",
+  "The same complex in dimension 0: T_0(M) = M/tM is right exact but does not preserve injections, as the sequence 0 -> O -> O -> k -> 0 shows.",
+  "A complex of locally free modules whose homology jumps in rank at y, so that the cohomology of the fibres changes dimension over a non-reduced base."
+ ],
+ "old_notion": "Constancy of the dimensions of the cohomology of the fibres, which characterises the good case only over a reduced base.",
+ "leak": []
+}

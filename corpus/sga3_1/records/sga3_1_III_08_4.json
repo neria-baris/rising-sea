@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_III_08#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~2",
+ "page": 167,
+ "term": "ag0(f) et morphisme ag0 (fonctoriel en f)",
+ "move": "To compare error terms of composable maps, define how the unperturbed part of each map transports the errors of the other, so that errors of composites add.",
+ "guiding_question": "How does my error invariant behave under composition, and which maps carry one error space to another?",
+ "situation": "We work over a base S with a closed immersion Y' ⊂ X' and a closed immersion Y ⊂ X, where the maps between the ambient schemes are only known modulo an ideal J. For a morphism f from an arbitrary test scheme T into Z, we want to measure the first-order error that f introduces, and to compare that error with the error attached to the identity of Y'. The model case is the chain rule with error terms. If g sends Y' into Y only modulo J, and f sends T into Y' only modulo J, then the total error of g∘f splits into a transported normal derivative of the error of f plus the error of g evaluated along f. Our goal is to package the first-order errors so that such a splitting holds, because the iterated product µ∘(µ×id) must be computed in two ways to obtain the cocycle and coboundary identities for the differential operators on Y. At present the two error spaces live over different modules over S, and g does not induce any map between them directly. What is missing is a notion P that tells us, for each test morphism, how the two error spaces are related, in a way that is compatible with composition.",
+ "forbidden_terms": [
+  "ag0",
+  "ag0(f)",
+  "morphisme ag0",
+  "ag0 morphism",
+  "fonctoriel en f",
+  "functorial in f"
+ ],
+ "reference": "For a closed immersion Y' ⊂ X' and a morphism f : T → Z, the morphism ag0(f) : M'(T) → M(T) is the morphism induced by the O_{Y'_0}-linear map i'_0* g_0* (N_{Y/X} ⊗ O_{Y_0}) → N_{Y'/X'} ⊗ O_{Y'_0}, and it is specified by requiring that a certain diagram relating ag0(id_{Y'}) and ag0(f) commute. Together with bf0, it supplies the terms of the cocycle formula of Proposition 4.13.",
+ "examples": [
+  "The map ag0(id_{Y'}) for the identity of Y', where the induced map is the canonical identification of the normal modules.",
+  "For f : T → Y' factoring through Y', the map ag0(f) obtained by pulling back the canonical identification along f.",
+  "The case Y = X and Y' = X', where all normal modules vanish and the induced map is the zero map.",
+  "For a morphism f : T → Z with g_0 equal to the identity on Y_0, the induced map from the normal module of Y to that of Y' over T, compatible with the commutative diagram."
+ ],
+ "nonexamples": [
+  "The bf0 map alone, which is the other ingredient of the cocycle formula but is not built from the normal-module comparison.",
+  "A map M'(T) → M(T) defined by pulling back along f without any transport through g_0, which fails the required diagram.",
+  "The map obtained by applying g_0 to the full ideal of Y rather than to the normal module, which lands in the wrong module over S."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_08#5",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 63,
+ "term": "groupe Exal_A(B,L) (extensions par A-algèbres)",
+ "move": "Specialise a classification to a subcategory by checking that the defining operations preserve it, so that all structure and exactness are inherited.",
+ "guiding_question": "Which additional axiom do my real objects satisfy, and is it closed under the constructions that give the general theory its structure?",
+ "situation": "Consider ring extensions of a base ring B by a module L over a base ring A, each carrying a structure map from A, together with their equivalence classes, which form an abelian group. Hochschild's theory of square-zero extensions of algebras over a field k is the model: its classes classify infinitesimal deformations, and in the commutative case they describe thickenings of an affine variety. The goal is a group of classes that governs smoothness of morphisms of schemes, so that exact sequences relating it to differentials can be established, along with an identification of Hom_C(J/J², L) with its values on a quotient C. The general group fails for this purpose. Its representatives need not keep the ambient structure that the geometric objects have, so the group counts objects outside the category of interest, and the exact sequences do not transfer. One would like a smaller collection of classes, closed under pull-backs, push-outs and trivial extensions, that still forms a group. To build it one must identify a notion P, satisfied by the real objects and preserved by the operations that give the general theory its structure, and then check that the classes satisfying P still form a group with the required exact sequences.",
+ "forbidden_terms": [
+  "Exal_A(B,L)",
+  "groupe Exal",
+  "Exal",
+  "Exalcom",
+  "A-algèbres",
+  "A-algebra",
+  "total ring"
+ ],
+ "reference": "Exal_A(B,L) is the subset of Exan_A(B,L) consisting of equivalence classes of A-extensions of B by L whose total ring is an A-algebra. These classes form a subgroup of Exan_A(B,L), so the condition that the total ring be an A-algebra is closed under the group operations.",
+ "examples": [
+  "The trivial extension k ⊕ L of a field k by a k-vector space L, with A = k, whose total ring is a k-algebra.",
+  "k[ε]/(ε²) → k, with kernel (ε), for A = k: the total ring k[ε]/(ε²) is a k-algebra.",
+  "Z/p² → Z/p with kernel pZ/p²Z, for A = Z: the total ring Z/p² is a Z-algebra.",
+  "The pull-back along a morphism of k-algebras of a k-algebra extension, which remains a k-algebra extension."
+ ],
+ "nonexamples": [
+  "A = k[t] acting on M_2(k) through a nilpotent matrix for t: the image of A is not central, so the total ring is not an A-algebra.",
+  "A split extension of a ring B by L in which the structure map from A lands in a noncentral subring of the total ring."
+ ],
+ "old_notion": "Exan_A(B,L), the group of all A-ring extensions of B by L with no condition on the total ring.",
+ "leak": []
+}

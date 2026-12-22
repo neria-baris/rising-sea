@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_34#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 270,
+ "term": "cycles sur X et cycles premiers",
+ "move": "Replace finite formal sums by locally finite ones so that the collection becomes a sheaf.",
+ "guiding_question": "Does my collection of objects glue, and if not, which finiteness condition should be made local?",
+ "situation": "Let X be a scheme, not necessarily quasi-compact, and let Div(X) be its group of Cartier divisors. One wants a homomorphism from Div(X) to a group of geometric objects attached to X, compatible with restriction to open subsets. A natural first candidate is the free abelian group on the closed subschemes of X of codimension one, whose elements are finite integer combinations. On a variety of finite type this works well: each divisor is sent to a finite combination, and the map is well defined. On a non-quasi-compact space, however, the local description of a divisor may involve infinitely many components, so finite combinations do not glue into global sections. One must therefore identify a notion P of collections of such objects that can be defined on each open set, glued along coverings into a sheaf of ordered groups, and that still contains the image of every local divisor. The task is to find P, to show that the comparison map is a morphism of sheaves, and to check that it induces the correct map on global sections. The support condition that makes P glue is the central question.",
+ "forbidden_terms": [
+  "cycle",
+  "cycles",
+  "prime cycle",
+  "cycles premiers",
+  "cycle premier",
+  "locally finite",
+  "formal sum"
+ ],
+ "reference": "A cycle on X is a formal sum Σ n_Z·[Z] over closed irreducible subsets Z of X with integer coefficients n_Z, where the family of closed sets with n_Z ≠ 0 is locally finite: every point of X has an open neighbourhood meeting only finitely many of them. A cycle of the form [Z], with Z closed and irreducible, is called a prime cycle.",
+ "examples": [
+  "3[L] − [L'] on the affine plane over a field, with L and L' distinct lines.",
+  "Σ_{n∈N} [x_n] on the disjoint union of countably many copies of Spec k, with one closed point x_n in each copy.",
+  "−2[D] on a variety X, for D a closed irreducible subset.",
+  "[C] for a closed irreducible subset C of a scheme, with coefficient 1."
+ ],
+ "nonexamples": [
+  "Σ_{n∈N} [x_n] on the affine line over C, for pairwise distinct closed points x_n: every nonempty open set meets infinitely many of the supports.",
+  "(1/2)[Y] for a closed irreducible Y: the coefficient is not an integer."
+ ],
+ "old_notion": "Finite integer combinations of closed irreducible subsets (a free abelian group), which do not glue on non-quasi-compact spaces.",
+ "leak": []
+}

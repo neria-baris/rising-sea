@@ -1,0 +1,30 @@
+{
+ "id": "sga4_2_VI_04#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 136,
+ "term": "𝒰-prétopos (prétopos)",
+ "move": "Collect finite-limit, sum and effective-quotient axioms in a small category.",
+ "guiding_question": "Which finite operations must remain internal to a category?",
+ "situation": "Consider the category of finite sets. It admits all finite limits, and it is closed under finite unions of pieces that do not overlap. Given a large category arising from a topos, one wants to isolate a small full subcategory whose objects behave like finite sets, stable under the constructions met in sheaf theory. Finite limit closure alone does not seem enough, since finite quotients of objects may leave the subcategory. The aim is to extract from the topos a small category carrying exactly the finite operations needed to recover it, and to show that inclusion into the topos preserves them. What is missing is a notion P that a category must satisfy so that finite quotients, finite limits, and finite combinations of objects all remain inside it. Find the notion P that makes this subcategory well behaved.",
+ "forbidden_terms": [
+  "𝒰-prétopos",
+  "prétopos",
+  "pretopos",
+  "pretopoi"
+ ],
+ "reference": "A 𝒰-pretopos is a category C, equivalent to a category in the universe 𝒰, that admits finite projective limits and finite sums which are disjoint and universal. Moreover every equivalence relation in C is effective, and every epimorphism in C is effective universal.",
+ "examples": [
+  "Finite sets, with finite limits and finite disjoint sums.",
+  "The category of coherent objects of a coherent topos.",
+  "Finite étale schemes over a finite field, with finite disjoint unions."
+ ],
+ "nonexamples": [
+  "Finite groups: finite limits exist but finite coproducts do not.",
+  "Finitely generated abelian groups: finite coproducts exist but are not disjoint.",
+  "The category of all sets: it is not equivalent to a category in the universe 𝒰."
+ ],
+ "old_notion": "A category with finite limits and finite sums that lacks effective equivalence relations and effective epimorphisms.",
+ "leak": []
+}

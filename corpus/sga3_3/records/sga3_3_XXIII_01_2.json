@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXIII_01#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 180,
+ "term": "groupe épinglé",
+ "move": "Promote an object together with rigidifying choices to a structured object.",
+ "guiding_question": "What auxiliary choices should travel with an object in a uniqueness theorem?",
+ "situation": "Let S be a base scheme and consider reductive S-groups G that are as simple as possible over S: over a field, G has a maximal torus acting on its Lie algebra with a root decomposition. The model case is SL_n over Z with its diagonal torus, upper triangular Borel subgroup, and elementary matrices 1 + t E_{i,i+1} as coordinates on the simple root groups. There the root data and unipotent subgroups are visibly present. The goal is a uniqueness theorem: two such groups with matching structure should be identified by an isomorphism that respects all auxiliary data, and one wants to show that root-group coordinates are preserved by the relevant isomorphisms. Currently, the group G alone is known to be reductive and to have a root system, but its Borel subgroups, positive roots, and coordinates on root groups are not determined by G. An arbitrary isomorphism of G can move all of them. What is missing is a notion P: an object attached to G that carries these choices rigidly enough that the isomorphisms preserving it are controlled. Find P and show that it is canonical.",
+ "forbidden_terms": [
+  "pinned group",
+  "groupe épinglé",
+  "pinning",
+  "épinglage",
+  "épinglé",
+  "pinned"
+ ],
+ "reference": "A pinned S-group, in the sense of Demazure and Grothendieck (SGA 3, Exp. XXIII), is a split reductive S-group G together with a pinning. A pinning is a tuple (B, T, (x_α)) where B is a Borel subgroup containing a split maximal torus T, and for each simple root α of (G, T) with respect to B, x_α is an isomorphism from G_a onto the root group U_α. Isomorphisms of pinned groups are required to carry the pinning to the pinning, and this is what fixes the positive roots, Borels, unipotent subgroups and big cell canonically.",
+ "examples": [
+  "SL_n over Z with diagonal torus, upper triangular Borel, and root coordinates t -> 1 + t E_{i,i+1}.",
+  "PGL_2 over Z with the standard upper triangular Borel and the root coordinate induced from SL_2.",
+  "Sp_4 over Z with the standard Borel and Chevalley root coordinates.",
+  "GL_3 over a field with diagonal torus, upper triangular Borel, and elementary root coordinates."
+ ],
+ "nonexamples": [
+  "SU_3 relative to a quadratic extension: quasi-split but not split, so no split maximal torus with the required root groups.",
+  "The Borel subgroup of SL_2: solvable rather than reductive, so it has no root system of the required kind.",
+  "SL_2 over Z with B and T chosen but root coordinate t -> 1 + 2t E_{12}, which is not an isomorphism onto the root group."
+ ],
+ "old_notion": "A split reductive S-group, with no auxiliary choice of Borel, torus-compatible root coordinates, or positive system attached to it.",
+ "leak": []
+}

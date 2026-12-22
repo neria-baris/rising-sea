@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_06#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~2",
+ "page": 51,
+ "term": "stabilisateur StabG(φ) d'un C-morphisme φ",
+ "move": "Restrict a symmetry group to the subgroup fixing a chosen map.",
+ "guiding_question": "Which symmetries preserve the particular map under study?",
+ "situation": "Let C be a category of test objects T, let G be a group-valued functor on C acting on an object X, and let φ: Y → X be a morphism in C. The aim is to pull back objects built over X along φ so that the result carries a residual action of some group. For an ordinary group acting on a set, one already knows that the symmetries fixing one chosen point form a subgroup, and that this subgroup governs how that point is moved by the rest of the group. For a general morphism φ, however, the whole group G need not respect φ, so no obvious subgroup of G acts on the pulled-back data. What is missing is a notion P attached to φ that selects, functorially in T, a subgroup of G(T) relative to which φ behaves well with respect to the action. Once a notion P is in hand, one wants to show that sections of the pulled-back module over Y acquire a module structure for this subgroup, so that later cohomological arguments can be carried out one subgroup at a time. The question is which symmetries of the situation preserve the particular map under study, and how to make this selection precise across all test objects.",
+ "forbidden_terms": [
+  "stabilisateur",
+  "stabilizer",
+  "StabG",
+  "stabiliser",
+  "stabilizes",
+  "commuting with"
+ ],
+ "reference": "For a C-morphism φ: Y → X and a group G acting on X, StabG(φ)(T) is, for every object T of C, the subgroup of G(T) consisting of those g with g ∘ φ_T = φ_T ∘ g. The morphism φ is then equivariant under the subgroup StabG(φ).",
+ "examples": [
+  "The identity morphism X → X: every g in G(T) commutes with the identity, so the subgroup is all of G(T).",
+  "A constant morphism from Y to a point x of X that is fixed by G: every g satisfies g ∘ φ = φ ∘ g, so the subgroup is all of G(T).",
+  "A G-equivariant morphism φ: Y → X, where G acts on Y compatibly with its action on X: the whole group G(T) satisfies the condition.",
+  "A constant morphism to a point x whose G-orbit is nontrivial: only elements g that fix x satisfy the condition, giving a proper subgroup."
+ ],
+ "nonexamples": [
+  "A constant morphism to a point x whose orbit is moved by every nontrivial element of G: the condition fails for all g other than the identity, so only the trivial subgroup remains.",
+  "A morphism φ whose image is moved non-trivially by the full group G: the requirement g ∘ φ = φ ∘ g fails for generic g, so no large subgroup is recovered.",
+  "A morphism for which the image of φ is not preserved by any subgroup other than the trivial one, so the selected subgroup is too small to act on the pulled-back data."
+ ],
+ "old_notion": "Requiring φ to be equivariant under the entire group G(T), which fails for arbitrary morphisms because G need not respect φ.",
+ "leak": []
+}

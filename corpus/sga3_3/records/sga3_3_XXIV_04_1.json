@@ -1,0 +1,31 @@
+{
+ "id": "sga3_3_XXIV_04#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 240,
+ "term": "fibré principal localement isotrivial (resp. semi-localement isotrivial)",
+ "move": "Reformulate the finite-cover condition using local and semi-local test schemes.",
+ "guiding_question": "How can a neighbourhood property be tested on local objects?",
+ "situation": "Let G be a group scheme over a base S, and let P be a G-torsor over S. A model case is a torus over a local field: after passing to a suitable finite separable extension of the field, the torus splits, and torsors under it become easy to handle. The question is how to extend this behaviour to torsors over arbitrary bases. A natural idea is to test a property of P by pulling P back along maps from small bases, such as spectra of local rings or semi-local rings, since torsor arguments are easier there. The obstacle is that a direct formulation quantifies over points of S and over finite sets of points, which is awkward in proofs. What is missing is a notion P that depends only on the restrictions of P to these small bases, that is checked by producing covers of those bases, and that supports later torsor arguments and a theorem linking the notion to global behaviour. Identify the notion P, and explain why checking it on local bases is enough.",
+ "forbidden_terms": [
+  "isotrivial",
+  "isotriviality",
+  "localement isotrivial",
+  "semi-localement isotrivial",
+  "locally isotrivial",
+  "semi-locally isotrivial"
+ ],
+ "reference": "A principal G-bundle P over S is locally isotrivial if, for every local S-scheme S' → S, there exists a finite étale surjective morphism S'' → S' such that the pullback P_{S''} is trivial. The semi-local version is the same condition required for every semi-local S' → S. Equivalently, the property can be tested on all pullbacks of P to local (resp. semi-local) bases rather than at points of S.",
+ "examples": [
+  "The trivial G-torsor over any base S, since S'' = S' works for every S'.",
+  "A torsor over Spec k for a field k, coming from a class in H^1 of the Galois group of a finite Galois extension L/k over which G is split; here S'' = Spec L.",
+  "Any torsor under a finite étale group scheme over S, since the torsor itself is a finite étale cover trivializing its pullbacks."
+ ],
+ "nonexamples": [
+  "A μ_p-torsor Spec k[x]/(x^p − a) over a field k of characteristic p, with a not a p-th power, since no finite separable extension of k trivializes it.",
+  "An α_p-torsor over a field k of characteristic p given by a class a ∈ k/k^p with a not in k^p, which likewise admits no finite étale splitting cover."
+ ],
+ "old_notion": "Global isotriviality: P becomes trivial after pullback along a single finite étale surjective cover of S itself.",
+ "leak": []
+}

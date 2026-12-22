@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_X_04#4",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 88,
+ "term": "bundle déployé par S′",
+ "move": "Pass to a cover on which an object becomes standard and record the gluing.",
+ "guiding_question": "Can a nontrivial object be reconstructed from a trivialization and gluing?",
+ "situation": "Let S be a scheme and G a finite group. Among principal Galois bundles over S, the constant bundle S×G is the basic example: its data can be written down explicitly, and it carries a canonical gluing along any cover. Fix a cover S′→S and suppose we want to classify certain bundles over S by their behavior over S′. The natural strategy is to reconstruct each bundle from its restriction to S′ together with gluing data on S′×_S S′. The model case shows that the remaining information lives entirely in this gluing, not in any choice on the base. What is missing is a notion P that isolates the bundles for which the cover S′→S gives enough control to carry out this reconstruction. One would like to know whether objects with notion P form a full subcategory, whether they are determined by restriction to S′ and descent data, and whether this identification becomes an equivalence under an effective descent hypothesis.",
+ "forbidden_terms": [
+  "déployé",
+  "deployed",
+  "split",
+  "splitting",
+  "trivial",
+  "trivialize"
+ ],
+ "reference": "A principal Galois bundle P on S is split by a morphism S′→S when its pullback P×_S S′ to S′ is trivial, that is, isomorphic to the constant bundle S′×G. The bundles split by S′ form the full subcategory of principal Galois bundles on S that become trivial after base change to S′.",
+ "examples": [
+  "The constant bundle S×G over S, split by the identity cover S′=S.",
+  "Spec L → Spec k for a finite Galois extension L/k with group G, split by Spec L.",
+  "A Z/2-bundle over S given by a finite étale double cover that becomes constant after a further étale cover S′→S.",
+  "A G-bundle over S that becomes constant on a finite étale cover S′→S trivializing its class."
+ ],
+ "nonexamples": [
+  "Spec K → Spec k for a nontrivial Galois extension K/k with group G, not split by S′=Spec k since it is not constant over its own base.",
+  "A nontrivial Z/2-bundle over S whose pullback along a finite étale cover S′→S remains nontrivial."
+ ],
+ "old_notion": "Requiring a bundle to be constant on the base S itself, which is too strong for bundles that become constant only after a cover.",
+ "leak": []
+}

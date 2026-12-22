@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_09#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 68,
+ "term": "A-algèbre formellement lisse",
+ "move": "Turn a characteristic lifting property into the definition, and separate it from the finiteness conditions that accompanied it.",
+ "guiding_question": "Can my regularity property be stated as 'every approximate solution extends to a slightly better one', using only maps into the object?",
+ "situation": "Let A be a commutative ring and B an A-algebra, so that Spec B over Spec A plays the role of a family of geometric objects. In the classical setting, a nonsingular variety has the property that a point defined over a thickened base extends to a point over the full base, as in Hensel's lemma or the Newton iteration for polynomial equations. The model example is a polynomial ring over A, and more generally the symmetric algebra of a finitely generated projective module, where such extensions always exist. One wants a criterion for B that can be checked without knowing a presentation of B, and that can be tested on the functor of points before the object is known to be representable, as in the Hilbert and Picard problems. Existing tools fail here: Jacobian and simple-point criteria need a presentation and finiteness, and regularity of local rings is not preserved under base change over imperfect fields. What is missing is a notion P that depends only on maps out of B into other A-algebras, that recovers the geometric behaviour of the model example, and that is stable under base change.",
+ "forbidden_terms": [
+  "formally smooth",
+  "formellement lisse",
+  "formal smoothness",
+  "smooth",
+  "lifting",
+  "nilpotent"
+ ],
+ "reference": "An A-algebra B is formally smooth over A if, for every A-algebra C and every nilpotent ideal J of C, every A-algebra homomorphism B → C/J lifts to an A-algebra homomorphism B → C. Equivalently, the map Hom_A(B, C) → Hom_A(B, C/J) is surjective for all such C and J.",
+ "examples": [
+  "k[x_1, ..., x_n] over a field k: the polynomial ring, where maps lift freely.",
+  "k[x, y]/(y^2 - x) over k, which is isomorphic to k[y] and so is again a polynomial ring.",
+  "L over k for a finite separable field extension L/k: a finite étale algebra.",
+  "Z[1/6] over Z: a localization, which is formally étale over Z."
+ ],
+ "nonexamples": [
+  "k(t^{1/p}) over k = k(t) with char k = p: a field, regular, but purely inseparable and not formally smooth over k.",
+  "k[x, y]/(y^2 - x^3) over k: the coordinate ring of a cuspidal cubic, which is singular.",
+  "k[x]/(x^2) over k: nonreduced, and the map to k[x]/(x^2) fails to lift into k[x]/(x^3)."
+ ],
+ "old_notion": "Smoothness via a finite presentation and the Jacobian criterion, which needs a presentation and finiteness hypotheses.",
+ "leak": []
+}

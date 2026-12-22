@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXVI_02#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 293,
+ "term": "schéma des types de paraboliques",
+ "move": "Parametrize open and closed subsets of the Dynkin scheme.",
+ "guiding_question": "How can varying labels be replaced by an invariant parameter space?",
+ "situation": "Let G be a reductive group over a base scheme S, and fix a split maximal torus with a Borel subgroup. For G = GL_n over a field, a flag is recorded by the sequence of dimensions of its successive pieces, and this sequence is a discrete invariant that stays constant on families of flags over connected bases. The goal is to attach to every reductive group over S a geometric object that parametrizes these discrete invariants uniformly, so that families of subgroups of a fixed kind over a base can be classified by points of one space. At present one has a combinatorial description through a fixed list of simple roots attached to a chosen pinning. This list depends on the choice of pinning, and a change of pinning permutes it by an automorphism of the diagram, so the labels are not intrinsic. What is missing is a construction of a space of these discrete data that does not refer to any labelling, together with the property that its points over a field recover the classes of the subgroups. One needs a notion P that is independent of choices and whose points give exactly the discrete invariants.",
+ "forbidden_terms": [
+  "scheme of types",
+  "parabolic types",
+  "schéma des types",
+  "types de paraboliques",
+  "type of P",
+  "Dynkin scheme",
+  "Dyn(G)",
+  "types of parabolics"
+ ],
+ "reference": "For a reductive group G over a base S, let Dyn(G) be its Dynkin scheme, a finite S-scheme of simple vertices of the Dynkin diagram. The S-scheme Of(Dyn(G)) of open and closed subschemes of Dyn(G) is called the scheme of types of parabolic subgroups of G. The type t(P) of a parabolic subgroup P is its associated point of this scheme.",
+ "examples": [
+  "A Borel subgroup of a split reductive group over a field k, whose associated subset of simple vertices is empty.",
+  "The whole group G viewed as a parabolic subgroup of itself, whose associated subset is all of Dyn(G).",
+  "The stabilizer in GL_n of a line, a maximal parabolic whose associated subset omits the first simple vertex.",
+  "A parabolic subgroup of a split group over k whose Levi factor has simple vertices forming a chosen open and closed piece of Dyn(G)."
+ ],
+ "nonexamples": [
+  "A fixed list of simple roots attached to a chosen pinning, which changes under a permutation of the diagram and so is not intrinsic over S.",
+  "The set of k-points of Dyn(G) for a non-split group, a finite set with no scheme structure over S and no open and closed decomposition.",
+  "A single subset of simple roots chosen by hand for one parabolic, which does not vary as a space over the base."
+ ],
+ "old_notion": "A fixed list of simple vertices attached to a chosen pinning, which depends on labels and is not invariant under descent.",
+ "leak": []
+}

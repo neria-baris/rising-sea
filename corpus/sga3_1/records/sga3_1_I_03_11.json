@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_I_03#11",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 34,
+ "term": "D(M), groupe diagonalisable associé à un groupe commutatif M",
+ "move": "Turn discrete labels into a parameterized character object.",
+ "guiding_question": "Can a geometric symmetry object be constructed from its characters?",
+ "situation": "Consider a commutative group M written additively, such as the integers Z or a finite cyclic group Z/nZ. Two model cases are known: the multiplicative group Gm should correspond to M = Z, and the group of n-th roots of unity should correspond to M = Z/nZ. The goal is to build, from the abstract group M alone, a geometric group object whose behavior over varying base rings is controlled by M. At present one only has the constant group attached to M, which records points over a single fixed base and says nothing about how the structure changes as the base changes. What is missing is a notion P that assigns to each commutative M a group object over all bases, is compatible with base change, and recovers Gm and the roots of unity in the two model cases.",
+ "forbidden_terms": [
+  "D(M)",
+  "diagonalizable group",
+  "diagonalisable",
+  "groupe diagonalisable",
+  "Spec Z[M]",
+  "Cartier dual"
+ ],
+ "reference": "For a commutative group M, D(M) is the functor S mapsto Hom_groups(M, Gm(S)) on schemes S. This functor is representable by a commutative group scheme, written Spec Z[M], and that scheme is denoted D(M).",
+ "examples": [
+  "Gm, the multiplicative group, attached to M = Z",
+  "The group scheme of n-th roots of unity mu_n, attached to M = Z/nZ",
+  "The trivial group scheme, attached to M = 0",
+  "Gm x Gm, attached to M = Z^2"
+ ],
+ "nonexamples": [
+  "The additive group Ga, which has no attached commutative group M of this kind",
+  "The norm-one torus of C viewed over R, which becomes split only after base change to C"
+ ],
+ "old_notion": "The constant group scheme attached to M, which records points only over a fixed base.",
+ "leak": []
+}

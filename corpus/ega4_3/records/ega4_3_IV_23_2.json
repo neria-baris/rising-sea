@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_23#2",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": "186",
+ "term": "morphisme équidimensionnel",
+ "move": "Promote a one-sided semicontinuity bound to a local uniformity requirement.",
+ "guiding_question": "When my size invariant can jump only one way, what condition guarantees it remains uniform near each point?",
+ "situation": "Consider finite-type morphisms f: X→Y of schemes. For a projection A^e×Y→Y, every point of the source lies over a fibre of dimension e, and this uniform behaviour is the model one would like to reproduce. General families do not behave this way. The blow-up of the plane at a point has fibres that are single points everywhere except over the origin, where a projective line appears. A plane with a line attached at one point, mapped to a point, has components of different dimension meeting at a single locus. Known results give upper semicontinuity of the size of the fibre through a point, in the spirit of Chevalley's theorem: the size can only jump upward, and its generic value is minimal. What is missing is a hypothesis preventing the size from jumping at special points, so that it is stable along the source. The goal is to identify a notion P on finite-type morphisms that forces this uniform size, so that the loci where P holds are open and dimension formulas hold. One also wants chart-level criteria for P. No such notion is currently available in this setting.",
+ "forbidden_terms": [
+  "équidimensionnel",
+  "équidimensionnelle",
+  "equidimensional",
+  "equidimensionality",
+  "locally constant",
+  "constant fibre dimension"
+ ],
+ "reference": "A morphism of locally finite type f: X→Y is equidimensional when the function x ↦ dim(f⁻¹(f(x))) is locally constant on X. Thus the dimension of the fibre through x is the same at every point of some neighbourhood of x, so it cannot jump upward at special points.",
+ "examples": [
+  "The projection A^e×Y→Y: every fibre has dimension e.",
+  "The identity morphism X→X: every fibre is a point, so the dimension is 0 everywhere.",
+  "An open immersion U→X: each fibre is a point or empty, so the dimension is locally constant.",
+  "The smooth family E×Y→Y for an elliptic curve E: every fibre has dimension 1."
+ ],
+ "nonexamples": [
+  "The blow-up of A² at the origin mapping to A²: fibres are points except over the origin, where the fibre is a projective line of dimension 1.",
+  "The map from the union of the plane z=0 and a line through the origin not in that plane, in A³, to a point: dimension is 2 on the plane and 1 on the line.",
+  "The projection of V(xt) in A² onto the t-line: the fibre has dimension 0 on the component x=0 but dimension 1 over t=0."
+ ],
+ "old_notion": "Flatness: a stronger condition that also controls fibre dimension, but it excludes many morphisms with uniform fibre dimension.",
+ "leak": []
+}

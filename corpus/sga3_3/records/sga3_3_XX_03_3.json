@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XX_03#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 50,
+ "term": "morphisme aα : N× → W(gα)⊗2×",
+ "move": "Encode a symmetry between dual lines as a section of a tensor square.",
+ "guiding_question": "How can a symmetry between dual components be recorded as one coefficient?",
+ "situation": "Let G be a split reductive group over a commutative ring, with a split maximal torus T, its normalizer N, and the root lines g_α and g_{-α} inside the Lie algebra for a root α. Conjugation by elements of N permutes these root lines. In the matrix model, conjugation by an anti-diagonal element scales one root coordinate by a ratio of entries. Known results describe how N acts on the full Lie algebra and how root-group exponentials transform under conjugation. The goal is a statement relating a scaling coefficient to conjugation of root-group exponentials: the correspondence between the two opposite root lines should be recorded by a single coefficient, compatible with base change. Building this requires a notion P that packages the correspondence between the opposite lines as one object, so that the coefficient can be read off as a function of an element of N. What is missing is a precise, base-change compatible way to assign such a coefficient to each element of N, determined by the pair of opposite lines alone.",
+ "forbidden_terms": [
+  "aα",
+  "morphisme",
+  "morphism",
+  "tensor square",
+  "unit section",
+  "Weil restriction",
+  "(gα)⊗2",
+  "W((gα)⊗2)×"
+ ],
+ "reference": "For a split reductive group with normalizer N of a split maximal torus and a root α, each element w of N(R) induces an isomorphism from the root line g_{-α} to g_α over any ring R. Since g_{-α} is dual to g_α, this isomorphism corresponds to an invertible element of the rank-one module (g_α)⊗2 over R. These invertible elements are compatible with base change and define a group homomorphism from N to the group of invertible elements of the Weil restriction of (g_α)⊗2.",
+ "examples": [
+  "SL2 with w = [[0,1],[-1,0]] and the upper-triangular root: the induced isomorphism sends the lower root vector to a sign times the upper one, giving the coefficient ±1.",
+  "GL2 with w an anti-diagonal matrix (0,b;c,0): the coefficient is the ratio of the off-diagonal entries, up to the expected sign convention.",
+  "SL3 with a simple root α and a Weyl representative w of the reflection s_α: the coefficient is a sign, with w in N(R).",
+  "Any split reductive group over a field, with w a representative of the longest Weyl element acting on a simple root line: the coefficient is an invertible element of the base ring."
+ ],
+ "nonexamples": [
+  "A torus element t in T(R) with root α: conjugation by t preserves g_{-α}, so it gives no isomorphism onto g_α.",
+  "A map of the root line g_β for a root β different from ±α: this does not relate g_{-α} to g_α, so it does not determine a coefficient for α.",
+  "The identity element of N: it sends g_{-α} to itself, not to the opposite root line."
+ ],
+ "old_notion": "Bare isomorphisms between opposite root lines, recorded element by element without packaging them as a single coefficient.",
+ "leak": []
+}

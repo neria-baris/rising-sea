@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_25#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 455,
+ "term": "S-déviation d'ordre n",
+ "move": "Transfer an operational test to maps between different objects.",
+ "guiding_question": "Can a property expressed through interactions with test operations be extended to a new setting?",
+ "situation": "A classical theory of differential operators measures how far an operator is from being multiplicative by asking how it interacts with multiplication by functions on a single space. An operator of bounded order is one whose repeated interactions with functions eventually become trivial. The goal is a functorial calculus of such operators along arbitrary maps between schemes over a base, to be applied later to group schemes. The difficulty is that the classical notion relates a space only to itself, so it cannot describe evaluation at a section or transport of functions along a morphism. Given a morphism between two schemes over the base, and a base-linear map from the structure sheaf of the target into the pushforward of the structure sheaf of the source, one asks when such data should be said to have bounded order. What is missing is a notion P that assigns this order compatibly with transport: the order of a composite should be controlled by the orders of its parts, and P should recover the classical operators when the morphism is the identity. Can P be characterized entirely by interactions with test operations built from functions, and does that characterization extend to the new setting without reference to a single space?",
+ "forbidden_terms": [
+  "S-déviation",
+  "déviation",
+  "S-deviation",
+  "deviation",
+  "deviation of order",
+  "commutator",
+  "ad f"
+ ],
+ "reference": "An S-deviation of order n is a pair (u, d) where u: Y → X is a morphism of S-schemes and d: O_X → u_*(O_Y) is a p^{-1}(O_S)-linear morphism of sheaves, such that for every open U of X and all sections f_0, …, f_n of O_X(U), the composite (ad f_0) ∘ … ∘ (ad f_n)(d) vanishes. Here (ad f)(φ)(g) = φ(f·g) − u^#(f)·φ(g) for local sections g, so the composite measures iterated failure of d to commute with multiplication by functions on the source and their pullbacks on the target.",
+ "examples": [
+  "(id_X, d) where d is an ordinary differential operator of order at most n on X over S, viewed as a map O_X → O_X.",
+  "(u, 0) for any morphism u: Y → X of S-schemes, since the zero map makes every composite vanish.",
+  "(i, r) for a closed immersion i: Z → X with r: O_X → i_*O_Z the restriction map, for every n ≥ 0.",
+  "(id_X, multiplication by a fixed section a of O_X), which has order 0 for every such a."
+ ],
+ "nonexamples": [
+  "(id_X, d/dx) on Spec k[x] over k with n = 0: the commutator with x is the nonzero map equal to 1, so it fails.",
+  "(i, d) with i: {x = 0} → A^1 and d(g) = (dg/dx)(0): it satisfies n = 1 but fails n = 0, since (ad x)(d)(g) = g(0) is nonzero."
+ ],
+ "old_notion": "Classical differential operator of order at most n from a sheaf to itself on a single space, defined by iterated commutators with multiplication by functions; this is the special case u = id_X.",
+ "leak": []
+}

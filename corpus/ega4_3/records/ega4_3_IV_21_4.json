@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_21#4",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~5",
+ "page": 170,
+ "term": "famille schématiquement dominante",
+ "move": "Strengthen coverage to require detection of all structural information, including data invisible to underlying points.",
+ "guiding_question": "When does a set of geometric probes determine all functions and maps, including structure not visible at its points?",
+ "situation": "Consider an arbitrary family of morphisms of schemes f_λ: Z_λ → X. When X is reduced, a dense open subset of an integral variety already detects every regular function and determines maps into separated varieties; this is the classical identity principle for morphisms. Topology alone is too coarse once X is nonreduced. Take X = Spec k[x]/(x²): its reduction has the same underlying space, yet it misses the nonzero nilpotent section x, so two maps that agree on points can still differ. One wants a notion P attached to a family of morphisms that guarantees the family sees every section of the structure sheaf, and hence determines equality of maps into separated schemes even when part of the structure is invisible at points. It is unclear which hypothesis on the family is the right one, whether P is stable under faithfully flat descent, and whether P survives flat base change. The task is to isolate P, prove that it characterizes the identity principle for maps, and show that it transfers under these operations.",
+ "forbidden_terms": [
+  "schematically dominant",
+  "schematic dominance",
+  "schématiquement dominante",
+  "dominant family",
+  "dominance",
+  "schematically"
+ ],
+ "reference": "A family of morphisms f_λ: Z_λ → X is schematically dominant if the morphism of sheaves O_X → ∏_λ f_{λ*}O_{Z_λ} is injective, i.e. a section of O_X whose restriction to every Z_λ is zero must be zero. Equivalently (EGA IV 11.10.1), X is the only closed subscheme of X through which all the f_λ factor.",
+ "examples": [
+  "The identity morphism X → X for any scheme X.",
+  "A faithfully flat ring map A → B, viewed as the single morphism Spec B → Spec A.",
+  "A dense open immersion U ⊂ X into a reduced scheme X, such as A¹ minus the origin into A¹."
+ ],
+ "nonexamples": [
+  "Spec k → Spec k[ε]/(ε²): the image is dense, but ε is a nonzero section that restricts to zero.",
+  "The closed point {0} → A¹_k: the map factors through the proper closed subscheme defined by (x).",
+  "The reduction X_red → X of a nonreduced scheme X: same underlying space, but not an isomorphism."
+ ],
+ "old_notion": "Topological dominance: the union of the images of the morphisms is dense in the underlying space of X.",
+ "leak": []
+}

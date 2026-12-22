@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_02#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 25,
+ "term": "structure d’objet à C-groupe d’opérateurs",
+ "move": "Turn a compatible family of actions into a morphism to an automorphism object.",
+ "guiding_question": "When can compatible symmetries be packaged as a map to automorphisms?",
+ "situation": "Let C be a category and let E be a functor assigning to each object S of C a set E(S), with pullback maps along morphisms of C. For each object S, a group G(S) is given, and one asks how it may act on E(S). Classically, a group acting on a single set is the same as a homomorphism from the group into the symmetric group of that set: the action is recorded entirely by the permutations it induces. One wants the analogous statement for families indexed by C, a single datum describing how the groups move the sets at every object, which can be read as one map into the automorphisms of E. Actions chosen separately on each E(S) do not by themselves produce such a map, because nothing ties the action at one object to the action at another. The problem is to identify a notion P on these families of actions that makes the packaging possible, and to show that under P the resulting object yields the expected semidirect product construction. What is missing is the condition P that links the local actions globally.",
+ "forbidden_terms": [
+  "G-object",
+  "G-objet",
+  "C-group of operators",
+  "groupe d'opérateurs",
+  "operator-group",
+  "objet à C-groupe",
+  "object structure"
+ ],
+ "reference": "For a functor G from C^op to groups and a functor E from C^op to sets, a G-object structure on E is a family, indexed by the objects S of C, of operator-group structures in which G(S) acts on E(S). These actions must be compatible with pullback: for every morphism f: T -> S of C, the map f*: E(S) -> E(T) satisfies f*(g.x) = f*(g).f*(x) for all g in G(S) and x in E(S).",
+ "examples": [
+  "G acting on itself by left multiplication, with E(S) = G(S) for each S, where pullbacks are group homomorphisms and hence equivariant.",
+  "E(S) = G(S) with G(S) acting by conjugation g.x = g x g^(-1), since pullback maps are homomorphisms.",
+  "C the category of schemes over a base, E(S) = X(S) for a scheme X with a group scheme G acting on X, and G(S) acting on X(S) through that action.",
+  "A constant group H acting on a set X, with E(S) = Map(S, X) and h acting by postcomposition, so pullback is precomposition and commutes with the action."
+ ],
+ "nonexamples": [
+  "C with two objects T -> S, G = Z/2 constant, E(S) = E(T) = {0,1}, with G acting trivially on E(S) and by swapping on E(T) while the pullback is the identity: the action at T is not carried to the action at S.",
+  "Each E(S) with a genuine group action, but pullbacks intertwine g with g^(-1) rather than g, so compatibility fails for nonabelian groups."
+ ],
+ "old_notion": "A separate operator-group structure on each set E(S), with no compatibility required with the maps between them.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_02#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 126,
+ "term": "isogénie",
+ "move": "Impose finiteness on the kernel of a surjective map and distinguish central kernels.",
+ "guiding_question": "Which extra condition isolates maps that lose only finite information?",
+ "situation": "Consider reductive groups over a base scheme S and the group morphisms between them. A familiar example is the covering SL₂ → PGL₂, which reaches every element of the target while collapsing only a small, controlled set of points in the source. Across the theory of reductive groups, one wants to identify which group morphisms behave this way, so that representation-theoretic and cohomological invariants can be transported between two groups with controlled loss. Starting from the torus case, where character and cocharacter lattices record the data, one aims to build a criterion stated purely through these lattices. At present one has sufficient conditions for particular examples, but no general test that separates morphisms losing only finitely much information from those that collapse a positive-dimensional family. The goal is to name a notion P, stated for morphisms of reductive groups, that singles out exactly the morphisms whose loss is finite, and to show that it is detected by lattice data.",
+ "forbidden_terms": [
+  "isogeny",
+  "isogénie",
+  "isogenies",
+  "central isogeny",
+  "finite kernel",
+  "faithfully flat"
+ ],
+ "reference": "A morphism f: G → G′ of S-group schemes between reductive groups is an isogeny if it is faithfully flat and finite, that is, surjective with finite kernel over S. It is a central isogeny if, in addition, its kernel is central.",
+ "examples": [
+  "SL₂ → PGL₂: the quotient map by the central subgroup μ₂.",
+  "Relative Frobenius x ↦ x^p on G_m, with kernel μ_p.",
+  "Power map x ↦ x^n on G_m, with kernel μ_n.",
+  "The identity morphism on any reductive group."
+ ],
+ "nonexamples": [
+  "Projection G_m × G_m → G_m, (x, y) ↦ x: surjective, but the kernel G_m is positive-dimensional.",
+  "Determinant GL₂ → G_m: surjective, but the kernel SL₂ is positive-dimensional.",
+  "Inclusion of a torus T ⊂ GL₂: finite kernel, but not surjective."
+ ],
+ "old_notion": "A surjective homomorphism of reductive groups, with no condition on the kernel.",
+ "leak": []
+}

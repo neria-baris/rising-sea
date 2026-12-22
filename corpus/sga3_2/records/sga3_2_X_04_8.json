@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_04#8",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 90,
+ "term": "pro-groupe fondamental élargi de S en ξ",
+ "move": "Retain an entire inverse system when its limit forgets data.",
+ "guiding_question": "Should a system be retained when its limit loses information?",
+ "situation": "Let S be a connected scheme with a geometric point ξ, and let G range over constant groups, possibly infinite. The classical picture is that torsors under a finite constant group correspond to maps out of the fundamental group based at ξ. A model case is a tower of finite Galois groups, whose finite quotients recover the ordinary fundamental group at ξ. The goal is to classify pointed torsor classes under arbitrary constant groups, which requires a substitute for the fundamental group when the canonical maps from the limit group to individual stages fail to be surjective. In that situation, passing to the limit group alone discards information, because the limit may be too small to see the stages. One would like all stages, together with their transition maps, to remain visible, and to define homomorphisms out of this data stage by stage. A notion P is missing: a construction attached to S at ξ that carries this data and yields the classification in full generality. Without P, the classification cannot be stated for infinite groups, and the twisted constant objects needed later have no natural home.",
+ "forbidden_terms": [
+  "pro-groupe fondamental élargi",
+  "extended pro-fundamental group",
+  "pro-groupe",
+  "système projectif",
+  "strict projective system",
+  "pro-object"
+ ],
+ "reference": "The extended pro-fundamental group of S at ξ is the strict projective system Π = (π_i) of ordinary groups itself, with its transition maps, rather than only its inverse limit. It is used in place of the fundamental group when the canonical map from the limit to a given stage π_i is not surjective, and homomorphisms out of it are defined through its stages.",
+ "examples": [
+  "The system (Z/nZ)_{n≥1} with reduction maps, indexed by divisibility, which encodes the profinite completion of Z.",
+  "The system of Galois groups Gal(L/K) over finite Galois subextensions L of a fixed Galois extension K/k, with restriction maps.",
+  "The system of finite quotients of a free group on two generators, indexed by finite-index normal subgroups, with the natural quotient maps.",
+  "A strict system of finite groups whose transition maps are surjective onto some stages but not onto others, so the limit misses part of each stage."
+ ],
+ "nonexamples": [
+  "The profinite group Ẑ alone, with its finite stages forgotten.",
+  "A family of finite groups indexed by a set with no compatible transition maps between them.",
+  "A direct system of groups under inclusions, whose transition maps run in the opposite direction."
+ ],
+ "old_notion": "The profinite fundamental group, defined as the inverse limit of the finite quotients of the fundamental group.",
+ "leak": []
+}

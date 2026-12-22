@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_41#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~9",
+ "page": 586,
+ "term": "Γ-algèbre de Lie sur k",
+ "move": "Package complementary invariants with their compatibility data.",
+ "guiding_question": "What compatibility connects the invariants of a split object and its descent data?",
+ "situation": "We study formal groups over an arbitrary field k of characteristic zero. Over an algebraically closed field of characteristic zero, such a group splits into an infinitesimal part, governed by linear data, and a discrete group acting on that infinitesimal part. Over a general k this splitting is not directly available. The infinitesimal data defined over k forgets the étale component, while the group over an algebraic closure k̄ carries an action of the absolute Galois group Γ = Gal(k̄/k) that must be tracked. The goal is to classify formal groups over k by an algebraic invariant. One wants an object that records the infinitesimal part over k, a discrete group with a Γ-action describing the étale part, and a rule for how the discrete group acts on the infinitesimal data after base change to k̄. What is missing is a notion P that packages these three pieces into one object, with compatibility conditions forced by Galois descent. A notion P should return the pure infinitesimal data when the discrete part is trivial, should be stable under base change to k̄, and should give an equivalence with formal groups. Split examples can be checked first, and the descent conditions can then be imposed.",
+ "forbidden_terms": [
+  "Γ-Lie algebra",
+  "Γ-algèbre de Lie",
+  "Lie algebra",
+  "algèbre de Lie",
+  "Γ-group",
+  "Γ-groupe"
+ ],
+ "reference": "A Γ-Lie algebra over k, with Γ = Gal(k̄/k), is a triple (L, M, φ) where L is a k-Lie algebra, M is a Γ-group (a group with a continuous action of Γ), and φ: M → Aut(L ⊗_k k̄) is a group homomorphism into the automorphisms of the base-changed Lie algebra. The map φ must be compatible with Galois descent: φ(γ·m) = γ φ(m) γ⁻¹ for all γ ∈ Γ and m ∈ M, where Γ acts on L ⊗_k k̄ through the second factor.",
+ "examples": [
+  "(L, 1, trivial map) for any k-Lie algebra L, where the discrete group is trivial.",
+  "(so(q), π0(O(q)_k̄) with trivial Γ-action, conjugation by a k-rational reflection) for a nondegenerate quadratic form q over k in characteristic not 2.",
+  "(k, Z/2 with trivial Γ-action, φ(nontrivial) = -1) for the one-dimensional abelian Lie algebra k."
+ ],
+ "nonexamples": [
+  "(L, M) with M a finite group with Γ-action but no map φ, so the discrete part has no effect on L.",
+  "(sl_2 over k, Z/2 with trivial Γ-action, φ(generator) = conjugation by a g in PGL_2(k̄) with g not Galois-invariant), since the automorphism is not fixed by Γ and compatibility fails.",
+  "(k^2 abelian, M a finite group acting by k-rational linear maps) with M acting through automorphisms that are defined over k but whose descent data is not recorded in M."
+ ],
+ "old_notion": "A k-Lie algebra L alone, with no discrete Γ-group or action, which loses the étale component.",
+ "leak": []
+}

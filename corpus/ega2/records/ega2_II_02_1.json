@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_02#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 13,
+ "term": "fibre vectoriel sur S défini par ê, V(ê)",
+ "move": "Replace a locally trivialized object by the object representing the linear data it was meant to classify, built from the free algebra on those data.",
+ "guiding_question": "What should the maps from an arbitrary test object into my object be, and can that rule define the object even where the local model breaks down?",
+ "situation": "Let S be a scheme and let E be a quasi-coherent module on S. When E is locally free, one can describe a geometric object over S by gluing local models along transition rules, and the resulting picture is well understood: its sections correspond to dual data, and its fibres over fields are linear spaces. Such local presentations fail for an arbitrary quasi-coherent E. Kernels and cokernels can have fibres whose dimension jumps, so local trivialisations are no longer available to describe the object. What one wants is an S-scheme attached to E for every quasi-coherent module, one whose maps from an arbitrary S-scheme X are governed by E itself, so that sections, zero section and fibre points can be read off without choosing trivialisations. No construction of this kind is established for general E. A notion P that makes sense globally, without reference to local models, would supply the object. The open question is which notion P, applied to E, yields a scheme with the required behaviour on test schemes.",
+ "forbidden_terms": [
+  "vector fibre",
+  "fibre vectoriel",
+  "vectorial fibre",
+  "V(E)",
+  "symmetric algebra",
+  "spectrum"
+ ],
+ "reference": "For a quasi-coherent O_S-module E, the vector fibre V(E) is the spectrum of the quasi-coherent O_S-algebra S(E), the symmetric algebra of E. For any S-scheme X, S-morphisms X → V(E) correspond bijectively to O_S-module homomorphisms E → O_X.",
+ "examples": [
+  "E = O_S^n, a free module of rank n: V(E) is affine n-space over S.",
+  "E = O_S: the symmetric algebra is O_S itself, so V(E) = S.",
+  "E = k[x]/(x) over S = Spec k[x]: S(E) = k[x][T]/(xT), so V(E) is two coordinate lines meeting at the origin.",
+  "E = 0: S(0) = O_S, so V(E) = S."
+ ],
+ "nonexamples": [
+  "Spec of the exterior algebra of E: maps from X correspond to algebra maps out of Λ(E), which is alternating data rather than linear forms.",
+  "Spec of the symmetric algebra of the dual E^∨: its X-points are elements of E ⊗ O_X, not linear forms on E, and it differs from V(E) whenever E is not self-dual."
+ ],
+ "old_notion": "Vector bundles presented by local trivializations and transition matrices, which exist only for locally free modules.",
+ "leak": []
+}

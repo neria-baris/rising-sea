@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_part_01#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_part",
+ "page": 7,
+ "term": "faisceau pour la topologie fidèlement plate quasi-compacte",
+ "move": "Impose gluing for a class of covers adapted to the constructions.",
+ "guiding_question": "Which covers make locally compatible data descend to a global object?",
+ "situation": "Let G be a group scheme acting on a scheme X, and consider the functor that sends each base scheme S to the set of G-orbits in X(S), defined by checking locally on S. In the model case of ordinary sections on an open decomposition of a space, locally compatible sections assemble into one global section. The aim is a setting in which quotient functors of this kind are representable, so that X/G is itself a scheme and can be studied with the usual tools. The difficulty is that orbit classes can be chosen consistently on small pieces of a base, yet the resulting assignment may fail to be a scheme and may fail to satisfy any useful global assembly property. One needs a notion P that a functor on schemes can satisfy, formulated by testing its values against a chosen family of base changes, so that data which agree after each change come from a unique global element. Which families of base changes detect such agreement, and which functors satisfy notion P, remain open for the present construction. An answer would provide general existence results for quotients by group actions.",
+ "forbidden_terms": [
+  "fpqc",
+  "fpqc sheaf",
+  "fidèlement plate quasi-compacte",
+  "faithfully flat",
+  "quasi-compact",
+  "sheaf",
+  "faisceau",
+  "descent"
+ ],
+ "reference": "A functor F from schemes to sets is an fpqc sheaf if, for every faithfully flat, quasi-compact morphism S' → S, the sequence F(S) → F(S') ⇉ F(S' ×_S S') (the two maps given by the two projections) is an equalizer. Equivalently, F(S) is the set of elements x of F(S') whose two pullbacks to S' ×_S S' agree.",
+ "examples": [
+  "Hom(−, Y) for any scheme Y, which is representable and therefore satisfies the condition.",
+  "S ↦ GL_n(S), the group of invertible n×n matrices over the base, represented by an affine scheme.",
+  "S ↦ Γ(S, O_S), the global sections of the structure sheaf, which is the functor of points of the affine line.",
+  "S ↦ Hom(S, P^1), the functor of points of projective line, represented by a scheme."
+ ],
+ "nonexamples": [
+  "A presheaf defined only using values on one fixed open cover of the base, with no compatibility imposed for other families of base changes.",
+  "S ↦ π0(S), the set of connected components of S, which fails the equalizer condition in general."
+ ],
+ "old_notion": "A sheaf for the Zariski (open cover) topology, which only tests compatibility along open immersions.",
+ "leak": []
+}

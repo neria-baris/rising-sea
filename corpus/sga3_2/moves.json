@@ -1,0 +1,351 @@
+{
+ "moves": [
+  {
+   "name": "Localize the standard model",
+   "trigger": "Objects you meet look like a well-understood model only after extending or covering the context, and the old class (standard already, on the spot) is not closed under that change. Basis: inferred for the gap; shown that the model's theorems descend.",
+   "guiding_question": "Which theorems about my standard model can be checked after a change of viewpoint that loses no information, and what are all the objects that are standard only after such a change?",
+   "template": "Takes: an explicit model class + a notion of covering along which its properties descend. Returns: the class of all locally-model objects (twisted forms), which inherits the theorems.",
+   "how": "Diagonalizable groups become multiplicative type, and split tori become tori, by asking for the model only after an fpqc cover. Torsors are twisted copies of the group itself. Twisted constant groups and bundles, and forms of G_a, repeat the pattern. Results then transfer with no new computation, because each property is verified on the model. The torus composes this move with narrowing the model to one parameter family (rank r).",
+   "modern_lens": "Forms of a model are torsors under its automorphism sheaf, classified by H^1. An anti-equivalence with discrete data turns them into locally constant data.",
+   "evidence": [
+    "sga3_2_IX_01#1",
+    "sga3_2_IX_01#5",
+    "sga3_2_VIII_02#1",
+    "sga3_2_X_03#2",
+    "sga3_2_X_03#6",
+    "sga3_2_XVII_01#3"
+   ]
+  },
+  {
+   "name": "Grade a notion by the strength of localization",
+   "trigger": "The weakest local version is good for general theorems, but some arguments or classifications need a tamer trivialization (finite, open-by-open, and so on). Basis: shown.",
+   "guiding_question": "What kind of covering does this particular theorem need, and under which hypotheses do the different kinds collapse into one?",
+   "template": "Takes: a locally-model notion. Returns: a ladder of variants indexed by the allowed coverings, plus theorems saying when rungs coincide.",
+   "how": "Trivial, locally trivial, isotrivial, locally isotrivial and quasi-isotrivial are one definition with the covering varied. The same ladder is reused for twisted constant groups and Galois bundles. Each rung gets its own closure and classification results. Hypotheses on the base or on finiteness then raise an object to a stronger rung.",
+   "modern_lens": "The rungs record which monodromy is allowed. Where they differ, different fundamental groups (profinite, pro-étale) classify the objects.",
+   "evidence": [
+    "sga3_2_IX_01#2",
+    "sga3_2_IX_01#3",
+    "sga3_2_IX_01#4",
+    "sga3_2_X_03#3",
+    "sga3_2_X_04#10",
+    "sga3_2_X_04#11"
+   ]
+  },
+  {
+   "name": "Define over families through every pointwise instance",
+   "trigger": "A notion is understood only in an ideal setting (closed, complete, a single point), but is needed over general ground or in a varying family. Basis: stated in several events (notions defined only over closed fields must be extended).",
+   "guiding_question": "If I ask for my notion at every point, after enlarging to the ideal setting there, what uniformity condition must I add so the points fit into a family?",
+   "template": "Takes: a notion over an ideal base. Returns: a global object with a uniformity condition (flatness or smoothness) whose every geometric fibre has the notion.",
+   "how": "Maximal tori, Cartan, Borel and parabolic subgroups, reductive and semisimple groups, regular sections and Cartan subalgebras are all defined this way. The definitions are stable under base change, and the fibrewise classical theory applies. In some cases one good fibre then spreads to a neighbourhood (reductivity). It composes with passage to the algebraic closure for non-closed fields.",
+   "modern_lens": "A property of geometric fibres that is open in flat families defines an open substack.",
+   "evidence": [
+    "sga3_2_XII_01#8",
+    "sga3_2_XII_02#3",
+    "sga3_2_XIV_01#4",
+    "sga3_2_XIV_03#2",
+    "sga3_2_XV_05#2",
+    "sga3_2_XVI_03#1",
+    "sga3_2_XIII_02#3"
+   ]
+  },
+  {
+   "name": "Extract a choice-free invariant and track its variation",
+   "trigger": "A presentation involves choices or requires extending scalars, and you need a name or number for the object that does not depend on either. Basis: stated (the rank of a torus is locally constant, so it is generalized).",
+   "guiding_question": "What discrete datum survives every change of presentation and ground, and is it locally constant across a family?",
+   "template": "Takes: objects with non-canonical normal forms. Returns: an invariant computed after any simplifying extension, checked independent of it, and the decomposition of the base where it is constant.",
+   "how": "The type of a diagonalizable group becomes the type at a point, then 'type M' over a base. Reductive and nilpotent ranks are computed over the algebraic closure. The invariant partitions the base and decides finiteness, smoothness and triviality. Its local constancy later becomes the exact hypothesis for existence of families of maximal tori.",
+   "modern_lens": "The invariant is the stalk of a locally constant sheaf with the monodromy forgotten.",
+   "evidence": [
+    "sga3_2_IX_01#6",
+    "sga3_2_IX_01#7",
+    "sga3_2_IX_01#8",
+    "sga3_2_XII_01#2",
+    "sga3_2_XII_01#9",
+    "sga3_2_X_03#4",
+    "sga3_2_XII_01#11"
+   ]
+  },
+  {
+   "name": "Order the values to express semicontinuity",
+   "trigger": "An invariant jumps from one point to nearby ones, so equality of values is too strict to state how it behaves. Basis: stated (the order is introduced so that semicontinuity can be formulated).",
+   "guiding_question": "In what order do my invariant's values degenerate, and does constancy of the invariant give me the good global object?",
+   "template": "Takes: an invariant with non-numerical or composite values. Returns: a preorder on values, a semicontinuity theorem, and local constancy as the criterion for existence or finiteness.",
+   "how": "Finite groups are ordered by 'quotient of a subgroup' for Weyl groups, and finitely generated modules by quotients for reductive centres. A global reductive centre exists exactly when its type is locally constant. The unipotent rank is written as a difference of ranks so its semicontinuity can be derived, and jumps of the Weyl rank are tied to non-finiteness.",
+   "modern_lens": "A semicontinuous invariant stratifies the base, and objects are well behaved on each stratum.",
+   "evidence": [
+    "sga3_2_XII_02#2",
+    "sga3_2_XII_02#5",
+    "sga3_2_X_05#1",
+    "sga3_2_XI_04#4"
+   ]
+  },
+  {
+   "name": "Carry out a duality and switch to the combinatorial side",
+   "trigger": "Objects appear to be controlled by their maps into one fixed test object, or by the labels of a symmetry, but are described by clumsy equations or actions. Basis: shown.",
+   "guiding_question": "Is there a fixed test object such that mapping into it twice returns my object, and what do my conditions become on the dual side?",
+   "template": "Takes: a test object I. Returns: the dual Hom(-, I), the good objects (double dual is the identity), and a dictionary turning geometry or actions into discrete algebra (groups, gradings, Galois modules).",
+   "how": "The formal duality is set up first, then reflexive objects are identified and diagonalizable groups defined as duals of abelian groups. An action becomes an M-grading, so the torsor condition is checked degree by degree. Split forms become modules over a Galois group, and a torus action on a Lie algebra becomes a finite set of roots. Composed with 'Localize the standard model', this gives multiplicative type.",
+   "modern_lens": "Cartier duality and linear reductivity: representations of D(M) are M-graded modules, so taking invariants is exact.",
+   "evidence": [
+    "sga3_2_VIII_01#1",
+    "sga3_2_VIII_01#3",
+    "sga3_2_VIII_02#2",
+    "sga3_2_IX_04#2",
+    "sga3_2_X_01#3",
+    "sga3_2_XII_03#1"
+   ]
+  },
+  {
+   "name": "Turn a set or formula into a functor over all test objects",
+   "trigger": "Points over the given ground lose information (too few, non-reduced, finite field), or a construction is given by a formula on special inputs. Basis: stated for finite fields; otherwise inferred.",
+   "guiding_question": "What does my construction mean with values in every extension or base change, and what is its universal element?",
+   "template": "Takes: a set of elements, maps or fixed points. Returns: the functor assigning that set over every test object, to be represented (or used as a sheaf) afterwards.",
+   "how": "The dual group becomes an internal Hom. A Lie algebra becomes the scheme W(g), so the coefficients of the characteristic polynomial are functions with generic values. Fixed points, transporters and centralizers become subfunctors, whose smoothness or closedness can be studied before or along with representability.",
+   "modern_lens": "Functor of points; the universal element replaces the informal 'general element'.",
+   "evidence": [
+    "sga3_2_VIII_01#2",
+    "sga3_2_XIII_03#4",
+    "sga3_2_XII_06#3",
+    "sga3_2_XI_01#7",
+    "sga3_2_VIII_03#3"
+   ]
+  },
+  {
+   "name": "Make a property of the arrows the definition",
+   "trigger": "A property is known through local coordinates of an already constructed object, but your object is so far known only by what maps into it. Basis: stated and shown (the object is often given by its functor).",
+   "guiding_question": "Which characterization of my property uses only how small or limiting test objects map in, so I can verify it before the thing exists?",
+   "template": "Takes: a theorem 'good objects satisfy test property T'. Returns: T as the definition (lifting, commutation with limits), for objects and then for morphisms, to be used as an existence criterion.",
+   "how": "Smoothness becomes lifting across nilpotent thickenings. Finite presentation becomes commutation with filtered colimits, and algebraizability becomes commutation with adic limits. Each is then relativized to morphisms or restricted to artinian or valuation-ring tests to ease checking. Composed, these conditions yield representability criteria.",
+   "modern_lens": "Artin's representability criteria and right lifting properties.",
+   "evidence": [
+    "sga3_2_XI_01#1",
+    "sga3_2_XI_01#2",
+    "sga3_2_XI_01#5",
+    "sga3_2_XI_02#1",
+    "sga3_2_XI_02#2",
+    "sga3_2_XV_07#4"
+   ]
+  },
+  {
+   "name": "Make the collection of all such objects the object of study",
+   "trigger": "You reason about one chosen example and its translates, but over general ground none may be available, or there are infinitely many kinds. Basis: inferred; the representability goal itself is stated.",
+   "guiding_question": "Can I study the space of all objects of this rigid kind, in every base change, instead of the examples I happen to have?",
+   "template": "Takes: a class of subobjects with good deformation behaviour. Returns: the functor of all of them, decomposed by type or dimension, then a representability and smoothness theorem.",
+   "how": "Multiplicative-type subgroups, maximal tori, self-normalizing smooth subgroups, subtori, Cartan and parabolic subgroups each become a parameter space. Existence, conjugacy and variation become geometric properties of that space (smooth, affine, étale-local sections). Homomorphisms are recovered from subgroups through graphs.",
+   "modern_lens": "Moduli spaces and mapping stacks; rigidity of the source gives smoothness.",
+   "evidence": [
+    "sga3_2_XI_03#5",
+    "sga3_2_XII_01#10",
+    "sga3_2_XII_03#3",
+    "sga3_2_XV_04#3",
+    "sga3_2_XV_06#1",
+    "sga3_2_XV_09#2"
+   ]
+  },
+  {
+   "name": "Replace a chosen auxiliary by the universal one",
+   "trigger": "A construction or argument depends on a choice that need not exist globally. Basis: inferred.",
+   "guiding_question": "Which part of my argument depends on a choice, and can I run it once over the parameter space of all choices?",
+   "template": "Takes: a construction from a chosen witness + the moduli of witnesses. Returns: the tautological family over that moduli, its total map to the ambient object, and its generic fibre.",
+   "how": "The universal Cartan subgroup replaces the construction from a fixed Cartan. The universal maximal torus has as image exactly the semisimple points, giving constructibility. The generic Cartan subgroup, over the function field of the space of tori, turns birational questions about G into questions about a nilpotent group over a field. It composes with the moduli move.",
+   "modern_lens": "Universal families and the generic point of a moduli space.",
+   "evidence": [
+    "sga3_2_XIII_02#5",
+    "sga3_2_XII_05#4",
+    "sga3_2_XIII_02#6"
+   ]
+  },
+  {
+   "name": "Quotient out the redundancy",
+   "trigger": "A parametrization hits each answer many times, or equivalent data differ by a symmetry, so its dimension and fibres do not count answers. Basis: shown.",
+   "guiding_question": "Which choices give the same result, and what is the space of (solution, instance) pairs with each solution counted once?",
+   "template": "Takes: a redundant parametrization + its redundancy (stabilizer or equivalence relation). Returns: the sheaf quotient and its projection, whose fibres are the true solutions.",
+   "how": "Translates of an object are G modulo its stabilizer N. The incidence space of (conjugate, element) pairs makes birationality and finiteness of conjugates testable by dimension and tangent spaces. In the group-germ construction, pairs modulo 'same product' give the group itself. The quotient is formed as a sheaf first and represented later.",
+   "modern_lens": "Contracted products and quotient stacks.",
+   "evidence": [
+    "sga3_2_XIII_01#1",
+    "sga3_2_XIII_01#3",
+    "sga3_2_XVIII_02#2",
+    "sga3_2_XVIII_02#3",
+    "sga3_2_XI_04#3"
+   ]
+  },
+  {
+   "name": "Complete a partially defined structure",
+   "trigger": "An operation exists only generically or where defined, while the theory needs a total object. Basis: stated (construct the group from a germ).",
+   "guiding_question": "What conditions on 'where it is defined' are stable under base change and strong enough to generate the whole object?",
+   "template": "Takes: a partial law on dense domains. Returns: a canonical notion of rational map and domain, a germ with axioms, and a total object built as a quotient of formal composites.",
+   "how": "Universally dense opens make rational maps survive base change, with maximal domains. Formal products track where composites are defined. A germ of group then yields a genuine group as a quotient of X×X, into which X maps compatibly with the law.",
+   "modern_lens": "Sheafify or take the quotient first, then prove representability.",
+   "evidence": [
+    "sga3_2_XVIII_01#2",
+    "sga3_2_XVIII_01#4",
+    "sga3_2_XVIII_01#8",
+    "sga3_2_XVIII_02#1",
+    "sga3_2_XVIII_02#3"
+   ]
+  },
+  {
+   "name": "Demand stability under every change of context",
+   "trigger": "A density, extremal or 'largest such' object exists at one level but changes or disappears after base change. Basis: stated or shown.",
+   "guiding_question": "Does my property or largest object stay the same after every change of ground, and if not, what universal property would force it to?",
+   "template": "Takes: a naive property or extremal subobject. Returns: its universal version (required after all base changes, or the part common to all maximal objects).",
+   "how": "Schematic density is required after every base change, so rational maps can be pulled back. The reductive centre must receive all central multiplicative maps after any base change, which makes it unique and descendable. For non-affine groups it is rebuilt as the common part of all maximal tori, and existence is then asked as representability of that subfunctor.",
+   "modern_lens": "Universal properties stated in sheaves are automatically compatible with pullback.",
+   "evidence": [
+    "sga3_2_XVIII_01#1",
+    "sga3_2_XII_02#4",
+    "sga3_2_XII_05#3",
+    "sga3_2_XII_06#1",
+    "sga3_2_XII_03#2"
+   ]
+  },
+  {
+   "name": "Replace points by probes that detect everything",
+   "trigger": "Point-set conditions fail to see infinitesimal or non-reduced differences. Basis: inferred; the consequence required of the probes is shown.",
+   "guiding_question": "What did I use the points to prove, and which family of test subobjects guarantees exactly that?",
+   "template": "Takes: a point-based sufficiency condition. Returns: a condition that a family of subobjects jointly detects all vanishing and equality, universally in families.",
+   "how": "Schematic density replaces topological density, so the finite kernels of multiplication by n determine homomorphisms and subgroups even where they have one point. The relative version does the same for opens in families. Rigidity arguments for transporters reduce to the torsion levels, under the same density requirement.",
+   "modern_lens": "Jointly conservative (separating) families.",
+   "evidence": [
+    "sga3_2_IX_02#1",
+    "sga3_2_IX_03#1",
+    "sga3_2_XVIII_01#1",
+    "sga3_2_XI_04#1"
+   ]
+  },
+  {
+   "name": "Climb a canonical tower of finite approximations",
+   "trigger": "The object is infinite or not finite over the ground, so finiteness tools do not apply to it, but it has canonical finite or infinitesimal layers. Basis: stated (tool to pass from infinitesimal to finite properties).",
+   "guiding_question": "Does my object have canonical finite pieces, stable under base change, such that a high enough level or the compatible system decides my question?",
+   "template": "Takes: an infinite object. Returns: its torsion or infinitesimal levels, a proof at each level, and reassembly by density, stabilization or a coherent limit (with a boundedness condition if needed).",
+   "how": "Torsion kernels test equality and immersion. The functor of subgroups is a limit of the functors of n-torsion ones. Infinitesimal neighbourhoods and Frobenius kernels stabilize normalizers and centralizers at finite level. Coherent systems, plus admissibility, reconstruct a torus or a morphism.",
+   "modern_lens": "Tate modules, p-divisible groups and algebraization of formal objects.",
+   "evidence": [
+    "sga3_2_IX_03#1",
+    "sga3_2_VIII_04#1",
+    "sga3_2_XI_03#6",
+    "sga3_2_XV_04#1",
+    "sga3_2_XV_04#2",
+    "sga3_2_XV_05#1",
+    "sga3_2_XV_06#2"
+   ]
+  },
+  {
+   "name": "Name the exact hypothesis the proof needs",
+   "trigger": "A theorem works for the standard examples for one identifiable reason, or fails through one identifiable degeneration. Basis: stated (the definition is justified by the theorem) or shown.",
+   "guiding_question": "Which single property makes my argument go through, what is its weakest local form, and which degeneration does it forbid?",
+   "template": "Takes: a proof for special cases. Returns: a named property isolating the used feature, stable under the needed changes, then widened as far as the proof allows.",
+   "how": "'Essentially free' turns a condition along fibres into equations on the base, and is widened from free to projective to quasi-free. Purity gives representability of fixed points. AT forbids abelian parts degenerating into toric ones, making the subtorus functor algebraizable. Normality is weakened to geometrically unibranch because the argument applies verbatim.",
+   "modern_lens": "Flat and pure modules (Raynaud–Gruson) and Mittag-Leffler conditions.",
+   "evidence": [
+    "sga3_2_VIII_03#1",
+    "sga3_2_VIII_03#2",
+    "sga3_2_XII_06#2",
+    "sga3_2_XV_08#3",
+    "sga3_2_X_03#7"
+   ]
+  },
+  {
+   "name": "Pick the equivalent characterization that survives",
+   "trigger": "Definitions that agree classically separate when hypotheses are dropped, or the classical one does not transport. Basis: stated and shown.",
+   "guiding_question": "Among the equivalent descriptions, which keeps my theorems and base-change stability, and where do the others still agree?",
+   "template": "Takes: several classical characterizations. Returns: the adopted definition (intrinsic or strong form) and a comparison theorem stating when the others coincide.",
+   "how": "Cartan subalgebras are taken to contain a regular element, and the other conditions are equivalent for Lie algebras of smooth groups. Cartan subgroups are described as smooth nilpotent and equal to their connected normalizer, which descends. Fibrewise nilpotence is separated from the strict polynomial identity, the two agreeing on reduced bases.",
+   "modern_lens": "Classical equivalences often hide reducedness, characteristic zero or infinite-field assumptions.",
+   "evidence": [
+    "sga3_2_XIII_03#7",
+    "sga3_2_XII_04#1",
+    "sga3_2_XIV_01#2",
+    "sga3_2_XII_04#2"
+   ]
+  },
+  {
+   "name": "Define genericity by the universal instance",
+   "trigger": "Some instances are special; a minimum over available instances may jump with the ground, and the set of good ones must be open. Basis: stated (openness, finite fields) and shown.",
+   "guiding_question": "What value does my invariant take on the universal instance, and on which open set is it attained or the attached structure unique?",
+   "template": "Takes: a family of auxiliary structures or an invariant. Returns: its generic value, and the good locus as where one universal function is nonzero or the solution map is an isomorphism.",
+   "how": "Nilpotent rank is the power of t dividing the generic characteristic polynomial. Regular elements are where the next coefficient is nonzero. Regular group points are defined by the incidence map being an isomorphism, and openness is built in. Uniqueness of the Cartan object and numerical criteria follow. The notion composes the functor, generic value, incidence-space and base-change moves.",
+   "modern_lens": "Upper semicontinuity and étaleness loci.",
+   "evidence": [
+    "sga3_2_XIII_03#5",
+    "sga3_2_XIII_03#6",
+    "sga3_2_XIII_02#1",
+    "sga3_2_XIII_02#2",
+    "sga3_2_XIV_01#6"
+   ]
+  },
+  {
+   "name": "Saturate under iteration",
+   "trigger": "The one-step kernel or one-step operation is not closed or self-contained. Basis: inferred; closure under the structure is shown.",
+   "guiding_question": "If I iterate my operator until it stabilizes, is the limiting piece closed where the first step was not?",
+   "template": "Takes: an operator. Returns: the union of iterated kernels, or the stable term of an iterated series, with better closure properties.",
+   "how": "The nil-space of a derivation is a subalgebra, and for ad(a) it is self-normalizing. Its dimension counts eigenvalue multiplicity additively in exact sequences. The stable term of the descending central series is the smallest invariant subgroup with nilpotent quotient, giving a usable dévissage.",
+   "modern_lens": "Fitting decomposition.",
+   "evidence": [
+    "sga3_2_XIII_03#1",
+    "sga3_2_XIII_03#2",
+    "sga3_2_XIII_02#8",
+    "sga3_2_XIV_04#6"
+   ]
+  },
+  {
+   "name": "Integrate the linearized notion",
+   "trigger": "A condition is easy and rigid on the tangent or linear level, and the global objects matching it may differ from the classical ones. Basis: inferred; the correspondence is stated.",
+   "guiding_question": "Which global objects correspond exactly to my linear object, and is its stabilizer smooth enough to realize it?",
+   "template": "Takes: an infinitesimal class of objects. Returns: the global objects whose linearization lies in it, with a bijection via the connected stabilizer.",
+   "how": "Type (C) subgroups are those whose Lie algebra is a Cartan subalgebra, recovered as the identity component of its normalizer, first over fields and then over any base. Conjugacy and representability then transfer from the Lie algebra, with transporters of sections shown smooth.",
+   "modern_lens": "Lie correspondence repaired by smoothness of stabilizers.",
+   "evidence": [
+    "sga3_2_XIII_04#1",
+    "sga3_2_XIV_02#1",
+    "sga3_2_XIV_02#2"
+   ]
+  },
+  {
+   "name": "Represent the classification, formally if need be",
+   "trigger": "Objects split by a cover are classified by a functor of the coefficient group, and there is no finiteness that guarantees a single classifying group. Basis: stated and shown.",
+   "guiding_question": "Is my classification Hom out of one object, and if not, out of a compatible system of objects?",
+   "template": "Takes: a classification functor. Returns: a representing group per cover, then a limit group or, when the limit loses information, the whole projective system.",
+   "how": "Bundles split by a given cover are homomorphisms from a relative fundamental group with generators and relations read from the cover. Passing over all covers gives a strict pro-group, or an enlarged fundamental group in favourable cases. The relative version classifies descent data with trivialization.",
+   "modern_lens": "Pro-representability, Galois categories and pro-étale fundamental groups.",
+   "evidence": [
+    "sga3_2_X_04#5",
+    "sga3_2_X_04#6",
+    "sga3_2_X_04#8",
+    "sga3_2_X_06#6",
+    "sga3_2_X_01#3"
+   ]
+  },
+  {
+   "name": "Fold extra data into the object",
+   "trigger": "Automorphisms spoil the set of classes, or a relative problem (object plus trivialization) falls outside the absolute theory. Basis: stated (base points) and shown (cones).",
+   "guiding_question": "Can I add a marking that kills the ambiguity, or build a new base on which plain objects are exactly my decorated ones?",
+   "template": "Takes: objects with extra trivializing data. Returns: pointed objects, or a cone-like base whose ordinary objects encode them.",
+   "how": "Galois bundles are pointed at a geometric point, and unpointed classes recovered as a quotient by the group. The cone of a map (simplicial, topos, groupoid, space) makes sheaves trivialized over the source into ordinary locally constant sheaves, so representability results apply to the relative case.",
+   "modern_lens": "Rigidification of moduli problems and homotopy cofibres.",
+   "evidence": [
+    "sga3_2_X_04#3",
+    "sga3_2_X_06#2",
+    "sga3_2_X_06#3",
+    "sga3_2_X_06#4",
+    "sga3_2_X_06#5"
+   ]
+  },
+  {
+   "name": "Dévissage into elementary blocks",
+   "trigger": "A class is closed under extensions and its statements can be passed up a filtration from very simple pieces. Basis: shown.",
+   "guiding_question": "What are the smallest building blocks of my class, and does my property pass through one extension step?",
+   "template": "Takes: a class of complicated objects. Returns: a definition or description by composition series with listed elementary quotients, and a property tested block by block.",
+   "how": "Unipotent groups are built from subgroups of G_a, then reduced to G_a, Z/pZ and alpha_p. A stronger split version requires every quotient to be G_a. Conjugacy of lifts is restated as a property of H that can be checked on composition factors.",
+   "modern_lens": "Filtrations with simple graded pieces (Jordan–Hölder).",
+   "evidence": [
+    "sga3_2_XVII_01#1",
+    "sga3_2_XVII_01#4",
+    "sga3_2_XVII_03#1",
+    "sga3_2_XVII_04#1"
+   ]
+  }
+ ]
+}

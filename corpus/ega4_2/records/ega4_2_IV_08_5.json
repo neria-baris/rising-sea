@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_08#5",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 65,
+ "term": "k-préschéma séparable (géométriquement réduit, universellement réduit)",
+ "move": "Strengthen a property by requiring it under every change of scalars.",
+ "guiding_question": "Which hidden defect appears only after enlarging the setting?",
+ "situation": "Let k be a field, possibly imperfect, and let X be a scheme of finite type over k. Over a perfect field the picture is well understood: an algebra free of nilpotent elements stays free of nilpotent elements when the base field is enlarged, and affine space, finite field extensions and smooth varieties all behave this way. Over an imperfect field this stability fails. For instance, if t is not a p-th power in k, the algebra k[x]/(x^p − t) is a field, yet after adjoining a p-th root of t it acquires nilpotent elements. The research problem is to isolate a notion P that identifies which schemes over k keep this stability under arbitrary changes of the base field, and that is decided by the algebra of X over k itself, without listing the enlargements one must test. The notion P should recover the perfect-field picture as a special case. What is still missing is a checkable criterion for P together with a proof that it transfers to every enlargement of k.",
+ "forbidden_terms": [
+  "separable",
+  "séparable",
+  "geometrically reduced",
+  "géométriquement réduit",
+  "universally reduced",
+  "universellement réduit"
+ ],
+ "reference": "A k-scheme X is separable (equivalently geometrically reduced, or universally reduced) if for every field extension K of k the base change X ⊗_k K is reduced, i.e. has no nonzero nilpotent sections. The equivalent conditions of EGA IV 4.6.1 give practical tests for this property.",
+ "examples": [
+  "The affine line A^1_k over any field k: every base change is again an affine line, which is reduced.",
+  "Spec L for a finite separable field extension L/k: every base change is a finite product of fields.",
+  "Spec k(s) for a purely transcendental extension k(s)/k: every base change is a localization of a polynomial ring over the extension field, hence an integral domain.",
+  "Any smooth k-scheme, for example a smooth projective curve over k."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^p − t) over k = F_p(t): reduced over k, but not reduced after adjoining t^(1/p).",
+  "Spec k(t^(1/p)) over k = F_p(t): a field, yet its base change to itself, which is k(t^(1/p))[y]/((y − t^(1/p))^p), has nilpotents."
+ ],
+ "old_notion": "Mere reducedness of X over k, which says nothing about extensions of the base field.",
+ "leak": []
+}

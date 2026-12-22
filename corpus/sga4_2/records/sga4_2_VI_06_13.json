@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_06#13",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 156,
+ "term": "𝒰-topos fibré",
+ "move": "Put compatible structure on fibres and require transitions to preserve it.",
+ "guiding_question": "What structure should transport preserve so the family remains in the desired class?",
+ "situation": "Let I be a small category. For each object i of I we have a category X_i of sheaves on a site, and for each arrow u: i to j of I we have a functor between the categories attached to j and i. Each X_i is a category of sheaves with set-theoretic size controlled by a fixed universe. A model example comes from a base scheme S with a family of S-schemes S_i indexed by I. The categories of sheaves on the étale sites of the S_i, linked by pullback along the structure morphisms, have pullback functors that preserve finite limits and colimits. The goal is to package the whole indexed system of categories and transition functors into a single object over I, so that transport along every arrow of I is controlled uniformly and the system can be studied as one unit. At present we have the separate categories and the individual transition functors, but no criterion that says which transition functors make the indexed system a unit with the required behaviour. We are missing a notion P that each transition functor must satisfy so that the whole system qualifies. The task is to identify the notion P and show that the packaged system has the expected properties.",
+ "forbidden_terms": [
+  "𝒰-topos fibré",
+  "topos fibré",
+  "fibred topos",
+  "fibred category",
+  "fibré",
+  "fibration",
+  "topos"
+ ],
+ "reference": "A 𝒰-topos fibré over I is a fibred category over I whose fibres are 𝒰-topoi, and such that for every morphism u of I the transition functor between the corresponding fibres is the inverse image functor of a morphism of 𝒰-topoi. Equivalently, each transition functor is left exact, preserves small colimits, and admits a right adjoint, as required of an inverse image.",
+ "examples": [
+  "A constant family: I arbitrary, every fibre equal to Sh(X) for a fixed space X, and every transition the identity functor, which is the inverse image of the identity morphism.",
+  "The étale topoi of the schemes S_i over a base S, with transitions given by pullback along the structure morphisms of the S_i.",
+  "Sheaf topoi on the open subsets of a space indexed by the poset of opens, with restriction to a smaller open as the transition, which is the inverse image of an open immersion.",
+  "A family of sheaf topoi over a finite directed graph whose transitions are pullbacks along continuous maps of spaces."
+ ],
+ "nonexamples": [
+  "Fibres equal to Set (a topos) over the arrow category of a two-object poset, where the transition is the power set functor, which is not left exact and so is not an inverse image.",
+  "Fibres equal to sheaf topoi where the transitions are direct image functors, which are right adjoints rather than inverse images.",
+  "Fibres equal to Set where the transition is X to X disjoint union a point, which does not preserve the terminal object and so is not an inverse image."
+ ],
+ "old_notion": "A fibred category whose fibres are topoi, with no requirement that the transition functors be inverse images of morphisms of topoi.",
+ "leak": []
+}

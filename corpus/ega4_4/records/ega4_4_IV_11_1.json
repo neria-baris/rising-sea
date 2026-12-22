@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_11#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~3",
+ "page": 90,
+ "term": "morphisme transversal à Y au point x' relativement à S",
+ "move": "Name the exact pointwise linear-independence condition under which pulling back a good subobject yields a good subobject of the same codimension.",
+ "guiding_question": "Under exactly what first-order condition does pulling a good subobject back along an arbitrary map preserve both its goodness and its codimension?",
+ "situation": "Let S be a base scheme and let X be an S-scheme that is smooth over S near the points of interest, with Y a closed S-subscheme of X that is itself smooth over S. Take an S-morphism f: X' → X from a scheme X' that is smooth over S at a point x'. In the model case over an algebraically closed field, a smooth map of smooth varieties meets a smooth subvariety in the expected way, and the preimage of Y is smooth with codimension equal to that of Y. The aim is to determine when the fibre product Y' = X' ×_X Y is again smooth over S, with relative dimension n − c, where c is the codimension of Y and n is the dimension of X'. Smoothness is stable under base change, but it is not stable under pullback along an arbitrary S-morphism, and the classical tangent-space test needs rational points and gives no usable statement over a general base. What is missing is a notion P of the pair (f, Y) at x' that is local, checkable fibre by fibre over S, stable under base change, and equivalent to the expected dimension count. One must identify P and prove that it forces both the smoothness of Y' and its codimension.",
+ "forbidden_terms": [
+  "transversal",
+  "transverse",
+  "transversality",
+  "transversal morphism",
+  "morphisme transversal",
+  "transverse to Y"
+ ],
+ "reference": "Let f: X' → X be an S-morphism and i: Y → X an S-immersion, where X and Y are smooth over S at the relevant points and X' is smooth over S at x'. The pair (f, Y) has this property at x' relative to S when the conormal map from the pullback of the conormal sheaf of Y to Ω_{X'/S}, tensored with the residue field at x', is injective, which is equivalent to conditions a) and b) of EGA IV 17.13.2.",
+ "examples": [
+  "The identity morphism of X, with Y any S-smooth closed subscheme, since the conormal map is the identity.",
+  "An étale morphism f: X' → X, since Ω_{X'/X} = 0 makes the conormal map injective.",
+  "The projection X ×_S Z → X for any smooth S-scheme Z, with Y any S-smooth closed subscheme of X, since Ω_{X/S} is a direct summand of Ω_{X'/S}.",
+  "An open immersion f: X' → X, since Ω_{X'} is the restriction of Ω_X and the conormal map stays injective."
+ ],
+ "nonexamples": [
+  "Over a field k, the map f: A^1 → A^2 given by t ↦ (t, t^2) with Y = {y = 0}: the preimage Spec k[t]/(t^2) is non-reduced, so it is not smooth.",
+  "The map f: A^1 → A^2 given by t ↦ (t, 0) with Y = {y = 0}: the preimage is all of A^1, so the codimension is wrong.",
+  "The constant map from a curve to a point of X that lies on Y, where the preimage has the wrong dimension."
+ ],
+ "old_notion": "The classical tangent-space criterion for the preimage of a smooth subscheme to be smooth, which only applies at rational points over an algebraically closed field.",
+ "leak": []
+}

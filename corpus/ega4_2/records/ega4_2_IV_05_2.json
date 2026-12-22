@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_05#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 38,
+ "term": "module irredondant et module intègre",
+ "move": "Isolate objects with a single local component and refine them by a multiplicity condition.",
+ "guiding_question": "What elementary pieces arise when an invariant is restricted to one value?",
+ "situation": "We study coherent sheaves on a noetherian scheme X and want to split an arbitrary coherent sheaf F into elementary pieces, so that F admits a decomposition whose pieces are each concentrated at a well-defined finite set of points. The model case is a skyscraper sheaf supported at a closed point: it sits over one place and cannot be broken further. The difficulty is that a general sheaf may mix several components living over different loci, and a decomposition must separate them without losing information. We already know which points govern the indexing, since they are determined by F itself, but we do not have a property that a sheaf must satisfy to count as elementary. Test cases include the structure sheaf of an irreducible variety, ideal sheaves of closed points inside such a variety, rank-one locally free sheaves, and direct sums of several sheaves. We want to know which of these carry a notion P, and why a direct sum of two copies of the same sheaf fails. Our aim is to build the decomposition so that each piece has a notion P and only one indexing point survives. What must a sheaf satisfy so that the pieces are elementary?",
+ "forbidden_terms": [
+  "irredundant",
+  "irredondant",
+  "integral",
+  "intègre",
+  "irredundant module",
+  "integral module",
+  "reduced",
+  "associated points"
+ ],
+ "reference": "A quasi-coherent sheaf F is irredundant if its set of associated points consists of exactly one point x. A finitely generated sheaf F is integral if it is irredundant and, in addition, reduced, meaning its length at its generic point x is 1.",
+ "examples": [
+  "The structure sheaf O_X of an irreducible variety X over a field: its only associated point is the generic point, and its length there is 1.",
+  "The ideal sheaf of a closed point in an irreducible variety X of dimension at least 1: its only associated point is the generic point, and its length there is 1.",
+  "The sheaf O(n) on the projective line for any integer n: a rank-one locally free sheaf with one associated point, of length 1 at the generic point."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf k(x) at a closed point x: irredundant, but its length at the generic point is 0, so it is not integral.",
+  "The direct sum O_X ⊕ O_X on an irreducible variety X: only the generic point is associated, but its length there is 2.",
+  "The direct sum O_X ⊕ k(x) for a closed point x: two associated points, so it is not irredundant."
+ ],
+ "old_notion": "",
+ "leak": []
+}

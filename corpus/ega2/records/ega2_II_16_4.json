@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_16#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 124,
+ "term": "norme d'un faisceau inversible",
+ "move": "Present a global object by its gluing data and push that data through a structure-preserving map.",
+ "guiding_question": "If my object is glued from local pieces by automorphisms, which homomorphism on those automorphisms would manufacture the object I want elsewhere?",
+ "situation": "Let f: X' -> X be a finite flat morphism of schemes of constant degree n, and let L be an invertible module on X'. The direct image f_*L is locally free of rank n, so it is not itself invertible, and no construction in the current framework produces an invertible module on X from L. A useful model is the pushforward of divisors along a finite covering of curves: a divisor upstairs yields a divisor downstairs, counted with multiplicity, and the operation is additive and compatible with pullback. One wants an assignment that sends each invertible module on X' to an invertible module on X, functorial in isomorphisms, compatible with tensor products, and whose effect on modules pulled back from X is a power of the original base module. A map on global sections is also needed. What is missing is a notion P that converts the locally free direct image into a rank-one object without first taking a determinant of f_*L, and that can be checked on local trivializations. Decide what P must be, and show that the resulting assignment is well defined and has the stated properties.",
+ "forbidden_terms": [
+  "norm",
+  "norme",
+  "norm of an invertible sheaf",
+  "norme d'un faisceau inversible",
+  "N(L)"
+ ],
+ "reference": "For a finite flat morphism f: X' -> X of constant degree n and an invertible O_X'-module L, the norm N(L) is the invertible O_X-module obtained by choosing an open cover U_i of X over whose preimages L is trivial with generator e_i, taking the transition units g_ij of O_X'(f^-1 U_ij)^*, sending each to the determinant of multiplication by g_ij on f_*O_X' to obtain units of O_X(U_ij)^*, and gluing the rank-one free modules along these units as a cocycle. The result is independent of choices and satisfies N(L1 tensor L2) = N(L1) tensor N(L2) and N(f^*M) = M^{tensor n}.",
+ "examples": [
+  "The identity map of degree 1 with any invertible L: N(L) = L.",
+  "For M invertible on X, the pullback f^*M: N(f^*M) = M^{tensor n}.",
+  "For a finite étale double cover of curves, a line bundle with trivializations on the cover, whose transition units are multiplied via multiplication determinants.",
+  "The structure module O_X' under a finite flat map: N(O_X') = O_X."
+ ],
+ "nonexamples": [
+  "f_*L, the direct image of an invertible L, which is locally free of rank n and not invertible.",
+  "The underlying set-valued pushforward of L, which forgets the module structure over the base.",
+  "M^{tensor n} placed on X' rather than on X, which lives over the wrong base."
+ ],
+ "old_notion": "The determinant of the direct image f_*L, which is a separate construction defined only for locally free direct images and is not functorial in the required way.",
+ "leak": []
+}

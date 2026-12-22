@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_V_02#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 18,
+ "term": "groupes de cohomologie de Čech relatifs à une famille couvrante 𝒰",
+ "move": "Compute intrinsic sieve cohomology by the complex associated to a generating family.",
+ "guiding_question": "When does an abstract covering yield a calculation using intersections?",
+ "situation": "A researcher studies a sheaf G of coefficients on a space X and wants to compute the higher derived invariants of its global sections. In the model case, the computation is carried out on a space with an open-set decomposition. One forms the complex built from all finite intersections of the open patches and reads off the answer from the overlaps. This explicit complex is what makes the calculation possible. In the general setting, however, one is given only an abstract collection of morphisms into X, which determines an abstract structure on the test objects. Invariants defined directly from that structure are opaque. Their existence can be proved, but no overlap data is visible, so no spectral sequence or explicit tabulation can be written down. The goal is to find conditions on such a collection under which the invariants can be expressed through overlaps of the morphisms themselves, so that a concrete computation reappears. What is unknown is whether a notion P on the collection of morphisms makes this explicit description valid, and whether P also yields a spectral sequence for the invariants. The task is to identify P and to show that the explicit description follows from it.",
+ "forbidden_terms": [
+  "Čech",
+  "Cech",
+  "cohomology",
+  "sieve",
+  "quarrable",
+  "covering",
+  "covering family",
+  "relative"
+ ],
+ "reference": "Let U be a covering family of quarrable morphisms that generates the sieve R. For each q, the groups H^q(U,G) are defined to be H^q(R,G), and these are called the Čech cohomology groups of G relative to U.",
+ "examples": [
+  "Two open arcs of the circle that together cover it, with G the constant sheaf: the family generates the sieve and the groups reduce to intersection data.",
+  "A Zariski open affine cover of the projective line with coefficients in the structure sheaf: the groups are computed from pairwise intersections.",
+  "The one-element family consisting of the identity map of X, which generates the maximal sieve.",
+  "A finite open cover of a manifold by coordinate charts with coefficients in the sheaf of locally constant functions."
+ ],
+ "nonexamples": [
+  "A family of two arcs of the circle that omits one arc: it does not generate the sieve, so the groups are not defined this way.",
+  "A family of morphisms that generates the sieve but contains a morphism failing the quarrable condition.",
+  "The empty family: it generates only the empty sieve, not the maximal one."
+ ],
+ "old_notion": "The abstract sieve cohomology H^q(R,G), defined without any chosen family of morphisms.",
+ "leak": []
+}

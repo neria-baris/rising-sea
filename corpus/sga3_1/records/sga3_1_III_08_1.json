@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_III_08#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~2",
+ "page": 172,
+ "term": "N0 (S0-foncteur en groupes commutatifs)",
+ "move": "When the same expression recurs over different test objects, strip off the dependence on the particular object and name the single functor whose values they are.",
+ "guiding_question": "Do the error terms at each step of my problem take values in one common coefficient object, and can symmetry show it?",
+ "situation": "Let X0 be a group-like scheme over a base S0, with a closed subscheme Y0 whose conormal sheaf is known, and let J be a fixed quasi-coherent sheaf on S0. The model case is a closed subgroup H of a Lie group G. Translations trivialise the normal bundle of H in G, so a normal field along H is just a function from H to a fixed vector space. The goal is to parametrise the flat deformations of a given subscheme Y_J over arbitrary test schemes, so that when a deformation exists, the set of all of them is a single orbit under a group of corrections. The obstructions to existence must also be placed in a group of the same kind. At present the lifts and the obstructions are described by separate sheaf-level groups, one over Y0 and others over each test scheme, so cohomological tools cannot be applied to them directly. What is missing is a notion P: an abelian group attached to every test scheme over the base, compatible with base change and insensitive to translation, whose values turn the lifts and obstructions into cochains.",
+ "forbidden_terms": [
+  "N0",
+  "S0-functor",
+  "functor",
+  "commutative group functor",
+  "Hom",
+  "nY0/X0"
+ ],
+ "reference": "N0 is the S0-functor of commutative groups sending an S0-scheme Z to Hom_{O_Z}(n_{Y0/X0} ⊗ O_{S0} O_Z, J ⊗ O_{S0} O_Z), the O_Z-linear maps between the base changes of the conormal sheaf n_{Y0/X0} and J. Its sections classify the possible deformations Y of Y_J, and the set of such Y is either empty or a torsor under Hom_{S0}(Y0, N0).",
+ "examples": [
+  "Z ↦ Γ(Z, O_Z) under addition, the case where both the conormal sheaf and J are the structure sheaf of S0.",
+  "Z ↦ Hom_{O_Z}(O_Z^r, O_Z^s), which equals Γ(Z, O_Z)^(rs) and records the base change of free modules of ranks r and s.",
+  "Z ↦ Hom_{O_Z}(E_Z, F_Z) for locally free sheaves E and F of finite rank on S0.",
+  "Z ↦ Hom_{O_Z}(L_Z, M_Z) for invertible sheaves L and M on S0."
+ ],
+ "nonexamples": [
+  "Z ↦ Γ(Z, O_Z)^× under multiplication: commutative, but not additive, and not built from a Hom of sheaves.",
+  "Z ↦ Aut_{O_Z}(F_Z) for a free module F of rank 2: this group is non-commutative in general.",
+  "Z ↦ Hom_{O_{S0}}(n, J), constant in Z: a fixed group that ignores the test scheme, so it does not record base change."
+ ],
+ "old_notion": "Separate sheaf-level Hom groups, one over Y0 and one over each test scheme, with no single assignment of groups to schemes over S0.",
+ "leak": []
+}

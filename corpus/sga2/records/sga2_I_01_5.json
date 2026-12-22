@@ -1,0 +1,35 @@
+{
+ "id": "sga2_I_01#5",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_I",
+ "page": 18,
+ "term": "H*_Z(X, F) and H*_Z(F) (derived functors of ΓZ)",
+ "move": "Derive a left exact functor so that its failure of exactness becomes a sequence of computable higher invariants.",
+ "guiding_question": "Which of my natural operations preserves exactness only halfway, and what do the higher terms that repair it measure?",
+ "situation": "Let X be a topological space, Z a closed subset of X, and F an abelian sheaf on X. One natural operation on sheaves keeps only the part of the global sections of F that lives over Z. This operation is left exact: a short exact sequence of sheaves yields only a left exact sequence after applying it, and the failure of surjectivity at the right end is not controlled by any invariant. The operation is exact on flasque and injective sheaves, but for a general sheaf nothing measures the sections that fail to extend. In the model case, where Z is open, the answer should reduce to ordinary cohomology of Z. In algebra, the case to come is a local scheme supported at its closed point, which one wants to compare with its punctured spectrum. The aim is to build a family of invariant functors attached to Z that satisfy excision, admit an interpretation as groups of extensions, and yield spectral sequences linking them to the cohomology of X and of the complement of Z. What is missing is a notion P that assigns to each sheaf a sequence of groups, beginning with the sections in question, which is exact in the right way, is compatible with restriction to opens containing Z, and depends only on the sheaf and the subset.",
+ "forbidden_terms": [
+  "H*_Z",
+  "H^*_Z",
+  "cohomology with supports",
+  "derived functors",
+  "foncteurs dérivés",
+  "local cohomology",
+  "Γ_Z",
+  "sections supported in Z"
+ ],
+ "reference": "For a closed subset Z of a topological space X and an abelian sheaf F on X, H^n_Z(X,F) is the n-th right derived functor of the group-valued functor F ↦ Γ_Z(X,F), where Γ_Z(X,F) is the subgroup of Γ(X,F) consisting of sections whose support lies in Z. H^n_Z(F) is the n-th right derived functor of the sheaf-valued functor F ↦ 𝓗^0_Z(F), the subsheaf of sections of F supported in Z.",
+ "examples": [
+  "X = ℝ, Z = {0}, F = constant sheaf ℤ: H^1_Z(X,F) ≅ ℤ, coming from the cokernel of ℤ → ℤ² given by the restrictions to ℝ∖{0}.",
+  "Z = X: H^n_Z(X,F) = H^n(X,F) for all n, the ordinary cohomology of X.",
+  "Z = ∅: H^n_Z(X,F) = 0 for all n and all F.",
+  "Z open with the sheaf F supported in Z, computed as ordinary cohomology of Z, per the model example."
+ ],
+ "nonexamples": [
+  "H^1(ℝ∖{0}, ℤ) = 0: the cohomology of the complement, which does not record the degree-1 class at the removed point.",
+  "H^1(ℝ, ℤ) = 0: the ordinary cohomology of the whole space, which ignores the support condition.",
+  "Γ_Z(ℝ, ℤ) = 0: the zeroth term alone, which cannot detect higher-degree obstructions."
+ ],
+ "old_notion": "The left exact group of sections of F whose support lies in Z, with no higher terms.",
+ "leak": []
+}

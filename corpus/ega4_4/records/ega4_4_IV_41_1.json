@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_41#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~9",
+ "page": 328,
+ "term": "faisceau des diviseurs sur X relativement à S (diviseurs sur X relatifs à S, ou transversaux à f ; groupe Div(X/S))",
+ "move": "Relativize an absolute object by repeating its quotient construction using only the ingredients that stay non-degenerate on every member of the family.",
+ "guiding_question": "Which instances of my object remain meaningful after specializing to every value of the parameter, and can I define the family version by building from exactly those?",
+ "situation": "Let S be a base and f: X → S a flat morphism, locally of finite presentation, so that X is a family of fibres X_s indexed by the points of S. Locally on X one can read off the locus where a function vanishes or has a pole, and in the absolute setting these loci form a group that ignores the map to S. The model case is the affine plane over a line, with coordinates (s, x) and projection to s. The locus x − s = 0 is a moving point in each fibre and behaves well, while the locus s = 0 is an entire fibre and cannot be read as a locus inside each fibre. One wants a group of such loci that restricts to every fibre, survives base change, and can therefore serve as a family parametrised by S. What is missing is a notion P that selects, among the local loci on X, exactly those that meet every fibre in the expected way and never absorb one. The task is to build the family group from elements satisfying P, show that it sits inside the absolute group, and check that the standard calculus of zero and pole loci continues to hold on it. The open step is to isolate P in a form that can be checked fibrewise.",
+ "forbidden_terms": [
+  "relative divisor",
+  "relative divisors",
+  "diviseurs relatifs",
+  "transversal to f",
+  "Div(X/S)",
+  "sheaf of divisors",
+  "faisceau des diviseurs",
+  "transversaux"
+ ],
+ "reference": "Let f: X → S be flat and locally of finite presentation. Let M*_{X/S} be the subsheaf of the sheaf of meromorphic germs M* on X consisting of germs whose restriction to every fibre of f is again an invertible meromorphic germ, so that no fibre or component of a fibre lies in their zeros or poles. The group Div(X/S) is the quotient sheaf M*_{X/S} / O_X^*, and its sections over X are the divisors on X relative to S, forming a subgroup of the absolute group Div(X).",
+ "examples": [
+  "x − s on the affine (s, x)-plane over the s-line: its zero locus meets each fibre in one point.",
+  "x on the affine (s, x)-plane over the s-line: its zero locus {x = 0} is a section of the projection.",
+  "(x − s)/(x − 2s) on the same plane: numerator and denominator both meet each fibre properly, so the quotient is admissible.",
+  "x² − s on the affine (s, x)-plane over the s-line: its zero locus is finite and flat over the base, with two points in each fibre."
+ ],
+ "nonexamples": [
+  "s on the affine (s, x)-plane over the s-line: its zero locus is the whole fibre over s = 0.",
+  "s·(x − s) on the same plane: its zero locus contains the fibre over s = 0 as a component, so it does not restrict to each fibre."
+ ],
+ "old_notion": "The absolute group Div(X) of loci on X, which ignores the structure map to S and need not restrict to each fibre or survive base change.",
+ "leak": []
+}

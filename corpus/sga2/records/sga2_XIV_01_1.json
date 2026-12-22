@@ -1,0 +1,33 @@
+{
+ "id": "sga2_XIV_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIV~1",
+ "page": 170,
+ "term": "Y-profondeur étale ≥ n (faisceau)",
+ "move": "Turn a theorem characterizing an invariant in one setting into its definition in a setting where the original construction does not exist.",
+ "guiding_question": "Which characterization of my invariant uses only operations that still exist in the new setting, and can it serve as the definition there?",
+ "situation": "Let X be a smooth complex variety, Y a closed subset of codimension c, and U = X − Y its complement. For constant coefficients, removing Y changes cohomology only in a low range of degrees that grows with c. In degrees 0 and 1 this is the extension of sections and of coverings across Y. One wants Lefschetz-type theorems: conditions on a sheaf F on X, stated through its restriction to U and through étale covers of X, that force H^i(X,F) → H^i(Y,F|Y) to be bijective for i below a prescribed bound. For coherent sheaves over local rings, such conditions are expressed through local algebra over the residue field. No such toolkit exists for étale torsion sheaves, sheaves of sets, or non-commutative groups. The aim is a notion P of a sheaf relative to a closed set, defined using only étale-local data and operations, that measures how far F is determined by its restriction to the complement of that set. What should a notion P require of F relative to Y?",
+ "forbidden_terms": [
+  "profondeur",
+  "Y-profondeur",
+  "étale depth",
+  "Y-depth",
+  "depth",
+  "profY"
+ ],
+ "reference": "For a closed subset Y of X with open complement U, with inclusion i: U → X, a sheaf F on X has étale Y-depth at least n, written profY(F) ≥ n, when for every étale X' → X with preimage U' of U, the maps H^p(X',F') → H^p(U',F') are bijective for p < n−1 and injective for p = n−1. Equivalently, F → i_*i^*F is injective for n ≥ 1 and bijective for n ≥ 2.",
+ "examples": [
+  "The zero sheaf on X, for any closed subset Y and any n.",
+  "The constant sheaf Z/ℓ on A^1_C with Y the origin, for n ≤ 2, since H^0 agrees and H^1(A^1 − 0) = Z/ℓ injects from H^1(A^1) = 0.",
+  "The constant sheaf Z/ℓ on A^2_C with Y the origin, for n ≤ 4, since A^2 − 0 has Z/ℓ cohomology only in degrees 0 and 3.",
+  "The constant sheaf Z/ℓ on a smooth X with Y of codimension c, for n up to about 2c − 1, by the low-degree stability of constant cohomology under removing Y."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf Z/ℓ at a point of Y on X, which has zero restriction to U, so F → i_*i^*F fails to be injective for every n ≥ 1.",
+  "The constant sheaf Z/ℓ on A^1_C with Y the origin, for n = 3, since H^1(A^1) = 0 maps non-bijectively to H^1(A^1 − 0) = Z/ℓ.",
+  "The constant sheaf Z/ℓ on A^2_C with Y the origin, for n = 5, since H^3 changes from 0 to Z/ℓ in a degree below n − 1."
+ ],
+ "old_notion": "The coherent depth of Exp. III, defined by vanishing of local cohomology over a local ring, which requires modules and does not extend to étale torsion sheaves.",
+ "leak": []
+}

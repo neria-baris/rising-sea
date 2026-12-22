@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VI_12#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~3",
+ "page": 197,
+ "term": "point de S défini par un système projectif (foncteur fibre)",
+ "move": "Build a candidate from compatible approximations and test it against the structure required of the desired object.",
+ "guiding_question": "What extra test turns an approximation-based construction into an object of the intended kind?",
+ "situation": "Let S be a topos presented by a site whose covering families are known, and let F range over its sheaves. The familiar model is a topological space with a sheaf: its stalk at a location is the filtered colimit of sections over neighborhoods, and it detects whether two sections agree. For a general site one wants a similar device, a way to extract from S a set-valued invariant that separates distinct sections and respects finite limits. Suppose one has a cofiltered system of test objects of S and a functor sending each sheaf to the colimit of its values along that system. Limits and fibre products are preserved, yet nothing guarantees that covering families are sent to families whose images jointly cover. One is trying to show that enough such invariants exist to test sheaves, and this would require a sufficient supply of them. What is missing is a notion P that tests the candidate system against covers and produces an object of the intended kind.",
+ "forbidden_terms": [
+  "point of a topos",
+  "point",
+  "fibre functor",
+  "morphism of sites",
+  "point topos",
+  "point de S",
+  "foncteur fibre",
+  "ponctuel"
+ ],
+ "reference": "Let C be a site for S, let (U_i) be a cofiltered system in C, and set V(U) = colim_i Hom_C(U_i, U). If V sends every covering family of C to a surjective family of maps, then V is a morphism of sites from the point topos to S, and the associated fibre functor P(F) = colim_i F(U_i) defines a point of S.",
+ "examples": [
+  "The stalk at x of sheaves on a topological space X, given by the colimit over open neighborhoods of x.",
+  "The fibre functor at a geometric point of the étale topos of a separably closed field, given by sections over that field.",
+  "The generic-point fibre of the Zariski topos of an integral scheme, given by the colimit over nonempty opens.",
+  "The stalk of a sheaf on a strictly henselian local scheme at its closed point, via the étale site."
+ ],
+ "nonexamples": [
+  "Sections over a fixed open set U of a space X: it preserves finite limits, but it is not built from a cofiltered system and need not send covers to jointly surjective families.",
+  "A colimit over a directed (not cofiltered) system of objects that fails to lift covering families of the site.",
+  "The forgetful functor from sheaves on a space to sets, which forgets structure but is not induced by any cover-compatible system."
+ ],
+ "old_notion": "A left-exact functor defined only as a filtered colimit of sections over a system, with no cover-lifting requirement.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_16#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 122,
+ "term": "norme d'une section (fonctions symétriques élémentaires)",
+ "move": "Turn an element of an extension into the linear operator it induces on the extension, and take a multiplicative invariant of that operator to land in the base.",
+ "guiding_question": "Can each object of the bigger system be viewed as an operator over the smaller one, so that an invariant of operators transports it down?",
+ "situation": "We study a finite commutative algebra S over a base ring that varies over an open set U of a scheme. Over this base we already have a multiplicative invariant attached to each element of S whenever S is free of finite rank: an element of the base, independent of the chosen basis, built from how that element acts on S. Geometrically, for a branched covering, this invariant should record the product of the values of a function over each fibre, counted with multiplicity. We want to use such an invariant to push data living on the cover, such as units, sections, and invertible sheaves, down to the base. The obstacle is that finite maps which fail to be flat, such as normalizations of singular varieties, give algebras that are not locally free. For these, the candidate invariant exists only as a rational function on the base. We are trying to build a notion P that forces the invariant to land in the base ring, so that it becomes a monoid homomorphism preserving units and reflects invertibility under suitable hypotheses. What is missing is a condition on S, or a construction, that guarantees this invariant is regular on the base, together with a check that it respects multiplication.",
+ "forbidden_terms": [
+  "norm",
+  "norme",
+  "determinant",
+  "déterminant",
+  "elementary symmetric functions",
+  "fonctions symétriques élémentaires",
+  "characteristic polynomial"
+ ],
+ "reference": "For a section f of a commutative algebra S over an open set U, the norm N(f) is the determinant of the endomorphism of multiplication by f on S, viewed as a section of the structure sheaf over U, whenever this determinant lies in the structure sheaf (for instance when S is locally free of finite rank). The elementary symmetric functions of f are the coefficients of the characteristic polynomial of this multiplication endomorphism.",
+ "examples": [
+  "L/K a finite field extension and f in L: N(f) is the determinant of multiplication by f on L as a K-vector space, and it lies in K.",
+  "S = A[t]/(t^2 - a) with a a unit of A, and f = x + yt: N(f) = x^2 - a y^2, a section of A.",
+  "S = k[x]/(x^2) over a field k, and f = c + dx: N(f) = c^2, a section of k.",
+  "A finite locally free algebra of rank 3 over a scheme, with f a section: N(f) is a section of the structure sheaf."
+ ],
+ "nonexamples": [
+  "The trace of multiplication by f on L/K: it lies in K but is additive in f, not multiplicative.",
+  "The determinant of multiplication by f on a finite, non-locally-free algebra, when that determinant is only a rational function on the base and is not regular there."
+ ],
+ "old_notion": "The determinant of an endomorphism of a free module, as in the settings of §6.4, where the same formula is used without requiring it to lie in the base ring.",
+ "leak": []
+}

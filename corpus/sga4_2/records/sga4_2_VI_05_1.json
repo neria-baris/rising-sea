@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_05#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 141,
+ "term": "foncteur de recollement",
+ "move": "Encode the gluing by a left-exact accessible functor.",
+ "guiding_question": "How can behavior of a glued object be tested through the connecting operation?",
+ "situation": "A researcher studies a topos assembled from two pieces: an open part of a space and its closed complement. Sheaves on the open part can be transported to the complement by a functor whose action near the boundary is the model example: restrict to the open part, then push forward along the closed inclusion. The aim is to build a topos from two given topoi and one connecting transformation, and then to show the result is well behaved. One wants to prove that the constructed topos is coherent exactly when a certain operation commutes with filtered colimits. The properties needed of the connecting functor are not yet identified. What is missing is a notion P that the connecting functor must satisfy so that the construction yields a topos and the transport of sections is controlled. Finiteness tests must pass through this functor, and it is unclear which general conditions suffice.",
+ "forbidden_terms": [
+  "gluing functor",
+  "foncteur de recollement",
+  "gluing",
+  "recollement",
+  "left exact",
+  "accessible",
+  "exact à gauche"
+ ],
+ "reference": "A gluing functor f: E′ → E″ between topoi is a functor that is left exact (preserves finite limits) and accessible. A gluing datum (E′, E″, f) determines a topos E obtained by gluing the two topoi along f, with f isomorphic to i*j*, where i and j are the closed and open inclusions.",
+ "examples": [
+  "The inverse image functor f* of a geometric morphism of topoi, which is left exact and preserves colimits.",
+  "The functor i*j_* from sheaves on an open subspace U to sheaves on its closed complement Z in a topological space X.",
+  "The identity functor on any topos, which is trivially left exact and accessible.",
+  "Pullback of sheaves along a continuous map of topological spaces, viewed as a functor between their categories of sheaves."
+ ],
+ "nonexamples": [
+  "Tensor product F ↦ F ⊗ G with a fixed abelian sheaf G, which preserves colimits but fails to preserve finite limits in general.",
+  "A right exact functor between topoi that does not preserve finite limits, such as a cokernel-type construction on sheaves of modules."
+ ],
+ "old_notion": "Inverse images of geometric morphisms, which are left exact and cocontinuous (hence left adjoints); the gluing notion keeps left exactness and accessibility but drops the requirement of preserving all colimits.",
+ "leak": []
+}

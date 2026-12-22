@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XII_06#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~2",
+ "page": 181,
+ "term": "centre réductif",
+ "move": "Require that an intrinsically defined intersection functor admit a representative in the desired structural class.",
+ "guiding_question": "When does a universal intersection defined on all test objects have a geometric representative with the desired internal structure?",
+ "situation": "Let S be a base scheme and G a smooth, finitely presented S-group whose fibres are connected. Over an algebraically closed field, G is an extension of an abelian variety by a connected smooth affine group, and its maximal tori all lie in the affine part. For each S-scheme T, one can form the subfunctor Z(T) of G(T) consisting of elements lying in every maximal torus of G_T. This subfunctor is clearly a subgroup of G, and it is central in the fibres. The open question is whether Z is geometric in a useful sense: whether some S-scheme represents it, and whether that representing object carries a further structure P that one would like to identify. Over a field, the universal maximal-torus parameter space is essentially free and the universal torus is closed, which suggests a candidate for the representing object. Over a general base, however, maximal tori may exist only locally in the fppf or étale topology, so such a candidate cannot simply be glued without further hypotheses. The task is to find the precise condition under which the intersection Z is represented by an object with property P, and to test that property fibrewise.",
+ "forbidden_terms": [
+  "reductive centre",
+  "centre réductif",
+  "multiplicative type",
+  "type multiplicatif",
+  "reductive",
+  "multiplicative"
+ ],
+ "reference": "A smooth, finitely presented S-group G with connected fibres admits a reductive centre if the subfunctor Z of G, the common part of all maximal tori of G (defined earlier), is representable by an S-group of multiplicative type. The representing group is then called the reductive centre of G.",
+ "examples": [
+  "G = G_m over any base S: G is its own unique maximal torus, so Z = G, which is of multiplicative type.",
+  "G = GL_n over a field: Z is the group of scalar matrices, isomorphic to G_m, hence of multiplicative type.",
+  "G = mu_n over a base where n is invertible: G is itself of multiplicative type and equals its own Z.",
+  "G = an elliptic curve E over a field k: E has no nontrivial tori, so Z is trivial, which is of multiplicative type."
+ ],
+ "nonexamples": [
+  "G = Z/2 as a constant finite group: it fails the connected-fibres hypothesis, so it is excluded even though its Z is multiplicative.",
+  "A smooth S-group over a base where the common torus-part Z is a sheaf that no S-scheme represents: representability fails before the type condition is even tested.",
+  "A smooth group over a base where maximal tori exist only fppf-locally and the local intersections do not glue to a single S-subgroup scheme."
+ ],
+ "old_notion": "The reductive centre defined only for groups with affine fibres, i.e. the earlier, more restrictive version.",
+ "leak": []
+}

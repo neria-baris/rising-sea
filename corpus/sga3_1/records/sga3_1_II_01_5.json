@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_II_01#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 66,
+ "term": "espace tangent LuX/S(M) au point u",
+ "move": "Restrict a family to one chosen fibre by pullback.",
+ "guiding_question": "How can directions over a chosen state be isolated from a whole family?",
+ "situation": "Let X be a scheme over a base S, and let M be a module of parameters over S. For a rational point of a variety over a field, the first-order directions at that point form a finite-dimensional vector space, dual to the maximal ideal modulo its square, and this can be computed in local coordinates. For a family over S, the natural object collects such directions over every point of X at once. It is a functor that projects onto X and does not record which base point is meant. One wants to study only the directions emanating from one chosen section u of X over S, with the state fixed in advance, and to show that the resulting family behaves like a vector bundle on S with a computable fibre. What is missing is a notion P that isolates the directions attached to a prescribed section, is compatible with base change on S, and recovers an explicit linear fibre over a constant base. The construction should also be shown independent of local coordinates, and its fibre identified when X is smooth.",
+ "forbidden_terms": [
+  "tangent space",
+  "espace tangent",
+  "tangent functor",
+  "tangent directions",
+  "L^u_{X/S}",
+  "cotangent"
+ ],
+ "reference": "For a section u in X(S), the object L^u_{X/S}(M) is the S-functor obtained from the X-functor TX/S(M) by pulling back along u: S -> X. Concretely, for an S-scheme T it consists of the directions over T in TX/S(M) whose projection to X agrees with u restricted to T. Its fibres are the directions based at the prescribed section rather than at all points of X.",
+ "examples": [
+  "X = A^n_S, u the origin section, M = O_S: the result is the free O_S-module of rank n.",
+  "X smooth over S, u any section, M = O_S: the result is the vector bundle dual to u^*Omega^1_{X/S}.",
+  "X = G a group scheme over S, u the identity section, M = O_S: the result is the Lie algebra of G over S.",
+  "X = A^1_S, u = the zero section, M = O_S: the result is the affine line over S given by the module of directions at 0."
+ ],
+ "nonexamples": [
+  "The full functor TX/S(M) for X = A^1_S: it collects directions over all points and projects onto X, so it is not pinned to u.",
+  "The directions at a section v different from u, for X = A^1_S: these are based at the wrong point, so the image under projection differs from u.",
+  "The directions of the base S itself, TS/S(M): this is the case X = S, where the prescribed section is forced and carries no information about X."
+ ],
+ "old_notion": "The unpinned functor TX/S(M), which collects directions over all points of X.",
+ "leak": []
+}

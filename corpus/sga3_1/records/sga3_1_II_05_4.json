@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_II_05#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 98,
+ "term": "algèbre de Lie de G sur S",
+ "move": "Name the algebraic structure supported by the identities already proved.",
+ "guiding_question": "Which identities have been established, and which additional identity defines the intended stronger structure?",
+ "situation": "Let G be a smooth affine group scheme over a base S, and let T denote its module of invariant tangent vectors at the identity section. For a matrix group over a field, T is the tangent space at the identity, and for two tangent matrices X and Y the expression XY − YX is a natural operation on it. This is the model case one has in mind. Over a general base, T carries a functorial O_S-bilinear product, and the adjoint representation yields a family of identities that this product satisfies. What is known is therefore a module with a product together with consequences derived from the adjoint action. The problem is to name T together with its product as a single structure, fixing exactly which identities it must satisfy. One is also trying to understand a stronger object: a notion P that should single out the groups for which the product vanishes on each element paired with itself, and that should be the right setting for transferring linear representations. At present the established identities do not decide whether this stronger requirement holds for every good functor. The missing ingredients are the precise list of identities the named structure must satisfy and the identity that defines a notion P.",
+ "forbidden_terms": [
+  "Lie algebra",
+  "algèbre de Lie",
+  "Lie module",
+  "Lie(G/S)",
+  "Jacobi identity",
+  "Jacobi"
+ ],
+ "reference": "The Lie algebra of G over S is the O_S-module Lie(G/S) of invariant derivations (equivalently, the tangent module at the identity), equipped with its functorial O_S-bilinear bracket. This bracket is required to satisfy skew-symmetry, [x,y] + [y,x] = 0, and the Jacobi identity. The stronger alternating identity [x,x] = 0 is not part of this definition.",
+ "examples": [
+  "gl_n over a field k: the matrix algebra with bracket XY − YX, the Lie algebra of GL_n",
+  "sl_2 over a field k: the traceless 2×2 matrices with bracket XY − YX, the Lie algebra of SL_2",
+  "G_a over S: the module O_S with zero bracket, which is abelian and so satisfies both identities"
+ ],
+ "nonexamples": [
+  "Symmetric n×n matrices with product XY + YX: the product is symmetric rather than skew-symmetric",
+  "O_S with product xy: the product is commutative, so x·y + y·x = 2xy is not zero"
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_20#5",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 159,
+ "term": "cône projetant affine et projectif de X",
+ "move": "Attach an auxiliary object to a presentation of a thing, and state explicitly that it depends on the presentation.",
+ "guiding_question": "Which part of my auxiliary object depends on the chosen presentation, and what does that dependence measure?",
+ "situation": "Classically, for a projective variety X in P^n, one takes all lines through a fixed origin in affine space that meet the points of X, and this union, together with its projectivization, recovers X. Here X is not embedded. It is given only through a graded algebra, through its projective spectrum over a base. Known facts: the classical construction works for embedded X, and each graded presentation determines a scheme that projects onto X. What one wants is an auxiliary object built from X in the same spirit, with both an affine and a projective version, so that statements about X can be phrased through it. For instance, X should appear as a locus at infinity inside a decomposition of the auxiliary object. What is missing is a notion P: a rule that names the affine and projective auxiliary objects attached to X, keeps the classical intuition, and makes precise what data P depends on. The open question is whether the auxiliary object is an invariant of X alone, or whether it must record the chosen presentation.",
+ "forbidden_terms": [
+  "projecting cone",
+  "cône projetant",
+  "affine cone",
+  "projective cone",
+  "cone",
+  "cône",
+  "Proj"
+ ],
+ "reference": "Let X be a scheme given as Proj(𝒮) for a quasi-coherent graded O_S-algebra 𝒮, where the presentation 𝒮 is part of the datum. The affine projecting cone of X is the affine scheme C = Spec(𝒮), and the projective projecting cone of X is Ĉ = Proj(𝒮[T]) with T of degree 1, both named by abuse of language. Since these depend on the chosen presentation 𝒮, they are not invariants of X alone.",
+ "examples": [
+  "X = P^1 presented as Proj k[x,y]: the affine projecting cone is A^2 = Spec k[x,y], and the projective one is P^2 = Proj k[x,y,T].",
+  "X = P^1 presented via the Veronese subalgebra k[x^2,xy,y^2]: the affine projecting cone is the quadric surface {ac = b^2} in A^3, with the same Proj as before.",
+  "X = the conic in P^2 presented as Proj k[x,y,z]/(xz - y^2): the affine projecting cone is the quadric surface {xz = y^2} in A^3.",
+  "X = P^1 with the standard presentation, viewed with its projective projecting cone P^2 containing X as the hyperplane at infinity."
+ ],
+ "nonexamples": [
+  "The total space of the tautological line bundle over P^1: it is geometric over X but not affine, so it is not the affine spectrum of any algebra.",
+  "Spec k[x,y] with the trivial grading concentrated in degree 0: its Proj is empty, so it gives no projective version over P^1.",
+  "The variety P^1 itself: it is the base object X, not an auxiliary object built from a presentation of X."
+ ],
+ "old_notion": "Treating the classical projecting cone as an intrinsic invariant of the scheme X, independent of the chosen graded presentation.",
+ "leak": []
+}

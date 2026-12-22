@@ -1,0 +1,35 @@
+{
+ "id": "ega3_1_0_06#3",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 45,
+ "term": "caractéristique d'Euler-Poincaré",
+ "move": "Replace a family of quantities that each depend on unknown internal maps by their signed sum in an additive measure, in which the dependence cancels.",
+ "guiding_question": "What combination of my hard-to-compute quantities is unaffected by the maps I do not know?",
+ "situation": "Let A be a ring and M a bounded complex of left A-modules, each term of controlled size. Over a field the analogous problem is settled: a finite complex of finite-dimensional vector spaces carries a single number that can be read off from its terms alone, and that number survives passage to cohomology. Over a general ring the naive count fails. The cohomology modules of M are unknown, their sizes cannot be read from the terms, and the early pages of the associated spectral sequence depend on differentials not yet computed. The aim is to attach to M one integer that stays the same when M is replaced by its cohomology, so that it is constant along every page of the spectral sequence and agrees with the value on the abutment. Any such number must come from a notion P that is additive on short exact sequences of modules, so that the unknown boundary contributions cancel. Identify the notion P, and show that the resulting integer is well defined for complexes whose terms have finite size and only finitely many of which are nonzero.",
+ "forbidden_terms": [
+  "Euler-Poincaré characteristic",
+  "caractéristique d'Euler-Poincaré",
+  "Euler characteristic",
+  "Euler number",
+  "alternating sum",
+  "length",
+  "longueur",
+  "Poincaré"
+ ],
+ "reference": "For a complex M of left A-modules over a ring A, with each M^i of finite length and M^i = 0 for all but finitely many i, the Euler-Poincaré characteristic is the integer χ(M) = Σ_i (-1)^i ℓ_A(M^i), where ℓ_A(N) is the length of N as an A-module. Length is additive on short exact sequences, which makes χ(M) equal to χ(H(M)) computed on cohomology and constant along the pages of a spectral sequence with finitely many nonzero finite-length terms.",
+ "examples": [
+  "The complex 0 → k → 0 over a field k, with k in degree 0: χ = 1.",
+  "The complex Z/4 → Z/2 → 0 over Z, surjective, with Z/4 in degree 0 and Z/2 in degree 1: χ = 2 − 1 = 1, matching H^0 = Z/2.",
+  "The complex Z/p → 0 over Z with p prime, placed in degree 0: χ = 1.",
+  "The zero complex, or any complex with all terms zero: χ = 0."
+ ],
+ "nonexamples": [
+  "The complex Z → Z → 0 with the map multiplication by 2: Z has infinite length, so no integer is attached.",
+  "The unbounded complex with k in every degree and zero differentials: each term has finite length, but infinitely many terms are nonzero, so the alternating sum is undefined.",
+  "A finite-dimensional vector space with a nilpotent endomorphism: no complex structure, and the dimension count does not detect cohomology."
+ ],
+ "old_notion": "The dimension of a finite complex of vector spaces, defined only over a field.",
+ "leak": []
+}

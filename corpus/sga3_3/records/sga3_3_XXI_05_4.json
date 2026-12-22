@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXI_05#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 102,
+ "term": "p-morphisme",
+ "move": "Allow controlled scaling of structural generators, preserving the paired transformation equations under the scaling.",
+ "guiding_question": "Which restricted rescalings of my fundamental elements preserve the symmetry geometry while accommodating maps excluded by exact preservation?",
+ "situation": "Let G' and G be reductive groups over fields of characteristic p, each equipped with a root datum, and consider group maps between their rational points. A standard requirement is that each root of the source sends exactly onto a root of the target, which keeps the root system matched one to one and leaves no room for scaling. The model case is the Frobenius map on a split group. In characteristic p it raises each character to its p-th power, so on the character lattice it acts as multiplication by p. This map preserves root directions and respects the Weyl group, yet it does not carry roots to roots in the usual sense, so the existing framework excludes it. The goal is to build a notion P of map between root data that admits Frobenius-type maps, keeps the duality between a root datum and its dual, and keeps the Weyl groups isomorphic on both sides, so that simple and positive systems transport along it. What is missing is a precise condition, compatible with the reflection formulas, under which a map may rescale each root by its own factor while still preserving these structures.",
+ "forbidden_terms": [
+  "p-morphisme",
+  "p-morphism",
+  "morphisme",
+  "morphism",
+  "homomorphism",
+  "root bijection"
+ ],
+ "reference": "A group morphism f: M' -> M is a p-morphism from the root datum R' to R if there exist a bijection u from the roots of R' to the roots of R and a function q from roots to powers of p such that f(u(alpha)) = q(alpha) alpha for every root alpha. The transpose of f must also satisfy t f(alpha*) = q(alpha) u(alpha)* for every root alpha, where alpha* denotes the coroot.",
+ "examples": [
+  "Frobenius on SL_2 over a field of characteristic p, with u the identity and q equal to p on every root.",
+  "Frobenius on GL_3 over a field of characteristic p, with q equal to p on every root.",
+  "The identity map on any reductive group, with u the identity and q equal to 1.",
+  "Frobenius on PGL_2 over a field of characteristic p composed with an inner automorphism."
+ ],
+ "nonexamples": [
+  "Multiplication by 2 on the character lattice of SL_2 over a field of characteristic 3, since 2 is not a power of 3.",
+  "A map of root data that sends a root to a non-integer multiple of a root, which fails the requirement that every scaling factor be a power of p.",
+  "A projection from a reductive group onto a Levi subgroup, which does not send each root to a root bijectively."
+ ],
+ "old_notion": "Ordinary morphism of root data, where each root maps exactly onto a root, so every scaling factor is forced to be 1.",
+ "leak": []
+}

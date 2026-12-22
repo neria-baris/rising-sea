@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_01#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 4,
+ "term": "n-ème invariant normal / n-ème voisinage infinitésimal",
+ "move": "Replace an inclusion by the tower of successive finite-order truncations of the ambient object along the sub-object.",
+ "guiding_question": "Which data about the surroundings of my sub-object does the argument use to a given finite precision, and can I package that precision level as an object in its own right?",
+ "situation": "Fix a space X and a subobject Y that sits inside it through a morphism f from Y to X, and ask how X looks to a fixed finite precision along Y. For a point x of a scheme, the local ring modulo a power of its maximal ideal records Taylor expansions up to a given order, and its associated graded ring is the classical one. For a closed subscheme cut out by an ideal in an affine algebra, the quotient by a power of that ideal plays the same role. The difficulty is that a general morphism from Y to X need not be a closed embedding of affine pieces, so there is no ambient algebra of functions on Y to quotient by, and the functions on X pulled back to Y carry no canonical extra structure over the functions on Y. One wants a notion P that, for any such morphism, packages the surroundings of Y to a given order as a single object in its own right, so that differentials, derivations and principal parts can then be defined from it, for instance applied to the diagonal. What is missing is a definition of P that works uniformly across all such morphisms and reduces to the classical truncations in the known cases.",
+ "forbidden_terms": [
+  "n-ème invariant normal",
+  "invariant normal",
+  "normal invariant",
+  "voisinage infinitésimal",
+  "infinitesimal neighbourhood",
+  "augmented sheaf",
+  "faisceau augmenté"
+ ],
+ "reference": "Let f = (φ, θ): Y → X be an immersion of ringed spaces such that the comorphism θ^♯ is surjective, and let ℑ be its kernel. The n-th normal invariant of f is the augmented sheaf of rings O_X/ℑ^{n+1}, and the associated ringed space Y^(n) is called the n-th infinitesimal neighbourhood of Y for f.",
+ "examples": [
+  "Inclusion of a closed point x into a scheme X: the object is the local ring O_{X,x} modulo the (n+1)-st power of the maximal ideal.",
+  "Closed immersion V(I) → Spec A of an affine scheme: the object is A/I^{n+1}.",
+  "Identity immersion X → X: the kernel is zero, so the object is O_X for every n.",
+  "Diagonal X → X×X of a smooth variety: the object is the sheaf of principal parts of order n."
+ ],
+ "nonexamples": [
+  "Normalization of the cusp y² = x³ via t ↦ (t², t³): the pulled-back map k[x,y]/(y²−x³) → k[t] has image k[t², t³], so it is not surjective.",
+  "Double cover Spec k[t] → Spec k[x] with x ↦ t²: the image of k[x] is k[t²], not all of k[t].",
+  "Generic point Spec K(X) → X: the pulled-back map O_X → K is not surjective."
+ ],
+ "old_notion": "The classical truncation O_{X,x}/m_x^{n+1} of the local ring at a point, or A/I^{n+1} for a closed subscheme of an affine scheme, defined only in those cases.",
+ "leak": []
+}

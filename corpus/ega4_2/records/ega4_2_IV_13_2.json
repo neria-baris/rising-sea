@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_13#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 100,
+ "term": "module de Cohen-Macaulay",
+ "move": "Globalize a local equality by requiring it at every point.",
+ "guiding_question": "When does a pointwise defect vanish throughout a space?",
+ "situation": "Regular local rings are the basic case of a well-behaved class of finitely generated modules. Over such a ring, a notion P of a module can be read off from standard homological invariants, and it holds for the regular ring itself. The problem is to transfer P from modules over local rings to coherent sheaves on a locally noetherian prescheme X. No single affine chart covers X, and the local definition does not directly describe the sheaf near points where the charts overlap. One wants a formulation of P for sheaves that does not depend on the choice of chart, together with a proof that the sheaf has P exactly when its local behaviour at each point has the required form. It is also unclear whether the structure sheaf of X inherits P whenever the sheaf does. What is missing is a precise statement of a notion P for sheaves, a check that it is local in the appropriate sense, and a description of which schemes and sheaves satisfy it.",
+ "forbidden_terms": [
+  "Cohen-Macaulay",
+  "Cohen–Macaulay",
+  "module de Cohen-Macaulay",
+  "Macaulay",
+  "codepth",
+  "CM"
+ ],
+ "reference": "A coherent sheaf F on a locally noetherian prescheme X is Cohen-Macaulay if, for every point x of X, the stalk F_x is zero or a Cohen-Macaulay module over the local ring O_{X,x}, equivalently if its codepth at every point is 0 (depth F_x equals the dimension of the support of F_x). A prescheme X is Cohen-Macaulay when its structure sheaf O_X is Cohen-Macaulay.",
+ "examples": [
+  "A regular local ring, viewed as a module over itself.",
+  "A locally free sheaf of finite rank on a regular noetherian scheme.",
+  "The structure sheaf of a normal surface over a field, since normal two-dimensional local rings satisfy the condition.",
+  "The structure sheaf of the affine line over a field."
+ ],
+ "nonexamples": [
+  "The maximal ideal of k[[x,y]], as a module over itself (depth 1, dimension 2).",
+  "k[x,y]/(x^2, xy), the ring of a line with an embedded point (depth 0, dimension 1).",
+  "k[x,y,z,w]/(xz, xw, yz, yw), the coordinate ring of two planes meeting in a point (depth 1, dimension 2 at the origin)."
+ ],
+ "old_notion": "Regularity of local rings, which is strictly stronger.",
+ "leak": []
+}

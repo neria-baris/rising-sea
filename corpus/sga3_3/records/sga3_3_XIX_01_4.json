@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XIX_01#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 8,
+ "term": "groupe réductif",
+ "move": "Relax an obstruction-vanishing condition by permitting a controlled central part.",
+ "guiding_question": "Which part of an obstruction may be harmless for the theorem being generalized?",
+ "situation": "Over a field k, consider smooth, affine, connected k-groups. Chevalley's structure theory gives strong root-theoretic results for semisimple groups: their root systems, Borel subgroups and Weyl groups behave well, and the groups can be classified by root data. The model example is the general linear group GL_n. It has a nontrivial centre, a one-dimensional family of scalar matrices that never enters the semisimple picture, yet its root-theoretic behaviour is essentially as clean as that of SL_n. The goal is to extend Chevalley's results to a broader class of groups that admits central pieces of this kind while keeping the root-theoretic machinery intact. Semisimplicity is too strict because it forbids any central factor, so the groups we care about fall outside it. What is missing is a notion P that identifies exactly which obstruction may be tolerated. P should cut out groups whose remaining non-semisimple structure is harmless for the root-theoretic conclusions, and it should be stable under passing to smooth connected normal subgroups, so that the theory descends to them. Determine the precise condition P, verify that it holds for GL_n and fails for groups whose structure would spoil the results, and show that it is inherited by normal subgroups.",
+ "forbidden_terms": [
+  "groupe réductif",
+  "reductive group",
+  "reductive",
+  "réductif",
+  "radical",
+  "unipotent radical",
+  "torus",
+  "tore"
+ ],
+ "reference": "A k-group G is reductive if it is smooth, affine and connected, and its radical rad(G), the largest connected normal solvable subgroup, is a torus. Equivalently, the unipotent radical R_u(G) is trivial.",
+ "examples": [
+  "GL_n over k: smooth, affine, connected, with radical the central scalar torus and trivial unipotent radical.",
+  "SL_n over k: smooth, affine, connected, with trivial radical.",
+  "G_m, the multiplicative group: smooth, affine, connected, and itself a torus.",
+  "PGL_n over k: smooth, affine, connected, with trivial radical."
+ ],
+ "nonexamples": [
+  "G_a, the additive group: connected and smooth, but its radical is itself and it is unipotent, not a torus.",
+  "The upper triangular Borel subgroup of GL_2: connected and solvable, with a nontrivial unipotent radical."
+ ],
+ "old_notion": "Semisimple group: a connected smooth affine group whose radical is trivial.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_04#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 87,
+ "term": "point géométrique ξ",
+ "move": "Choose a universal test point at which local data become trivial.",
+ "guiding_question": "Which test point makes the objects simple enough to compare?",
+ "situation": "Let S be a connected scheme and consider finite étale covers and torsors under a finite group G over S. For a connected topological covering space, choosing a base point yields a fiber carrying a monodromy action, and this fiber is what makes the classification of covers tractable. We want to classify principal Galois bundles over S by a similar normalization: a canonical place at which every torsor can be trivialized and compared. Over an arbitrary point of S, however, the residue field may be far from closed, so the fiber of a torsor need not be trivial and no uniform trivialization is available. We are trying to build a notion P of a probe inside S, a chosen point through which the fibers of all such torsors become trivial, so that pointed Galois bundles can be defined and compared. What is missing is a choice of probe simple enough to make the objects comparable, together with a proof that the fibers over it are trivial for every torsor under G.",
+ "forbidden_terms": [
+  "geometric point",
+  "point géométrique",
+  "algebraically closed",
+  "corps algébriquement clos",
+  "closed field",
+  "geometric fiber"
+ ],
+ "reference": "A geometric point of S is an S-scheme ξ together with its structure morphism to S, where ξ = Spec Ω for a field Ω = κ(ξ) that is algebraically closed. Equivalently, ξ is the spectrum of an algebraically closed field Ω, and its unique point has residue field Ω.",
+ "examples": [
+  "Spec of an algebraic closure k̄ of a field k, mapped to S via a k-valued point of S.",
+  "Spec C mapped to a complex-valued point of a complex scheme over S.",
+  "Spec of an algebraic closure of the residue field F_p at a closed point of a scheme over F_p.",
+  "Spec of a separable closure k^sep of a field k, mapped to S via a k-point."
+ ],
+ "nonexamples": [
+  "Spec F_p mapped to a point of a scheme over F_p, since F_p is not algebraically closed.",
+  "Spec k(t) for an algebraically closed field k, since t is transcendental over k and k(t) is not algebraically closed.",
+  "Spec Q mapped to the generic point of Spec Z, since Q is not algebraically closed."
+ ],
+ "old_notion": "A rational point of S, i.e. a section Spec k → S over the base field k, which need not have an algebraically closed residue field.",
+ "leak": []
+}

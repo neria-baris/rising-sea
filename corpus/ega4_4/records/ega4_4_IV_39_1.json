@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_39#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 312,
+ "term": "couple parafactoriel",
+ "move": "Isolate the extension property actually used as an equivalence between categories of objects on the whole space and off a closed subset, required locally.",
+ "guiding_question": "Which objects must extend uniquely across the bad set for my argument to work, and can I take that extension property itself as the hypothesis?",
+ "situation": "Let X be a scheme and Y a closed subset with complement U. In the model case, a regular local scheme of dimension at least two with Y its closed point, every line bundle on the punctured spectrum comes from the whole local scheme, and this makes such local rings well-behaved for descent arguments. The phenomenon has no clean name. One wants to prove that a local ring has this good behaviour and that it passes along faithfully flat quasi-compact morphisms. The classical test is formulated only for integral rings and prime divisors, so it neither localizes to a closed subset nor makes sense on arbitrary ringed spaces. Induction on dimension would need a statement that restricts well to open subsets. The task is to find a notion P of the pair (X, Y) that holds in the model case, can be checked on every open subset, and descends along flat base change. Known obstructions are the failure of extensions to exist when the class group is nontrivial, and the failure of uniqueness when the depth at Y is too small. What is missing is a single condition that packages both requirements into a hypothesis stable under these operations.",
+ "forbidden_terms": [
+  "parafactorial",
+  "parafactoriel",
+  "parafactoriality",
+  "factorial",
+  "factoriel",
+  "couple parafactoriel"
+ ],
+ "reference": "For a ringed space X and a closed subset Y with U = X - Y, the pair (X, Y) is parafactorial if for every open V of X, the restriction functor from invertible O_X-modules to invertible O_{U intersect V}-modules is an equivalence of categories. Equivalently, the restriction is fully faithful and essentially surjective, so that Pic(V) -> Pic(U intersect V) is surjective.",
+ "examples": [
+  "Regular local ring of dimension at least 2, with Y its closed point.",
+  "Affine space A^n over a field with n >= 2, with Y the origin.",
+  "Projective space P^n over a field with n >= 2, with Y a closed subscheme of codimension at least 2.",
+  "Smooth variety over a field, with Y a closed subset of codimension at least 2 (smooth implies locally factorial)."
+ ],
+ "nonexamples": [
+  "Discrete valuation ring (regular local of dimension 1) with Y its closed point: j_*O_U is the fraction field, so uniqueness of extensions fails.",
+  "Vertex of the affine cone over a smooth plane cubic, with Y the vertex: the class group is nonzero, so some invertible sheaf on the punctured spectrum does not extend.",
+  "Spec of k[x,y]/(xy) localized at the origin, with Y the origin: functions on the punctured spectrum are not all restrictions of functions on X."
+ ],
+ "old_notion": "Factoriality of integral rings, tested by prime divisors (every height-one prime is principal), which does not localize to closed subsets or descend along flat morphisms of schemes.",
+ "leak": []
+}

@@ -1,0 +1,261 @@
+{
+ "dates": [
+  {
+   "item": "The material is SGA 3, 'Schémas en groupes', Volume II (Exposés VIII–XVIII). It comes from the Séminaire de Géométrie Algébrique du Bois Marie held at IHÉS in 1962–1964, led by M. Demazure and A. Grothendieck.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Exposé IX (groups of multiplicative type; homomorphisms into a group scheme) and the neighbouring Exposés X–XIV on tori, isotriviality, centralizers, maximal tori, Weyl groups, Cartan subgroups and regular elements are by Grothendieck. They were given and written up around 1963–64.",
+   "source": "period knowledge (author of IX stated in text)"
+  },
+  {
+   "item": "Exposés XV–XVIII are by M. Raynaud. They cover sub-tori and smooth groups, groups of unipotent rank zero, unipotent groups and their extensions with multiplicative groups, and Weil's theorem on group laws. They date from about 1964.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The seminar was first circulated as IHÉS mimeographed fascicles in 1963–65, cited by the editors as 'SGAD 1965'. It was published as Springer Lecture Notes in Mathematics 151/152/153 in 1970, with Volume II = LNM 152.",
+   "source": "cited ('SGAD 1965', 'Lect. Notes 151' in N.D.E.) + period knowledge"
+  },
+  {
+   "item": "This is the re-edition by P. Gille and P. Polo. Exposé IX is 'version 1.0 du 8 novembre 2009'. Editorial notes (N.D.E.) add corrections and references dated up to 2006, e.g. Prasad–Yu 2006 and Tauvel–Yu 2006. The two-number page markers are the original 1970 pagination.",
+   "source": "cited (header of Exposé IX and bibliographies)"
+  }
+ ],
+ "available": [
+  {
+   "item": "SGA 3, Exposés I–VIII. Key parts: IV (topologies, sheaves, effective equivalence relations, descent along M = fpqc morphisms, IV 3.4, 3.5.2, 6.3), VI_A/VI_B (general algebraic groups over fields and bases), and above all VIII (diagonalizable groups D_S(M), the anti-equivalence with abstract abelian groups, VIII 1.3–1.4, 2.1, 3.4–3.5, 5.1–5.8, 7.12). Exposé IX localizes all of these.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1 (1960–61). Used: VIII (fpqc descent of quasi-coherent sheaves, affine schemes and finiteness properties, VIII 2.1, 3.3, 3.6), plus the étale formalism and Galois categories that underlie 'isotrivial'.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I–IV. Used: IV_2 §2 (descent of properties under faithfully flat morphisms), IV_1 1.4.3, IV_3 8.9 (noetherian approximation), 11.3.10, 13.1.4, IV_4 17.x (smooth, unramified, étale; 17.9.1 étale monomorphism = open immersion), III 5.5.1 (properness via formal functions/connectedness).",
+   "source": "cited"
+  },
+  {
+   "item": "'BIBLE' = Séminaire Chevalley 1956–58, 'Classification des groupes de Lie algébriques'. It supplies the structure theory of linear algebraic groups over algebraically closed fields: decomposition of commutative groups as unipotent × diagonalizable (§4.5 Th. 4), conjugacy of maximal tori, Cartan subgroups, parabolic subgroups, connectedness of centralizers of tori.",
+   "source": "cited"
+  },
+  {
+   "item": "Chevalley's structure theorem (Barsotti–Chevalley–Rosenlicht): a connected smooth algebraic group is an extension of an abelian variety by a connected affine group.",
+   "source": "cited (as 'un théorème bien connu de Chevalley')"
+  },
+  {
+   "item": "Weil, 'Variétés abéliennes et courbes algébriques' (1948), and Weil's theorem constructing a group from a birational group law, also in Weil's 1955 papers on algebraic groups of transformations.",
+   "source": "cited (Exp. XVIII bibliography) + period knowledge (1955 paper)"
+  },
+  {
+   "item": "Yanagihara, 'Reduction of group varieties and transformation spaces' (1963).",
+   "source": "cited"
+  },
+  {
+   "item": "Hensel's lemma and henselian/strictly local rings: Nagata's 'Local Rings' (1962), Azumaya; later Raynaud's 'Anneaux locaux henséliens' (LNM 169, 1970), cited by the editors.",
+   "source": "cited (Hensel lemma; Raynaud 1970 as editorial addition) + period knowledge (Nagata)"
+  },
+  {
+   "item": "Grothendieck's formal geometry: the comparison and existence theorems (EGA III §4–5, 1961). This is the background for Théorème 7.1 (algebraicity of formal homomorphisms) and for the infinitesimal and complete-base liftings in Exposé X.",
+   "source": "period knowledge (EGA III cited elsewhere)"
+  },
+  {
+   "item": "Hochschild cohomology of group schemes with coefficients in modules (SGA 3 Exp. I/III). Its vanishing for diagonalizable groups gives rigidity and lifting. Hochschild's papers on cohomology of algebraic linear groups (1961) were also available.",
+   "source": "cited (Hochschild complex in XII Lemma 9.11) + period knowledge (Hochschild 1961)"
+  },
+  {
+   "item": "Cartier duality and Hopf-algebra methods for group schemes: Cartier, 'Groupes algébriques et groupes formels', 1962. Dieudonné's theory of formal groups.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, 'Espaces fibrés algébriques' (Séminaire Chevalley 1958). This is where 'isotrivial' and 'locally isotrivial' fibre spaces were introduced, giving the vocabulary of Déf. 1.1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck topologies (M. Artin's 1962 Harvard notes; SGA 4, running in parallel in 1963–64) and the descent/representability programme of FGA/TDTE (1959–62).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski's Main Theorem in Grothendieck's form (EGA III/IV 8.12). Peskine's generalization is cited.",
+   "source": "cited (Peskine 1966) + period knowledge"
+  },
+  {
+   "item": "Galois cohomology and classification of forms. Sources: Serre's 'Cohomologie galoisienne' (1964), Weil's 'The field of definition of a variety' (1956), Ono's work on algebraic tori (1961–63), and Borel's 'Groupes linéaires algébriques' (1956).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Bourbaki, Algèbre commutative I–IV (1961) and Théorie des ensembles.",
+   "source": "cited (editorial bibliography)"
+  },
+  {
+   "item": "Editorial additions from after the seminar:\n- Raynaud–Gruson, 'Critères de platitude et de projectivité' (1971)\n- Tate–Oort, 'Group schemes of prime order' (1970)\n- Raynaud, 'Flat modules in algebraic geometry' (1972)\n- Fogarty, 'Fixed point schemes' (1973)\n- Iversen, fixed point formula for torus actions (1972)\n- Prasad–Yu, quasi-reductive group schemes (2006)\n- Tauvel–Yu, 'Lie algebras and algebraic groups' (2006)\n- Wewers, formal deformation of curves with group scheme action (2005)",
+   "source": "cited (N.D.E. bibliographies) / later"
+  },
+  {
+   "item": "Editorial additions on homotopy and deformation, used in an Addendum to Exposé X:\n- Artin–Mazur, 'Etale homotopy' (1969)\n- Friedlander, 'Etale homotopy of simplicial schemes' (1982)\n- Gabriel–Zisman, 'Calculus of fractions and homotopy theory' (1967)\n- Kan (1958) and May (1967) on simplicial objects\n- Illusie, 'Complexe cotangent et déformations' (1971–72)\n- Deligne, Hodge III (1974) and Weil II (1980)",
+   "source": "cited (N.D.E.) / later"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Main driver: a theory of reductive group schemes over an arbitrary base. The goal was to classify them and show that each is a form of a Chevalley group over Z (Exposés XIX–XXVI, Demazure's thesis 1964). Maximal tori, the multiplicative groups that serve as 'Cartan data', must make sense and behave well over any base, hence the fpqc/étale localization of 'diagonalizable'.",
+   "source": "period knowledge (text points ahead to maximal tori of semisimple group schemes being isotrivial)"
+  },
+  {
+   "item": "Chevalley's construction of split semisimple groups over Z (Tôhoku 1955; Sém. Bourbaki 219, 1960–61). It created the need for a theory over Spec Z and over arbitrary rings.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Reduction of group varieties and abelian varieties modulo primes, and Néron models (Néron 1964). Questions:\n- how toric, unipotent and abelian ranks vary in families over a DVR (the inequalities in Exp. X §8);\n- extending a torus in the special fibre to a neighbourhood (8.1, 3.7).",
+   "source": "cited (Yanagihara; Remark 8.7 on DVR fibres) + period knowledge (Néron)"
+  },
+  {
+   "item": "Representability of functors such as Hom-schemes, centralizers, normalizers, schemes of maximal tori and Cartan subgroups, and quotients G/H, inside Grothendieck's FGA representability programme. Exposé IX's rigidity and monomorphism results are inputs to these representability theorems (XI, XII, XV).",
+   "source": "cited (references to XI, XII, XV, XVI) + period knowledge"
+  },
+  {
+   "item": "Testing the new Grothendieck topologies (fpqc, fppf, étale) on a concrete classification problem. Comment 1.2 literally indexes notions by five 'topologies' on (Sch). This ran alongside SGA 4 and étale cohomology, which was motivated by the Weil conjectures.",
+   "source": "cited (Comment 1.2) + period knowledge (SGA 4 / Weil conjectures)"
+  },
+  {
+   "item": "Deformation and lifting problems: whether a multiplicative-type subgroup or homomorphism over A/I lifts uniquely to A (infinitesimal and complete bases, Exposé X §2–3). This feeds into lifting maximal tori, Cartan subgroups and parabolic subgroups from a fibre to a neighbourhood (XV 6.x).",
+   "source": "cited"
+  },
+  {
+   "item": "Arithmetic of tori and forms: classifying tori by Galois or π_1 actions on character lattices (Ono, Tamagawa numbers, Weil's 1961 Adeles notes). The isotriviality results identify multiplicative groups over a normal base with π_1-modules.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Downstream use: semistable reduction of abelian varieties and the toric/abelian rank decomposition of Néron model fibres, as in SGA 7 IX (1967–69) and Grothendieck's orthogonality theorem. These rely on the semicontinuity of rank invariants discussed in Exp. X §8.",
+   "source": "later (SGA 7) + cited (rank inequalities in text)"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Fibre bundles with structure group and local triviality (Steenrod; Serre's 'espaces fibrés algébriques' 1958). A group of multiplicative type is a 'bundle of diagonalizable groups'. Trivial, locally trivial, isotrivial and quasi-isotrivial mirror Serre's trivial, locally trivial, locally isotrivial bundles.",
+   "source": "period knowledge (terminology in Déf. 1.1)"
+  },
+  {
+   "item": "Covering spaces and monodromy vs. finite étale covers. An isotrivial group of multiplicative type is like a local system of lattices with finite monodromy, a 'flat bundle' trivialized by a finite covering. A locally trivial but non-isotrivial one is like a local system with infinite monodromy on a non-simply-connected (e.g. non-normal) space.",
+   "source": "period knowledge (made explicit later in Exp. X §5–6)"
+  },
+  {
+   "item": "Pontryagin duality ↔ Cartier duality. Diagonalizable groups D(M) are the algebraic counterpart of the duality between compact abelian Lie groups and discrete groups. Exposé VIII makes D anti-equivalent to abstract abelian groups, so 'type M' replaces 'character group'.",
+   "source": "cited (VIII 1.3–1.4, Déf. 1.4) + period knowledge (Pontryagin)"
+  },
+  {
+   "item": "Compact Lie groups vs. algebraic groups. Maximal tori, Weyl group, Cartan subgroups and regular elements (titles of Exposés XII–XIV) are transported from E. Cartan/H. Weyl Lie theory, via Chevalley's 'Theory of Lie groups' and the Séminaire Chevalley, to group schemes.",
+   "source": "cited (BIBLE; Exposé titles) + period knowledge"
+  },
+  {
+   "item": "Weyl's unitarian trick and semisimplicity of representations of compact groups ↔ linear reductivity of diagonalizable groups (vanishing of Hochschild cohomology). This underlies rigidity of homomorphisms from tori, lifting over nilpotent thickenings, and smoothness of fixed points and centralizers.",
+   "source": "cited (XII 9.8–9.11, XI 5.3) + period knowledge"
+  },
+  {
+   "item": "Rigidity of compact subgroups and of homomorphisms under deformation, contemporaneous with Weil 1964 and Nijenhuis–Richardson. The algebraic counterpart is that Hom from a multiplicative group is étale/unramified: formally rigid, locally constant in families.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Galois descent and forms. A group of multiplicative type of type M is a twisted form of D(M), classified by H^1 with values in Aut(M) for the relevant topology, just as k-forms of an algebraic structure are classified by Galois cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Formal vs. algebraic (Lie algebra/formal group vs. algebraic group; analytic subgroup vs. algebraic hull). Théorème 7.1 states that a compatible system of homomorphisms over A/I^{n+1} is algebraic, a GAGA-type statement for homomorphisms.",
+   "source": "cited (Thm 7.1) + period knowledge (GAGA, EGA III)"
+  },
+  {
+   "item": "Characteristic 0 vs. characteristic p. Smoothness of D(M) holds exactly when the torsion of M has order prime to the residue characteristic (Prop. 2.1 e). μ_p is the basic non-smooth, non-étale example, as in Tate–Oort's group schemes of prime order.",
+   "source": "cited"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Cartier duality as an equivalence of fpqc stacks: groups of multiplicative type ↔ fpqc sheaves of twisted-constant (locally constant) abelian groups.",
+   "appeared": "implicit in SGA 3 X (1964); standard in Demazure–Gabriel (1970), Stacks Project, Conrad's reductive group scheme notes (2010s)",
+   "reveals": "Why Déf. 1.1 works. The model category {D(M)} is anti-equivalent to a category (abelian groups) that is a stack for every topology, so its fpqc-localization is just the category of locally constant sheaves of such groups. Every property in §2 then descends 'trivially' (as the text says) because both sides satisfy descent. Tool: to define a 'twisted' class of objects, find an anti-equivalence of the split model with a category of discrete data, then localize the discrete data. Twisted objects become sheaves or torsors of the discrete data, and the topology chosen fixes what monodromy is allowed."
+  },
+  {
+   "item": "The hierarchy of five notions as a hierarchy of fundamental groups: SGA 1 profinite π_1 vs. SGA 3 X §6 non-profinite 'Galois category' vs. pro-étale π_1.",
+   "appeared": "Bhatt–Scholze, 'The pro-étale topology for schemes' (2015), explicitly using the SGA 3 X example of a non-isotrivial locally trivial torus over a non-normal curve",
+   "reveals": "Isotrivial = finite-monodromy local systems of lattices, classified by the profinite étale π_1. Quasi-isotrivial/locally trivial over non-normal (non-geometrically-unibranch) bases needs the larger, non-profinite pro-étale π_1. This is why normality (X 5.16) forces isotriviality: on normal bases the two fundamental groups agree. Tool: when local-triviality notions for different topologies diverge, check which fundamental-group formalism classifies the 'locally constant' data."
+  },
+  {
+   "item": "Linearly reductive groups and cohomologically affine classifying stacks: groups of multiplicative type have BG cohomologically affine, a property of the stack BG.",
+   "appeared": "Abramovich–Olsson–Vistoli tame stacks (2008); Alper good moduli spaces (2013); Alper–Hall–Rydh local structure theorems (2015–2020)",
+   "reveals": "Why the rigidity, lifting and smoothness-of-fixed-point results (IX 3, X 2–3, XI 5.3, XII 9.7–9.10) hold. The vanishing of higher Hochschild cohomology for D(M) is exactness of invariants, i.e. cohomological affineness of B D(M). In positive characteristic, multiplicative type plus étale tame are exactly the linearly reductive finite group schemes. Tool: for a rigidity or lifting statement about a class of groups, isolate the 'exact invariants' property; every deformation statement with obstructions in H^{≥1}(G,–) follows formally."
+  },
+  {
+   "item": "Deformation theory via the cotangent complex and derived Hom-stacks: the obstruction theory for homomorphisms H → G and for subgroups.",
+   "appeared": "Illusie, 'Complexe cotangent et déformations' (1971–72), cited by the editors; derived algebraic geometry, Toën–Vezzosi and Lurie (2000s)",
+   "reveals": "Hom(H,G) for H of multiplicative type is unramified/étale because its tangent and obstruction complex is computed by Hochschild cohomology of H, which vanishes above degree 0. This explains the infinitesimal equivalence (X 2.1) and the formal algebraization (IX 7.1, X 3.x). Tool: define the class of objects so that the relevant cotangent complex is concentrated in one degree; rigidity, lifting and representability by étale objects follow."
+  },
+  {
+   "item": "Gm-actions as gradings and filtrations: [A^1/Gm] as the classifying stack of filtrations, the Rees construction, Białynicki-Birula decompositions, attractors and repellers.",
+   "appeared": "Simpson (1990s); Drinfeld, 'On algebraic spaces with an action of Gm' (2013); Halpern-Leistner Θ-stratifications (2014+); Richarz hyperbolic localization (2019)",
+   "reveals": "Representations of D(M) = M-graded modules (SGA 3 I/VIII) is the fact that makes diagonalizable groups the 'coordinate systems' of algebraic group theory. Fixed-point smoothness (Fogarty, Iversen, cited) is the degree-0 piece of this grading. Tool: whenever a structure is a grading or filtration, encode it by an action of a group of multiplicative type and import SGA 3's rigidity and representability."
+  },
+  {
+   "item": "Tannakian and coherent-Tannaka algebraization.",
+   "appeared": "Lurie (2005); Bhatt, 'Algebraization and Tannaka duality' (2016); Hall–Rydh (2019)",
+   "reveals": "Thm 7.1 (formal homomorphisms from a multiplicative group into an affine group are algebraic) is a case of 'maps out of a stack with good representation theory are determined by their completions'. Because representations of H decompose into characters, a compatible system on the formal neighbourhood is a compatible system of gradings, which algebraizes termwise. Tool: prove formal-to-algebraic statements by reducing to the representation category."
+  },
+  {
+   "item": "Artin motives and 1-motives: multiplicative groups as Cartier duals of lattices with Galois/π_1 action; Deligne's 1-motives [L → G] with G semi-abelian.",
+   "appeared": "Deligne, Hodge III (1974), cited by the editors; Voevodsky/Orgogozo, Barbieri-Viale–Kahn (2000s)",
+   "reveals": "The 'type' M with its monodromy is an Artin motive, and tori are the weight −2 part of 1-motives. The rank inequalities (Exp. X §8: abelian, reductive, unipotent ranks under specialization) become statements about how weights degenerate, toric parts growing at the special fibre, as in SGA 7 and Néron models. Tool: read numerical invariants of group schemes as dimensions of weight-graded pieces, then semicontinuity follows from motivic or monodromy filtrations."
+  },
+  {
+   "item": "Néron models, semi-abelian degeneration and pseudo-reductive groups.",
+   "appeared": "Grothendieck SGA 7 IX (1967–69); Bosch–Lütkebohmert–Raynaud 'Néron Models' (1990); Conrad–Gabber–Prasad pseudo-reductive groups (2010); Prasad–Yu quasi-reductive (2006, cited)",
+   "reveals": "Why the text extends from 'fibre of multiplicative type at s' to 'multiplicative type near s' (IX 8.1, X 3.7) and why Cartan subgroups and regular elements are defined via tori. Tori are the part of a smooth group that deforms rigidly and controls the rest: Cartan subgroups = centralizers of maximal tori remain a good notion even over imperfect fields, where unipotent radicals fail. Tool: choose definitions anchored in the torus part, since it is what survives specialization and field extension."
+  },
+  {
+   "item": "Weil's group-chunk theorem in algebraic spaces and stacks: birational group laws extend to group algebraic spaces.",
+   "appeared": "Artin (1969) and BLR (1990, ch. 5), building on Exp. XVIII; later versions for group stacks",
+   "reveals": "Exp. XVIII's construction of G from a germ (X, W) works by defining G as the fppf sheaf generated by the germ, then proving representability. This is the stack-theoretic methodology: define by universal property or sheafification first, represent afterwards. The representability criteria in 3.13 (artinian base, strictly local + smooth, fppf-locally affine) are early instances of Artin's criteria."
+  },
+  {
+   "item": "Condensed and pro-étale viewpoints on 'locally constant'.",
+   "appeared": "Clausen–Scholze condensed mathematics (2019+); Bhatt–Scholze (2015)",
+   "reveals": "The 'type' of a non-finitely-generated multiplicative group (e.g. M torsion, giving integral non-finite G, Prop. 2.1 c′) and the passage from locally constant to quasi-isotrivial both involve topologized discrete data. Condensed abelian groups give a uniform home for 'twisted constant sheaves of abelian groups' in all five topologies. Tool: when a duality pairs geometric objects with discrete groups, upgrade 'discrete' to condensed to handle infinite types and non-profinite monodromy at once."
+  },
+  {
+   "item": "Grothendieck topologies and torsors as a general localization machine. Comment 1.2's 'five notions from one model by localization in five topologies' becomes the general notion of a form of an object, classified by H^1 of its automorphism sheaf, and of gerbes for bands.",
+   "appeared": "SGA 4 (1963–64, concurrent); Giraud, 'Cohomologie non abélienne' (1971); Stacks Project",
+   "reveals": "Each topology yields a different H^1(S, Aut(M)), giving the strict implication diagram. The strictness examples (X) are non-vanishing comparisons between H^1's for Zariski ⊂ finite étale ⊂ étale ⊂ fpqc. Tool: to define 'locally X', fix the model, compute its automorphism sheaf, and choose the coarsest topology for which the class is stable under the operations you need (kernels, quotients, base change)."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "SGA 3, Exposé VIII (Grothendieck): diagonalizable groups D_S(M), the anti-equivalence with abelian groups, quotients by free actions, monomorphisms into affine groups. Exposé IX is its fpqc-localization.",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 3, Exposé IV (Demazure): topologies on (Sch), sheaves, effective equivalence relations, fpqc/étale localization (IV 3.4, 3.5.2, 5.2.6, 6.3).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 3, Exposés I–III and V–VII: group objects, D(M) and gradings (I 4.4), Lie algebras, infinitesimal extensions and Hochschild cohomology (III), quotients (V, Gabriel), algebraic groups over fields and bases (VI_A, VI_B, including the affine-open lemma used in XVIII), infinitesimal and formal groups (VII_A, VII_B).",
+   "source": "cited"
+  },
+  {
+   "item": "SGA 1 (1960–61): descent theory (VI, VIII), étale morphisms, Galois categories and the fundamental group (V), the basis for 'isotrivial'.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA I–IV (1960–67), especially EGA III (formal functions, existence theorem) and EGA IV (descent of properties, limits, smooth/étale morphisms).",
+   "source": "cited"
+  },
+  {
+   "item": "FGA / 'Technique de descente et théorèmes d'existence' (Sém. Bourbaki 1959–62): descent, representability, Hilbert and Hom schemes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku, 1957): the homological framework for Hochschild/Ext computations and sheaf cohomology used throughout.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Within SGA 3 Volume II: Exposé IX is used by X (tori, isotriviality, infinitesimal and complete-base liftings), XI (representability of Hom, centralizers, smoothness), XII (maximal tori, Weyl groups, Cartan subgroups), and Raynaud's XV–XVIII. These cross-references fix the intended uses of the definitions.",
+   "source": "cited"
+  }
+ ]
+}

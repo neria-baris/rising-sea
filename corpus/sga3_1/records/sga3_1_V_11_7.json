@@ -1,0 +1,36 @@
+{
+ "id": "sga3_1_V_11#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~3",
+ "page": 350,
+ "term": "propriété de nature locale pour la topologie T",
+ "move": "Abstract the common pullback and descent requirements as a property of the class of predicates.",
+ "guiding_question": "Which two locality conditions would let me prove a theorem simultaneously for all the familiar predicates using the same cover-and-descent argument?",
+ "situation": "One studies a group scheme G over a base S and a homomorphism u from G to another group scheme, and wants to know where on the base some geometric property of u holds. The aim is a single theorem asserting that, under suitable hypotheses on G, the locus where the property holds is an open subgroup over its image in the base. The familiar properties (smoothness, étaleness, flatness, finite presentation) are each known to be checkable after a faithfully flat base extension, which matters because a variable group element is only available as a section after such an extension. Currently each property needs its own proof, and the same descent and base-change arguments are repeated every time. Plain Zariski-local behavior of the property gives no control under the flat change of base that is needed. To show that the largest open subset on which the property holds commutes with flat open pullback, one inclusion should follow from stability under pullback and the other from a descent test along faithfully flat maps. What is missing is a notion P, defined by a short list of conditions on a property of morphisms, strong enough to run this argument once and for all and general enough to include all the standard examples. Which conditions should P impose?",
+ "forbidden_terms": [
+  "local nature",
+  "propriété de nature locale",
+  "local property",
+  "local for topology",
+  "base change",
+  "descent",
+  "topology"
+ ],
+ "reference": "A property P(u) of morphisms is local for the topology T if (1) it is stable under base change, i.e. if u has P then so does every base change of u, and (2) whenever {Y_i → Y} is a T-covering family such that each base change u(Y_i) has P, then u has P.",
+ "examples": [
+  "Smoothness of a morphism, local for the fppf topology",
+  "Étaleness of a morphism, local for the fpqc/fppf topology",
+  "Flatness of a morphism, local for the fpqc topology",
+  "Finite presentation of a morphism, local for the fpqc topology"
+ ],
+ "nonexamples": [
+  "Properness, which is not local for the Zariski-type topologies on the source in the needed sense (it is not checkable on the source)",
+  "A property stable under base change but not detectable after a faithfully flat extension, such as being a closed immersion for a non-fpqc-descendable condition on the source only",
+  "A property checkable on a cover but not stable under arbitrary base change, such as being an open immersion tested only on a fixed base"
+ ],
+ "old_notion": "Being local in the ordinary Zariski sense on the base, which gives no control under flat base change.",
+ "leak": [
+  "descent"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XVIII_02#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 407,
+ "term": "relation R (équivalence sur X × X)",
+ "move": "Identify pairs whose translated products agree after an fppf covering.",
+ "guiding_question": "How can equality of formal products be tested before their multiplication is globally available?",
+ "situation": "Consider a group-like structure X in which multiplication is only partially defined, so a product ab may fail to exist over some base. In an ordinary group, two pairs (a,b) and (c,d) are regarded as representing the same element whenever their products coincide. Here the naive comparison breaks down: both pairs may be meaningful, yet their products are not globally available, so no direct equality test applies. One wants to build a quotient of the square of X that records when two pairs should count as the same element of a desired object. The obstacle is that an honest comparison must be made after passing to a suitable cover of the base, and comparisons made at different points must agree. What is missing is a notion P, which tells when two pairs of X over a base should be identified, in a way that is stable under base change and yields a well-behaved object one can quotient by. Without P, the construction of the desired group-like object cannot begin.",
+ "forbidden_terms": [
+  "relation R",
+  "équivalence",
+  "equivalence relation",
+  "relation d'équivalence",
+  "fppf",
+  "translation",
+  "equivalent"
+ ],
+ "reference": "Two pairs (a, b) and (a', b') of X(S) are declared equivalent when, after passing to a covering of S for the fppf topology, there exists a section x of X such that the products (xa)b and (xa')b' are both defined and equal. This defines an equivalence relation R on X × X.",
+ "examples": [
+  "Any group scheme G over S: (a,b) and (a',b') are identified exactly when ab = a'b', taking x to be the identity.",
+  "A monoid object M over S with total associative multiplication: pairs with equal products are identified.",
+  "A set X with a total operation and a trivial base, where the identification reduces to equality of products.",
+  "A group scheme G with the pairs (a,b) and (a',b') where ab = a'b' and both are defined, with x chosen as the identity."
+ ],
+ "nonexamples": [
+  "The diagonal on X × X for a nontrivial group: the pairs (a,1) and (1,a) have equal product a but are distinct, so they are not identified.",
+  "Identifying (a,b) with (a',b') whenever a = a': this ignores the second coordinate, so (1,1) and (1,g) with 1 ≠ g would be wrongly identified.",
+  "Identifying pairs only when their products are equal in a fixed chart without any local choice: this fails to be stable under base change."
+ ],
+ "old_notion": "Equality of products ab = cd computed globally, without passing to a cover or choosing a local section.",
+ "leak": []
+}

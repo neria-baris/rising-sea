@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_V_10#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 77,
+ "term": "augmentation de 2-descente cohomologique (ou de descente cohomologique effective) relativement à G",
+ "move": "Combine relative object-level existence with derived faithfulness.",
+ "guiding_question": "Which relative existence and faithfulness conditions recover complexes from local data?",
+ "situation": "Let G act on a simplicial object over a base S, equipped with an augmentation to the base. Known results show that under suitable hypotheses, complexes of G-equivariant sheaves on the simplicial object can be recovered from data on the base, and that the resulting derived category is well behaved. The model example is a case where two mechanisms work together: a gluing mechanism that produces objects from compatible local data, and a derived faithfulness statement ensuring that morphisms are determined locally. The goal is to characterize exactly which G-complexes on the cover come from complexes on the base, and to show that their cohomology sheaves satisfy a cocartesian condition. What is missing is a notion P of augmentation that guarantees both gluing and faithfulness relative to G while remaining checkable in practice. Relative full faithfulness alone does not suffice, because it says nothing about whether G-modules are actually produced by gluing. One must therefore identify the precise relative existence and faithfulness conditions under which complexes are recovered from local data.",
+ "forbidden_terms": [
+  "2-descent",
+  "2-descente",
+  "cohomological descent",
+  "descente cohomologique",
+  "effective descent",
+  "descente effective",
+  "descent",
+  "1-descent"
+ ],
+ "reference": "An augmentation θ relative to G is a 2-cohomological-descent augmentation (equivalently, an effective cohomological-descent augmentation relative to G) if θ is both a 1-cohomological-descent augmentation relative to G and an effective-descent augmentation relative to G. Here the first condition is the cohomological descent property of Def. 2.4.8 and the second is the effective descent property of Def. 2.4.10.",
+ "examples": [
+  "The Čech augmentation of a finite étale surjection with a free G-action, relative to G.",
+  "The augmentation of a Čech nerve of a faithfully flat quasi-compact cover that carries a compatible G-action.",
+  "A hypercover augmentation whose G-equivariant terms are all affine and whose gluing data is effective relative to G.",
+  "The augmentation attached to a G-torsor over a scheme, viewed as a simplicial object with its natural augmentation."
+ ],
+ "nonexamples": [
+  "A 1-cohomological-descent augmentation whose gluing data is not effective relative to G, so G-modules fail to be recovered from the local terms.",
+  "An effective-descent augmentation for which the cohomological condition fails, for example a non-acyclic cover that does not compute cohomology of the base.",
+  "The augmentation of an open immersion that is not surjective, which does not recover complexes on the base."
+ ],
+ "old_notion": "The 1-cohomological-descent augmentation relative to G (Def. 2.4.8), which controls cohomology but lacks the effective gluing condition.",
+ "leak": []
+}

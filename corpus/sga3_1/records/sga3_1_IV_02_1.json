@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_02#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 198,
+ "term": "C-relation d'équivalence dans X",
+ "move": "Encode an elementwise relation as a representable family of related pairs.",
+ "guiding_question": "How can a relation be defined when objects have no preferred underlying set?",
+ "situation": "Consider a category C and a contravariant functor X from C to sets, so each object S of C carries a set X(S) of test points, and restriction maps move points along morphisms of C. A mathematician wants to track how the points of X are grouped when they are compared through the test objects. On a plain set, this is already understood: one singles out a collection of pairs of points, and the collection sorts the set into disjoint blocks. The difficulty is that X has no preferred underlying set of points. The only available data is what happens on each test object S, and the points over different S are linked by restriction. Naive attempts fail. Comparing values at one distinguished object misses behavior on other test objects, and choosing a grouping independently at each S ignores that the grouping must be compatible with restriction along morphisms. The aim is to build a single object inside the product of X with itself that encodes such a grouping for all test objects at once, one that can then be used to form quotients and kernels. What is missing is a notion P that packages this compatible family of groupings into one intrinsic object, reduces to the plain set case when C is trivial, and makes the kernel of a morphism of such functors behave well.",
+ "forbidden_terms": [
+  "C-equivalence relation",
+  "C-relation d'équivalence",
+  "equivalence relation",
+  "relation d'équivalence",
+  "representable subfunctor",
+  "sousfoncteur représentable",
+  "representable",
+  "subfunctor"
+ ],
+ "reference": "A C-equivalence relation in X is a subfunctor R of the product functor X × X that is representable, and such that for every object S of C, R(S) is the graph of an equivalence relation on the set X(S). Thus R is a representable subfunctor of X × X whose value at each S is reflexive, symmetric and transitive.",
+ "examples": [
+  "The diagonal of X when X is representable by an object Y of C: the pairs (a, a) form a subfunctor representable by Y.",
+  "The full product X × X when X is representable by Y and C has finite products: it is representable by Y × Y and each R(S) is the total relation on X(S).",
+  "The kernel pair of a morphism f: h_A → h_B between representable functors: it is representable by the fiber product A ×_B A, and each value is an ordinary equivalence relation."
+ ],
+ "nonexamples": [
+  "A representable subfunctor of X × X whose value at some S is reflexive and symmetric but not transitive.",
+  "A subfunctor of X × X that is an ordinary equivalence relation at every S but is not representable by any object of C."
+ ],
+ "old_notion": "An ordinary equivalence relation on a set, given as a subset of pairs of its points.",
+ "leak": []
+}

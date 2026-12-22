@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_16#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~4",
+ "page": "383",
+ "term": "transporteur de Y en Z, TranspG(Y, Z)",
+ "move": "Convert movement of a subobject into another into a universal factorization locus tested after every base change.",
+ "guiding_question": "Can I express the transformations moving one subobject into another as an equation-bearing locus that behaves uniformly on all parameter spaces?",
+ "situation": "A group scheme G acts on a scheme X over a base S, and one has two closed subschemes Y and Z of X whose relative position one wants to control through parameters in G. Over a field the classical case is clear. For GL(V) acting on V, the matrices that send a fixed subspace into a specified subspace are cut out by the vanishing of certain coordinate components of the image in a quotient space, so the condition becomes an equation-defined set of group elements. Over a field, however, one only sees field-valued points, and a containment checked there ignores nilpotent structure. After base change the same condition can change character, so the field-level picture does not extend. The goal is to build a geometric object attached to these data that is a locus of group parameters, behaves uniformly over arbitrary bases, and yields geometric normalizers and analogous symmetry loci. What is missing is a notion P that turns the scattered field-level containments into one functorial locus of group parameters, compatible with base change.",
+ "forbidden_terms": [
+  "transporteur",
+  "TranspG",
+  "transporter",
+  "transporters",
+  "transport"
+ ],
+ "reference": "TranspG(Y, Z) is the subfunctor of G whose T-points, for an S-scheme T, are the elements g in G(T) such that the automorphism g of X_T carries Y_T into Z_T, meaning the composite Y_T to X_T factors through Z_T. It is a subfunctor of G defined by the containment Y_T contained in Z_T after applying g, taken scheme-theoretically on every base T.",
+ "examples": [
+  "G = GL(V) acting on V, Y = a line L, Z = a subspace W: the elements g with g(L) contained in W form a closed subgroup scheme of GL(V).",
+  "G = GL(V) acting on V, Y = Z = a fixed subspace W: the elements preserving W form the stabilizer of W, a closed subgroup scheme.",
+  "G acting trivially on X: for any closed Y and Z with Y contained in Z, the locus is all of G.",
+  "G acting on X with Y = Z a closed subscheme: the locus is the normalizer-type subgroup of elements carrying Y onto itself."
+ ],
+ "nonexamples": [
+  "The subset of GL_2(k) for a field k where g(L) lies in W, taken only on k-points, which is not the same functor once evaluated on nonreduced test bases such as k[epsilon].",
+  "The subgroup of GL_n with determinant equal to 1, which imposes a condition on determinants rather than a containment of subobjects.",
+  "A group element set defined by a single fixed image vector rather than a condition on a whole subobject."
+ ],
+ "old_notion": "The set of group elements satisfying the containment checked only on field-valued points, with no scheme structure and no behavior under base change.",
+ "leak": []
+}

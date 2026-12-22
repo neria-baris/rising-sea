@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_04#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 29,
+ "term": "hypertor globaux (for a finite family of S-morphisms and complexes)",
+ "move": "Restate a binary construction for arbitrary finite families, so that associativity and unit laws become statements inside the theory.",
+ "guiding_question": "If I define my operation directly on any finite number of inputs, do composition, associativity and unit laws become comparisons I can state and prove?",
+ "situation": "Known: for a single morphism of schemes over a base S and a bounded-below complex of quasi-coherent sheaves, there is a well-behaved derived invariant on the target, and for two such morphisms there is a binary version with a spectral sequence for composition. Model examples are the derived tensor product of several modules over a ring, which is associative and unital, and the cohomology of a product of several schemes over S, where a factor equal to S with its structure sheaf acts as a unit. What one is trying to build is a construction that takes an arbitrary finite family of such morphisms and complexes at once, so that associativity can be stated as a spectral sequence whose abutment is the whole family, and base change can be studied afterwards. Iterating the binary construction does not work: the composite keeps only the homology of the inner step and differs from the three-factor object. What is missing is a notion P that assigns to the whole family simultaneously a sequence of sheaves on the product of the targets, compatible with trivial factors and recovering the binary case when the family has two members.",
+ "forbidden_terms": [
+  "hypertor globaux",
+  "hyper-Tor",
+  "global hyper-Tor",
+  "hypertor",
+  "Tor_n(f_i, K_i)",
+  "global Tor"
+ ],
+ "reference": "For a finite family of separated quasi-compact S-morphisms f_i: X_i → Y_i with bounded-below quasi-coherent complexes K_i on X_i, the global hyper-Tor sheaves Tor_n(f_i, K_i) on Y = ∏ Y_i are defined for each integer n as the abutment of spectral functors built from the binary case. They form a δ-functor, covariant in each complex K_i.",
+ "examples": [
+  "A family of size two: two affine morphisms Spec A → Spec R and Spec B → Spec R with modules M and N, which recovers the binary case.",
+  "A family of size one: a single separated quasi-compact morphism f with a bounded-below complex K, which gives the hypertor of f and K.",
+  "Three structure morphisms X_i → S with K_i = O_{X_i}, in degree n = 0, which gives the structure sheaf of the product of the X_i over S.",
+  "A family containing the identity S → S with structure sheaf O_S, whose value equals the value for the family with that factor deleted."
+ ],
+ "nonexamples": [
+  "Iterating the binary construction on three morphisms and keeping only the homology of the inner step.",
+  "A family containing a non-separated morphism, where the limit over covers may fail to give the expected object.",
+  "A family of complexes unbounded below, where the resolution step underlying the construction is unavailable."
+ ],
+ "old_notion": "The binary construction applied iteratively, which keeps only the homology of the inner step.",
+ "leak": []
+}

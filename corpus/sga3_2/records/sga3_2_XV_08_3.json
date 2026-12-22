@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XV_08#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 312,
+ "term": "propriété AT (la partie abélienne ne dégénère pas en partie torique)",
+ "move": "Detect degeneration by comparing a special fiber with the closure of a generic component.",
+ "guiding_question": "Can a degeneration obstruction be detected by comparing ranks across a test family?",
+ "situation": "Consider a flat group scheme G of finite type over a base S, together with a class of test points S' over which one wants to control the structure of G. The model case is a constant family of abelian varieties, where every fibre is a complete group and the fibres are all isomorphic. The goal is to determine when the subtori of the fibres form a formal system that algebraizes, and when the functor sending a base to its subtori is representable. Known results treat the case where the generic fibre is split and the specialization is controlled. What is missing is a notion P that distinguishes families where the linear structure of the generic fibre persists under specialization from families where new linear pieces appear in the special fibre. Tests along valuation rings, with fibrewise comparisons of linear structure, suggest that P should be detectable by comparing invariants across a family of test points. Without P one cannot decide whether a relative torus lift exists, nor relate the question to compatibility with adic limits of local artinian rings.",
+ "forbidden_terms": [
+  "propriété AT",
+  "AT property",
+  "AT",
+  "toric",
+  "torique",
+  "abelian part",
+  "reductive rank"
+ ],
+ "reference": "A group scheme G over S satisfies AT if, for every S' in the class S, the schematic closure of the linear part of G over S' has the same reductive rank as the special fibre G_{s'}. Equivalently, the abelian part of G does not degenerate into a toric part under specialization. The property is checked over every test base in the class.",
+ "examples": [
+  "A constant abelian scheme over S: its special fibres have zero toric rank everywhere.",
+  "A constant split torus G_m^n over S: the linear part is the whole group and its closure has the same rank in every fibre.",
+  "A constant reductive group scheme such as GL_2 over S: the reductive rank is constant and matches the closure of the linear part.",
+  "An elliptic curve with good reduction over a discrete valuation ring: the special fibre is again abelian, with no new linear part."
+ ],
+ "nonexamples": [
+  "A Tate curve over a discrete valuation ring with multiplicative reduction: the special fibre acquires a one-dimensional torus absent from the generic linear part.",
+  "A flat family whose generic fibre is G_m and whose special fibre is G_a: the reductive rank drops from one to zero under specialization.",
+  "A family whose generic fibre is an abelian variety and whose special fibre contains a torus extension of an abelian variety, so the special fibre has a new linear part."
+ ],
+ "old_notion": "",
+ "leak": []
+}

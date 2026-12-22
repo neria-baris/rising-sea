@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VII_01#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VII",
+ "page": 201,
+ "term": "morphisme étale",
+ "move": "Impose the finite-presentation and unique infinitesimal lifting conditions.",
+ "guiding_question": "How can local isomorphism be characterized by lifting tests?",
+ "situation": "We study morphisms of schemes f: X → Y and seek a local notion of 'being a local isomorphism' that works for algebraic neighbourhoods rather than only Zariski neighbourhoods. Known facts: open immersions are local isomorphisms for the Zariski topology, and the identity of any scheme trivially qualifies. The model example is a finite field extension L/K, which induces a morphism of spectra Spec L → Spec K. Locally it looks like a copy of a point, yet it is not a Zariski open immersion and cannot be trivialized on Zariski neighbourhoods of its target. Closed immersions of a point into the affine line also fail to be local isomorphisms in any useful sense. The goal is to isolate a class of morphisms P, stable under composition and base change, large enough to serve as the local maps of a covering pretopology, yet strictly containing the open immersions. What is missing is a condition on the fibres of f together with a rigidity condition on extensions of affine test schemes that simultaneously captures local isomorphism. Current criteria either ignore infinitesimal behaviour or cannot separate algebraic branches. Determine a notion P that imitates local isomorphisms and verify that it covers the model example.",
+ "forbidden_terms": [
+  "morphisme étale",
+  "étale morphism",
+  "étale",
+  "etale",
+  "unramified",
+  "flat"
+ ],
+ "reference": "A morphism f: X → Y of schemes is étale if it is locally of finite presentation and flat, and for every y in Y the fibre X_y is discrete with local rings that are finite separable extensions of the residue field k(y). Equivalently, f is locally of finite presentation and has the unique lifting property for nilpotent thickenings of affine Y-schemes.",
+ "examples": [
+  "The identity morphism of any scheme.",
+  "An open immersion U → X, such as Spec k[t, t^{-1}] → Spec k[t].",
+  "Spec L → Spec K for a finite separable field extension L/K.",
+  "Multiplication by n on G_m over a field whose characteristic does not divide n."
+ ],
+ "nonexamples": [
+  "Spec k[t]/(t^2) → Spec k, which has a nonreduced fibre.",
+  "A closed point Spec k → A^1_k, which is not flat.",
+  "The map A^1 → A^1, t ↦ t^2, over a field of characteristic not 2, which is ramified at the origin."
+ ],
+ "old_notion": "Zariski open immersion",
+ "leak": []
+}

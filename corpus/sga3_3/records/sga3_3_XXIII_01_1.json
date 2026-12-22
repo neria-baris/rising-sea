@@ -1,0 +1,31 @@
+{
+ "id": "sga3_3_XXIII_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 179,
+ "term": "épinglage",
+ "move": "Add distinguished generators to selected elementary components to rigidify comparisons.",
+ "guiding_question": "Which finite choices remove the ambiguity in comparing objects?",
+ "situation": "Split reductive group schemes over a base S are classified up to isomorphism by their root data, and the standard model is a split matrix group with a diagonal maximal torus and elementary unipotent subgroups. In practice, a split group together with its root datum leaves residual freedom. Each root subgroup can be identified with the additive group in many ways, and the group admits automorphisms that act trivially on the root datum. As a result, a morphism of root data may lift to many morphisms of groups, or to none in a canonical way, so comparing two split groups through their root data does not determine the comparison. The aim is to build a functor from split groups to root-theoretic data that is faithful, so that morphisms are determined by their effect on the data. What is missing is a notion P that attaches to a split group a finite set of discrete choices which remove this freedom while remaining compatible with base change over S.",
+ "forbidden_terms": [
+  "épinglage",
+  "pinning",
+  "pinned",
+  "épinglé"
+ ],
+ "reference": "A pinning of a split reductive S-group G is a pair consisting of a system Δ of simple roots of G with respect to a split maximal torus, together with, for each α in Δ, a unit section X_α of the rank-one root-group Lie algebra g_α, i.e., a generator of that locally free module. Equivalently, it is a choice of generator u_α = exp_α(X_α) of each simple root group U_α.",
+ "examples": [
+  "GL_n over S with the diagonal torus, the usual simple roots, and the elementary matrices E_{i,i+1} as generators of the simple root groups.",
+  "SL_2 over S with its diagonal torus, the upper-triangular unipotent group, and the standard unipotent generator [[1,1],[0,1]].",
+  "PGL_2 over S with the image of the standard torus and the image of the standard simple root generator.",
+  "Sp_4 over S with the standard symplectic torus, its two simple roots, and chosen unit sections on the short and long simple root lines."
+ ],
+ "nonexamples": [
+  "A split group with its root datum but no chosen generators: the root datum is determined, yet root vectors may be rescaled, so the choice is not made.",
+  "SL_1(D) for a quaternion algebra D over a field, which is an inner form and not split, so no split maximal torus with the required root group structure exists.",
+  "A split group with a system of roots Δ and a section X_α on some α in Δ that vanishes at a point of S, so it is not a unit section."
+ ],
+ "old_notion": "The root datum of a split group, taken up to isomorphism, without any choice of root generators.",
+ "leak": []
+}

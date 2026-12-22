@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_IV_01#5",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 227,
+ "term": "morphisme localement de type fini",
+ "move": "Factor a compound finiteness condition into independent local and global parts and develop each separately.",
+ "guiding_question": "Is my condition secretly two conditions, one testable locally and one about how many local pieces there are?",
+ "situation": "A geometer studies schemes over a field and wants a reliable theory of morphisms between them. Current results handle morphisms whose source is a single affine piece, where the question reduces to a statement about a ring over the base. The model example is a Picard scheme with infinitely many connected components, each component an affine variety glued to its neighbours along open immersions. Such an object has no single affine chart covering it, and its global ring is too large to control with one criterion. One wants a condition P on a morphism X → S that can be verified one chart at a time on X, that survives base change along noetherian extensions of S, and that can be tested on points valued in algebraically closed fields. The available hypothesis demands a global statement over the whole source, which forces the source to be quasi-compact and excludes objects with infinitely many pieces. What is missing is a notion P that captures only the chart-by-chart part of this requirement, so that a separate global condition can be added later to recover the stronger statement. Establish that P is inherited by open immersions, is stable under base change, and can be detected on geometric points.",
+ "forbidden_terms": [
+  "locally of finite type",
+  "localement de type fini",
+  "locally finite type",
+  "finite type",
+  "de type fini",
+  "finitely generated"
+ ],
+ "reference": "A morphism f: X → S of schemes is locally of finite type if every point x of X has an affine open neighbourhood U contained in f^{-1}(V), where V is an affine open neighbourhood of f(x) in S, such that the ring of U is a finitely generated algebra over the ring of V. Equivalently, the condition is checked at each point of X, with no assumption that finitely many such charts cover X.",
+ "examples": [
+  "Spec k[t] → Spec k, the affine line over a field k.",
+  "The open immersion Spec k[t, t^{-1}] → Spec k[t], an open subscheme that is not quasi-compact only in more general settings.",
+  "A disjoint union of countably many copies of Spec k[t] mapping to Spec k.",
+  "An étale morphism between smooth k-varieties, such as a finite covering of the affine line by itself."
+ ],
+ "nonexamples": [
+  "Spec k[x_1, x_2, ...] → Spec k, where the polynomial ring in infinitely many variables is not finitely generated over k.",
+  "Spec k(t) → Spec k, where the rational function field is not a finitely generated k-algebra."
+ ],
+ "old_notion": "morphisme de type fini (finite type): requires both quasi-compactness of the source and the chart-wise finiteness, which is strictly stronger.",
+ "leak": []
+}

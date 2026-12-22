@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XVIII_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 397,
+ "term": "schématiquement dense relativement à S",
+ "move": "Require a domain to remain schematically dense after every base change.",
+ "guiding_question": "Which strengthening of density lets computations on generic points remain valid after changing parameters?",
+ "situation": "Weil's construction of a generic law builds rational maps on a variety over a field, using open subsets on which computations at generic points remain valid. One wants to extend this construction from a field to an arbitrary base scheme S while keeping the generic-point reasoning intact. The model example is the setting of Exposé IX, where an open subset of a scheme over a field determines functions through its restriction, and this serves as the starting point. The difficulty is that such an open may behave well over the total space yet lose essential information on special fibres. The generic point of the spectrum of a discrete valuation ring is an open that misses the closed fibre entirely, so computations made there cannot be transported to every test scheme. What is needed is a notion P of an open subset of a relative scheme over S that is stable under arbitrary changes of the parameter space and that yields closure under products and intersections of the relevant domains. With such a notion one would obtain uniqueness of morphisms agreeing on the open under suitable separation hypotheses. The open in question currently lacks this stability, and the task is to identify the notion P and to show that the open satisfies it.",
+ "forbidden_terms": [
+  "schématiquement dense",
+  "schematically dense",
+  "schematic density",
+  "relatively dense",
+  "schematically",
+  "dense"
+ ],
+ "reference": "An open subset U of an S-scheme X is schematically dense relative to S if, for every morphism S' → S, the base change U ×_S S' is schematically dense in X ×_S S', that is, the map O_{X×S'} → j_*O_{U×S'} is injective. Schematic density of an open U in a scheme Y means that the restriction map from the structure sheaf of Y to the pushforward of the structure sheaf of U is injective. The condition is required for all parameter changes, not just for S itself.",
+ "examples": [
+  "U = X for any S-scheme X, since the identity open is trivially schematically dense after any base change.",
+  "G_m,S = A^1_S minus the zero section, since multiplication by the coordinate is a nonzerodivisor and stays so after any base change.",
+  "The complement in a smooth relative curve X over S of a relative effective Cartier divisor D that is flat over S, since the local equation of D is a nonzerodivisor after any base change."
+ ],
+ "nonexamples": [
+  "U = Spec K, the generic point of Spec R for a discrete valuation ring R; its base change to the residue field is empty, so it misses the closed fibre.",
+  "U = ∅ inside any nonempty S-scheme X, since the restriction map to the zero sheaf is not injective.",
+  "U = D(x) inside Spec k[x,y]/(xy) over a field k; the function y is nonzero on X but vanishes on U, so the map is not injective."
+ ],
+ "old_notion": "Schematic density of an open subset in a scheme over a fixed base, checked only for that base and without requiring the property after arbitrary changes of parameter space.",
+ "leak": []
+}

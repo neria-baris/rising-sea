@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_06#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~2",
+ "page": 152,
+ "term": "B′^u_w (sous-schéma en groupes B′^u_w associé à w ∈ W)",
+ "move": "Retain just the root directions common to the two chosen radicals.",
+ "guiding_question": "When two descriptions overlap, which coordinates remain independent?",
+ "situation": "Let G be a split reductive group over a base scheme S, with a split maximal torus T and a chosen Borel subgroup whose radical is the object of study. For each element w of the Weyl group, a representative in the normalizer of T is available, and the double coset decomposition of G on field-valued points, indexed by the Weyl group, is known to hold. For GL_n, a permutation matrix moves the strictly triangular positions around: conjugating the triangular part by a permutation produces another triangular pattern, and the overlap of two such patterns is again a smaller triangular pattern. The aim is to attach to each w a closed subgroup scheme of the radical that is flat over S, has an explicit coordinate description, and gives a piece of G that survives base change. What is missing is a notion P that selects, from the root-indexed factors, exactly those whose coordinates remain independent of the twisted translate, so that the decomposition of G into translated pieces can be proved scheme-theoretically rather than only pointwise.",
+ "forbidden_terms": [
+  "B′^u_w",
+  "B'^u_w",
+  "Bruhat cell",
+  "unipotent radical",
+  "unipotent",
+  "sous-schéma en groupes",
+  "cellule de Bruhat"
+ ],
+ "reference": "For w in the Weyl group W, let R^-_w = R^- ∩ w(R^-), and let B′^u_w be the closed subgroup U_{R^-_w} = ∏_{α∈R^-_w} U_α of the unipotent radical B′^u of B′ = B_{R^-}, the product taken over the roots in R^-_w. Equivalently, B′^u_w = B′^u ∩ int(n_w)B′^u for any representative n_w of w in N_G(T)(S).",
+ "examples": [
+  "GL_2 with w = identity: R^-_w = R^-, so B′^u_w is the whole one-dimensional radical.",
+  "GL_2 with w = the simple reflection s: R^-_w is empty, so B′^u_w is the trivial group.",
+  "GL_3 with w = s_1 (swap of indices 1 and 2): R^-_w = {-α_2, -(α_1+α_2)}, so B′^u_w is two-dimensional.",
+  "GL_3 with w = the longest element w_0: w_0(R^-) = R^+, so R^-_w is empty and B′^u_w is trivial."
+ ],
+ "nonexamples": [
+  "GL_3 with w = s_1, taking the full radical of B′: this is three-dimensional, because the factor for -α_1 is removed by w and must be omitted.",
+  "GL_3 with w = s_1, taking the root group for α_1 alone: it lies in w(R^-) but not in R^-, so it is not inside the radical at all."
+ ],
+ "old_notion": "The double coset decomposition of G(k) indexed by W on field-valued points, which determines no representing subgroup scheme and no explicit coordinates.",
+ "leak": []
+}

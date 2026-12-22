@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_12#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~3",
+ "page": 197,
+ "term": "raffinement de système projectif (\"Q raffine P\")",
+ "move": "Extend the indexing system while retaining the previous data and the property being tracked.",
+ "guiding_question": "How can a construction be enlarged to meet new tests while retaining evidence of a distinction?",
+ "situation": "We work with families of sections of a sheaf F over the open neighborhoods of a point, indexed by a directed set of neighborhoods, and we pass to the colimit over the family. Adding smaller neighborhoods to a directed family of neighborhoods of a point induces maps between the colimits of sections, and this is the model case we have in mind. Our goal is to build a point that distinguishes two given sections by extending the family while keeping their distinction intact. Our current construction pulls a finite cover back along a representative of a neighborhood, and the sheaf condition gives an injection of sections into a product. Filtered colimits preserve finite products, so the cover data survives passing to the limit. However, an arbitrary further enlargement may identify the two sections, so the extension can collapse the distinction we need. What is missing is a notion P that tells us when an extended family carries the old family along with it, so that the induced maps are compatible and the distinction is preserved under enlargement. We want to know which pieces of data still separate the sections after we enlarge the family to meet new finite-cover tests.",
+ "forbidden_terms": [
+  "refinement",
+  "refines",
+  "raffinement",
+  "raffine",
+  "projective system",
+  "système projectif",
+  "restriction"
+ ],
+ "reference": "Given a family P indexed by a set I and a family Q indexed by a set J, Q refines P when I is a subset of J carrying the induced order and P is the restriction of Q to I, so that P_i = Q_i with the corresponding transition maps for every i in I. In that case Q induces morphisms from the colimits of sections of P to the corresponding colimits of sections of Q.",
+ "examples": [
+  "Q indexed by N with Q_n = Z/n and reduction maps, and P the family obtained by keeping only the even indices.",
+  "Q indexed by the open neighborhoods of x ordered by reverse inclusion, and P indexed by a countable decreasing neighborhood basis chosen from that index set.",
+  "Any family Q indexed by J, with I = J and P equal to Q.",
+  "Q indexed by N with the usual order, and P indexed by the odd naturals with the transition maps of Q."
+ ],
+ "nonexamples": [
+  "P indexed by N with the divisibility order and Q indexed by N with the usual order: the index set is a subset but the order is not the induced one.",
+  "P indexed by {0,1,2} with the same index values as Q but with different transition maps: the indices agree but P is not the restriction of Q.",
+  "P indexed by the integers and Q indexed by the naturals: the index set of P is not contained in that of Q."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XVII_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVII~1",
+ "page": 348,
+ "term": "groupe algébrique unipotent (sur un corps algébriquement clos)",
+ "move": "Generate a class of algebraic groups by successive extensions of subgroups of the additive group.",
+ "guiding_question": "Which composition factors capture the additive character of a group across both characteristics?",
+ "situation": "We study affine algebraic groups over an algebraically closed field k and seek a class of groups that admits structure theorems and a criterion for linear representability. The model case is the additive line, the group of k-points of the line under addition. In characteristic zero this model is comparatively simple, but in positive characteristic it also contains finite additive subgroups, such as the prime field inside k, and nonreduced infinitesimal subgroups, such as the kernel of the Frobenius map on the additive line. Any candidate class must contain all of these, and it must be closed under assembling larger groups from smaller ones. Subgroups of the additive line alone do not suffice, because they omit the nonreduced groups and the noncommutative examples we need. What is missing is a notion P that is inherited by subgroups, that is built up from simple pieces, and that captures the additive character of a group in every characteristic. We want to identify the notion P and to verify that each group in the list above has it.",
+ "forbidden_terms": [
+  "unipotent",
+  "unipotente",
+  "groupe algébrique unipotent",
+  "unipotent group",
+  "composition series",
+  "suite de composition",
+  "G_a",
+  "composition factors"
+ ],
+ "reference": "An algebraic group G over an algebraically closed field k is unipotent if it admits a composition series 1 = G_0 ⊂ G_1 ⊂ ... ⊂ G_n = G by closed subgroups such that each successive quotient G_{i+1}/G_i is isomorphic to a closed algebraic subgroup of the additive group G_a over k. Equivalently, every successive quotient embeds in the additive line.",
+ "examples": [
+  "G_a, the additive group of the line over k, which is its own model",
+  "alpha_p = ker(F: G_a -> G_a) in characteristic p, a nonreduced infinitesimal group",
+  "Z/pZ over k in characteristic p, a finite constant group embedded in G_a via the prime field",
+  "U_3(k), the upper unitriangular 3x3 matrices, a noncommutative example"
+ ],
+ "nonexamples": [
+  "G_m, the multiplicative group of k, whose subgroups are not additive",
+  "mu_p = ker(x -> x^p - 1 on G_m) in characteristic p, a multiplicative infinitesimal group",
+  "Z/2Z over a field of characteristic zero, a finite group with no nontrivial embedding in G_a"
+ ],
+ "old_notion": "Closed subgroups of the additive group G_a over k, which is too restrictive because it excludes nonreduced and noncommutative groups.",
+ "leak": []
+}

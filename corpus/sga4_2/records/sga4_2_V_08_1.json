@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_08#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 61,
+ "term": "D-topos",
+ "move": "Organize structured categories into a compatible indexed family.",
+ "guiding_question": "How can a theory of one space be made compatible with an indexed family?",
+ "situation": "Étale cohomology of a single space is computed from one topos attached to it, and simplicial or bisimplicial topoi give concrete models for the cohomological descent one wants to treat. The target is an indexed family of étale sites arising in cohomological descent, where each index carries its own site and each arrow between indices relates two sites through a transition adjunction. The obstacle is that one topos over one space cannot describe such a family. The pieces are present, but nothing records how the topoi at different indices are linked. Pulling back and pushing forward along the index arrows should respect the local structure at each index, and a result of the form Proposition 1.2.15 should then induce a morphism between section topoi when the indexing category is small. What is needed is a notion P that packages a family of such sites over an indexing category, together with transition data for every arrow, so that the family behaves as one object. The question is how a theory built for one space can be made compatible with an indexed family of spaces, and which data over the indexing category must be imposed for the descent argument to go through.",
+ "forbidden_terms": [
+  "D-topos",
+  "𝐷-topos",
+  "bifibrée en topos",
+  "bifibered topos",
+  "fibrewise topos",
+  "fibrant functor",
+  "cofibrant functor"
+ ],
+ "reference": "Let D be a category and let E → D be a fibrant and cofibrant functor. E is a D-topos if every fibre E_i is a topos and, for each morphism m: i → j in D, there is a morphism of topoi between E_j and E_i whose direct image functor is m_* and whose inverse image functor is m^*.",
+ "examples": [
+  "The constant family D × Sh(X) → D for a fixed topos Sh(X), with identity transition morphisms.",
+  "Sheaf topoi Sh(U) over a poset D of open subsets U ⊆ V, with the geometric morphisms induced by open immersions.",
+  "Sheaf topoi Sh(X_i) over a diagram of spaces, with pullback and pushforward along the continuous maps X_i → X_j.",
+  "Presheaf topoi Set^{C_i} over a diagram of small categories, with transitions given by restriction along the functors C_i → C_j."
+ ],
+ "nonexamples": [
+  "A family indexed by D whose fibres are categories of finite sets, which carry no topos structure.",
+  "A family of sheaf topoi whose transition functors are cocontinuous but have no left exact left adjoint, so no inverse image exists.",
+  "A family of topoi in which transitions are given only as functors between fibres, with no morphism of topoi for each arrow of D."
+ ],
+ "old_notion": "A single topos attached to one space, with no indexing family of topoi and no transition morphisms.",
+ "leak": []
+}

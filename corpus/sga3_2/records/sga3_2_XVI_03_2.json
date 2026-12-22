@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XVI_03#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVI",
+ "page": 341,
+ "term": "groupe semi-simple (S-préschéma en groupes)",
+ "move": "Strengthen the stable fibre class by requiring its central part to have dimension zero, enabling a stronger local classification result.",
+ "guiding_question": "When a more rigid fibre class controls an obstruction to affineness, can its defining finite-dimensional invariant force the stronger relative property nearby?",
+ "situation": "Let S be a base scheme and G a group prescheme over S whose fibres over points of S are linear algebraic groups of a known kind. Over a field, a classical model is SL_n, which has no nontrivial connected solvable normal subgroup and a finite centre, and this rigidity lets one recover its structure from little data. Over a family, one wants to know whether the same rigidity propagates: if one fibre G_s has a certain property, does G have that property over a neighbourhood of s? A natural strategy is to show that the centre of G is controlled over the whole base, so that the fibres near s cannot carry the extra pieces that would spoil the structure theorem. What is missing is a precise formulation of a notion P for the family G over S that is stable under specialisation, is checkable fibre by fibre, and yields a usable structure theorem. The task is to identify the correct notion P for group preschemes over S and to prove that P holds at one point implies P on a neighbourhood.",
+ "forbidden_terms": [
+  "semi-simple",
+  "semisimple",
+  "groupe semi-simple",
+  "semi-simple group",
+  "semi-simplicity",
+  "reductive"
+ ],
+ "reference": "A group prescheme G over a base scheme S is semi-simple if G is smooth and affine over S and every geometric fibre of G over S is a semi-simple group, meaning a connected linear group with trivial radical and finite centre. Equivalently, the fibres are connected, reductive, and have finite centre.",
+ "examples": [
+  "SL_n over any base scheme S, with fibres SL_n over each point",
+  "PGL_n over Z, whose fibres are adjoint semisimple groups",
+  "Sp_{2g} over a field, a split simply connected semisimple group",
+  "SO(2m+1) for a nondegenerate quadratic form over a field, a connected semisimple group of type B_m"
+ ],
+ "nonexamples": [
+  "G_m over S, smooth and affine but a torus whose centre is the whole group",
+  "GL_n over S, smooth and affine with fibres having a central G_m",
+  "an abelian scheme over S, smooth but with fibres that are not affine"
+ ],
+ "old_notion": "Reductive group prescheme: smooth affine with reductive fibres, which allows a central torus in each fibre.",
+ "leak": []
+}

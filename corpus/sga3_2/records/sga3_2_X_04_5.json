@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_X_04#5",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 89,
+ "term": "groupe fondamental de S en ξ relativement à S′ → S",
+ "move": "Represent a family of classification problems by one universal symmetry object.",
+ "guiding_question": "Can one universal object encode all actions compatible with given gluing data?",
+ "situation": "Fix a morphism of schemes S′ → S together with a point ξ of S′ lying over a point of S. For each group G, one studies G-torsors over S that become trivial after pullback to S′, equipped with a trivialization compatible with ξ. Classifying such objects separately for every structural group G repeats the same combinatorics of gluing data on the double and triple overlaps S′ ×_S S′ and S′ ×_S S′ ×_S S′. The connected components of these overlaps seem to supply generators and relations for something uniform. In the model case of a connected covering space, pointed covers are controlled by homomorphisms out of a canonical group attached to that space. The aim is to build one object that encodes all actions of this kind compatible with the given gluing data, so that the classification for each G becomes a matter of maps from this object into G. What is missing is a notion P: an object attached to S′ → S and ξ, whose structure is determined by the overlaps and which carries the whole classification uniformly in G. Without P, each structural group must be handled by hand, and the link between trivialized descent data and homomorphisms has no single source. Can such an object be defined so that its maps into any group recover the classes exactly?",
+ "forbidden_terms": [
+  "fundamental group",
+  "groupe fondamental",
+  "fundamental",
+  "π1",
+  "representable",
+  "représentable",
+  "representing group"
+ ],
+ "reference": "Let S′ → S be a morphism with a point ξ of S′ over S. For each group G, let π1(S′/S, ξ; G) be the set of isomorphism classes of G-torsors on S trivialized on S′ compatibly with ξ. The fundamental group π1(S′/S, ξ) is the group, when it exists, that represents this functor, so that π1(S′/S, ξ; G) is naturally isomorphic to Hom_gr(π1(S′/S, ξ), G) for every group G.",
+ "examples": [
+  "S′ = S (identity cover): every torsor trivial on S′ is already trivial on S, so the object is the trivial group.",
+  "S = Spec k and S′ = Spec L for a finite Galois extension L/k with group Γ: the object is Γ.",
+  "S connected and S′ → S a finite étale Galois cover with group Γ, with ξ over S: the object is Γ.",
+  "S = Spec k and S′ = Spec of a separable closure of k, with ξ a geometric point: the object is the absolute Galois group of k."
+ ],
+ "nonexamples": [
+  "The set of isomorphism classes of G-torsors over S with no trivialization over S′: a set attached to each G, not a group mapping into G.",
+  "The set of connected components of S′ ×_S S′: informative about the overlaps, but a set with no group structure.",
+  "The ring of global functions on S′ over S: a commutative ring, not an object whose maps into G classify trivialized torsors."
+ ],
+ "old_notion": "Separate classification of G-torsors trivialized on S′ for each structural group G, with no single object controlling all of them.",
+ "leak": []
+}

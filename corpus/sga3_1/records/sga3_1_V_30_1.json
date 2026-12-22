@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_30#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 495,
+ "term": "condition (F) (foncteur vérifiant la condition (F))",
+ "move": "Axiomatize the descent property used in a construction.",
+ "guiding_question": "Which descent property is actually used to transfer a construction to a broader setting?",
+ "situation": "Consider set-valued functors defined on the opposite category of schemes over a fixed base. The well-understood case is a functor represented by a scheme, where a construction that uses finitely many copies of a fixed infinitesimal object can be transported without ambiguity. We want to carry out a p-power construction, currently available only for group schemes, for a broader class of group functors that need not be representable. The obstacle is that an arbitrary such functor does not behave well with respect to a particular finite configuration of copies. Maps from that natural finite configuration into the functor are not guaranteed to exist uniquely, so the construction does not obviously descend to the functor. What is missing is a notion P: a property of a set-valued functor that guarantees the relevant maps from the configuration are determined by the copies themselves, so the construction becomes well defined for every functor with P. Showing that P suffices, and identifying which functors have it, would let the p-power construction apply to the broader group functors. The question is which property of the functor is actually used when the construction is transferred.",
+ "forbidden_terms": [
+  "condition (F)",
+  "condition F",
+  "(F)",
+  "F-condition",
+  "exact",
+  "equalizer",
+  "descent",
+  "symmetric"
+ ],
+ "reference": "A functor X from the opposite category of S-schemes to sets satisfies (F) if (a) X sends finite direct sums of S-schemes to direct products, and (b) for every S-scheme T the sequence X(T × Σ_p I_S) → X(T × I_S^p) ⇉ X(T × I_S^p × S^p), with the maps induced by the projection π and multiplication µ, is exact, meaning the first map identifies its source with the equalizer of the two maps.",
+ "examples": [
+  "The functor T ↦ O(T) of global functions, the additive group G_a, represented by the affine line.",
+  "The functor T ↦ G(T) of points of any affine group scheme G over S.",
+  "The functor T ↦ O(T)^× of unit global functions, the multiplicative group G_m.",
+  "The functor T ↦ Hom_S(T, Y) of points of any S-scheme Y, which is representable."
+ ],
+ "nonexamples": [
+  "The constant functor with value a two-element set: it fails the requirement that finite direct sums go to direct products.",
+  "The functor T ↦ π_0(T) of connected components: disjoint unions go to disjoint unions, not to products, so the direct-sum requirement fails.",
+  "A functor that is not separated along the copies of the infinitesimal object, so the two maps into the copies do not determine the first map."
+ ],
+ "old_notion": "Representability by a scheme: stronger, since representable functors satisfy it but not every functor with it is representable.",
+ "leak": []
+}

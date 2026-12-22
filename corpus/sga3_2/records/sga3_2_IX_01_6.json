@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_IX_01#6",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 33,
+ "term": "type d'un groupe diagonalisable",
+ "move": "Extract from a presentation the discrete datum that is independent of the choices and of extension of scalars, and name its isomorphism class.",
+ "guiding_question": "What discrete datum in my presentation survives every change of presentation and of ground ring, so that I can use it as the name of the object?",
+ "situation": "We study commutative affine algebraic groups over a field k that become products of copies of the multiplicative group G_m and finite cyclic groups of roots of unity after a suitable extension of scalars. The model case is G_m^r × μ_n, with r ≥ 0 and n ≥ 1. Each such group admits a presentation built from a finitely generated abelian group M, but the presentation depends on a choice of isomorphism, and different choices give different descriptions. The dimension of the group detects only the free rank of M and is blind to its finite part, so dimension alone cannot separate G_m × μ_2 from G_m. We want to attach to each such group a discrete invariant, a notion P, that keeps the finite part of M, does not depend on the presentation chosen, and does not change when the ground field is enlarged. Such an invariant would make the notion P at a point of an arbitrary group of this kind well defined, since any splitting after extension would give the same answer. What is missing is an object that is determined by the group up to isomorphism, is compatible with base change, and records the finite data. Identify which such object to use as the name of the notion P, and verify it on the model case.",
+ "forbidden_terms": [
+  "type",
+  "diagonalisable",
+  "diagonalizable",
+  "groupe diagonalisable",
+  "type du groupe diagonalisable",
+  "character group",
+  "D_k(M)"
+ ],
+ "reference": "A diagonalisable group over a field k is a group G isomorphic to D_k(M) for some finitely generated abelian group M, where D_k(M) denotes the group scheme whose character group is M. The type of G is the isomorphism class of the abstract abelian group M, which is independent of the chosen presentation and is invariant under extension of the base field.",
+ "examples": [
+  "G_m^r (r ≥ 0): its type is Z^r.",
+  "μ_n: its type is Z/nZ.",
+  "G_m × μ_n: its type is Z ⊕ Z/nZ.",
+  "The trivial group: its type is the zero group."
+ ],
+ "nonexamples": [
+  "G_a, the additive group: not of multiplicative type, so it has no type.",
+  "α_p in characteristic p: an infinitesimal group that is not diagonalisable, so it has no type.",
+  "SO(2) over R: becomes G_m after extending to C, but is not diagonalisable over R, so it has no type over R."
+ ],
+ "old_notion": "The dimension of the group, which records only the rank of M and forgets its finite part.",
+ "leak": []
+}

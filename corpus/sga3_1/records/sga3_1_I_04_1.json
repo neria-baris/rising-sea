@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_04#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 35,
+ "term": "V(F) et W(F) (foncteurs associés à un OS-module)",
+ "move": "Convert a module into its functor of parameterized sections or linear functionals.",
+ "guiding_question": "How can a module be observed uniformly over all base changes?",
+ "situation": "Let S be a scheme and let F be a sheaf of modules on S. For a finite free module, the geometry is well understood: its behaviour under any change of base is controlled by its rank and a fixed basis, and the resulting objects recover the familiar vector bundles. The difficulty is that F lives over the single base S, while the constructions one wants must be evaluated on arbitrary schemes S' over S, where F has to be transported along each change of base. One would like a notion P that assigns to F a well-behaved object over every such S', so that the assignment varies functorially with S' and commutes with base change. Existing approaches either require F to be locally free, which excludes torsion and other non-free coherent sheaves, or lose compatibility with base change once one restricts to affine test schemes. What is missing is a uniform observation of F that survives every change of base without extra hypotheses on F. Establishing that such a P exists and behaves well under base change would let one control the constructions in the later sections.",
+ "forbidden_terms": [
+  "V(F)",
+  "W(F)",
+  "V(F) et W(F)",
+  "foncteurs associés",
+  "associated functors",
+  "module-valued functor",
+  "global sections functor"
+ ],
+ "reference": "For an O_S-module F, V(F) is the contravariant functor on (Sch)/S sending S' to Hom_{O_S'}(F tensor O_S', O_S'). W(F) is the contravariant functor on (Sch)/S sending S' to Gamma(S', F tensor O_S'), and both carry natural O_S-module structures.",
+ "examples": [
+  "O_S itself: V(O_S)(S') and W(O_S)(S') are both the ring of global sections of O_S' over S'.",
+  "A free module O_S^n of rank n, where both functors are free of rank n after evaluation on each S'.",
+  "A rank-2 locally free sheaf on a smooth curve, to which both functors apply after every base change.",
+  "A torsion coherent sheaf such as a skyscraper sheaf at a closed point of a Dedekind scheme."
+ ],
+ "nonexamples": [
+  "The constant sheaf Z_S, an abelian sheaf with no natural O_S-module structure.",
+  "The sheaf of nonzero sections of O_S, a set-valued sheaf not closed under addition."
+ ],
+ "old_notion": "Evaluating F only on the base S itself, with no compatibility under change of base.",
+ "leak": []
+}

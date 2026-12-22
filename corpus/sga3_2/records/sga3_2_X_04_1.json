@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_X_04#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 87,
+ "term": "fibré principal galoisien de groupe G",
+ "move": "Extend a classification problem by dropping a finiteness constraint while retaining local triviality.",
+ "guiding_question": "Which part of a finite theory survives when the symmetry group is infinite?",
+ "situation": "Over a base scheme S, the classical theory of finite covers is well understood. A finite cover whose symmetry group is finite is a basic model case, and that symmetry group controls how the cover can be trivialized locally. The open problem is to extend this picture to covers whose symmetry group is an arbitrary ordinary group, possibly infinite, such as the integers or the rationals with the discrete topology. One wants to know which features of the finite theory survive when the group is no longer finite: whether a space over S carrying an action of such a group can still be described in the same way, and which local properties it keeps. To do this one must introduce a notion P that captures the spaces over S carrying an action of a fixed ordinary group in the finite-case manner, and then prove that these spaces behave well over S. What is missing is a framework in which the infinite case can be stated and handled uniformly, so that the finite classification appears as a special case. The guiding question is: which part of a finite theory survives when the symmetry group is infinite?",
+ "forbidden_terms": [
+  "principal bundle",
+  "torsor",
+  "fibré principal",
+  "galoisien",
+  "Galois",
+  "structural group",
+  "constant group",
+  "homogeneous"
+ ],
+ "reference": "A principal homogeneous bundle P over a scheme S, in the fppf sense with P a scheme, whose structural group is the constant S-group G_S attached to an ordinary group G, not necessarily finite. Equivalently, P is a scheme with a free and transitive action of G_S on its fibres, which becomes isomorphic to G_S × S after an fppf base change of S.",
+ "examples": [
+  "The trivial bundle G_S × S → S itself, for any ordinary group G.",
+  "For G = Z: the disjoint union of copies of S indexed by Z, with Z acting by shifting indices.",
+  "For G = Q with the discrete topology: the disjoint union over Q of copies of S, with Q acting by translation.",
+  "A finite étale cover of S with a free transitive action of a finite group G."
+ ],
+ "nonexamples": [
+  "A torsor under μ_n over a base where μ_n is not a constant group scheme, such as the roots of unity over a field that lacks them.",
+  "A torsor under the profinite group Ẑ, which is not an ordinary group.",
+  "A G-torsor for a finite group G whose total space is an algebraic space that is not a scheme."
+ ],
+ "old_notion": "Finite Galois covering: a finite étale cover with a free transitive action of a finite constant group.",
+ "leak": []
+}

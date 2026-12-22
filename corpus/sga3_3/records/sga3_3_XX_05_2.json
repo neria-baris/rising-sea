@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XX_05#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 64,
+ "term": "morphisme f : Ω → H (extension to the big cell)",
+ "move": "Assemble compatible factor maps on a dense region and extend them.",
+ "guiding_question": "When can maps on elementary factors extend from a dense cell to the whole object?",
+ "situation": "Let G be a split reductive group of rank one with maximal torus T and opposite root subgroups U_{−α} and U_α. The product of one element from each of these three subgroups, taken in that order, gives an open dense subset of G, and every element of that subset is produced by exactly one such triple. Separately, one has algebraic maps defined on U_{−α}, on T, and on U_α, each taking values in a target group. The goal is to assemble these three maps into a single algebraic map defined on the whole of G that respects the group law. In the model case, the three factors are copies of one-dimensional groups, and every element of the open piece is determined by its three components. The difficulty is that the three independent maps need not satisfy the commutation and multiplication relations of G, so a naive combination can fail to be compatible with products. One seeks a notion 'P' that governs when such data can be combined and extended from the dense piece to all of G. Without P, one cannot conclude that the combined map is well behaved on the full group.",
+ "forbidden_terms": [
+  "morphisme",
+  "morphism",
+  "homomorphism",
+  "factorization",
+  "f(y t x)",
+  "product formula"
+ ],
+ "reference": "Let G be a split reductive group of rank one with maximal torus T, root subgroups U_{−α} and U_α, and big cell Ω = {y t x : y ∈ U_{−α}, t ∈ T, x ∈ U_α}, on which the decomposition is unique. Given morphisms f_{−α}: U_{−α} → H, f_T: T → H and f_α: U_α → H into a group H, the morphism f: Ω → H is defined by f(y t x) = f_{−α}(y) f_T(t) f_α(x).",
+ "examples": [
+  "G = SL2, H = SL2, with f_{−α}, f_T, f_α the identity inclusions: f is the identity on the big cell.",
+  "G = SL2, H = GL2, f_{±α} trivial, f_T(diag(t, t^{-1})) = diag(t, t^{-1}): f(y t x) = diag(t, t^{-1}).",
+  "G = SL2, H = PGL2, each factor map equal to the composite of the inclusion with the quotient map to PGL2.",
+  "G = SL2, H = GL2, f_{−α}, f_α the inclusions of the unipotent subgroups and f_T the inclusion of the torus: f is the inclusion of the big cell into GL2."
+ ],
+ "nonexamples": [
+  "Ω → H sending y t x to f_α(x) f_T(t) f_{−α}(y), which reverses the factor order and so differs from the defined map unless the factors commute.",
+  "Ω → H sending y t x to f_T(t) where f_T is only a set-theoretic map and not a morphism of varieties."
+ ],
+ "old_notion": "",
+ "leak": []
+}

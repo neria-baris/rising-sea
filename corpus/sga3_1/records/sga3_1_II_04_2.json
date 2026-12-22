@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_II_04#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 84,
+ "term": "structure de OS-module sur T'_{Y/S}(M) et Lie'(Y/S, M)",
+ "move": "Track separately the algebraic actions transported through a functor.",
+ "guiding_question": "When does a natural additive comparison preserve the specified scalar action?",
+ "situation": "Let S be a base and let Y be an S-object with a group law. For a coefficient module M, one studies two functors built from Y and M: one measures infinitesimal deformations of maps into Y, the other is a Lie-type object attached to the fibres of Y. Each functor is natural in M, and each carries an additive structure that is clear from the construction. In the simplest case, where Y is the vector group of a finite free module F, extending scalars to dual numbers gives F plus eps F, and multiplication on F and on the probe define the same scalar action. The question is whether this agreement persists for a general Y. We want a comparison, natural in M, between the scalar action coming from Y and the scalar action obtained by varying the coefficient module, and we want this comparison to be compatible with module maps. What is missing is a notion P that tells us when a natural additive comparison also respects the scalar action on both sides. Without P, the additive identities of the two functors do not yield identities of their scalar actions, so the expected Hom comparison at a module map cannot be stated. A notion P would let us verify compatibility by checking one scalar action rather than all of them.",
+ "forbidden_terms": [
+  "OS-module",
+  "O_S-module",
+  "T'_{Y/S}(M)",
+  "Lie'(Y/S, M)",
+  "T_{Y/S}(M)",
+  "Lie(Y/S, M)",
+  "structure déduite",
+  "induced structure"
+ ],
+ "reference": "When Y is an O_S-module, the functors T_{Y/S}(M) and Lie(Y/S,M) of a coefficient module M are equipped with an O_S-module structure induced from that of Y, and with this structure they are written T'_{Y/S}(M) and Lie'(Y/S,M). Thus both functors take values in O_S-modules, with the scalar action determined by the given action on Y.",
+ "examples": [
+  "Y = V(F), the vector group of a finite locally free O_S-module F, with M any O_S-module.",
+  "Y = G_a,S, the additive group scheme over the base S, which is an O_S-module.",
+  "Y = the zero O_S-module over S, with M arbitrary.",
+  "Y = V(F) for F locally free of rank 2 over a field k, regarded as an object over k."
+ ],
+ "nonexamples": [
+  "Y = G_m,S, the multiplicative group, whose group law is not additive and so admits no compatible scalar action.",
+  "Y = a formal group whose law is nonlinear in its coordinates, so no O_S-linear scalar action is defined.",
+  "Y = an S-scheme with a group law but no scalar action compatible with its additive structure."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XI_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XI",
+ "page": 108,
+ "term": "foncteur formellement lisse (resp. formellement non ramifié, resp. formellement étale) sur S",
+ "move": "Promote a test property that only involves maps into the object to be its definition, so that it applies to objects not yet known to exist.",
+ "guiding_question": "Which characterization of my property uses only how test objects map into the thing, so that I can verify it before the thing is constructed?",
+ "situation": "We study group-valued functors over an arbitrary base scheme S: transporters between two closed subgroups, centralizers, normalizers, and the functor classifying subgroups of multiplicative type. None of these is yet known to be a scheme. The standard tests for geometric regularity, namely flatness with regular geometric fibres, vanishing of differentials, and local rings at points, all presuppose a scheme that has already been constructed. Over a field, the model case is a variety whose local rings at rational points are power series rings, so its tangent spaces have the expected dimension everywhere. We want a notion P of this kind that can be checked directly on the functors, before representability is known. With such a notion we could apply the infinitesimal conjugacy and rigidity theorems for multiplicative groups to prove P for transporters and normalizers. At present we have no characterization of P that refers only to how test objects map into the functor. Earlier results of this type assumed noetherian hypotheses that the base does not satisfy. We need a version of P, stated purely through maps of points, that holds in the model case and that separates the three variants of the notion.",
+ "forbidden_terms": [
+  "formally smooth",
+  "formally unramified",
+  "formally étale",
+  "formellement lisse",
+  "formellement non ramifié",
+  "formellement étale",
+  "smooth",
+  "étale"
+ ],
+ "reference": "A functor F on (Sch)°/S is formally smooth if, for every affine S-scheme S' and every closed subscheme S0 of S' defined by a nilpotent ideal J, the restriction map F(S') → F(S0) is surjective. It is formally unramified if this map is always injective, and formally étale if it is always bijective. A scheme X over S has one of these properties when its functor of points does.",
+ "examples": [
+  "The affine line A^1_S over S is formally smooth, since its functor of points is formally smooth.",
+  "The multiplicative group G_m,S = Spec S[t, t^{-1}] over S is formally smooth.",
+  "Spec L for a finite separable field extension L of k, viewed as a k-scheme, is formally étale.",
+  "The spectrum of a field k, viewed as a k-scheme, is formally étale."
+ ],
+ "nonexamples": [
+  "Spec k[t]/(t^2) over a field k is not formally smooth: take S' = Spec k[t]/(t^4) with J = (t^2), and the class of t in S0 has no square-zero lift.",
+  "Spec k[t]/(t^2) over a field k is not formally unramified: take S' = Spec k[ε]/(ε^2) with J = (ε), where the points bε with b in k are all sent to 0.",
+  "Over a field of characteristic 2 containing a square root r of a, the purely inseparable extension Spec k[x]/(x^2 - a) is not formally unramified: the points r and r + ε over k[ε]/(ε^2) have the same image."
+ ],
+ "old_notion": "Smoothness, unramifiedness and étaleness of schemes defined via flatness, regular geometric fibres and differentials, which requires an already constructed noetherian scheme.",
+ "leak": []
+}

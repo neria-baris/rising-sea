@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_24#3",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 190,
+ "term": "P-morphisme",
+ "move": "Combine a fibrewise property with a stability condition on a map.",
+ "guiding_question": "How can a fibrewise property be made stable for an entire map?",
+ "situation": "Over locally noetherian preschemes, one wants a way to say that a map between them is uniformly well behaved: every point of the target should see a good local picture on the source, and this picture should persist as the target varies. The basic example is a regular morphism, whose local algebra over each point of the base is a regular local ring. The goal is to build a notion P that transfers such a condition from a single point of the base to the whole map, and to prove that it is stable under base change, composition, and restriction to opens of the target. What is missing is a single definition that captures this uniform behaviour. Absolute tests on the local rings of the source cannot see how the base varies, and they cannot detect whether the map spreads its local structure evenly across its domain. One needs a relative criterion that compares the source over each point of the base with a canonical reference, and that remains meaningful after localization on the target. Find the definition that resolves this problem.",
+ "forbidden_terms": [
+  "P-morphism",
+  "P-morphisme",
+  "flat",
+  "flatness",
+  "fibrewise",
+  "fibres",
+  "fibre"
+ ],
+ "reference": "A morphism f: X → Y of locally noetherian preschemes is a P-morphism if f is flat and, for every point y of Y, the fibre f^{-1}(y) over the residue field k(y) has the property P. Here P is a property of preschemes over a field, and the definition requires both flatness of f and the fibrewise condition at every point of Y.",
+ "examples": [
+  "The identity morphism of a locally noetherian prescheme, whose fibres are points with the property P when P holds for fields.",
+  "The projection A^n_S → S for a locally noetherian S, which is flat with fibres affine spaces over k(y), each having P when P is geometric regularity.",
+  "An open immersion U → X, which is flat and whose nonempty fibres are spectra of fields, so they have P.",
+  "Spec K → Spec k for a finite separable field extension K/k, which is flat and whose fibres are spectra of finite separable extensions of k."
+ ],
+ "nonexamples": [
+  "The closed immersion Spec k → Spec k[x] at x = 0, whose fibre over the point is regular but which is not flat.",
+  "The map Spec k[x,y]/(y^2 − x^3) → Spec k, which is flat but whose fibre is a cuspidal curve and so fails geometric regularity.",
+  "The map Spec k[x,y]/(xy) → Spec k[t], with t mapping to x + y, which fails flatness at the origin and whose fibre over t = 0 is a nodal curve."
+ ],
+ "old_notion": "",
+ "leak": []
+}

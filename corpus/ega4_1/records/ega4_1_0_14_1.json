@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_14#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~3",
+ "page": 108,
+ "term": "A-algèbre de Cohen",
+ "move": "Specialise a general existence-uniqueness-lifting theorem to the simplest possible fibre and name the resulting objects by their defining properties.",
+ "guiding_question": "Which objects are the canonical thickenings of a given special fibre over my base, and can I characterise them by properties that force existence, uniqueness and lifting?",
+ "situation": "Let A be a noetherian local ring with residue field k. Some objects over A are well understood: the ring of Witt vectors over Z_p for a perfect field, the p-adic completion of a localised polynomial ring over Z_p, and the base A itself when A is a field. In each case a single algebra over A has a prescribed special fibre. One would like a relative theory: for an extension K of k of a suitable kind, a canonical object over A with fibre K, unique up to isomorphism, through which maps into quotients of local rings lift. Absolute constructions over the prime ring do not supply this over an arbitrary base. When the residue field is imperfect, there is no canonical lift built from chosen representatives, so the object must be characterised by properties rather than by construction. The goal is to isolate a notion P of A-algebra that forces existence, uniqueness, and lifting, and to check that P holds for the extensions one cares about. What is missing is a choice of properties that is neither too weak to give uniqueness nor too strong to include the examples above.",
+ "forbidden_terms": [
+  "Cohen algebra",
+  "A-Cohen algebra",
+  "algèbre de Cohen",
+  "Cohen",
+  "separable",
+  "complete flat"
+ ],
+ "reference": "Let A be a noetherian local ring with residue field k. A local A-algebra B is an A-Cohen algebra if B is complete for the adic topology of its maximal ideal, B is flat over A, and B ⊗_A k is a field which is a separable extension of k.",
+ "examples": [
+  "Z_p as an A-algebra with A = Z_p: complete, flat, with closed fibre F_p, which is separable over F_p.",
+  "W(k) as an A-algebra with A = Z_p, for a perfect field k: complete, flat, with closed fibre k.",
+  "The p-adic completion of Z_p[t] localised at the prime (p), over A = Z_p: complete, flat, with closed fibre F_p(t).",
+  "A separable field extension K of k, viewed as an A-algebra when A = k: complete, flat, with closed fibre K."
+ ],
+ "nonexamples": [
+  "Z_p[t] localised at (p), without completion, over A = Z_p: flat with closed fibre F_p(t), but not complete.",
+  "Z_p[[t]] over A = Z_p: complete and flat, but the closed fibre F_p[[t]] is not a field.",
+  "F_p(t) over A = F_p(t^p): a complete flat field, but the extension is purely inseparable of degree p."
+ ],
+ "old_notion": "",
+ "leak": []
+}

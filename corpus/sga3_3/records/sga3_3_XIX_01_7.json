@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XIX_01#7",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 9,
+ "term": "racines de G par rapport à T",
+ "move": "Name the nontrivial weights in a symmetry representation.",
+ "guiding_question": "What nontrivial weights reveal how a symmetry acts on local directions?",
+ "situation": "A connected reductive group G over an algebraically closed field acts on its own Lie algebra g by conjugation. Fix a maximal split torus T inside G. The model case is GL_n with its diagonal torus: when the torus conjugates the off-diagonal matrix units, each one is scaled by a single scalar function of the torus element, so these units pick out distinct directions in g along which T moves differently. One wants a notion P that attaches to G and T a finite, canonical set of objects, one for each independent direction of this motion, so that dimension counts in the reductive case can be read off from it. Known results describe g as a whole, and they treat T's action on g only as a single linear representation. What is missing is a notion P that separates the directions by how T scales them, and that sets aside the directions on which T acts trivially, so that the resulting data depends only on G and T and not on a choice of basis.",
+ "forbidden_terms": [
+  "racines",
+  "racine",
+  "roots",
+  "root",
+  "weight",
+  "character"
+ ],
+ "reference": "Let G be a connected reductive group with Lie algebra g, and let T be a maximal torus of G acting on g by the adjoint action. The roots of G relative to T are the nontrivial characters α of T for which the weight space g_α = {X in g : Ad(t)X = α(t)X for all t in T} is nonzero. Equivalently, they are the nonzero characters of T occurring in the decomposition of g under the adjoint action of T.",
+ "examples": [
+  "GL_2 with diagonal torus: the roots are the characters t1/t2 and t2/t1, occurring on the off-diagonal matrix units.",
+  "SL_2 with diagonal torus: the roots are the characters t^2 and t^(-2), occurring on the two off-diagonal directions of sl_2.",
+  "GL_3 with diagonal torus: the six roots t_i/t_j for i not equal to j, each occurring on one off-diagonal matrix unit.",
+  "PGL_2 with diagonal torus: the roots are again t^2 and t^(-2), since the adjoint action of T factors through the torus of PGL_2."
+ ],
+ "nonexamples": [
+  "The trivial character of T, which occurs in g (the centralizer of T acts trivially) but is excluded.",
+  "For GL_2 with diagonal torus, the character t1*t2, which does not occur in gl_2 under the adjoint action of T.",
+  "The characters of a non-maximal torus S inside a larger group when S acts with a weight that does not occur in g."
+ ],
+ "old_notion": "The set of all characters of T occurring in g under the adjoint action, including the trivial character.",
+ "leak": []
+}

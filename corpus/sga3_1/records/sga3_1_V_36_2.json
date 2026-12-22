@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_36#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 543,
+ "term": "Spf*(C)",
+ "move": "Define generalized points by structure-preserving maps from a test object.",
+ "guiding_question": "Which structure-preserving maps serve as the points of a dual object?",
+ "situation": "Consider a finite-dimensional commutative algebra A over a field k. Its dual vector space A^* carries a coalgebra structure, and the affine scheme Spec A can be recovered from it by looking at a distinguished family of elements of A^* that behave like points. The open problem is to do this for an arbitrary coalgebra C over k, which need not be finite-dimensional and need not come from any algebra. The target is to recover a formal variety from C by testing it on finite test algebras B: for each such B one wants a set of points built from C(B), functorial in B. Direct evaluation of C on B is not enough, since the natural candidates are defined by equations that involve the test algebra's own coalgebra structure rather than C alone. One would like to know which structure-preserving maps from B into C(B) should serve as the points of a dual object. The key missing ingredient is a notion P that produces, for every coalgebra, a k-functor whose values agree with Spec A in the finite dual case and which represents the expected formal object when C is flat.",
+ "forbidden_terms": [
+  "Spf*(C)",
+  "Spf∗(C)",
+  "Spf*",
+  "Spf∗",
+  "formal spectrum",
+  "group-like elements"
+ ],
+ "reference": "For a coalgebra C over k, the k-functor sending a k-algebra B to the set of elements x of C(B) = C ⊗ B with counit ε(x) = 1 and comultiplication Δ(x) = x ⊗ x, equivalently Hom of B-coalgebras from B to C(B). This functor is denoted Spf*(C).",
+ "examples": [
+  "A^* for a finite-dimensional commutative algebra A over k, whose functor recovers Spec A.",
+  "The group coalgebra k[G] of a finite abelian group G, whose points over B are the characters G -> B^x, giving the Cartier dual of G.",
+  "The dual coalgebra of the product algebra k x k, a finite two-point coalgebra whose functor recovers Spec(k x k).",
+  "The dual coalgebra of k[e]/(e^2), a finite coalgebra whose functor recovers the first-order infinitesimal scheme Spec k[e]/(e^2)."
+ ],
+ "nonexamples": [
+  "The k-functor B -> {x in C(B) : epsilon(x) = 1} with no comultiplication condition; it is too large and contains non-multiplicative elements.",
+  "The k-functor B -> {x in C(B) : Delta(x) = x (x) x} without the counit normalization; it contains zero and so is not a group-valued point set.",
+  "The k-functor B -> Hom_{k-alg}(A, B) for a finite algebra A; it represents Spec A but is not built from a coalgebra."
+ ],
+ "old_notion": "Spec of the dual algebra C^* for finite-dimensional C only.",
+ "leak": []
+}

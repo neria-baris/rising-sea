@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_V_28#5",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 482,
+ "term": "Verschiebung Ver(G/S)",
+ "move": "Invert an available comparison and compose with a natural operation.",
+ "guiding_question": "When can an intermediate construction be inverted to produce a companion operation?",
+ "situation": "Let S be a scheme of characteristic p and let G be a commutative group scheme over S. Its relative Frobenius is a homomorphism from G to its base change along the absolute Frobenius of S, and this map is well understood. For a constant commutative group the relevant structure can be checked directly: there, a notion P acts as multiplication by p. The goal is to build a natural homomorphism in the opposite direction, from the Frobenius twist of G back to G, so that composing it with the Frobenius gives multiplication by p in general. The natural candidate is assembled from the symmetric quotient of the p-fold power of G, together with a comparison map from that quotient to the Frobenius twist. This comparison is not invertible when G is not flat over S, so the construction stalls. For flat groups the comparison is an isomorphism, and the multiplication on G factors through the symmetric power. What is missing is either a way to invert the comparison in general or a substitute for notion P that produces the reverse map without any flatness hypothesis.",
+ "forbidden_terms": [
+  "Verschiebung",
+  "Ver(G/S)",
+  "Verschiebung map",
+  "Verschiebung morphism",
+  "reverse Frobenius",
+  "Frobenius companion"
+ ],
+ "reference": "For a commutative S-group scheme G of characteristic p that is flat over S, the Verschiebung Ver(G/S) is the homomorphism from the Frobenius twist G^(p) to G given by the composite nu(G) after i(G) after phi(G)^(-1). Here phi(G) is the comparison isomorphism from the symmetric quotient of the p-fold power of G onto G^(p), which exists because G is flat, i(G) is the canonical map from that symmetric quotient into the p-fold power, and nu(G) is the multiplication map from the p-fold power to G.",
+ "examples": [
+  "The constant group scheme Z/p^2 Z over F_p, where Ver is multiplication by p.",
+  "The additive group G_a over F_p, which is flat and on which Ver is zero.",
+  "A finite flat commutative group scheme over F_p, such as a truncated Witt vector group of length two, where the composite can be computed explicitly."
+ ],
+ "nonexamples": [
+  "The t-torsion subgroup Spec k[t][x]/(tx) of G_a over k[t], which is a commutative group scheme but is not flat over k[t].",
+  "A commutative group scheme over a base where the comparison map from the symmetric quotient to the Frobenius twist fails to be an isomorphism, so the composite is not defined."
+ ],
+ "old_notion": "The multiplication-by-p endomorphism, which is defined directly only for constant groups and does not extend to general flat groups without this construction.",
+ "leak": []
+}

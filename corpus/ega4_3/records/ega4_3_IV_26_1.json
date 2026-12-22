@@ -1,0 +1,30 @@
+{
+ "id": "ega4_3_IV_26#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~6",
+ "page": 209,
+ "term": "équidimensionnelle sur Y0 au point x",
+ "move": "Require a component through the point to realize the expected size so that a local model can prove the desired map property.",
+ "guiding_question": "When the entire object is too heterogeneous, can I select a component with the correct local size so that a simple model proves the desired property?",
+ "situation": "We study a dominant morphism from a reducible, heterogeneous scheme X onto an integral base Y0, where the pieces of X over a point may have very different extents. Chevalley's criterion reduces universal openness at maximal points of fibres over a geometrically unibranch base to a local statement about one piece of X. For a projection, the fibres have constant extent, and the map factors locally through affine space followed by a quasi-finite map, so openness follows directly. For a general X, the fibre through a point x can be larger than the generic fibre, and a single number read off the total fibre does not control openness. Let Z be a component of X through x that dominates Y0. We want to prove that universal openness at x follows from a notion P attached to the pair (Z, x). Notion P should hold for projections and should let the reduction to Z pass through relative affine space. What is missing is a condition on Z at x that is local, intrinsic to the chosen component, and strong enough to support the factorization while ignoring the rest of X.",
+ "forbidden_terms": [
+  "équidimensionnelle",
+  "equidimensional",
+  "équidimensionnelle sur Y0",
+  "equidimensionality",
+  "dimension"
+ ],
+ "reference": "Let Z be an irreducible component of X passing through x that dominates Y0, let y be the image of x, and let η be the generic point of Y0. Then Z is equidimensional over Y0 at x when the local dimension at x of the fibre Z ∩ X_y equals the dimension of the generic fibre Z ∩ X_η.",
+ "examples": [
+  "The projection A^2 → A^1 onto the first coordinate, with Z = A^2 and any point x.",
+  "The identity map Y0 → Y0 viewed as a dominant morphism, where every fibre is a point.",
+  "A finite surjective morphism of integral varieties Z → Y0 with Z irreducible, where all fibres are finite and so have the same local size at every point."
+ ],
+ "nonexamples": [
+  "A component Z lying over a closed point of Y0, which fails because Z does not dominate Y0.",
+  "An irreducible component Z of X through x whose image in Y0 is a proper closed subset, so the generic fibre of Z over Y0 is not defined in the required sense."
+ ],
+ "old_notion": "Global equidimensionality of the fibres of X over Y0, requiring every component of every fibre to have the same dimension.",
+ "leak": []
+}

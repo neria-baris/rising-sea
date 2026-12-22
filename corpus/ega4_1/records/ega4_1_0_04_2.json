@@ -1,0 +1,35 @@
+{
+ "id": "ega4_1_0_04#2",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 32,
+ "term": "profondeur",
+ "move": "Show that the length of a choice-dependent greedy procedure equals an intrinsic homological vanishing degree, then define it as an invariant.",
+ "guiding_question": "If all maximal choices have the same size, which choice-free object is that size reading off?",
+ "situation": "A surface point and a pair of planes meeting at one point both sit inside a family of local rings, and one wants a single number that records how many successive cuts by generic hyperplanes can be made before the local structure degenerates. Call this number a notion P. For a normal surface point, the notion P takes the value 2. For two planes meeting at one point, the dimension is 2 but the notion P is 1, so P is not simply dimension. The goal is to build P as a well-defined invariant of a finitely generated module over a local ring, comparable with dimension and computable without reference to any particular choice of cuts. What is missing is a choice-free characterization. Successive cuts depend on order and selection, so counting one run of them produces no invariant, and it is unclear which choice-free object the count should be read from.",
+ "forbidden_terms": [
+  "depth",
+  "profondeur",
+  "prof(M)",
+  "regular sequence",
+  "suite régulière",
+  "regular element",
+  "M-regular",
+  "nonzerodivisor"
+ ],
+ "reference": "For a finitely generated module M over a local noetherian ring (A, m), the notion P of M is the supremum of the lengths r of sequences x_1, ..., x_r of elements of m such that each x_i is a nonzerodivisor on M/(x_1, ..., x_{i-1})M and M/(x_1, ..., x_r)M is nonzero. This supremum is the value written prof^M or depth(M) in the literature, and the sequences are called M-regular.",
+ "examples": [
+  "A regular local ring A of dimension d, viewed as a module over itself: value d.",
+  "The residue field k of a local ring A: value 0, since every element of m kills k.",
+  "A/(xy) with A = k[[x,y]], a hypersurface of dimension 1: value 1, since x+y is a nonzerodivisor.",
+  "k[[x,y,z,w]]/((x,y) ∩ (z,w)), two planes meeting at a point: value 1."
+ ],
+ "nonexamples": [
+  "The Krull dimension of k[[x,y,z,w]]/((x,y) ∩ (z,w)), which is 2 and not the notion P of the same module.",
+  "The number of minimal generators of the maximal ideal of k[[x,y]], which equals 2 and is not the notion P in general.",
+  "The length of a maximal chain of primes in a local ring, which measures dimension rather than regular sequences."
+ ],
+ "old_notion": "The Krull dimension of the module, which agrees with the notion P only in the Cohen-Macaulay case.",
+ "leak": []
+}

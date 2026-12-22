@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_07#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 160,
+ "term": "𝒰-site fibré",
+ "move": "Equip fibres with structures and require transport to respect them.",
+ "guiding_question": "What compatibility lets a construction on each piece assemble across the indexing category?",
+ "situation": "We study a family of Grothendieck sites C_i, one for each object i of an indexing category I, where each site consists of open sets of a space that varies with i. The model example is a tower of spaces: for each map i to j, pulling back open sets gives a functor between the sites, and that functor acts on the associated sheaf categories by inverse image. We want to build a global object from these pieces: a single framework in which the sheaf categories on all the C_i are organized over I, and in which constructions made on each piece assemble consistently along the indexing category. The goal is a comparison between the sheaf categories over I and an associated morphism of sheaf topoi. What is missing is a notion P, a condition on an I-indexed family of sites together with its transition functors, stated so that transport along each arrow of I respects the coverings of each site. An indexed family of sites with arbitrary transition functors does not yet suffice, because nothing prevents an inverse image from failing to preserve the covering structure needed to build the global sheaf category.",
+ "forbidden_terms": [
+  "𝒰-site fibré",
+  "site fibré",
+  "fibred site",
+  "fibred category",
+  "fibration",
+  "fibred topos",
+  "fibre"
+ ],
+ "reference": "A 𝒰-site fibré over a category I is a fibred category p: C → I whose fibres C_i are 𝒰-sites, meaning small sites with respect to a universe 𝒰. For each morphism f: i → j of I, the transition functor f*: C_j → C_i, the cartesian pullback, must be a morphism of 𝒰-sites, so that it respects the topologies on the two fibres.",
+ "examples": [
+  "The open-set sites of a diagram of topological spaces over I, with pullback of open sets along the continuous maps of the diagram.",
+  "A constant family C_i = C for all i, with identity transition functors, which is the product I × C over I.",
+  "The small étale sites of a diagram of schemes related by base change, with pullback along the base change morphisms.",
+  "The sites of finite sets with the trivial topology, over any indexing category I, with pullback of finite sets along maps of I."
+ ],
+ "nonexamples": [
+  "An arbitrary family of sites indexed by I, with no transition functors linking the fibres.",
+  "A fibred category of open-set sites whose pullback along some inclusion sends a covering family to a family that does not cover, so the transition functors are not morphisms of sites.",
+  "A family of categories with pullback functors and topologies on the fibres, where the pullback functors are not compatible with the cartesian structure of the fibration."
+ ],
+ "old_notion": "",
+ "leak": []
+}

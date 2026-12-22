@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_31#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": "248",
+ "term": "pseudo-morphisme de X dans Y relativement à S",
+ "move": "Rerun a construction with the class of admissible subsets replaced by the class whose defining property is stable under all changes of parameter.",
+ "guiding_question": "Which property in my definition is destroyed when the parameters are specialised, and what is its universally stable version that still satisfies the axioms the construction used?",
+ "situation": "Let X and Y be schemes over a base S, and let S' → S be an arbitrary change of base. We understand well what it means for a map from X to Y to be determined on a large open part of X: such data can be composed, glued, and compared by restriction. Over a fixed base, the natural model is a family of rational maps parametrised by S, where each fibre map is defined on a dense open and these opens come from one open of X. Our goal is to build, for each X over S, a set of such partially defined maps that is functorial in Y, forms a sheaf, and admits a canonical pullback along every base change S' → S. The obstacle is that the domains we use are not stable under base change. An open dense in X can miss an entire irreducible component of a fibre after specialisation, so the pulled-back object has no domain on which it is meaningful. What is missing is a notion P of partially defined map whose domains survive every base change while still giving uniqueness and a well-behaved equivalence relation. Identifying which class of opens has these properties is the crux.",
+ "forbidden_terms": [
+  "pseudo-morphism",
+  "pseudo-morphisme",
+  "pseudomorphism",
+  "Ps.hom",
+  "universally schematically dense",
+  "schematically dense"
+ ],
+ "reference": "For S-schemes X and Y, a pseudo-morphism of X into Y relative to S is an equivalence class of S-morphisms u : U → Y, where U is an open subscheme of X that is universally schematically dense relative to S, meaning U ×_S S' is schematically dense in X ×_S S' for every S' → S. Two such pairs (U, u) and (V, v) are equivalent when u and v agree on some open W contained in U ∩ V that is universally schematically dense relative to S. The set of these classes is written Ps.hom_{X/S}(X, Y).",
+ "examples": [
+  "X = A^1_Z over S = Spec Z, Y = A^1_Z, and u : G_m → Y given by x ↦ 1/x, where G_m = {x ≠ 0} is flat and dense in every fibre.",
+  "X normal over a field k, and U = X minus a closed subset of codimension at least 2, with any S-morphism u : U → Y; sections extend across codimension 2, so U is universally schematically dense.",
+  "X = S = Spec k, with any open U ⊂ X that is dense; for a field base, schematic density is preserved by every base change, so the pseudo-morphism is determined by the restriction of u to U.",
+  "X = A^1_{k[t]} with Y arbitrary, and U = the complement of a closed section that meets every fibre in a dense set, so that U stays dense after restriction to each fibre."
+ ],
+ "nonexamples": [
+  "X = A^1_{k[t]} and U = X minus the fibre over t = 0: U is dense in X, but its pullback along t ↦ 0 is empty, so it is not universally dense.",
+  "X = Spec k[x,y]/(xy), the union of two axes, and U = X minus {x = 0}: U misses one irreducible component, so it is not dense in X at all.",
+  "X = S = Spec k, with U = the empty open: it is not dense in any nonempty X, so no morphism on it defines a class."
+ ],
+ "old_notion": "Equivalence classes of morphisms defined on opens that are only schematically dense (not universally so), i.e., the same construction without the stability under base change.",
+ "leak": []
+}

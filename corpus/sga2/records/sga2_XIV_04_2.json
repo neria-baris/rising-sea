@@ -1,0 +1,33 @@
+{
+ "id": "sga2_XIV_04#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIV~1",
+ "page": 198,
+ "term": "δ_T(u)",
+ "move": "Replace a uniform hypothesis by a pointwise one whose threshold is shifted by a dimension function measuring each point's position relative to the data.",
+ "guiding_question": "Is my hypothesis needed with the same strength everywhere, and what numerical function of position would make the local condition equivalent to the global conclusion?",
+ "situation": "Let f: X → S be a morphism of schemes over a base S, let U be an étale scheme over S, and let T be a closed subset of S. For a point u of U, write x for its image in X and s for the image of x in S. What is known: affine vanishing for étale covers bounds the cohomological dimension of a constructible complex by a numerical quantity attached to each point. Over a field this quantity is the dimension of the closure of the point, which is the model case. The aim is a pointwise criterion on U equivalent to a global depth condition on the derived pushforward of the complex along all étale U1 over U that are affine over S. A uniform depth bound at every point is too strong, because the depth required at a point should decrease as the point becomes more generic relative to the base and to T. The naive dimension count does not give the right correction over a local base. What is missing is a notion P: a numerical function of the point, depending on its position relative to the base and to T, that makes the local depth inequality equivalent to the global conclusion and that is stable under completion of the base.",
+ "forbidden_terms": [
+  "δ_T(u)",
+  "δT",
+  "transcendence degree",
+  "degré de transcendance",
+  "codimension",
+  "codim"
+ ],
+ "reference": "For a point u of U lying over x in X, with s = f(x) in S, δ_T(u) is the transcendence degree of the residue field extension k(x)/k(s) plus the codimension of the intersection {s} ∩ T in the closure {s} of s. The quantity is attached to each point u and is used to shift the depth inequality prof_u(F) ≥ n − δ_T(u) at that point.",
+ "examples": [
+  "S = Spec k, T = S, and u a closed point of U over a point x with k(x) finite over k: the value is 0.",
+  "S = Spec k, T = S, and u over the generic point of a variety of dimension d over k: the value is d.",
+  "S = Spec of the localization of k[t] at (t), T = the closed point s, and x the generic point: the transcendence degree is 1 and the codimension term is 0, so the value is 1.",
+  "S = Spec k, T = S, and u over a point x with trdeg k(x)/k equal to 2: the value is 2."
+ ],
+ "nonexamples": [
+  "The dimension of the closure of u in U alone, which ignores the base and gives the wrong value over a one-dimensional base with s the generic point.",
+  "A point over x with trdeg 2 over k(s) where s lies outside T: the codimension term is nonzero, so the transcendence degree alone is not the value.",
+  "A uniform constant depth bound n for every point of U, which is too strong and does not depend on position."
+ ],
+ "old_notion": "A uniform depth bound at all points of U, the naive dimension-type bound that ignores position relative to the base and to T.",
+ "leak": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ega4_1_0_17#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~4",
+ "page": 137,
+ "term": "homomorphisme caractéristique d'une extension",
+ "move": "Turn a class defined up to choices into a canonical linear map by evaluating it on the invariant where the choices cancel.",
+ "guiding_question": "My object is classified only up to a choice. On which sub-object does every choice give the same answer, and what map does that define?",
+ "situation": "Let k be an imperfect field of characteristic p, let A be the local ring of k[t] at the prime (t^p − a), and let K = k(a^{1/p}) be its residue field. Consider E = A/m², viewed as an extension of K by the module m/m². Over the prime field, the module of imperfection contains the class of da, and E does not lift K compatibly with k; the obstruction is nonzero. For a general extension of a commutative algebra C by a module L over a base B, extensions are classified by a cohomology group, but each concrete description depends on a choice of splitting. The task is to build, for every extension that is trivial over A, a C-linear map from the module of imperfection to L that depends only on the class of the extension and can be read directly from E. Such a map should detect when the residue field fails to lift compatibly with k, as in the model example. What is missing is a notion P: a rule that assigns to each such extension a map out of the module of imperfection, independent of auxiliary splittings, and compatible with pushing out along L.",
+ "forbidden_terms": [
+  "characteristic homomorphism",
+  "homomorphisme caractéristique",
+  "characteristic map",
+  "χ_E",
+  "Y_{C/B/A}"
+ ],
+ "reference": "For an A-trivial extension E of C by a C-module L, the characteristic homomorphism χ_E: Y_{C/B/A} → L is the C-linear map obtained as the image of the class of E under the canonical map Exal_B(C,L) → Hom_C(Y_{C/B/A}, L), where Y_{C/B/A} is the module of imperfection of C over B relative to A. This is the notion defined in EGA 0_IV §20.6, and it is independent of the choice of splitting used to represent E.",
+ "examples": [
+  "A = the local ring of k[t] at (t^p − a), E = A/m² as an extension of K = k(a^{1/p}) by m/m²; χ_E sends da to a nonzero class.",
+  "The trivial split extension C ⊕ L over B, where the class is zero and χ_E is the zero map.",
+  "An extension of a separable algebraic field extension by a vector space, where the module of imperfection vanishes and χ_E is forced to be zero."
+ ],
+ "nonexamples": [
+  "An extension of C by L that is not A-trivial, for which the construction is not defined at all.",
+  "The derivation of B obtained from a chosen A-splitting of E, which depends on the splitting and so does not define a canonical map."
+ ],
+ "old_notion": "The derivation of B determined by a chosen A-splitting of E; it depends on the splitting, so it is not canonical.",
+ "leak": []
+}

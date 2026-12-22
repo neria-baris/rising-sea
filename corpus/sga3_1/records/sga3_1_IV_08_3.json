@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_08#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 249,
+ "term": "faisceau pour la topologie de Zariski (foncteur de nature locale)",
+ "move": "Turn a property that all concrete objects have automatically into an axiom to be checked on abstract ones.",
+ "guiding_question": "What must be true of anything that really exists as one of my objects, and can I test my candidate for it first?",
+ "situation": "We study contravariant functors from the category of schemes to sets, and we want to decide which of them are representable by a scheme. Representability lets us treat an abstract construction as a geometric object, so a functor that is not representable is of little use to us. The model case is the functor sending a scheme S to the set of morphisms from S into a fixed scheme X. It is representable by X itself, and its values are controlled by what happens on small pieces of S. We want to show that several abstractly defined functors, including quotients and subobjects, can be recognized by a common property P. Currently we can verify P only in the representable case. For quotient functors we have no test that tells us in advance whether P holds, and we cannot tell whether P is automatic or a real restriction. What is missing is a standalone formulation of P that can be checked directly on a candidate functor before we attempt representability. We also want P to serve as the base condition on top of which finer topologies are later tested.",
+ "forbidden_terms": [
+  "Zariski sheaf",
+  "faisceau",
+  "topologie de Zariski",
+  "locally natural functor",
+  "nature locale",
+  "sheaf",
+  "gluing"
+ ],
+ "reference": "A Zariski sheaf, also called a locally natural functor, is a contravariant functor F from schemes to sets such that for every scheme S and every open covering {S_i} of S, the sequence F(S) → ∏F(S_i) ⇒ ∏F(S_i ∩ S_j) is exact. Equivalently, F(S) is identified with the families (x_i) in ∏F(S_i) whose restrictions to each S_i ∩ S_j agree.",
+ "examples": [
+  "S ↦ Hom(S, X), the morphisms from S into a fixed scheme X",
+  "S ↦ the ring of global regular functions on S, taken as a set",
+  "S ↦ the set of open subschemes of S, with pullback by inverse image"
+ ],
+ "nonexamples": [
+  "S ↦ π_0(S), the set of connected components of S, which fails the exactness condition across covers",
+  "S ↦ Z, the constant functor, which fails on the empty scheme because the empty cover forces a single value"
+ ],
+ "old_notion": "",
+ "leak": []
+}

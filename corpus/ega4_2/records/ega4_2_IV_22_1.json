@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_22#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 173,
+ "term": "unibranche / géométriquement unibranche en un point (et pour un préschéma)",
+ "move": "Globalize a local branching property by testing every point.",
+ "guiding_question": "Which local test distinguishes an apparently single object from several branches?",
+ "situation": "A researcher studies the local structure of a scheme near a point x and asks when the neighbourhood of x looks like a single piece rather than several pieces meeting at x. Plane curves give the model: the cusp y^2 = x^3 is one piece at the origin, while the node xy = 0 consists of two pieces glued there. Naive tests do not decide the question. Passing to the reduced structure, or to a normalization, does not settle it alone, and the answer can change when the ground field is enlarged, as happens for the real equation x^2 + y^2 = 0, which becomes two lines over the complex numbers. One wants a notion P, defined for schemes at a point, with three properties: it is detected by a local computation, it survives passing to the strict henselization, and it is invariant under extension of the base field. Normal local rings are known to satisfy a weaker form of this condition, and the desired property is preserved by the operations above only after an extra reduction step. What is missing is a single local criterion, phrased through the normalization of the reduced local ring, that separates one piece from several uniformly under field extension.",
+ "forbidden_terms": [
+  "unibranche",
+  "unibranch",
+  "géométriquement unibranche",
+  "geometrically unibranch",
+  "branch",
+  "branching"
+ ],
+ "reference": "A local ring A is unibranche if the normalization of its reduced quotient A_red is a local ring. It is geometrically unibranche if, in addition, the residue field extension of that normalization over the residue field of A is purely inseparable (equivalently, the strict henselization of A is unibranche). A prescheme X is unibranche (resp. geometrically unibranche) at a point x if O_{X,x} is, and X is unibranche (resp. geometrically unibranche) if it is so at every point.",
+ "examples": [
+  "k[[t^2, t^3]] over a field k: the cusp, whose normalization k[[t]] is local with residue field k.",
+  "k[x, y] localized at the origin: a regular local ring, hence a normal domain.",
+  "The strict henselization of any local ring: its residue field is separably closed, so the residue extension is trivially purely inseparable.",
+  "A smooth point of a variety over an algebraically closed field: the local ring is regular, hence normal."
+ ],
+ "nonexamples": [
+  "k[x, y]/(xy) localized at the origin: two lines meeting at a point, whose normalization has two maximal ideals.",
+  "R[x, y]/(x^2 + y^2) localized at the origin: unibranche, but the residue extension C/R is separable, so it fails the geometric condition.",
+  "A product of two local rings, such as k x k: its spectrum has two points, so the ring is not local."
+ ],
+ "old_notion": "Irreducibility of the local ring (a single minimal prime), which is stronger because it forces the reduction to be a domain.",
+ "leak": []
+}

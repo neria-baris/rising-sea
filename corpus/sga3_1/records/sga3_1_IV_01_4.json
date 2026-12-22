@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_01#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 190,
+ "term": "épimorphisme effectif",
+ "move": "Characterize a quotient as the universal object identifying a canonical pair.",
+ "guiding_question": "What equations must be imposed to reconstruct the target from the source?",
+ "situation": "We study a map u from a source object T to a target object S in a category where objects can be glued and compared pairwise. The model case is a surjection of sets, which is exactly the quotient of its source obtained by identifying points with equal image, so the target is rebuilt from the source alone. For a general map, however, knowing that it cancels on the right is not enough: two maps out of the target that agree after composing with u need not descend along it. The goal is to find a condition P on u under which the target can be rebuilt from the source by imposing exactly the equations forced by comparing the source with itself over the target. Split maps, which admit a section, should satisfy P, and for them the reconstruction should work whenever the relevant comparison object exists. What is missing is a precise notion P that makes the reconstruction an honest quotient in the general setting. Propose the notion P and state its defining property.",
+ "forbidden_terms": [
+  "effective epimorphism",
+  "épimorphisme effectif",
+  "effective epi",
+  "épimorphisme",
+  "epimorphism",
+  "cokernel",
+  "coequalizer"
+ ],
+ "reference": "A morphism u: T → S is an effective epimorphism if the fibre product T ×_S T of u with itself exists and u is a coequalizer of its two projections pr1, pr2: T ×_S T ⇉ T. Equivalently, S is the cokernel of the pair (pr1, pr2), so that a morphism g: T → X with g∘pr1 = g∘pr2 factors uniquely through u.",
+ "examples": [
+  "Any surjective map of sets, which is the quotient by the equivalence relation of having equal image.",
+  "The quotient map of a topological space by an equivalence relation, when it is a quotient map.",
+  "The group homomorphism G → G/N for a normal subgroup N.",
+  "The projection X × Y → X of a product, which has a section and so is effective."
+ ],
+ "nonexamples": [
+  "The inclusion of the natural numbers into the integers: an injective map that is not surjective, hence not a quotient.",
+  "The identity map from a set with the discrete topology to the same set with the indiscrete topology: a bijective continuous map that is not an isomorphism."
+ ],
+ "old_notion": "Plain right cancellation (being an epimorphism in the categorical sense), which does not guarantee that compatible maps descend along the map.",
+ "leak": []
+}

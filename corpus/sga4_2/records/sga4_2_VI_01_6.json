@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_01#6",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 115,
+ "term": "objet quasi-séparé d'un topos",
+ "move": "Test compactness of pairwise overlaps of compact objects over X.",
+ "guiding_question": "How can finiteness of overlaps be detected without an ambient space?",
+ "situation": "We work in an arbitrary topos E and study objects X of E that behave like spaces whose local pieces can be compared. For a scheme, the model example is that the overlap of two affine opens is covered by finitely many affine pieces, so the size of overlaps can be read from the charts. We want a notion P of objects of E that does not depend on any chosen cover or presentation of X, yet guarantees that subobjects of an object with P again have P. Our present tests use well-behaved test objects mapping into X, but an object can pass these tests while its overlaps with another test object fail to be controlled. Ambient spaces are not available, so overlaps must be examined using only the objects of E and their fibre products over X. What is missing is a way to detect that overlaps of test objects remain controlled, stated entirely inside the topos.",
+ "forbidden_terms": [
+  "quasi-separated",
+  "quasi-séparé",
+  "quasi-separated object",
+  "objet quasi-séparé",
+  "quasi-compact",
+  "quasi-compacte"
+ ],
+ "reference": "An object X of a topos E is quasi-separated if, for any quasi-compact objects S and T of E with morphisms S → X and T → X, the fibre product S ×_X T is quasi-compact. Equivalently, for any quasi-compact object S of E, every morphism S → X is quasi-compact. The condition is tested on overlaps of compact test objects over X, so it is independent of any presentation of X.",
+ "examples": [
+  "An affine scheme, viewed as an object of its small étale topos, since any two affine opens meet in a quasi-compact open.",
+  "A separated scheme of finite type over a field, viewed as an object of its Zariski topos.",
+  "A Noetherian scheme, viewed as an object of its Zariski topos, since every open subset is quasi-compact.",
+  "A finite set, viewed as an object of the topos of sets."
+ ],
+ "nonexamples": [
+  "The affine line with doubled origin, whose two standard charts meet in the affine line minus the origin, which is not quasi-compact.",
+  "A scheme with two affine opens whose intersection is an infinite disjoint union of nonempty open pieces, so that the overlap is not quasi-compact."
+ ],
+ "old_notion": "Quasi-compact object of E, which controls single test objects but not the overlaps between them.",
+ "leak": []
+}

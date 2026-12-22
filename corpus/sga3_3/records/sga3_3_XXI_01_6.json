@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXI_01#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 70,
+ "term": "racine indivisible / donnée réduite",
+ "move": "Discard multiples within a direction while retaining its primitive representative among the distinguished elements.",
+ "guiding_question": "When different entries encode the same underlying transformation, can I select canonical primitive representatives without changing the structure they generate?",
+ "situation": "Let V be a finite-dimensional real vector space and let R be a finite set of nonzero vectors in V, closed under the reflections s_a for a in R, with W the group these reflections generate. Consider the rank-one configuration R = {±α, ±2α}. Here the vector 2α and the vector α produce exactly the same reflection as the pair {±α} alone, so the set carries redundant choices. More generally, a finite collection of vectors may contain several members on one line through the origin that induce identical reflections, which causes trouble when one builds generators, bases, or simple systems from the collection. The goal is to pass from any such collection to a canonical subcollection, obtained by applying a notion P that keeps exactly one representative per relevant line, so that the Weyl group W is unchanged and the simple roots built from the subcollection depend only on the selected representatives. What is missing is a precise criterion P that singles out these representatives, together with a proof that the resulting subcollection generates the same W and yields the same simple systems.",
+ "forbidden_terms": [
+  "indivisible root",
+  "racine indivisible",
+  "reduced root system",
+  "réduite",
+  "divisible",
+  "donnée réduite"
+ ],
+ "reference": "A root α in R is indivisible if α/2 is not in R. R is reduced if every root in R is indivisible, equivalently if there are no two roots β and 2β both in R.",
+ "examples": [
+  "A1: R = {±α}, the rank-one system with no multiple of α in R.",
+  "A2: R = {±α, ±β, ±(α+β)} for a base α, β at 120 degrees, in which no root is twice another root.",
+  "B2: R = {±e1, ±e2, ±e1±e2}, where each short root e_i has 2e_i outside R.",
+  "G2: the system with short and long roots, in which no root is twice another root."
+ ],
+ "nonexamples": [
+  "BC1: R = {±α, ±2α}, where 2α is a root and α = (2α)/2 is also a root.",
+  "BC2: R = {±e1, ±e2, ±2e1, ±2e2, ±e1±e2}, where each 2e_i is a root and e_i = (2e_i)/2 is a root."
+ ],
+ "old_notion": "",
+ "leak": []
+}

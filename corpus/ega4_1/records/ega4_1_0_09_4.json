@@ -1,0 +1,36 @@
+{
+ "id": "ega4_1_0_09#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 70,
+ "term": "épimorphisme formel / monomorphisme formel",
+ "move": "Replace a property of elements by its version that is detected on finite-level approximations and is unchanged by completion.",
+ "guiding_question": "Which version of my property depends only on what can be seen at finite precision?",
+ "situation": "I work with modules over a ring A carrying linear topologies, defined by families of open submodules, and with continuous A-linear maps between them. The model example is a module M with an adic topology and its completion, together with maps between such modules. A map whose image is dense is exactly one that is surjective onto every discrete quotient N/W, so surjectivity appears level by level, and passing to the limit of surjective levels produces only dense image, not surjectivity. Likewise a continuous injection need not carry the topology of M to the one induced from N, so it may fail to identify M with a subobject in the topological sense. Topological modules also do not form an abelian category, so kernels and cokernels cannot do the work. I want to state exactness for such maps so that it can be applied to differentials and conormal modules in criteria for smoothness of complete rings, and so that it can be checked on finite-level quotients alone. Ordinary injectivity and surjectivity are the wrong notions, because they see information invisible at finite precision. What is missing is a notion P of surjective-like and a notion P' of injective-like for continuous maps, which agree under several equivalent formulations (on completions, on all discrete quotients, on neighbourhoods) and whose combination should characterize isomorphism of completions.",
+ "forbidden_terms": [
+  "formal epimorphism",
+  "formal monomorphism",
+  "épimorphisme formel",
+  "monomorphisme formel",
+  "formal bimorphism",
+  "dense image",
+  "induced topology"
+ ],
+ "reference": "A continuous A-homomorphism u: M → N of topological A-modules is a formal epimorphism if u(M) is dense in N (equivalently, the composite M → N/W is surjective for every open submodule W of N), and a formal monomorphism if the topology of M is the inverse image under u of the topology of N, so that u is an isomorphism of M onto the closed submodule u(M) of N with its induced topology.",
+ "examples": [
+  "The canonical map M → completion of M for an adic topology is a formal epimorphism (dense image).",
+  "The inclusion of a submodule M' ⊂ M, with M' given the topology induced from M, is a formal monomorphism.",
+  "A surjective continuous map of topological modules is a formal epimorphism.",
+  "The projection of an inverse limit onto one of its levels with surjective transition maps is a formal epimorphism."
+ ],
+ "nonexamples": [
+  "The inclusion Z → Z_p-adic completion... better: the identity map of Z with the discrete topology to Z with the p-adic topology is continuous and injective but not a formal monomorphism, since the topology is not the inverse image.",
+  "The inclusion Z → Z_p (p-adic topology on Z_p) is a continuous map that is not surjective but is a formal epimorphism; the inclusion Z with discrete topology into Z_p is not a formal epimorphism only if image is not dense, which fails to be a nonexample here, so instead take 0 → Z_p, whose image is not dense and so is not a formal epimorphism.",
+  "A continuous injection from M with a finer topology into N with a coarser topology, such as the identity from Z with the discrete topology to Z with the p-adic topology, is injective but not a formal monomorphism."
+ ],
+ "old_notion": "Ordinary surjectivity and injectivity of the underlying module maps, which are replaced by density of the image and by the topology being induced from the target.",
+ "leak": [
+  "dense image"
+ ]
+}

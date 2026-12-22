@@ -1,0 +1,31 @@
+{
+ "id": "sga3_2_XVIII_01#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 398,
+ "term": "application rationnelle au-dessus de S",
+ "move": "Quotient morphisms on universally dense opens by agreement on a smaller universally dense open.",
+ "guiding_question": "How can a partially defined operation have an intrinsic meaning independent of its chosen domain?",
+ "situation": "Consider a preschema X over a base S, and a presheaf Y on S serving as a fixed target. Operations of the kind met in algebraic geometry are often specified only on some portion of X: a function, a section, or a morphism given on an open piece, with no canonical choice of that piece. Weil's birational law on a group variety is the recalled model: a law defined on an open set that nevertheless determines a single operation on the whole group up to the choices made. The aim is to represent an S-relative generic operation as a map that remains usable after arbitrary extension of the base S. Two representatives of the same operation can have different domains of definition, and a naive comparison of their values depends on which domain is used. What is missing is a notion P that assigns to such partially specified operations an intrinsic meaning, independent of the chosen domain, and that is stable under flat locally finitely presented base change. Without P, one cannot state a compatibility with base change, nor compare two operations with different domains on a common footing.",
+ "forbidden_terms": [
+  "application rationnelle au-dessus de S",
+  "application rationnelle",
+  "rational map",
+  "rational"
+ ],
+ "reference": "Let X be a preschema over S and Y a presheaf on S. A rational map f: X → Y over S is an equivalence class of S-morphisms f: U → Y, where U is a relatively schematically dense open subscheme of X. Two such pairs (f: U → Y) and (f': U' → Y) are equivalent if and only if f and f' agree on some relatively schematically dense open subscheme contained in U ∩ U'.",
+ "examples": [
+  "A morphism X → Y over S, viewed as a rational map defined on U = X.",
+  "The function 1/x on the affine line over a field k, defined on the open U = A¹ minus the origin, with its class.",
+  "The identity map on a reduced scheme X, defined on the whole of X.",
+  "A morphism from the open complement of a relatively schematically dense closed subscheme's complement, with the restriction equivalence applied."
+ ],
+ "nonexamples": [
+  "The unique morphism from the empty open subscheme of X to Y, since the empty open is not relatively schematically dense in X.",
+  "A morphism defined only on the closed subscheme V(x) of the affine line, since a closed proper subscheme is not dense open.",
+  "A pointwise-defined function on a set of closed points that is not an open subscheme of X."
+ ],
+ "old_notion": "A morphism defined on one fixed chosen open subscheme of X, whose meaning depends on that choice.",
+ "leak": []
+}

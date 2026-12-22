@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_22#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": "433",
+ "term": "vecteur semi-invariant sous G",
+ "move": "Replace pointwise fixation by preservation up to a structured scalar.",
+ "guiding_question": "What weaker invariant captures preservation of a feature up to a controlled transformation?",
+ "situation": "We study a linear group G acting on a vector space V over a field k, where V may be finite-dimensional or infinite-dimensional. In an ordinary linear representation, an eigenvector spans a line that every group element preserves, while the scalar by which the element acts can vary from element to element. Our goal is to describe closed subgroups of G as stabilizers of lines in finite-dimensional representations. A fixed vector is too restrictive for this purpose: requiring every group element to fix a vector cannot capture a line that is merely preserved, since nontrivial scalar multiplication moves the vector. Nor do rational points of G alone detect the group scheme structure, because distinct group schemes can share the same points over a field. We need a notion P attached to a vector v in V that records how the group acts on the line through v, without requiring the action to be trivial, and that keeps track of the scalars involved in a way that is uniform over all test algebras. Which weaker invariant captures preservation of a feature up to a controlled transformation, and does it determine the line uniquely?",
+ "forbidden_terms": [
+  "semi-invariant",
+  "semi-invariant vector",
+  "vecteur semi-invariant",
+  "poids",
+  "weight",
+  "semi-invariant de poids"
+ ],
+ "reference": "A nonzero vector v in a k-linear representation V of an affine group scheme G, with coaction on the coordinate ring A(G), is called semi-invariant if its coaction has the form v tensor lambda for some lambda in A(G). Equivalently, for every k-algebra R and every g in G(R), the element g.v lies in R v. The element lambda is unique and is called the weight of v.",
+ "examples": [
+  "A nonzero vector in a one-dimensional representation given by a character chi of G, with weight chi.",
+  "The vector e_1 in k^2 under the upper triangular Borel subgroup B of GL_2, which stabilizes the line k e_1.",
+  "The determinant volume element e_1 wedge e_2 in the exterior square of k^2 under GL_2, with weight det.",
+  "The vector e_1 in k^2 under G_m acting by t.(x, y) = (t x, t^{-1} y), with weight t."
+ ],
+ "nonexamples": [
+  "The vector e_2 in k^2 under G_a acting by the unipotent matrix [[1, t], [0, 1]], since t.e_2 = t e_1 + e_2 leaves the line k e_2.",
+  "The vector (1, 1) in k^2 under G_m acting by diag(t, t^2), since t.(1, 1) = (t, t^2) does not lie in k(1, 1)."
+ ],
+ "old_notion": "A fixed vector: a nonzero vector v with g.v = v for all g in G.",
+ "leak": []
+}

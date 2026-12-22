@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XV_07#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XV~2",
+ "page": 308,
+ "term": "C (foncteur des sous-groupes de Cartan de G)",
+ "move": "Parameterize a classical class and use a numerical invariant to isolate it.",
+ "guiding_question": "Which numerical invariant governs local existence and representability?",
+ "situation": "Let G be a smooth group scheme of finite presentation over a base S, with connected fibres, and let S' range over S-schemes. Over an algebraically closed field, one has a clean picture: a family of distinguished subgroups attached to G is unique up to conjugation, and each fibre carries such a subgroup. The goal is to build a moduli object parametrising these distinguished subgroups over a smooth connected family, so that their variation can be followed as S' changes. The difficulty is that over a general base the distinguished subgroup need not exist, even locally, as the fibres of G vary. The naive functor that assigns to S' the set of these subgroups of G_S' is therefore not obviously representable. What is missing is a notion P, attached to closed subgroups of G, that is local on the base and singles out which subgroups should be parametrised. One expects a numerical invariant of the fibres to govern both local existence and representability. The task is to identify that invariant and show that the notion P, together with it, yields the correct moduli problem.",
+ "forbidden_terms": [
+  "Cartan subgroup",
+  "Cartan subgroups",
+  "sous-groupe de Cartan",
+  "sous-groupes de Cartan",
+  "Cartan"
+ ],
+ "reference": "For a smooth S-group scheme G of finite presentation with connected fibres and an S-scheme S', a Cartan subgroup of G_S' is a smooth closed S'-subgroup scheme H of G_S' whose geometric fibres are connected nilpotent subgroups equal to the identity component of their own normalizers. The functor C sends S' to the set of Cartan subgroups of G_S'.",
+ "examples": [
+  "The diagonal torus of GL_n over a field, which is nilpotent and equals the identity component of its normalizer.",
+  "A maximal torus of a split connected reductive group over a field.",
+  "The trivial group scheme inside the trivial group over any base S.",
+  "A maximal torus of a connected reductive group over an algebraically closed field."
+ ],
+ "nonexamples": [
+  "The Borel subgroup of SL_2 (upper triangular matrices): it is connected and self-normalizing but not nilpotent.",
+  "The unipotent upper triangular subgroup of SL_2: it is nilpotent but its normalizer's identity component is the Borel subgroup, not itself.",
+  "The whole group GL_n: it is connected and self-normalizing but not nilpotent."
+ ],
+ "old_notion": "Maximal tori of reductive groups, which exist only for split or reductive fibres and are a stronger condition.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_X_06#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~2",
+ "page": 103,
+ "term": "H-torseur",
+ "move": "Transport a structured object through equivalences of its underlying category.",
+ "guiding_question": "Can an equivalence of underlying objects preserve a chosen symmetry structure?",
+ "situation": "Researchers study a fixed group H acting on structured objects and want to classify a particular family of them. The same underlying objects can be presented in several settings: simplicial sets, topoi, groupoids, and geometric realizations. In each setting the local data look different, so one classified object can appear in four apparently unrelated forms. A model example is the double covering of the circle, which carries an action of the group with two elements. The goal is to show that an equivalence between the underlying categories transports the classification from one setting to another, with isomorphism classes matched exactly. What is missing is a notion P: a property of a structured object, expressed through the group action, that is stable under such equivalences and picks out exactly the objects to be classified. Without P, the translation argument cannot be stated, because an equivalence of underlying objects does not obviously preserve the chosen symmetry structure. One must identify P, prove it is invariant under equivalence of underlying objects, and check it in each of the four settings.",
+ "forbidden_terms": [
+  "H-torseur",
+  "H-torsor",
+  "torseur",
+  "torsor",
+  "locally constant sheaf",
+  "faisceau localement constant",
+  "principal bundle",
+  "free transitive"
+ ],
+ "reference": "Let H be a group. An H-torsor on a site or topos is a sheaf of sets P with a right H-action such that P is locally isomorphic to H with its action by right translation, that is, every stalk or local piece of P is an H-set isomorphic to H acting on itself. Equivalently, P is a locally constant sheaf equipped with an H-action whose fibres are isomorphic to H acting by translation. The condition is that the action is free and transitive on each local piece.",
+ "examples": [
+  "The trivial torsor H × X over any space X, with H acting by translation on the second factor.",
+  "The double covering of the circle with its deck involution, as a torsor under the group with two elements.",
+  "The Galois covering Spec L → Spec K as a torsor under Gal(L/K).",
+  "The frame bundle of a rank-n vector bundle as a torsor under GL_n."
+ ],
+ "nonexamples": [
+  "A set of two points with the trivial action of a group H, which is not transitive on each piece.",
+  "The coset space H/K for a nontrivial proper subgroup K, which is transitive but has nontrivial stabilizers.",
+  "A sheaf of H-sets whose local pieces are unions of several copies of H, which is locally constant but has the wrong fibre size."
+ ],
+ "old_notion": "An H-set or H-equivariant sheaf, with an action of H but no condition that each local piece be a free transitive H-set.",
+ "leak": []
+}

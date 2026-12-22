@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_24#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 448,
+ "term": "propriété de résolution équivariante (RE)",
+ "move": "Demand a familiar approximation together with compatibility with the ambient symmetry.",
+ "guiding_question": "Can the approximation needed in a construction be chosen to preserve its symmetries?",
+ "situation": "Let S be a noetherian scheme and G an affine flat S-group scheme of finite type. Take a coherent sheaf F on S carrying a compatible action of G. On suitable noetherian schemes, every coherent sheaf is a quotient of a finite locally free sheaf, so F can be covered by a simple locally free sheaf. The goal is to embed G as a closed subgroup of the automorphism group of a finite locally free module. A standard route first chooses a finite stable generating sheaf, then needs a locally free cover of it that respects the G-action. An ordinary locally free cover need not carry a compatible group action, and the surjection it gives need not respect the symmetries of the situation, so the construction stalls at exactly this step. What is missing is a notion P that guarantees such a cover exists for the given pair (G, S). One must decide which property of the pair makes this approximation available, and check whether it holds for groups of finite type over the bases that matter.",
+ "forbidden_terms": [
+  "équivariante",
+  "résolution équivariante",
+  "equivariant",
+  "equivariant resolution",
+  "RE",
+  "resolution property",
+  "propriété de résolution"
+ ],
+ "reference": "For an affine flat S-group scheme G, the pair (G, S) has property (RE) if every coherent G-O_S-module F admits a G-equivariant epimorphism E -> F, where E is a G-O_S-module that is locally free of finite rank as an O_S-module. Equivalently, every coherent G-module is a quotient of a finite locally free G-module through a G-equivariant surjection.",
+ "examples": [
+  "The trivial group over a quasi-projective scheme over an affine noetherian base, where every coherent sheaf is a quotient of a finite locally free sheaf.",
+  "A finite constant group Z/nZ acting on a quasi-projective scheme over an affine noetherian base, using a linearized ample line bundle to build the cover.",
+  "The finite flat group scheme mu_n over such a base, with the same kind of equivariant cover.",
+  "Any affine flat group over a field k, since every coherent module over k is a finite-dimensional locally free module and so is its own cover."
+ ],
+ "nonexamples": [
+  "The trivial group over a proper non-projective variety without an ample family, where some coherent sheaf is not a quotient of any finite locally free sheaf, so even the ordinary cover fails.",
+  "The trivial group over a nonseparated scheme of finite type lacking an ample family, where ordinary locally free covers of finite rank may not exist."
+ ],
+ "old_notion": "The ordinary resolution property: every coherent O_S-module is a quotient of a finite locally free O_S-module, with no group action required.",
+ "leak": []
+}

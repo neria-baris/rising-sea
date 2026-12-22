@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_11#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 86,
+ "term": "équivalence pour la G-1-descente cohomologique",
+ "move": "Identify transformations by whether they preserve the invariant being calculated.",
+ "guiding_question": "Which transformations can be treated as reversible because they preserve the invariant of interest?",
+ "situation": "Consider two augmented simplicial objects over a fixed base, each serving as a presentation of a geometric object, together with a morphism between them. Fix a functor G and an invariant obtained by applying G levelwise and taking cohomology of the resulting total object. In the model case, a simplicial homotopy between two maps induces the same comparison on this invariant, so the two maps cannot be distinguished by the computation. The goal is to isolate, among morphisms of such presentations, those that may be treated as reversible for this computation, meaning their effect on the invariant is fully controlled even though the morphism need not be a levelwise bijection. Known results handle special cases, such as bisimplicial arrays in which every row or every column behaves well, but no general criterion covers the situation. Try to define a notion P of morphism between augmented presentations, expressed purely through the comparison it induces on the invariant, that captures exactly this reversibility and is strictly weaker than requiring levelwise bijectivity.",
+ "forbidden_terms": [
+  "G-1-descente cohomologique",
+  "descente cohomologique",
+  "équivalence",
+  "equivalence",
+  "cohomological descent",
+  "descent equivalence",
+  "descent comparison",
+  "η_G"
+ ],
+ "reference": "A morphism f between augmented simplicial objects is an equivalence for G-1-cohomological descent if the descent comparison morphism η_G it induces, computed under the functor G-1, is an isomorphism. The condition is stated relative to the notations of the passage, which fix the presentations and the functor. It is a condition on the induced comparison, not on the levelwise components of f.",
+ "examples": [
+  "A levelwise isomorphism of augmented simplicial objects over the base, which induces an isomorphism at every stage and hence on η_G.",
+  "The identity morphism of any augmented simplicial object, whose induced comparison is trivially an isomorphism.",
+  "A simplicial homotopy equivalence between augmented presentations, since G applied levelwise carries homotopies to homotopies and so preserves the comparison."
+ ],
+ "nonexamples": [
+  "A levelwise surjective morphism of augmented simplicial objects whose levelwise kernels are nonzero, which changes the cohomology computed under G-1.",
+  "A morphism of Čech nerves induced by an inclusion of covers that fails to refine, which alters the invariant being compared."
+ ],
+ "old_notion": "A levelwise isomorphism of augmented simplicial objects over the base, which is the stronger requirement that the new notion relaxes.",
+ "leak": []
+}

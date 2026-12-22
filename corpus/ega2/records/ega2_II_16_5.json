@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_16#5",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 126,
+ "term": "norme relative à g d'un faisceau inversible",
+ "move": "Transport an algebraic construction into geometry through an established equivalence between relative objects and sheaves of algebras on the base.",
+ "guiding_question": "Which equivalence lets me do the construction on the algebraic side and read it back as a statement about maps?",
+ "situation": "Let g: X' → X be a finite morphism of schemes. Finite morphisms correspond to finite quasi-coherent algebras on X, and quasi-coherent sheaves on X' correspond to modules over g_*O_{X'}. Invertible sheaves on X' are the objects of interest, and one wants to move statements about their sections and non-vanishing loci down to X. A basic model is a double covering of a smooth curve: given a line bundle on the cover, one would like a line bundle on the base whose sections and zero loci reflect those upstairs. The goal is to build a notion P that sends each invertible sheaf on X' to an invertible sheaf on X, is compatible with the finite algebra dictionary, and satisfies a set-theoretic identity relating the non-vanishing locus of a section of the image to the image of the non-vanishing locus of the corresponding section upstairs. The available constructions are phrased for algebras over a ringed space rather than for morphisms of schemes, and it is unclear how to transport them across the dictionary. What is missing is a construction of this kind that works directly on invertible sheaves on X' and returns an invertible sheaf on X.",
+ "forbidden_terms": [
+  "norme relative à g",
+  "relative norm",
+  "norm",
+  "norme",
+  "N_{X'/X}",
+  "norm map",
+  "determinant"
+ ],
+ "reference": "For a finite morphism g: X' → X with g_*O_{X'} locally free and an invertible O_{X'}-module J', the relative norm N(J') is the invertible O_X-module det(g_*J') ⊗ det(g_*O_{X'})^{-1}, which is the norm of J' relative to g. The notion is defined more generally when the pair (O_X, g_*O_{X'}) satisfies condition (II), but the locally free case is the basic one.",
+ "examples": [
+  "g = identity of X, with any invertible sheaf J': N(J') = J'.",
+  "A finite étale double cover of a curve with J' = O_{X'}: N(J') is trivial.",
+  "A finite flat degree-n cover g with J' = g^*L for an invertible L on X: N(J') ≅ L^{⊗n}.",
+  "A finite flat cover of degree n with an invertible sheaf J' whose pushforward g_*J' is locally free: N(J') is computed as the determinant ratio above."
+ ],
+ "nonexamples": [
+  "The open immersion of a nonempty open subset of a curve: it is not finite, so there is no pushforward dictionary to apply.",
+  "A rank-2 locally free sheaf on a finite flat double cover: it is not invertible, so the construction does not apply.",
+  "The projection A^1_k → Spec k: it is not finite, so the construction does not apply."
+ ],
+ "old_notion": "The plain pushforward g_*J' of the module itself, which is a sheaf on X but in general not invertible.",
+ "leak": []
+}

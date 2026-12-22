@@ -1,0 +1,36 @@
+{
+ "id": "sga3_1_V_39#10",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 573,
+ "term": "algèbre de Lie de G (identifiée aux éléments primitifs)",
+ "move": "Translate an infinitesimal condition through duality into an algebraic equation.",
+ "guiding_question": "Which algebraic equation captures the first-order behavior of a structure?",
+ "situation": "One studies formal groups over a commutative ring k, and wants to understand their infinitesimal behavior purely algebraically. The model example is classical: for a group of smooth transformations, a tangent vector at the identity corresponds to a derivation at the identity, and the commutator of such derivations gives a bracket on the tangent space. For a formal group G, tangent vectors are defined geometrically, as points with values in the dual numbers k[ε]/(ε²) reducing to the identity. This description does not make visible any bracket structure. On the other hand, G has a covariant algebra, the algebra of distributions at the identity, which is a cocommutative bialgebra carrying a multiplication, from which the commutator is available. The aim is to express the first-order data of G inside this algebra, so that the bracket on tangent vectors can be read off from the associative multiplication. Dualizing the multiplication on functions turns the Leibniz rule defining a derivation at the identity into an equation on elements of the distribution algebra involving the comultiplication. What is missing is a notion P: a precise way to single out, within the distribution algebra, the subobject that is identified with the tangent module and is closed under the commutator, so that it inherits a bracket structure and can serve as the infinitesimal invariant of G.",
+ "forbidden_terms": [
+  "Lie algebra",
+  "algèbre de Lie",
+  "primitive elements",
+  "éléments primitifs",
+  "bracket",
+  "commutator"
+ ],
+ "reference": "Let G be a formal group over k with covariant algebra (distribution algebra) H(G). The tangent module of G is identified with the submodule of primitive elements of H(G), that is, those x with Δ(x) = x⊗1 + 1⊗x. Since the commutator [x,y] = xy − yx of primitive elements is again primitive, this submodule is a Lie subalgebra of H(G), and it is called the Lie algebra of G.",
+ "examples": [
+  "The invariant derivation d/dx in the distribution algebra of the formal additive group Ĝ_a, which is primitive",
+  "The element corresponding to the Euler-type derivation x d/dx for the formal multiplicative group Ĝ_m, primitive in its distribution algebra",
+  "The elements E_ij (matrix units) in the distribution algebra of the formal completion of GL_n at identity",
+  "Any tangent vector given by a dual-number point of a formal group, viewed as a distribution of order ≤ 1"
+ ],
+ "nonexamples": [
+  "The unit element 1 of H(G), since Δ(1) = 1⊗1 ≠ 1⊗1 + 1⊗1",
+  "A product xy of two distinct primitive elements, which generally has Δ(xy) containing cross terms x⊗y + y⊗x",
+  "A divided-power element d²/dx²/2 in the distribution algebra of Ĝ_a in characteristic 0, which has a nontrivial cross term in its comultiplication"
+ ],
+ "old_notion": "The tangent space of a group defined geometrically as derivations at the identity, or as dual-number points, with the bracket defined separately by commutators of derivations.",
+ "leak": [
+  "bracket",
+  "commutator"
+ ]
+}

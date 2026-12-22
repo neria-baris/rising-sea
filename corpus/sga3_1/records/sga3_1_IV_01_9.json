@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_01#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 194,
+ "term": "donnée de recollement",
+ "move": "Equip two pullbacks of an object with a comparison isomorphism.",
+ "guiding_question": "What comparison is needed to reconcile two appearances of the same local object?",
+ "situation": "Let f: S′ → S be a morphism whose self-fibre product S′′ = S′ ×_S S′ exists, and let X′ be an object over S′. Pulling X′ back along the two projections of S′′ gives two objects over S′′ that come from the same object but are not obviously related to each other. The model example is a bundle described by its restrictions to the pieces of a cover, where the restrictions to pairwise intersections are matched by specified identifications. The goal is to take data over S′ and produce an object over S, which requires knowing how the two pullbacks along S′′ are to be compared. At present nothing says which comparison is admissible, so the construction cannot be carried out. One wants to decide when an object over S′ can be assembled into an object over S, and this requires a notion P that says what it means for the two pullbacks to be identified over S′′. The open question is whether a notion P can be fixed so that the two pullbacks are reconciled in a canonical way, and whether an object already defined over S carries such a comparison.",
+ "forbidden_terms": [
+  "donnée de recollement",
+  "gluing datum",
+  "recollement",
+  "gluing",
+  "descent datum",
+  "glue"
+ ],
+ "reference": "Given f: S′ → S with S′′ = S′ ×_S S′ existing, projections pr_1, pr_2: S′′ → S′, and an object X′ over S′, set X′′_i = pr_i^*X′. A gluing datum relative to f is an isomorphism c: X′′_1 → X′′_2 of S′′-objects, i.e. an isomorphism over S′′ between the two pullbacks of X′.",
+ "examples": [
+  "f = id_S: S′ = S, S′′ = S, and c = id_{X′} for any object X′ over S.",
+  "f: S′ → S arbitrary and X′ = f^*X for an object X over S, with c the canonical isomorphism between the two pullbacks of f^*X along pr_1 and pr_2.",
+  "f: S′ → S an open immersion covering S, X′ = restriction of a sheaf X on S to S′, with c the canonical identification of restrictions on S′′.",
+  "f a trivial double cover S′ = S ⊔ S, X′ = X ⊔ X over S, with c given by the identity on each component."
+ ],
+ "nonexamples": [
+  "A morphism c: X′′_1 → X′′_2 over S′′ that is a closed immersion onto a proper subobject, not an isomorphism.",
+  "An S′′-morphism that is an isomorphism on one connected component of S′′ but not on another.",
+  "For f a double cover, X′ with pullbacks of different rank along pr_1 and pr_2, so no isomorphism between them exists."
+ ],
+ "old_notion": "",
+ "leak": []
+}

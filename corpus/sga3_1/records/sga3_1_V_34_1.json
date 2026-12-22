@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_34#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 527,
+ "term": "k-algèbre profinie",
+ "move": "Transfer a manageable approximation property to an algebra through its underlying module.",
+ "guiding_question": "Can an algebra inherit useful finiteness from its underlying module?",
+ "situation": "Consider commutative topological algebras over a base ring k that carries its own topology. For a discrete field, a finite-dimensional algebra is the basic example: it has finite-length module approximations, and the earlier theory applies directly. The goal is to treat affine formal objects through complete topological algebras over a broader base, where the same approximation machinery should still be available. The difficulty is that an arbitrary topological algebra need not have finite-length approximations, so the previous theory cannot be transported. One would like to isolate a notion P on such algebras that forces open ideals to exist and yields finite-level control, using only data already present in the algebra's underlying structure. Continuity of multiplication should supply the open ideals once a suitable finiteness condition is imposed on the underlying module. The open question is whether a notion P can be defined so that an algebra inherits enough finiteness from its module to recover the approximations, and whether this notion is stable under the constructions used later.",
+ "forbidden_terms": [
+  "profinite",
+  "profinie",
+  "k-algèbre profinie",
+  "profinite algebra",
+  "pseudocompact",
+  "pseudocompactness"
+ ],
+ "reference": "A commutative topological k-algebra A, where k is a pseudocompact ring, is called profinite if its underlying topological k-module is pseudocompact. The condition concerns the topological k-module structure of A, not the algebra multiplication alone.",
+ "examples": [
+  "F_p^n with the discrete topology, as a finite discrete F_p-algebra.",
+  "Z_p as a Z_p-algebra over itself, where Z_p is compact.",
+  "F_p[[T]] as an F_p-algebra with the T-adic topology.",
+  "k itself as a k-algebra, when k is a pseudocompact ring."
+ ],
+ "nonexamples": [
+  "k[T] with the discrete topology: the underlying module is infinite and discrete, hence not pseudocompact.",
+  "Q_p as a Z_p-algebra: it is locally compact but not compact, and not pseudocompact as a module."
+ ],
+ "old_notion": "Topological algebras admitting finite-length module approximations, as in the earlier theory, which does not cover arbitrary topological algebras.",
+ "leak": []
+}

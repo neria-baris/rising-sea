@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXII_01#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 114,
+ "term": "donnée radicielle tordue",
+ "move": "Express the lattice axioms as conditions on finite schemes and their pairing.",
+ "guiding_question": "Which invariants can be specified locally and checked after a change of coordinates?",
+ "situation": "Let G be a reductive group over a base scheme S, with a maximal torus T that need not be split. Over a field, a split maximal torus comes with finite sets of characters, dual one-parameter subgroups, and an explicit pairing between them, and the behavior of G under reflections is encoded in those finite sets. The model case is the split torus of SL₃: its characters, their dual subgroups, and the standard pairing determine the group's structure. The goal is to attach to every pair (G, T) over an arbitrary base an analogous finite package of data and to prove that the package determines G up to isomorphism. The difficulty is that when T is only étale-locally split, any list of characters written in a chosen basis depends on that basis. Changing the trivialization of T changes the list, so the list cannot be compared across an étale cover. What is missing is a notion P that records the characters and their dual subgroups intrinsically, as finite subschemes with a matching between them, and that is preserved under changes of coordinates on T. One must also determine which constraints on the pairing and on the reflections can be stated over S itself, and which hold only after base change to a splitting cover. A notion P with these properties would let one identify the characters and dual subgroups of G as a single intrinsic object.",
+ "forbidden_terms": [
+  "donnée radicielle tordue",
+  "twisted root datum",
+  "root datum",
+  "radicielle",
+  "tordue",
+  "twisted"
+ ],
+ "reference": "Over a base S with an S-torus T, a twisted root datum in T is a triple (R, R∗, α ↦ α∗) where R is a finite subscheme of Hom(T, G_m,S), R∗ is a finite subscheme of Hom(G_m,S, T), and α ↦ α∗ is an isomorphism from R to R∗. It must satisfy DR1: ⟨α, α∗⟩ = 2 for every α in R, and DR2: R is stable under the maps α ↦ α − ⟨β∗, α⟩β and R∗ is stable under α∗ ↦ α∗ − ⟨α∗, β⟩β∗ for all β.",
+ "examples": [
+  "The split torus of SL₃ over Z, with the six characters eᵢ − eⱼ (i ≠ j), their dual subgroups, and the standard pairing.",
+  "The split group PGL₂ over Z, with the constant finite scheme {±α} of characters and the matching dual scheme {±α∗}, where ⟨α, α∗⟩ = 2.",
+  "The quasi-split unitary group U(3) over a field K with respect to a quadratic extension L/K, where the characters form a finite scheme over L with a Galois-equivariant matching to dual subgroups.",
+  "The split torus G_m,S with both finite schemes empty, which satisfies the conditions vacuously."
+ ],
+ "nonexamples": [
+  "The rank-one case on G_m with α = id and α∗ = id, where the pairing is 1 rather than 2.",
+  "The characters {+1, −1} of the standard representation of SL₂, listed alone without dual subgroups or a bijection between them.",
+  "The single character e₁ − e₂ of a rank-two split torus with its dual, which is not closed under the reflection by e₂ − e₃ and so lacks e₁ − e₃."
+ ],
+ "old_notion": "The classical datum of a split reductive group over a field, defined using a chosen basis of the character lattice of the torus.",
+ "leak": []
+}

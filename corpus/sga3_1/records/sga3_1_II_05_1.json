@@ -1,0 +1,30 @@
+{
+ "id": "sga3_1_II_05#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 91,
+ "term": "bon OS-module",
+ "move": "Select objects for which a natural comparison is a compatible isomorphism.",
+ "guiding_question": "When does a natural comparison identify a construction with its expected linear model?",
+ "situation": "We study modules over a sheaf of rings OS on a scheme S, together with functors that send a quasi-coherent module E to two associated constructions, V(E) and W(E). When the coefficient module is finite free, these constructions behave as expected under extension of scalars. Given an arbitrary OS-module F, one can form two natural objects built from F and from its first-order infinitesimal data, and ask how they relate. A structure E on F supplies an OS-module structure on one side, but nothing guarantees that the natural map between the two sides is linear, or that it is invertible. Our goal is to isolate a notion P among OS-modules for which that natural map is an isomorphism compatible with the module actions. We also want P to be stable under forming endomorphisms, so that automorphism data of such a module inherits the expected linear description. The difficulty is that a twisted scalar action can make a map additively bijective while destroying linearity, so additivity alone is insufficient. Which modules have property P, and how can one test for it?",
+ "forbidden_terms": [
+  "bon OS-module",
+  "good OS-module",
+  "bon",
+  "good",
+  "Lie functor"
+ ],
+ "reference": "An OS-module F is good if the canonical maps F ⊗OS T_{OS/S}(M) → T_{F/S}(M), equivalently F ⊗OS Lie(OS/S, M) → Lie(F/S, M), are isomorphisms of abelian S-groups, so that F/S satisfies (E). These isomorphisms must moreover respect the OS-module structures induced by the condition (E).",
+ "examples": [
+  "OS itself, viewed as a module over itself, when the comparison maps are the expected identifications.",
+  "A finite free OS-module of finite rank, which is the model case where the expected tensor behavior holds.",
+  "The endomorphism module End_OS(F) of a module F that already has the property, by the stability result for endomorphisms."
+ ],
+ "nonexamples": [
+  "A module with a twisted scalar action, whose comparison map is additively bijective but does not respect the OS-module structure.",
+  "A module whose comparison map is injective but fails to be surjective, so the expected linear model is only partly recovered."
+ ],
+ "old_notion": "",
+ "leak": []
+}

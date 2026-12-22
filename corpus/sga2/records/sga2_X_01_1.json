@@ -1,0 +1,32 @@
+{
+ "id": "sga2_X_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_X",
+ "page": 98,
+ "term": "condition de Lefschetz Lef(X, Y)",
+ "move": "Isolate the single linear fact that a comparison proof consumes, name it as a property of the pair, and separate its consequences from the criteria that verify it.",
+ "guiding_question": "Which single fact about the simplest (linear) objects does my comparison argument actually use, and can I assume it by name and verify it separately?",
+ "situation": "Let X be a projective scheme over a field k, and let Y be a hyperplane section of an ample line bundle on X, so Y is an effective Cartier divisor. One wants to compare finite étale covers of Y with those of Zariski neighbourhoods U of Y in X. Nilpotent thickenings do not change étale covers, so the comparison on Y itself is automatic once a suitable formal object is available. The difficulty is that this formal object is not an open part of X, and no general theorem produces maps on a neighbourhood from data defined only along Y. The known formal comparison theorems require properness over the base, which fails for an arbitrary non-proper open U. The step to prove is that, for every such U, the functor from étale covers of U to étale covers of Y is fully faithful. This would give connectedness of U and surjectivity of the map from the fundamental group of Y to that of U. A natural route is to isolate a notion P of the pair (X, Y) that controls linear objects, show that P implies the statement about covers by formal arguments, and verify P separately using coherent-sheaf tools. What remains open is the precise form of P and whether it holds in the model case.",
+ "forbidden_terms": [
+  "Lef(X, Y)",
+  "condition de Lefschetz",
+  "Lefschetz condition",
+  "Lefschetz",
+  "Lef",
+  "formal completion",
+  "completion along Y"
+ ],
+ "reference": "For a scheme X and a closed subscheme Y, the pair (X, Y) satisfies the condition if, for every open subset U of X containing Y and every locally free coherent sheaf E on U, the restriction map from the global sections of E over U to the global sections of E over the formal completion of X along Y is an isomorphism.",
+ "examples": [
+  "Any scheme X with Y = X: the formal completion of X along itself is X, so the comparison is tautological.",
+  "Any scheme X with Y = X_red where X is nonreduced: Y and X have the same underlying space, so the only open U containing Y is X, and the formal completion is X.",
+  "A complete local noetherian ring A viewed as X = Spec A with Y its closed point: the only open subset containing the closed point is X itself, so the comparison is tautological."
+ ],
+ "nonexamples": [
+  "A^1 over a field with Y the origin and U = A^1 minus a point other than the origin: sections of the structure sheaf on U form a proper subring of the power series ring at the origin, so the restriction is not surjective.",
+  "P^2 over a field with Y a line and U = P^2 minus a point off the line: by Hartogs, global functions on U are constant, while the formal completion along the line has infinite-dimensional global functions, so the restriction is not an isomorphism."
+ ],
+ "old_notion": "",
+ "leak": []
+}

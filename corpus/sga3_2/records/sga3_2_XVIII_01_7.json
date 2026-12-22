@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_XVIII_01#7",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 403,
+ "term": "ab est défini (produit défini dans X)",
+ "move": "Define the partial operations by membership in pairwise projections of a common multiplication graph.",
+ "guiding_question": "How can multiplication and division share coherent domains when their algebraic expressions are only partially defined?",
+ "situation": "Let X be a group scheme over a base S, with a generic law given by a multiplication morphism, and let W be the closed subscheme of X x X x X consisting of triples (a, b, c) with c = ab. For sections a and b of X over an S-scheme S', one wants to attach meaning to a combination of a and b even when the generic law does not yield a section of X over S' from them. The model example is the group G_m, where every pair of sections has a combination in the ambient group and the question is trivial. Consider instead an open subscheme U of G_m, where a pair of sections may have a combination in G_m that lies outside U. The goal is to construct an S-group whose law extends the given generic law on X, so that the combination rule is compatible with the two partial inverse operations that can be read off from W. What is missing is a notion P that determines, for a given pair of sections, whether the combination is admissible. The difficulty is that the admissible pairs need not coincide with a natural image of W, so the notion P must be phrased through W itself, and it must be coherent enough that the associativity condition for a group germ can be stated.",
+ "forbidden_terms": [
+  "ab est défini",
+  "produit défini",
+  "défini",
+  "defined product",
+  "is defined",
+  "defined",
+  "pr_12",
+  "projection"
+ ],
+ "reference": "For sections a, b of X over an S-scheme S', the product ab is said to be defined if and only if there exists a section c of X over S' such that (a, b, c) lies in W(S'), where W is the subscheme of X x X x X given by the graph of multiplication. Equivalently, the pair (a, b) lies in the image pr_12(W)(S') of the first two coordinates of W. In the original passage the base is written as S, but the same condition applies over any base S'.",
+ "examples": [
+  "Over S' = Spec k with X = G_m: for the sections a = 2 and b = 3, the section c = 6 lies in X(k) and (a, b, c) lies in W(k), so the combination is admissible.",
+  "Over any base, with X = GL_n and sections a, b given by invertible matrices, the section c = ab is an invertible matrix, so the pair is admissible.",
+  "With U = G_m minus the closed point {1} over a field k, and a = 2, b = 3, the section c = 6 lies in U(k) and the pair is admissible.",
+  "A pair of sections over Spec k[t, t^(-1)] of U with product again a unit of U, such as a = t and b = t^(-1) with c = 1 in U, is admissible when 1 lies in U."
+ ],
+ "nonexamples": [
+  "With U = G_m minus {1} over Q, the sections a = 2 and b = 1/2 have product 1, which is not a section of U, so no c exists and the pair is not admissible.",
+  "With U = G_m minus {1} over Q, the sections a = 3 and b = 1/3 give product 1 outside U, so no admissible c exists.",
+  "A pair of sections whose product would require a point of the removed closed subscheme over the base, so that no section c of X over S' fits in W(S')."
+ ],
+ "old_notion": "Total multiplication X x X -> X, under which the product of any two sections is always defined.",
+ "leak": []
+}

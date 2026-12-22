@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_20#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~4",
+ "page": 160,
+ "term": "lieu singulier de X (Sing(X))",
+ "move": "Collect local failures into a locus and study its topology.",
+ "guiding_question": "When does a set of local failures become closed?",
+ "situation": "Let X be a locally noetherian scheme and fix a point x of X. The stalk at x encodes the germ of X near x, and one can ask whether x satisfies a notion P that controls how that germ behaves. A standard model is the exceptional set of a plane algebraic curve: the points where the curve fails to look like a simple one-parameter family form a finite set, and in that case the bad set is visibly closed. The goal is a general theory that explains when the set of points failing a notion P is closed in X. Checking each point individually is not enough. For an arbitrary noetherian scheme, the complement of the bad set need not be open, and no pointwise test controls this. What is missing is a principle that turns a family of pointwise failures into a closed set. One approach collects all failures of a notion P and asks what additional hypothesis makes their union closed, then tests this on curves, cones, and nonreduced schemes. A criterion at the generic point would then yield openness of the good locus.",
+ "forbidden_terms": [
+  "Sing(X)",
+  "singular locus",
+  "singular points",
+  "lieu singulier",
+  "singular",
+  "régulier",
+  "regular",
+  "regularity"
+ ],
+ "reference": "For a locally noetherian prescheme X, Sing(X) is the set of points x of X at which the local ring O_{X,x} is not a regular local ring; equivalently, X is not regular at x. A point lies in Sing(X) precisely when its local ring fails to be regular.",
+ "examples": [
+  "The origin of the cusp y^2 = x^3 over a field: its local ring is not regular.",
+  "The origin of the node xy = 0 in the affine plane: its local ring is not regular.",
+  "The unique point of Spec k[x]/(x^2): the local ring k[x]/(x^2) has embedding dimension 1 but dimension 0, so it is not regular.",
+  "The vertex of the cone Spec k[x,y,z]/(xy - z^2): the local ring at the origin is not regular."
+ ],
+ "nonexamples": [
+  "The origin of the affine line Spec k[t]: its local ring is a discrete valuation ring, hence regular.",
+  "The generic point of the x-axis in Spec k[x,y]/(xy): its local ring is a field, hence regular."
+ ],
+ "old_notion": "Jacobian-criterion smoothness for varieties over an algebraically closed field, which only examines closed points.",
+ "leak": []
+}

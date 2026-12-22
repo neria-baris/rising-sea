@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_15#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~3",
+ "page": 380,
+ "term": "schéma essentiellement libre",
+ "move": "Require coordinatewise detection of equations after a descent-compatible covering, allowing split summands of free objects.",
+ "guiding_question": "Which coordinate-level property makes vanishing of my constraints uniformly expressible by equations on the parameter space, and can I obtain it after a cover?",
+ "situation": "Let X be a scheme over a base S, and consider the functor that records where a closed subscheme of X becomes all of its ambient scheme after base change. For a single affine ring, this condition can be tested by coordinates: vanishing of finitely many elements in a chosen basis of the algebra is equivalent to containment. Over a local artinian base, a flat module admits such a basis, so the equations are uniform. Over a general base, however, the coordinates of X need not be detected after every base change by one fixed family of equations on the parameter space, and this obstructs representability of the equality locus by a closed subscheme of S. The goal is to show that the functor is representable, which would then yield the transporter of two morphisms and a criterion for their coincidence. What is missing is a notion P of the morphism X → S, local on S and stable under suitable base changes, that guarantees such uniform coordinate equations exist. One must determine which property P makes the constraints expressible by equations on S, and whether P can be arranged after a faithful covering base change, without assuming a global basis.",
+ "forbidden_terms": [
+  "essentially free",
+  "essentiellement libre",
+  "essentially libre",
+  "faithfully flat",
+  "projective",
+  "free morphism"
+ ],
+ "reference": "A morphism f: X → S is essentially free if S admits an affine open covering {S_i} such that, for each i, there exist an affine S_i-scheme S'_i that is faithfully flat over S_i and an affine open covering of X ×_S S'_i whose rings are projective modules over the ring of S'_i. Equivalently, after a suitable faithfully flat affine base change refining a Zariski covering of S, X becomes locally projective over the base.",
+ "examples": [
+  "Spec(A) → Spec(R) with A a finitely generated projective R-module, such as R[x]/(x^2 - a) over a ring R where it is locally free.",
+  "The affine line A^n_S → S, whose coordinate rings are free over the base.",
+  "A finite étale morphism of schemes, locally free of finite rank over the base.",
+  "The identity morphism S → S, taking S'_i = S_i and the trivial cover."
+ ],
+ "nonexamples": [
+  "The closed immersion Spec(k) → Spec(k[t]) at the origin, since k[t]/(t) is not projective over k[t] and remains non-projective after base change.",
+  "The closed immersion Spec(k[x]/(x^2)) → Spec(k[x]), whose coordinate ring is not projective over the affine line.",
+  "The inclusion Spec(Z/p) → Spec(Z), which is not flat over Z and so cannot be locally projective after a faithfully flat base change."
+ ],
+ "old_notion": "Locally free of finite rank (locally projective over the base), which requires the projectivity condition directly on S rather than after a faithfully flat covering.",
+ "leak": []
+}

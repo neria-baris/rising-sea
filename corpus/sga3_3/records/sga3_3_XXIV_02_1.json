@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXIV_02#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 229,
+ "term": "schéma de Dynkin (S-schéma de Dynkin)",
+ "move": "Make vertices a finite twisted constant scheme and carry links and lengths on it.",
+ "guiding_question": "Which pieces of a diagram must travel together under changes of labels?",
+ "situation": "Consider a split reductive group G over a base scheme S. One wants a combinatorial invariant of G that records its root configuration in a way that survives descent along étale covers. For SL₃ the relevant configuration is the familiar A₂ pattern. The goal is to attach to every such group an object that is independent of any labelling of its simple roots and can be descended without choosing a global numbering. Existing constructions fix a numbering, so they cannot see how the étale fundamental group permutes the simple roots: a fixed labelled combinatorial object does not record that monodromy. Section 3.2 asserts that a certain class of finite covering data descends effectively, but it is unclear which pieces of that data must be transported together when labels change, and whether the descent statement applies as written. Building the invariant in 3.3 depends on settling this. We need a notion P that identifies the correct collection of data, carries its labelling and weight information along with it, and makes the descent statement applicable.",
+ "forbidden_terms": [
+  "Dynkin",
+  "schéma de Dynkin",
+  "S-schéma de Dynkin",
+  "Dynkin scheme",
+  "Dynkin diagram",
+  "diagramme de Dynkin"
+ ],
+ "reference": "A Dynkin scheme over S is a finite étale S-scheme Δ together with a closed subscheme L of Δ ×_S Δ disjoint from the diagonal, and a morphism Δ → {1,2,3}_S. Étale-locally on S, such data is isomorphic to a constant finite set with a symmetric link relation and values in {1,2,3}.",
+ "examples": [
+  "Δ = one point over S, L empty, value 1 (type A₁).",
+  "Δ = two points over S, L the off-diagonal pair, values 1 and 1 (type A₂).",
+  "Δ = two points with a double link between them, values 1 and 2 (type B₂).",
+  "Δ = Spec of a quadratic étale algebra over S with its two points swapped by monodromy, L the off-diagonal pair, values 1 (A₂ twisted by a quadratic extension)."
+ ],
+ "nonexamples": [
+  "Δ = two points with L meeting the diagonal, i.e. a loop at a vertex, so L is not disjoint from the diagonal.",
+  "Δ = Spec of k[ε]/(ε²) over a field, with one point: finite but not étale, since the fibre is nonreduced.",
+  "Δ = two points with a link between them but a value 4 assigned to one point, outside {1,2,3}."
+ ],
+ "old_notion": "A fixed labelled Dynkin diagram of a split group over a field, with a chosen numbering of simple roots, which cannot be descended without that numbering.",
+ "leak": []
+}

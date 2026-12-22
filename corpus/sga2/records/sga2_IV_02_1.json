@@ -1,0 +1,33 @@
+{
+ "id": "sga2_IV_02#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IV",
+ "page": 49,
+ "term": "enveloppe injective",
+ "move": "Identify the wanted object as the minimal enlargement of its simplest piece that has the required property, and import existence and uniqueness from the general theory of such enlargements.",
+ "guiding_question": "Can my object be described as the smallest one with a given property containing a given simple piece, so that a general theorem supplies existence and uniqueness?",
+ "situation": "Let A be a noetherian local ring with residue field k, and work in the abelian category of A-modules. Known examples show how such a setting behaves: the abelian group Z sits inside Q, and Z/p sits inside Q_p/Z_p, where the larger object is the dualizing module of Z_p. The goal is to prove that a dualizing module exists, is unique up to non-canonical isomorphism, and is characterized by its embedding of the residue field. Injectivity of the target alone does not pin it down. An injective object containing k can carry extra direct summands, and these would enlarge Hom(k, -) and destroy duality. What is missing is a notion P that selects, from the injective objects containing a given simple piece, exactly one object up to isomorphism, together with a guarantee that such an object exists for every module. Establishing a notion P of this kind would yield the theorem for every noetherian local ring without reduction to the regular case, and would also show that a dualizing module is locally artinian.",
+ "forbidden_terms": [
+  "injective envelope",
+  "enveloppe injective",
+  "injective hull",
+  "envelope",
+  "minimal",
+  "minimality"
+ ],
+ "reference": "An injective envelope of an object M of an abelian category with enough injectives is an injective object E together with a monomorphism M → E such that E is minimal among injective objects containing M: any injective subobject E' of E that contains M equals E.",
+ "examples": [
+  "Q is an injective envelope of Z as abelian groups.",
+  "Z/4 ⊂ Q/Z is an injective envelope of Z/4 as a Z-module.",
+  "k is an injective envelope of the field k, viewed as a module over itself.",
+  "Z/p ⊂ Q_p/Z_p is an injective envelope of Z/p as a Z_p-module."
+ ],
+ "nonexamples": [
+  "Z ⊂ Q ⊕ Q/Z is injective and contains Z, but the proper subobject Q already contains Z and is injective.",
+  "Z/4 ⊂ Q/Z ⊕ Q/Z is injective and contains Z/4, but the proper subobject Q/Z already contains Z/4 and is injective.",
+  "Z ⊂ Z ⊕ Q is not injective at all, since Z is not an injective Z-module."
+ ],
+ "old_notion": "Any injective object containing M, which need not be unique and may carry extra summands.",
+ "leak": []
+}

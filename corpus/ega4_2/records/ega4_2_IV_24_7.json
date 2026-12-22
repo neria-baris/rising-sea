@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_24#7",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 193,
+ "term": "P-anneau",
+ "move": "Promote a property of a canonical map to a property of its source.",
+ "guiding_question": "Which comparison-map property makes the original object well behaved?",
+ "situation": "Let A be a semi-local noetherian ring with completion Â. One wants to transfer local properties of A to Â, so that statements proved on the complete side descend to A under a uniform hypothesis. A complete ring is the model case: there, the fibres of the completion-induced data are as tame as one could wish, and the checks one performs on them behave well. The obstacle is that the locus where local behaviour is compared is not controlled by flatness alone. Flatness of the completion guarantees that fibre dimensions and openness behave, but it does not by itself certify the comparison between the loci involved. One would need a notion P strong enough to make that comparison work, and it is not yet clear which condition on the rings or maps supplies it. The aim is to identify such a notion P so that the reduction of the semilocal case to local factors goes through. Which property of the comparison map makes the original object well behaved, and under what conditions does it hold?",
+ "forbidden_terms": [
+  "P-anneau",
+  "P-ring",
+  "P-morphism",
+  "P-morphisme",
+  "formal fibre",
+  "propriété P"
+ ],
+ "reference": "A semi-local noetherian ring A is said to have property P, or to be a P-ring, if every formal fibre Spec(Â ⊗_A k(x)), for x in Spec(A), has property P. Equivalently, the completion map A → Â is a P-morphism.",
+ "examples": [
+  "Z_p, the p-adic integers: a complete discrete valuation ring whose formal fibres are fields.",
+  "Z: its completions at its primes are again fields or Z itself, and all formal fibres are fields.",
+  "k[x,y], a polynomial ring over a field k: finitely generated algebras over a field satisfy the condition.",
+  "Any field k, which trivially satisfies the condition because its only formal fibre is k itself."
+ ],
+ "nonexamples": [
+  "Nagata's classical noetherian local domain whose completion has a non-reduced formal fibre.",
+  "A discrete valuation ring with an inseparable residue field extension, whose completion is flat but whose formal fibre fails the condition."
+ ],
+ "old_notion": "The older, stronger requirement that the completion map be regular, meaning flat with regular fibres.",
+ "leak": []
+}

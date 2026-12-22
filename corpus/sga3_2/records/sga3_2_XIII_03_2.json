@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIII_03#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 206,
+ "term": "nil-espace de a (dans g)",
+ "move": "Saturate a kernel under iteration of the operator so that the resulting subspace is closed under the structure and stable under normalizing.",
+ "guiding_question": "Does iterating my operator until it stabilizes give a piece that is closed and self-contained where the one-step kernel is not?",
+ "situation": "Let g be a Lie algebra over a commutative ring k that need not contain the rational numbers. Over the complex numbers, Killing, Cartan and Chevalley attached to each element a of a Lie algebra a distinguished subalgebra that contains a, and they used its structure to study regular elements and Cartan subalgebras. For a diagonal matrix with distinct entries in gl_n, this subalgebra is the diagonal matrices. The classical proofs rely on characteristic zero tools, such as exponentials of nilpotent operators and analytic density, which are unavailable over an arbitrary ring. The goal is to rebuild the theory of regular elements and Cartan subalgebras in this generality. One needs a notion P, attached to each element a of g, that is closed under the bracket, normalizes itself, and whose dimension can serve as the regularity criterion. Which notion P should be used?",
+ "forbidden_terms": [
+  "nil-espace de a (dans g)",
+  "nil-espace",
+  "nil-space",
+  "Nil(a, g)",
+  "Nil(a)",
+  "nilspace"
+ ],
+ "reference": "Let g be a Lie algebra over a commutative ring and let a be in g, with ad(a): g -> g the map x -> [a, x]. The nil-space Nil(a, g) is the union over all m of Ker ad(a)^m, that is, the set of x in g such that ad(a)^m(x) = 0 for some integer m. It is a subalgebra of g that contains a and is self-normalizing.",
+ "examples": [
+  "gl_n over a field with a = diag(1, 2, ..., n): the diagonal matrices, since ad(a) is invertible on off-diagonal entries.",
+  "sl_2 over a field with a = e (the nilpotent matrix): all of sl_2, since ad(e) is nilpotent on sl_2.",
+  "Any abelian Lie algebra g and any a in g: all of g, since ad(a) = 0.",
+  "A regular semisimple element a of a split semisimple Lie algebra over a field: a Cartan subalgebra containing a."
+ ],
+ "nonexamples": [
+  "sl_2 with a = e: the line k·e = Ker ad(e), which is strictly smaller than the whole algebra, so the first kernel alone is not the answer.",
+  "gl_2 with a = diag(1, 0): the line k·a, since the off-diagonal entries of gl_2 are eigenvectors of ad(a) with nonzero eigenvalues and are therefore excluded.",
+  "gl_2 with a = diag(1, 0): the off-diagonal part of gl_2, which is excluded because it contains no element killed by a power of ad(a) and does not contain a."
+ ],
+ "old_notion": "The centralizer Ker ad(a) of a, which captures only the first step of the iteration and is not in general self-normalizing.",
+ "leak": []
+}

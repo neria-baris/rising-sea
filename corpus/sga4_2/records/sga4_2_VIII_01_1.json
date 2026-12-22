@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VIII_01#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 217,
+ "term": "point géométrique",
+ "move": "Replace a point by a point equipped with a separably closed residue extension.",
+ "guiding_question": "What enlargement of a test point makes local observations decisive?",
+ "situation": "Let X be a scheme and let F be a sheaf on its small étale site. We want a family of test points, each carrying a local observation, such that a morphism of sheaves that is an isomorphism on every test point is an isomorphism everywhere. Ordinary scheme-theoretic points do not suffice. At an ordinary point x, the stalk of F is taken with respect to the residue field k(x) alone, but étale neighbourhoods of x can have several branches, and a finite étale cover of k(x) need not split. Two sheaves can therefore agree on every ordinary point and still differ. For the spectrum of a field k, the model example is a single test point whose field is rich enough that every finite étale cover of k becomes trivial over it. That choice makes the observation decisive in the simplest case. What is missing is the general construction: a notion P attached to each point of X, built from the residue field, that enlarges the observation so that stalks over these enlarged points detect isomorphisms of sheaves on arbitrary schemes, including non-reduced and non-noetherian ones. The task is to propose P and to justify why the enlargement is exactly what the diagnosis requires.",
+ "forbidden_terms": [
+  "geometric point",
+  "point géométrique",
+  "separably closed",
+  "séparablement clos",
+  "separable closure",
+  "geometric"
+ ],
+ "reference": "A geometric point of a scheme X is an X-scheme ξ, with structure morphism ξ → X, such that ξ is the spectrum of a separably closed field Ω. Equivalently, it is a point x of X together with a separably closed field extension Ω of the residue field k(x), up to the evident identification. The condition that ξ is a scheme is automatic, so the content lies in the X-scheme structure and the separable closedness of Ω.",
+ "examples": [
+  "Spec k^sep → Spec k, where k^sep is a separable closure of a field k.",
+  "Spec of an algebraic closure of F_p mapping to the closed point (p) of Spec Z.",
+  "Spec C → Spec R, sending the closed point of Spec R to a separably closed extension C.",
+  "Spec Q̄ → Spec Q, where Q̄ is an algebraic closure of Q."
+ ],
+ "nonexamples": [
+  "Spec R → Spec R, since R is not separably closed.",
+  "Spec F_{p^2} → Spec F_p, since F_{p^2} is a finite extension of F_p that is not separably closed.",
+  "The generic point Spec Q(t) → Spec Q(t), since Q(t) is not separably closed."
+ ],
+ "old_notion": "An ordinary scheme-theoretic point x of X, that is, a point together with its residue field k(x) and no separably closed extension.",
+ "leak": []
+}

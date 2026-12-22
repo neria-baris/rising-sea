@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_IV_01#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 223,
+ "term": "morphisme quasi-compact",
+ "move": "Replace a finiteness hypothesis on the ambient object by the relative condition on the map that preserves the one finiteness consequence actually used.",
+ "guiding_question": "Where does my argument extract a finite subfamily, and can I require that of the map, uniformly over its target, instead of requiring it of the whole space?",
+ "situation": "Let f: X → Y be a morphism between preschemes, with no separatedness assumed. Over a noetherian setting, the topology of X is controlled by finitely many affine charts, and every open subset of a noetherian space is again covered by finitely many affine pieces. This is the model case. For a general base Y the picture changes. An open subset of an affine scheme may need infinitely many affine charts, so counting charts on X alone bounds nothing uniformly over Y. One wants a property P of the morphism f, stable under composition and base change, which says that f behaves uniformly over its target, so that fibres and images of f can be controlled. A natural test is whether, for each affine piece of Y, the corresponding part of X can be gathered into finitely many affine charts. No such notion P is currently available for arbitrary Y. The task is to find a precise definition of P that holds for morphisms from noetherian preschemes and for morphisms to affine bases from finitely charted X, and that is stable under the usual operations. Which condition on f should replace finiteness of charts on X itself?",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasi-compacte",
+  "quasi-compactness",
+  "morphisme quasi-compact",
+  "quasi-compact morphism",
+  "compact",
+  "preimage"
+ ],
+ "reference": "A morphism of preschemes f: X → Y is quasi-compact if the underlying continuous map is quasi-compact, i.e. the preimage of every quasi-compact open subset of Y is quasi-compact. Equivalently, for each affine open V of Y, the open set f⁻¹(V) is quasi-compact. The condition is stable under composition and base change.",
+ "examples": [
+  "Any morphism whose source X is a noetherian prescheme, since every open subset of X is then quasi-compact.",
+  "Any affine morphism, such as Spec B → Spec A for a ring map A → B.",
+  "Any morphism to an affine base from a prescheme covered by finitely many affine opens.",
+  "Any closed immersion, since it is affine and hence quasi-compact."
+ ],
+ "nonexamples": [
+  "The map from a disjoint union of countably many copies of Spec k to Spec k, whose preimage of the whole base is not quasi-compact.",
+  "The open immersion of an open subset of an affine scheme that is not covered by finitely many affine opens and whose preimage over a quasi-compact open is not quasi-compact."
+ ],
+ "old_notion": "Requiring the source X itself to be quasi-compact (or noetherian), a hypothesis on the space rather than on the morphism.",
+ "leak": []
+}

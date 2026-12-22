@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_05#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 39,
+ "term": "opérateur différentiel (ordre non précisé)",
+ "move": "Let an auxiliary bound be chosen locally, so that the union of the filtered pieces satisfies gluing.",
+ "guiding_question": "Does my definition contain a uniform bound that should only be required locally?",
+ "situation": "Let X be a topological space and consider sheaves of abelian groups F and G on X. Take the case where X is the real line R and F and G are both the sheaf of smooth functions. A candidate map D: F to G is given by D(f) = sum over k of phi_k times f^(k), where the bump functions phi_k are supported on disjoint intervals tending to infinity. Each point of R has a neighbourhood meeting only finitely many supports, so D is well defined and is determined by its restrictions to small open sets. However, the number of contributing terms is not controlled uniformly across R, so no single bound fixes the behaviour of D everywhere. The question is whether the class of all such maps forms a notion P: a property of a homomorphism of sheaves that can be checked on an open cover, is closed under gluing, and is stable under restriction. One wants to show that the maps with property P are exactly those obtained by gluing local data, and to decide whether P can be stated without fixing any global parameter in advance. A map that is additive but not compatible with restriction, such as evaluation at a fixed point, must fail P, so the notion must exclude non-local behaviour as well as unbounded growth near a point. Establish whether P is preserved under composition with multiplication by smooth functions.",
+ "forbidden_terms": [
+  "differential operator",
+  "opérateur différentiel",
+  "differential",
+  "operator",
+  "order",
+  "opérateur",
+  "ordre"
+ ],
+ "reference": "An additive homomorphism D: F to G of sheaves of abelian groups, where F and G are modules over a sheaf of rings S, is a differential operator relative to S if every point x of X has an open neighbourhood U and an integer n at least 0 such that the restriction D|U is a differential operator of order at most n on U. Here an operator on U has order at most n when, for any n+1 sections f_0, ..., f_n of S over U, the iterated commutator [...[D, f_0], ..., f_n] vanishes.",
+ "examples": [
+  "Multiplication by a fixed smooth function on the sheaf of smooth functions on R (order zero, so bounded everywhere).",
+  "The first derivative f to f' on the sheaf of smooth functions on R (bounded order one globally).",
+  "The exterior derivative on the sheaf of smooth differential forms on a manifold (first order, compatible with restriction).",
+  "f to sum over k of phi_k f^(k) on smooth functions on R, with bumps phi_k escaping to infinity (order finite near each point, unbounded globally)."
+ ],
+ "nonexamples": [
+  "Evaluation at a fixed point 0 of R: additive, but it does not define a homomorphism of sheaves because it depends on whether 0 lies in an open set.",
+  "f to sum over k of phi_k f^(k) on smooth functions on R with all bumps phi_k supported near 0: no neighbourhood of 0 gives a finite bound on the number of terms.",
+  "Composition f to f composed with a homeomorphism sigma of R: additive, but it moves supports, so it is not a homomorphism of sheaves on R."
+ ],
+ "old_notion": "A sheaf map admitting a single global integer bound on its order, i.e. the same notion with the bound fixed in advance over all of X.",
+ "leak": []
+}

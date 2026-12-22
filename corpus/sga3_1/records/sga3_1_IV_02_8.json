@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_IV_02#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 203,
+ "term": "relation d'équivalence définie par f",
+ "move": "Extract a relation as the kernel pair of a map.",
+ "guiding_question": "Which pairs become indistinguishable under a given transformation?",
+ "situation": "Let C be a category with enough limits, and let f: X → Y be a morphism in C. A quotient of X by f is supposed to identify exactly those points of X that f cannot tell apart, yet the construction of a quotient alone does not say which points get identified. In the model case of plain maps of sets, this bookkeeping is easy to see: points sent to a common value are the ones f does not separate. The research problem is to make that bookkeeping available inside C for an arbitrary morphism. Given f, one wants a canonical notion P on X, attached to f without any choices, that encodes the identifications f imposes. What is missing is a construction of notion P that works in general, together with a check that notion P is structured well enough to be used when forming quotients. Solving this would let the identifications made by f be read off directly from f.",
+ "forbidden_terms": [
+  "relation d'équivalence",
+  "equivalence relation",
+  "équivalence",
+  "R(f)",
+  "kernel relation",
+  "fibre product",
+  "fiber product",
+  "monomorphism"
+ ],
+ "reference": "Let f: X → Y be a morphism in a category C that has fibre products. The relation d'équivalence définie par f in X, denoted R(f), is the image of the canonical monomorphism X ×_Y X → X × X, viewed as a subobject of X × X. It is a C-equivalence relation on X, meaning it is reflexive, symmetric and transitive in the sense of C.",
+ "examples": [
+  "For a map of sets f: X → Y, R(f) is the set of pairs (x, x') in X × X with f(x) = f(x').",
+  "For a group homomorphism f: G → H, R(f) is the subgroup of G × G consisting of pairs (g, g') with f(g) = f(g').",
+  "For a linear map f: M → N of modules over a ring, R(f) is the submodule of M × M of pairs (m, m') with f(m) = f(m').",
+  "For a continuous map f: X → Y of topological spaces, R(f) is the closed subspace of X × X of pairs (x, x') with f(x) = f(x') when Y is Hausdorff."
+ ],
+ "nonexamples": [
+  "On the real line, the relation x ~ y iff |x − y| < 1 is reflexive and symmetric but not transitive, so it cannot be R(f) for any f.",
+  "On a set, the relation x ~ y iff x ≠ y is symmetric but not reflexive, so it fails to be an equivalence relation.",
+  "On the vertices of a directed graph, the relation x ~ y iff there is an arrow from x to y is generally not symmetric, so it does not satisfy the required properties."
+ ],
+ "old_notion": "An equivalence relation given by listing identified pairs by hand, without reference to any morphism.",
+ "leak": []
+}

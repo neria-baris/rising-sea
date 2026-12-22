@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_III_10#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~2",
+ "page": "154",
+ "term": "schémas formels algébrisables",
+ "move": "When a comparison functor is fully faithful but not essentially surjective, treat lying in its image as a property, unique up to unique isomorphism, and look for criteria that guarantee it.",
+ "guiding_question": "Which objects of the approximate or idealized world actually come from the concrete one, and what extra structure relative to an object already known to come from it would force this?",
+ "situation": "Consider objects built over a complete local base ring A, where each object is a limit of pieces living over the finite levels of A. Some of these objects are known to be genuinely concrete: the limit of a proper concrete object over A is one such, and morphisms between concrete objects can be encoded by their graphs and recovered from compatible systems on the finite levels. Yet approximate objects over A are far more numerous. Compact analytic spaces with no concrete model, and infinitesimal deformations of a complete variety whose limit need not be concrete, suggest that most approximate objects do not come from a genuine proper object over A. The problem is to determine which approximate objects over A are limits of proper objects over A. Let P be a notion P that would single out exactly this class, with uniqueness of the proper model as a consequence. What is missing is a criterion that is necessary and sufficient for an approximate object to have a concrete model, together with a proof that such a model is determined up to a unique isomorphism, and that the class behaves well under finite morphisms.",
+ "forbidden_terms": [
+  "algebrizable",
+  "algebraizable",
+  "algébrisable",
+  "algébrisables",
+  "algebrizable formal schemes",
+  "algebraic",
+  "formal scheme"
+ ],
+ "reference": "Let A be a noetherian adic ring with ideal of definition I. A formal scheme X over Spf(A) is algebrizable if there exists a proper Spec(A)-scheme Y such that X is isomorphic, as a formal scheme over Spf(A), to the I-adic completion of Y. Equivalently, X lies in the essential image of the fully faithful completion functor from proper Spec(A)-schemes to proper formal Spf(A)-schemes, and then Y is unique up to unique isomorphism.",
+ "examples": [
+  "The I-adic completion of a proper curve over A, taken along the ideal of definition.",
+  "The completion of a closed subscheme of projective space over A cut out by homogeneous equations.",
+  "The completion of a finite flat A-scheme, which is proper and has a proper model over A.",
+  "The completion of a projective A-scheme along its closed fiber, viewed as a formal scheme over Spf(A)."
+ ],
+ "nonexamples": [
+  "The completion of the affine line over A: a formal scheme over Spf(A) that is not proper.",
+  "A proper formal scheme over Spf(A) that is an infinitesimal deformation of a projective variety whose limit has no proper model over Spec(A).",
+  "A compact analytic space over A admitting no proper scheme over Spec(A) with the same completion."
+ ],
+ "old_notion": "Proper formal Spf(A)-schemes, the larger class from which this notion selects a subcategory.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_06#9",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 52,
+ "term": "limite inductive locale",
+ "move": "Reverse variance to obtain a dual universal construction.",
+ "guiding_question": "Can a known limit construction be dualized to obtain the desired one?",
+ "situation": "Let 𝒯 be a site and let ℒ be an indexing category of filtered type. One is given a family of sheaves on 𝒯 attached to the objects of ℒ, together with transition maps, but the refinement data relating these sheaves are available only locally on 𝒯 and do not assemble into a single global diagram over ℒ. Over a point, the corresponding construction for filtered diagrams of sets is well understood: it commutes with stalks and preserves exactness. The goal is to build the analogous object on 𝒯 for families of this local kind, so that the result is a sheaf whose exactness properties can be checked on local pieces. Naive attempts fail. No global diagram over ℒ is available, and the presheaf-level assembly is not a sheaf in general. What is missing is a notion P that, once imposed on such a local family, forces the assembled object to be a well-defined sheaf with the desired commutation properties. It is unclear which existing construction, if any, can be adapted to supply notion P.",
+ "forbidden_terms": [
+  "limite inductive locale",
+  "local inductive limit",
+  "limite inductive",
+  "inductive limit",
+  "colimit",
+  "opposite category"
+ ],
+ "reference": "The local inductive limit is the functor from local inductive systems of sheaves on 𝒯 indexed by ℒ to sheaves on 𝒯, defined as the local projective limit functor of 8.1.3 applied to the opposite category. Concretely, it is a functor from Hom_𝒮(ℒ, e)^op to (Γe)^op = (𝒯)^∼, so it assigns to each local inductive system a sheaf on 𝒯 by reversing the arrows of the local projective construction.",
+ "examples": [
+  "The local inductive limit of the constant local inductive system on 𝒯 with value a sheaf F and identity transition maps.",
+  "The local inductive limit of a local inductive system indexed by a category with a single object e, which returns the sheaf attached to e.",
+  "The image under the functor of the opposite of a local projective system of sheaves, read through the construction of 8.1.3 in the opposite category.",
+  "The local inductive limit of a local inductive system over a filtered ℒ whose transition maps are all isomorphisms, which is isomorphic to each term of the system."
+ ],
+ "nonexamples": [
+  "The global colimit of a diagram of sheaves indexed by ℒ, which requires a single global indexing diagram rather than local refinement data.",
+  "The local projective limit of a local projective system of sheaves on 𝒯 in the original (non-reversed) category, which uses the arrows in the other direction.",
+  "The presheaf-level direct limit of a local family without sheafification, which need not be a sheaf on 𝒯."
+ ],
+ "old_notion": "The local projective limit of 8.1.3, from which this notion is obtained by reversing the arrows.",
+ "leak": []
+}

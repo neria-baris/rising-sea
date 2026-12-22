@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_32#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 516,
+ "term": "morphisme de A-modules pseudocompacts",
+ "move": "Restrict morphisms to those compatible with the additional structure.",
+ "guiding_question": "Which maps preserve the structure used to construct objects?",
+ "situation": "Consider modules over a complete local ring A, each carrying a compact-type structure in which the finite-level data can be read off from quotients by open submodules. The model example is that maps between such complete objects should respect the convergence of approximations taken at finite levels. The goal is to build a category of these objects whose arrows preserve that finite-level structure, so that kernels and cokernels behave well and images are closed. Arbitrary module homomorphisms fail this: they can break limits and need not factor through finite discrete quotients. The guiding idea is that a map into a finite discrete module is controlled by an open kernel, which suggests asking which arrows respect the open submodules used to construct the objects. What is missing is a notion P that picks out exactly those arrows which preserve this structure, so that the resulting category is abelian and closed under images.",
+ "forbidden_terms": [
+  "pseudocompact",
+  "pseudocompacts",
+  "morphism",
+  "morphisms",
+  "morphisme",
+  "continuous",
+  "continuity",
+  "linear map"
+ ],
+ "reference": "A morphism from a pseudocompact A-module M to a pseudocompact A-module N is an A-linear map f: M → N that is continuous for the given pseudocompact topologies on M and N. Equivalently, for every open submodule V of N, the preimage f⁻¹(V) is open in M.",
+ "examples": [
+  "The identity map of Z_p as a Z_p-module.",
+  "The projection Z_p → Z/p^n, viewed as a map to a finite discrete module.",
+  "Multiplication by a fixed element a of Z_p on Z_p.",
+  "The projection from a product of copies of F_p onto a finite factor, with product topology."
+ ],
+ "nonexamples": [
+  "A discontinuous F_p-linear functional on F_p^N, which exists by Zorn's lemma and has no open kernel.",
+  "A linear map between the same pseudocompact modules that does not preserve the open submodules used to define their topologies."
+ ],
+ "old_notion": "",
+ "leak": []
+}

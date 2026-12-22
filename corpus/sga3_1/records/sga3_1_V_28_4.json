@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_28#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 480,
+ "term": "X[p/S]",
+ "move": "Quotient by the part annihilated by a natural map, then glue locally.",
+ "guiding_question": "What quotient captures the exact obstruction killed by a natural map?",
+ "situation": "Let S be a base scheme, p a prime, and X an S-scheme of finite presentation. The relative Frobenius of X factors naturally through constructions that encode the p-fold interaction of points, and a diagonal map from tensors into products is the basic tool for this. In characteristic p the diagonal annihilates every symmetrized tensor, so its failure is already visible for affine schemes, where it sends a tensor to the product of its entries. The goal is a construction that factors the relative Frobenius, is compatible with group multiplication, and can be assembled uniformly as X varies over an open cover of S. The naive candidate is too large, since it contains directions that play no role in the factorization. What is missing is a notion P that isolates exactly the part on which the diagonal fails to be injective, that is local on X and on S, and whose comparison map to X is an isomorphism when X is flat over S. One needs to know whether P exists in this generality and how it behaves under base change.",
+ "forbidden_terms": [
+  "X[p/S]",
+  "p/S",
+  "Vp(X)",
+  "V_p",
+  "symmetric product",
+  "symmetric power",
+  "U[p/S]"
+ ],
+ "reference": "X[p/S] is the union of the subschemes U[p/S], where U runs over the affine opens of X that map into an affine open V of S, and each U[p/S] is the corresponding subscheme of V_p(X) over V. This union is a closed subscheme of V_p(X), and it is obtained by gluing these local pieces.",
+ "examples": [
+  "X = Spec of a polynomial ring over an affine base S, covered by a single affine open.",
+  "X a finite locally free S-scheme with S affine, so that the comparison with X is an isomorphism.",
+  "X an open subscheme of an affine S-scheme, covered by affine opens mapping into affine opens of S.",
+  "X a smooth curve over a field k, viewed over S = Spec k."
+ ],
+ "nonexamples": [
+  "The full p-fold power X^p over S, which is not symmetric and contains the diagonal directions.",
+  "The image of the diagonal map alone, without the quotient that captures the obstruction.",
+  "A non-flat S-scheme where the symmetric construction strictly contains the glued subscheme."
+ ],
+ "old_notion": "The full symmetric power V_p(X), which is too large; the glued subscheme is the smaller closed subscheme that captures the Frobenius factorization.",
+ "leak": []
+}

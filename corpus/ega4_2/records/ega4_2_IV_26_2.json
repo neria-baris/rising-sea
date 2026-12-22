@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_26#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~6",
+ "page": 202,
+ "term": "P-morphisme",
+ "move": "Transfer a property from one distinguished fibre to all fibres under stability hypotheses.",
+ "guiding_question": "Which additional hypotheses propagate a property from a distinguished case to a family?",
+ "situation": "We study a morphism of affine schemes Spec(B) -> Spec(A) arising from a flat local homomorphism A -> B of noetherian local rings. A model case is the known transfer of regularity, normality and related conditions from the closed fibre, valid when the base has geometrically regular formal fibres. The aim is an analogous statement in which the conclusion holds at every point of the base, not only at the closed point, under the same local hypotheses. Existing arguments proceed by induction: a property is lifted from a regular divisor using flatness, then passed to the completion, and the formal-fibre hypothesis is used to descend to generic points. What is missing is a precise account of how a notion P, verified in one distinguished situation, should propagate to a whole family of situations. The role of finite residue field extensions in the general complete-local theorem is still unclear, and it is not known which additional hypotheses guarantee that a notion P passes from the distinguished case to the entire family.",
+ "forbidden_terms": [
+  "P-morphism",
+  "P-morphisme",
+  "P-morphism definition",
+  "fibrewise property",
+  "residue field fibres",
+  "fibre-by-fibre"
+ ],
+ "reference": "A morphism f: Spec(B) -> Spec(A) is a P-morphism if, for every point x of Spec(A), the fibre f^{-1}(x) over the residue field k(x) has the property P. Equivalently, the property P holds for the base change of f along each point of Spec(A) with values in its residue field.",
+ "examples": [
+  "Spec(Z[t]) -> Spec(Z), with P = regular: the fibre over (p) is F_p[t], which is regular, and the generic fibre Q[t] is regular.",
+  "Identity morphism Spec(A) -> Spec(A) for a regular ring A: each fibre is Spec of a residue field, which is regular.",
+  "Spec(k[t]) -> Spec(k) for a field k, with P = regular: the unique fibre is k[t], which is regular.",
+  "Spec(A[t]) -> Spec(A) for a regular ring A: each fibre over a point x is k(x)[t], which is regular."
+ ],
+ "nonexamples": [
+  "Spec(Z[x]/(x^2 - p)) -> Spec(Z), with P = regular: the fibre over (p) is F_p[x]/(x^2), which is non-reduced and so not regular.",
+  "Spec(k[x]/(x^2)) -> Spec(k), with P = regular: the single fibre is non-reduced, hence not regular.",
+  "Spec(k[x,y]/(y^2 - x^3)) -> Spec(k), with P = regular: the fibre is a cuspidal curve, which is not regular at the origin."
+ ],
+ "old_notion": "Checking the property only on the closed fibre over the closed point, which is a weaker test and does not control the other fibres.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXVI_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 281,
+ "term": "sous-groupe parabolique",
+ "move": "Use smoothness and fibrewise properness of the quotient.",
+ "guiding_question": "Which characterization survives when local choices cannot be made globally?",
+ "situation": "Let S be a scheme and G a reductive group over S, and consider closed subgroup schemes of G. For GL_n over a field, subgroups that stabilize chains of subspaces give rise to flag varieties that are smooth and projective, and this geometry controls how representations and orbits behave. One would like to extend this picture to families over an arbitrary base, including base points where fibres degenerate and nilpotent data appears. The natural first attempt is to phrase the requirement as a condition on rational points of each fibre, but this misses the geometric flags and the nilpotent behaviour over non-closed points of the base. The goal is to build a notion P of closed subgroup scheme of G that is stable under base change, that yields well-behaved quotients G/P in families, and that supports proofs of self-normality, projectivity of these quotients, and conjugacy statements. What is missing is a characterization that can be checked fibre by fibre, using the geometry of each fibre's quotient rather than a distinguished subgroup chosen over the whole base, and that still holds when local choices cannot be glued into a global one.",
+ "forbidden_terms": [
+  "parabolic",
+  "parabolique",
+  "parabolic subgroup",
+  "sous-groupe parabolique",
+  "Borel",
+  "proper"
+ ],
+ "reference": "A closed subgroup scheme P of a reductive S-group G is parabolic if P is smooth over S and, for every point s of S, the fibre quotient G_s/P_s is proper. Equivalently, for every s in S, the fibre P_s contains a Borel subgroup of G_s.",
+ "examples": [
+  "G itself, since G_s/G_s is a point and hence proper.",
+  "The upper triangular Borel subgroup of GL_n, since GL_n/B is the complete flag variety.",
+  "The stabilizer in GL_n of a line in k^n (block upper triangular with blocks of size 1 and n-1), since the quotient is projective space.",
+  "The stabilizer in GL_n of a flag of subspaces, since the quotient is a partial flag variety."
+ ],
+ "nonexamples": [
+  "The diagonal torus T in GL_2: GL_2/T is affine, not proper.",
+  "The unipotent radical U of the upper triangular Borel in GL_2: GL_2/U is not proper.",
+  "The finite subgroup {±1} in SL_2: smooth, but SL_2/{±1} is affine, not proper."
+ ],
+ "old_notion": "A condition on rational points only, checked over closed points rather than on each geometric fibre.",
+ "leak": []
+}

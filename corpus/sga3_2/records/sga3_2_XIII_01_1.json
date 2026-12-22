@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XIII_01#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 189,
+ "term": "N (stabilisateur de W dans G)",
+ "move": "Replace a family of translates of one object by the symmetry group divided by the functorially defined stabilizer of that object.",
+ "guiding_question": "Which choices of symmetry produce the same object, and can I describe that redundancy in families rather than only on individual elements?",
+ "situation": "Let a group scheme G act on a scheme V over a base S, and let W be a closed subscheme of V. As W is moved by the action, its translates g·W form a family, and one wants a single object that parametrizes all of them, together with the translates that contain a given point v of V. The model case is GL_n acting on itself by conjugation, where the diagonal torus is one such subscheme and its conjugates correspond to the maximal tori of GL_n. Over an arbitrary base, and in characteristic p, the naive approach of testing rational points is not enough: the relevant subgroup may be non-reduced, and whether the parameter space is representable is not known in advance. What is missing is a notion P, suited to arbitrary bases, by which the translates of W can be indexed, so that the quotient of G by the relevant group can serve as that parameter space.",
+ "forbidden_terms": [
+  "stabilisateur de W",
+  "stabilizer",
+  "stabilisateur",
+  "normalizer",
+  "stabiliser",
+  "stabilizes",
+  "transporter"
+ ],
+ "reference": "For each S-scheme S', let N(S') be the set of elements g in G(S') such that g·W_{S'} = W_{S'} as closed subschemes of V_{S'}. This defines a subgroup functor of G, the stabilizer of the closed subscheme W under the induced action of G, specified by its values on all S-schemes, so that it is a sheaf before representability is known. It need not be reduced.",
+ "examples": [
+  "G = GL_2 acting on P^1 with W = {[1:0]}: N is the Borel subgroup of upper triangular matrices.",
+  "G = G_m acting on A^1 by scaling with W = {0}: N = G_m, since every scaling fixes the origin.",
+  "G = G_a acting on A^1 by translation with W = {0}: N is trivial, since only the zero translation sends 0 to 0.",
+  "G = GL_n acting on itself by conjugation with W the diagonal torus: N is the group of monomial matrices."
+ ],
+ "nonexamples": [
+  "G = GL_2 acting on P^1 with W = {0, infinity}: the Borel subgroup fixing 0 does not send W to itself, so it is not N.",
+  "G = G_m acting on A^1 by scaling with W = {1}: N is trivial, not G_m, because scaling moves 1.",
+  "Over a field k of characteristic p, the subgroup of G(k) fixing each k-point of a fat (non-reduced) W pointwise: it can be strictly larger than the scheme-theoretic condition allows."
+ ],
+ "old_notion": "The subgroup of G(k) of elements sending the k-rational points of W to themselves, i.e. a rational-point stabilizer, which is adequate only over a field and for reduced W.",
+ "leak": []
+}

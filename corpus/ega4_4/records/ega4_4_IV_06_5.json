@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_06#5",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~2",
+ "page": 50,
+ "term": "morphisme différentiellement lisse",
+ "move": "Apply a regularity condition on inclusions to the diagonal of a map, obtaining a smoothness condition on the map that records exactly what its infinitesimal calculus uses.",
+ "guiding_question": "What does my inclusion-type regularity condition say when applied to the diagonal, and is that exactly the hypothesis my local computations use?",
+ "situation": "Let X → S be a morphism of schemes, with its sheaf of relative differentials Ω_{X/S}. In characteristic zero the picture is well understood from the model case of a manifold, or a variety over a field of characteristic zero: functions admit Taylor expansions, so the higher-order part of the operator filtration on the structure sheaf is governed by the cotangent sheaf, and differential operators have a local basis dual to the monomials in coordinates. The goal is to determine the local structure of the sheaves of differential operators on X for an arbitrary morphism, so that they can be computed explicitly and used in further calculus. Some information is available. First-order differentials behave well, and in many cases the sheaf of relative differentials is locally of rank one or zero. But first-order behaviour does not settle the higher-order structure. Over a field of positive characteristic, a purely inseparable extension has a rank-one module of differentials, yet its operators of order p do not match the expected pattern. One wants a notion P of a morphism that guarantees the higher-order comparison, is weaker than the strong lifting properties one might otherwise assume, and holds in every case where explicit local bases are needed. What hypothesis on the morphism achieves this?",
+ "forbidden_terms": [
+  "differentially smooth",
+  "différentiellement lisse",
+  "differential smoothness",
+  "formally smooth",
+  "smooth morphism",
+  "smoothness",
+  "lisse"
+ ],
+ "reference": "A morphism f: X → S of preschemes is differentially smooth if the sheaf of relative differentials Ω_{X/S} is locally projective as an O_X-module and, for every n ≥ 0, the canonical homomorphism from the n-th symmetric power of Ω_{X/S} to the n-th graded piece of the sheaf of differential operators D_{X/S} is bijective. This is the notion appearing in EGA IV §16.11 and is the condition under which the local structure of differential operators is explicit.",
+ "examples": [
+  "The polynomial ring Q[x_1, ..., x_n] over Q, or over any field of characteristic zero.",
+  "A finite separable field extension K/k, where Ω vanishes and all higher graded pieces vanish too.",
+  "An étale morphism, such as an open immersion of schemes.",
+  "The localization Q[x, 1/x] of a polynomial ring over Q."
+ ],
+ "nonexamples": [
+  "k(x^{1/p})/k(x) for a field k of characteristic p: Ω is free of rank one, but the comparison fails at order p.",
+  "Spec k[x]/(x^2) over a field k: Ω ≅ k is not locally projective over k[x]/(x^2).",
+  "The cusp k[x,y]/(y^2 - x^3) over a field k: the rank of Ω jumps at the origin, so it is not locally projective."
+ ],
+ "old_notion": "The lifting property along square-zero thickenings (formal smoothness), which is stronger than what the calculus of differential operators requires.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ega2_II_01#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 3,
+ "term": "préschéma affine au-dessus de S",
+ "move": "Turn a property of objects into a property of maps by demanding it over each piece of a cover of the target, then prove independence of the cover.",
+ "guiding_question": "Which property of a single object that I use should really be a property of a map, checked piece by piece over its target, and does it survive changing the pieces?",
+ "situation": "One studies a morphism from a space X to a base S, where S is a general ringed-space-like base that is not itself the spectrum of a ring and may even be non-separated. The theory of spectra of rings is well understood: maps into such an object correspond exactly to ring homomorphisms in the opposite direction, and these results use only the structure over a ring and are compatible with localizing on the base. The model examples are closed subschemes of S, S itself, and the total space of a vector bundle over S. The absolute property 'X is the spectrum of a ring' is the wrong tool here: it fails for S over itself when S is not a spectrum, and for a spectrum X mapping to a non-separated S the preimages of small opens of S need not be spectra. One wants a relative, global counterpart so that maps over S into X are described by algebra homomorphisms between direct images, X is determined by an algebra over S, and composition and base-change statements follow formally. What is missing is a notion P of a morphism X→S, phrased as a condition on the pieces of the target, together with a reason it does not depend on how S is cut into pieces. The question is which property of a single object should become a property of a map, tested piece by piece over its target.",
+ "forbidden_terms": [
+  "affine",
+  "affine morphism",
+  "affine over",
+  "spectrum of a ring",
+  "préschéma affine",
+  "affine S-scheme"
+ ],
+ "reference": "A morphism of preschemas X→S is said to be affine (X is affine over S) if there exists a covering of S by affine open sets U_alpha such that, for every alpha, the preimage of U_alpha in X, i.e. the sub-preschema induced by X over U_alpha, is an affine scheme. (Equivalently, this then holds for every affine open of S.)",
+ "examples": [
+  "The identity map S→S for any preschema S",
+  "A closed immersion Z→S",
+  "The total space of a vector bundle (Spec Sym of a locally free sheaf) over S",
+  "Spec A → Spec B for any ring homomorphism B→A"
+ ],
+ "nonexamples": [
+  "The open immersion of the punctured plane A^2 minus origin into A^2: the preimage of the affine A^2 is not affine",
+  "The structure map of projective space P^n over a point Spec k with n≥1: the source is not affine",
+  "An affine X mapping to a non-separated S, such as the plane with doubled origin, where the preimage of an affine open can fail to be affine"
+ ],
+ "old_notion": "X is an affine scheme (an absolute property of X), which is the special case when S is affine.",
+ "leak": [
+  "spectrum of a ring"
+ ]
+}

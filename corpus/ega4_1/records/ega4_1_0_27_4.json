@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_27#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~6",
+ "page": 216,
+ "term": "anneau géométriquement unibranche",
+ "move": "Strengthen a condition that is not stable under base change by requiring the residual extension data to be of the kind that can never split.",
+ "guiding_question": "Would my property still hold after enlarging the ground field or base, and what extra condition on the residual data makes it persist?",
+ "situation": "Let A be a local ring of a variety at a closed point, and let A' be its normalisation, so that Spec A' → Spec A is finite and birational. One wants to know when this morphism is a homeomorphism. Injectivity on points is a pointwise property, and it is not stable under change of base. Over the reals, the origin of x² + y² = x³ has exactly one point of the normalisation above it, with residue field ℂ. After extending scalars to ℂ, that single point splits into two points. A real cusp, by contrast, keeps a single point after the same extension. So a condition checked at one point does not decide the homeomorphism question. What is missing is a notion P on the local ring A that survives every base change, holds for regular local rings and for cusps, and fails for the real node above. The aim is to find the residual datum on the residue field that controls whether P persists after enlarging the ground field, and then to show that the normalisation of an integral domain is surjective and closed exactly when P holds at all its local rings.",
+ "forbidden_terms": [
+  "géométriquement unibranche",
+  "geometrically unibranch",
+  "unibranch",
+  "unibranche",
+  "purely inseparable",
+  "radicial",
+  "geometrically"
+ ],
+ "reference": "A local ring A is geometrically unibranch if A is unibranch, meaning the local integral closure of its reduction A_red has a single point over the closed point, and the residue field of that local integral closure is a purely inseparable (radicial) extension of the residue field of A. Equivalently, the spectrum of the integral closure of A_red is radicially injective over Spec A after any base change of the residue field.",
+ "examples": [
+  "The local ring at the origin of y² = x³ over ℂ: a cusp with one point in the normalisation and trivial residue extension.",
+  "The local ring at the origin of y² = x³ over ℝ: one point above, residue field ℝ.",
+  "Any regular local ring, for example the localisation of ℚ[x] at the maximal ideal (x)."
+ ],
+ "nonexamples": [
+  "The origin of x² + y² = x³ over ℝ: one point above, but its residue field ℂ is a separable extension of ℝ, not purely inseparable.",
+  "The origin of xy = 0 over any field: two points in the normalisation, so not unibranch."
+ ],
+ "old_notion": "unibranch: the normalisation of the reduction has exactly one point over the closed point, with no condition on residue fields.",
+ "leak": []
+}

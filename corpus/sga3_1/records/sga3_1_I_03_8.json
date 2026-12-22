@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_I_03#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 30,
+ "term": "structure de G-O-module",
+ "move": "Refine an action by compatibility with a coefficient structure.",
+ "guiding_question": "What compatibility turns a symmetry into a linear representation?",
+ "situation": "For each object S of a base category C we have a coefficient ring O(S), an O(S)-module F(S), and a group G(S) that varies with S and is compatible with base change. Classically, a group acting on a single module by linear maps is well understood, and this is the model we want to generalize: the symmetry and the algebraic structure interact in a controlled way. Over varying coefficient rings, however, the available data is only a group acting on the underlying sets of the modules, and nothing forces these actions to respect the coefficients. We want to build a category whose objects are such actions, stable under base change, so that morphisms between them are meaningful and so that the resulting category recovers equivariant modules in the affine case. What is missing is a notion P that imposes, at every base object and for every symmetry, the right compatibility with the local algebra, so that each symmetry acts linearly over the coefficients. Find the condition P that makes the symmetries behave as linear transformations of each module F(S).",
+ "forbidden_terms": [
+  "G-O-module",
+  "G-O-module structure",
+  "structure de G-O-module",
+  "module automorphism",
+  "O-linear action",
+  "Aut_O"
+ ],
+ "reference": "A G-O-module structure on an O-module F is a G-object structure on F such that, for every object S of C and every g in G(S), the map F(S) → F(S) given by g is an automorphism of the O(S)-module F(S). Equivalently, it is a morphism of C-groups from G to the group object Aut_O(F) of O-module automorphisms of F.",
+ "examples": [
+  "The trivial action of any group G on any O-module F, where every g acts as the identity.",
+  "Z/2 acting on O^2 over a fixed ring O by swapping the two coordinates.",
+  "GL_n(O) acting on O^n over O by matrix multiplication.",
+  "G_m acting on O[x] over O by weighted scaling f(x) ↦ f(tx), which is O-linear for each t."
+ ],
+ "nonexamples": [
+  "Z/2 acting on the O-module O[x] by x ↦ -x on the polynomial variable: additive and k-linear, but it does not commute with multiplication by x, so it is not O-linear.",
+  "Complex conjugation as a Z/2-action on C viewed as a module over itself via the base field R: it is additive and R-linear, but not C-linear."
+ ],
+ "old_notion": "A group object acting on the underlying sets of the modules F(S), with no requirement tying the action to the coefficient rings O(S).",
+ "leak": []
+}

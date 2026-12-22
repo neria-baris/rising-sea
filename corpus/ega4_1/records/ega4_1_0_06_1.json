@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_06#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 44,
+ "term": "dimension cohomologique globale (ou dimension cohomologique) de A",
+ "move": "Replace a property read from a chosen set of generators of one object by a numerical bound on the behaviour of all objects built over it.",
+ "guiding_question": "Which invariant, defined without any choice and stable under my operations, is finite exactly when my coordinate-based property holds?",
+ "situation": "Consider a noetherian commutative ring A and its modules. For a polynomial ring over a field, and for the local ring of a variety at a nonsingular point, there is a concrete picture: the Koszul complex built from a regular system of parameters gives a finite free resolution of the residue field, whose length equals the Krull dimension, as Hilbert's syzygy theorem asserts. We want a single numerical quantity attached to the ring itself, not to one prime or one choice of coordinates, that records how long such resolutions must be. Regularity of a local ring is currently defined through its maximal ideal: one asks whether the embedding dimension equals the Krull dimension. This data is not visibly preserved when one localises at a smaller prime, which has different parameters and a different maximal ideal, nor under flat base change. Our aim is to prove that localisations of regular local rings are regular and that regularity descends along flat local maps. For this we need a notion P, defined without any choice of coordinates, that is stable under localisation and flat extension, and that is finite exactly when the coordinate-based property holds. Identify such a notion and show how it controls the desired stability statements.",
+ "forbidden_terms": [
+  "cohomological dimension",
+  "dimension cohomologique",
+  "dim.coh",
+  "global dimension",
+  "homological dimension",
+  "projective dimension"
+ ],
+ "reference": "For a noetherian ring A, the cohomological (global) dimension of A is the least integer n ≥ 0, or +∞ if none exists, such that Ext^{n+1}_A(M, N) = 0 for all A-modules M and N. Equivalently, every A-module has projective dimension at most n, or equivalently every A-module has injective dimension at most n.",
+ "examples": [
+  "A field k: dimension 0, since every module is free.",
+  "Z: dimension 1, since submodules of free modules are free.",
+  "k[x_1, ..., x_n] over a field k: dimension n, by Hilbert's syzygy theorem.",
+  "k[x]_(x), the localisation of k[x] at (x): dimension 1, a regular local ring."
+ ],
+ "nonexamples": [
+  "k[x]/(x^2): infinite, since the residue field has an infinite free resolution.",
+  "k[x, y]/(xy): infinite, since the ring is singular at the origin.",
+  "k[[t^2, t^3]]: infinite, since this one-dimensional local ring, the cusp, is not regular."
+ ],
+ "old_notion": "Regularity of a local ring, defined coordinate-wise as embedding dimension equal to Krull dimension, which is not stable under localisation.",
+ "leak": []
+}

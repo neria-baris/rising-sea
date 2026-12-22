@@ -1,0 +1,32 @@
+{
+ "id": "ega3_1_III_04#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~1",
+ "page": 106,
+ "term": "polynôme de Hilbert de F par rapport à A",
+ "move": "Replace a count that behaves well only asymptotically by an alternating sum with its correction terms, which is additive everywhere, and then take the resulting polynomial as the invariant.",
+ "guiding_question": "My quantity is regular only in the limit: which correction terms would make it additive and regular for every value of the parameter?",
+ "situation": "Let A be a local artinian ring with residue field k, let X be a projective scheme over A, and let O(1) be a very ample invertible sheaf on X relative to Spec A. For a coherent sheaf F on X, one can count the length over A of the cohomology groups of each twist F(n), for every integer n. Taken one group at a time, these counts behave well only for large n. They are not additive in short exact sequences, because the zeroth cohomology functor is only left exact, and small twists give irregular values. The model example is a projective variety over a field, where the dimension of global sections of high twists is governed by a regular function of n that also encodes a geometric invariant. The aim is to show that a suitably corrected family of counts is governed by one formula valid for every integer n, and to name the data of that formula as invariants of F. What is missing is a notion P that corrects the naive count so that it is additive on short exact sequences and still agrees with the naive count for large twists. Such a correction must survive reduction from A to its residue field and from X to projective space, where graded modules are available.",
+ "forbidden_terms": [
+  "Hilbert polynomial",
+  "polynôme de Hilbert",
+  "Hilbert",
+  "polynomial",
+  "Euler characteristic",
+  "alternating sum"
+ ],
+ "reference": "Let A be a local artinian ring, X a projective A-scheme with a very ample invertible sheaf O(1) relative to Spec A, and F a coherent sheaf on X. The Hilbert polynomial of F relative to A is the unique polynomial P in Q[T] such that χ_A(F(n)) = P(n) for all integers n, where F(n) = F ⊗ O(1)^{⊗n}. Here χ_A(G) = Σ_i (-1)^i length_A H^i(X, G) is the alternating sum of lengths of the cohomology groups of G.",
+ "examples": [
+  "A = k a field, X = P^1_k, F = O_X: χ_A(F(n)) = n + 1 for all n in Z.",
+  "A = k[ε]/(ε²), X = P^1_A, F = O_X: χ_A(F(n)) = 2(n + 1) for all n in Z.",
+  "A = k a field, X a plane curve of degree d in P^2_k, F = O_X: χ_A(F(n)) = dn + 1 - (d-1)(d-2)/2 for all n in Z.",
+  "A = k a field, X = P^2_k, F the skyscraper sheaf at a rational point: χ_A(F(n)) = 1 for all n in Z."
+ ],
+ "nonexamples": [
+  "A = k a field, X = P^1_k, F = O_X: the naive count dim H^0(X, F(n)) equals max(n+1, 0), which is not one formula on all of Z.",
+  "A = k[ε]/(ε²), X = P^1_A, F = O_X: length_A H^0(X, F(n)) equals 2(n+1) for n ≥ -1 but 0 for n ≤ -2, so it is not one formula on all of Z."
+ ],
+ "old_notion": "The length of the zeroth cohomology of F(n), which agrees with a formula only for large n.",
+ "leak": []
+}

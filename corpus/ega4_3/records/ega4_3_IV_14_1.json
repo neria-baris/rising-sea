@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_14#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 109,
+ "term": "profondeur rectifiée de F au point x",
+ "move": "Correct a local invariant by the complementary dimension of its stratum.",
+ "guiding_question": "What variation caused by the dimension of the ambient stratum must I correct for to consistently compare my local measurements?",
+ "situation": "Consider a coherent module F on a locally noetherian prescheme X, and a point x that need not be closed. For a regular equidimensional variety, the ordinary local depth of the structure sheaf varies with the codimension of the point, so local measurements taken at a generic point cannot be compared directly with those taken at nearby closed points. One seeks an invariant of F at each point that is lower semicontinuous, fibrewise constructible, and that agrees with ordinary depth at closed points. Known invariants either fail semicontinuity or fail to recover the closed-point values. The goal is to establish a notion P that allows consistent comparison of local data across the strata of X, to prove that P is lower semicontinuous under suitable hypotheses, and to show that P is constructible in fibres. What is missing is an explicit local quantity P(F, x) whose value at closed points coincides with ordinary depth, and whose behaviour under specialization is controlled.",
+ "forbidden_terms": [
+  "rectified depth",
+  "profondeur rectifiée",
+  "prof*",
+  "corrected depth",
+  "rectified",
+  "closure dimension"
+ ],
+ "reference": "For a coherent module F on a locally noetherian prescheme X and a point x of X, the rectified depth at x is prof(F_x) + dim({x}), where prof(F_x) is the depth of F_x as a module over the local ring O_{X,x} (equal to +∞ when F_x = 0), and {x} is the closure of x in X. The value is an integer or +∞.",
+ "examples": [
+  "F = O_X with X regular of dimension n, x the generic point of a closed subvariety of codimension c: value n.",
+  "F = O_X with X = Spec k[s,t], x the closed point (0,0): prof = 2, closure dimension 0, value 2.",
+  "F = O_X with X = A^1_k, x the generic point: prof = 0, closure dimension 1, value 1.",
+  "F = 0 on any X: value +∞."
+ ],
+ "nonexamples": [
+  "F = O_X with X = A^2_k at the generic point: ordinary depth is 0, while the value is 2.",
+  "F = O_X with X = A^3_k at the generic point of a line: ordinary depth is 2, while the value is 3.",
+  "F = O_X with X = A^1_k at the generic point: ordinary depth 0 differs from the value 1."
+ ],
+ "old_notion": "The ordinary depth prof(F_x) of F at the point x, which is not corrected by the dimension of the closure of x.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XII_01#11",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 145,
+ "term": "rang réductif localement constant",
+ "move": "Require constancy of a maximal-size invariant so local deformations of maximizers remain maximizers and assemble into a smooth parameter space.",
+ "guiding_question": "What numerical constancy condition ensures a local maximizer remains maximal throughout its neighbourhood and can be chosen in families?",
+ "situation": "Let S be a base scheme and G a smooth affine S-group scheme with connected fibres. At each point s of S, the fibre G_s contains a largest torus, unique up to conjugacy over an algebraic closure, and one would like these tori to assemble into a family of maximal tori of G over S. The model case is a discrete valuation ring R. The generic fibre of G may be multiplicative, a torus of positive dimension, while the special fibre is additive and contains no nontrivial torus, so the rank of the fibres drops at the closed point. Locally on S, a torus of the special fibre lifts to a torus of G, but the lifted torus can fail to be maximal at nearby points where the rank is larger. Deforming a single torus therefore does not yet give a family of maximal tori. One wants to show that the set of points where a given torus is maximal is open, that maximal tori are locally conjugate, and that the parameter scheme of maximal tori is representable. What is missing is a notion P, a hypothesis on the fibres of G that ensures a local maximiser stays maximal on a neighbourhood and can be chosen coherently in families. Identifying P would let one prove the representability results and the local conjugacy statements for the maximal tori of G.",
+ "forbidden_terms": [
+  "rang réductif",
+  "localement constant",
+  "reductive rank",
+  "locally constant rank",
+  "rang réductif localement",
+  "constant rank"
+ ],
+ "reference": "A smooth affine S-group G with connected fibres has locally constant reductive rank if the function s ↦ ρr(s), the rank of the reductive quotient of G_s, is locally constant on S. Equivalently, the conditions of 1.7 b) hold: every point of S has an étale (or fpqc) neighbourhood over which maximal tori of the fibres exist.",
+ "examples": [
+  "GL_n over any base S, whose reductive quotient has rank n at every point.",
+  "A split torus G_m^r over any base S, whose rank is r at every point.",
+  "A Borel subgroup scheme of GL_n over S, whose reductive quotient is a split torus of rank n at every point.",
+  "The constant group G_S for a reductive group G over a field k, with S a k-scheme."
+ ],
+ "nonexamples": [
+  "A smooth affine group over a DVR with multiplicative generic fibre G_m and additive special fibre G_a: rank 1 at the generic point, 0 at the closed point.",
+  "A smooth affine group over a curve whose fibres are tori of dimension 1 away from a closed point, where the rank drops to 0 at that point."
+ ],
+ "old_notion": "Constant reductive rank: the function ρr is constant on all of S, which is a stronger condition.",
+ "leak": []
+}

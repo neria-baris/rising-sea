@@ -1,0 +1,457 @@
+{
+ "moves": [
+  {
+   "name": "Describe an object by its values on all test objects",
+   "trigger": "A familiar set-level notion (subset, group, action, kernel, exactness) is wanted for objects that have no elements, or that are not yet known to exist. Basis: stated (part_01#1, I_02#3); in the individual transfers it is mostly silent.",
+   "guiding_question": "If my object had elements parametrised by arbitrary test objects, what would the classical definition say about each set of them?",
+   "template": "a set-theoretic definition + a category -> the same condition required on the values at every test object, compatibly with restriction",
+   "how": "Subobjects, monomorphisms, groups, any structure defined by finite limits, actions, semi-direct products, kernels, equivalence relations and free actions are all defined objectwise. Set identities then transfer without being proved again, and representability becomes a separate question. This is the base that most later moves build on.",
+   "modern_lens": "Lawvere theories: a structure in a category is a finite-limit-preserving functor out of the theory, so it transports along every limit-preserving construction, including base change.",
+   "evidence": [
+    "sga3_1_part_01#1",
+    "sga3_1_I_01#2",
+    "sga3_1_I_01#3",
+    "sga3_1_I_02#3",
+    "sga3_1_I_02#7",
+    "sga3_1_I_02#8",
+    "sga3_1_III_03#1",
+    "sga3_1_IV_02#1",
+    "sga3_1_IV_02#7"
+   ]
+  },
+  {
+   "name": "Make the collection of solutions an object of the same kind",
+   "trigger": "You have only a set of maps, isomorphisms, sections or conjugating elements over one fixed context, but need to vary it, act on it, take fibres of it or compare it with other objects. Basis: inferred (mostly 'not stated'; III_01#3 shows it through the stated lifting problem).",
+   "guiding_question": "Can the set I am studying be made into an object whose points over any context are the answers in that context?",
+   "template": "a set of answers depending on a context -> an object S' -> {answers after change to S'}, then ask whether it is representable",
+   "how": "Internal Hom and Isom give currying and base change. Sections of an equivariant sheaf become a functor, so the group can act on them. The transporter and the automorphism functor become objects with geometry. In III the reduced data become a functor X+, so lifting is the study of the fibres of one map p_X : X -> X+. That step composes internalisation with an adjunction (Weil restriction) and yields an exact sequence with an abelian kernel.",
+   "modern_lens": "This is the moduli-functor viewpoint. Artin's criteria later test representability through deformation theory, which closes the loop with the lifting problems.",
+   "evidence": [
+    "sga3_1_I_01#12",
+    "sga3_1_I_02#1",
+    "sga3_1_I_06#3",
+    "sga3_1_III_01#3",
+    "sga3_1_II_01#4",
+    "sga3_1_V_15#1",
+    "sga3_1_V_41#3"
+   ]
+  },
+  {
+   "name": "Let the base be a variable, even a virtual one",
+   "trigger": "A construction depends on a parameter, a change of coefficients or a reduced datum, and the existing definitions treat one fixed base or only a genuine object as base. Basis: stated (III_01#1); inferred for the basic base-change functors.",
+   "guiding_question": "What does my construction vary over, and can I do the whole theory relative to that, even if it is only a functor?",
+   "template": "a notion over a fixed base -> the same notion over any base (object or presheaf), with a base-change functor between them",
+   "how": "Slice categories, restriction and base change give one notation for relative notions. III extends 'over Y' to a non-representable Y such as X+, so that the group of differences between liftings can be a family parametrised by the problem itself. Formal varieties and profinite algebras get completed base change for the same purpose.",
+   "modern_lens": "Slices of presheaf topoi are presheaf topoi, so every construction relativises automatically. This extends the relative point of view to moduli functors and stacks.",
+   "evidence": [
+    "sga3_1_I_01#7",
+    "sga3_1_I_01#9",
+    "sga3_1_I_01#10",
+    "sga3_1_III_01#1",
+    "sga3_1_III_03#2",
+    "sga3_1_V_34#10"
+   ]
+  },
+  {
+   "name": "Do the operation where it always behaves, then ask if the result comes back",
+   "trigger": "An operation (quotient, limit, dual, product) does not exist, or exists without the usual properties, in the category you started in. Basis: stated (IV_07#8, part_01#1); shown for the pseudocompact modules.",
+   "guiding_question": "Is my difficulty that the object does not exist, or that I insist it exist in too small a world?",
+   "template": "an ill-behaved operation in C -> an embedding of C in a larger category closed under it and obeying the expected rules, plus a separate membership criterion",
+   "how": "The notation X/R is reserved for the sheaf quotient, where every equivalence relation is effective, so group laws and isomorphism theorems pass to quotients. Representability is proved afterwards. For topological algebra, pseudocompact modules and the completed tensor product give an abelian category with exact products and limits, where ordinary tensor products would leave the category.",
+   "modern_lens": "Passing to the exact or topos completion; Artin's algebraic spaces show the sheaf quotient stays geometric in a class larger than schemes. Condensed mathematics repairs topological algebra in the same way.",
+   "evidence": [
+    "sga3_1_part_01#1",
+    "sga3_1_IV_07#8",
+    "sga3_1_IV_05#1",
+    "sga3_1_V_32#2",
+    "sga3_1_V_33#4"
+   ]
+  },
+  {
+   "name": "Require the property after every change of base",
+   "trigger": "A property holds in one context but is destroyed by pullback or extension, so quotients, products or descent arguments cannot use it. Basis: stated in part (IV_07#8 rejects non-universal quotients; IV_01#4 has a counterexample for plain epimorphism); otherwise inferred.",
+   "guiding_question": "Will my property survive the next change of setting I have to make, and if not, should survival be part of the definition?",
+   "template": "property P -> 'universally P' (or 'geometrically P'): P holds after every base change or extension",
+   "how": "Epimorphism, effective epimorphism and effective equivalence relation are each upgraded to universal versions. Geometric irreducibility over all field extensions does the same for a topological property. Exactness of sequences is demanded on all S'-points, so Lie-type functors preserve it.",
+   "modern_lens": "Regular and Barr-exact categories are axiomatised through pullback-stable epimorphisms and effective relations.",
+   "evidence": [
+    "sga3_1_IV_01#2",
+    "sga3_1_IV_01#5",
+    "sga3_1_IV_02#10",
+    "sga3_1_V_02#1",
+    "sga3_1_V_08#1",
+    "sga3_1_V_08#4",
+    "sga3_1_II_06#5"
+   ]
+  },
+  {
+   "name": "Ask for it only after a permitted extension",
+   "trigger": "A property, isomorphism or witness is demanded on the nose and fails for objects that visibly ought to qualify. Basis: stated (IV_09#1, an explicit counterexample in a section added by the re-edition's editors); inferred for torsors.",
+   "guiding_question": "Which objects look like my standard model after a harmless change of viewpoint, and which changes do I count as harmless?",
+   "template": "a global property or standard model -> true after some cover or extension from a chosen class (twisted forms, local existence)",
+   "how": "Local properties, local isomorphisms, principal bundles, homogeneous spaces and groups of multiplicative type are defined this way. In homogeneous spaces it composes with two other moves: an intrinsic condition on a canonical map, and local existence of the base point on which the model G/H depends. The global choice disappears from the definition.",
+   "modern_lens": "Internal existential quantification in a topos. Twisted forms are classified by H1 or the classifying stack of the automorphism group.",
+   "evidence": [
+    "sga3_1_IV_04#4",
+    "sga3_1_IV_04#5",
+    "sga3_1_IV_07#5",
+    "sga3_1_IV_09#1",
+    "sga3_1_IV_09#2",
+    "sga3_1_V_39#8"
+   ]
+  },
+  {
+   "name": "Turn 'local' into a parameter and generate it from small data",
+   "trigger": "One fixed notion of locality or covering is too coarse for some problems, or the full list of admissible covers is unmanageable. Basis: stated for generation by few families (IV_04#2, #3); inferred for the need for several topologies.",
+   "guiding_question": "If my notion of local were one choice among many, which of its properties do I use, and what small family generates the one I need?",
+   "template": "a familiar covering notion -> axioms for coverings + a generating family (old covers plus maps along which data descend); checks reduce to generators",
+   "how": "Open covers are recast as one pretopology and then combined with flat or etale maps between affines to give a graded chain of topologies. The sheaf condition splits into Zariski locality plus one exactness check. The same pattern yields the flat topology on formal varieties.",
+   "modern_lens": "Later topologies (Nisnevich, h, pro-etale, v) are built by the same recipe, each chosen to make particular objects locally simple.",
+   "evidence": [
+    "sga3_1_IV_08#4",
+    "sga3_1_IV_03#9",
+    "sga3_1_IV_04#2",
+    "sga3_1_IV_04#3",
+    "sga3_1_IV_09#3",
+    "sga3_1_V_36#7"
+   ]
+  },
+  {
+   "name": "Quantify over exactly what the proof uses",
+   "trigger": "An argument written for one class of maps or structures evidently uses only a few of their properties, and several other cases need the same result. Basis: shown (IV_07#1 records where each axiom is used); stated (II_02#2 to #4 weaken groups to H-objects).",
+   "guiding_question": "Which properties of my particular maps or objects does the proof really call on, and at which step?",
+   "template": "a theorem about a special class -> the closure axioms or weakest structure the proof needs, and the theorem for every instance",
+   "how": "Effectivity of quotients is proved once for any class (M) stable under base change and composition and satisfying descent axioms, then specialised. The coincidence of the two laws on the Lie object needs only a two-sided unit, not associativity or inverses.",
+   "modern_lens": "Admissible classes of morphisms in a geometric context; Eckmann-Hilton for the two laws with a common unit.",
+   "evidence": [
+    "sga3_1_IV_07#1",
+    "sga3_1_IV_07#4",
+    "sga3_1_IV_03#2",
+    "sga3_1_II_02#2",
+    "sga3_1_II_02#3"
+   ]
+  },
+  {
+   "name": "Make the good behaviour of concrete objects an axiom for abstract ones",
+   "trigger": "A construction that works for representable or classical objects may fail for general ones, and one particular property is what makes it work. Basis: stated (II_02#1, II_07#2); inferred for locality.",
+   "guiding_question": "What is automatically true of the concrete examples that my construction silently relies on, and can I name it and test for it?",
+   "template": "a property of all concrete objects -> a named condition on general objects ('good', 'local', 'condition (E)'), checked to include the examples and to suffice",
+   "how": "Condition (E) makes tangent functors into modules; 'good' and 'very good' give a bracket and a Lie algebra for non-representable groups; the Zariski sheaf condition and condition (F) play the same role for gluing and symbolic p-th powers. Counterexamples (Nil) are used to separate the conditions. The 'very good' tier isolates an identity that the authors could not derive.",
+   "modern_lens": "Tangent-category axioms (Rosicky, Cockett-Cruttwell) and representability criteria formalise exactly such conditions.",
+   "evidence": [
+    "sga3_1_II_02#1",
+    "sga3_1_II_05#1",
+    "sga3_1_II_05#2",
+    "sga3_1_II_05#5",
+    "sga3_1_II_07#2",
+    "sga3_1_IV_08#3",
+    "sga3_1_V_30#1"
+   ]
+  },
+  {
+   "name": "State the condition as a property of one canonical map, and split off existence",
+   "trigger": "A definition is phrased with chosen points or elements, or presumes a solution exists, while existence may fail or hold only later. Basis: shown (III_02#1, IV_07#6); inferred that this is why.",
+   "guiding_question": "Which canonical map encodes my condition, and what do I get by asking it to be injective, surjective or invertible, separately from existence of a point?",
+   "template": "an elementwise condition -> the property (mono / epi / iso) of a canonical map, e.g. G x X -> X x X; existence stated as an independent condition",
+   "how": "Free = mono, formally homogeneous = covering, formally principal homogeneous = iso. A torsor is formally principal homogeneous plus covering; triviality is that plus a section. In lifting problems the classification of solutions is then valid even when there are none, and the obstruction is treated separately.",
+   "modern_lens": "Pseudo-torsors; in derived deformation theory the obstruction decides non-emptiness of the space whose structure is already known.",
+   "evidence": [
+    "sga3_1_IV_02#7",
+    "sga3_1_IV_07#6",
+    "sga3_1_IV_09#1",
+    "sga3_1_III_01#2",
+    "sga3_1_III_02#1",
+    "sga3_1_V_20#3",
+    "sga3_1_V_20#4"
+   ]
+  },
+  {
+   "name": "Keep the witnesses: replace a relation by a groupoid",
+   "trigger": "Identifications arise from actions or diagrams in which two points can be identified in several ways, so an equivalence relation does not capture the data. Basis: stated (V_01#1).",
+   "guiding_question": "Does it matter how two things are identified, not only whether they are?",
+   "template": "an equivalence relation -> objects, arrows between them and composition, functorial on test objects; the quotient is the cokernel",
+   "how": "Group actions, pre-equivalence relations and F acting on G become one kind of object with induced groupoids, automorphisms and a single existence theory for quotients. The equivalence relation is recovered as the monomorphism case.",
+   "modern_lens": "These are atlases of stacks. The quotient stack keeps stabilisers, and Keel-Mori produces the coarse quotient.",
+   "evidence": [
+    "sga3_1_V_01#1",
+    "sga3_1_V_01#3",
+    "sga3_1_V_01#7",
+    "sga3_1_V_05#1",
+    "sga3_1_V_08#7"
+   ]
+  },
+  {
+   "name": "Describe an object downstairs by data upstairs plus coherence",
+   "trigger": "The object lives over a quotient or a base that you can only reach through a cover, so it has no direct description. Basis: stated (IV_01#10, #11); shown (IV_07#2).",
+   "guiding_question": "What would the object pull back to on the data I already have, and what conditions characterise exactly those pullbacks?",
+   "template": "an object over X/R -> an object over X with an identification on R satisfying a cocycle condition, or an R-stable substructure",
+   "how": "Gluing and descent data characterise objects coming from the base. A map into X/R becomes the stable subobject of X it pulls back, whose own quotient is the test object. The sheafified quotient thereby gets a moduli description and a criterion for representability.",
+   "modern_lens": "An S-point of a quotient stack is a torsor over S with an equivariant map.",
+   "evidence": [
+    "sga3_1_IV_01#10",
+    "sga3_1_IV_01#11",
+    "sga3_1_IV_07#2",
+    "sga3_1_IV_08#2",
+    "sga3_1_I_06#4"
+   ]
+  },
+  {
+   "name": "Derive the special notions from one general construction",
+   "trigger": "Several notions (centraliser, normaliser, centre, stabiliser, kernel, fixed points) are being defined and proved separately although they have one shape. Basis: inferred (footnote in V_15#6 states only the wish to drop monomorphism hypotheses).",
+   "guiding_question": "Which single construction with more general inputs has all my cases as substitutions?",
+   "template": "parallel notions -> one construction on arbitrary maps (which elements carry u to v), with each notion a choice of inputs; prove representability once",
+   "how": "Transp(u,v) gives the centraliser as Transp(u,u), the normaliser as a strict transporter and the centre as the centraliser of the identity. The kernel and fixed points of an action are two dual readings of one condition. Base change and closedness results are then inherited.",
+   "modern_lens": "These are limits over internal Homs, so their preservation properties are formal.",
+   "evidence": [
+    "sga3_1_V_15#1",
+    "sga3_1_V_15#2",
+    "sga3_1_V_15#4",
+    "sga3_1_V_16#5",
+    "sga3_1_V_16#6",
+    "sga3_1_I_03#1",
+    "sga3_1_V_15#6"
+   ]
+  },
+  {
+   "name": "Probe with an infinitesimal test object",
+   "trigger": "First-order notions (tangent vector, Lie algebra, derivative of an action, vector field) exist classically through limits or coordinates that are not available. Basis: inferred (II_01#4 states only the aim of building analogues of the classical theory).",
+   "guiding_question": "Is there a smallest perturbation object such that mapping out of it, or evaluating on it, gives the derivative?",
+   "template": "an object or functor -> its values on a square-zero thickening, restricted to those reducing to a given point",
+   "how": "Dual numbers give the tangent bundle and tangent spaces for any functor. The adjoint action is conjugation in the tangent group, the bracket is a commutator over two independent infinitesimals, and infinitesimal automorphisms become derivations.",
+   "modern_lens": "Synthetic differential geometry and tangent categories; formal moduli problems.",
+   "evidence": [
+    "sga3_1_II_01#2",
+    "sga3_1_II_01#4",
+    "sga3_1_II_03#1",
+    "sga3_1_II_03#3",
+    "sga3_1_V_39#9",
+    "sga3_1_II_05#3"
+   ]
+  },
+  {
+   "name": "Linearise the defining condition and adopt it as the definition",
+   "trigger": "A subobject or property is defined by a group-level condition, and you want to compute it on the linearised data. Basis: inferred (II_07#1); shown (V_27#3, V_39#10).",
+   "guiding_question": "What does my condition say about a first-order element, can it be written using only linear data, and when do the two sides agree exactly?",
+   "template": "condition C on G -> first-order form c on Lie(G); theorem Lie(Sub_C) = Sub_c, with the hypotheses that make it true",
+   "how": "Centralisers and normalisers in the Lie algebra are defined so that Lie of the group subfunctor equals them. Group-like elements linearise to primitive elements, which identifies the Lie algebra inside the coalgebra. Replacing the subgroup that imposes the condition by its Lie algebra gives only an inclusion.",
+   "modern_lens": "Tangents commute with limits, so linearise the ambient condition freely, but not the object imposing it unless its linearisation determines it.",
+   "evidence": [
+    "sga3_1_II_07#1",
+    "sga3_1_V_27#3",
+    "sga3_1_V_39#10",
+    "sga3_1_V_29#7"
+   ]
+  },
+  {
+   "name": "Recover the operations the linearisation inherits, and axiomatise them",
+   "trigger": "The first-order invariant as a bare module forgets too much to reconstruct or compare the objects, especially where the classical structure is insufficient (characteristic p). Basis: shown (II_05#3, #4; V_28#6 modelled on associative p-th powers); inferred that insufficiency drives it.",
+   "guiding_question": "What operations on my linear shadow are forced by the structure it came from, and which identities do they satisfy?",
+   "template": "linearised invariant -> invariant plus induced operations, abstracted into an algebraic structure with its own axioms and universal envelope",
+   "how": "The adjoint action differentiates to a bracket. The symbolic p-th power of a tangent point gives the p-operation, whose identities become the definition of p-Lie algebra, and the restricted enveloping algebra and G_p(L) then give an equivalence for groups killed by Frobenius.",
+   "modern_lens": "Partition Lie algebras (Brantner-Mathew): find the monad acting on tangent complexes. p-Lie algebras are its truncated shadow.",
+   "evidence": [
+    "sga3_1_II_05#3",
+    "sga3_1_II_05#4",
+    "sga3_1_V_28#6",
+    "sga3_1_V_30#2",
+    "sga3_1_V_41#7"
+   ]
+  },
+  {
+   "name": "Replace a yes-or-no condition by its error element",
+   "trigger": "A property holds to lower order, or for some choice, and you need to decide whether it can be made to hold exactly. Basis: inferred (III_07#3, III_04#2); shown that the resulting element detects the property.",
+   "guiding_question": "If my property holds approximately, what exact object records the residual failure, and in what linear space does it live?",
+   "template": "approximate solution + condition P -> an element of a module or cochain group that vanishes iff P holds",
+   "how": "Failure of a map to factor through a lifted subscheme becomes c(X,Y,f); applied to multiplication it gives D_Y, with Y a subgroup iff D_Y = 0. Failure of a section to be multiplicative gives a 2-cocycle. Existence questions then become computations with identities in a linear object.",
+   "modern_lens": "Obstruction classes as maps out of the cotangent complex (Illusie).",
+   "evidence": [
+    "sga3_1_III_07#3",
+    "sga3_1_III_08#2",
+    "sga3_1_III_04#2",
+    "sga3_1_III_06#1"
+   ]
+  },
+  {
+   "name": "Organise all solutions by their differences",
+   "trigger": "Solutions of a problem are not unique and have no preferred member. Basis: stated (III_01#4 aims at a functorial description of the acting group); shown (III_05#1, #2).",
+   "guiding_question": "What is the difference of two solutions, and does the object it lives in depend only on the problem, not on either solution?",
+   "template": "a set of solutions -> a group or module of differences, built from the reduced data alone, acting simply transitively when solutions exist",
+   "how": "Liftings of maps form a formal torsor under L_X over X+. Extensions of a morphism differ by a unique 1-cocycle and lifted group laws by a 2-cocycle. This composes with internalisation (the groups form one functor) and with the existence split above.",
+   "modern_lens": "The pattern later organised by differential graded Lie algebras and formal moduli problems.",
+   "evidence": [
+    "sga3_1_III_01#4",
+    "sga3_1_III_05#1",
+    "sga3_1_III_05#2",
+    "sga3_1_III_09#3"
+   ]
+  },
+  {
+   "name": "Vary the arbitrary choice and see what moves",
+   "trigger": "A construction or obstruction uses an auxiliary choice (lift, section, coordinates), so as it stands it says nothing intrinsic. Basis: stated (III_04#1); shown (III_09#1).",
+   "guiding_question": "How does my quantity change when I change the choice, and can that change be written as a differential or an equivalence?",
+   "template": "choice-dependent quantity -> compute its variation; show it acts trivially, or pass to the quotient by it (coboundaries, transport of structure)",
+   "how": "Conjugation through any section gives a well-defined action on a commutative kernel. Changing the lift of a subgroup changes D_Y by a coboundary, so its class in H2 is the true obstruction. Composition laws related by coordinate change are identified, giving a classification by H2.",
+   "modern_lens": "Gauge equivalence of Maurer-Cartan elements.",
+   "evidence": [
+    "sga3_1_III_04#1",
+    "sga3_1_III_09#1",
+    "sga3_1_III_04#4",
+    "sga3_1_III_10#1",
+    "sga3_1_III_04#3"
+   ]
+  },
+  {
+   "name": "Encode the problem as a short exact or split sequence",
+   "trigger": "A structure mixes a base part and a fibre or correction part, or a structure-preserving lift is sought. Basis: inferred (III_04#2); shown (II_03#1).",
+   "guiding_question": "Can my data be written as kernel, total object and quotient, so that lifting is splitting and the kernel carries an action?",
+   "template": "object with a projection (and perhaps a section) -> exact sequence -> action on the kernel, semi-direct decomposition or cohomological classification",
+   "how": "The split tangent group gives the adjoint representation by conjugation. Multiplicative lifts become sections of an extension, classified by H2, H1 and Z1. A group splits into infinitesimal and etale parts, and graded cogroups decompose as semi-direct coproducts.",
+   "modern_lens": "A splitting is a section of the map of classifying stacks; obstruction, solutions and automorphisms are successive homotopy groups.",
+   "evidence": [
+    "sga3_1_II_03#1",
+    "sga3_1_III_04#1",
+    "sga3_1_III_04#2",
+    "sga3_1_V_39#4",
+    "sga3_1_V_43#1"
+   ]
+  },
+  {
+   "name": "Use symmetry to reduce to data at one point, and name the common coefficient",
+   "trigger": "The same expression reappears over many test objects or at every point of an object with a transitive symmetry. Basis: shown (III_08#1); stated for translation invariance (III_08#3).",
+   "guiding_question": "Does a symmetry make this family constant, so that it is determined by one fibre over the base?",
+   "template": "an invariant family over a homogeneous object -> its value at the unit, over the base, as a single coefficient object",
+   "how": "Invariant differentials and the conormal module at the unit section turn Hom groups over Y0 into cochains with values in one N0, so group cohomology applies. Invariant differential operators are identified with deviations of the unit section, and translations move local questions to the origin.",
+   "modern_lens": "Equivariant sheaves on a homogeneous space are representations of the stabiliser; N0 is the normal representation on the classifying stack.",
+   "evidence": [
+    "sga3_1_III_08#1",
+    "sga3_1_III_08#3",
+    "sga3_1_II_06#1",
+    "sga3_1_V_26#3",
+    "sga3_1_V_06#4",
+    "sga3_1_V_37#5"
+   ]
+  },
+  {
+   "name": "Give the invariant its transformation law",
+   "trigger": "An invariant has been defined object by object, but the argument needs to compare it across maps or compute it for composites. Basis: stated (III_02#3); shown (III_08#4).",
+   "guiding_question": "What map between coefficient spaces does a morphism induce, and how does my invariant behave under composition?",
+   "template": "invariant on objects + morphisms -> induced maps on coefficients and a composition formula",
+   "how": "L_f makes the action on liftings natural. Obstructions of composites are sums of transported errors, and evaluating one triple product two ways then produces the cocycle and coboundary identities. Derived morphisms Lie(f) do the same for Lie objects.",
+   "modern_lens": "The chain rule for tangent and cotangent complexes.",
+   "evidence": [
+    "sga3_1_III_02#3",
+    "sga3_1_III_08#4",
+    "sga3_1_II_03#2",
+    "sga3_1_III_01#5"
+   ]
+  },
+  {
+   "name": "Cross a duality or dictionary to where the structure is linear or discrete",
+   "trigger": "The objects are hard to handle directly, but a contravariant or invariant-taking functor records them completely. Basis: stated (V_38#3, #4, V_39#2); shown for comodules.",
+   "guiding_question": "What dual or complete invariant turns my geometric data into algebra or combinatorics without losing information?",
+   "template": "category of objects -> equivalent category of dual or classifying data (coalgebras, comodules, sets with symmetry, triples); compute there",
+   "how": "Actions become comodules, so the category is abelian, and for diagonalisable groups comodules are graded modules. Formal groups become bialgebras, which gives Cartier duality. Etale formal groups become groups with Galois action, and formal groups in characteristic 0 become a Lie algebra, a Galois group-with-action and a compatibility. The last composes several dictionaries.",
+   "modern_lens": "Tannaka duality, and Dieudonne theory turning finite flat group schemes into semi-linear algebra.",
+   "evidence": [
+    "sga3_1_I_04#3",
+    "sga3_1_I_04#7",
+    "sga3_1_V_26#8",
+    "sga3_1_V_38#3",
+    "sga3_1_V_38#4",
+    "sga3_1_V_39#2",
+    "sga3_1_V_39#3",
+    "sga3_1_V_41#1"
+   ]
+  },
+  {
+   "name": "Build the free or induced object that carries the structure universally",
+   "trigger": "You need an adjoint: enough acyclic or injective objects, or an object through which all maps of a given type factor. Basis: stated (I_05#1, V_28#9).",
+   "guiding_question": "What is the freest or cofreest object with my structure generated by data without it?",
+   "template": "forgetful functor -> its adjoint (induced module, enveloping algebra, group attached to a Lie object)",
+   "how": "Induced modules supply injectives and make higher cohomology effaceable. Enveloping and restricted enveloping algebras represent maps of Lie objects into associative algebras, and lead to the group G_p(L).",
+   "modern_lens": "Monadic and comonadic resolutions.",
+   "evidence": [
+    "sga3_1_I_05#1",
+    "sga3_1_I_05#3",
+    "sga3_1_V_27#1",
+    "sga3_1_V_28#9",
+    "sga3_1_V_41#7"
+   ]
+  },
+  {
+   "name": "Replace an object by its closest approximation in a good class",
+   "trigger": "The given object, subset or family lacks a needed property (closed subgroup, sheaf, affine, etale, stable), but maps to or from objects that have it are what matter. Basis: shown (V_20#5 factorisation); inferred elsewhere.",
+   "guiding_question": "Is there a smallest object containing this, or a universal quotient of it, inside the class where my tools work?",
+   "template": "object + good class -> the universal hull or reflection (generated, saturated, affinised), with a factorisation property",
+   "how": "Generated closed subgroups, the generated subcomodule, the affine envelope, the universal etale quotient, the associated sheaf and saturation each let an argument continue in the good class. Commutator and derived groups are then obtained from the generation construction.",
+   "modern_lens": "Reflective localisations. Anti-affine groups measure what affinisation forgets.",
+   "evidence": [
+    "sga3_1_V_17#1",
+    "sga3_1_V_17#4",
+    "sga3_1_V_21#4",
+    "sga3_1_V_20#5",
+    "sga3_1_V_37#9",
+    "sga3_1_IV_05#1",
+    "sga3_1_IV_06#2"
+   ]
+  },
+  {
+   "name": "Upgrade a set-level piece to a structured subobject fixed by a uniqueness condition",
+   "trigger": "A natural piece (a component) is defined only as a set, so it cannot carry the algebraic structure or be moved by automorphisms canonically. Basis: shown (V_07#1); stated that flatness pins the structure (V_08#5, #6).",
+   "guiding_question": "Which structure on this underlying piece is canonical, and what condition determines it from the set alone?",
+   "template": "a topological or set-theoretic piece -> a subobject with structure, characterised so that it is unique and automatically stable under symmetries",
+   "how": "The identity component becomes an open subgroup in one setting and a flat closed subgroup in a more general one. Flatness makes it determined by its underlying set, hence preserved by every automorphism.",
+   "modern_lens": "",
+   "evidence": [
+    "sga3_1_V_07#1",
+    "sga3_1_V_08#3",
+    "sga3_1_V_08#5",
+    "sga3_1_V_08#6"
+   ]
+  },
+  {
+   "name": "Absorb a structure-breaking operation by twisting the target",
+   "trigger": "A natural operation exists but is not a morphism over the base, or is only semi-linear, so it cannot be used in the relative theory. Basis: stated (V_27#7).",
+   "guiding_question": "If I change the structure on the target by the same operation, does my map become an honest morphism?",
+   "template": "a natural but incompatible self-map -> a twisted copy X' and a compatible map X -> X'; iterate, take kernels",
+   "how": "Absolute Frobenius factors through the twist as relative Frobenius. Its kernels and iterates give infinitesimal subgroups, a notion of height, and (with flatness) a reverse map, the Verschiebung. Twisted vector spaces make the induction step on height linear.",
+   "modern_lens": "Frobenius and Verschiebung as the semi-linear data of Dieudonne theory.",
+   "evidence": [
+    "sga3_1_V_27#6",
+    "sga3_1_V_27#7",
+    "sga3_1_V_27#9",
+    "sga3_1_V_28#5",
+    "sga3_1_V_43#10"
+   ]
+  },
+  {
+   "name": "Filter by order and induct on the layers",
+   "trigger": "An infinitesimal or infinite object is too complex at once but has a natural notion of depth. Basis: inferred; shown in the use of the graded object and induction on height.",
+   "guiding_question": "What measures how deep an element or object is, and is each layer or the associated graded simpler?",
+   "template": "object -> an exhaustive filtration or numerical level -> statements on graded pieces or by induction on level",
+   "how": "Coalgebra filtrations detect connectedness. Differential operators are defined by finite order. Passing to the associated graded checks cogroup structure degree by degree, and induction on height yields the structure of the algebras of homogeneous spaces as truncated power series. This composes with the Frobenius twist move.",
+   "modern_lens": "Coradical filtration of Hopf algebras; associated graded degeneration.",
+   "evidence": [
+    "sga3_1_V_36#3",
+    "sga3_1_V_25#1",
+    "sga3_1_V_42#6",
+    "sga3_1_V_43#6",
+    "sga3_1_V_41#6"
+   ]
+  },
+  {
+   "name": "Find a piece or an extension on which the solved case applies",
+   "trigger": "A general theorem exists under strong hypotheses (finite locally free, rational points, one open-closed block) that the given data satisfy only after restriction or extension. Basis: stated (V_03#1 is a technical lemma for the main theorems; V_08#9, V_09#1).",
+   "guiding_question": "Where, or after what harmless enlargement, do the hypotheses of the case I can solve become true without changing the answer?",
+   "template": "general problem -> a slice, block or extension meeting the strong hypotheses, with the same answer, then glue or descend",
+   "how": "A quasi-section reduces a groupoid quotient to the finite locally free theorem. Saturating components splits the groupoid into independent blocks. 'Sufficiently large' finite free extensions make points rational before descending.",
+   "modern_lens": "Etale slice and presentation theorems for stacks; Keel-Mori uses the same reduction.",
+   "evidence": [
+    "sga3_1_V_03#1",
+    "sga3_1_V_08#9",
+    "sga3_1_V_09#1",
+    "sga3_1_V_04#1"
+   ]
+  }
+ ]
+}

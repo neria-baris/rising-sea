@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_05#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 38,
+ "term": "morphisme spécial de type p (resp. spécial)",
+ "move": "Relativeize the matching-object covering property to morphisms.",
+ "guiding_question": "Which relative lifting property lets one refine a single simplex degree compatibly with all other degrees?",
+ "situation": "We study a morphism of semi-simplicial presheaves f: X to Y and want to refine a single simplex in one degree while keeping every other degree compatible. Objectwise covering is known for each level, and the model case is a diagram over a final object whose terms are presheaves of covers. The target is to prove the refinement and filtering statements for such diagrams. The difficulty is that a lift of a simplex must have a prescribed boundary and a prescribed image at the same time, and objectwise covering does not guarantee this. One wants a notion P on f that controls these simultaneous lifts, is preserved under base change, and lets one refine one degree while leaving the rest of the diagram intact. Such a notion would let a prescribed cover of one term be absorbed into a refinement of the whole diagram. What is missing is the notion P itself, together with a verification that it is stable under pullback along arbitrary maps of presheaves.",
+ "forbidden_terms": [
+  "special",
+  "spécial",
+  "special morphism",
+  "morphisme spécial",
+  "spécial de type p",
+  "special of type p"
+ ],
+ "reference": "A morphism f: X to Y of semi-simplicial presheaves is special of type p if X and Y are canonically isomorphic to their p-th coskeleta, under which cosk_p(f) = f, the maps Phi_{n+1} from X_{n+1} to the relevant fibre products are covering for 0 <= n <= p, and f_0 is covering. It is special if the same conditions hold with the covering requirement on Phi_{n+1} imposed for all n.",
+ "examples": [
+  "The augmented Cech nerve of a covering family U_i to V, mapped to V, which satisfies the conditions in every degree.",
+  "The augmented Cech nerve of a single covering map U to V, which satisfies the conditions with the degree bound p = 1.",
+  "A hypercover of a sheaf Y by a semi-simplicial presheaf X, truncated so that the coskeleton conditions hold through degree p.",
+  "The map from a semi-simplicial presheaf whose matching maps are all covering to the final object, with f_0 covering."
+ ],
+ "nonexamples": [
+  "The nerve of a nontrivial group action on a point, which has f_0 covering but is not isomorphic to its 0-th coskeleton.",
+  "A covering map U to V viewed as a morphism of constant diagrams, where the matching map Phi_1 fails to be covering.",
+  "A morphism whose higher matching maps are covering but whose degree-zero component f_0 is not covering."
+ ],
+ "old_notion": "A hypercovering morphism in Artin's sense, which imposes covering conditions on all matching maps but lacks the coskeletal normalisation of the replacement.",
+ "leak": []
+}

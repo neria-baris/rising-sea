@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_20#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 154,
+ "term": "variable d'homogénéisation z (algèbre S[z])",
+ "move": "Add one free parameter carrying the missing degree, so that the original object is recovered at parameter value one and its boundary at parameter value zero.",
+ "guiding_question": "Can I introduce an auxiliary variable that makes the object homogeneous, so that the original and its limit at infinity are two slices of one thing?",
+ "situation": "We work with a commutative ring S carrying an integer grading, where negative degrees are permitted. Its affine spectrum Spec S is well understood, and Proj of a graded ring is covered by the spectra of degree-zero parts of localizations at homogeneous elements. The model case is a plane curve given by a polynomial in fixed coordinates: the affine plane is one chart of the projective plane, and the line at infinity is exactly what that chart fails to see. The aim is to treat the affine object and its boundary as two slices of a single object, built intrinsically from S rather than from a chosen coordinate system. Such a construction should commute with localization and glue correctly over a base scheme. Concretely, one wants an open immersion of Spec S into a compactification of the cone over it, whose closed complement plays the role of points at infinity. Nothing currently available produces this. What is missing is a notion P: an operation that turns a graded ring into a larger graded ring while keeping the original recoverable as a piece of it, and that respects localization and gluing.",
+ "forbidden_terms": [
+  "variable d'homogénéisation",
+  "homogenization variable",
+  "homogenizing variable",
+  "homogenization",
+  "homogenize",
+  "S[z]"
+ ],
+ "reference": "Let S be a graded ring with degrees in Z, possibly negative. The homogenization variable is an indeterminate z of degree 1 adjoined to S, and S[z] is the polynomial algebra graded by deg(x z^n) = n + deg(x) for homogeneous x in S. The element z has degree 1 under this grading, so the paraphrase's 'degree 0' is an error.",
+ "examples": [
+  "S = k[x] with deg x = 1; then S[z] = k[x, z] with deg x = deg z = 1.",
+  "S = k with trivial grading; then S[z] = k[z] with deg z = 1.",
+  "S = k[t, t^(-1)] with deg t = -1; then S[z] has z in degree 1 and t^(-1) still present in negative degree.",
+  "S = k[x, y] with standard grading; then S[z] = k[x, y, z] with all three variables in degree 1."
+ ],
+ "nonexamples": [
+  "k[z] with z of degree 0: the rule deg(x z^n) = n + deg(x) forces deg z = 1, so this fails.",
+  "A ring S[w] where w of degree 1 satisfies a relation such as w^2 = x: w is not free over S, so the result is not a polynomial algebra over S.",
+  "The ungraded polynomial ring S[z] with no grading assigned to z: the required grading is missing."
+ ],
+ "old_notion": "Classical homogenization of a polynomial f in fixed coordinates, replacing f by z^d f(x/z), which depends on the chosen coordinates and does not act on graded rings.",
+ "leak": []
+}

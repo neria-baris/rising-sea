@@ -1,0 +1,35 @@
+{
+ "id": "ega3_1_0_04#7",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 29,
+ "term": "résolution projective ou injective",
+ "move": "Restrict the building blocks of a presentation to those with exactly the property that makes the result independent of the choices.",
+ "guiding_question": "What property must my auxiliary choices have so that the answer no longer depends on them?",
+ "situation": "Let C be an abelian category and A an object of C. One wants invariants of A that do not depend on arbitrary auxiliary choices. Model cases: over a polynomial ring, Hilbert's syzygy theorem lets one approximate a module by chains of modules built from generators and relations, and on a space one can approximate a sheaf by chains of sheaves that map into simpler sheaves. Arbitrary chains of this kind produce answers that vary with the choices made, so the derived functors they would compute are not well defined. The goal is to single out which such chains compute derived functors, so that the induced maps on hypercohomology depend only on the complex and not on the chain. What is missing is a notion P of the terms of such a chain, strong enough that any two chains whose terms have P are homotopy equivalent, yet satisfied in the model cases. Determine P, and show that when the functor is exact the requirement can be weakened to flatness.",
+ "forbidden_terms": [
+  "projective",
+  "injective",
+  "projectif",
+  "injectif",
+  "résolution projective",
+  "résolution injective",
+  "resolution",
+  "résolution"
+ ],
+ "reference": "A resolution of A is projective (respectively injective) when every term of the resolution other than A itself is a projective (respectively injective) object of C. The condition is imposed on the terms that are not A, so A is not required to be projective or injective. The injective version is the dual of the projective one, with injective objects replacing projective ones.",
+ "examples": [
+  "Z as a Z-module: it is free, hence projective.",
+  "Q as a Z-module: it is divisible, hence injective.",
+  "Z/nZ as a module over itself: it is free over Z/nZ, hence projective and injective.",
+  "Q/Z as a Z-module: it is divisible, hence injective."
+ ],
+ "nonexamples": [
+  "Z/2Z as a Z-module: it is neither projective nor injective.",
+  "Z as a Z-module: it is projective but not injective, since it is not divisible.",
+  "Z/2Z over Z/4Z: it is not projective and not injective."
+ ],
+ "old_notion": "Arbitrary resolutions of A, whose terms carry no lifting or extension property, so that the resulting invariants depend on the choice of resolution.",
+ "leak": []
+}

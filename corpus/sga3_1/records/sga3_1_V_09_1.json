@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_09#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 330,
+ "term": "saturé (saturé d'une partie pour la relation d'équivalence définie par G∗)",
+ "move": "Close locally manageable regions under all equivalences before forming the quotient piece by piece.",
+ "guiding_question": "Can I enlarge manageable local pieces just enough to contain all equivalences and thereby split a global quotient into independent subproblems?",
+ "situation": "Let G be a groupoid over a base space, and let G* be the groupoid generated from G by its arrows. A quotient problem asks for the cokernel of a map built from G, and one wants to show that this cokernel is controlled by its restriction to pieces of finite type. In an ordinary group the identity component is a natural piece to study, since the group splits into connected components and each component behaves like a finite-type object. The difficulty is that a connected component is not preserved by the action coming from G: arrows of G can join one component to another, so restricting the action to each component discards information and the restricted quotients do not compute the global one. To split the global quotient into independent subproblems, one needs pieces that absorb every arrow touching them. What is missing is a notion P that assigns to a component a larger region containing everything linked to it, while keeping that region manageable. If such regions are open and closed, the cokernel should decompose as a direct sum over them, and each summand should reduce to a translate of a finite-type quotient.",
+ "forbidden_terms": [
+  "saturé",
+  "saturated",
+  "saturation",
+  "saturate",
+  "S(Gα)",
+  "equivalence class"
+ ],
+ "reference": "For a subset A of G, the saturation of A under the equivalence relation defined by the groupoid G∗ is the union of all equivalence classes of the points of A, equivalently the smallest G∗-invariant subset of G containing A. Applied to a connected component Gα, the saturation S(Gα) is the union of the equivalence classes meeting Gα.",
+ "examples": [
+  "Z with x ~ y iff x − y is even: the saturation of {0} is the set of all even integers.",
+  "R² with (x,y) ~ (x',y') iff x = x': the saturation of the point (1,2) is the whole vertical line x = 1.",
+  "A group G acting on itself by translation through a subgroup H: the saturation of a single element is its coset of H.",
+  "Any set under the equality relation: every subset equals its own saturation."
+ ],
+ "nonexamples": [
+  "{0} inside Z under the parity relation: it is not closed under the relation, since its saturation is the set of all even integers.",
+  "The open segment {(t,0) : 0 < t < 1} inside R² under the vertical-line relation: its saturation is the strip of all vertical lines through it, which is strictly larger."
+ ],
+ "old_notion": "",
+ "leak": []
+}

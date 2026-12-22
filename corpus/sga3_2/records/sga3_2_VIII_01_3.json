@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_VIII_01#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 3,
+ "term": "préschéma en groupes diagonalisable",
+ "move": "Define a class of objects as the duals of discrete combinatorial data, rather than by a property of an embedding or of elements.",
+ "guiding_question": "What discrete datum determines these objects completely, and can I define the class as what that datum generates over an arbitrary base?",
+ "situation": "Consider commutative linear group schemes over arbitrary base schemes S. Over an algebraically closed field, a familiar class consists of a torus multiplied by a finite abelian group whose order is prime to the characteristic. In the scheme setting one must also accommodate the group of p-th roots of unity in characteristic p, where infinitesimal structure is invisible to points alone. The goal is to isolate a class of groups over any base that is completely controlled by a single ordinary commutative group M, with biduality as the guiding principle. Classical descriptions rely on embedding into matrices and on algebraic closure, so they do not survive base change to a general base or to non-reduced groups. What is missing is a notion P that is intrinsic, stable under base change, and captures exactly those groups whose structure is governed by the discrete data of M. Determine such a notion P, show that it contains the model case and the infinitesimal example, and show that it is preserved under base change.",
+ "forbidden_terms": [
+  "diagonalisable",
+  "diagonalizable",
+  "diagonalisable group scheme",
+  "préschéma en groupes diagonalisable",
+  "D_S(M)",
+  "diagonal"
+ ],
+ "reference": "A group prescheme G over a base S is diagonalisable if there exists an abstract commutative group M such that G is isomorphic to D_S(M) = Hom_{S-gr}(M_S, G_m), the group scheme representing the functor T maps to Hom_{T-gr}(M_T, G_m,T). Equivalently, G is isomorphic to the Cartier-type dual of the constant group M_S, with M_S the constant group scheme attached to M.",
+ "examples": [
+  "G_m over any base S, which equals D_S(Z).",
+  "mu_p over an F_p-scheme, the first Frobenius kernel of G_m, which equals D(Z/pZ).",
+  "Z/3Z over Spec C, which is isomorphic to mu_3 because cube roots of unity exist there.",
+  "The trivial group scheme over any base S, which equals D_S(0)."
+ ],
+ "nonexamples": [
+  "SO(2) over R, a nonsplit torus whose character group has nontrivial Galois action.",
+  "alpha_p over F_p, the kernel of Frobenius on G_a, which is infinitesimal and unipotent with no nontrivial characters.",
+  "Z/pZ over F_p, a constant étale group whose Cartier-type dual is mu_p rather than a constant group."
+ ],
+ "old_notion": "A closed subgroup scheme of the group of invertible diagonal matrices, defined by an embedding into diagonal matrices over an algebraically closed field.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_10#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 76,
+ "term": "formellement projectif",
+ "move": "Restrict the test objects of a lifting property to those of bounded order, obtaining an intrinsic form of a condition that holds level by level.",
+ "guiding_question": "If a good property holds at every level of an approximation, what test-object formulation states it without choosing the levels?",
+ "situation": "We study completions of finitely generated free modules over an adic ring A, the basic test case being power series A[[T]]. Modulo each open ideal of A, the reduction of such a completed module is free over the corresponding discrete quotient, yet the completed module itself does not obviously inherit the splitting behaviour of a free module. We want a notion P for topological A-modules, meant to apply to modules of differentials, that is preserved under completion and under base change. Such a notion should be checkable without choosing a system of approximations, so its defining test should be phrased in terms of discrete quotients and their surjections. Ordinary freeness, or ordinary splitting against all surjections of A-modules, is too strong to survive completion and ignores the topology entirely. What is missing is a single intrinsic property P, stated uniformly over all open ideals, that holds for completed free modules and reduces to the levelwise statement when the topology comes from A. Propose the notion P that resolves this.",
+ "forbidden_terms": [
+  "formally projective",
+  "formellement projectif",
+  "formal projectivity",
+  "projective",
+  "projectivity",
+  "projectif",
+  "formally"
+ ],
+ "reference": "A topological A-module M is formally projective if, for every open ideal 𝔞 of A, every pair of discrete (A/𝔞)-modules P and Q, every surjective A-homomorphism u: P → Q, and every continuous A-homomorphism v: M → Q, there exists a continuous A-homomorphism w: M → P with v = u∘w. The verbatim source begins 'On dit qu'un A-module topologique M est formellement projectif si, pour tout idéal ouvert 𝔞 de A, tout couple de (A/𝔞)-modules discrets P, Q...', and the rest of the condition is as stated above.",
+ "examples": [
+  "A itself, with its adic topology, for any adic ring A.",
+  "The completion Â^n of a free module A^n of finite rank in the 𝔞-adic topology, for A adic noetherian.",
+  "The power series ring A[[T]] over an adic ring A.",
+  "A finitely generated projective discrete A-module, equipped with the discrete topology."
+ ],
+ "nonexamples": [
+  "Z/2Z as a discrete Z-module, which fails the test already for the zero ideal, where it reduces to ordinary projectivity.",
+  "Q as a discrete Z-module, which is flat but not projective, so it fails the same test at the zero ideal."
+ ],
+ "old_notion": "Ordinary projectivity of the topological module, which lifts against all surjections of A-modules and ignores the topology.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_07#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 238,
+ "term": "foncteur F (sous-faisceaux stables par R quotient S)",
+ "move": "Encode a map into a quotient by the family of fibres it pulls back, and characterise those families intrinsically.",
+ "guiding_question": "Can a point of the object I built indirectly be described as a concrete substructure of the data I started from?",
+ "situation": "Let X be a sheaf on the category of schemes over a base, equipped with an equivalence relation R. For a set quotient X/R, a point is an equivalence class, that is, a saturated subset of X. For G/H it is a coset, and over a general base S it becomes a family of cosets parametrised by S, a torsor under H inside G. In the sheaf setting, the quotient of X by R was produced by sheafifying the presheaf S ↦ X(S)/R(S). Its sections over S exist only after passing to coverings, so the construction offers no intrinsic object whose properties can be examined directly. One wants a direct description of maps from a base into this quotient, and from it a criterion for when the quotient is representable. What is missing is a notion P that turns each such map into an intrinsic object of the original data, so that the description is possible without coverings.",
+ "forbidden_terms": [
+  "foncteur F",
+  "functor F",
+  "sous-faisceaux stables",
+  "stable subsheaves",
+  "subsheaf",
+  "sous-faisceau",
+  "quotient by R_Z"
+ ],
+ "reference": "For a base S, F(S) is the set of S-subsheaves Z of X_S that are stable under R × S, meaning that whenever a local section x of Z and a local section y with (x, y) in R_S over the same base are given, y also lies in Z. The subsheaf Z must also have quotient S under the induced equivalence relation R_Z.",
+ "examples": [
+  "X = G with R given by right translation by H: over S, the translate gH_S for a section g of G over S, a torsor under H.",
+  "X = S with R the diagonal: Z = X_S itself, whose quotient is S.",
+  "X = Y a scheme with R the diagonal: the image of a section s: S → Y_S (the graph of a section), whose quotient is S.",
+  "X = a constant sheaf {0,1} with R the diagonal: one of the two components of X_S, which is a copy of S."
+ ],
+ "nonexamples": [
+  "Z = the empty subsheaf: its quotient is empty, not S unless S is empty.",
+  "X = G with R from H: a single section g of G_S alone, not stable, since (g, gh) lies in R but gh is not in Z.",
+  "X = two disjoint copies of S with R the diagonal, Z = all of X_S: its quotient is two copies of S, not S."
+ ],
+ "old_notion": "The sheafified quotient, obtained by sheafifying S ↦ X(S)/R(S) and described only through local sections and coverings.",
+ "leak": []
+}

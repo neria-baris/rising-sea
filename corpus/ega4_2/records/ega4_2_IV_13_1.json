@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_13#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 100,
+ "term": "profondeur et coprofondeur d'un Module cohérent en un point",
+ "move": "Turn a local defect into a function and aggregate its values globally.",
+ "guiding_question": "How can a local defect be assembled into global loci?",
+ "situation": "Let X be a scheme and F a coherent sheaf on X. At a single point the local algebra is already well understood: over a noetherian local ring, a finite module carries a classical numerical invariant that serves as the established model for questions of this kind. What one wants is a statement about F across all points of X at once, for instance to say that the places where F fails a given requirement form a closed set of controlled size. The natural plan is to apply the local theory at every stalk and then assemble the local answers into a global one. The missing piece is a notion P, attached to F, that is local at each point of the support, can be compared between points, and takes a single value for the whole sheaf. Without P, one cannot read off the loci where the requirement fails, nor relate them to the size of the scheme around them. The local number at one point does not record where a failure occurs. Each step is a hypothesis to test: first, that P is determined by stalks; second, that its supremum over the support is finite for coherent sheaves; third, that it yields a characterization of the requirement in terms of those loci. What is needed is a precise local-to-global construction and a proof that it captures the global requirement.",
+ "forbidden_terms": [
+  "codepth",
+  "coprofondeur",
+  "depth",
+  "profondeur",
+  "coprof",
+  "prof"
+ ],
+ "reference": "For a coherent sheaf F on a scheme X and a point x, let A = O_{X,x}, a noetherian local ring, and let F_x be the finite A-module stalk. The codepth of F_x is dim A minus the depth of F_x, where the depth is the length of a maximal F_x-regular sequence in the maximal ideal of A. The codepth of F is the supremum of the codepths coprof(F_x) over all points x in the support of F.",
+ "examples": [
+  "A/(x) over the local ring k[x,y] localized at (x,y): depth 1, dim A 2, codepth 1.",
+  "The residue field k over k[x,y] localized at (x,y): depth 0, codepth 2.",
+  "A skyscraper k(x) at a closed point of a regular local ring of dimension 3: codepth 3.",
+  "A itself, the free module of rank one over a regular local ring: codepth 0."
+ ],
+ "nonexamples": [
+  "The residue field k over the local ring A of dimension 2: its length is 1, but its codepth is 2, so length does not measure it.",
+  "The ring A itself, of dimension 2: its codepth is 0, so the dimension of the ring alone does not measure it.",
+  "The residue field k: its support has dimension 0, but its codepth is 2, so support dimension does not measure it."
+ ],
+ "old_notion": "The local invariant of a single stalk at one point, with no aggregation over the support.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_09#2",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 72,
+ "term": "homologiquement plat en dimension p sur Y",
+ "move": "Define the global property as the pointwise one at every point, then prove it equivalent to the naive global formulation when objects can be extended from open sets.",
+ "guiding_question": "Is my global condition automatically local, and if not, should I define it locally and recover the global form as a theorem?",
+ "situation": "Let f: X → Y be a proper morphism of schemes and K a bounded complex of quasi-coherent sheaves on X. The model case is a proper family over a whole base whose degree-p cohomology forms a vector bundle compatible with base change everywhere; for instance, a family of proper, geometrically reduced, connected varieties in degree 0, where f_*O_X = O_Y. One wants a global property of the family: that, for every quasi-coherent O_Y-module M, the degree-p homology of K tensored with M behaves well as M varies over all of Y, and that this global behaviour agrees with a functorial statement holding over the whole base. The natural global statement is hard to verify directly, because passing from a short sequence of modules on an open set to one on Y is not obviously possible. The missing ingredient is a notion P, to be defined so that the property is automatically local on Y, with the global functorial statement recovered afterwards as a theorem under mild hypotheses. Once such a notion is available, global verification should reduce to local criteria, and under noetherian hypotheses the global functorial statement should follow. What is missing is the right local notion and a proof that it globalizes.",
+ "forbidden_terms": [
+  "homologically flat",
+  "homologiquement plat",
+  "cohomologically flat",
+  "cohomologiquement plat",
+  "flat",
+  "flatness"
+ ],
+ "reference": "A bounded complex K of O_X-modules, with f: X → Y, is homologically flat in dimension p over Y if for every point y of Y, K is homologically flat over Y at y in dimension p. At a point y, this means that the functor M ↦ H_p(K ⊗ M) is exact on O_{Y,y}-modules, so the defining condition is checked stalk by stalk.",
+ "examples": [
+  "O_X, viewed in degree 0, for a flat proper morphism f: X → Y with Y noetherian, as in the model family with f_*O_X = O_Y.",
+  "O_X, viewed in degree 0, for a finite étale cover f: X → Y of constant degree d.",
+  "O_Y itself, viewed in degree 0 as a complex over Y.",
+  "A locally free sheaf of finite rank on X, viewed in degree 0, where X is flat over Y."
+ ],
+ "nonexamples": [
+  "The skyscraper sheaf k(0) = O_Y/m_0 at the origin of Y = Spec k[x] in degree 0: tensoring with M destroys exactness at the origin.",
+  "The torsion module k[x]/(x^2) over Y = Spec k[x] in degree 0: tensoring with M fails to preserve exact sequences.",
+  "The ideal (x, y) in k[x, y] viewed over Y = Spec k[x, y] in degree 0: it is not locally free at the origin, so Tor fails to vanish there."
+ ],
+ "old_notion": "Global exactness of M ↦ H_p(K ⊗ M) over all quasi-coherent O_Y-modules on the whole of Y, without a pointwise definition.",
+ "leak": []
+}

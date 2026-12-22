@@ -1,0 +1,32 @@
+{
+ "id": "sga2_XIII_02#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 154,
+ "term": "π_i^x(X) (invariants locaux d'homotopie)",
+ "move": "Transport a local invariant from the linear theory to the nonlinear one by taking the limit of the nonlinear invariant over punctured neighbourhoods, indexed so that vanishing statements match.",
+ "guiding_question": "I control a local obstruction in the abelian or linear version of my problem: what is its exact counterpart for the nonlinear invariant, with the same indexing of vanishing?",
+ "situation": "Let X be a complex analytic space and let Y be a closed analytic subset. Lefschetz-type theorems compare the topology of the complement X − Y with that of X, and for fundamental groups, Picard groups and local cohomology such comparisons are known under local complete intersection hypotheses on Y. For higher homotopy groups no comparable statement is available: one has no tool that records, at a single point x, the homotopy information of X near x in a form that can be assumed to vanish. The model case is a smooth point of complex dimension n: a small neighbourhood of x is a ball, and the link of x has the homotopy type of the sphere S^{2n−1}, so its homotopy groups are those of that sphere. One wants a pointwise object, attached to x and to the space, that plays at higher degrees the role local cohomology plays in degree i for the constant sheaf. Such an object would allow hypotheses of the form 'this object vanishes along Y', and one asks whether they force π_i(X − Y) to map isomorphically to π_i(X). Problem 4.1 for Y a point reduces to a purely local conjecture about complete intersections. What is missing is a notion P that is local at x, agrees with the homotopy of the sphere at smooth points, and is built from the space near x.",
+ "forbidden_terms": [
+  "π_i^x(X)",
+  "invariants locaux d'homotopie",
+  "local homotopy invariant",
+  "punctured neighbourhood",
+  "projective limit",
+  "local homotopy group"
+ ],
+ "reference": "For a point x of a complex analytic space X and a path f in X starting at x, the invariant π_i^x(X) is the projective limit, over open neighbourhoods U of x, of the homotopy groups π_{i-1}(U − x, f) of U with x removed, based along f. In general this limit depends on the choice of f, so the invariant is defined relative to f.",
+ "examples": [
+  "A smooth point of a complex manifold of dimension n: the invariant is π_{i-1}(S^{2n−1}).",
+  "The origin of the surface x²+y²+z²=0 in C³ (the A₁ singularity), whose link is RP³.",
+  "The origin of the cusp y²=x³ in C², whose punctured neighbourhoods are homotopy equivalent to a circle."
+ ],
+ "nonexamples": [
+  "An isolated point of a discrete space, where the neighbourhoods minus x are empty, so no group is produced.",
+  "The global group π_i(X) of a space X, which is not attached to any point x.",
+  "The group π_{i-1}(U) for a small neighbourhood U of x without removing x, which vanishes because U is contractible."
+ ],
+ "old_notion": "Local cohomology groups H^i_x of the constant sheaf, which record the abelian analogue of the same local information.",
+ "leak": []
+}

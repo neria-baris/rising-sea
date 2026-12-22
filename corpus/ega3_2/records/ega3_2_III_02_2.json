@@ -1,0 +1,34 @@
+{
+ "id": "ega3_2_III_02#2",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 15,
+ "term": "hypertor local (cas général, S, X, Y quelconques)",
+ "move": "Turn a local construction into a global one by proving that it commutes canonically with restriction, then gluing.",
+ "guiding_question": "Does my construction commute with restricting to smaller pieces, so that the choice of pieces disappears and the local answers assemble into a global object?",
+ "situation": "Let S be a base scheme, and let X and Y be S-schemes that need not be affine, each carrying complexes of quasi-coherent sheaves. When S, X and Y are all affine, a well-behaved invariant of such pairs of complexes is already known. It is computed from projective resolutions of modules over the rings attached to the affine pieces. The model example is a pair of non-affine schemes over a non-affine base, such as two projective varieties or projective families. Their product is covered by products of affine pieces, and on each of these the invariant is available. The goal is to construct, for arbitrary S, X and Y, a sheaf on the fibre product that agrees with the affine invariant on affine pieces and can enter global spectral sequences. What is missing is a notion P: a local object attached to each piece of a cover, independent of the cover, that is compatible with restriction to smaller opens, so that the local answers assemble into one global sheaf. Global projective resolutions do not generally exist on non-affine schemes, so the affine recipe cannot simply be repeated. One must determine which operations relating affine charts preserve the affine invariant, and whether they are enough to make the local values assemble.",
+ "forbidden_terms": [
+  "hypertor",
+  "Tor",
+  "Tor_n",
+  "local hypertor",
+  "hypertor local",
+  "hyper-Tor",
+  "derived tensor product"
+ ],
+ "reference": "Let S be a scheme, X and Y S-schemes, and F. and G. complexes of quasi-coherent sheaves on X and Y. For affine opens W = Spec C of S with affine opens U = Spec A of X and V = Spec B of Y lying over W, the affine local hypertor sheaves Tor_n^C(F.(U), G.(V)) are defined on U x_W V. These local sheaves are glued over affine open covers of S, X and Y to give a sheaf Tor_n(F., G.) on X x_S Y that does not depend on the covers and reduces to the affine definition when S, X and Y are affine.",
+ "examples": [
+  "S = Spec k, X and Y two projective k-varieties, F. and G. quasi-coherent complexes on them: the global sheaf Tor_n(F., G.) on X x_k Y.",
+  "S = Spec Z, X = Spec A, Y = Spec B affine: the sheaf is the affine invariant itself, so the definition restricts to the known case.",
+  "S a non-affine base, X and Y projective families over S: the sheaf is glued from affine products X_lambda x_S Y_mu.",
+  "X = Y = P^1 over S = Spec k with F. = G. = O: the sheaf Tor_n(O, O) on the product, which vanishes for n > 0 as the affine computation predicts."
+ ],
+ "nonexamples": [
+  "The sheaf of global sections Gamma(X, F) tensored with Gamma(Y, G) over S, regarded as a sheaf on X x_S Y: it does not restrict correctly to smaller opens.",
+  "Ext^n(F., G.) on X x_S Y: a Hom-type functor, not the Tor-type invariant, even though it is also built from the same affine data.",
+  "A local invariant computed on one fixed cover with no compatibility conditions for changing the cover: its values depend on the cover."
+ ],
+ "old_notion": "The invariant defined only over affine rings, via global projective resolutions of modules, valid when S, X and Y are all affine.",
+ "leak": []
+}

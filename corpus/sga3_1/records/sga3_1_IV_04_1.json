@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_04#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 213,
+ "term": "famille couvrante",
+ "move": "Generalize a covering map to a stable family of maps.",
+ "guiding_question": "How can multiple local pieces jointly cover an object?",
+ "situation": "Consider a category C of geometric spaces, where an object S may be approached through several local pieces rather than through one map into it. In the familiar setting, a topological space X is handled by open subsets whose union is all of X, and local data on each piece glue to a global picture. We want a theory that makes this work for arbitrary categories of objects, including ones where no single morphism into S can be expected to exhaust it. The aim is to prove that local sections on a collection of pieces determine a unique sheaf-like object over S, and that the construction does not depend on how the pieces are chosen. Currently we only have a rule for single morphisms that are surjective in a suitable sense, which is too restrictive when data live on many pieces at once. What is missing is a notion P: a way to declare, for each object S, which collections of morphisms into S count as jointly adequate to control S, respecting pullbacks along arbitrary morphisms and the composition of such collections. With P in hand, we could compare these collections with the subobjects they generate and prove the expected equivalences between the resulting local and global descriptions.",
+ "forbidden_terms": [
+  "covering family",
+  "famille couvrante",
+  "pretopology",
+  "prétopologie",
+  "covering",
+  "Grothendieck topology"
+ ],
+ "reference": "A pretopology on a category C assigns to each object S a distinguished set of families of morphisms with target S, called covering families. These families satisfy four axioms, (C1) to (C4): isomorphisms onto S form covering families, covering families are stable under pullback along any morphism, a family refined by covering families over its members is itself covering (transitivity/composition), and the axioms are compatible with the local character required of the families. The precise numbering and wording follow the source passage.",
+ "examples": [
+  "The family of open subsets U_i of a topological space X with union equal to X, viewed in the category of open subsets of X.",
+  "The singleton family consisting of an isomorphism onto S, in any category.",
+  "A finite jointly surjective family of étale morphisms U_i → X in the category of schemes.",
+  "A jointly surjective family of maps with common target in the category of sets."
+ ],
+ "nonexamples": [
+  "A family of open subsets of X whose union is a proper subset of X.",
+  "The empty family with target a nonempty object S.",
+  "A single open immersion U → X that is not surjective onto X."
+ ],
+ "old_notion": "A single surjective morphism or an ordinary open cover, which handles only one piece at a time.",
+ "leak": []
+}

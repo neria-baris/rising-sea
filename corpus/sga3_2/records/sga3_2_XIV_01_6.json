@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XIV_01#6",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 222,
+ "term": "section régulière",
+ "move": "Strengthen a fibrewise regularity condition by requiring the associated extremal subobject to exist globally with a compatible splitting.",
+ "guiding_question": "When a distinguished element determines a subobject on every fibre, what extra condition ensures that it determines a unique compatible subobject on the whole base?",
+ "situation": "Let g be a Lie algebra over a commutative ring R, and let a be an element of g that varies over the base. Over a field, the natural candidate for a Cartan subalgebra attached to a is the generalized zero eigenspace of ad(a), which is the union of the kernels of the powers of ad(a). In the field case this subspace is a Cartan subalgebra for a suitable element a, and it is unique. Over a general base the same construction is problematic: the union of kernels need not be a locally direct summand, and it need not commute with change of base, even when every fibre behaves well. One wants a subobject of g that is determined by a on the whole base, is a Cartan subalgebra on each fibre, and extends Cartan subalgebras from a single fibre to the base. The open question is which notion P on the element a guarantees that ad(a) admits a suitable decomposition into a nilpotent part and an invertible part, so that its generalized zero eigenspace is a compatible subobject with these properties. Which notion P would ensure that the element determines a unique compatible subobject on the whole base?",
+ "forbidden_terms": [
+  "section régulière",
+  "regular section",
+  "regular element",
+  "régulière",
+  "quasi-regular",
+  "quasi-régulière",
+  "regular"
+ ],
+ "reference": "An element a of g is regular if it is quasi-regular, meaning its nilspace under ad(a) has the good behaviour described earlier in the text, and a is contained in some Cartan subalgebra of g. By Proposition 2.6, such a Cartan subalgebra is unique.",
+ "examples": [
+  "diag(1, -1) in sl_2 over a field: it is quasi-regular and lies in the diagonal Cartan subalgebra, which is its unique Cartan subalgebra.",
+  "The Jordan block J_n in gl_n over a field: its centralizer is a Cartan subalgebra containing it.",
+  "diag(t, -t) in sl_2 over k[t]: it is quasi-regular and lies in the diagonal Cartan subalgebra over the base.",
+  "Any element of an abelian Lie algebra g: g itself is the unique Cartan subalgebra containing it."
+ ],
+ "nonexamples": [
+  "The nilpotent element [[0,1],[0,0]] in sl_2 over a field: it lies in no Cartan subalgebra, since Cartan subalgebras of sl_2 are one-dimensional and consist of semisimple elements.",
+  "The zero element of sl_2: it lies in a Cartan subalgebra, but ad(0) has kernel all of sl_2, so it is not quasi-regular.",
+  "The identity matrix I in gl_2: it lies in a Cartan subalgebra, but ad(I) = 0, so it is not quasi-regular."
+ ],
+ "old_notion": "Quasi-regular elements, which satisfy the nilspace condition but need not lie in a Cartan subalgebra.",
+ "leak": []
+}

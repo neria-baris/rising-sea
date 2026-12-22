@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_14#4",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 110,
+ "term": "Z-clôture de F",
+ "move": "Replace an object by the universal one that ignores an exceptional locus.",
+ "guiding_question": "Is there a universal replacement that retains exactly the information outside an exceptional set?",
+ "situation": "Let X be a scheme, Z a fixed subset with open complement U, and F a module on X. What is known is how F behaves on U, where a module is just a module on an open subscheme, and how its sections there can be recovered. The model example is a module whose sections over neighborhoods of Z are determined by its sections on U, so the module is recovered from its restriction to U. The goal is to build, from an arbitrary F, a canonical module that is determined by its data away from Z and keeps exactly that data. Naive corrections fail: F may carry sections concentrated on Z that must be discarded, and its sections on U may fail to extend across Z. Fixing these two defects separately gives an object that depends on the order of the corrections. The open question is whether a notion P exists such that a module with P can be attached to F, agree with F on U, and be pinned down uniquely by that agreement. One must show that such an object exists functorially and identify its relation to F on U.",
+ "forbidden_terms": [
+  "Z-closure",
+  "Z-closed",
+  "closure",
+  "clôture",
+  "closed",
+  "fermé",
+  "ε_{X/Z}",
+  "universal"
+ ],
+ "reference": "For a module F on X with Z having open complement j: U → X, the Z-closure ε_{X/Z}(F) is the universal Z-closed module M equipped with a map F → M that is an isomorphism over U, so every map from F to a Z-closed module N factors uniquely through M. A module is Z-closed when it has no nonzero sections supported on Z and its sections over opens meeting Z are determined by restriction to U. In good cases (e.g. F quasi-coherent with suitable hypotheses), ε_{X/Z}(F) = j_*j^*F.",
+ "examples": [
+  "O_{A^1} on A^1 with Z = {0}: already Z-closed, since it has no sections supported at 0 and sections extend across 0.",
+  "O[1/x] on A^1 with Z = {0}: already Z-closed, as it equals j_*O_U for U = A^1 minus 0.",
+  "O_{A^1} ⊕ k_0 (k_0 the skyscraper at 0): its Z-closure is O_{A^1}, with the skyscraper summand removed.",
+  "k_0 (skyscraper at 0) on A^1: its Z-closure is 0, since it is supported entirely on Z."
+ ],
+ "nonexamples": [
+  "k_0 on A^1 with Z = {0}: not Z-closed, since its Z-closure is 0 rather than itself.",
+  "O_{A^1} ⊕ k_0 with Z = {0}: not Z-closed, because it contains a nonzero section supported on Z.",
+  "j_!O_U on A^1 with U = A^1 minus 0, identified with the ideal xO: not Z-closed, since its Z-closure is O_{A^1}, a proper enlargement."
+ ],
+ "old_notion": "Quotienting F by its subsheaf of sections supported on Z (the local cohomology truncation), which removes Z-supported sections but does not complete sections across Z.",
+ "leak": []
+}

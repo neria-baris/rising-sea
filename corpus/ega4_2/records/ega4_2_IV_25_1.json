@@ -1,0 +1,31 @@
+{
+ "id": "ega4_2_IV_25#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 199,
+ "term": "P-anneau (pour un anneau noethérien quelconque)",
+ "move": "Globalize a local property by testing all localizations.",
+ "guiding_question": "Can a local comparison condition be checked at fewer localizations?",
+ "situation": "Consider noetherian rings and how their local structure controls their global behaviour. Complete local noetherian rings, such as the ring of p-adic integers and the power series ring k[[x]] over a field, are the model cases: for them a notion P holds immediately, and the lifting arguments behind this are well understood. The goal is to build a notion P for arbitrary noetherian rings, one that is stable under localization and survives finite-type changes of base under an additional hypothesis. The difficulty is that no single local completion captures all the prime ideals of a general ring at once, so local information at different primes cannot be assembled directly. One is trying to show that a comparison condition, checked prime by prime, already forces the same condition everywhere. The question is whether this verification can be reduced to a smaller family of localizations without losing the conclusion.",
+ "forbidden_terms": [
+  "P-anneau",
+  "P-ring",
+  "P-ring property",
+  "P-ring status",
+  "local P-ring"
+ ],
+ "reference": "A noetherian ring A is a P-ring if, for every prime ideal p of A, the localization A_p is a P-ring, with the base case supplied by condition a) of (7.4.5) for semi-local noetherian rings. By (7.4.5), it is equivalent to require this only at every maximal ideal of A. The verbatim start of the passage is cut off, so the base case is completed from the paraphrase and the source's conventions.",
+ "examples": [
+  "Z_p, the ring of p-adic integers (complete local noetherian).",
+  "k[[x]], the formal power series ring over a field k (complete local noetherian).",
+  "Any localization of a complete local noetherian ring at a prime ideal.",
+  "A semi-local noetherian ring satisfying condition a) of (7.4.5)."
+ ],
+ "nonexamples": [
+  "A noetherian ring with exactly one prime localization failing condition a) of (7.4.5), so the test fails at a single prime.",
+  "A noetherian ring whose maximal localizations pass the local test but whose prime localizations at non-maximal primes are not checked, showing the reduction needs the full comparison."
+ ],
+ "old_notion": "Condition a) of (7.4.5), imposed only on semi-local noetherian rings.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_03#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 205,
+ "term": "relation d'équivalence de type (M)",
+ "move": "Classify relations by a property of their projections.",
+ "guiding_question": "Which local structural class should the relation projections belong to?",
+ "situation": "Let X be a scheme and let R be a reflexive, symmetric and transitive pair of arrows R ⇉ X, so that points of X are identified along R. One wants to form the quotient X/R and to organize quotient theorems for a fixed class of morphisms. A model case behaves well: when the first projection p1: R → X is faithfully flat and quasi-compact, the quotient exists and descends the expected properties. An abstract structure of this kind can lack the geometric hypotheses needed for the quotient to exist. It is unclear whether R is itself an honest scheme, and the projections may be arbitrary morphisms with no control over their local shape. What is missing is a notion P, a local structural property that the projections should carry so that the whole structure is well-behaved and quotient theorems apply. The task is to identify which local structural class the projections should belong to in order to guarantee existence of the quotient and its good descent behaviour.",
+ "forbidden_terms": [
+  "type (M)",
+  "type M",
+  "relation d'équivalence de type (M)",
+  "equivalence relation",
+  "relation d'équivalence",
+  "(M)"
+ ],
+ "reference": "An equivalence relation R in X is of type (M) if R is representable and its first projection p1: R → X belongs to the class (M) of morphisms. Because the symmetry of R interchanges the two projections, the second projection p2 then also belongs to (M), by the stated conditions on the class.",
+ "examples": [
+  "The diagonal relation of a scheme X, where p1 is an isomorphism and so lies in any class closed under isomorphisms.",
+  "The orbit relation G × X ⇉ X of a finite flat group scheme G acting on X, where p1 is finite, flat and quasi-compact.",
+  "The Čech relation of a faithfully flat quasi-compact covering U → X, where the projections are disjoint unions of base changes of the covering.",
+  "The orbit relation of a free action of a finite étale group on a scheme, where the first projection is finite étale and surjective."
+ ],
+ "nonexamples": [
+  "A relation whose first projection is flat but not surjective, so it is not an equivalence relation on all of X.",
+  "A relation whose first projection is a closed immersion that is not an isomorphism, so it fails flatness.",
+  "A reflexive, symmetric and transitive pair whose presheaf quotient is not representable by any scheme."
+ ],
+ "old_notion": "A stronger condition requiring both projections to lie in the class separately, instead of deducing the second from the first.",
+ "leak": []
+}

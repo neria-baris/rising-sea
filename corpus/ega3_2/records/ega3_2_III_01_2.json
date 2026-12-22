@@ -1,0 +1,33 @@
+{
+ "id": "ega3_2_III_01#2",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~1",
+ "page": 9,
+ "term": "hypertor d'indice n des deux complexes P., Q.",
+ "move": "Replace an operation that is well behaved only under a special hypothesis by its derived version, computed on resolved inputs and allowing whole complexes as arguments.",
+ "guiding_question": "Which step of my argument preserves exactness only under an extra hypothesis, and what do I get if I first replace the inputs by ones for which that step is automatically exact?",
+ "situation": "Let A be a commutative ring, and let P. and Q. be two bounded-below chain complexes of A-modules. Their naive tensor product P. ⊗ Q. is a complex, but its homology fails to be exact in each variable as soon as the terms involved are not flat. For a single pair of modules, the derived tensor product already repairs this: it is a family of functors that are cohomological in each variable and agree with the naive tensor product when the modules are flat. The goal is an analogous family of functors of two complexes, indexed by an integer n, that (i) yields long exact sequences when one input varies in a short exact sequence of complexes, (ii) is unchanged when either input is replaced by a quasi-isomorphic complex, and (iii) reduces to the naive homology of P. ⊗ Q. when the terms are flat. The model example is the one-module case. What is missing is a notion P that delivers such a family and can be computed using any flat replacements of the inputs. Find the construction that does this.",
+ "forbidden_terms": [
+  "hypertor",
+  "hypertor d'indice n",
+  "hyper-Tor",
+  "hyperhomology",
+  "Cartan-Eilenberg",
+  "Eilenberg"
+ ],
+ "reference": "For an integer n, the hypertor of index n of two complexes P. and Q. over A is the A-module Tor_n(P., Q.) = H_n(L.. ⊗ M..), the n-th homology of the tensor product of Cartan-Eilenberg projective resolutions L.. of P. and M.. of Q., taken with total degrees. It is independent of the choice of these resolutions up to canonical isomorphism.",
+ "examples": [
+  "P. = M and Q. = N, modules concentrated in degree 0: the value is the ordinary derived tensor product Tor_n(M, N).",
+  "P. and Q. both consist of projective modules: the value is H_n(P. ⊗ Q.), since the inputs are already their own resolutions.",
+  "P. = a projective resolution of a module M and Q. = N in degree 0: the value is again Tor_n(M, N), showing invariance under quasi-isomorphism.",
+  "P. and Q. are flat complexes that are quasi-isomorphic to the originals: the value agrees with the one computed from the originals."
+ ],
+ "nonexamples": [
+  "H_1(Z/2 ⊗ Z/2) computed naively, with P. = Q. = Z/2 in degree 0 over Z: this gives 0, whereas the true index-1 value is Z/2.",
+  "The ordinary tensor product M ⊗ N of two modules: this is only the index-0 value of the naive construction and says nothing about higher n.",
+  "H_n(P. ⊗ Q.) for non-flat terms taken without any replacement of the inputs: it is not invariant under quasi-isomorphism of the inputs."
+ ],
+ "old_notion": "The naive homology H_n(P. ⊗ Q.) of the tensor product of the two complexes, which is exact in the variables only when the terms are flat.",
+ "leak": []
+}

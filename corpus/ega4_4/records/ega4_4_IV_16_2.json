@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_16#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 128,
+ "term": "anneau hensélien",
+ "move": "Replace a strong analytic hypothesis by the one structural consequence that the proofs actually use, and choose the class of objects so that it is closed under finite extension.",
+ "guiding_question": "Which consequence of completeness (or compactness, or exactness in the limit) does my proof actually use, and what is the class of objects defined by that consequence alone?",
+ "situation": "Consider complete local rings such as Z_p or k[[t]]. Their defining feature is that every finite algebra over them decomposes as a finite product of local rings, so the connected components of finite covers behave well. One would like a larger class of rings, containing these examples and also rings of convergent power series, that enjoys the same behavior. The obstacle is that a finite algebra over an ordinary local ring typically has several maximal ideals, so local rings alone are not closed under finite extension. One wants a property P of a ring, weaker than completeness, that guarantees every finite algebra over the ring splits in this way, and that lets a ring with several maximal ideals be reduced to one with a single maximal ideal. The goal is to develop the local theory of proper schemes over such a base, showing that connected components of a proper scheme correspond to those of its closed fibre. The task is to identify a notion P that is intrinsic, checkable on a given ring, implied by completeness, and sufficient for these splitting and component statements. Missing: a notion P meeting these requirements.",
+ "forbidden_terms": [
+  "henselian",
+  "hensélien",
+  "Henselian",
+  "Hensel",
+  "henselization",
+  "henselian pair",
+  "lifting idempotents"
+ ],
+ "reference": "A ring A is henselian if it is semi-local and, with r its Jacobson radical, the pair (A, r) is henselian. Here (A, r) is henselian when, for every finite A-algebra B, every idempotent of B/rB lifts to an idempotent of B.",
+ "examples": [
+  "Z_p, the p-adic integers: complete, hence local, and satisfies the condition.",
+  "k[[t]], the formal power series ring over a field k: complete local, so it satisfies the condition.",
+  "The ring of convergent power series over C in one variable: local and satisfies the condition.",
+  "Any field, viewed as a ring whose Jacobson radical is zero, so the condition holds trivially."
+ ],
+ "nonexamples": [
+  "Z_(p), the localization of Z at a prime p: local, but not complete, and the condition fails.",
+  "k[t]_(t), the localization of k[t] at the ideal (t): local, but not complete, and the condition fails.",
+  "Z: it has infinitely many maximal ideals, so it is not semi-local and fails the first requirement."
+ ],
+ "old_notion": "complete local ring",
+ "leak": []
+}

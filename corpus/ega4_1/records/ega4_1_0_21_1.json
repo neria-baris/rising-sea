@@ -1,0 +1,30 @@
+{
+ "id": "ega4_1_0_21#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~5",
+ "page": 166,
+ "term": "corps ko-admissible pour l'extension L de K",
+ "move": "Introduce an adjustable intermediate base to shrink the objects, and single out the choices for which the invariant under study is unchanged.",
+ "guiding_question": "My invariant is computed over a base that makes everything huge: how far can I enlarge the base to make the objects finite while provably keeping the invariant, and how do I measure what is lost?",
+ "situation": "Let ko ⊂ K ⊂ L be a characteristic p tower where K is imperfect and L/K is obtained by adjoining p-th roots. The differential modules of K and L over the prime field ko are huge. In the model case K = F_p(t1, t2, ...) and L = K(t1^(1/p)), the module of differentials of K has infinite rank, yet only one generator dies in L. Computing the imperfection module of L/K relative to ko is therefore impractical. One would like to replace the base ko by a larger intermediate field k with ko ⊂ k ⊂ K, so that the relevant modules become finite and easier to handle. For a general k, however, the natural comparison map between the imperfection modules over ko and over k is only surjective, so information about L/K may be lost. What is missing is a notion P that singles out which intermediate fields k can serve as bases without changing the imperfection module of L/K. A notion P should be checkable from the tower alone and should be equivalent to a computable test, such as vanishing of a defect or surjectivity of a natural map. The task is to find the intermediate fields with property P in the model case and to establish a criterion for them.",
+ "forbidden_terms": [
+  "ko-admissible",
+  "admissible",
+  "admissibility",
+  "corps ko-admissible",
+  "admissibilité"
+ ],
+ "reference": "For fields ko ⊂ k ⊂ K ⊂ L, the field k is called ko-admissible for the extension L/K when the canonical homomorphism s from the imperfection module of L/K relative to ko to the imperfection module relative to k (formula (21.6.1.1)) is bijective. Equivalently, the canonical map s, which is always surjective, must be an isomorphism.",
+ "examples": [
+  "k = K^p in the model tower K = F_p(t1, t2, ...), L = K(t1^(1/p)): here k ⊂ ko(K^p) = K^p holds, so the sufficient case applies.",
+  "k = K whenever L/K is separable, since the sufficient case 'L separable over K' applies.",
+  "k = K^p(t2, t3, ...) in the model tower, where [K:k] = p and the loss of dt1 is still seen by k."
+ ],
+ "nonexamples": [
+  "k = K in the model tower K = F_p(t1, t2, ...), L = K(t1^(1/p)): the comparison map kills the information about dt1, so it is not bijective.",
+  "k = ko = F_p in the model tower, where the imperfection module is computed over the prime field and is far larger than necessary; the comparison map must be checked against the target base, not assumed bijective."
+ ],
+ "old_notion": "The imperfection module of L/K computed relative to the prime field ko (or the absolute differentials), i.e. the base k = ko taken without any admissibility check.",
+ "leak": []
+}

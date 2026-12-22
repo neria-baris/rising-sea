@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_05#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 38,
+ "term": "opérateur différentiel d'ordre ≤ n",
+ "move": "Turn a non-linear-looking class of operators into linear maps out of a universal object that records the input to bounded precision.",
+ "guiding_question": "Can I make my operators linear by letting them act on an enriched object that already contains all the information they are allowed to use?",
+ "situation": "Let X be a scheme over a base S, and consider sheaves of modules over its structure sheaf, possibly over an arbitrary base and in any characteristic. Among the additive maps between such sheaves, some have bounded complexity. The model case is familiar: a linear map on functions whose value at a point depends only on finitely much local information about its argument, such as multiplication by a function, or multiplication followed by a vector field. Coordinate descriptions of such maps are not available in general. Building them by iterating elementary operations on functions misses maps that exist only in characteristic p. Moreover, these maps are not linear over the structure sheaf, so the standard module-theoretic machinery does not apply to them directly. The aim is to build a notion P of bounded-complexity additive map that is invariant, relative to the base, and independent of coordinates, and that agrees with the model case. What is missing is a formulation in which the maps become linear over an enlarged object that carries exactly the local information they are allowed to use.",
+ "forbidden_terms": [
+  "differential operator",
+  "opérateur différentiel",
+  "differential operators",
+  "principal parts",
+  "n-jet",
+  "P^n"
+ ],
+ "reference": "Let f: X→S be a morphism and let F, G be O_X-modules. An additive sheaf homomorphism D: F→G is a differential operator of order ≤ n relative to S if there exists an O_X-linear map u: P^n_{X/S}(F)→G, where P^n_{X/S}(F) is the n-th module of principal parts of F with its left O_X-structure, such that D = u∘d_F. Here d_F: F→P^n_{X/S}(F) is the canonical universal differential.",
+ "examples": [
+  "Multiplication by a fixed function g on O_X: order 0, and O_X-linear.",
+  "The derivation d/dx on k[x]: order 1.",
+  "The second derivative d²/dx² on k[x]: order 2.",
+  "The p-th Hasse derivative on k[x] in characteristic p, x^m ↦ binom(m,p) x^(m-p): order p, and not a composition of derivations."
+ ],
+ "nonexamples": [
+  "The Frobenius f ↦ f^p on O_X in characteristic p: additive, but not O_X-linear and of no finite order.",
+  "The map f ↦ f·(df/dx) on k[x]: not additive."
+ ],
+ "old_notion": "Operators obtained as finite compositions of derivations; these agree with the new notion in characteristic zero but miss the characteristic p examples.",
+ "leak": []
+}

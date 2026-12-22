@@ -1,0 +1,31 @@
+{
+ "id": "ega4_3_IV_14#5",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 113,
+ "term": "ultra-préschéma",
+ "move": "Define a global class by local presentations whose overlap identifications lift uniquely.",
+ "guiding_question": "When can recoverable local charts be glued to make a category of new presentations equivalent to the original category?",
+ "situation": "Serre's classical variety is a ringed space covered by affine varieties, and its geometry is understood through the closed points where the coordinate rings are controlled. Consider the category whose objects are ringed spaces determined by their closed points, with morphisms given by continuous maps compatible with the sheaves of functions. One expects this category to be equivalent to the category of Jacobson preschemes with morphisms locally of finite type over a base, but no intrinsic description of the relevant spaces is yet available. Known constructions give a functor from schemes to closed-point spaces, and this functor is fully faithful on the relevant objects. What is missing is a notion P attached to points, which would identify the abstract ringed spaces arising from schemes and specify how their charts must glue. Concretely, one must decide whether charts carrying the notion P suffice to reconstruct the scheme by gluing their local preimages, and whether the overlap identifications and their cocycle condition then lift uniquely. The goal is to prove that the closed-point category is equivalent to the category of such preschemes, including a construction by gluing affine charts and uniqueness up to isomorphism. This requires knowing exactly which local charts can be recovered from closed points.",
+ "forbidden_terms": [
+  "ultra-préschéma",
+  "ultra-prescheme",
+  "ultra-affine",
+  "ultra-affines",
+  "ultra"
+ ],
+ "reference": "A ringed space X is an ultra-prescheme if every point of X has an open neighbourhood U such that the restricted ringed space (U, O_X|U) is ultra-affine. Equivalently, X is covered by open subspaces that are ultra-affine and contain each point. The verbatim start is cut off after 'ultra-', so the completion 'ultra-affine' is taken from the paraphrase.",
+ "examples": [
+  "Spec k for a field k, a single closed point with its residue field as ring.",
+  "The affine line A^1 over a field k, whose closed points are dense in every closed subset.",
+  "A finite disjoint union of spectra of finite fields, which is a discrete space of closed points.",
+  "Projective space P^n over a field k, covered by its standard affine open subsets."
+ ],
+ "nonexamples": [
+  "Spec Z, whose generic point is not closed, so closed points are not dense.",
+  "Spec of a discrete valuation ring, which is not Jacobson because its generic point is not closed."
+ ],
+ "old_notion": "Ordinary preschemes characterized by their points, without the closed-point and chart-recovery condition.",
+ "leak": []
+}

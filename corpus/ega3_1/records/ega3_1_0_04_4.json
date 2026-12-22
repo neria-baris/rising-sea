@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_04#4",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 29,
+ "term": "résolution droite (cohomologique) d'un objet",
+ "move": "Replace an object by a sequence of other objects that has the same invariants, keeping the choice of building blocks free.",
+ "guiding_question": "Can I replace the thing I care about by an equivalent presentation built from pieces on which my operation behaves well?",
+ "situation": "In an abelian category, one wants to compute the derived behaviour of a functor F that is not exact, so applying F directly to an object A loses information. Several very different constructions already compute the groups of F(A): a Čech-type construction attached to a covering, a flabby construction on sheaves, injective objects over modules, and the de Rham complex of forms computing the cohomology of the constant sheaf on a manifold. These constructions look unrelated in their terms, yet each gives the same answer. The goal is a theory of hypercohomology of F relative to a complex, and for this one needs a substitute for A that carries the same information but whose terms F handles well. The missing piece is a notion P attached to A: a sequence of objects starting from A, with a map out of A, that is faithful to A in a precise sense, and whose terms can be chosen from a special class. The problem is to first identify what it means for such a substitute to be equivalent to A, before deciding which objects its terms should be, and then to show that such substitutes exist and are unique up to homotopy.",
+ "forbidden_terms": [
+  "résolution droite",
+  "résolution",
+  "right resolution",
+  "cohomological resolution",
+  "resolution",
+  "augmentation"
+ ],
+ "reference": "A right (cohomological) resolution of an object A of C is a complex L^0 → L^1 → L^2 → ⋯ of objects of C together with a morphism A → L^0, called the augmentation. The augmented sequence 0 → A → L^0 → L^1 → L^2 → ⋯ must be exact, so no condition is imposed on the individual terms L^i beyond this exactness.",
+ "examples": [
+  "The constant sheaf R on a smooth manifold, with the de Rham complex of smooth forms and the inclusion of locally constant functions as augmentation (Poincaré lemma).",
+  "The abelian group Z with the complex Z → Q → Q/Z, where Q and Q/Z are divisible and so injective.",
+  "Any module over a ring with its injective resolution, whose terms are injective.",
+  "A sheaf of abelian groups with Godement's canonical flabby resolution."
+ ],
+ "nonexamples": [
+  "Z → Z → Z, with identity then multiplication by 2: exactness fails at L^0, where the cohomology is Z/2.",
+  "Z/2 → 0: the augmentation is not injective, so exactness fails at A.",
+  "Z → Z → Z, with identity then zero: the cohomology in degree 1 is Z, so the sequence is not exact."
+ ],
+ "old_notion": "The injective resolution: the same augmented exact shape, but with every L^i required to be injective. The replacement drops that requirement and keeps only exactness.",
+ "leak": []
+}

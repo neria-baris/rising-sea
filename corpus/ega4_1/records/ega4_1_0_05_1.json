@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_05#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 38,
+ "term": "module de Cohen-Macaulay (sur un anneau noethérien quelconque)",
+ "move": "After proving that a local property is inherited by further localisation, define the global property as holding at every point.",
+ "guiding_question": "Is my pointwise property stable under passing to nearby or more generic points, so that 'holds everywhere' extends the local definition consistently?",
+ "situation": "A researcher works with finitely generated modules over a noetherian ring A and wants a theory of sheaves on schemes that behaves well under restriction to small open pieces. The model case is a polynomial ring over a field, viewed as a module over itself, which behaves uniformly at every point. Free modules over such rings also behave uniformly. For a finitely generated module over a single local ring, the behaviour of a notion P is already understood and can be tested at one maximal ideal. What is missing is a global version of P for modules over an arbitrary noetherian ring. The aim is a condition that can be checked at every prime ideal, that is stable under localisation so it transports to schemes, and that for modules over local rings agrees with the local notion. The open problem is to identify the notion P that satisfies these requirements and to show the local and global versions are compatible.",
+ "forbidden_terms": [
+  "Cohen-Macaulay",
+  "Cohen–Macaulay",
+  "module de Cohen-Macaulay",
+  "Macaulay",
+  "Cohen",
+  "depth"
+ ],
+ "reference": "A finitely generated module M over a noetherian ring A is called Cohen-Macaulay if, for every prime ideal p of A, the localisation M_p is a Cohen-Macaulay module over the local ring A_p. Over a local ring, the local condition says that the depth of the module equals its Krull dimension.",
+ "examples": [
+  "A = k[x] (polynomial ring in one variable) as a module over itself.",
+  "A = k[x,y] as a module over itself, or any finitely generated free A-module for A a polynomial ring.",
+  "Z as a module over itself.",
+  "A regular local ring as a module over itself."
+ ],
+ "nonexamples": [
+  "k[x,y]/(x^2,xy) as a module over k[x,y]: it has an embedded point at the origin, so depth 0 is less than dimension 1 there.",
+  "The coordinate ring of a plane and a line in affine 3-space meeting at one point: depth 1 is less than dimension 2 at the intersection point."
+ ],
+ "old_notion": "Local condition over a local ring: depth of the module equals its Krull dimension; the global notion is obtained by imposing this at every prime ideal.",
+ "leak": []
+}

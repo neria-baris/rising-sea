@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_04#5",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 311,
+ "term": "position mutuelle standard",
+ "move": "Group the equivalent conditions under standard mutual position.",
+ "guiding_question": "How can one identify a common coordinate system for two structures?",
+ "situation": "Let G be a reductive group over a base scheme S, and let P and Q be parabolic subgroups of G. Take a vector space with two complete flags that admit a common adapted basis. The two stabilizers then share a diagonal torus, and their intersection is a well-understood group. This is the model case, and the aim is to describe which configurations of two parabolics over an arbitrary base behave like it. What is known is that the intersection P ∩ Q is a closed subgroup scheme and that pairs of parabolics vary in families over S. What is missing is a notion P that singles out the pairs that are well placed with respect to one another, in a way that persists under base change and deforms well in families. Such a notion would let one compute the transporter between the two parabolics and the scheme of their configurations. The guiding question is how one can identify a common coordinate system for two such structures, locally on the base.",
+ "forbidden_terms": [
+  "standard mutual position",
+  "position mutuelle standard",
+  "mutual position",
+  "type (R)",
+  "type (RC)",
+  "position transversale",
+  "transversal position"
+ ],
+ "reference": "Parabolic subgroups P and Q of a reductive group G over a base are in standard mutual position when the equivalent conditions of Proposition 4.5.1 hold: P ∩ Q is of type (R) or (RC), equivalently smooth, and it contains locally on the base a maximal torus of G. For instance, transversal parabolics are in standard mutual position.",
+ "examples": [
+  "P = Q = a Borel subgroup B of GL_n: the intersection is B itself, smooth and containing a maximal torus.",
+  "B and its opposite Borel B^- in GL_2 (transversal pair): the intersection is the diagonal torus, smooth and maximal.",
+  "Stabilizers of two flags in V = k^3 with a common adapted basis: the intersection contains the diagonal torus and is smooth.",
+  "P and the whole group G: the intersection is P, which contains a maximal torus of G locally."
+ ],
+ "nonexamples": [
+  "Two parabolic subgroups over k[ε]/(ε²) whose reductions mod ε agree but whose intersection fiber is non-reduced, hence not smooth.",
+  "A parabolic subgroup together with the unipotent radical of a Borel subgroup: the second subgroup is not parabolic, and the intersection contains no maximal torus.",
+  "Two parabolic subgroups over a base whose intersection has fibers of jumping dimension, so the intersection is not smooth over the base."
+ ],
+ "old_notion": "Transversal position of parabolic subgroups (opposite parabolics), which is a special case of the notion.",
+ "leak": []
+}

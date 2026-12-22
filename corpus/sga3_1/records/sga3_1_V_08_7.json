@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_08#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 323,
+ "term": "groupoïde de base G défini par u",
+ "move": "Express a quotient by a map of groups as the quotient of its multiplication-action groupoid.",
+ "guiding_question": "How can I express a familiar coset quotient inside a general framework that gives geometric existence and descent criteria?",
+ "situation": "Let A be an artinian local ring, and let u: F → G be a homomorphism of flat group schemes over A, where the kernel may be finite and nontrivial. For ordinary groups, the orbit space of a subgroup under left translation is the familiar set of left cosets, and this picture is clear and well understood. Over a general artinian base, however, taking pointwise cosets produces only a set-valued object. It carries no natural scheme structure and does not account for arrows with a nontrivial kernel. What one wants is a construction that yields a scheme quotient with finite-type connected components, together with a descent statement identifying torsors when the homomorphism is a monomorphism. The general quotient theorem available in this setting requires flat source and target projections, which the coset picture does not supply. The task is to find a notion P attached to the homomorphism that packages the coset data together with these projections, so that the general quotient theorem applies directly rather than being re-derived from scratch.",
+ "forbidden_terms": [
+  "groupoïde de base",
+  "base groupoid",
+  "groupoid over G",
+  "groupoïde",
+  "groupoid",
+  "G*",
+  "cokernel"
+ ],
+ "reference": "For a homomorphism u: F → G of group schemes over a base A, the base groupoid G* over G defined by u has object scheme G and arrow scheme F ×_A G, with source and target given by the two projections and composition built from the multiplications of F and G. The arrow scheme F ×_A G acts on G through the action λ(f,g) = u(f)g, and the cokernel of G* is the left quotient F\\G.",
+ "examples": [
+  "The identity homomorphism of a group scheme G: the base groupoid is the translation groupoid of G acting on itself, and its cokernel is a point.",
+  "The zero homomorphism from the trivial group to G: the action is trivial, so the cokernel is G itself.",
+  "The inclusion of a closed flat subgroup H into G: the cokernel is the coset scheme H\\G.",
+  "A homomorphism of finite flat group schemes over an artinian local base with a nontrivial finite kernel, where the coset quotient must carry scheme structure."
+ ],
+ "nonexamples": [
+  "The pair groupoid on G, which has an arrow between every pair of objects and does not arise from any homomorphism u.",
+  "The set of left cosets of an abstract subgroup with no scheme structure over A, which ignores arrows with nontrivial kernel.",
+  "The plain set-theoretic quotient of G by an orbit equivalence relation with no flat source and target projections."
+ ],
+ "old_notion": "The pointwise coset set of F acting on G, which lacks scheme structure and fails for nontrivial kernels.",
+ "leak": []
+}

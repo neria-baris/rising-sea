@@ -1,0 +1,35 @@
+{
+ "id": "ega4_4_IV_37#4",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 293,
+ "term": "û_t(M) (caractéristique d'Euler de l'homothétie par t)",
+ "move": "Correct a non-additive count by subtracting its defect term, obtaining an additive invariant that can be computed by dévissage.",
+ "guiding_question": "What correction term makes my quantity additive, and on which negligible objects does the corrected quantity then vanish?",
+ "situation": "Let A be a one-dimensional noetherian local ring and let t be a regular element of its maximal ideal. For a finitely generated A-module M, the quotient M/tM has finite length but does not behave well under short exact sequences, so it cannot be used directly to compare modules that agree only generically. The model case is A = k[[t]] with M = A, where the relevant quantity is the valuation of t. The goal is to show that for a finite A-algebra A' of generic rank r in which t is regular, the length of A'/tA' equals r times the length of A/tA. A naive comparison of A' with a direct sum of r copies of A fails, because the two modules agree only generically and the comparison introduces torsion modules on which t need not be regular. What is missing is a notion P assigned to finite A-modules that is additive over short exact sequences, vanishes on modules of finite length, and reduces to the length of M/tM whenever t is regular on M. Constructing P would complete the compatibility of divisor pullback with the cycle map.",
+ "forbidden_terms": [
+  "û_t(M)",
+  "Euler characteristic",
+  "caractéristique d'Euler",
+  "homothety",
+  "homothétie",
+  "cokernel",
+  "kernel",
+  "conoyau"
+ ],
+ "reference": "For a finitely generated module M over a one-dimensional noetherian local ring A, with t a regular element of the maximal ideal, multiplication by t on M has kernel N and cokernel P both of finite length. The quantity û_t(M) is defined as long(P) minus long(N), the length of the cokernel minus the length of the kernel.",
+ "examples": [
+  "A = k[[t]], M = A: the kernel is 0 and the cokernel A/tA has length 1, so the value is 1.",
+  "A = k[[t]], M = A/t^2A: the kernel tA/t^2A and the cokernel A/tA each have length 1, so the value is 0.",
+  "A = k[[t^2,t^3]], t replaced by s = t^2, M = k[[t]]: the kernel is 0 and the cokernel k[[t]]/s k[[t]] has length 2, so the value is 2.",
+  "M = A^r for A = k[[t]]: the kernel is 0 and the cokernel has length r, so the value is r."
+ ],
+ "nonexamples": [
+  "M = A/t^2A over A = k[[t]]: M/tM has length 1, but the value is 0, so the length of M/tM is not the value here.",
+  "M = k, the residue field of A: M/tM has length 1, but the kernel and cokernel both have length 1, so the value is 0.",
+  "The length of M/tM for a module M on which t is not regular, such as M = k: the quotient is nonzero while the value is 0, so the quotient length is not additive and does not compute the value."
+ ],
+ "old_notion": "long(M/tM), the length of the quotient M/tM, which equals the value only when t is regular on M and fails to be additive in short exact sequences.",
+ "leak": []
+}

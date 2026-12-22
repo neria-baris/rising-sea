@@ -1,0 +1,31 @@
+{
+ "base_model": "Qwen/Qwen3.5-9B",
+ "dry_run": false,
+ "n_examples": 2,
+ "epochs": 2,
+ "lr": 0.0001,
+ "batch_size": 16,
+ "rejection_sampling": {
+  "records": 8,
+  "kept": 2,
+  "samples": 32,
+  "sample_pass_rate": 0.0625,
+  "verifier_cost": 3.9726084000000004
+ },
+ "losses": [
+  {
+   "step": 0,
+   "epoch": 0,
+   "loss": 0.4019714141631866,
+   "n": 2
+  },
+  {
+   "step": 1,
+   "epoch": 1,
+   "loss": 0.2602754503160387,
+   "n": 2
+  }
+ ],
+ "state_path": "tinker://db1f9272-6b43-57f8-87f0-c60620688422:train:0/weights/sft-final",
+ "sampler_path": "tinker://db1f9272-6b43-57f8-87f0-c60620688422:train:0/sampler_weights/sft-final"
+}

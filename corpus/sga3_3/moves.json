@@ -1,0 +1,342 @@
+{
+ "moves": [
+  {
+   "name": "Spread a fibrewise notion over a base",
+   "trigger": "A notion is defined only over a point (a field, or an algebraically closed field), but families are needed and the fibres vary. Basis: stated for the reductive S-group, where Cor. 2.6 shows the locus is open and ranks are locally constant. Inferred for the other events.",
+   "guiding_question": "Does my definition make sense for a family? Can I say 'the notion holds at every point' and add a regularity condition (smooth, finitely presented, connected fibres) so that the pointwise notion glues, is open, and survives base change?",
+   "template": "pointwise definition P + a flatness/smoothness/connectedness condition on the family -> a property of the family that holds exactly when P holds on every geometric fibre, is stable under base change, and is local for a descent topology.",
+   "how": "'Reductive S-group' is 'affine, smooth, geometrically connected fibres, each geometric fibre reductive'. A root of G relative to T is a character that is a root on every fibre. A root system R is a global index set matching the fibres bijectively. Type (R), Borel, parabolic and Weyl group at a point (w(s)) are all defined the same way. This bought base-change stability, fpqc-local behaviour, and openness and local constancy of the type.",
+   "modern_lens": "A definition made of fibrewise conditions plus smoothness stays valid over any ring, including huge non-noetherian ones (later perfectoid and spectral settings).",
+   "evidence": [
+    "sga3_3_XIX_02#1",
+    "sga3_3_XIX_02#2",
+    "sga3_3_XIX_02#3",
+    "sga3_3_XIX_04#1",
+    "sga3_3_XXII_01#11",
+    "sga3_3_XXII_03#8",
+    "sga3_3_XXII_03#9",
+    "sga3_3_XXII_03#10",
+    "sga3_3_XXVI_01#1"
+   ]
+  },
+  {
+   "name": "Promote a set of objects to a functor or scheme (twisted constant)",
+   "trigger": "A set of objects (roots, coroots, parabolics, simple roots, components) is only well defined locally on the base, or its elements move with the base point. Basis: stated for roots ('only defined locally on S') and for Par(G), where a morphism t: Par(G) -> Of(Dyn(G)) needs a target. Inferred elsewhere.",
+   "guiding_question": "Is the set of things I classify really a set, or does it change and twist with the parameter? Can I make it a functor on test objects, representable by something finite étale or twisted constant?",
+   "template": "a set X of structures attached to an object -> the functor S' |-> X(S'), shown representable by a (finite étale, twisted constant, or smooth projective) scheme, so that morphisms and invariants land in schemes and descent applies.",
+   "how": "The root functor R and coroot functor R* are made representable. The 'twisted root datum' replaces the constant root datum by finite subschemes of Hom(T,Gm). The Dynkin scheme, the scheme of components D0, Par(G), Gen(G), the scheme of types Of(Dyn(G)) and the scheme of quasi-pinnings follow the same pattern. This lets types, positions and pinnings be treated as geometric objects with base change and descent.",
+   "modern_lens": "Representability over arbitrary bases is what makes Bun_G, flag varieties in families and loop groups work. Types of parabolics form a finite étale scheme, not a set.",
+   "evidence": [
+    "sga3_3_XIX_02#3",
+    "sga3_3_XXII_01#3",
+    "sga3_3_XXII_01#4",
+    "sga3_3_XXIV_02#1",
+    "sga3_3_XXIV_04#4",
+    "sga3_3_XXVI_02#3",
+    "sga3_3_XXVI_02#1",
+    "sga3_3_XXVI_03#3",
+    "sga3_3_XXIV_03#5",
+    "sga3_3_XXIV_01#5"
+   ]
+  },
+  {
+   "name": "Rigidify by adding structure that kills automorphisms (and weaken it when it is too strong)",
+   "trigger": "A structure is determined only up to non-unique isomorphism, so its symmetries obstruct canonical constructions and uniqueness statements. Basis: stated in the footnote ('to rigidify the situation by eliminating automorphisms'). The relaxation to quasi-pinnings is shown by the text.",
+   "guiding_question": "Which minimal extra data (a basis, a section, a root vector per generator) would make the identity the only automorphism? And if that data cannot exist globally, what is the weakest version that still rigidifies?",
+   "template": "an object with an automorphism group -> the same object plus a small choice (a pinning) such that isomorphisms become unique. If the choice is obstructed, replace it by a section of the obstruction line bundle over a canonical base.",
+   "how": "The pinning adds a simple-root system and a unit root vector per simple root. It makes positive roots, Borels, unipotent radicals and the big cell canonical, and makes the root-datum functor fully faithful. The Chevalley system extends the pinning to all roots. The quasi-pinning only asks for a nowhere-zero section of the line bundle g_D over Dyn(G). It exists exactly when a Borel exists for semi-local S. 'Quasi-split' is defined as the existence of one.",
+   "modern_lens": "The sequence 1 -> G_ad -> Aut G -> Out G -> 1 is split by pinnings, so the stack of reductive groups of a type is B Aut(G_0). The general tool is to find extra structure that kills the 'inner' part.",
+   "evidence": [
+    "sga3_3_XXIII_01#1",
+    "sga3_3_XXIII_01#2",
+    "sga3_3_XXIII_01#3",
+    "sga3_3_XXIV_01#1",
+    "sga3_3_XXIV_01#2",
+    "sga3_3_XXIV_01#3",
+    "sga3_3_XXIII_05#2",
+    "sga3_3_XXIV_02#4",
+    "sga3_3_XXIV_02#5"
+   ]
+  },
+  {
+   "name": "Make an invariant canonical by gluing over all choices",
+   "trigger": "An invariant is computed from a non-canonical choice (a pinning, a splitting, a torus), but any two choices are related by a unique canonical symmetry, so the invariant should not depend on the choice. Basis: stated for Dyn(G) ('any two pinnings differ by a unique inner automorphism') and for the type of a parabolic. Inferred for the central cases.",
+   "guiding_question": "If I change my auxiliary choice, do I get a canonically isomorphic answer, with transitive, compatible identifications? Then can I take the limit over all choices, or define the invariant by descent from the locally split case?",
+   "template": "an invariant I(c) depending on a choice c, with canonical transition isomorphisms I(c) -> I(c') -> I(c'') compatible -> the colimit/limit I, defined without choices. Extend to the non-split case by étale descent. Alternatively, give an intrinsic definition (intersection of all choices).",
+   "how": "Dyn(G) is the inductive limit of Δ(E) over all pinnings, with inner automorphisms as transitions, and is extended by descent. The type t(P) of a parabolic is shown independent of the adapted pinning. The type of G is the isomorphism class of the root datum of any splitting. The canonical root α_D and the canonical outer element s_G are defined without choices. The centre is characterized as the intersection of all maximal tori. The payoff is that the combinatorics (types, positions) becomes functorial and compatible with base change.",
+   "modern_lens": "This is the 'pass from a torsor of choices to the invariant of the groupoid' idea. The invariant is a section of a finite étale scheme, not a set.",
+   "evidence": [
+    "sga3_3_XXIV_02#2",
+    "sga3_3_XXIV_02#3",
+    "sga3_3_XXVI_02#2",
+    "sga3_3_XXII_01#10",
+    "sga3_3_XXIV_03#6",
+    "sga3_3_XXII_02#2"
+   ]
+  },
+  {
+   "name": "Extract the combinatorial skeleton and make it a functor",
+   "trigger": "Groups of a given kind seem classified by a discrete invariant (roots, reflections), but the invariant is only stated over a field or for a specific object. Basis: stated in the drivers (characteristic-free classification, groups over Z). The events show the construction and its payoff, but the timing of the insight is inferred.",
+   "guiding_question": "What finite or lattice-theoretic datum remembers exactly the structure I care about, and what are the right morphisms between such data so that the assignment object -> datum is a functor, ideally fully faithful or an equivalence?",
+   "template": "a class of geometric objects -> an abstract datum (lattices + roots + coroots, a Cartan matrix, a Dynkin diagram) with its own axioms and morphisms (p-morphisms, isogenies), such that the object -> datum functor is faithful/full or an equivalence onto a simple category (e.g. a torus plus two characters plus a line bundle).",
+   "how": "The radicial datum generalizes the root system to lattices over Z, with coroots. Morphisms, isogenies, p-morphisms with radicial exponents q(α), and adjoint/simply connected data are defined purely combinatorially. The Cartan matrix and Dynkin diagram give a classification. Rank-one groups are recast as the category D of (Gm -> T -> Gm, L), giving an equivalence. Split groups are morphisms compatible with the splittings. Isogenies are characterized by the injectivity with finite cokernel of the datum map. This gives uniqueness and existence theorems as statements about the datum.",
+   "modern_lens": "Rigid structures classified by discrete data extend to derived and spectral bases. Choosing the datum with coroots (not just the root system) is what makes lattice-level invariants such as the centre, fundamental group and isogenies visible.",
+   "evidence": [
+    "sga3_3_XXI_01#1",
+    "sga3_3_XXI_04#1",
+    "sga3_3_XXI_04#2",
+    "sga3_3_XXI_04#3",
+    "sga3_3_XXI_05#4",
+    "sga3_3_XXI_06#2",
+    "sga3_3_XXI_06#3",
+    "sga3_3_XXI_06#4",
+    "sga3_3_XX_04#2",
+    "sga3_3_XXII_02#4",
+    "sga3_3_XXII_02#6",
+    "sga3_3_XXIV_01#1"
+   ]
+  },
+  {
+   "name": "Exploit a canonical duality: define the dual object and constructions by dualizing",
+   "trigger": "A structure comes with a canonical bijection to a second structure of the same kind (root <-> coroot) and half of the theory is the mirror image of the other half. Basis: stated for the dual datum (Lemma 1.1.4 makes the inverse map well defined). Inferred for the other cases.",
+   "guiding_question": "Is there a canonical bijection or pairing between my data and a dual datum? If so, can I define the dual object and get each statement and construction twice, instead of proving the mirror image?",
+   "template": "an object X with a canonical involutive correspondence X <-> X* -> the dual object X*, and derived constructions defined by c(X) := (c'(X*))*.",
+   "how": "The dual radicial datum is obtained by inverting α -> α*. This lets all results for R transfer to R*. dér(R) is defined as ss(R*)* and sc(R) as ad(R*)*. Weights and coweights are paired, and adjoint is dual to simply connected. At group level, the coroot α* is constructed in the formula (F) and the coroot functor R* is shown isomorphic to R.",
+   "modern_lens": "Exchanging (M,R) and (M*,R*) gives the Langlands dual group. The integral lattice data (not only the root system) control centre, fundamental group and isogenies.",
+   "evidence": [
+    "sga3_3_XXI_01#2",
+    "sga3_3_XXI_05#1",
+    "sga3_3_XXI_05#2",
+    "sga3_3_XXI_05#3",
+    "sga3_3_XX_02#2",
+    "sga3_3_XXII_01#3",
+    "sga3_3_XXI_04#3"
+   ]
+  },
+  {
+   "name": "Name a proved cluster of equivalent conditions",
+   "trigger": "A proposition shows that several natural conditions are equivalent, or that a notion splits into a clean criterion. Basis: stated repeatedly (e.g. 'the definition packages them as one notion').",
+   "guiding_question": "Have I proved that several differently-phrased conditions coincide? Then which one is the right definition (easiest to check, stable under base change) and which are the consequences that later arguments need?",
+   "template": "an equivalence theorem (i) <=> (ii) <=> ... -> a named notion whose definition is one clause and whose consequences are the others, so later results cite a single hypothesis.",
+   "how": "Examples: closed sets of roots, simple roots (base) and positive systems from equivalent conditions in the same proposition. General position of Borels, transversal position of parabolics (seven conditions), opposite parabolics, osculating position, standard mutual position, critical subgroups and C-critical tori. The last two are explicitly 'led to' by Prop. 5.10.3. The notion is then stated uniformly over any base and for openness arguments.",
+   "modern_lens": "",
+   "evidence": [
+    "sga3_3_XXI_02#1",
+    "sga3_3_XXI_02#2",
+    "sga3_3_XXII_07#1",
+    "sga3_3_XXII_07#3",
+    "sga3_3_XXII_07#4",
+    "sga3_3_XXVI_03#1",
+    "sga3_3_XXVI_04#2",
+    "sga3_3_XXVI_04#4",
+    "sga3_3_XXVI_04#5"
+   ]
+  },
+  {
+   "name": "Reduce to a minimal building block and reassemble from the pieces",
+   "trigger": "A global statement (isomorphism theorem, representability, existence of a morphism) is too hard in general, but the structure is generated by small sub-situations of fixed shape. Basis: stated in XXIII_04 ('the general case of rank > 2 is reduced to rank-2 groups') and XXIV_06 (reduction to the derived group and the torus). Inferred elsewhere.",
+   "guiding_question": "What are the smallest nontrivial pieces from which my object is generated or glued, and can a morphism or a Hom functor be described by its restriction to the pieces plus compatibility?",
+   "template": "an object G with distinguished sub-pieces (rank-1 or rank-2 subgroups, derived group + torus) -> (a) the pieces packaged as objects of a simple type (e.g. a triple), studied completely, with a concrete model example; (b) morphisms out of G constructed or represented as compatible families on the pieces, and shown to glue (amalgamated sum, Hom as a fibre product).",
+   "how": "The 'S-elementary system' (G,T,α) packages rank 1, the model examples being GL_L, SL_L and PL. Z_{Δ1}, Z_α and Z_{αβ} are centralizers of subtori that reduce conditions to rank 1 and rank 2. Minimal words restrict relations to a finite check. A morphism f on U_{-α}, T, U_α is forced and then extended through the big cell. G is shown to be an amalgamated sum of its derived group and its torus, so Hom(G,H) is a fibre product. The condition (L) and property (+) control representability.",
+   "modern_lens": "This is a presentation-by-generators-and-relations viewpoint (Steinberg-type presentations, Tits' Coxeter-type results), with the rank-one data serving as the generators.",
+   "evidence": [
+    "sga3_3_XX_01#1",
+    "sga3_3_XX_04#3",
+    "sga3_3_XX_04#4",
+    "sga3_3_XX_04#5",
+    "sga3_3_XX_05#1",
+    "sga3_3_XX_05#2",
+    "sga3_3_XXIII_01#6",
+    "sga3_3_XXIII_02#1",
+    "sga3_3_XXIII_04#1",
+    "sga3_3_XXV_02#1",
+    "sga3_3_XXIV_06#1",
+    "sga3_3_XXIV_05#1",
+    "sga3_3_XXIV_06#2"
+   ]
+  },
+  {
+   "name": "Replace the global object by an explicit open cell with a partial group law",
+   "trigger": "The global group is hard to define, test or construct, but a dense open chart with explicit coordinates and a partially defined product is easy to handle. Basis: stated in XXV ('to simplify the language'; Weil's group-germ theorem) and in XX_05 (extension from the big cell). Inferred as the underlying idea in the other events.",
+   "guiding_question": "Is there a dense open piece on which the structure is explicit (a product of root groups and torus), so that multiplicativity, associativity and inverses can be checked there and then extended?",
+   "template": "an open cell Ω with partial product π and inverse σ -> check the group axioms only 'generically' (on an open neighbourhood of the identity, schematically dense) -> extend to a global group or homomorphism by a germ/extension theorem; cover the group by translates of Ω.",
+   "how": "The big cell Ω = U^- T U gives formulas (the function d, the open Ω_0 and int(w)) and defines f(yt x) = f_{-α}(y) f_T(t) f_α(x), which is extended to G. 'Generically multiplicative' replaces global multiplicativity. 'Admissible' groups with 'generic associativity' and 'generic inverse' reduce existence of an affine group over Z to checking on Ω, with associativity checked on the generic fibre. The scheme-theoretic Bruhat decomposition covers G by translates of Ω.",
+   "modern_lens": "This is the group-germ / chart method; the dynamic method describes the cell intrinsically as attracting loci of a Gm-action.",
+   "evidence": [
+    "sga3_3_XX_04#1",
+    "sga3_3_XX_05#2",
+    "sga3_3_XXII_08#4",
+    "sga3_3_XXII_08#3",
+    "sga3_3_XXV_01#1",
+    "sga3_3_XXV_01#2",
+    "sga3_3_XXV_01#3",
+    "sga3_3_XXII_06#1"
+   ]
+  },
+  {
+   "name": "Peel off the largest canonical normal substructure and classify by the quotient chain",
+   "trigger": "A group has a canonical 'bad' part (radical, unipotent part, centre, commutators) and the 'good' case is where it vanishes or is minimal. Basis: stated for the reductive definition via radu = 1 and the kernel-of-bidual construction. Inferred for the rest.",
+   "guiding_question": "What is the largest invariant subobject with the unwanted property, and what do I get when I quotient by it? Is the target class exactly where that subobject is trivial or of a prescribed type?",
+   "template": "an object X with a property P -> the largest invariant sub-object X_P with P (possibly the kernel of a canonical comparison map to a reflector or double dual) and the canonical quotient X/X_P; define the class by 'X_P trivial or controlled', and keep the chain X -> X/X_P -> ... as a functorial diagram.",
+   "how": "rad(G) and radu(G) are the largest connected solvable/unipotent invariant subgroups. 'Reductive' means radu = e, 'semisimple' means rad = e. For groups over a base: rad(G) is the maximal torus of the centre, ss(G) = G/rad, ad(G) = G/Centr, and G -> ss(G) -> ad(G) matches the root-datum diagram. Hu is the kernel of the bidual morphism H -> D(D(H)), and dér(G) is the kernel of G -> corad(G), universal for maps to commutative targets. Aut_ext = Aut/inner. radu(P) and the largest split subtorus are further instances. These notions help prove closure under subgroups and quotients.",
+   "modern_lens": "Parabolic subgroups and unipotent radicals can be defined from a cocharacter via attracting loci, replacing the 'largest subobject' definition by a dynamical one.",
+   "evidence": [
+    "sga3_3_XIX_01#1",
+    "sga3_3_XIX_01#2",
+    "sga3_3_XIX_01#4",
+    "sga3_3_XIX_01#5",
+    "sga3_3_XXII_03#3",
+    "sga3_3_XXII_03#4",
+    "sga3_3_XXII_03#5",
+    "sga3_3_XXII_05#1",
+    "sga3_3_XXII_08#2",
+    "sga3_3_XXII_08#5",
+    "sga3_3_XXIV_01#5",
+    "sga3_3_XXVI_01#3",
+    "sga3_3_XXVI_01#4",
+    "sga3_3_XXVI_06#3"
+   ]
+  },
+  {
+   "name": "Enlarge the class by keeping only the properties the proofs use",
+   "trigger": "The model class (reductive groups) is not closed under the operations needed (subgroups of a given kind, quotients by central subgroups, centralizers of subtori), or the hypothesis 'split' is too strong. Basis: partly stated (e.g. 'passes to quotients', 6 invertible makes condition (iii) automatic). Mostly inferred.",
+   "guiding_question": "Which properties of the model do the arguments really use, and does the class defined by them survive the operations I need (subobject, quotient, base change)? What is the weakest hypothesis, and where does it coincide with the strong one?",
+   "template": "a strong class C (with the theory) -> a weaker class C' defined by the minimal fibrewise/local conditions used in the proofs, shown to contain C, to be closed under the needed operations, and to coincide with C under an extra hypothesis.",
+   "how": "Types (RR), (RA) and (RC) are defined for smooth connected-fibre groups. (RR) and (RA) survive central quotients and type-(R) subgroups, and (RC) adds only root-closedness, automatic when 6 is invertible. 'Type (R) subgroup' (contains a Cartan subgroup on each fibre) gives Borel and parabolic subgroups relative to the base. Isotrivial or locally split replaces 'split', quasi-split replaces 'pinned', and p-morphisms replace morphisms of root data (q = 1 recovers the old notion).",
+   "modern_lens": "Relaxing a fibrewise condition at special fibres gives richer integral models (Bruhat–Tits parahoric schemes). Reductive over S is strong and rigid.",
+   "evidence": [
+    "sga3_3_XXII_03#6",
+    "sga3_3_XXII_03#7",
+    "sga3_3_XXII_03#8",
+    "sga3_3_XXII_08#1",
+    "sga3_3_XXIV_03#1",
+    "sga3_3_XXIV_03#2",
+    "sga3_3_XXIV_02#4",
+    "sga3_3_XXI_05#4"
+   ]
+  },
+  {
+   "name": "Local triviality and forms: classify twists by torsors and reduce the structure group",
+   "trigger": "Objects are locally (in a topology) isomorphic to a model, but not globally. Basis: stated: Cor. 1.17 says forms correspond to principal homogeneous bundles under Aut. The reduction to inner forms is shown.",
+   "guiding_question": "Is my object locally isomorphic to a standard one in some topology? What is the automorphism sheaf, and can the structure group of the isomorphism torsor be reduced to a smaller (inner) subgroup?",
+   "template": "a model M with automorphism sheaf Aut(M) -> forms of M := objects locally isomorphic to M, classified by H^1(S, Aut(M)) via Isom(M, M'); a form is 'inner' if the torsor reduces to the inner subgroup; subsets of H^1 are cut out by existence of extra structure.",
+   "how": "'Form of G' is local isomorphism for fpqc (equivalently étale). A reductive group is split étale-locally, and a pinned group of type R is unique, so any group of type R is locally isomorphic to Ép_S(R). 'Inner automorphism' is defined locally with local sections g_i. The inner twisted form means the structure group of Isom reduces to ad(G). The subsets H^1_t record which torsors carry a parabolic of type t. Local isotriviality (finite étale, Zariski semi-local) gives finer control.",
+   "modern_lens": "The Grothendieck–Serre conjecture asks when a locally (étale) trivial torsor is Zariski-locally trivial; separate the cheap étale-local part from the Zariski-local part.",
+   "evidence": [
+    "sga3_3_XXIV_01#5",
+    "sga3_3_XXIV_01#6",
+    "sga3_3_XXIV_01#7",
+    "sga3_3_XXIV_01#8",
+    "sga3_3_XXIII_05#1",
+    "sga3_3_XXIV_03#1",
+    "sga3_3_XXIV_04#1",
+    "sga3_3_XXVI_03#2",
+    "sga3_3_XXII_01#8"
+   ]
+  },
+  {
+   "name": "Choose canonical lifts of discrete symmetries and record their relations",
+   "trigger": "A discrete symmetry group is a quotient (N/T = W), so actual symmetries are only defined up to the kernel. Basis: stated for w_α(X) (explicit elements of N× realizing the nontrivial Weyl element) and for W* (signs need a finer invariant). Inferred for the rest.",
+   "guiding_question": "When a symmetry lives in a quotient, can I write an explicit lift from the parameters, and what relations (squares, braid relations) do the lifts satisfy up to the kernel?",
+   "template": "an extension 1 -> K -> N -> W -> 1 with W generated by reflections -> explicit formulas for lifts of generators, parametrized by units, with their relations; an extended group W* which is an extension of W by an elementary abelian 2-group; each coset N_w a K-torsor.",
+   "how": "w_α(X) = exp(X)exp(-X^{-1})exp(X) lifts the reflection, with w_α(X)^2 = α*(-1) and uniqueness. a_α gives the action on root groups. w_α in the pinned case, t_{αβ} = (w_α w_β)^n and T_α in the abstract Coxeter group lift the braid relations. The extended Weyl group W* fixes signs in Chevalley systems. N_w = N ×_W {w} is a principal T-bundle. This gives generators-and-relations descriptions.",
+   "modern_lens": "After pinning, discrete symmetries lift canonically to 2-torsion extensions (Tits' extended Weyl group).",
+   "evidence": [
+    "sga3_3_XX_03#1",
+    "sga3_3_XX_03#2",
+    "sga3_3_XX_03#3",
+    "sga3_3_XXIII_01#4",
+    "sga3_3_XXIII_01#7",
+    "sga3_3_XXIII_05#3",
+    "sga3_3_XXII_02#1",
+    "sga3_3_XXI_03#10"
+   ]
+  },
+  {
+   "name": "Introduce a measure that drops under a generating step to enable induction",
+   "trigger": "A statement about all elements of a group or root system must be proved, and each element decomposes into generating steps. Basis: stated for M(w) and ord_Δ ('needed a measure that drops', 'so induction can be carried out').",
+   "guiding_question": "Is there an integer-valued complexity (length, order, number of sign changes) that strictly decreases when I apply a generating step, so that I can induct and so that zero means trivial?",
+   "template": "a generated structure with a generating set -> a natural-number function m with m(x) = 0 iff x is trivial and a generator s with m(sx) < m(x) whenever x is nontrivial; use induction on m.",
+   "how": "ord_Δ(α) = sum of coefficients on simple roots measures distance from simple roots (positive roots are chains; reflections decrease order). M(w) = |R+ ∩ w^{-1}(-R+)| gives the induction in Tits' theorem, with M(w) = 0 forcing w = 1. The normalized root length long(α) reduces the classification of lengths to a finite list.",
+   "modern_lens": "This is the Coxeter-length function.",
+   "evidence": [
+    "sga3_3_XXI_02#6",
+    "sga3_3_XXI_04#4",
+    "sga3_3_XXI_05#7",
+    "sga3_3_XXI_06#1"
+   ]
+  },
+  {
+   "name": "Trade a choice for a rigid generating subset or region",
+   "trigger": "A theory needs a choice of positivity or ordering, and the set of choices must be controlled. Basis: inferred (the text introduces these notions as definitions with equivalent forms, without motivation).",
+   "guiding_question": "Can the choice (an ordering, positive system) be encoded equivalently by a small generating subset (a base) or by a region in a space of parameters, so that the group of symmetries acts simply transitively on the choices?",
+   "template": "a set of choices (orderings, positive systems) -> equivalent descriptions as (i) a minimal generating subset (base) with unique same-sign expansion and (ii) a chamber of a hyperplane-arrangement complement; the symmetry group acts simply transitively on them.",
+   "how": "A positive system is defined without a basis and shown equivalent to a total ordering. A system of simple roots Δ determines P(Δ), and Theorem 3.2.8 attaches a unique Δ to each positive system. C(R+) turns positive systems into Weyl chambers partitioning the space, with a bijection R+ <-> C and W acting simply transitively. This yields the opposite chamber and w_0.",
+   "modern_lens": "These are the combinatorial roots of buildings and of cocharacter-defined parabolics.",
+   "evidence": [
+    "sga3_3_XXI_02#2",
+    "sga3_3_XXI_02#3",
+    "sga3_3_XXI_02#4",
+    "sga3_3_XXI_03#2",
+    "sga3_3_XXI_03#5",
+    "sga3_3_XXI_03#6",
+    "sga3_3_XXI_03#7",
+    "sga3_3_XXI_03#8",
+    "sga3_3_XXI_03#9"
+   ]
+  },
+  {
+   "name": "Define a canonical partner by minimal intersection (opposition)",
+   "trigger": "A substructure P with a chosen common core (Levi, torus) needs a complementary partner to give coordinates (big cell, open orbit) and an involution. Basis: stated in part (Prop. 5.9.2 and Thm 4.3.2 give uniqueness of the partner). Inferred for the motivation.",
+   "guiding_question": "Given a substructure and a minimal common piece, is there a unique partner meeting it exactly in that piece? Does generic position coincide with having a smallest possible intersection?",
+   "template": "a substructure P and a core L ⊂ P -> the unique Q with P ∩ Q = L (opposite relative to L); generic position means P ∩ Q is a minimal piece; this gives open cells P·Q and a canonical involution on types.",
+   "how": "'Opposite Borel relative to T' (B ∩ B' = T, unique) gives the big-cell description. For parabolics, the opposite relative to a Levi L is the unique Q with P ∩ Q = L, and types are opposite when related by s_G. Opposite quasi-pinnings and pinnings (E^-, Y = -X^{-1}) transport the data to the opposite Borel, and are used to define u_E. General position is open on the base.",
+   "modern_lens": "",
+   "evidence": [
+    "sga3_3_XXII_07#1",
+    "sga3_3_XXII_07#2",
+    "sga3_3_XXVI_04#1",
+    "sga3_3_XXVI_04#2",
+    "sga3_3_XXVI_04#3",
+    "sga3_3_XXIV_03#3",
+    "sga3_3_XXIV_03#4",
+    "sga3_3_XXVI_03#2"
+   ]
+  },
+  {
+   "name": "Decompose into indecomposables and sort by type",
+   "trigger": "A datum splits as a sum or product, and one wants a canonical decomposition and a classification list. Basis: stated for irreducibility (Prop. 7.1.1 and 7.1.3 show unique decomposition). The scheme versions are inferred.",
+   "guiding_question": "Does my structure decompose uniquely into pieces that cannot be split further? Can I describe it by a multiset of standard types, and can that decomposition be made to work over a twisted base?",
+   "template": "a structure with products/sums -> irreducible components with unique decomposition; the 'type' as a multiset of standard types; a scheme of components and isotypic parts, so the decomposition descends over a base.",
+   "how": "Irreducible radicial data and products are defined. The type of a Dynkin diagram is Σ n(t)·t, with simple and isotypic types. D0 is the scheme of components (a cokernel of the links) and D_t the isotypic component. Adjoint semisimple groups are given a type, which yields the decomposition G ≅ ΠG_t over a general base.",
+   "modern_lens": "",
+   "evidence": [
+    "sga3_3_XXI_05#6",
+    "sga3_3_XXI_04#5",
+    "sga3_3_XXIV_04#2",
+    "sga3_3_XXIV_04#3",
+    "sga3_3_XXIV_04#4",
+    "sga3_3_XXIV_04#5",
+    "sga3_3_XXIV_04#6"
+   ]
+  },
+  {
+   "name": "Relativize: replace the symmetry that needs a splitting by its largest part defined over the base",
+   "trigger": "Over a non-closed base the absolute data (maximal torus, roots) are not rational, but a rational substructure (the largest split torus, a minimal parabolic) exists. Basis: inferred; the notes say the relative notion recovers the absolute one when G is split.",
+   "guiding_question": "Which part of my symmetry is actually defined over the base, and can the weights of that part serve as the new roots, with the old theory as the split special case?",
+   "template": "an object whose absolute structure needs a splitting -> take the largest split sub-structure Q (maximal split torus) and its weights on the Lie algebra as relative roots; relative types and conjugacy classes defined through minimal parabolics, with the absolute notion recovered when the object is split.",
+   "how": "The largest split subtorus T_dép is shown to exist (a product of split subtori is split). Relative roots are the nonzero weights of Lie(G) under the split torus Q. The pinned relative root datum R(G/S) is identified across all pairs (P,Q) by conjugacy of minimal parabolics. The relative type tr(H) classifies parabolics by subsets of simple relative roots, and anisotropy means no nontrivial split subtorus. Minimal parabolics are defined and shown conjugate. E(S) packages mutual positions.",
+   "modern_lens": "This transposes the Borel–Tits relative theory to schemes; the Tits index and Satake–Tits classification are expressed through it.",
+   "evidence": [
+    "sga3_3_XXVI_06#3",
+    "sga3_3_XXVI_06#5",
+    "sga3_3_XXVI_06#4",
+    "sga3_3_XXVI_07#1",
+    "sga3_3_XXVI_06#1",
+    "sga3_3_XXVI_06#2",
+    "sga3_3_XXVI_05#1",
+    "sga3_3_XXVI_07#2"
+   ]
+  }
+ ]
+}

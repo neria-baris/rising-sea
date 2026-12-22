@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_VIII_03#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 17,
+ "term": "essentiellement libre",
+ "move": "Extract the one property of the examples that the proof uses, and state it in a form local for the coarseness of covering along which the conclusion descends.",
+ "guiding_question": "Which property lets me turn a condition that must hold everywhere along the fibres into equations on the parameter space, and what is its weakest local form?",
+ "situation": "Let X → S be a morphism of schemes. One wants to know when a condition imposed on the fibres of X over S can be rewritten as equations on the base S itself. Two cases are well understood. Over a field, every algebra is governed by a clean coordinate description. For diagonalizable groups, the coordinate ring is indexed by a set M with a rigid combinatorial structure. These serve as the model examples. The target is to represent the functor of base changes S' → S over which a closed subscheme Y_{S'} fills a given closed subscheme Z_{S'}. Centralizers, normalizers and transporters are conditions of this kind. Weaker local hypotheses on the fibres do not suffice. Vanishing of a function on Z cannot be expressed as vanishing of finitely many functions on the parameter space. Requiring a global decomposition of the coordinate ring is too strong and is not local enough to survive descent. What is missing is a notion P that is local on the base, stable under faithful base change, and converts fibrewise conditions into equations on S.",
+ "forbidden_terms": [
+  "essentially free",
+  "essentiellement libre",
+  "free",
+  "libre",
+  "freeness",
+  "faithfully flat",
+  "flatness",
+  "basis"
+ ],
+ "reference": "A morphism f : X → S is essentially free if S can be covered by affine opens S_i such that, for each i, there exists an affine S_i-scheme S'_i that is faithfully flat over S_i. For each i, the preimage X ×_S S'_i must then admit a covering by affine opens X_ij whose coordinate rings are free modules over the ring of S'_i.",
+ "examples": [
+  "Any morphism to the spectrum of a field, since every module over a field is free.",
+  "The projection A^n_S → S of an affine space over any base S.",
+  "A finite locally free morphism Spec(B) → S where B is a finite locally free O_S-algebra (after base change to S'_i, the algebra becomes free).",
+  "The morphism Spec(O(M)) → Spec(k) for a diagonalizable group, whose coordinate ring is free with a basis indexed by M."
+ ],
+ "nonexamples": [
+  "The closed immersion Spec(k) → Spec(k[t]) of the origin: it is not flat, so no base change can make its fibres free.",
+  "The projection Spec(k[x,y]/(xy)) → Spec(k[x]): the coordinate ring is not flat over k[x], since y is annihilated by x.",
+  "The morphism Spec(k[t]/(t^2)) → Spec(k[t]): it is not flat, because the coordinate ring has torsion as a k[t]-module."
+ ],
+ "old_notion": "Global freeness: X = Spec(B) with B a free O_S-module, which is too restrictive and not local on S.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga2_IV_01#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IV",
+ "page": 47,
+ "term": "module dualisant",
+ "move": "Replace a well-behaved functor by the object that represents it in a larger category, translating each property of the functor into a property of the object.",
+ "guiding_question": "Is there a single object, possibly in a larger category than the one I started in, that represents my operation, and which of its properties encode the operation's good behaviour?",
+ "situation": "Let A be a commutative local ring, and let finite-length A-modules be the objects of study. For a finite local k-algebra A, the functor sending M to Hom_k(M,k) reverses finite-length modules, and applying it twice returns the original module. For Q_p/Z_p over Z_p, the functor Hom(-, Q_p/Z_p) does the same on finite p-groups. Both are built from a single module that is not itself of finite length. The goal is to use a functor of the form M ↦ Hom_A(M,I), for some A-module I, as a uniform tool: one wants it to transport across ring maps, to be compared across quotients, and eventually to extend to modules of infinite length. Which modules I give a functor with this behaviour, and what should a notion P on I express? Known examples include the injective hull of the residue field and the ring itself when A is Artinian Gorenstein, but the general pattern is unclear. Missing is a criterion P that captures when Hom_A(-,I) behaves well on finite-length modules, together with an account of what P says about the module I.",
+ "forbidden_terms": [
+  "dualisant",
+  "dualizing",
+  "dualizing module",
+  "dualizing functor",
+  "duality"
+ ],
+ "reference": "An A-module I is dualizing for A if the contravariant functor M ↦ Hom_A(M,I) is a dualizing functor on the category of finite-length A-modules. A dualizing functor D there is an exact contravariant functor from finite-length A-modules to finite-length A-modules, equipped with a natural isomorphism M ≅ D(D(M)) for every finite-length M.",
+ "examples": [
+  "Q_p/Z_p over Z_p: Hom(-, Q_p/Z_p) gives the Pontryagin duality on finite p-groups.",
+  "Q/Z over Z: Hom(-, Q/Z) gives the Pontryagin duality on finite abelian groups.",
+  "E_A(k), the injective hull of the residue field, for an Artinian local ring A: Hom_A(-, E_A(k)) is the Matlis duality on finite-length modules.",
+  "A = k[x]/(x^n) itself, which is Artinian Gorenstein, so Hom_A(-, A) is exact and self-inverse on finite-length modules."
+ ],
+ "nonexamples": [
+  "Z over Z: Hom(Z/p, Z) = 0, so the functor kills all finite groups and is not exact or faithful there.",
+  "k over k[x]/(x^2): k is not injective, and Hom(A, k) has length 1 while A has length 2, so the functor is not exact and does not reverse lengths.",
+  "Z/p over Z/p^2: Z/p is not injective, and Hom(Z/p^2, Z/p) = Z/p has the wrong length to give a self-inverse functor."
+ ],
+ "old_notion": "Hom_k(-,k), the k-linear dual, which is the special case of a field coefficient and a finite k-algebra.",
+ "leak": []
+}

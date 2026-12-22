@@ -1,0 +1,33 @@
+{
+ "id": "sga2_I_01#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_I",
+ "page": 13,
+ "term": "i!(F) (sheaf on Z)",
+ "move": "Package a family of locally compatible invariants into an object on the subspace and characterise the operation as the adjoint of a known one.",
+ "guiding_question": "Is there a well-understood, exact operation going the other way, and is my construction its adjoint?",
+ "situation": "Let X be a topological space, F a sheaf of abelian groups on X, and Z a locally closed subspace with immersion i: Z → X. Consider the sections of F that are concentrated along Z. For each open subset W of Z, one can form a group of such sections attached to W, and these groups are compatible as W shrinks. The open question is whether this family already determines an object living on Z itself, one that could be pulled back and iterated along a chain of locally closed subspaces Z′ ⊂ Z ⊂ X. What is known: the ordinary restriction of F to Z records only germs along Z and loses which sections are concentrated on Z, so it cannot serve. In small cases the groups can be computed directly, and they show the expected behaviour under restriction. The goal is to construct a notion P of sheaf on Z, attached to F and Z, so that the assignment is functorial, the global sections of F concentrated on Z are recovered, and the construction behaves well with respect to exact sequences. What is missing is a precise object P on Z that carries this compatible family and admits a canonical identification with the adjoint of an exact operation going in the other direction.",
+ "forbidden_terms": [
+  "i!(F)",
+  "i!",
+  "image inverse extraordinaire",
+  "extraordinary inverse image",
+  "Γ_W",
+  "supported sections"
+ ],
+ "reference": "For a sheaf F on X and an immersion i: Z → X of a locally closed subspace, i!(F) is the sheaf on Z whose sections over an open W of Z are the sections of F over an open U of X with U ∩ Z = W whose support lies in W, i.e. the group Γ_W(F). These groups form a presheaf on Z, which is in fact a sheaf, and this sheaf is denoted i!(F).",
+ "examples": [
+  "Z = X with i the identity: i!(F) = F.",
+  "Z an open subspace U of X: i!(F) is the restriction F|U.",
+  "Z = {p} a closed point of X: i!(F) is the group of sections of F over X whose support lies in {p}, regarded as a sheaf on a point.",
+  "Z a closed subspace and F the zero sheaf: i!(F) is the zero sheaf on Z."
+ ],
+ "nonexamples": [
+  "Z = {p} a closed point: the stalk F_p, which records germs at p rather than sections whose support is contained in {p}.",
+  "Z closed: the pushforward i_*(F), whose sections over an open W of Z are sections of F over W without any support condition.",
+  "Z = X with F the constant sheaf on a space: the restriction of F to a subspace Z when Z is closed, which keeps all sections over Z rather than those concentrated on Z."
+ ],
+ "old_notion": "Γ_Z(F), the global group of sections of F supported on Z, which has no sheaf structure on Z.",
+ "leak": []
+}

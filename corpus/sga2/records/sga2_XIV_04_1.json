@@ -1,0 +1,35 @@
+{
+ "id": "sga2_XIV_04#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIV~1",
+ "page": 195,
+ "term": "cohomologie à support propre et à support dans Z, H^i_{Z!}(X/S, F)",
+ "move": "Package a recurring composite of a fibrewise operation and a base operation as one invariant of the total space, so that a decomposition triangle becomes a comparison sequence there.",
+ "guiding_question": "Which composite expression appears in every term of my exact sequence, and what does the sequence say if I treat it as a single invariant?",
+ "situation": "Let g : X → S be a separated morphism of finite type of schemes, let T be a closed subset of the base S, and let Z be the preimage of T in X. For a sheaf F on X, the familiar local cohomology groups H^i_Z(X,F) behave well when g is proper, since they then agree with the cohomology of the pushed-forward complex with conditions along T. When g fails to be proper, these groups no longer match the natural comparison data along the base, and the relevant complex on S is not the ordinary pushforward. Consider a compactification Xbar of X over S with boundary Y = Xbar minus X. One wants to relate the depth of the complex on S attached to F to bijectivity and injectivity of restriction maps between the cohomology of Xbar and of Y, uniformly after every étale base change, and to obtain local criteria when g is affine. A Lefschetz-type statement of this kind requires a notion P of groups attached to the same data (g, T, F). Such groups should fit into the long exact sequence that comes from the triangle relating extension from X, a sheaf on Xbar, and its restriction to Y, after one applies the direct image and takes cohomology along T. What is missing is a name and a characterization for these groups of X that replace ordinary local cohomology when g is not proper.",
+ "forbidden_terms": [
+  "H^i_{Z!}",
+  "H_{Z!}",
+  "support propre",
+  "support dans Z",
+  "proper support",
+  "supports in Z",
+  "R!g",
+  "compact support"
+ ],
+ "reference": "For a separated morphism of finite type g : X → S, a closed subset T ⊂ S, and Z = g^{-1}(T), the i-th cohomology group of a sheaf F on X with proper support in Z, written H^i_{Z!}(X/S, F), is defined as H^i_T(S, R!g(F)). That is, it is the cohomology of S with supports in T applied to the direct image with proper support R!g(F).",
+ "examples": [
+  "g = id_S and any sheaf F on S: the group is H^i_T(S, F), with T a closed subset of S.",
+  "g : P^1_S → S the projection (proper), T closed in S, Z = g^{-1}(T): the group equals ordinary H^i_Z(P^1_S, F) because R!g = Rg_*.",
+  "g : X → S finite (hence proper), Z = g^{-1}(T): the group equals H^i_T(S, g_*F).",
+  "g : X → S proper and T = ∅: the group vanishes for all i, since H^i_∅ = 0."
+ ],
+ "nonexamples": [
+  "g : A^1_k → Spec k non-proper with T = Spec k: the naive group H^i(A^1_k, F) is not the defined group, because R!g differs from Rg_* for non-proper g.",
+  "g : X → S non-separated of finite type (line with doubled origin over S): the definition does not apply, since separatedness fails.",
+  "g non-proper with a compactification Xbar: ordinary H^i_Z(X,F) computed on X is not H^i_T(S, R!g F), since the groups differ in general."
+ ],
+ "old_notion": "Ordinary local cohomology H^i_Z(X,F) on X, which agrees with the defined group only when g is proper.",
+ "leak": []
+}

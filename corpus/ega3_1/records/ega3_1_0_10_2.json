@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_10#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 75,
+ "term": "filtration Z-bonne (filtration bonne)",
+ "move": "Replace exact agreement with a canonical filtration by agreement after a bounded delay, a property testable on the associated graded.",
+ "guiding_question": "Do I need my two structures to be equal, or only to agree up to a uniform bounded error that can be checked on a simpler object?",
+ "situation": "Let A be a noetherian ring with an ideal I, and let M be a finitely generated A-module. The model example is M equipped with its I-adic filtration, the family I^pM, together with a submodule N of M carrying the induced filtration N ∩ I^pM. The induced filtration on N need not be the I-adic filtration of N: the powers I^pN form a smaller family, and equality of the two fails in general, although the two families agree after a fixed shift in the index. The goal is to build, from an inverse system of such modules, a limit object L whose cohomology is finitely generated and whose topology coincides with the I-adic topology. The difficulty is that the natural filtration on L is defined through kernels of maps to the levels of the tower, so it is not literally the I-adic filtration, and demanding equality with I^pL would be false. What is missing is a notion P: a condition on a filtration of a module that is weaker than equality with the I-adic filtration, is preserved under passage to submodules, and forces both the finiteness and the topological comparison. One must determine which weaker compatibility between multiplication by I and the indexing of the filtration is still enough, and check it on simpler objects over the same noetherian base.",
+ "forbidden_terms": [
+  "good filtration",
+  "filtration bonne",
+  "Z-bonne",
+  "bonne",
+  "good",
+  "Z-good",
+  "Artin-Rees"
+ ],
+ "reference": "Let (A, I^n) be a filtered ring with ideal I and let (F^p M) be a filtration on an A-module M. The filtration F is good if, for all n and p, I^n F^p M is contained in F^{p+n} M, and for each n equality I^n F^p M = F^{p+n} M holds for all sufficiently large p. Equivalently, the associated graded module gr_F M is a finitely generated module over the associated graded ring gr_I A.",
+ "examples": [
+  "M = A^n with its I-adic filtration I^pM, for A noetherian and I an ideal of A (the basic model).",
+  "A finitely generated module M over noetherian A, with a submodule N carrying the induced filtration N ∩ I^pM (satisfied by Artin-Rees).",
+  "A/J with its I-adic filtration, for any ideal J of a noetherian ring A.",
+  "A finitely generated module M with the I-adic filtration I^pM, viewed as a filtration on an A-submodule of M that is a direct summand of M."
+ ],
+ "nonexamples": [
+  "A = k[x] with I = (x) and the filtration F^p = x^{2p}A: here I·F^p = x^{2p+1}A is not contained in F^{p+1} = x^{2p+2}A.",
+  "A = k[x] with I = (x) and the constant filtration F^p = A for all p: equality I·F^p = F^{p+1} fails for every p, since xA is not A."
+ ],
+ "old_notion": "Requiring the filtration to equal the I-adic filtration exactly, F^p M = I^p M for all p, which fails for induced filtrations on submodules.",
+ "leak": []
+}

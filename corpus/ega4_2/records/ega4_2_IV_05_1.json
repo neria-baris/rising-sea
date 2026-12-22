@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_05#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 37,
+ "term": "module réduit (Module cohérent réduit sur un préschéma)",
+ "move": "Transfer a property through an equivalent characterization available in a broader setting.",
+ "guiding_question": "Which equivalent description survives when the original definition no longer makes sense?",
+ "situation": "Let X be a noetherian scheme and let F be a coherent sheaf on X. For the structure sheaf of a noetherian scheme in a well-understood class, the picture is clean: its associated points sit exactly at the generic points of the irreducible components, and at each such point the local module has the simplest possible size. So the behaviour of the structure sheaf is governed by generic data alone. The aim is to extend this picture from schemes to arbitrary coherent modules, so that a module on X can be classified in a way parallel to the scheme case. The difficulty is that a module carries no ring structure of its own. There is no obvious nilpotent-type subobject whose vanishing could serve as a test, so the scheme-level criterion cannot be transferred verbatim. One would like to identify a notion P, formulated through invariants of the module that make sense without multiplication, which on structure sheaves recovers the scheme-level picture above. What is missing is a precise formulation of P for coherent modules, together with an argument that P is the right generalization: it must hold for the structure sheaf of the relevant scheme and must single out the correct class of modules. Describe what P should be.",
+ "forbidden_terms": [
+  "réduit",
+  "réduite",
+  "reduced",
+  "reducedness",
+  "reduced module",
+  "embedded",
+  "nilradical"
+ ],
+ "reference": "A coherent O_X-module F is reduced if it has no embedded associated point and, for every maximal point x of Supp(F), the length of F_x over O_{X,x} equals 1. For affine X = Spec A, a finitely generated A-module M is reduced if it has no embedded associated prime and length(M_p) = 1 for every prime p in Ass(M).",
+ "examples": [
+  "k[x] viewed as a module over itself: its only associated prime is (0), with length one there.",
+  "The ideal (x, y) of k[x, y] viewed as a module over k[x, y]: torsion-free of rank one, with only the generic associated prime.",
+  "k[x, y]/(xy) viewed as a module over itself: its associated primes (x) and (y) are minimal, each with length one.",
+  "The structure sheaf of Spec k[x, y]/(xy), whose associated points are the generic points of the two components."
+ ],
+ "nonexamples": [
+  "k[x]/(x^2): the only associated prime (x) has length two.",
+  "k[x, y]/(x^2, xy): the prime (x, y) is associated but not minimal, so it is embedded.",
+  "k[x, y]/(x^2) viewed as a module over itself: the prime (x) is associated with length two."
+ ],
+ "old_notion": "",
+ "leak": []
+}

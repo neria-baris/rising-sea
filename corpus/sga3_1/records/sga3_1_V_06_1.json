@@ -1,0 +1,35 @@
+{
+ "id": "sga3_1_V_06#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 304,
+ "term": "A-groupe (schéma en groupes sur Spec A), localement de type fini, algébrique",
+ "move": "Enlarge the classical coefficient setting to infinitesimal extensions while distinguishing local and global finiteness of objects.",
+ "guiding_question": "Can I generalize a field-based theory to an infinitesimal base while retaining the local structural and finiteness arguments that make the theory work?",
+ "situation": "Over a field k, the classical theory of groups defined by polynomial equations is well understood: connected components, quotients, and separatedness all behave well. One now wants the same theory over a local base ring A whose residual field is k and which is artinian, so that infinitesimal thickenings such as k[ε]/(ε²) are allowed as bases. The model case is the ordinary group over k regarded over A, but over A the object also records first-order deformations, while its underlying topology still sits over a single closed point. Starting from an arbitrary group-like object over A, one wants to prove that it is separated, that its connected components are again well behaved, and that quotients by suitable subgroups exist within the same class. What is missing is a notion P on such objects, strong enough to make the component and quotient arguments run in the infinitesimal setting, yet weak enough that the examples of the field-based theory still satisfy it. Without P, separatedness must be assumed separately, and the components may have uncontrolled size. Find the condition P that lets the classical component and quotient arguments operate over an artinian local base.",
+ "forbidden_terms": [
+  "A-group",
+  "A-groupe",
+  "group scheme",
+  "locally of finite type",
+  "localement de type fini",
+  "algebraic",
+  "algébrique",
+  "finite type"
+ ],
+ "reference": "An A-group is a group scheme G over Spec A, where A is a local Artinian ring. Such a G is locally of finite type if its underlying scheme is locally of finite type over A, and it is algebraic if its underlying scheme is of finite type over A.",
+ "examples": [
+  "GL_{n,A}, the general linear group over A, with underlying scheme Spec of A[x_ij, 1/det] (finite type over A).",
+  "G_{a,A} = Spec A[t] with addition as group law (finite type over A).",
+  "The constant finite group Z/nZ over A, with underlying scheme a disjoint union of n copies of Spec A.",
+  "The base change to A of a classical algebraic group over the residual field k, such as SL_{2,A}."
+ ],
+ "nonexamples": [
+  "Z_A, the constant group over A with underlying scheme a disjoint union of infinitely many copies of Spec A: locally of finite type but not of finite type.",
+  "The infinite product over N of copies of G_{a,A}: not quasi-compact, so neither locally of finite type nor of finite type.",
+  "A group-like functor over A whose underlying object needs infinitely many coordinates to describe its affine opens."
+ ],
+ "old_notion": "Classical algebraic groups over a field k, with no base beyond k.",
+ "leak": []
+}

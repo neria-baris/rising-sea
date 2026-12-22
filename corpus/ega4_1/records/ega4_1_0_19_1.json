@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_19#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~4",
+ "page": 153,
+ "term": "de caractéristique p",
+ "move": "Extend a numerical attribute of special objects to all objects by requiring a structure map from the corresponding prime object.",
+ "guiding_question": "Which property of my special cases is really the existence of a map from a smallest object, so that it can be stated for all objects and is inherited automatically?",
+ "situation": "We are developing a theory of p-th powers and p-bases for commutative rings, and we need one standing hypothesis under which the p-th power of an element, p-generators and p-bases are meaningful for arbitrary rings. Our model cases are finite fields and their algebras, where the theory works cleanly, and the integers modulo p squared, whose residue field is the finite field with p elements but which are unsuitable for the theory. The hypothesis should not require the ring to be reduced, local or a domain, and it should be inherited automatically by every algebra over the ring and by every residue ring. For fields we have a property tied to a fixed prime, but we cannot state it for general rings, because residue fields alone do not carry it over. We are trying to prove the main theorems of the next section under this hypothesis. What is missing is a notion P, defined for every ring, that holds for the finite-field model cases, fails for the integers modulo p squared, and is preserved by passing to algebras and residue rings.",
+ "forbidden_terms": [
+  "characteristic",
+  "caractéristique",
+  "de caractéristique p",
+  "characteristic p",
+  "prime field",
+  "corps premier"
+ ],
+ "reference": "A ring A has characteristic p, where p is 0 or a prime, if there is a ring homomorphism from the prime field P of characteristic p into A, where P is F_p when p is prime and P is Q when p = 0. For a nonzero ring A this is equivalent to A containing a subfield isomorphic to P; for p prime it means p·1_A = 0, and for p = 0 it means every nonzero integer is invertible in A. The zero ring admits a homomorphism from every P, so it has every characteristic.",
+ "examples": [
+  "F_p, the field with p elements, has characteristic p.",
+  "F_p[t], the polynomial ring over F_p, has characteristic p.",
+  "Q, the field of rational numbers, has characteristic 0.",
+  "Q[x], the polynomial ring over Q, has characteristic 0."
+ ],
+ "nonexamples": [
+  "Z/p²Z: p·1 is nonzero, so there is no homomorphism from F_p into it, even though its residue field is F_p.",
+  "Z_p, the p-adic integers: p·1 is nonzero, and p is not invertible, so neither F_p nor Q maps into it.",
+  "Z, the integers: no homomorphism from Q exists, since 1/2 is not in Z, and no homomorphism from F_p exists, since p·1 is nonzero."
+ ],
+ "old_notion": "The characteristic of a field or domain, defined through the additive order of the identity, which has no meaning for general rings.",
+ "leak": []
+}

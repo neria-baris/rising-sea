@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_03#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 130,
+ "term": "groupe de type (RR)",
+ "move": "Collect the sufficient local conditions into a class stable under the operations being studied.",
+ "guiding_question": "Which assumptions are essential to the argument and which can be dropped?",
+ "situation": "Let S be a scheme and G a group scheme over S. In the model case G = GLₙ, the diagonal matrices act by conjugation on each off-diagonal entry eᵢⱼ through the character eᵢ−eⱼ, and each resulting weight space is one-dimensional. This is the behaviour one wants to transport. The aim is to show that subgroups of such a group, and quotients of them such as the quotient by a central subgroup, again exhibit weight spaces of this kind, so that the same weight-space computations apply. The standard route to such statements assumes a strong global structure on G, but that structure cannot be verified for the subgroups and quotients that actually occur, and it is unclear whether the conclusions survive without it. What is missing is a notion P that holds for GLₙ, persists under the relevant constructions, and is strong enough to run the weight-space argument. One must determine which features of the model are actually used in the argument, and whether a notion P can be built from a proper subset of them. Establish such a notion P, and prove that a central quotient of a group satisfying it again satisfies it.",
+ "forbidden_terms": [
+  "(RR)",
+  "type (RR)",
+  "RR",
+  "reductive",
+  "réductif",
+  "maximal torus",
+  "tore maximal"
+ ],
+ "reference": "An S-group scheme G is of type (RR) if G is smooth and of finite presentation with connected fibres, fpqc-locally on S it possesses maximal tori, every root of a fibre of G relative to a maximal torus has Lie algebra of rank 1, and the root contents are invertible on S. The passage's final condition (root contents invertible on S) is completed from the paraphrase and the usual form of this definition.",
+ "examples": [
+  "GLₙ over a field k: smooth and connected, with diagonal maximal torus and roots eᵢ−eⱼ of rank 1.",
+  "PGLₙ over a field k: the quotient of GLₙ by its centre, with the same roots and rank-one root spaces.",
+  "SO₂ₙ₊₁ over Z[1/2]: smooth with connected fibres, and the root contents are units since 2 is invertible.",
+  "A split torus Gmʳ over S: smooth and connected, with no roots, so the rank-one condition holds vacuously."
+ ],
+ "nonexamples": [
+  "μₚ over Fₚ: finite and of finite presentation, but not smooth.",
+  "O₂ over a field k: smooth, but its fibres are disconnected, since it contains Gm with index-two quotient Z/2.",
+  "SO₂ₙ₊₁ over Z: smooth with connected fibres, but the root contents involve 2, which is not invertible on Z."
+ ],
+ "old_notion": "Reductive group schemes over S, a stronger condition requiring affine smooth fibres with connected unipotent radical trivial.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_06#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 150,
+ "term": "morphisme cartésien",
+ "move": "Isolate universal factorization relative to a projection.",
+ "guiding_question": "What property lets a proposed lift receive all competing lifts uniquely?",
+ "situation": "Let ℱ be a category fibred over a base category, with a projection π sending each object and each arrow to its base. Consider a space X over a base S and a map of bases f: T → S, and suppose one wants to transport X to T. The model example is the natural projection from the space built over T to the original space X, which realizes this change of base. One is trying to build an intrinsic criterion that recognises, among the arrows of ℱ, exactly those that implement such a change of base, so that arrows lying over a fixed base map can be compared and the transport identified. Known so far: the projection π, the base arrow that each arrow lies over, and the fact that every object over T receives some arrow. What is missing is a notion P of an arrow in ℱ that singles out the transport arrows without reference to any chosen construction. Given an arrow m over a base map, one can read off the base arrow it lies over, but this alone does not determine how other arrows over the same base map factor through m. The task is to find a condition P on m that settles this factorization question for all arrows over the same base map, and to verify it on the model example.",
+ "forbidden_terms": [
+  "cartésien",
+  "cartesian",
+  "morphisme cartésien",
+  "cartesian morphism",
+  "pullback",
+  "lift",
+  "universal arrow"
+ ],
+ "reference": "A morphism m: X → Y of ℱ is cartesian if for every morphism p: Z → Y lying over π(m), there exists a unique morphism q: Z → X with p = m∘q, where q lies over the identity of π(Z). Equivalently, m receives every competing lift of its base arrow through a unique factorization over the identity.",
+ "examples": [
+  "The canonical arrow from f*X to X over f, for a pullback along any base map f in a split fibration of spaces over varying bases.",
+  "Any identity morphism of ℱ, since every arrow over the identity of π(X) factors uniquely through it.",
+  "Any isomorphism of ℱ, since its inverse supplies the unique factorization for every competing arrow.",
+  "In the category of elements of a presheaf, an arrow (U,s) → (V,t) over f whose source section s is exactly the restriction of t along f."
+ ],
+ "nonexamples": [
+  "A non-invertible vertical morphism in a fibre over a point, such as multiplication by 2 on an abelian group, since a competing arrow fails to factor through it.",
+  "In the category of elements of a presheaf, an arrow over f whose source section is a different section than the restriction of t along f, so competing arrows factor non-uniquely or not at all.",
+  "An arrow over a non-identity base map that factors through some other arrow over the same base map, but the factorization is not unique across all competing arrows."
+ ],
+ "old_notion": "Morphisms lying over a base map, with no universal property relative to competing arrows over the same base map.",
+ "leak": []
+}

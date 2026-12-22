@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_02#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 24,
+ "term": "structure d’espèce (T)",
+ "move": "Abstract a common method for transporting algebraic theories to families.",
+ "guiding_question": "Which algebraic theories can be transported uniformly to a functor category?",
+ "situation": "Rings, modules, and Lie algebras are each determined by operations and identities imposed on underlying sets, and the aim is to transport such algebraic structures to functor categories. At present, every algebraic structure on a functor must be defined anew inside categorical diagrams, so the same construction is repeated for each theory. One suspects that operations and identities can be imposed pointwise, but whether the restriction maps between the values at different finite sets respect them remains open. The goal is an abelian category of such objects in which exactness can be checked pointwise, as in the O-module construction. What is missing is a notion P that applies to finitely many functor-valued objects and fixes, uniformly for every algebraic theory, what coherent data on their values should count as admissible. Which algebraic theories can be transported uniformly to a functor category, and which cannot?",
+ "forbidden_terms": [
+  "structure d’espèce",
+  "structure d'espèce",
+  "structure of species",
+  "species",
+  "espèce",
+  "polyhomomorphism"
+ ],
+ "reference": "Let C be a category of species and let F1,...,Fn be objects of C. A structure of species of type T on F1,...,Fn is a family, indexed by sets S, of structures of type T on the sets Fi(S), which are compatible with the restriction maps of the Fi in the sense that these maps are polyhomomorphisms for the given structures.",
+ "examples": [
+  "S ↦ Z^S (functions from S to Z) with pointwise addition, where restriction is restriction of functions: an abelian group structure on each value.",
+  "S ↦ Z[S] (free abelian group on S) with induced maps along inclusions: additive restriction maps preserve the group structure.",
+  "S ↦ N^S (functions from S to the natural numbers) with pointwise addition: a commutative monoid structure preserved by restriction.",
+  "S ↦ Z^S with pointwise multiplication and restriction of functions: a commutative ring structure on each value compatible with restriction."
+ ],
+ "nonexamples": [
+  "S ↦ Z^S with pointwise addition but restriction twisted by f ↦ f + 1 on coordinates: restriction is not additive, so the compatibility fails.",
+  "S ↦ P(S) (subsets of S) with symmetric difference, where restriction sends a subset to its complement inside S' rather than to its intersection with S'.",
+  "S ↦ {0, 1}^S with pointwise OR, where restriction sends the all-zero function to the all-one function on the subset: the restriction does not preserve the operation."
+ ],
+ "old_notion": "A structure of type T placed on a single set or on each value separately, with no requirement that restriction maps respect it.",
+ "leak": []
+}

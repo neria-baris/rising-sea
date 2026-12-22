@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_09#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 70,
+ "term": "augmentation de 2-descente cohomologique (descente cohomologique effective)",
+ "move": "Combine object-level existence with derived faithfulness.",
+ "guiding_question": "Which existence and higher-faithfulness conditions reconstruct derived objects?",
+ "situation": "Consider a morphism p: Y → X that covers a base X, together with its simplicial system of iterated fiber products and the induced maps to X. Known: a module on Y equipped with compatible identifications on the fiber products can be reassembled into a module on X, as in the classical gluing picture, and the derived pullback to Y is fully faithful in a suitable setting. The model example is classical gluing of quasi-coherent sheaves along a covering: local data on each piece plus agreement on overlaps determines a global object. The target is to characterize which complexes on the cover come from complexes on the base, and to reconstruct derived objects from data on the cover. The gap is that derived full faithfulness alone does not guarantee that compatible degree-zero modules come from the base. One is trying to prove that a notion P of the map, combining module-level reconstruction with conditions on higher faithfulness, is exactly what is needed, and this is missing: no criterion yet links the existence of module-level reconstruction and derived faithfulness to the degree-wise behavior of the complex on the base.",
+ "forbidden_terms": [
+  "2-descente cohomologique",
+  "descente cohomologique effective",
+  "2-cohomological descent",
+  "cohomological effective descent",
+  "effective descent",
+  "descent augmentation",
+  "1-cohomological descent"
+ ],
+ "reference": "An augmentation θ is of 2-cohomological descent (also called cohomological effective descent) if it is both an effective descent augmentation and an augmentation of 1-cohomological descent. Thus it must satisfy a module-level effectiveness condition as well as the cohomological descent condition in degree one.",
+ "examples": [
+  "The Čech augmentation of a finite Zariski open covering of a scheme, applied to quasi-coherent sheaves.",
+  "The Čech augmentation of a faithfully flat quasi-compact morphism of affine schemes.",
+  "The Čech augmentation of a surjective étale morphism of schemes.",
+  "The Čech augmentation of a finite surjective family of open immersions covering the base."
+ ],
+ "nonexamples": [
+  "The Čech augmentation of an open immersion U ⊂ X that does not cover X, where reconstruction over the base fails.",
+  "The Čech augmentation of a closed immersion Z ⊂ X that is not surjective, which does not recover objects on X."
+ ],
+ "old_notion": "1-cohomological descent alone, i.e. the cohomological descent condition without the module-level effectiveness requirement.",
+ "leak": []
+}

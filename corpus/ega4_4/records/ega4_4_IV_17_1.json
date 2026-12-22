@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_17#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 134,
+ "term": "algèbre essentiellement étale",
+ "move": "Close a finiteness-bound property under localization, so that germs of the good objects become objects in their own right.",
+ "guiding_question": "Is my property stated for global or finitely generated objects when my argument only uses their germs, and what is the closure of the property under passing to germs?",
+ "situation": "Let A be a local ring with maximal ideal m, and let B be a local A-algebra. Over the complex numbers, the local ring at a point over the closed point of a finitely presented algebraic object corresponds, after analytic comparison, to a local analytic isomorphism. Over a discrete valuation ring, the analogous example is a local algebra that is unramified with separable residue extension at one prime. We want to construct the henselization of A as a direct limit over a family of local A-algebras that behave like these examples. Such a family must be closed under composition and form a set up to isomorphism, so that the limit can be taken over an essentially small category. The obstacle is that the natural class of finitely presented objects is not stable under taking local rings at a point: such a local ring is generally not finitely presented over A. Yet the arguments only inspect a neighbourhood of one closed point, so shrinking that neighbourhood should change nothing. We seek a notion P of local A-algebras that survives passage to these local rings, composes, and yields a set-sized system with the same local behaviour.",
+ "forbidden_terms": [
+  "essentially étale",
+  "essentiellement étale",
+  "étale",
+  "localization",
+  "localized",
+  "germ",
+  "germs"
+ ],
+ "reference": "A local A-algebra B is essentially étale if there exist an étale A-algebra C and a prime ideal n of C lying over the maximal ideal of A such that B is isomorphic, as an A-algebra, to the localization C_n, and the structure map A → C → C_n is local. Equivalently, B is a localization of an étale A-algebra at a prime over the closed point, with the composite A → B local.",
+ "examples": [
+  "A itself, viewed as an A-algebra with C = A and n = the maximal ideal.",
+  "R[T]/(T^2 - 1) localized at the prime (T - 1), for a discrete valuation ring R in which 2 is a unit.",
+  "A field K viewed as a K-algebra, with C = K and n = (0)."
+ ],
+ "nonexamples": [
+  "R[T]/(T^2 - π) localized at (T, π), for a discrete valuation ring R with uniformizer π: it is ramified, so not unramified over R.",
+  "F_p(t)[T]/(T^p - t) localized at its unique prime over (t): the residue extension is purely inseparable, so it is not étale-locally obtained."
+ ],
+ "old_notion": "Étale A-algebra (finitely presented, unramified and flat), which is not stable under passage to local rings at a point.",
+ "leak": []
+}

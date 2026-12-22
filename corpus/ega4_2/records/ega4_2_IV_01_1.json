@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_01#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 2,
+ "term": "f-plat (ou Y-plat) en un point x, et f-plat",
+ "move": "Transfer a local algebraic condition to a family by testing it at each point.",
+ "guiding_question": "Which local condition makes a construction exact under all changes of context?",
+ "situation": "We study a morphism f from a scheme X to a scheme Y, together with quasi-coherent sheaves on X whose local rings sit over the local rings of Y. Over a fixed affine base, a classical good behaviour is known for individual modules on a single commutative ring: such modules interact well with short exact sequences under tensor products. The aim is to build a relative version that controls how a sheaf on X sits over Y at every point of X, so that a construction on families stays exact after any change of base. Current tools work only stalk by stalk over single rings and do not describe the varying local base rings attached to f. What is missing is a notion P, attached to a sheaf and to f, that guarantees the exactness we need in every test family and is stable under base change. Once P is available, one can show that the relative property survives arbitrary base change, which is the target result. Find the notion P that yields this.",
+ "forbidden_terms": [
+  "flat",
+  "plat",
+  "f-plat",
+  "Y-plat",
+  "flatness",
+  "relatively flat"
+ ],
+ "reference": "A quasi-coherent O_X-module F is f-flat at a point x of X if its stalk F_x is a flat O_{Y,f(x)}-module, where O_{Y,f(x)} acts on F_x through f. F is f-flat if it is f-flat at every point of X. This is the relative form of flatness over the base Y, and it is stable under base change.",
+ "examples": [
+  "The structure sheaf O_X of X = Spec A[t] over Y = Spec A, with f the projection, since A[t] is free over A.",
+  "The structure sheaf O_X of an open subscheme X of Y, with f the inclusion, since each stalk is a localization of the base stalk.",
+  "Any locally free sheaf of finite rank on Y, with f the identity morphism of Y.",
+  "The structure sheaf of X = Y with f the identity morphism."
+ ],
+ "nonexamples": [
+  "The structure sheaf O_Z of Z = {x = 0} in Spec k[x,y] over Spec k[x], since k[y] is not flat over k[x]: x acts as zero on it without being injective.",
+  "The skyscraper-type sheaf k[x]/(x) on Spec k[x] viewed over Spec k[x], since multiplication by x is zero on it and it has torsion."
+ ],
+ "old_notion": "Ordinary flatness of a module over a single ring, applied without any variation of the base ring.",
+ "leak": []
+}

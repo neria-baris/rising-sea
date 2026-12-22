@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_03#10",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 24,
+ "term": "polynôme de Hilbert-Samuel d'un module pour la filtration q-préadique",
+ "move": "Measure an object by the asymptotic growth of an additive count along a filtration, and keep what is independent of the filtration.",
+ "guiding_question": "What additive quantity can I count at finer and finer levels, and does its growth rate recover the invariant I cannot compute directly?",
+ "situation": "Let A be a Noetherian local ring, q an ideal of A that is primary to the maximal ideal, and M a finitely generated A-module. We want to measure how the pieces of M shrink as we pass to deeper stages of the filtration by powers of q, and to relate that measure to three other notions of size: the Krull dimension of M, the minimal number of parameters needed to generate a q-primary ideal, and the multiplicity of M. A model example comes from projective geometry: the counting function of a graded coordinate ring is eventually a polynomial, its degree reads off a dimension, and its leading coefficient reads off a multiplicity. In our setting, a direct induction on chains of prime ideals is hard to control, because chain lengths do not behave well under exact sequences. What is needed is a notion P, attached to M and q, that counts something additive at each stage of the filtration, is compatible with short exact sequences, and whose growth rate can be computed and fed back into an induction. We currently have no such numerical invariant that also survives a change of filtration and recovers the dimension.",
+ "forbidden_terms": [
+  "Hilbert-Samuel",
+  "Hilbert polynomial",
+  "Samuel polynomial",
+  "polynôme de Hilbert-Samuel",
+  "polynôme de Hilbert",
+  "filtration q-préadique"
+ ],
+ "reference": "For a Noetherian local ring (A, m), an m-primary ideal q, and a finitely generated A-module M, the function n ↦ length_A(M/q^n M) is eventually equal to a polynomial P_q(M, n) with rational coefficients, called the Hilbert-Samuel polynomial of M for the q-adic filtration. Its degree is the dimension of M and its leading coefficient divided by the factorial of that degree is the multiplicity of M.",
+ "examples": [
+  "A = k[x] localized at (x), q = (x), M = A: length(A/x^n A) = n, so P = n, of degree 1.",
+  "A = k[x, y] localized at (x, y), q = (x, y), M = A: length(A/q^n) = n(n+1)/2, so P = (n^2 + n)/2, of degree 2.",
+  "A = k[x] localized at (x), q = (x), M = A/(x^2): length(M/x^n M) = 2 for n ≥ 2, so P = 2, of degree 0.",
+  "A = k[x, y] localized at (x, y), q = (x, y), M = A/(y): length(M/q^n M) = n, so P = n, of degree 1."
+ ],
+ "nonexamples": [
+  "A = k[x, y] localized at (x, y), q = (x), M = A: length(A/x^n A) is infinite, so no polynomial exists.",
+  "The Krull dimension of M: a single integer, not a function of n, so it has no growth behavior to read off.",
+  "The minimal number of generators of q: a single integer that does not depend on the filtration stage n."
+ ],
+ "old_notion": "Krull dimension defined through chains of prime ideals; this is recovered by the degree rather than replaced by it.",
+ "leak": []
+}

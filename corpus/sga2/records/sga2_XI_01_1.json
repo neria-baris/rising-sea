@@ -1,0 +1,32 @@
+{
+ "id": "sga2_XI_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XI",
+ "page": 109,
+ "term": "parafactoriel aux points de Z (couple (X, Z) parafactoriel)",
+ "move": "Turn the exact property the last step of an argument needs (restriction to the complement is an equivalence, stably under localization) into a named condition on the pair, modelled on the same condition for a different kind of object.",
+ "guiding_question": "What must be true of the region my method cannot reach so that objects built on the rest extend to the whole, uniquely and compatibly with localization?",
+ "situation": "We study a prescheme X with a closed subset Z, and write U for its complement. The goal is to recover the Picard data of X from the Picard data of neighbourhoods U of a closed subset Y, where formal comparison already identifies the completion of X with a limit over such neighbourhoods. The established part is that cohomology of Y with coefficients in powers of the ideal sheaf controls Pic of the completion, and that Pic of the completion is the limit of Pic over the neighbourhoods. What remains is to compare line bundles on X with those on U, since the neighbourhoods reach Z only partially. A model case shows what can happen: on a smooth variety, a line bundle defined off a closed set of codimension at least two extends across it, uniquely. On the three-dimensional quadric cone xy = zw, a line bundle on the punctured cone fails to extend over the vertex, so extension cannot be assumed in general. What is needed is a notion P at the points of Z that controls how line bundles restrict from X to its complement. Depth conditions supply only part of this, and the rest must be identified. The aim is to find the exact condition on the points of Z, and then show that it holds in the situation at hand.",
+ "forbidden_terms": [
+  "parafactorial",
+  "parafactoriel",
+  "parafactoriality",
+  "parafactorial pair",
+  "pair (X, Z)",
+  "couple (X, Z)"
+ ],
+ "reference": "Let X be a prescheme, Z a closed subset with complement U = X − Z, and for each open V of X let P(V) be the category of invertible sheaves on V with isomorphisms as morphisms. X is parafactorial at the points of Z, and the pair (X, Z) is called parafactorial, if for every open subset V of X the restriction functor P(V) → P(V ∩ U) is an equivalence of categories.",
+ "examples": [
+  "A^n over a field with n ≥ 2 and Z the origin: every open V meeting Z has complement of codimension at least two, so restriction of invertible sheaves is an equivalence.",
+  "A smooth variety X over a field with Z a closed subset of codimension at least two, such as a closed point of a smooth surface.",
+  "Spec of a regular local ring of dimension at least two, with Z its closed point.",
+  "A smooth projective variety with Z a closed subset of codimension at least two, checked open by open on the affine charts."
+ ],
+ "nonexamples": [
+  "Spec of a discrete valuation ring with Z the closed point: Aut of the structure sheaf is R^* but over the generic point it is K^*, so restriction is not an equivalence.",
+  "The three-dimensional quadric cone xy = zw with Z the vertex: the punctured cone has a nontrivial line bundle that does not extend over the vertex, so restriction is not essentially surjective."
+ ],
+ "old_notion": "Factoriality at the points of Z: every local ring at a point of Z is a unique factorization domain, which by itself does not give extension of invertible sheaves.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_36#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~8",
+ "page": 289,
+ "term": "image réciproque d'un cycle i-codimensionnel par f, f*(Z)",
+ "move": "Define an operation coefficient by coefficient, allowing any one of several local hypotheses at each point, and check agreement on overlaps and local finiteness.",
+ "guiding_question": "Is my operation determined by independent local contributions, so that I can require only that at each point some good hypothesis holds?",
+ "situation": "We work with locally noetherian schemes and a morphism between them. On a smooth curve, a point is a codimension-one object, and a divisor of a function is a finite sum of such points with integer multiplicities. Moving a divisor along a morphism is easy when the divisor is locally the zero set of a single function: one reads off the pulled-back equation at each point upstairs. Prime divisors on a normal variety behave the same way at points whose local ring is a discrete valuation ring, since the local equation is a power of a uniformizer. The difficulty is that a general cycle of codimension one carries no equation. For an arbitrary morphism, the preimage of a component can have the wrong codimension or can be too large, and no single recipe covers every point. We want to build an assignment on codimension-one cycles along any morphism that agrees with the divisor-level construction, respects restriction to open subsets, and yields a locally finite result. What is missing is a notion P that lets the value at each relevant point be determined from local data, with different hypotheses allowed at different points as long as they agree where they overlap.",
+ "forbidden_terms": [
+  "image réciproque",
+  "inverse image",
+  "pullback",
+  "pull back",
+  "f*",
+  "pullback of cycles"
+ ],
+ "reference": "For a morphism f: X' -> X of locally noetherian preschemes and an i-codimensional cycle Z on X with support in a closed set T, the cycle f*(Z) on X' is the i-codimensional cycle whose coefficient at each point x' of X' of codimension i is the integer n_{x'} prescribed in EGA IV (21.10.1) for the point x' lying over its image in X. Explicitly, f*(Z) is the sum over such x' of n_{x'} times the closure of x' in X'. This defines a homomorphism of groups of cycles compatible with restriction to open subsets and with the inverse image of Cartier divisors.",
+ "examples": [
+  "The identity morphism of X applied to any codimension-one cycle, which returns the cycle unchanged.",
+  "An open immersion U -> X applied to a codimension-one cycle on X, which returns its restriction to U.",
+  "A morphism from Spec of a DVR R' to Spec of a DVR R sending the uniformizer of R to a uniformizer of R', applied to the closed point of Spec R.",
+  "A flat morphism of normal curves applied to a divisor, where the coefficient at each point upstairs is read from the valuation of the pulled-back local equation."
+ ],
+ "nonexamples": [
+  "Pushforward of a codimension-one cycle along a finite morphism, which sends points to their images and does not compute preimages.",
+  "The set-theoretic preimage of the support of a cycle, taken with multiplicity one at each point, which ignores the multiplicities of the original cycle.",
+  "The preimage of a divisor taken as the scheme-theoretic zero locus of the pulled-back function without any codimension check, which can yield components of the wrong codimension."
+ ],
+ "old_notion": "Pullback of Cartier divisors, defined only for divisors that are locally the zero set of a single function.",
+ "leak": []
+}

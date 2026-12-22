@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_10#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 187,
+ "term": "topos local",
+ "move": "Characterize an object by requiring a canonical construction to have the properties of a point.",
+ "guiding_question": "When does a canonical operation itself select a distinguished point?",
+ "situation": "Let X be a topos, a category of sheaves that encodes a generalized space. A standard way to probe X is to apply a canonical operation to its objects and ask what it produces: applied to a sheaf, it returns a set of compatible data that behaves like a section over the whole space. In the model case of a space with a distinguished point, taking germs at that point turns questions about the whole space into questions about one stalk, and that stalk is an exact, colimit-preserving evaluation. The goal is to isolate a notion P of topos under which this canonical operation itself acts as an evaluation at a single distinguished position, so that the topos carries a canonical distinguished position from which its structure can be read off. What is known: the canonical operation is always left exact, and for a topos with a chosen point it is related to that point's evaluation. What is missing is a criterion, stated internally to the topos, that forces the canonical operation to be exact and colimit-preserving at once, without reference to an external point. Such a criterion would let one prove a two-sided universal property for the distinguished position and compare all toposes satisfying it. Identify notion P and state the property it requires of the topos.",
+ "forbidden_terms": [
+  "local topos",
+  "topos local",
+  "fibre functor",
+  "foncteur fibre",
+  "centre",
+  "global sections"
+ ],
+ "reference": "A topos X is called local if the functor Γ(X, −), sending each object F to its global sections (equivalently Hom(1, F) for the terminal object 1), is a fibre functor, i.e. an exact functor to Set commuting with small colimits, in the sense of SGA 4 IV 6. Its unique point, called the centre of X, is the point determined by this fibre functor.",
+ "examples": [
+  "The topos of sets: the global-sections functor is the identity, which is a fibre functor.",
+  "Sheaves on a one-point space: global sections equal the unique stalk, so the functor is a fibre functor.",
+  "The étale topos of a strictly henselian local scheme: global sections of an étale sheaf reduce to its stalk at the closed point.",
+  "Sheaves on a finite space with a point whose minimal open neighbourhood is the whole space, so global sections coincide with that stalk."
+ ],
+ "nonexamples": [
+  "Sheaves on a two-point discrete space: global sections are a product of two stalks, which does not commute with colimits.",
+  "Sheaves on the real line: global sections fail to commute with colimits of sheaves, so the functor is not a fibre functor.",
+  "Sheaves on the circle: global sections are not exact in the required sense, since the functor fails to commute with colimits."
+ ],
+ "old_notion": "A topos equipped with an externally chosen point, where the point's fibre functor is specified separately from the topos.",
+ "leak": []
+}

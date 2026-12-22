@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXVI_01#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 283,
+ "term": "radical unipotent radu(P)",
+ "move": "Take the largest smooth normal subgroup with connected unipotent geometric fibres.",
+ "guiding_question": "Which part of a decomposition is independent of the splitting?",
+ "situation": "A parabolic-type subgroup P of a group scheme over a base S is to be decomposed into pieces that do not depend on auxiliary choices. In the model case of block upper triangular matrices, the strictly upper block group sits inside P as a canonical part: every automorphism of P preserves it, and the remaining quotient is a block diagonal group of invertible blocks. The standard way to exhibit the other part, however, requires a splitting of the flag, meaning a complement chosen by hand. Different splittings give different complements, so any description built from them is not intrinsic to P. The goal is an intrinsic subgroup of P, determined by P alone, that captures exactly the part independent of such choices, works over an arbitrary base, and whose quotient carries the Levi-type structure. What is missing is a notion P: a characterisation of this subgroup by a maximality and invariance property, rather than by any particular decomposition. Establishing that such a subgroup exists, is unique, and is preserved by automorphisms would let one compute the quotient and build semidirect products with a chosen torus.",
+ "forbidden_terms": [
+  "radical unipotent",
+  "unipotent radical",
+  "radu(P)",
+  "radu",
+  "unipotent",
+  "radical",
+  "unipotent part"
+ ],
+ "reference": "For a parabolic-type subgroup P over a base S, radu(P) is the largest smooth closed normal subgroup scheme of P whose geometric fibres are connected unipotent groups. It is characteristic in P, meaning every automorphism of P maps it onto itself, and the quotient P/radu(P) is a reductive S-group.",
+ "examples": [
+  "The strictly upper triangular group U of GL_n inside the Borel subgroup B of upper triangular matrices, with B/U the diagonal torus.",
+  "The strictly upper block group inside a block upper triangular parabolic of GL_n with blocks of sizes a and b, with quotient GL_a x GL_b.",
+  "The trivial group inside a reductive group G viewed as a parabolic of itself, with quotient G.",
+  "The strictly upper triangular group of a split reductive group over a field, inside a Borel subgroup, with torus quotient."
+ ],
+ "nonexamples": [
+  "A one-dimensional root subgroup inside a Borel subgroup: it is connected and unipotent but not normal in the Borel, and not largest.",
+  "The alpha_p subgroup of the additive group in characteristic p: normal and unipotent with connected fibres, but not smooth.",
+  "The full Borel subgroup B of GL_n: it is not unipotent, and its quotient by itself is not a unipotent group."
+ ],
+ "old_notion": "A Levi factor, which depends on a chosen splitting of the flag and is not canonical.",
+ "leak": []
+}

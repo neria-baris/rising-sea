@@ -1,0 +1,31 @@
+{
+ "id": "sga3_1_V_03#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~1",
+ "page": 282,
+ "term": "quasi-section du groupoïde X∗",
+ "move": "Find a smaller tractable representative subspace linked to the original object by a cover along which the quotient descends.",
+ "guiding_question": "Can I replace an intractable quotient by a tractable transversal connected to the whole object through descent-compatible covers?",
+ "situation": "Let X∗ be a groupoid in schemes over a base S, with object scheme X0 and arrow scheme X1 carrying source and target maps. One wants the quotient of X0 by X∗ to exist as a scheme. For a general groupoid the object space may be too large for the groupoid to be handled directly, and an entire equivalence class may not fit inside a single chart. In the classical setting of a group acting on a space, one picks one representative per orbit, and the quotient can be built from that data. Such a clean choice of representatives is often unavailable here. Choosing representatives arbitrarily does not yield a covering with the right algebraic structure, and it does not allow an invariant ring to be constructed. A known theorem settles the case where the groupoid is already well behaved over its object space. The goal is to reduce the general existence question to that known case. What is needed is a notion P: a subscheme of the object space that still meets every equivalence class in a controlled way, large enough that pulling back along it preserves the cokernel, yet small enough to fall under the known theorem. It is not clear which subscheme has property P, or how to check that the induced groupoid on it agrees with the restricted one, in order to deduce existence of the quotient together with surjectivity of the relation map.",
+ "forbidden_terms": [
+  "quasi-section",
+  "quasi section",
+  "quasi-sections",
+  "multisection",
+  "quasi-section du groupoïde",
+  "quasi-section of"
+ ],
+ "reference": "A quasi-section of a groupoid X∗ over S is a subscheme U of the object scheme X0 such that (1) the restriction of d1 to d0^{-1}(U) → X0 is finite, locally free and surjective, and (2) every subset of U consisting of points pairwise equivalent under the equivalence relation defined by X∗ is contained in an affine open subset of U.",
+ "examples": [
+  "The identity groupoid on any scheme X0 (only identity arrows): take U = X0, since the relation is diagonal and each class is a single point.",
+  "A finite group G acting on a projective variety X0 over a field: take U = X0, since G × X0 → X0 is finite free and surjective and every finite orbit lies in an affine open.",
+  "A finite locally free surjective morphism π: X0 → Y with X0 quasi-projective over Y, with equivalence given by the fibers of π: take U = X0, since fibers are finite and lie in affine opens."
+ ],
+ "nonexamples": [
+  "The identity groupoid on a smooth affine curve, with U a single closed point: the restriction of d1 is not surjective onto X0.",
+  "The line with doubled origin, with X1 identifying the two origin copies: U = X0 fails condition (2), because the two origins are equivalent but lie in no common affine open."
+ ],
+ "old_notion": "A genuine transversal selecting exactly one representative per equivalence class, which often does not exist.",
+ "leak": []
+}

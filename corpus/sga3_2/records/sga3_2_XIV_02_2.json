@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIV_02#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 229,
+ "term": "transporteur TranspG(a, h)",
+ "move": "Turn the existence of a transformation satisfying a membership constraint into the fibre of the action-evaluation map.",
+ "guiding_question": "Can I express the transformations moving an object into a target region as a smooth fibre of an evaluation map, making local choices possible?",
+ "situation": "Let S be a base scheme and G a smooth affine group scheme over S acting on its Lie algebra g by the adjoint action. Given a section a of g over S and a subalgebra h of g, one wants to understand how the group can act on a and where it can bring a into h. In a classical setting, such as a complex reductive group acting on its own Lie algebra, a regular element can be moved into a chosen Cartan subalgebra: over an algebraically closed field, the Cartan theorem guarantees that such moves exist at every point. The aim is to show that the family of all such moves over S is well behaved. It should be smooth over S, it should admit local sections over S so that a move can be chosen locally, and it should yield local versions of the conjugacy statement. What is missing is a notion P that packages these moves as one object over S with a scheme structure, so that its fibres can be compared with the fibres of the corresponding moves into subalgebras. Pointwise existence of moves on geometric fibres does not by itself give a local section over S, and compatibility with infinitesimal test schemes must be checked separately.",
+ "forbidden_terms": [
+  "transporteur",
+  "TranspG",
+  "transporter",
+  "subfunctor",
+  "transporter subscheme",
+  "transporteur TranspG(a, h)"
+ ],
+ "reference": "For a section a of g over S and a subalgebra h of g, the transporter TranspG(a, h) is the subfunctor of G whose S'-points, for S' over S, are the elements g in G(S') such that Ad(g) applied to a restricted to S' lies in the sections of h over S'. Equivalently, it is the functor of those g for which the adjoint translate of a lies in h after base change to S'.",
+ "examples": [
+  "G = GL_2 over a field k, a = diag(1,2), h = diagonal matrices: the identity matrix satisfies the condition.",
+  "Same G, a and h: diag(2,3) satisfies it, since conjugating by a diagonal matrix keeps a diagonal.",
+  "Same G, a and h: the permutation matrix [[0,1],[1,0]] satisfies it, since it swaps the two eigenlines of a.",
+  "G = GL_2 over k, a = 0, h any subalgebra: every element of G satisfies the condition."
+ ],
+ "nonexamples": [
+  "G = GL_2 over k, a = diag(1,2), h = diagonal matrices, g = [[1,1],[0,1]]: Ad(g)a is not diagonal.",
+  "Same data over k[eps], g = 1 + eps*X with X = [[0,1],[0,0]]: g reduces to the identity mod eps, but Ad(g)a = a + eps[X,a] is not in h over k[eps].",
+  "Same data, g = [[1,0],[1,1]]: Ad(g)a is not diagonal, so g fails the condition."
+ ],
+ "old_notion": "The fibrewise set of group elements moving a into h over each geometric point, with no scheme structure and no local sections over the base.",
+ "leak": []
+}

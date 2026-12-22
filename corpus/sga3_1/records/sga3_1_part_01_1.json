@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_part_01#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_part",
+ "page": 7,
+ "term": "préschéma X sur S identifié au foncteur qu'il représente",
+ "move": "Replace an object by its compatible responses to all test objects.",
+ "guiding_question": "Can an object be studied by how it responds to all possible probes?",
+ "situation": "Consider the affine object Spec A over a base S. Test objects T over S can be probed by maps from T into it, and the collection of such maps encodes the families of solutions to the defining equations of Spec A. The aim is a foundation for group objects and geometric language that applies to any assignment sending each test object T to a set of structured maps, including assignments such as quotients whose geometric nature is not yet known. Such assignments may be meaningful and studied before anyone knows whether they come from a geometric object. The problem is to find a notion P that makes an arbitrary assignment of this kind, defined on all test objects over S, into something on which geometric language can act directly, so that one can study the object through its responses to every probe. What is missing is a precise rule saying when a set-valued assignment on test objects should count as a geometric object over S, and how that rule relates to the locally ringed spaces already in use.",
+ "forbidden_terms": [
+  "préschéma",
+  "prescheme",
+  "foncteur",
+  "functor",
+  "représente",
+  "represents",
+  "représentable",
+  "representable"
+ ],
+ "reference": "For a base S, a prescheme X over S is identified with the functor from the opposite of the category of S-schemes to sets that it represents, sending each S-scheme T to Hom_S(T, X). By Yoneda's lemma, X is recovered from this functor, and geometric language is then applied to the functor itself, whether or not it is representable.",
+ "examples": [
+  "Spec A over S, identified with T ↦ Hom_S(T, Spec A) for an S-algebra A.",
+  "The affine line A^1_S, identified with T ↦ Γ(T, O_T).",
+  "The multiplicative group G_m over S, identified with T ↦ Γ(T, O_T)^×.",
+  "A finite étale S-scheme Spec B, identified with T ↦ Hom_S(T, Spec B)."
+ ],
+ "nonexamples": [
+  "The assignment T ↦ π0(T) of connected components, which is not compatible with gluing of test objects and is not identified with any prescheme.",
+  "The quotient of A^1_S by an irrational translation action of Z, which has no geometric object matching its values on all test objects."
+ ],
+ "old_notion": "A prescheme regarded only as a locally ringed space, with no assignment on test objects attached to it.",
+ "leak": []
+}

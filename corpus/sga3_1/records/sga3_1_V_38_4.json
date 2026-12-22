@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_38#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 559,
+ "term": "D(T)",
+ "move": "Apply a dual representability construction to the coordinate object.",
+ "guiding_question": "How can the coordinate object of an infinite object define a completed dual?",
+ "situation": "Consider commutative affine group schemes T over a base field k, and the classical picture of Cartier duality. For a finite commutative affine group T, the Cartier dual is obtained from the coordinate Hopf algebra of T by taking its dual, which is again a Hopf algebra and hence again an affine group. This gives a well-understood, reversible duality between finite objects. The goal is to extend this picture to an infinite affine group T, whose coordinate algebra O(T) may be infinite-dimensional. Its naive dual has no evident structure that would let it play the role of a dual group, because the usual pairing is not compatible with the algebra structure on the dual. One must produce a notion P attached to T that carries the dual data, is itself a commutative group object in a suitable category, and is inverse to the original construction under the duality. At present the coordinate object is a coalgebra in groups, and a functor from such coalgebras to the target category is available. What is missing is a precise way to equip the dual of an infinite coalgebra with the extra structure that makes notion P well defined, functorial, and inverse to the passage back from P to T.",
+ "forbidden_terms": [
+  "D(T)",
+  "groupe formel",
+  "topologiquement plat",
+  "formal group",
+  "Spf",
+  "formal spectrum"
+ ],
+ "reference": "For a commutative affine flat k-group scheme T with coordinate algebra O(T), D(T) is the topologically flat commutative formal k-group Spf*(A), where A = O(T)* is the linear dual of O(T) equipped with its natural linear topology. Its underlying formal spectrum is the formal spectrum of the topological algebra A, and it carries the group structure induced by the Hopf algebra structure of O(T).",
+ "examples": [
+  "The constant finite group Z/pZ over F_p, whose coordinate algebra is finite-dimensional and whose dual is finite.",
+  "The group scheme mu_p over F_p, a finite flat group whose coordinate algebra has a finite linear dual.",
+  "The additive group G_a over Q, whose coordinate algebra Q[x] is infinite-dimensional and whose dual carries a completed linear topology.",
+  "The multiplicative group G_m over a field k, whose coordinate algebra k[t, t^-1] has an infinite-dimensional dual with the natural topology."
+ ],
+ "nonexamples": [
+  "An elliptic curve over k, which is a commutative group but not affine.",
+  "The formal group Spf k[[t]] with its additive law, which is formal rather than an affine group scheme."
+ ],
+ "old_notion": "The Cartier dual, defined only for finite commutative affine group schemes.",
+ "leak": []
+}

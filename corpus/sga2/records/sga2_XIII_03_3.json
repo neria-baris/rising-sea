@@ -1,0 +1,34 @@
+{
+ "id": "sga2_XIII_03#3",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XIII",
+ "page": 160,
+ "term": "anneau strictement local de X en x′",
+ "move": "After refining the notion of neighbourhood, redefine the local object as the universal germ for the new neighbourhoods and reread every pointwise property on it.",
+ "guiding_question": "If I change which maps count as local, what is the new germ at a point, and which of my pointwise hypotheses should be imposed on that germ instead?",
+ "situation": "Let X be a scheme of finite type over a field k, and let x be a point of X with residue field k(x). Local questions about X at x, such as whether the local fundamental group, the local Picard group, or the factoriality of the local algebra behave as expected, are currently answered using the Zariski local algebra of X at x. Such algebras are very coarse: finite étale covers of a punctured neighbourhood, and the monodromy they carry, become invisible once one passes to the Zariski germ, so statements proved there cannot detect the topology that étale cohomology sees. The completion at x does retain this topology, but it lives far from X, it forgets the algebra of neighbouring points, and it is hard to move from x to a nearby point lying over x. One wants a local object attached to a geometric point x' above x that is still an algebra over X, carries the local étale information, and can be compared with the completion. Open: a notion P that would give such a germ, so that the pointwise hypotheses on X at x could be restated as hypotheses on this germ, and the conjectures can be posed and tested for it.",
+ "forbidden_terms": [
+  "strictly local ring",
+  "strictly local",
+  "strict localization",
+  "strict henselization",
+  "anneau strictement local",
+  "strictement local",
+  "clôture strictement locale"
+ ],
+ "reference": "For a point x' of X lying over x, with residue field k' separably closed over k = k(x), the strictly local ring of X at x' is the strict henselization of the Zariski local ring O_{X,x} relative to the residue extension k'/k. Equivalently, it is the henselian local ring obtained from O_{X,x} by adjoining separable algebraic elements until the residue field becomes k', and it is the stalk at x' of the structure sheaf for the étale topology.",
+ "examples": [
+  "The henselization of C[t] at (t): its residue field is already C, so it is strictly henselian and equals its own strict henselization.",
+  "The henselization of R[x] at (x^2+1): its residue field is C, which is separably closed, so no further extension is needed.",
+  "The strict henselization of Z_(p) at (p): its residue field is the algebraic closure of F_p, so it is strictly henselian and dominates Z_(p).",
+  "The strict henselization of Q[t] at (t), with residue field the algebraic closure of Q: the algebraic germs of the affine line at the origin."
+ ],
+ "nonexamples": [
+  "Z_(p), the Zariski local ring at p: its residue field F_p is not separably closed.",
+  "The p-adic integers Z_p: complete and henselian, but its residue field F_p is not separably closed.",
+  "The henselization of Z_(p) at p: henselian, but its residue field is still F_p, so it is not strictly henselian."
+ ],
+ "old_notion": "The Zariski local ring O_{X,x} and its completion at x, which the strictly local ring replaces for étale purposes.",
+ "leak": []
+}

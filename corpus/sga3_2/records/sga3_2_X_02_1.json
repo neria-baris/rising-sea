@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_X_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 74,
+ "term": "anneau hensélien",
+ "move": "Axiomatize the decomposition property needed to lift local data.",
+ "guiding_question": "Which local decomposition condition guarantees data can be recovered from a closed fiber?",
+ "situation": "Consider commutative local rings A with maximal ideal m and residue field k = A/m. The goal is to transfer the classification of finite multiplicative-type group schemes from the base A to its closed fiber over k. Given a finite A-algebra B, one wants to recover the structure of B from its reduction B/mB, and to lift finite étale covers of Spec k to covers of Spec A. For a general local ring this fails. Finite A-algebras need not decompose into pieces that each sit over a single point, so the closed fiber may carry too little information, and lifting decompositions cannot be guaranteed. A complete noetherian local ring has notion P, and the model case is the ring of formal power series over a field, where the relevant finite algebras behave well. What is missing is a condition on A, stated purely in terms of its finite algebras, that guarantees this good behavior and hence the lifting and recovery statements. One asks which structural property of finite A-algebras is equivalent to notion P, so that the closed-fiber argument applies. Concretely, one must identify a property that rules out the failure described above, and show that a ring with this property satisfies the equivalence used in the payoff lemma. Without such a characterization, the transfer argument over a general local base has no hypothesis to rely on.",
+ "forbidden_terms": [
+  "anneau hensélien",
+  "henselian ring",
+  "hensélien",
+  "henselian",
+  "Hensel's lemma",
+  "henselization"
+ ],
+ "reference": "A local ring A is henselian if every finite A-algebra B is a finite product of finite A-algebras B_i, each of which is local. Equivalently, every finite A-algebra decomposes as a product of local rings, each finite over A. This is the condition attributed to Nagata in the source.",
+ "examples": [
+  "A field k, since every finite k-algebra is a finite product of local Artinian k-algebras.",
+  "The ring of formal power series k[[t]] over a field k, which is complete noetherian local.",
+  "The ring of integers Z_p of the p-adic numbers, which is complete noetherian local.",
+  "The convergent power series ring over a complete valued field, which is local and satisfies the condition without being complete."
+ ],
+ "nonexamples": [
+  "The localization Z_(p) of the integers at a prime p, which is local but not henselian.",
+  "The localization k[t]_(t) of the polynomial ring at the prime (t), which is local but not henselian."
+ ],
+ "old_notion": "Complete local rings, which are henselian but the converse fails.",
+ "leak": []
+}

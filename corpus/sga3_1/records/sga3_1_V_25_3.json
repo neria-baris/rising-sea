@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_25#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 456,
+ "term": "S-dérivation",
+ "move": "Select first-order operations compatible with multiplication by a product rule.",
+ "guiding_question": "Which first-order changes respect the original operations?",
+ "situation": "Let X be a scheme over a base S, and let w: Z → X be an S-morphism. Pulling functions back along w gives a map of structure sheaves from X to Z, so one can compare how functions on X behave near the image of Z. A familiar model is the tangent space at a point: a tangent vector acts on functions in a first-order way, and it can be encoded by a map out of the dual numbers. The goal is to describe the first-order variations of the morphism w itself using only the algebra of functions. For each local function on X, we want an assignment valued in functions on Z that records its infinitesimal change. Naive candidates fail. Differential operators of order at most one include multiplication operators, which do not isolate tangent directions. Additive maps that are merely linear over the base capture too much. What is missing is a notion P: a class of such assignments that is governed by how functions multiply, so that the admissible first-order changes can be classified and identified with lifts of w to a thickening.",
+ "forbidden_terms": [
+  "S-dérivation",
+  "S-derivation",
+  "dérivation",
+  "derivation",
+  "Leibniz rule",
+  "Leibniz"
+ ],
+ "reference": "A morphism d: O_X → w_*O_Z of sheaves of abelian groups that is linear over p^{-1}(O_S), where p: X → S is the structure morphism. For every open U of X and all sections f, g of O_X over U, it satisfies d(fg) = w♮(f)·d(g) + w♮(g)·d(f), where w♮: O_X → w_*O_Z is the map of structure sheaves induced by w.",
+ "examples": [
+  "X = Spec k[x], w = identity, d(f) = df/dx: the ordinary vector field ∂/∂x on the affine line.",
+  "Z = Spec k[ε]/(ε²) mapped to X = Spec k[x] by x ↦ ε, with d(f) = f'(0)·ε: a tangent direction at the origin, recorded in the dual numbers.",
+  "X = Spec k[x, y], w = identity, d(f) = ∂f/∂x: a vector field on the plane, which is linear over k[x, y] only after restriction to the appropriate module.",
+  "Z = Spec k, mapped to X = Spec k[x] at the origin, with d(f) = f'(0) into k: the pointwise derivative at the origin."
+ ],
+ "nonexamples": [
+  "d(f) = g·f for a fixed nonzero function g on X: d(1) = g must be zero, but here d(1) = g ≠ 0.",
+  "d(f) = f(0) (evaluation at the origin): d(1) = 1, which contradicts the requirement that d(1) = 0.",
+  "d(f) = f''(0)·ε on k[x] → k[ε]: the second-order term fails the product rule, since the cross term 2f'(0)g'(0) is missing."
+ ],
+ "old_notion": "Differential operators of order at most one from O_X to O_Z, which include multiplication operators and so do not isolate first-order changes of the morphism.",
+ "leak": []
+}

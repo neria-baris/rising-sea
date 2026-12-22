@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_04#10",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 90,
+ "term": "isotrivial",
+ "move": "Strengthen local triviality by requiring a finite covering.",
+ "guiding_question": "When can infinite local data be controlled by a finite covering?",
+ "situation": "Over a base scheme S, one studies principal bundles under a finite group G, the torsors that encode Galois covers of S. When the local data of such a torsor come from finite covers, its classification is governed by the usual fundamental group of the base, and everything is controlled at finite stages. The difficulty appears for torsors whose structure is governed by an infinite system of covers. A model case is a finite separable field extension of a field K that carries the local data of a maximal torus. Such an extension is a finite covering, but a covering that resolves an infinite torsor need not be finite, so its monodromy can exceed what finite-cover theory detects. The goal is to identify a notion P, a condition on a principal Galois bundle over S, that guarantees its infinite data can be controlled by a single finite covering. If P holds, the classification would collapse to finite stages and its limit would recover the classical fundamental group. What is missing is a criterion, stated in terms of covers of S, that forces this control. Without it, no finite stage exists to compute with.",
+ "forbidden_terms": [
+  "isotrivial",
+  "isotriviality",
+  "isotrivially",
+  "isotrivial bundle",
+  "déployé",
+  "finite étale surjection"
+ ],
+ "reference": "A principal Galois bundle P over S is isotrivial if there exists a finite étale surjective morphism S' → S such that the pullback of P to S' is trivial. Equivalently, P is split by a finite étale surjective cover of S.",
+ "examples": [
+  "The trivial bundle S × G over any base S, which is already trivial after pullback along the identity of S.",
+  "A finite Galois étale cover T → S with group G, viewed as a torsor, which becomes trivial after pullback along T → S itself.",
+  "A torsor under a finite constant group scheme over a connected base, pulled back to a finite étale cover of S on which it is trivial.",
+  "A Galois torsor over a field K attached to a finite Galois extension L/K with group G, trivial after base change to L."
+ ],
+ "nonexamples": [
+  "A Ẑ-torsor over a finite field F_q, whose trivializing covers are all infinite pro-étale towers, so no finite étale surjection trivializes it.",
+  "A Z_p-torsor over a field whose associated Z_p-extension is infinite, with no finite extension resolving it.",
+  "A torsor whose local monodromy group is infinite and profinite, so that every finite étale cover of the base leaves a nontrivial residual class."
+ ],
+ "old_notion": "Finite Galois torsors: torsors under a finite group whose monodromy is already captured by a finite cover, a stronger notion with data finite by construction.",
+ "leak": []
+}

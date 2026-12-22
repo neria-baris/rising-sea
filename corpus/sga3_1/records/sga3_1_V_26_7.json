@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_26#7",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 470,
+ "term": "coalgèbre en groupes",
+ "move": "Place a familiar algebraic structure inside a category with suitable products.",
+ "guiding_question": "Can a familiar structure be defined internally in a different category?",
+ "situation": "Over a base scheme S, finite locally free commutative objects can be studied through duality, which exchanges an object with its dual coalgebra. For a finite locally free commutative group scheme G, the dual of its ring of functions carries a multiplication, a unit and an inverse. The aim is to recover group functors and a Cartier-type duality using only coalgebraic data, taking the coalgebra as the primitive object. The obstacle is that a coalgebra alone supplies no internal multiplication or inverse, so the usual group diagrams cannot be written inside the category of coalgebras. One must identify a notion P, expressed as structure on a coalgebra that is internal to a suitable category of coalgebras and makes the group diagrams meaningful there, so that a Spec-type functor sends such objects to group functors. Can a familiar structure be defined internally in a different category?",
+ "forbidden_terms": [
+  "coalgèbre en groupes",
+  "coalgebra group",
+  "group coalgebra",
+  "group object",
+  "groupe de la catégorie des",
+  "cogroup"
+ ],
+ "reference": "An O_S-coalgebra group is an O_S-coalgebra (U, Δ_U) together with morphisms of O_S-coalgebras m_U: U ⊗ U → U, η_U: O_S → U and c_U: U → U, such that m_U is compatible with the coalgebra structures and the group axioms (associativity, unit and inverse) hold in the category of O_S-coalgebras. Thus the group data are internal to that category, and the coalgebra maps are required to be compatible with its tensor product.",
+ "examples": [
+  "The dual coalgebra O(G)^∨ of a finite locally free commutative group scheme G over S, with its induced multiplication, unit and inverse.",
+  "The dual coalgebra of O(μ_n) over S, for the multiplicative group scheme μ_n of n-th roots of unity.",
+  "The dual coalgebra of O(Z/nZ) over S, for the constant finite group scheme Z/nZ.",
+  "The O_S-coalgebra O_S ⊕ O_S with its standard group structure coming from the additive group of a finite free module."
+ ],
+ "nonexamples": [
+  "A coalgebra with a bilinear multiplication whose comultiplication is not a morphism of coalgebras, so m_U is not compatible with the coalgebra structures.",
+  "A finite locally free O_S-module equipped with a group law but no coalgebra structure, so no comultiplication Δ_U is available.",
+  "A coalgebra whose unit η_U and inverse c_U exist as module maps but fail the coalgebra-morphism requirement."
+ ],
+ "old_notion": "Dual coalgebras of finite locally free commutative group schemes, which carry group structure only after dualizing rather than as internal objects of a coalgebra category.",
+ "leak": []
+}

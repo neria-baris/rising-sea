@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_09#5",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 71,
+ "term": "suite spectrale du foncteur T relative à un objet filtré A",
+ "move": "Choose an auxiliary model that respects the given filtration, prove the choice immaterial, and read the whole from its layers.",
+ "guiding_question": "If my object is assembled from simpler layers, what systematic accounting recovers its invariant from theirs, including how the layers interfere?",
+ "situation": "Let X be a scheme over a base ring, and let A be an object of an abelian category assembled from simpler layers: a decreasing chain of subobjects, starting at A and ending at zero, whose successive quotients are the simpler pieces. A model case is a sheaf F on a thickened scheme, where the powers of an ideal I give a chain F ⊃ IF ⊃ I²F ⊃ ... ⊃ 0 whose layers I^pF/I^{p+1}F live on the special fibre. Let T be an additive functor, such as global sections. The aim is to recover the derived invariants R^nT(A) from the derived invariants of the layers, functorially in A, while keeping track of how the layers interfere. Iterating long exact sequences handles only two steps and loses the bookkeeping. An arbitrary resolution of A ignores the chain, and T need not be exact on the complexes that arise. What is missing is a notion P: an auxiliary construction, depending on A together with its chain, whose first stage is built from the layers and whose limit is the invariant of A. Establishing P would give module actions and the finiteness needed for the main theorem.",
+ "forbidden_terms": [
+  "spectral sequence",
+  "suite spectrale",
+  "filtered object",
+  "objet filtré",
+  "filtered complex",
+  "filtration",
+  "E(A)"
+ ],
+ "reference": "Given an additive functor T and an object A with a finite decreasing chain of subobjects, the spectral sequence E(A) of T relative to A is the spectral sequence of the filtered complex T(X'), where X' is an injective resolution of A adapted to the chain. Its E_1 terms are the derived functors of T applied to the successive graded pieces of A, and its abutment is the filtered object R^nT(A).",
+ "examples": [
+  "T = Γ(X, -) on a coherent sheaf F with a nilpotent ideal I, using the chain I^pF: E_1 is H^q(X, I^pF/I^{p+1}F).",
+  "T = Hom_R(M, -) on an R-module A with a finite chain of submodules: E_1 is built from Ext groups over the quotient layers.",
+  "A two-step chain 0 ⊂ A' ⊂ A: the construction reduces to the long exact sequence of the short exact sequence 0 → A' → A → A/A' → 0.",
+  "T = identity functor on an object A with any finite chain: the construction is concentrated in degree zero and recovers A."
+ ],
+ "nonexamples": [
+  "An object A with no chain of subobjects: there are no layers from which a relative construction could be built.",
+  "The groups R^nT(A) alone, with no record of the layers they were assembled from.",
+  "T applied termwise to an arbitrary resolution of A chosen without regard to the chain: the result depends on the choice and is not functorial in A."
+ ],
+ "old_notion": "Iterated long exact sequences for a finite chain of short exact sequences.",
+ "leak": []
+}

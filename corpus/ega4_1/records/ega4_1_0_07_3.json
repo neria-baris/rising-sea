@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_07#3",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~2",
+ "page": 53,
+ "term": "A-équivalence de A-extensions",
+ "move": "Identify two solutions when they are isomorphic by a map that restricts to the identity on the fixed data.",
+ "guiding_question": "Which parts of a solution are prescribed data that an identification must fix, and which parts are free to move?",
+ "situation": "We study rings E that sit in a short sequence with a fixed ring B and a fixed ideal L, where L is embedded in E and E maps onto B with kernel L. A single pair (B, L) admits a large collection of such rings, so the collection is not a set, and the constructions that combine two of them, such as fibre products and pushouts, are determined only up to some choice. In the classical case of groups and modules, there is a well-understood way to compare two solutions of the same extension problem, and it is the natural model for what is needed here. The goal is to build, from all such rings over (B, L), a set T(L) of classes that is functorial in L and carries a group law obtained from fibre products. To do this we need to decide which pairs of such rings should count as representing the same answer. The task is to find a notion P on pairs of these rings that is coarse enough for the fibre-product construction to descend to classes, yet fine enough that the embedding of L and the map to B are not forgotten. One must show that P is preserved when factors are replaced, and then deduce the product formula for T. The right comparison that has this property is not yet known.",
+ "forbidden_terms": [
+  "A-équivalence",
+  "A-equivalence",
+  "A-équivalentes",
+  "A-equivalent",
+  "équivalence",
+  "equivalence",
+  "equivalent",
+  "isomorphism"
+ ],
+ "reference": "Two ring extensions E and E' of B by L are declared A-equivalent when there exists an isomorphism of A-algebras u: E -> E' with u∘i = i' on L, where i and i' are the inclusions of L, and p'∘u = p, where p and p' are the maps from E and E' to B. Thus u must commute with the inclusions of L and with the maps to B.",
+ "examples": [
+  "k[ε]/(ε²) with B = k and L = kε, compared with itself via the identity map.",
+  "The trivial square-zero extension B ⊕ L with its standard inclusion and projection, compared with itself.",
+  "Z[ε]/(ε²) with B = Z and L = Zε, compared with the same ring whose inclusion of L is multiplied by -1, via the ring automorphism ε ↦ -ε.",
+  "Z[ε]/(ε²) with B = Z and L = Zε, compared with itself via the identity map."
+ ],
+ "nonexamples": [
+  "Z[ε]/(ε²) with B = Z and L = Zε, versus the same ring with projection a + bε ↦ -a: no ring isomorphism can respect both maps, because the sign on B cannot be undone.",
+  "Z × Z with L = Z × 0 and projection to the second factor, versus Z[ε]/(ε²) with the same B and L: the middle rings are not isomorphic, since Z × Z has nontrivial idempotents and Z[ε]/(ε²) does not."
+ ],
+ "old_notion": "Isomorphism of group or module extensions in the sense of Baer and Yoneda, which is the same kind of comparison but for groups and modules rather than A-algebras.",
+ "leak": []
+}

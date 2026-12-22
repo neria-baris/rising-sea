@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_IV_02#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 203,
+ "term": "relation d'équivalence effective",
+ "move": "Test whether a relation is exactly the kernel relation of its quotient.",
+ "guiding_question": "Does the constructed quotient impose exactly the intended identifications?",
+ "situation": "Let C be a category with finite limits, and let X be an object of C carrying an internal relation R, a subobject of X × X. The model case is the category of sets: a partition of a set into classes is exactly the set of pairs of points lying in a common class, and it can be read off from the map that sends each point to its class. The target is to decide when such an internal relation R on X can be read off from some morphism out of X, so that the identifications forced by that morphism match R. The natural test compares R with the pairs of points that a morphism identifies and asks whether these agree. What is missing is a notion P describing when a relation coincides with the pairs identified by some morphism of this kind. Without P, the existence of a morphism that seems to force the intended identifications cannot be confirmed. One can only show that it identifies at least the pairs in R, possibly more.",
+ "forbidden_terms": [
+  "effective equivalence relation",
+  "relation d'équivalence effective",
+  "effective relation",
+  "effective",
+  "kernel pair",
+  "fibre product",
+  "representable",
+  "relation d’équivalence"
+ ],
+ "reference": "An internal equivalence relation R in an object X of C is effective if (i) R is representable, i.e. it is an equivalence relation in C; (ii) the quotient Y = X/R exists in C, with quotient map p: X → Y; and (iii) R equals the fibre product X ×_Y X along p, i.e. R is the kernel pair of p.",
+ "examples": [
+  "Sets: a partition of a set X into classes, with the map sending each point to its class; the relation is exactly the pairs in a common class.",
+  "Groups: a normal subgroup N of G, with g ~ h iff g⁻¹h ∈ N and quotient G → G/N.",
+  "Abelian groups: a subgroup H of A, with a ~ b iff a − b ∈ H and quotient A → A/H.",
+  "Topological spaces: the closed unit interval [0,1] with only the two endpoints identified, whose quotient map to the circle has kernel pair equal to the relation."
+ ],
+ "nonexamples": [
+  "Topological spaces: R with x ~ y iff x − y is rational; the quotient is indiscrete, so the kernel pair is all of R × R, which is strictly larger than the relation.",
+  "Hausdorff spaces: the same rational-translation relation on R; no Hausdorff quotient exists, so the quotient condition fails."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXIII_01#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIII",
+ "page": 180,
+ "term": "wα",
+ "move": "Lift an abstract reflection by evaluating a canonical construction at chosen generators.",
+ "guiding_question": "How can selected elementary generators lift an abstract symmetry to an explicit element?",
+ "situation": "Consider a split reductive group scheme G over a commutative ring, with a split maximal torus T and, for each root, a root subgroup parametrized by the additive group. In SL₂, the standard anti-diagonal matrix represents the nontrivial reflection of the diagonal torus. The aim is to describe the normalizer of T, and maps out of it, using explicit generators. For each simple root, one wants a specific element of G, built from the elementary unipotent generators, that realizes the corresponding simple symmetry and controls how it acts on the parametrized root subgroups. Such elements should satisfy relations forced by the Weyl group, so that statements about the normalizer can be verified on them. At present one has the torus action and the elementary generators, but no canonical way to fix, for each simple root, a notion P that determines a representative of the corresponding symmetry as an explicit product of elementary generators.",
+ "forbidden_terms": [
+  "wα",
+  "w_α",
+  "Tits element",
+  "Tits lift",
+  "simple lift",
+  "inverting element"
+ ],
+ "reference": "For a simple root α, let w_α be the element p_α(1) p_{−α}(−1) p_α(1) of G, where p_β(x) denotes the elementary unipotent element of the root subgroup for β with parameter x. It equals p_{−α}(−1) p_α(1) p_{−α}(−1), and conjugation by it satisfies Int(w_α) p_α(x) = p_{−α}(−x) for all x.",
+ "examples": [
+  "In SL₂ with p_α(x) = [[1,x],[0,1]] and p_{−α}(x) = [[1,0],[x,1]], the element w_α equals [[0,1],[−1,0]].",
+  "In SL₂, the element w_α with parameter u = −1 (that is, p_α(−1) p_{−α}(1) p_α(−1)) equals [[0,−1],[1,0]], the inverse of the standard one.",
+  "In SL₃, for a simple root α₁ with its elementary generators, the analogous product of three elementary unipotent elements in the rank-one subgroup for α₁ satisfies the defining sign relation.",
+  "In SL₂ over a field, the square of the standard anti-diagonal matrix equals −I, consistent with w_α² being central."
+ ],
+ "nonexamples": [
+  "The identity matrix in SL₂: it conjugates p_α(x) to itself, not to p_{−α}(−x).",
+  "The matrix [[0,1],[1,0]] in GL₂: it conjugates p_α(x) to p_{−α}(x), so the sign is wrong, and it has determinant −1, so it is not in SL₂.",
+  "The central element −I in SL₂: its conjugation action on root subgroups is trivial, so it does not send the root subgroup of α to that of −α."
+ ],
+ "old_notion": "",
+ "leak": []
+}

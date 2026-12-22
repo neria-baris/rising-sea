@@ -1,0 +1,33 @@
+{
+ "id": "ega4_1_0_15#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~3",
+ "page": 116,
+ "term": "A-dérivation de B dans L",
+ "move": "Define the linear object as the difference between two solutions of the same infinitesimal extension problem.",
+ "guiding_question": "When a problem has more than one solution, what structure does the difference of two solutions have, and does it form a group acting simply transitively on all of them?",
+ "situation": "Let A be a base ring, B an A-ring, and L a B-bimodule on which A acts compatibly with both sides. Given a lifting problem through a square-zero surjection, one knows that solutions exist under smoothness hypotheses, but existence alone does not say how many solutions there are. The model case is the first-order behavior of functions at a point, where a map from a polynomial ring to a module records local infinitesimal data, and the same question appears for noncommutative rings in cohomology with bimodule coefficients. What one is trying to build is an object attached to two solutions of the same problem that measures their discrepancy, and that, once a base solution is fixed, parametrizes all solutions. It is not yet clear which algebraic identity such discrepancies should satisfy with respect to products, nor which linearity conditions over A they must respect. Without these, the set of discrepancies does not form a group acting simply transitively on the solution set. Establish a notion P that captures this discrepancy.",
+ "forbidden_terms": [
+  "derivation",
+  "dérivation",
+  "A-derivation",
+  "A-dérivation",
+  "Leibniz rule",
+  "derivative"
+ ],
+ "reference": "Let A be a ring, B an A-ring, and L a B-bimodule on which A acts compatibly. An A-derivation D: B → L is an A-bimodule homomorphism, meaning it is additive and satisfies a·D(b)·a' = D(a b a') for a, a' in A and b in B. It also satisfies the Leibniz rule D(fg) = f·D(g) + D(f)·g for all f, g in B.",
+ "examples": [
+  "B = k[x], L = k[x], A = k, and D(f) = df/dx (ordinary differentiation of polynomials).",
+  "B = k[x], L = k with f acting by evaluation at 0, and D(f) = f'(0).",
+  "B any noncommutative ring over A = Z, L = B, and D(b) = ab − ba for a fixed a in B (an inner one).",
+  "B = k[x, y], L = k[x, y] with the action of A = k, and D(f) = ∂f/∂x (a partial derivative, which is A-linear)."
+ ],
+ "nonexamples": [
+  "B commutative, L = B, and D(b) = c·b for a fixed nonzero c in B: this fails the Leibniz rule, since D(fg) = cfg while f·D(g) + D(f)·g = 2cfg.",
+  "B = k[x], L = k with f acting by evaluation at 0, and D(f) = f(0): this is a ring homomorphism, and it fails the Leibniz rule because D(fg) = f(0)g(0) but f·D(g) + D(f)·g = 2f(0)g(0).",
+  "B commutative, L = B, and D(b) = b²: this is not additive, so it cannot satisfy the required identities."
+ ],
+ "old_notion": "A derivation of a commutative k-algebra into a module over it, with A a field and B commutative, without bimodule coefficients or the A-linearity conditions.",
+ "leak": []
+}

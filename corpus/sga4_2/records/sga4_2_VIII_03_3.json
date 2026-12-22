@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VIII_03#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 236,
+ "term": "descente effective (morphisme de descente effective pour ℱ)",
+ "move": "Require the pullback functor to be an equivalence with sheaves carrying descent data.",
+ "guiding_question": "Which condition lets compatible partial data be reconstructed globally?",
+ "situation": "Let f: X' → X be a morphism of schemes, and let ℱ assign to each scheme a category of étale sheaves that is compatible with base change. Suppose we are given an object on X' together with isomorphisms relative to f, satisfying a compatibility condition on the fiber product X' ×_X X'. We want to know when such data come from an object on X. The model case is a covering by open subsets: a sheaf on the disjoint union, with gluing isomorphisms agreeing on overlaps, is always the restriction of a sheaf on the base, and this sheaf is unique up to unique isomorphism. For a general f, the functor from objects on X to such compatible data is fully faithful, so uniqueness is settled. Existence is not. The natural strategy is to build a candidate object on X from the two restriction maps and then check that its pullback recovers the given data. This check succeeds only when f has some property P relative to ℱ. Our goal is to identify a notion P that guarantees the construction works for ℱ.",
+ "forbidden_terms": [
+  "effective descent",
+  "descente effective",
+  "effective descent morphism",
+  "descent datum",
+  "descent data",
+  "descent"
+ ],
+ "reference": "A morphism f: X' → X is an effective descent morphism for ℱ if the pullback functor f* induces an equivalence between ℱ(X) and the category of objects of ℱ(X') equipped with descent data relative to f. Descent data are isomorphisms over X' ×_X X' satisfying the cocycle condition. Thus every such compatible datum is isomorphic to the pullback of a unique object on X.",
+ "examples": [
+  "A Zariski covering X' = ⊔ U_i → X by open subsets, for sheaves on the base.",
+  "A faithfully flat morphism Spec B → Spec A of finite presentation, for quasi-coherent sheaves.",
+  "A finite étale surjective morphism of schemes, for quasi-coherent sheaves.",
+  "A surjective morphism of schemes that is proper and flat, for quasi-coherent sheaves."
+ ],
+ "nonexamples": [
+  "A non-surjective open immersion U → X, for quasi-coherent sheaves: objects on U need not extend.",
+  "The closed immersion of a point into the affine line: the pullback is not essentially surjective onto the relevant descent data.",
+  "The inclusion of the generic point Spec k(t) → Spec k[t]: it is not flat-plus-surjective in the required sense."
+ ],
+ "old_notion": "Full faithfulness of f* alone, which gives uniqueness of descended objects but not their existence.",
+ "leak": []
+}

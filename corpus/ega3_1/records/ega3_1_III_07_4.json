@@ -1,0 +1,32 @@
+{
+ "id": "ega3_1_III_07#4",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_III~2",
+ "page": 128,
+ "term": "fibre géométriquement connexe",
+ "move": "Require a property to persist under every extension of scalars, and obtain it for free by showing that the hypotheses of the theorem persist.",
+ "guiding_question": "Would my property still hold if I enlarged the coefficients or changed the context, and if not, should the definition demand that it does?",
+ "situation": "Let f: X → Y be a morphism of schemes and let y be a point of Y, so the fibre over y is a scheme over the residue field k(y). A theorem gives strong information about such fibres under suitable hypotheses on f, and the aim is to strengthen it. The difficulty is that the conclusion depends on the field over which the fibre is viewed. Take the scheme Spec R[x]/(x^2+1) over R: it is a single point over R, yet after passing to a larger field it splits into two points. So the number of pieces is not yet an intrinsic feature of the fibre. The hypotheses of the theorem are stable under changes of the base field, but the conclusion is stated only over k(y). We want a notion P of fibres that holds under the hypotheses of the theorem, that survives every extension of k(y), and that makes the number of pieces independent of the field used to look at the fibre. We also want that number to equal a sum of separable degrees of residue fields of the points in the preimage. What is missing is a notion P with these properties, together with a proof that the hypotheses imply it.",
+ "forbidden_terms": [
+  "geometrically connected",
+  "géométriquement connexe",
+  "geometric connectedness",
+  "geometrically",
+  "base change",
+  "algebraic closure"
+ ],
+ "reference": "Let f: X → Y be a morphism of schemes and y ∈ Y a point. The fibre f^{-1}(y) is geometrically connected if, for every field extension k of the residue field k(y), the base change f^{-1}(y) ×_{k(y)} Spec(k) is connected.",
+ "examples": [
+  "Spec k(t) over k, the field of rational functions in one variable over k, viewed as a k-scheme.",
+  "The affine line A^1_k = Spec k[x] over a field k.",
+  "The projective line P^1_k over a field k.",
+  "Spec K over K for any field K, a single point."
+ ],
+ "nonexamples": [
+  "Spec C viewed as an R-scheme: it is a single point over R, but after extending to C it becomes two points.",
+  "Spec Q(√2) viewed as a Q-scheme: after extending to Q(√2) it splits into two points."
+ ],
+ "old_notion": "Ordinary connectedness of the fibre over the residue field k(y), which is not preserved under extension of the base field.",
+ "leak": []
+}

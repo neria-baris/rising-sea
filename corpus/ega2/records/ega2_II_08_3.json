@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_08#3",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~2",
+ "page": 59,
+ "term": "Proj(φ) (morphisme associé à φ)",
+ "move": "Let a transformation of the defining data induce a partially defined map, make its domain part of the output, and glue local instances after checking that both domain and map commute with restriction.",
+ "guiding_question": "When my construction is not functorial for all maps of the input data, what is the largest region on which the induced map exists, and does that region behave well under localization?",
+ "situation": "We have a family of schemes over a base Y, built from a quasi-coherent graded algebra S, and a second graded algebra S' with a homomorphism of graded algebras into S. The model case is a polynomial ring whose variables have degree one: a surjection of such rings cuts out a closed subvariety and is defined everywhere, while the inclusion k[x0,...,x_{n-1}] → k[x0,...,xn] induces projection from a point, which fails to be defined at that point. Over an affine base, the construction already yields a pair: an open subset of the variety of S together with a morphism from that open subset to the variety of S', defined through rings of fractions. What is missing is a notion P that lets this pair be defined over an arbitrary base Y, so that the local constructions can be glued across an open cover of Y and compatibly with base change. We want to show that the domain of the morphism, for each homomorphism, is an open set that behaves well under localization, and that the local morphisms agree when affine opens of the base are shrunk. Once notion P is available, closed immersions, embeddings of algebras generated in degree one, and functoriality in the module data should follow. The difficulty is that no single formula works for every homomorphism: the morphism exists only on a region determined by the map, and the task is to identify that region and check that the local definitions glue.",
+ "forbidden_terms": [
+  "Proj",
+  "Proj(φ)",
+  "projective spectrum",
+  "associated morphism",
+  "morphisme associé",
+  "G(φ)"
+ ],
+ "reference": "For a homomorphism φ: S' → S of quasi-coherent graded algebras over Y, let G(φ) be the union of the open subsets D_+(φ(f)) of Proj(S) for f homogeneous of positive degree in S'. Over each affine open V of Y, the affine morphisms given by the ring maps S'_(f) → S_(φ(f)) agree on overlaps and glue to a Y-morphism G(φ) → Proj(S') called Proj(φ). G(φ) equals Proj(S) when the local generation condition holds.",
+ "examples": [
+  "A surjection S' → S of graded algebras over Y: G(φ) = Proj(S) and Proj(φ) is a closed immersion.",
+  "The identity φ: S → S: G(φ) = Proj(S) and Proj(φ) is the identity morphism.",
+  "The inclusion k[x0,...,x_{n-1}] → k[x0,...,xn]: G(φ) is the complement of the point [0:...:0:1] and Proj(φ) is projection from that point.",
+  "Base change of a graded surjection along a morphism Y' → Y: the induced Proj(φ) over Y' is again a closed immersion."
+ ],
+ "nonexamples": [
+  "The ring map k[x,y] → k[x,y] sending x to x+y: it does not preserve degrees, so no induced morphism of Proj exists.",
+  "Spec of an arbitrary ring homomorphism: defined on its whole source, but it is a functor on ungraded rings, not on graded algebras, so it does not supply the required open domain."
+ ],
+ "old_notion": "The construction over an affine base Y only, where the domain open set and the morphism are fixed by a single affine chart of the base.",
+ "leak": []
+}

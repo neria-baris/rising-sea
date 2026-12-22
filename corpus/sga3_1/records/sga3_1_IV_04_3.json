@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_04#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 213,
+ "term": "prétopologie",
+ "move": "Generate an abstract coverage from a smaller family of concrete covers.",
+ "guiding_question": "Can a large class of local tests be generated from a manageable basis?",
+ "situation": "We are studying how to build sheaf-type theories on categories other than topological spaces. The model case is a topological space, where a collection of open subsets whose union is the whole space acts as a local test, and sheaves are defined by conditions checked against such collections. For a general category C, one wants to specify, for each object S, a stock of local tests with target S. However, listing every sieve on S that contains such a test hides the concrete geometric families used in practice, such as étale or flat families in algebraic geometry. The goal is a notion P on families that generates a manageable basis of local tests, from which the sieves needed for the theory can be recovered. Any such basis should behave well when the base is changed and when a test is refined by further tests, and the resulting sieves should be cofinal among the sieves of interest. Several candidate notions were tried, but none gives a clean generating set for sheaves on schemes. Construct such a notion P, and prove that the sieves it generates are cofinal in the sieves needed for the theory.",
+ "forbidden_terms": [
+  "prétopologie",
+  "pretopology",
+  "pretopologies",
+  "covering",
+  "covers",
+  "covering family"
+ ],
+ "reference": "A pretopology on a category C assigns to each object S a set R(S) of families of morphisms {S_i → S} with target S, called covering families. The axioms are: (P1) for any covering family {S_i → S} in R(S) and any morphism T → S, the base-changed family {S_i ×_S T → T} lies in R(T) (when the fibre products exist); (P2) if {S_i → S} lies in R(S) and each {S_ij → S_i} lies in R(S_i), then the composite family {S_ij → S} lies in R(S); (P3) every family consisting of a single isomorphism S' → S lies in R(S).",
+ "examples": [
+  "Open subsets of a topological space whose union is the whole space, in the category of topological spaces.",
+  "Finite families of étale morphisms of schemes that are jointly surjective, in the category of schemes.",
+  "Finite families of flat morphisms of finite presentation that are jointly surjective (the fppf case), in the category of schemes.",
+  "Finite jointly surjective families of maps of sets, in the category of sets."
+ ],
+ "nonexamples": [
+  "Jointly surjective families of arbitrary morphisms of schemes: surjectivity is not stable under base change in general, so (P1) fails.",
+  "Families of open immersions of schemes that are not jointly surjective: pulling back to a point outside their union gives an empty family, so stability under base change fails."
+ ],
+ "old_notion": "An explicit list of all covering sieves on each object, which is a Grothendieck topology given directly rather than by generating families.",
+ "leak": []
+}

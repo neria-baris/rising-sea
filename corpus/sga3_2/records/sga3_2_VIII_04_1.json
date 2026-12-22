@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_VIII_04#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_VIII",
+ "page": 25,
+ "term": "mG et mH (noyaux de la puissance m-ème)",
+ "move": "Cut an infinite object down to the finite pieces annihilated by an integer that also annihilates the possible error, and argue there.",
+ "guiding_question": "Is the obstruction to my statement torsion or bounded in some sense, and can I test everything on the finite layers that see it?",
+ "situation": "Let S be a valuation ring, and let G and H be commutative group schemes over S, with a monomorphism u: G → H. Over the generic fibre, G and H are well understood. Over S, the model behaviour is that of the roots of unity of orders dividing n inside the multiplicative group, a standard example. In characteristic zero, the special fibre of H is reduced, and this yields the immersion property of u by a short argument. In characteristic p, however, the special fibre H_s may carry nilpotent directions invisible to G_s, even when the underlying sets agree. Neither G nor H is finite over S, so finiteness arguments cannot be applied to them directly. The goal is to show that u is an immersion in this mixed setting. One needs a notion P, indexed by positive integers, that isolates finite layers where the discrepancy between G and H becomes visible and whose bounded order controls the error. What is missing is a way to define these layers so that the error is detected there.",
+ "forbidden_terms": [
+  "mG",
+  "mH",
+  "puissance m-ème",
+  "noyau de puissance",
+  "power morphism",
+  "m-th power",
+  "kernel of m",
+  "torsion"
+ ],
+ "reference": "For each integer m > 0, the subgroup scheme mG of G is the kernel of the endomorphism m·id_G, which is the m-th power morphism written additively as multiplication by m. Likewise mH ⊂ H is the kernel of m·id_H.",
+ "examples": [
+  "μ_n ⊂ G_m over any base: this is nG_m, the kernel of the n-th power map on G_m.",
+  "E[n] for an elliptic curve E over a field: this is nE, the kernel of multiplication by n on E.",
+  "The constant group Z/6 with m = 2: here 2G = {0, 3}, the elements killed by 2.",
+  "G_a over Q: here mG_a is the trivial group scheme for every m > 0, since multiplication by m is an isomorphism."
+ ],
+ "nonexamples": [
+  "2Z ⊂ Z: this is the image of multiplication by 2, not its kernel, which is zero.",
+  "G_m itself: this is not mG_m for any m > 0, since mG_m = μ_m is finite while G_m is not."
+ ],
+ "old_notion": "",
+ "leak": []
+}

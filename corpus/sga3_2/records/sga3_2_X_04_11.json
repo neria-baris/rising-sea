@@ -1,0 +1,31 @@
+{
+ "id": "sga3_2_X_04#11",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 92,
+ "term": "quasi-isotrivial",
+ "move": "Choose a local triviality condition suited to the available descent theory.",
+ "guiding_question": "Which local triviality condition enables a monodromy classification?",
+ "situation": "Consider twisted forms of constant schemes over a base S: schemes that become isomorphic to a fixed constant scheme after some change of base. The model example is a sheaf that is locally, for a chosen topology, an ordinary constant set. The aim is to classify such twisted forms by continuous actions of a pro-fundamental group, extending the classical correspondence that works for finite covers. The difficulty is that local constancy in a flat topology does not obviously yield a single cover of the base that splits the form, and examples over fields show that a form can be split only through a flat cover that is not étale. So the naive monodromy description fails in general. What is missing is a notion P of a form, controlled by one cover of the base, strong enough that the monodromy is well defined and the classification theorem applies under connectedness and noetherian hypotheses. Determine what notion P should be.",
+ "forbidden_terms": [
+  "quasi-isotrivial",
+  "quasi-isotriviale",
+  "quasi isotrivial",
+  "isotrivial",
+  "étale surjective",
+  "trivialised"
+ ],
+ "reference": "A twisted form X over S of a constant S-scheme is quasi-isotrivial if there exists an étale surjective morphism S' → S such that the base change X ×_S S' is isomorphic to a constant S'-scheme. Splitting only by a flat, finitely presented, surjective morphism S' → S gives the weaker, fppf-local notion, which does not in general yield such a single cover.",
+ "examples": [
+  "A constant S-scheme, i.e. a disjoint union of copies of S indexed by a finite set, split by S' = S itself.",
+  "A twisted form of a finite set E over S, given by a finite étale Galois cover with group G acting on E, split by that cover.",
+  "Over a field k, Spec of a finite separable extension L/k viewed as a twisted form of the finite set of k-embeddings of L, split by the Galois closure of L/k."
+ ],
+ "nonexamples": [
+  "A form of a finite set over a field of characteristic p that is split only by Spec k[t]/(t^p − a) → Spec k with a not a p-th power: flat and finitely presented, but not étale.",
+  "μ_p over a field of characteristic p: not a twisted form of a constant scheme at all, so it fails the setup of the definition."
+ ],
+ "old_notion": "Fppf-local constancy: the form is split by some flat, finitely presented, surjective morphism S' → S.",
+ "leak": []
+}

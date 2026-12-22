@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_02#10",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~1",
+ "page": 203,
+ "term": "relation d'équivalence effective universelle",
+ "move": "Require effectiveness of a relation after every change of base.",
+ "guiding_question": "Which relation remains exactly recoverable after changing the base?",
+ "situation": "Work in a category of sets, and fix a relation R on an object X with a quotient map p: X → Y = X/R. In the basic case the fibres of p are exactly the classes of R, so the relation can be read back from p. The model example is the set-theoretic quotient, where this read-back holds without further hypotheses. The aim is a framework in which any category with quotient constructions is compared with sets, and in which the quotient is well behaved over every base. What is missing is a notion P that a relation must satisfy so that, for every change of base of the quotient, the pulled-back relation is still exactly the relation that p induces. In a general category the original relation can be recovered from p, yet the recovery may fail after base change, and the existing tools cannot tell which relations survive. Find the condition P, check that it is preserved under all base changes, and show that it forces the map induced out of the quotient to be a monomorphism in the cases of interest.",
+ "forbidden_terms": [
+  "effective universal",
+  "universally effective",
+  "effective universelle",
+  "universelle effective",
+  "effective",
+  "universal",
+  "effective epimorphism"
+ ],
+ "reference": "A relation R on X is effective universal if the quotient Y = X/R exists and, for every morphism Y′ → Y, the pullback X′ = X ×_Y Y′ exists and the pullback R′ = R ×_Y Y′ is the kernel pair X′ ×_{Y′} X′ of the induced map X′ → Y′. Equivalently, the quotient map p: X → X/R is a universal effective epimorphism.",
+ "examples": [
+  "Any relation on a set X in the category of sets, with quotient the set of classes.",
+  "The relation x ~ y iff f(x) = f(y), for a surjective homomorphism f of abelian groups.",
+  "The relation x ~ y iff x − y lies in a submodule N, for a module M and its quotient M/N.",
+  "The relation given by the fibres of a surjective linear map between finite-dimensional vector spaces."
+ ],
+ "nonexamples": [
+  "A relation whose quotient exists in the original category but whose kernel pair stops matching it after a base change along some map.",
+  "A relation whose classes are the fibres of a map, but the induced map out of the quotient is not stable under pullback along arbitrary maps of spaces."
+ ],
+ "old_notion": "Effective equivalence relation: the condition that the relation is the kernel pair of its quotient, checked only over the original base, with no base change required.",
+ "leak": []
+}

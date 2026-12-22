@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_V_09#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 69,
+ "term": "augmentation de descente effective",
+ "move": "Express effective gluing as an equivalence of categories.",
+ "guiding_question": "What equivalence says compatible local objects come uniquely from the base?",
+ "situation": "Consider a diagram of ringed topoi over a base topos, where each object carries a category of modules and each arrow induces a pullback functor between these categories. A family of modules indexed by the diagram is given, together with coherent isomorphisms on the overlaps. The model case is ordinary sheaf gluing on an open cover: sheaves agreeing on overlaps assemble into a unique sheaf on the union, and the assembly inverts restriction. The aim is to reconstruct a module over the base from such a compatible family, so that the base category sees the whole structure of the diagram. What is missing is a notion P attached to the structure map from the diagram to the base that guarantees this reconstruction is well defined and recovers every compatible family up to isomorphism. Without P, compatible local modules need not arise from a global module on the base, and pullbacks of base modules need not land in the compatible families. One wants to determine exactly which structure maps satisfy P, and then to characterize the modules that come from the base. Such a characterization is needed to control complexes in a later proposition.",
+ "forbidden_terms": [
+  "augmentation de descente effective",
+  "effective descent augmentation",
+  "descente effective",
+  "effective descent",
+  "augmentation de descente",
+  "descent",
+  "augmented",
+  "cocartesian"
+ ],
+ "reference": "An augmented D-ringed topos (E, A) → (S×D, O_S) is an effective descent augmentation if the functor θ* = Γ(θ*)∘ε* from Mod(S, O_S) to the cocartesian sections Γcocart(D, Mod(E, A)) is an equivalence of categories. Thus every base module is recovered, up to unique isomorphism, from its pullback to the diagram together with the compatibility data, and every compatible cocartesian family arises from a base module in this way.",
+ "examples": [
+  "A Zariski open cover of a scheme, with its Čech nerve, for quasi-coherent modules (ordinary sheaf gluing).",
+  "A faithfully flat ring map R → R′ with its Čech nerve, for modules over R.",
+  "The identity morphism of any ringed topos, where the diagram is trivial and the functor is an equivalence.",
+  "A finite étale covering of a scheme, with its Čech nerve, for modules over the base."
+ ],
+ "nonexamples": [
+  "The open immersion Spec Z[1/p] → Spec Z with its Čech nerve, where the skyscraper module at p is lost.",
+  "The closed immersion of a point into the affine line, where the module category on the point does not determine modules on the line.",
+  "The flat but not faithfully flat ring map Z → Z[1/p] with its Čech nerve, where Z/p ⊗ Z[1/p] = 0 hides a nonzero module."
+ ],
+ "old_notion": "Faithfully flat (fpqc) descent for quasi-coherent modules, which demands a covering in a stronger sense than the structure map here.",
+ "leak": []
+}

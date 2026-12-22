@@ -1,0 +1,34 @@
+{
+ "id": "ega4_1_0_01#5",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~1",
+ "page": 7,
+ "term": "codimension combinatoire d'une partie fermée irréductible",
+ "move": "Replace a difference of absolute invariants by a directly defined relative invariant, and demote the difference formula to a theorem with hypotheses.",
+ "guiding_question": "Which quantity am I computing as a difference that could fail to be one in bad cases, and can I define it directly?",
+ "situation": "Let X be a topological space, most importantly an affine or projective variety or the spectrum of a noetherian ring, and let Y be a closed subset of X. The model example is a hypersurface Y inside an affine space X over a field: it is a closed set of dimension one less than X, and one expects its position in X to be measured by a number that is complementary to its dimension. In commutative algebra the analogous picture is a prime ideal p of a ring A, whose position among the primes of A ought to be recorded by a similar number. The goal is to build a notion P that assigns to every closed subset Y of X a value depending only on how Y is situated among the other closed subsets of X, with no choice of coordinates or presentation involved. Existing dimension theory supplies dim Y and dim X, and in regular cases their difference looks like the right quantity, but no general argument shows that this difference is well behaved when the components of Y have different dimensions or when the ring is not regular. What is missing is a construction of P that is well defined in every case and that behaves additively along nested closed sets.",
+ "forbidden_terms": [
+  "codimension",
+  "codimension combinatoire",
+  "combinatorial codimension",
+  "codim",
+  "chain",
+  "chaîne",
+  "height"
+ ],
+ "reference": "For an irreducible closed subset Y of a topological space X, the combinatorial codimension of Y in X is the supremum of the integers n such that there exists a strictly increasing sequence Y = Z_0 < Z_1 < ... < Z_n of irreducible closed subsets of X beginning with Y. For an arbitrary closed subset Y, its combinatorial codimension is the infimum of the combinatorial codimensions of its irreducible components.",
+ "examples": [
+  "A hyperplane Y in X = A^n over a field k: the only irreducible closed set strictly containing Y in its chain is X, so the value is 1.",
+  "A closed point Y = {p} of A^2 over an algebraically closed field: the chain {p} < C < A^2 with C an irreducible curve through p has length 2, and no longer chain exists, so the value is 2.",
+  "The closed point V(x) of Spec k[x] for a field k: the only longer irreducible closed set is Spec k[x] itself, so the value is 1.",
+  "The closed point (p) of Spec Z for a prime number p: the only irreducible closed set containing it strictly is Spec Z, so the value is 1."
+ ],
+ "nonexamples": [
+  "The generic point (0) of Spec k[x] viewed as a subset: it is not closed in Spec k[x], since its closure is the whole space, so no value is assigned to it.",
+  "A dense open subset of A^2 such as A^2 minus the origin: it is not closed, so the notion does not apply to it.",
+  "The closed set consisting of a plane and a disjoint line in A^3, taken as a single set: it is closed but reducible, and its value is the minimum over its two components, not a count along one chain."
+ ],
+ "old_notion": "dim X - dim Y, which equals the desired quantity only in good cases and is replaced by a chain-based count that is defined in general.",
+ "leak": []
+}

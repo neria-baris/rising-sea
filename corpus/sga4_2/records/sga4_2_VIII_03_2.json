@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VIII_03#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 235,
+ "term": "morphisme de descente (relativement aux faisceaux étales)",
+ "move": "Require pullback into sheaves with descent data to be fully faithful.",
+ "guiding_question": "What test shows that information on overlaps determines a unique global map?",
+ "situation": "Consider a fixed scheme X and a family of sheaves in the étale topology on X and on other schemes over X. For a surjective open cover of X, one knows that a morphism between sheaves on X is determined by its restrictions to the pieces together with agreement on the double overlaps. This is the model example. The question is whether this local-to-global control persists when the cover is replaced by an arbitrary morphism f: X' → X. Surjectivity alone does not settle it. It guarantees that isomorphisms can be detected after passing to X', but it does not guarantee that every compatible family of maps on X' comes from a single map on X. One is trying to show that sheaf maps on X can be reconstructed from their data on X' whenever that data is given together with identifications over the fibre product X' ×_X X'. What is missing is a notion P that a morphism f must satisfy so that this reconstruction is a bijection on Hom sets for all étale sheaves at once. Ideally P is checkable on f directly, is stable under base change, and recovers the open cover case. The test should show that information on overlaps determines a unique global map.",
+ "forbidden_terms": [
+  "descent morphism",
+  "morphisme de descente",
+  "descent",
+  "descente",
+  "descent data",
+  "fully faithful",
+  "pleinement fidèle"
+ ],
+ "reference": "A morphism f: X' → X is a descent morphism for étale sheaves if pullback along f, from étale sheaves on X to étale sheaves on X' equipped with descent data relative to f, is fully faithful. Equivalently, for any étale sheaves F and G on X, every morphism f*F → f*G compatible with the descent data over X' ×_X X' comes from a unique morphism F → G.",
+ "examples": [
+  "A surjective open cover ∐ U_i → X, the model case where overlaps control maps.",
+  "A surjective étale morphism X' → X of schemes.",
+  "The identity morphism X → X.",
+  "A faithfully flat, quasi-compact morphism of schemes, which is universally submersive."
+ ],
+ "nonexamples": [
+  "A proper open immersion U → X with U ≠ X, since restriction to U loses information about sheaves near the complement.",
+  "A closed immersion Z → X with Z ≠ X, which misses the complement entirely.",
+  "The inclusion of a closed point Spec k → X, which is a monomorphism but is not surjective."
+ ],
+ "old_notion": "Surjective open covers, under which sheaf maps are controlled by restrictions and agreement on overlaps.",
+ "leak": []
+}

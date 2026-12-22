@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_24#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 188,
+ "term": "strictement formellement caténaire",
+ "move": "Strengthen a dimension condition by excluding embedded components.",
+ "guiding_question": "Which hidden components remain after the dimension is controlled?",
+ "situation": "Let A be a noetherian local ring with completion Â. Known results control how the dimension of Â behaves when A is passed to quotients by primes, and a full-support finite Cohen–Macaulay module over A serves as a concrete model: when such a module exists, the dimension bookkeeping across all integral quotients is uniform and the module witnesses the behaviour one wants. The goal is to control, for every integral quotient B of A, both the dimension and the associated primes of the completion of B, so that no lower-dimensional pieces survive in the completions. Existing hypotheses handle the dimension but leave open whether the completions carry extra associated primes at all. Attempts to settle this fail exactly where hidden components persist after the dimension is controlled. One wants a hypothesis on A, namely a notion P, that is strong enough to remove these hidden components for all integral quotients simultaneously, yet is still satisfied by rings admitting a full-support finite Cohen–Macaulay module. What is missing is a condition that is both checkable and sufficient for this control. Decide which notion P to impose on A and prove that it yields the desired control of dimension and associated primes in every completed quotient.",
+ "forbidden_terms": [
+  "strictly formally catenary",
+  "strictement formellement caténaire",
+  "formally catenary",
+  "formellement caténaire",
+  "strictly equidimensional",
+  "catenary",
+  "caténaire"
+ ],
+ "reference": "A noetherian local ring A is strictly formally catenary if every integral quotient B of A has a completion that is strictly equidimensional, equivalently, the morphism Spec(Â) -> Spec(A) has no embedded associated prime in its fibres. This is the stronger of the two conditions and it is stated as equivalent conditions in Theorem 7.2.5. The equivalence is what allows the property to be checked either on dimension data or on associated primes.",
+ "examples": [
+  "A complete local domain, since it is its own completion and its integral quotients are complete and equidimensional with no fibre subtleties.",
+  "A regular local ring, which is formally catenary and whose fibre condition holds because the completion map is flat.",
+  "A localization at a maximal ideal of a finitely generated algebra over a field, which is excellent and so satisfies the condition.",
+  "A noetherian local ring with a full-support finite Cohen-Macaulay module, which is the payoff case of Corollary 7.2.7."
+ ],
+ "nonexamples": [
+  "Nagata's example of a noetherian local domain whose completion is not equidimensional, so it fails already at the dimension level.",
+  "A local ring whose completion is equidimensional but whose formal fibre contains an embedded associated prime, so it fails only the fibre condition.",
+  "A local ring whose completion is equidimensional for the original quotients but acquires an embedded associated prime for some integral quotient B."
+ ],
+ "old_notion": "Formal catenarity, which requires only that the completion of A be equidimensional, without the associated-prime condition on the fibres.",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXI_03#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~1",
+ "page": 85,
+ "term": "chambres de Weyl",
+ "move": "Identify two parameterizations of the same choices and transfer symmetry actions through their canonical bijection.",
+ "guiding_question": "Can I exchange a discrete choice for an equivalent geometric chamber so that the symmetry action and adjacency become accessible?",
+ "situation": "A root datum is given, with a finite Weyl group W acting on the real vector space spanned by its roots. For A₂, W permutes six open regions cut out by the root lines in the plane, and each reflection exchanges two neighboring regions across a line. Arguments about reflections and their actions are most natural on such regions, but the standard combinatorial organization of the roots is discrete: one fixes a subset of the roots by a selection rule, and this subset is invisible geometrically. Adjacency and boundary lines are hard to read off from it, and arbitrary convex open subsets of the plane need not match any sign pattern of roots, so the symmetry cannot simply be transported. The goal is to replace each discrete choice by a notion P attached to it, so that W acts compatibly on these notions and adjacency becomes visible. What is missing is a precise notion P, built from the root data and a choice, that is equivariant under W and recovers the six regions in the A₂ case.",
+ "forbidden_terms": [
+  "Weyl chamber",
+  "Weyl chambers",
+  "chambre de Weyl",
+  "chambres de Weyl",
+  "chamber",
+  "chambre",
+  "positive root system",
+  "positive system"
+ ],
+ "reference": "Let R be the root system of a root datum in a real vector space V, and let R+ be a positive root system, that is, a choice of positive roots in R compatible with the root datum's structure. The Weyl chamber C(R+) is the open convex cone {x in V : α(x) > 0 for all α in R+}.",
+ "examples": [
+  "A₁ with R = {±α}: the open half-line {x : α(x) > 0} in the real line.",
+  "A₂ with R+ = {α, β, α+β}: the open sector {x : α(x) > 0, β(x) > 0} in the plane.",
+  "B₂ with one of its eight positive root systems: an open 45° sector between two adjacent root lines.",
+  "A₂ with R+ = {α, -β, α-β} (a positive root system in the same plane): the open sector {x : α(x) > 0, β(x) < 0, (α-β)(x) > 0}."
+ ],
+ "nonexamples": [
+  "The closed sector {x : α(x) ≥ 0, β(x) ≥ 0} in A₂: it contains boundary points on the walls, so it is not open.",
+  "The open half-plane {x : α(x) > 0} in A₂: it is a union of three open sectors, not a single one.",
+  "A single root line {x : α(x) = 0} in A₂: it is a wall of dimension one, not a full-dimensional region."
+ ],
+ "old_notion": "",
+ "leak": []
+}

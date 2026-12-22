@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_01#9",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 115,
+ "term": "S-groupe déployé",
+ "move": "Retain the chosen auxiliary structure as part of the object.",
+ "guiding_question": "How can one make a choice-dependent construction functorial?",
+ "situation": "Let S be a base scheme and G a smooth affine group scheme over S whose geometric fibers are well understood. For the standard model, take SL_n over Z with its diagonal torus T of diagonal matrices and the elementary unipotent root subgroups indexed by off-diagonal positions. Here the roots, the character lattice, and the coroots all sit inside one rigid frame. One wants to attach to an arbitrary G over S a construction that depends on a finite amount of extra data: a maximal torus, a lattice of characters, and a set of roots. The constructions in the literature are stated for G alone, yet the choice of torus and lattice is made once and then forgotten, so invariants such as a Weyl group attached to the lattice appear to depend on hidden choices. What is missing is a notion P that tells us which data must accompany G through later constructions, so that the output is independent of the frame and transforms correctly under isomorphisms. Without P, one cannot assert that the Weyl group of G is well defined, nor compare two such frames. Find the notion P that makes the datum travel with G.",
+ "forbidden_terms": [
+  "split S-group",
+  "split group",
+  "S-groupe déployé",
+  "déployé",
+  "déploiement",
+  "split",
+  "splitting"
+ ],
+ "reference": "A split S-group is a reductive S-group G over a base S together with a chosen splitting datum: a split maximal torus T in G, its character lattice M, and its root system R in M with the associated root subgroups. The tuple (G, T, M, R) denotes this structure, and it is written simply G when no confusion arises.",
+ "examples": [
+  "SL_n over Z with its diagonal torus and elementary root subgroups.",
+  "GL_n over a field k with its diagonal torus and standard character lattice Z^n.",
+  "The split torus G_m^r over S with character lattice Z^r.",
+  "PGL_n over Z with the image of the diagonal torus, an adjoint split group."
+ ],
+ "nonexamples": [
+  "The norm-one torus R^1_{K/k} G_m for a quadratic étale extension K/k, a torus with no split maximal torus over k.",
+  "SL_1(D) for a quaternion division algebra D over Q, an inner form of SL_2 with no split maximal torus.",
+  "The Borel subgroup of upper triangular matrices in GL_2, which is solvable and not reductive."
+ ],
+ "old_notion": "A reductive S-group that is Zariski-locally split, meaning it admits a split maximal torus locally, with the torus and its roots not recorded as part of the object.",
+ "leak": []
+}

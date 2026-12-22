@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_10#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 78,
+ "term": "F(A) (catégorie des objets filtrés de A)",
+ "move": "Retain a filtration through derived localization to expose graded pieces.",
+ "guiding_question": "What structure must survive localization to support a spectral sequence?",
+ "situation": "Consider an abelian category A and a descent spectral sequence whose pages must be computed from the successive pieces of a single object. In ordinary homological algebra, a complex carrying extra structure that splits it into ordered pieces yields a spectral sequence whose first page consists of those pieces. This is the model example one wishes to reproduce in a derived setting. The difficulty is that when one forgets the extra structure and works only with the underlying object, the pieces needed for the pages disappear, so the spectral sequence cannot even be formulated. The target is a derived framework in which the descent spectral sequence is constructed and its first page is a graded cohomology theory. A natural strategy is to localize at maps that become quasi-isomorphisms on every piece, but this requires that the structure be kept rather than discarded. It is unclear which enriched form of objects survives localization in a way that still supports a spectral sequence. Let P denote the missing notion: the minimal enrichment of objects of A that retains the pieces while admitting the localization. One must determine whether P is stable under the operations of the derived setting and whether its morphisms form a category one can localize.",
+ "forbidden_terms": [
+  "F(A)",
+  "filtered",
+  "filtration",
+  "discrete",
+  "codiscrete",
+  "filtré",
+  "objets filtrés"
+ ],
+ "reference": "F(A) is the additive category whose objects are pairs (X, F) consisting of an object X of the abelian category A and a discrete and codiscrete filtration F on X, meaning a decreasing indexed family of subobjects that is finite in both directions. Its morphisms are the morphisms of A that respect the filtrations. Since F(A) is additive but not abelian, its objects carry the pieces needed for spectral sequences.",
+ "examples": [
+  "(0, zero filtration): the zero object of A with the trivial filtration.",
+  "(X, F) with F^0 X = X, F^1 X = 0: an object concentrated in a single step.",
+  "(X, F) with X = F^0 X ⊇ F^1 X ⊇ F^2 X = 0 for a chain of subobjects of length two.",
+  "(X, F) where X is a direct sum of two objects with the step filtration given by the first summand."
+ ],
+ "nonexamples": [
+  "An object X of A with the constant family F^p X = X for all p: not finite in the negative direction.",
+  "An object X with a chain that never reaches zero in the positive direction: not finite in the positive direction.",
+  "A bare object of A with no structure on it at all: it has no pieces to record."
+ ],
+ "old_notion": "The category of all filtered objects of A, with no finiteness condition on the filtration.",
+ "leak": []
+}

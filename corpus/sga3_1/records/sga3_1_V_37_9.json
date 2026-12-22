@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_37#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 554,
+ "term": "variété formelle étale sur k",
+ "move": "Extract the maximal substructure having a desired lifting property.",
+ "guiding_question": "Can a universal approximation retain only the part satisfying a rigidity property?",
+ "situation": "Let k be a field of characteristic p, and consider formal varieties X over k: formal schemes locally of finite type over k, with each point x carrying a residue field κ(x). When k is perfect, every formal variety can be replaced by a rigid part that keeps the residue field at each point, and this part is compatible with base change and pullback along maps of formal varieties. For a general, possibly imperfect k, the residue field κ(x) need not be perfect, so keeping it wholesale produces a local algebra that does not behave like the perfect case. The goal is to construct the universal object with a notion P that receives a map from a given formal variety X: among all maps from X to formal varieties with property P, one wants an initial one, which would let one compare maps and compute invariants. What is missing is a construction that keeps only the portion of each residue field satisfying a rigidity condition, together with a proof that the resulting object is initial among maps into objects with notion P. Such a construction should be defined pointwise, and its points should agree with those of X.",
+ "forbidden_terms": [
+  "étale",
+  "variété formelle étale",
+  "formal étale variety",
+  "étale quotient",
+  "Xe",
+  "separable"
+ ],
+ "reference": "For a formal variety X over k, its étale quotient Xe has the same points as X, and at each point x the local algebra is k[T]/(F), where F is the monic minimal polynomial over k of a primitive element ξ of the maximal separable subextension of κ(x) and T maps to an arbitrary lift u of ξ. Xe is the universal étale quotient of X, meaning it is the initial object among maps from X to formal varieties of this form.",
+ "examples": [
+  "Spf k, the constant formal variety whose single point has residue field k itself.",
+  "Spf k[T]/(T^2 - a) over k with char k ≠ 2 and a a non-square in k, with one point whose residue field is k(√a).",
+  "Spf Q[T]/(T^3 - 2) over Q, with one point whose residue field is Q(2^(1/3)).",
+  "Spf L for a finite separable extension L/k, viewed as a single-point formal variety over k."
+ ],
+ "nonexamples": [
+  "Spf k[T]/(T^p - a) with a in k not a p-th power, a point whose residue field k(a^(1/p)) is purely inseparable over k.",
+  "Spf k[ε]/(ε^2), a single point with residue field k whose local algebra has nonzero nilpotents.",
+  "Spf k[[t]], a one-dimensional formal variety whose local algebra is not finite over k."
+ ],
+ "old_notion": "Retaining the full residue field at each point, as in the perfect-field case.",
+ "leak": []
+}

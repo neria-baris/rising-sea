@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_I_01#11",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 16,
+ "term": "foncteur de restriction iS* (FS)",
+ "move": "Extend a construction to functors by restriction along a structural functor.",
+ "guiding_question": "Can a construction on represented objects be extended by precomposition?",
+ "situation": "Let C be a category of geometric test objects, and let F be a presheaf on C that need not be representable. For a representable presheaf h_X, one already has a well-behaved construction at a fixed object S of C: the points of X with values in each test object over S form the familiar relative functor of points, and this agrees with the geometric construction through fibre products. The open problem is to extend this behaviour to an arbitrary presheaf F. Products in C do not supply the needed construction for non-representable F, because the relevant fibre products need not exist as objects of C. What is missing is a notion P that assigns to F, for each object S, a presheaf attached to S, so that P agrees with the geometric construction on representables and remains functorial in F. The goal is to show that P is well defined and that its values on representables match the known geometric construction, which would let one transport results from representables to general presheaves.",
+ "forbidden_terms": [
+  "restriction functor",
+  "foncteur de restriction",
+  "base change",
+  "changement de base",
+  "precomposition",
+  "forgetful functor"
+ ],
+ "reference": "For a presheaf F on C and an object S of C, let i_S: C/S -> C be the forgetful functor sending an object (T -> S) to T. The presheaf F_S is the composite F o i_S on C/S, so F_S(T -> S) = F(T) for every object T -> S over S. This is the restriction of F to C/S, which serves as the base change of F along S.",
+ "examples": [
+  "The representable presheaf h_X on schemes, whose associated presheaf over S sends (T -> S) to Hom(T, X).",
+  "The constant presheaf with value a fixed set, whose associated presheaf over S is constant with the same value.",
+  "The presheaf h_X x h_Y (a product of representables), whose associated presheaf over S sends (T -> S) to the product of the two Hom-sets.",
+  "The presheaf T -> O(T) of global functions on schemes, whose associated presheaf over S sends (T -> S) to O(T), depending only on T."
+ ],
+ "nonexamples": [
+  "The presheaf on C/S sending (T -> S) to the set of sections of T -> S over S; it depends on the structure map, not only on T, so it does not come from a presheaf on C.",
+  "The presheaf on C/S sending (T -> S) to the set of morphisms from S to T; this is covariant in T and not a presheaf on C/S of the required form.",
+  "A presheaf on C/S that assigns different sets to two objects T -> S and T' -> S with the same underlying object T, so it cannot factor through the forgetful functor."
+ ],
+ "old_notion": "Base change defined only for representable presheaves, via fibre products X x_S S' taken in C.",
+ "leak": []
+}

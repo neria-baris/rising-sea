@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_02#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 18,
+ "term": "préfaisceaux de cohomologie de Čech ℋ̌^q",
+ "move": "Derive the degree-zero refinement functor on presheaves.",
+ "guiding_question": "How can cover computations form natural derived functors?",
+ "situation": "Let G be a presheaf of abelian groups on a site. The degree-zero plus construction L, which passes from a presheaf to its associated sheaf, is already an explicitly named construction in the theory. For a fixed covering sieve R of an object X, the group H^q(R, G) can be computed directly from the cover, but such a computation depends on the chosen refinement: passing to a finer cover changes the answer, and no single cover gives a natural assignment on the whole site. One wants to organize the comparison with sheaf cohomology uniformly, so that the cover-level data across all objects of the site assembles into a presheaf in the variable X, compatible with the comparison maps to sheaf-theoretic invariants. The aim is to build a notion P of functor on presheaves, extending L in degree zero, that yields natural higher-degree objects and a comparison spectral sequence for presheaves. What is missing is a construction of these higher objects that is independent of the choice of cover and functorial in G.",
+ "forbidden_terms": [
+  "Čech",
+  "Cech",
+  "ℋ̌^q",
+  "cohomologie de Čech",
+  "Čech presheaf",
+  "Cech presheaf",
+  "derived functor"
+ ],
+ "reference": "For q ≥ 0 and a presheaf of abelian groups G on a site, the presheaf ℋ̌^q(G) of Čech cohomology is given by ℋ̌^q(G)(X) = colim over covering sieves R ↪ X, ordered by refinement, of H^q(R, G). Equivalently, the family ℋ̌^q is the sequence of right derived functors of the degree-zero functor ℋ̌^0 on presheaves.",
+ "examples": [
+  "ℋ̌^0(G) for G the constant presheaf Z on a topological space, which is the sheafification of that presheaf.",
+  "ℋ̌^1(G) for G the constant presheaf Z on a topological space X, whose value on an open U is built from covers of U.",
+  "ℋ̌^q(G) for G a sheaf of abelian groups on a paracompact space, whose value on an open U agrees with the sheaf cohomology H^q(U, G).",
+  "ℋ̌^2(G) for G the presheaf of locally constant integer-valued functions on a space, evaluated on each open set."
+ ],
+ "nonexamples": [
+  "The presheaf X ↦ H^1(U_X, G) for one chosen covering sieve U_X per object X, which depends on arbitrary choices of cover.",
+  "The presheaf G itself, the zeroth term of the input, which carries no higher-degree derived structure.",
+  "The presheaf X ↦ H^q(U, G) for a single fixed covering sieve U, which is refinement-dependent and not defined on the whole site."
+ ],
+ "old_notion": "Single-cover Čech cohomology H^q(U, G) for a fixed covering, refined ad hoc.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XIV_05#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": 251,
+ "term": "élément régulier",
+ "move": "Convert regularity to avoidance of a finite set of linear constraints and reduce their number using a symmetry orbit covering.",
+ "guiding_question": "When avoiding many forbidden constraints over a small field is impossible by genericity, can I choose a symmetry arrangement that reduces them to independent constraints?",
+ "situation": "Let G be an adjoint semisimple group over a finite field F_q, with Lie algebra g = Lie(G)(F_q). Over an infinite field, a suitable element of the Lie algebra exists by a genericity argument: a generic element of a split maximal torus avoids every constraint that matters for the construction. Over a finite field, the same generic choice can fail, because the constraints may cover all of the available vectors. One wants to prove that g contains an element with notion P, and then to use it to build the splitting data needed for the rest of the argument. The model case is the adjoint group PGL_2 over a field of characteristic not 2, where the element diag(1,-1) of the Cartan subalgebra has the property. Characteristic 2 breaks this, since the identity matrix then has trace zero yet is not an example. The missing ingredient is a way to choose a split torus whose Frobenius action permutes the constraints into orbits, so that a single rational vector can be tested against a small basis of independent conditions instead of all of them at once. Determine when such a torus exists, and prove that g has an element with notion P.",
+ "forbidden_terms": [
+  "régulier",
+  "regular",
+  "regular element",
+  "root",
+  "racine",
+  "annihilate",
+  "linear form"
+ ],
+ "reference": "Let V = t(k) be the Lie algebra of a split torus t over k. An element x of V is regular if no root α in R, viewed as the canonical linear form α ∈ V*⊗k attached to that root, satisfies α(x) = 0. Equivalently, α(x) ≠ 0 for every root α in R.",
+ "examples": [
+  "diag(1,-1) in the Lie algebra of PGL_2 over Q: the single root takes the value 2, which is nonzero.",
+  "diag(1,2,-3) in sl_3 over Q: the root differences 1-2, 1+3 and 2+3 are all nonzero.",
+  "diag(1,-1) in sl_2 over F_3: the root takes the value 2, which is nonzero in F_3.",
+  "diag(1,0,-1) in sl_3 over Q: the root differences 1, 1 and 2 are all nonzero."
+ ],
+ "nonexamples": [
+  "The identity matrix in sl_2 over F_2: its root value is 0 in characteristic 2.",
+  "diag(1,1,-2) in sl_3 over Q: the root e_1 - e_2 takes the value 0.",
+  "The zero element of any Lie algebra: every root value vanishes on it."
+ ],
+ "old_notion": "",
+ "leak": []
+}

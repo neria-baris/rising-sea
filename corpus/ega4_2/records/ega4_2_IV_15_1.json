@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_15#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 115,
+ "term": "Z-clôture de X",
+ "move": "Apply a representation construction to a universally modified algebra.",
+ "guiding_question": "Can a universal algebraic replacement be realized as a geometric object?",
+ "situation": "We work over a scheme X, with its structure sheaf of rings and its category of quasi-coherent modules. A distinguished set of points Z of X is given, and Z is stable under specialization. The model case is the affine spectrum of a localization of a ring: an algebra with a modified multiplication becomes a geometric space whose points record the algebra's behaviour. Our target is a morphism of schemes over X that realizes a replaced structure algebra as a geometric object, so that questions about the altered algebra can be answered by studying the new space. At present we can only work one module at a time, and we understand what the altered algebra does on each local section, but no geometric space represents the altered algebra as a whole. Find a notion P that such a replacement must satisfy, so that the resulting morphism is an isomorphism precisely when P holds.",
+ "forbidden_terms": [
+  "Z-closure",
+  "Z-clôture",
+  "Z-closed",
+  "closure",
+  "closed",
+  "clôture",
+  "closing"
+ ],
+ "reference": "For a scheme X and a subset Z of X stable under specialization, the Z-closure of X is the X-scheme g: X' → X, where X' = Spec of the quasi-coherent O_X-algebra obtained from O_X by Z-closing it. The Z-closing operation sends an O_X-module F to an O_X-module, and this output is quasi-coherent whenever F is quasi-coherent. The structural morphism g is the one induced by the inclusion of O_X into the Z-closed algebra.",
+ "examples": [
+  "X any scheme with Z = ∅: nothing is closed, so X' = X and g is the identity morphism.",
+  "X = Spec R with R a ring and Z = ∅: X' = X, so g is an isomorphism.",
+  "X affine with Z containing no points: the Z-closure of X is X itself, with g an isomorphism."
+ ],
+ "nonexamples": [
+  "A blow-up X̃ → X: an X-scheme that is generally not Spec of a quasi-coherent O_X-algebra.",
+  "A closed immersion Z → X: its structure algebra is O_X/I, which is a quotient rather than a closing of O_X."
+ ],
+ "old_notion": "",
+ "leak": []
+}

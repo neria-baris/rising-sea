@@ -1,0 +1,35 @@
+{
+ "id": "ega4_2_IV_14#1",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 106,
+ "term": "partie stable par spécialisation (Z-stable)",
+ "move": "Enlarge a class of test sets by allowing filtered unions.",
+ "guiding_question": "Can a useful closed-set construction extend to filtered unions?",
+ "situation": "Let X be a scheme, viewed as a topological space. Localization and purity arguments are well understood for a single closed subset of X: one can restrict to it, pass to its complement, and study the pieces where a property holds. The model case is that every closed subset of X has a notion P, so the classical constructions apply to it directly. The goal is to build a dimension locus, the set of points where local dimension behaves uniformly, and to run the same localization and purity arguments on it. The obstacle is that such loci are typically not closed. They are assembled from many closed pieces, and requiring the whole locus to be closed would exclude exactly the examples of interest. What is missing is a notion P that is weaker than being closed, still allows the closed-set constructions to extend, and captures these loci. Propose the notion P, and explain which objects have it, which do not, and why the constructions carry over to it.",
+ "forbidden_terms": [
+  "specialization-stable",
+  "stable under specialization",
+  "stable par spécialisation",
+  "Z-stable",
+  "specialization",
+  "spécialisation",
+  "filtered union",
+  "increasing family"
+ ],
+ "reference": "A subset Z of a topological space X is stable under specialization if, for every finite subset M of Z, the closure of M is contained in Z. Equivalently, Z is a union of an increasing filtered family of closed subsets of X.",
+ "examples": [
+  "Any closed subset of X, since the closure of any subset of it is already inside it.",
+  "The whole space X.",
+  "The union of the closures of an arbitrary family of points of X.",
+  "The union of two closed subsets of X."
+ ],
+ "nonexamples": [
+  "The generic point {η} of the affine line over a field: its closure is the whole line, which is not contained in the set.",
+  "The affine line minus one closed point: it contains the generic point, whose closure is the whole line, so the closure condition fails.",
+  "The set of generic points of the irreducible components of a reducible space, when there are at least two components: each generic point's closure is a component not contained in the set."
+ ],
+ "old_notion": "Closed subset: the older, stronger notion requiring the set itself to be closed.",
+ "leak": []
+}

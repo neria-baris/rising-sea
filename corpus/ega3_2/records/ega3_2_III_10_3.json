@@ -1,0 +1,31 @@
+{
+ "id": "ega3_2_III_10#3",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 78,
+ "term": "Polynôme de Hilbert relatif à un complexe de Modules (polynôme de Hilbert en y)",
+ "move": "Apply a deformation-invariant number to a whole canonical family of twists of the object and package the answers into one finite algebraic invariant.",
+ "guiding_question": "If one invariant is too weak, which natural operation can I iterate on the object so that the sequence of invariants is still rigid and described by finitely many numbers?",
+ "situation": "Let f: X → Y be a projective morphism, and let F be a finite complex of flat coherent sheaves on X, with a very ample invertible sheaf relative to Y fixed. Over each point y of Y there is a fibre complex F_y, and its twists F_y(n) by powers of the very ample sheaf. Each twist has an alternating sum of Euler-Poincaré characteristics, an integer that depends on n. The model example is the classical invariant of a projective variety over a field, which packs its dimension, degree and arithmetic genus into one function of the twist. One wants a relative version that works for arbitrary flat families, so that it is constant on each connected component of the base and can parametrize moduli of quotients of a coherent sheaf. A single integer from one twist is too coarse: it cannot separate families into bounded pieces, and the classical data were attached only to varieties over fields. What is missing is a notion P, defined for the whole family at once, that is readable from the ranks of the pushforwards of the twists for large n and is invariant under deformation.",
+ "forbidden_terms": [
+  "Hilbert polynomial",
+  "polynôme de Hilbert",
+  "Hilbert",
+  "PH",
+  "relative Hilbert"
+ ],
+ "reference": "For a finite complex F. of flat coherent sheaves on X, with f: X → Y proper and a very ample invertible sheaf relative to Y, the relative invariant is the unique polynomial P(n) with rational coefficients such that n ↦ EP(f, F.(n)) agrees with P(n) for all integers n, where EP is the alternating sum of Euler-Poincaré characteristics of the pushforwards of the twisted complex. Its value depends on the point y through the fibre over y, and when Y is connected it is written without y.",
+ "examples": [
+  "The structure sheaf O_{P^1} over a field, with twists O(n): the invariant is n + 1.",
+  "A plane curve C of degree d over a field, as the two-term complex 0 → O(-d) → O → O_C → 0 in P^2: the invariant is dn + 1 - g with g = (d-1)(d-2)/2.",
+  "The two-term complex 0 → O_X(-1) → O_X → 0 on P^1 × Y: the invariant is the constant 1 for every y.",
+  "A flat family of degree-d hypersurfaces over a connected base Y, given by its Koszul complex over Y: the invariant is the same polynomial for every fibre."
+ ],
+ "nonexamples": [
+  "An infinite complex of flat sheaves, for which the alternating sums are not controlled by any finite data.",
+  "A single coherent sheaf that is not flat over Y, whose fibre Euler characteristics jump at a special point, so that no single polynomial covers the family."
+ ],
+ "old_notion": "The single Euler-Poincaré characteristic of one twist, which is a number rather than a polynomial in n, and the classical invariant defined only for coherent sheaves over a field.",
+ "leak": []
+}

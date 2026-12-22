@@ -1,0 +1,34 @@
+{
+ "id": "sga2_IV_02#5",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_IV",
+ "page": 51,
+ "term": "catégorie C_A",
+ "move": "Extend a duality from small objects by passing to limits on one side and colimits on the other, and define the target class by the dual of the finiteness condition on the source.",
+ "guiding_question": "When my duality is extended to infinite objects, what condition on one side corresponds to my finiteness condition on the other, and which category does it cut out?",
+ "situation": "Let A be a complete noetherian local ring with maximal ideal m and residue field k. For modules of finite length, duality against an injective hull I of k gives a self-duality of the category of such modules. This self-duality excludes the two objects that matter most: A and I are exchanged by Hom(-, I), but neither can be placed on the finite-length side in a way that closes the functor. The dual of a finite module is generally infinite, so the functor sends finite objects outside the category where it was defined. Known examples include the residue field k, the injective hull I of k, and quotients of A by powers of m. The aim is to find a larger category that contains the duals of finite modules, contains I, and on which the natural map from each object to its double dual is an isomorphism. The missing ingredient is a notion P of modules that is preserved by the duality, that is satisfied by the duals of finite modules, and that singles out a category stable under passage to the completion of A. One would like to identify which notion P produces this category and to show that the resulting duality is perfect.",
+ "forbidden_terms": [
+  "C_A",
+  "catégorie C_A",
+  "locally artinian",
+  "localement artiniens",
+  "artinian",
+  "socle",
+  "finite socle"
+ ],
+ "reference": "A module M over a local ring A with maximal ideal m and residue field k is locally artinian if every finitely generated submodule of M has finite length. The socle of M is the sum of its simple submodules, and the category C_A consists of the locally artinian A-modules whose socle is finite-dimensional over k.",
+ "examples": [
+  "k, the residue field of A, viewed as a module over A.",
+  "Q_p/Z_p over Z_p: it is the union of the cyclic groups Z/p^n, and its socle is Z/p.",
+  "(Q_p/Z_p)^r ⊕ Z/p^n over Z_p, for r ≥ 0 and n ≥ 1.",
+  "A/m^n, a module of finite length, for any n ≥ 1."
+ ],
+ "nonexamples": [
+  "Z_p over Z_p: its finitely generated submodules are not of finite length, so it is not locally artinian.",
+  "Q_p over Z_p: it is torsion-free and nonzero, so it is not locally artinian.",
+  "⊕_{n≥1} Z/p over Z_p: it is locally artinian, but its socle is infinite-dimensional."
+ ],
+ "old_notion": "Modules of finite length, for which the duality is already known; the new category strictly contains them.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_2_XII_02#3",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XII~1",
+ "page": 151,
+ "term": "sous-groupe de Cartan d'un préschéma en groupes sur S",
+ "move": "Define a relative subobject by its geometric fibre characterization and a smoothness condition supplying compatible variation.",
+ "guiding_question": "When a classical subobject exists in every fibre but its defining auxiliary object may not assemble, can its own fibrewise characterization supply the relative definition?",
+ "situation": "Let G be a smooth group scheme of finite type over a base scheme S, whose fibres may vary in type, and let k be an algebraically closed field. Over a single point, a well-studied smooth subgroup attached to G has a clean description: over k it is the centralizer of a maximal torus, it is smooth, and in a split reductive group it coincides with the torus itself. The problem is to extend this picture to families. One wants a relative notion P for subgroups of G over S, defined without first choosing a relative maximal torus, that is stable under base change and local on S. Given such objects, one would like to show that they correspond bijectively to relative maximal tori, that the functor they represent is the functor of maximal tori, and that their normalizers behave as expected. What is missing is a guarantee that a relative maximal torus exists at all. In families with varying reductive rank, such as a family of nilpotent groups, subgroups with the right fibrewise behaviour may exist with no maximal torus over the base. Can a notion P be formulated from fibrewise data alone, so that its relative version is forced by the fibres?",
+ "forbidden_terms": [
+  "Cartan",
+  "sous-groupe de Cartan",
+  "Cartan subgroup",
+  "Cartan subgroups",
+  "Cartan subgroup scheme"
+ ],
+ "reference": "A Cartan subgroup of a smooth finite-type group scheme G over S is a subgroup scheme C of G that is smooth over S and such that, for every point s of S, the geometric fibre C_s is a Cartan subgroup of the geometric fibre G_s. Closedness in G is part of the usual setting for subgroup schemes of this kind.",
+ "examples": [
+  "The diagonal torus T in GL_n over S, where T is split and equals its own fibrewise Cartan subgroup.",
+  "The additive group G_a over S, which is smooth, connected and nilpotent, so it is its own fibrewise Cartan subgroup.",
+  "A nilpotent smooth group scheme over S, which is its own Cartan subgroup on every fibre.",
+  "The diagonal torus of SL_2 over a field, equal to the centralizer of a regular semisimple element."
+ ],
+ "nonexamples": [
+  "The upper triangular Borel subgroup of SL_2, whose fibres are two-dimensional and contain a unipotent radical, so they are too large.",
+  "The kernel of Frobenius alpha_p in G_a over a field of characteristic p, which is not smooth.",
+  "The normalizer of the diagonal torus in GL_2, whose fibres contain a non-identity Weyl element and are not the torus."
+ ],
+ "old_notion": "Centralizers of relative maximal tori, which exist only when a relative maximal torus is already chosen or known to exist over the base.",
+ "leak": []
+}

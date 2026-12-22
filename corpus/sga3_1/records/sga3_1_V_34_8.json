@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_34#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 530,
+ "term": "spectre formel Spf(A)",
+ "move": "Assemble local pieces indexed by the components of an algebra.",
+ "guiding_question": "Can a global object be reconstructed from its local components?",
+ "situation": "Consider pseudocompact topological rings, which are compact-like algebras that need not be finitely generated over a field. For a complete local ring, one already has a geometric object: a single point whose stalk is the completed local ring, so the object looks like a local scheme that remembers its topology. The goal is to give geometric form to every pseudocompact ring, including rings that are products of local components. Such a ring need not be admissible under the affine construction that works for complete local rings, so that recipe cannot simply be applied. The missing piece is a notion P that attaches a geometric object to each pseudocompact ring and reflects its decomposition into local factors. Given such a notion, one wants to show that the assignment from pseudocompact rings to these geometric objects is fully faithful, so that morphisms between rings are recovered from morphisms between the objects. The guiding question is whether a global object can be reconstructed from its local components. To answer it, one must identify the local pieces, determine how they glue, and check that the glued object retains the full algebraic information of the ring.",
+ "forbidden_terms": [
+  "spectre formel",
+  "formal spectrum",
+  "Spf",
+  "formal scheme",
+  "schéma formel",
+  "open maximal ideals"
+ ],
+ "reference": "For a pseudocompact ring A, Spf(A) is the formal scheme whose underlying space is the discrete set Υ(A) of open maximal ideals of A. Its structure sheaf assigns to each subset E of Υ(A) the product over m in E of the local rings A_m, so each point m carries the factor A_m as its stalk.",
+ "examples": [
+  "A complete local ring A: one open maximal ideal, so a one-point formal scheme with stalk A.",
+  "A finite product of complete local rings: one point per factor, with each stalk equal to its factor.",
+  "The product Z_p x F_q, with p prime and F_q a finite field: two points, with stalks Z_p and F_q.",
+  "A finite discrete field k: one point, with k as stalk."
+ ],
+ "nonexamples": [
+  "The integers Z with the discrete topology: not pseudocompact, so no object is assigned.",
+  "The rational numbers Q with the p-adic topology: its only maximal ideal is zero, which is not open.",
+  "The polynomial ring k[x] with the discrete topology: not pseudocompact, since it is not compact-like."
+ ],
+ "old_notion": "The affine formal spectrum of a complete local ring, which handles only the local case and cannot describe products of local components.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_XIV_04#8",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIV",
+ "page": "243",
+ "term": "variété rationnelle",
+ "move": "Use a birational classification invariant preserved by the successive decomposition of a parameter space into simpler generic fibres.",
+ "guiding_question": "Which birational property of my parameter space can be established by decomposing it into lower-complexity generic fibres and composing their function fields?",
+ "situation": "Let G be a connected linear algebraic group over a field k, and consider the variety of its Cartan subgroups, which is a smooth homogeneous space over k. The model case is a connected solvable group, where this variety is an affine space, giving an explicit and very strong description of its geometry. For general groups, the goal is to show that the variety of maximal tori, or of Cartan subgroups, has a notion P over k, and in particular to obtain k-points when k is infinite. The known facts are weaker. The classical existence theorem produces a smooth homogeneous space, but such a space need not have k-points or admit affine coordinates, and the existence theorem alone says nothing about its geometry. A natural strategy is to stratify the parameter space D of type-(C) subgroups using a chart built from regular elements. Over a generic point of D, the fibre is again a Cartan-subgroup variety, but of a smaller group. What is missing is a property of the total space that is compatible with decomposing it into such fibres and assembling the information from them. One must determine which notion P is preserved under this composition and can be checked fibre by fibre.",
+ "forbidden_terms": [
+  "variété rationnelle",
+  "rational variety",
+  "rationnelle",
+  "rational",
+  "rationality",
+  "purely transcendental",
+  "transcendental extension",
+  "pure extension"
+ ],
+ "reference": "An integral variety X over a field k is rational if its field of rational functions k(X) is a purely transcendental extension of k, that is, k(X) is isomorphic over k to k(t_1,...,t_n) for some n ≥ 0. Equivalently, X is birational over k to affine n-space for some n.",
+ "examples": [
+  "Affine n-space A^n over k: its function field is k(t_1,...,t_n) by definition.",
+  "Projective n-space P^n over k: birational to A^n via an standard affine chart.",
+  "The conic x^2 + y^2 = z^2 over Q: it has the point (1:0:1), so it is birational to the projective line.",
+  "The Grassmannian Gr(2,4) over k: its big cell is an affine space A^4 open in it."
+ ],
+ "nonexamples": [
+  "A smooth plane cubic y^2 = x^3 + ax + b over Q: it has genus 1, so it is not birational to any affine or projective line.",
+  "The conic x^2 + y^2 + z^2 = 0 over R: it has no real points, so its function field is not a purely transcendental extension of R."
+ ],
+ "old_notion": "",
+ "leak": []
+}

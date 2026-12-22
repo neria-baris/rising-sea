@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VIII_01#7",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 221,
+ "term": "anneau strictement local",
+ "move": "Require henselianity together with a separably closed residue field.",
+ "guiding_question": "Which two conditions make local lifting unique and exhaustive?",
+ "situation": "Let R be a commutative local ring with maximal ideal m and residue field k. Consider a monic polynomial over R whose reduction modulo m has a simple root in k. Classical lifting shows that such a root extends uniquely to a root in R, so simple residue roots are not an obstacle in one direction. The model case is a ring over which every finite cover that is unramified over R splits completely once the residue field supplies the needed roots. What is missing is the converse: a property of R that forces every residue root of every relevant polynomial to lift, and forces every local branch of such a cover to be trivial. Partial progress shows that the residue field alone is not enough, because k may carry finite separable extensions that R does not see through lifting. The task is to identify a notion P, stated in terms of R alone, that holds exactly when residue roots lift uniquely and every local branch collapses back to R.",
+ "forbidden_terms": [
+  "strictly local",
+  "strictement local",
+  "henselian",
+  "henselien",
+  "separably closed",
+  "séparablement clos",
+  "étale"
+ ],
+ "reference": "A local ring A is strictly local if it is henselian and its residue field is separably closed. Equivalently, every local homomorphism from A to a localization of an étale A-algebra is an isomorphism.",
+ "examples": [
+  "C[[t]]: a complete local ring with residue field C, which is algebraically closed.",
+  "An algebraically closed field, viewed as a local ring whose only maximal ideal is zero.",
+  "The ring of integers of the maximal unramified extension of Q_p, whose residue field is the algebraic closure of F_p.",
+  "The ring of convergent power series over C in one variable, whose residue field is C."
+ ],
+ "nonexamples": [
+  "Z_p: henselian, but its residue field F_p has nontrivial finite separable extensions.",
+  "Z_(p): local but not henselian.",
+  "R[[t]]: henselian, but its residue field R is not separably closed."
+ ],
+ "old_notion": "Henselian local ring: the lifting of simple residue roots holds, without the separable closure condition on the residue field.",
+ "leak": []
+}

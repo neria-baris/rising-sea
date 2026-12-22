@@ -1,0 +1,35 @@
+{
+ "id": "ega2_II_20#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 159,
+ "term": "cône affine et cône projectif définis par 𝒮",
+ "move": "Apply several constructions to the same structured datum, with and without part of its structure, and study the canonical maps between the results.",
+ "guiding_question": "What do I obtain from the same data if I forget a structure, keep it, or enlarge it, and how do the three results fit together?",
+ "situation": "Consider a complete variety X sitting inside a projective space over a field k, with its homogeneous coordinate ring S. Over a field, one already knows how to pass from X to the solution set of its defining equations in an affine space, and how to close that set up at infinity so that it becomes a higher-dimensional space containing a copy of X as its locus at infinity. The model example is a linear subspace of k^(n+1) together with its closure in the next projective space. The question is how to carry this picture over to a general base scheme Y and to a general quasi-coherent algebra over Y, which need not come from an embedding and need not be generated in degree one. One wants to relate X, the affine scheme attached to S, and the enlarged projective scheme through a single canonical decomposition, with a distinguished section at the origin and punctured versions over Y. What is missing is a notion P that assigns to an arbitrary such algebra a pair consisting of an affine object and a projective object over Y, compatible with forgetting the extra structure and with adjoining one new variable.",
+ "forbidden_terms": [
+  "cone",
+  "cône",
+  "affine cone",
+  "projective cone",
+  "cône affine",
+  "cône projectif",
+  "Proj",
+  "Spec"
+ ],
+ "reference": "For a quasi-coherent algebra S over a base scheme Y equipped with a grading by nonnegative integers, the affine cone C is Spec(S) with S regarded as ungraded, and the projective cone Ĉ is Proj(S[z]), where z is an indeterminate of degree 1. Both objects are attached to the same algebra S, so the pair (C, Ĉ) is canonically determined by S.",
+ "examples": [
+  "S = k[x_0,...,x_n] over a field k with standard grading: C = A^(n+1)_k and Ĉ = P^(n+1)_k.",
+  "S = O_Y[t] over a base Y with t in degree 1: C = A^1_Y and Ĉ = P^1_Y.",
+  "S = k[x_0,...,x_n]/(f) for a homogeneous polynomial f of degree d: C is the hypersurface in A^(n+1)_k defined by f, and Ĉ is its closure in P^(n+1)_k.",
+  "S = Z[x,y] with x and y in degree 1 over the base Spec Z: C = A^2_Z and Ĉ = P^2_Z."
+ ],
+ "nonexamples": [
+  "P^n_k taken alone: it is the Proj of a graded algebra, but no affine object or closure pair is attached to it.",
+  "A^n_k with no grading specified: no graded algebra is given, so no projective counterpart is produced.",
+  "Proj applied to a plain ring with no grading: the construction is undefined, so no pair arises."
+ ],
+ "old_notion": "Cones over projective varieties embedded in a projective space over a field, taken as the affine variety of homogeneous equations together with its closure one dimension higher.",
+ "leak": []
+}

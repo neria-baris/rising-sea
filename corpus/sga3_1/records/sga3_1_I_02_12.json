@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_I_02#12",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 26,
+ "term": "opération d’un C-groupe sur un C-groupe",
+ "move": "Strengthen an action by requiring preservation of internal structure.",
+ "guiding_question": "When does an action preserve enough structure to form a composite object?",
+ "situation": "Let C be a category of test schemes, and consider group functors: functors on C whose values on each scheme S are groups G(S) and H(S), compatible with base change. Known: when a group functor N sits inside an ambient group functor as a normal subfunctor, conjugation by elements of the ambient functor carries N to itself, and this is the model example one has in mind. The aim is to construct semidirect products of group functors. Given two group functors, one wants a composite functor whose value on each S is the product of the two values, with multiplication defined pointwise by a twisted law. The naive attempt starts from an arbitrary way for one functor to move the other on each S. Such data does not by itself make the twisted multiplication well defined and associative on every fibre. What is missing is a notion P that a structure of this kind must satisfy so that each transformation used in the twist interacts properly with the group law on every fibre. Determine what P must be, so that the pointwise composition defines a group functor.",
+ "forbidden_terms": [
+  "opération d’un C-groupe sur un C-groupe",
+  "opère",
+  "operation",
+  "operates",
+  "action",
+  "automorphism",
+  "automorphisme",
+  "G-object"
+ ],
+ "reference": "Let G and H be C-groups. G operates on H when H carries a G-object structure, that is, a family of maps G(S) × H(S) → H(S) natural in S that makes H a G-object. The structure is required to satisfy the extra condition that for every S and every g in G(S), the induced bijection of H(S) is a group automorphism of H(S).",
+ "examples": [
+  "The trivial operation: G operates on any group H by identity maps, each of which is a group automorphism.",
+  "Conjugation: a group functor G operates on a normal subfunctor H of an ambient group functor by conjugation.",
+  "The group functor μ_n operates on G_a by multiplication by n-th roots of unity, which are additive automorphisms.",
+  "GL_n operates on G_a^n by linear substitution of coordinates, where each matrix gives an additive automorphism."
+ ],
+ "nonexamples": [
+  "Z/3 acting on itself by translation x ↦ x+1: the identity element is sent to a nonidentity element, so the map is not a group automorphism.",
+  "Z/2 acting on Z/2 × Z/2 by swapping (0,0) and (1,0) and fixing the other two elements: a bijection of the set that is not a homomorphism."
+ ],
+ "old_notion": "A plain G-set structure on H, i.e. an operation of G on the underlying set-valued functor H with no compatibility with the group law.",
+ "leak": []
+}

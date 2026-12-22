@@ -1,0 +1,33 @@
+{
+ "id": "sga2_X_01#4",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_X",
+ "page": 102,
+ "term": "anneau pur",
+ "move": "Specialise a property of pairs to its most local case, and show that the general property is the conjunction of these pointwise ones.",
+ "guiding_question": "Can my global property be checked at each point, and if so, which invariant of the local object is it and which operations on local objects preserve it?",
+ "situation": "Let A be a noetherian local ring with residue field k, and let X = Spec A with closed point x. Finite étale covers of the punctured spectrum X minus x are known to extend across x in several cases, including regular local rings of dimension at least 2 and complete intersections of dimension at least 3. In these examples, a small ball around the point with the point removed carries covers that all extend over the point. The quadric cone xy = z^2 is a two-dimensional complete intersection where extension fails: the double cover of the plane is étale only away from the vertex. The goal is to isolate a property of the single local ring A that separates these cases, so that extension of covers over every open neighbourhood of x can be settled by examining A alone. What is missing is a notion P of a local ring, stated intrinsically, that guarantees extension for all opens and whose failure is witnessed by the cone.",
+ "forbidden_terms": [
+  "pure",
+  "purity",
+  "pure pair",
+  "anneau pur",
+  "pureté",
+  "pur",
+  "Zariski-Nagata"
+ ],
+ "reference": "A noetherian local ring A, with X = Spec A and closed point x, is pure when the pair (X, {x}) is pure: for every open U of X, restriction of finite étale covers from U to U minus x is an equivalence of categories, that is, fully faithful and essentially surjective.",
+ "examples": [
+  "k[[x,y]], a regular local ring of dimension 2.",
+  "Z_p[[x]], a regular local ring of dimension 2.",
+  "k[[x,y,z]], a regular local ring of dimension 3.",
+  "k[[x,y,z,w]]/(xy - zw), a hypersurface and hence a complete intersection of dimension 3."
+ ],
+ "nonexamples": [
+  "k[[x,y,z]]/(xy - z^2), the quadric cone: a two-dimensional complete intersection whose punctured spectrum has covers that do not extend.",
+  "k[[t]], a discrete valuation ring of dimension 1, where a ramified quadratic extension of the fraction field has no étale extension over the ring."
+ ],
+ "old_notion": "",
+ "leak": []
+}

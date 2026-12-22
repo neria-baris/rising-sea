@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_01#6",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 6,
+ "term": "loi de composition interne",
+ "move": "Define a structure on an object as the same structure on all its sets of generalised elements, naturally in the test object.",
+ "guiding_question": "If my objects have no usable elements, what plays the role of an element, and does the familiar structure make sense on all of them compatibly?",
+ "situation": "Let C be a category whose objects are schemes, and let h denote the functor sending an object X to its functor of points, Hom(-, X). We know that h is fully faithful, so any structure that the sets h(X)(Y) carry for all test objects Y can be recovered from morphisms in C. The model case is the affine schemes G_a, G_m and GL_n: for every test scheme Y, the Y-valued points of each one carry an associative operation with identity and inverses, and these operations change compatibly when Y is replaced by another test scheme. We want to treat an arbitrary object X of an arbitrary category in the same way, so that its structure is available later without being redone for each new category. The difficulty is that X has no usable elements, so no operation on its underlying set is available. The diagrammatic formulation requires a product X×X to exist and forces each axiom to be rewritten by hand. What is missing is a notion P that equips X with a structure of this kind, stated using morphisms of C alone, so that the set-theoretic identities transfer automatically to every test object.",
+ "forbidden_terms": [
+  "internal composition law",
+  "loi de composition interne",
+  "composition law",
+  "law of composition",
+  "composition",
+  "group object"
+ ],
+ "reference": "Given an object X of C, an internal composition law on X is a morphism of functors μ: h_X × h_X → h_X from C^op to Set, that is, for each object Y of C, a binary operation on the set Hom(Y, X) that is compatible with precomposition by morphisms Y' → Y. Equivalently, when the product X × X exists in C, it is a morphism μ: X × X → X whose induced maps on Hom(Y, -) are the given operations.",
+ "examples": [
+  "G_a, the affine line with addition: for each Y, Hom(Y, G_a) is the ring of functions on Y with the operation of addition, compatible with pullback.",
+  "G_m, the affine line with multiplication: for each Y, Hom(Y, G_m) is the group of units with the operation of multiplication, compatible with pullback.",
+  "GL_n: for each Y, the invertible n×n matrices over the coordinate ring of Y, with matrix multiplication, compatible with change of Y.",
+  "A constant object X = Spec k with the trivial operation on each Hom(Y, X): the operation is compatible with precomposition because Hom(Y, X) is a single point."
+ ],
+ "nonexamples": [
+  "A binary operation defined only on the k-points of the affine line for one fixed field k, with no extension to Hom(Y, X) for other test schemes Y.",
+  "A family of binary operations, one on each Hom(Y, X), chosen independently for each Y, so that the operations are not compatible with pullback along morphisms Y' → Y.",
+  "A morphism X × X → X in C that is not associative on Hom(Y, X) for some test scheme Y, so that the induced operations fail a required identity."
+ ],
+ "old_notion": "A group structure on the underlying set of a scheme, which exists only for points over a fixed field and cannot be transported along arbitrary morphisms.",
+ "leak": []
+}

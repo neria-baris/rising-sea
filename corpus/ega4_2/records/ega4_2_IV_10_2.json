@@ -1,0 +1,32 @@
+{
+ "id": "ega4_2_IV_10#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~2",
+ "page": 74,
+ "term": "multiplicité séparable de K (ou de X) sur k",
+ "move": "Count stable components revealed by a change of context.",
+ "guiding_question": "How many pieces appear after passing to a setting where all splitting is visible?",
+ "situation": "We study an integral scheme X of finite type over a field k. Over k it is irreducible, so it appears as a single piece. Over an algebraic closure of k, however, it may break into several pieces. The field Q(∛2) over Q is a single point, yet over Q̄ it becomes three points. The model example is a polynomial that factors into distinct linear factors over an algebraic closure, which records exactly this kind of splitting. We want to attach to X a single integer, or an infinite value when no finite count exists, that measures how far X splits and does not depend on the choice of algebraic closure. Ordinary irreducibility says nothing about how many pieces appear after extension, so it cannot serve this purpose. We need a notion P that counts those pieces in a setting where all splitting is visible. Such a notion would let us identify the case where X splits into exactly one piece with the case where X stays irreducible under every extension of k, a link we will need later. Without P we cannot distinguish Q(∛2) from Q(i) by any invariant that behaves well under base change.",
+ "forbidden_terms": [
+  "separable multiplicity",
+  "multiplicité séparable",
+  "geometric number",
+  "nombre géométrique",
+  "geometric components",
+  "separable"
+ ],
+ "reference": "The separable multiplicity of X over k is the number of irreducible components of X ⊗_k k̄ (the geometric components of X), when this number is finite, and +∞ otherwise. For a field extension K of k, the separable multiplicity of K over k is the number of irreducible components of Spec(K ⊗_k k̄), under the same convention.",
+ "examples": [
+  "Spec k over k: the value is 1.",
+  "Spec Q(∛2) over Q: Q(∛2) ⊗ Q̄ ≅ Q̄³, so the value is 3.",
+  "Spec Q(i) over Q: the value is 2.",
+  "Spec F_p(t)(t^(1/p)) over F_p(t): the extension is purely inseparable, so the value is 1."
+ ],
+ "nonexamples": [
+  "Spec Q(∛2) over Q: it is irreducible over Q, yet its value is 3, so it fails the condition that the value equal 1.",
+  "Spec Q(√2) over Q: it is a single point over Q, yet its value is 2, so a notion based only on irreducibility would wrongly classify it."
+ ],
+ "old_notion": "Ordinary irreducibility of X over k, i.e. the number of irreducible components of X itself, which ignores splitting after extension of the base field.",
+ "leak": []
+}

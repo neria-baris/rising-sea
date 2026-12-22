@@ -1,0 +1,33 @@
+{
+ "id": "ega3_1_0_03#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 21,
+ "term": "suite spectrale dans une catégorie abélienne C",
+ "move": "Separate the bare data of an approximation process from the graded list of convergence properties that individual theorems require.",
+ "guiding_question": "Which parts of my notion are data that always exist, and which are finiteness assumptions I should name and impose only when used?",
+ "situation": "We work in an abelian category C and want to compute the cohomology of a complex that arises from a map or from a filtered object. In the model case, Leray's computation for a continuous map yields an object that stabilises after finitely many steps when the situation is first-quadrant, so the final answer is determined by finite data. The problem is that the hypercohomology sequences of Section 11.4 and later involve complexes unbounded in one or both directions. There, stabilisation cannot be assumed, and the limiting subobjects are not determined by any finite stage. Our goal is to build an object that handles these sequences in Chapter III, with a clear account of which convergence hypotheses are used. Different proofs appeal to different finiteness conditions: sometimes stationarity of kernels, sometimes stationarity of images, sometimes exhaustiveness of a filtration. We need a notion P that captures the data always available for such a sequence and keeps the finiteness assumptions separate, so that they can be invoked one at a time.",
+ "forbidden_terms": [
+  "spectral sequence",
+  "suite spectrale",
+  "spectral",
+  "E_r-terms",
+  "abutment",
+  "E_infinity"
+ ],
+ "reference": "A spectral sequence in C is a system consisting of objects E_r^{p,q} for r at least a starting index, with differentials d_r of bidegree (r, 1-r) satisfying d_r composed with d_r equal to zero, isomorphisms identifying Z_r/B_r with E_{r+1}, subobjects B_k and Z_k of E_r, and a filtration on each E^n whose graded pieces are identified with E_infinity^{p,q}, subject to compatibility data (a)-(f). No stabilisation of the pages, boundedness of the filtration, or finiteness of Z_k or B_k is required.",
+ "examples": [
+  "Leray's sequence H^p(Y, R^q f_* F) converging to H^{p+q}(X, F) for a continuous map f: X to Y and a sheaf F, in the first-quadrant case.",
+  "The sequence attached to a double complex with a bounded filtration, where all pages stabilise after finitely many steps.",
+  "The sequence of an exhaustive filtration on an unbounded complex of abelian groups, where the pages need not stabilise.",
+  "The sequence of a composite of two right-derived functors, with the filtration on the target identified with the graded pieces of the abutment."
+ ],
+ "nonexamples": [
+  "A tower of complexes with maps between them but no isomorphisms identifying the homology of each term with the next page.",
+  "A bigraded object with differentials squaring to zero whose homology is never identified with the next page, so the sequence of pages is not defined.",
+  "A filtration on an object with no identification of its graded pieces with the limiting terms, so the filtered object carries no convergence data."
+ ],
+ "old_notion": "The earlier notion requiring the pages to stabilise after finitely many steps, with convergence built into the object.",
+ "leak": []
+}

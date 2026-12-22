@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_18#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 145,
+ "term": "hensélisé strict de A relativement à i",
+ "move": "Remove the automorphisms that block a canonical limit by decorating each object with a map to a fixed reference, and record the dependence on the reference as part of the statement.",
+ "guiding_question": "Where is my universal object non-unique because of symmetries, and what extra marking on each approximation would make the comparison maps unique?",
+ "situation": "Let A be a local ring with residue field k, and fix a separable closure Ω of k together with a chosen embedding of k into Ω. A model case is a field k, where Ω is its separable closure and the relevant approximations are the finite separable extensions that sit inside Ω. A more interesting model is A = Z_p: one expects a canonical local A-algebra whose residue field is the algebraic closure of F_p, sitting inside the maximal unramified extension of Q_p, with the Galois group of the residue field acting on it. Geometrically, the stalk of the étale site at a geometric point should be such an object. The goal is to build a canonical local A-algebra with residue field Ω by taking a limit over a family of local A-algebras that are étale-like over A and whose residue fields map into Ω. The difficulty is that a separable closure is unique only up to non-unique isomorphism, so the natural maps between approximations are not determined by the data, and the directed system cannot be formed as it stands. What is missing is a notion P that rigidifies each approximation, so that comparison maps become unique and the limit depends only on A and the embedding up to unique isomorphism. Once P is available, one should check that changing the closure induces a compatible isomorphism of the resulting objects.",
+ "forbidden_terms": [
+  "strict henselization",
+  "hensélisé strict",
+  "strictly henselian",
+  "strictly local",
+  "henselization",
+  "strict henselian"
+ ],
+ "reference": "For a local ring A with residue field k and an embedding i of k into a separable closure Ω of k, the strict henselization of A relative to i is the inductive limit of the system of essentially étale local A-algebras (A_λ) whose residue fields embed compatibly into Ω via i. It is a strictly local ring whose residue field is identified with Ω through i. The construction is determined up to unique isomorphism by the pair (A, i).",
+ "examples": [
+  "k a field, A = k, i the inclusion of k into its separable closure Ω: the strict henselization is Ω itself.",
+  "A = Z_p, i: F_p → F̄_p: the ring of integers of the maximal unramified extension of Q_p.",
+  "A = F_p[x] localized at the origin, i: F_p → F̄_p: the étale local ring at a geometric point over the origin.",
+  "A = Z_p, with the residue field embedded into a fixed algebraic closure of F_p, viewed up to unique isomorphism as the limit of finite unramified extensions."
+ ],
+ "nonexamples": [
+  "Z_p itself: it is henselian, but its residue field F_p is not separably closed, so it is not strictly local.",
+  "Z_(p): it is local with residue field F_p, but it is not henselian, so it is not its own strict henselization.",
+  "A field F_p(x) localized at a closed point: its residue field is a finite field, so it lacks the separable closure data."
+ ],
+ "old_notion": "Henselization of A: the universal henselian local A-algebra with the same residue field, which fixes no separable closure and so cannot record an embedding of the residue field.",
+ "leak": []
+}

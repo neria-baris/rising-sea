@@ -1,0 +1,32 @@
+{
+ "id": "sga2_XI_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_XI",
+ "page": 109,
+ "term": "anneau local noethérien parafactoriel",
+ "move": "Specialize a relative property to the smallest local case and prove that the general property is the conjunction of these pointwise ones.",
+ "guiding_question": "Can my global or relative condition be tested one point at a time, and what is the smallest object on which that test makes sense?",
+ "situation": "Consider a local ring A of dimension at least 2 whose closed point is the only place where the desired behaviour might fail. A regular local ring is the model case: invertible sheaves on the complement of the closed point are all trivial, and sections defined off the closed point extend across it. That complement plays the role of the link of a singular point. For a general local ring, one wants to know when this extension behaviour holds for every open neighbourhood of the closed point and every invertible object defined there, and whether it can be checked on A alone. The obstacle is that the natural formulation quantifies over all open sets and depends on the global pair consisting of the spectrum and the chosen closed set, so local algebra, completion and induction on dimension cannot be applied to it directly. A pointwise companion already exists: a depth bound at the closed point is forced by full faithfulness of the extension. The open question is whether a notion P, asserting that the full extension property holds, can be reduced to a statement about the local ring itself, and what is the smallest object on which such a test makes sense. Passage to complete rings and descent along faithfully flat maps are natural tools, but it is not known whether the converse of the passage to completions holds.",
+ "forbidden_terms": [
+  "parafactorial",
+  "parafactoriel",
+  "parafactorial local ring",
+  "anneau parafactoriel",
+  "parafactoriality"
+ ],
+ "reference": "A noetherian local ring A is parafactorial if the pair (Spec A, {closed point}) is parafactorial. For a pair (X, Z) with X a scheme and Z a closed subset, the pair is parafactorial when, for every open subset V of X, the restriction functor from invertible sheaves on V to invertible sheaves on V minus Z is an equivalence of categories. Taking X = Spec A and Z the closed point gives the local notion.",
+ "examples": [
+  "A regular local ring of dimension at least 2, such as k[[x,y]] or k[[x,y,z]], where invertible sheaves on the punctured spectrum are trivial and the depth is at least 2.",
+  "A complete local unique factorization domain of dimension at least 2, such as k[[x,y,z]], which is factorial and hence parafactorial.",
+  "A local ring of a smooth point of a variety of dimension at least 2 over an algebraically closed field, localized at that point.",
+  "A local ring A such that its completion is parafactorial and A is faithfully flat over a local ring with the same completion data, as in the descent statement for parafactoriality."
+ ],
+ "nonexamples": [
+  "The local ring k[[x,y,z]]/(xz - y^2) at the vertex of the quadric cone, whose punctured spectrum has nontrivial class group Z/2, so Pic of the punctured spectrum is nonzero.",
+  "The local ring at the vertex of a cone over an elliptic curve embedded by a line bundle of degree 3, where depth is 2 but the Picard group of the punctured spectrum is infinite.",
+  "The regular local ring k[[t]] of dimension 1, whose depth is 1, so the extension property along the closed point fails."
+ ],
+ "old_notion": "Factoriality: a local ring is factorial if it is a unique factorization domain. Factorial rings are parafactorial, and parafactoriality is the weaker notion.",
+ "leak": []
+}

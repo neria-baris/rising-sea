@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_X_04#7",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 90,
+ "term": "groupe fondamental élargi π",
+ "move": "Replace a compatible system by its limit only when the projections retain the information.",
+ "guiding_question": "When does a limit retain enough information to replace a whole inverse system?",
+ "situation": "Let S be a connected scheme with a geometric point ξ, and let Π be a group equipped with a compatible family of quotients π_i, indexed by finite stages. For finite étale covers the familiar construction works well: the finite quotients of Π, taken over all stages and compatible with the transition maps, assemble into a single group whose finite-index open subgroups classify the finite Galois covers. The open question is how to describe infinite Galois bundles. One wants a single group that still sees every finite-stage quotient, even when the canonical maps from Π to the stages do not reach all of each stage. In such a setting the finite picture breaks down, because a compatible family of groups can assemble into a group whose projections miss part of each stage. One is trying to prove that torsor classes for infinite covers are classified by continuous homomorphisms into a suitable group. What is missing is a notion P that identifies when the assembled group retains enough information to replace the whole compatible family of stages.",
+ "forbidden_terms": [
+  "extended fundamental group",
+  "groupe fondamental élargi",
+  "projective limit",
+  "inverse limit",
+  "surjective",
+  "extended"
+ ],
+ "reference": "Let Π be a group with canonical maps Π → π_i onto a projective system of groups π_i indexed by stages. When every canonical map Π → π_i is surjective, the projective limit π = lim π_i is called the extended fundamental group of S at ξ.",
+ "examples": [
+  "Π = Z_2 (the 2-adic integers) with π_i = Z/2^i Z: every projection is surjective and the limit is Z_2.",
+  "Π = Z with π_n = Z/nZ for all n ≥ 1: every reduction map is surjective and the limit is the profinite integers Ẑ.",
+  "The absolute Galois group of Q, with π_i the Galois groups of finite subextensions: every restriction map from the full group is surjective.",
+  "A finite group G with a single stage π_1 = G and Π = G: the only canonical map is the identity, which is surjective."
+ ],
+ "nonexamples": [
+  "Π = Z with π_1 = Z and canonical map multiplication by 2, whose image 2Z is a proper subgroup of π_1.",
+  "Π = Z/2 mapping into π = Z/4 by 1 ↦ 2: the map is injective but its image is a proper subgroup.",
+  "Π = Z with π_1 = Z/2 by reduction (surjective) and π_2 = Z/4 by 1 ↦ 2 (not surjective): one stage fails, so the family does not qualify."
+ ],
+ "old_notion": "The profinite fundamental group, obtained as the limit of finite quotients over finite étale covers, which only captures finite Galois covers.",
+ "leak": []
+}

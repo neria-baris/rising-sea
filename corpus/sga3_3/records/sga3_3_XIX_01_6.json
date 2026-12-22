@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XIX_01#6",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 9,
+ "term": "rang semi-simple rgss",
+ "move": "Measure a residual invariant after factoring out a canonical part.",
+ "guiding_question": "How much of an invariant remains after a distinguished component is removed?",
+ "situation": "Let k be a field and G a smooth affine connected k-group. For G = GL_n, the scalar torus is a central one-dimensional subgroup, and the quotient by it is PGL_n, which carries the invariant value n-1. One wants a numerical invariant of an arbitrary such G that records only the contribution of the part of G that is not central torus, so that scalar factors do not inflate the count. The natural candidate, the rank of a reductive group, counts every torus factor, including the central ones, and so overshoots for GL_n, giving n instead of n-1. The rank invariant is well understood for reductive groups, with a complete decomposition into central and non-central contributions, so the difficulty reduces to producing a canonical quotient of G on which that invariant applies. What is missing is a notion P: a construction, intrinsic to G and stable under base change, that discards the portion of G carrying the central tori and leaves a group to which the rank invariant applies. Once a notion P is available, one must check it on examples such as GL_n, its forms, and products with tori, and show it is independent of the chosen field.",
+ "forbidden_terms": [
+  "rang semi-simple",
+  "semi-simple rank",
+  "semisimple rank",
+  "rgss",
+  "radical",
+  "rad(G)",
+  "semi-simple",
+  "semisimple"
+ ],
+ "reference": "For a smooth affine connected k-group G, let rad(G) be its radical, the largest connected normal solvable closed k-subgroup of G. Then the semi-simple rank rgss(G) is the reductive rank of the quotient G/rad(G), so it counts the rank that remains after the radical is removed.",
+ "examples": [
+  "GL_2 over k: rad is the central G_m, the quotient PGL_2 has rgss = 1.",
+  "SL_n over k: rad is trivial, so rgss(SL_n) = n-1.",
+  "G_m x SL_2 over k: rad is the G_m factor, the quotient SL_2 has rgss = 1.",
+  "A split torus G_m^r over k: rad is the whole group, the quotient is trivial, so rgss = 0."
+ ],
+ "nonexamples": [
+  "GL_n over k: its reductive rank is n, which is not rgss(GL_n) = n-1.",
+  "G_m over k: its reductive rank is 1, but rgss(G_m) = 0.",
+  "Z/2 over k: finite and not connected, so it lies outside the scope of the definition."
+ ],
+ "old_notion": "The reductive rank rred(G) of G, which counts central torus factors that the semi-simple rank discards.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_07#1",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": "54",
+ "term": "foncteurs dérivés droits R^n f_* (images directes supérieures)",
+ "move": "Turn an invariant of an object into an invariant of a map by computing it locally over the target and deriving the pushforward.",
+ "guiding_question": "Can my global invariant be computed fibrewise over a parameter space, so that it becomes a structured object varying with the parameter?",
+ "situation": "We work with a continuous map between topological spaces, f: X → Y, and a sheaf of abelian groups F on X. For a single space, the cohomology groups H^n(X, F) are well behaved: they are abelian groups, they are computed by injective resolutions, and when Y is a point they recover ordinary sheaf cohomology, for instance the groups of a coherent sheaf on a projective variety. The difficulty is that these absolute groups see only global sections of the whole space. They do not localize over a general base Y. Restricting attention to the sets f^{-1}(V) for open V in Y produces a family of groups indexed by the open sets of the base, and we want these to assemble into a single structured object on Y. The goal is a sheaf on Y that is a module over the functions on Y, and that is universal among cohomological functors attached to f. Such an object would support products, composition maps and hypercohomology, and it would be the setting for finiteness and comparison theorems. What is missing is a notion P that makes this assembly canonical: it must be independent of the choice of injective resolution, and it must compare the two natural ways of computing the invariant. Without P, we can compare the groups only one open set at a time, with no guarantee that the resulting structure is coherent.",
+ "forbidden_terms": [
+  "higher direct image",
+  "R^n f_*",
+  "derived functor",
+  "right derived functor",
+  "direct image",
+  "images directes supérieures",
+  "foncteurs dérivés droits"
+ ],
+ "reference": "For a continuous map f: X → Y and a sheaf of abelian groups F on X, the higher direct image R^n f_* F is the n-th right derived functor of the direct image f_*, computed using injective resolutions of F. It is the sheaf on Y associated to the presheaf V ↦ H^n(f^{-1}V, F). When F is a sheaf of O_X-modules, R^n f_* F is naturally an O_Y-module.",
+ "examples": [
+  "f: X → point with F any abelian sheaf: R^n f_* F is the constant sheaf on the point with value H^n(X, F).",
+  "The projection X × Y → Y with F the constant sheaf Z on a compact nice X: the stalk of R^n f_* Z at y is H^n(X, Z).",
+  "The inclusion j: U → X of an open set: R^1 j_* F measures the failure of sections over U to extend to X.",
+  "A proper morphism f of a projective variety X over a base S, with F a coherent sheaf: R^n f_* F is a coherent sheaf on S."
+ ],
+ "nonexamples": [
+  "The presheaf V ↦ H^n(f^{-1}V, F) before sheafification: it is not a sheaf in general.",
+  "The global group H^n(X, F) regarded as a module over the global functions only: it is not a sheaf on Y.",
+  "The direct image f_* F for n ≥ 1: it is the zeroth term only and carries no higher cohomological information."
+ ],
+ "old_notion": "Absolute cohomology groups H^n(X, F) of the total space, which are not sheaves over the base.",
+ "leak": []
+}

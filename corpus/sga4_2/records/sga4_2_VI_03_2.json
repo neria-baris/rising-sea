@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_VI_03#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 127,
+ "term": "topos localement parfait",
+ "move": "Require perfection on a covering family of slices.",
+ "guiding_question": "How can a stable local calculus work without a global bound?",
+ "situation": "Consider a topos E of sheaves in which one studies coherent objects and wants finite-colimit stability of a class of constructible objects. The model example is a space that can be split into open pieces, on each of which a well-behaved calculus of constructible sets is available and behaves as expected. The goal is to transfer this calculus to the whole topos, so that constructible objects remain stable under finite colimits. The difficulty is that the calculus on each piece is only useful there: nothing in the setting supplies a global compact terminal object against which the constructions could be bounded, and the constructibility properties proven on pieces do not automatically glue to the whole. One is trying to identify a notion P that a topos may satisfy so that the usual finiteness results hold globally. Such a notion should be checkable on pieces of a collection whose union exhausts the final object, and it should yield stability of constructible objects under finite colimits without any global bound. What is missing is the right condition on those pieces that makes this gluing possible.",
+ "forbidden_terms": [
+  "locally perfect",
+  "topos localement parfait",
+  "localement parfait",
+  "perfect",
+  "parfait",
+  "covering family"
+ ],
+ "reference": "A topos E is locally perfect if there exists a family (X_i)_{i in I} of objects of E whose union covers the final object, such that for every i in I the induced topos E/X_i is perfect. Equivalently, the slices E/X_i over the family members are perfect and jointly exhaust the final object. Any perfect topos is locally perfect, by taking the family consisting of the final object alone.",
+ "examples": [
+  "The topos of sets, which is perfect and hence locally perfect via the family {1}.",
+  "Any perfect topos E, using the single object 1 as the family, since E/1 = E.",
+  "A topos E with a finite family of objects X_i whose slices E/X_i are each perfect and whose images jointly cover the final object.",
+  "The topos of sheaves on a finite topological space whose open pieces are each perfect in the induced topos."
+ ],
+ "nonexamples": [
+  "A topos E that is not perfect and in which no slice E/X_i over a family covering the final object is perfect.",
+  "A topos whose slices over a family covering the final object are each non-perfect, even though the family is nonempty and exhausts the final object.",
+  "A topos where the only available family covering the final object consists of objects whose slices fail the perfectness requirement."
+ ],
+ "old_notion": "A global perfectness requirement on the topos itself, with no covering family of pieces: the final object must be perfect, so the calculus must provide a single global compact terminal object.",
+ "leak": []
+}

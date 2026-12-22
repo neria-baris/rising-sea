@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XIX_01#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 6,
+ "term": "radical unipotent radu(G)",
+ "move": "Extract the maximal invariant component of a specified unipotent type.",
+ "guiding_question": "Which part of a solvable obstruction must vanish while its toric part is allowed?",
+ "situation": "Let G be a linear algebraic group over an algebraically closed field, and suppose one wants to measure how far G is from being reductive. Part of the obstruction sits inside a normal subgroup of G, and this subgroup may contain a torus that one wants to keep. The model case is the upper triangular group B in GL_n: its strictly upper triangular matrices form a normal subgroup, and quotienting by them leaves the diagonal torus, which is exactly the reductive information one wants to retain. The aim is to single out a canonical subgroup N of G such that removing N kills the obstruction to reductivity while leaving torus factors intact. Taking the entire normal subgroup of this kind is too crude: it can swallow a torus and exclude useful reductive groups. What is missing is a notion P that picks out the correct subgroup. One wants P to be canonical, to behave well under homomorphisms, and to be computable on centralizers of tori, where an explicit intersection formula should identify it.",
+ "forbidden_terms": [
+  "unipotent radical",
+  "radical unipotent",
+  "radu(G)",
+  "unipotent",
+  "radical",
+  "partie unipotente",
+  "unipotent part"
+ ],
+ "reference": "For a linear algebraic group G over a field, the unipotent radical R_u(G) is the unipotent part of the radical R(G). Equivalently, it is the largest smooth connected unipotent normal subgroup of G. The source phrases this as the largest smooth connected invariant unipotent subgroup of G.",
+ "examples": [
+  "The strictly upper triangular matrices U_n inside the upper triangular group B of GL_n.",
+  "The group of matrices [[1,x],[0,1]] inside the Borel subgroup of GL_2, which is its unipotent radical.",
+  "The additive group G_a, which is its own unipotent radical.",
+  "The trivial group, which is the unipotent radical of any torus G_m^r."
+ ],
+ "nonexamples": [
+  "The diagonal torus G_m^2 of GL_2: its unipotent radical is trivial, not the torus itself.",
+  "The Borel subgroup B of GL_2: it is connected and normal in itself, but it contains a torus, so it is not unipotent.",
+  "The full radical of B in GL_n, which is B itself and contains the diagonal torus."
+ ],
+ "old_notion": "The full radical R(G), the maximal connected normal solvable subgroup of G, which may contain a torus.",
+ "leak": []
+}

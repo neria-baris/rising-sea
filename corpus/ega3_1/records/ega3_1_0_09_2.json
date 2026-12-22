@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_09#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~2",
+ "page": 67,
+ "term": "système projectif essentiellement constant",
+ "move": "Replace an infinite limit, piece by piece, by the value reached after finitely many steps.",
+ "guiding_question": "Which finite-resolution views of my infinite object stop changing, so that no limiting argument is needed for them?",
+ "situation": "We work in an abstract abelian category C with an inverse tower of objects indexed by the natural numbers, where morphisms go from higher to lower indices. Take the basic tower M/I^{k+1}M, with I an ideal acting on M. Its p-th graded layer I^pM/I^{p+1}M is fixed once k passes p, so each fixed degree is settled after finitely many steps, although the whole object is never settled. We want to build limit objects for such towers, define the graded object of a tower, and identify the graded terms of a limit spectral sequence with stable data. A general projective limit may not exist in C, and when it exists it need not commute with the graded functor or with homology. Suppose a notion P holds for some towers and fails for others, and that P would make the limit construction well behaved. Determine which towers satisfy P, prove that P is preserved by the graded functor and by homology, and show that P makes the limit computable degreewise.",
+ "forbidden_terms": [
+  "essentially constant",
+  "essentiellement constant",
+  "projective system",
+  "constant system",
+  "eventually isomorphic",
+  "stabilizes",
+  "stationary"
+ ],
+ "reference": "An inverse system (A_k, f_k : A_{k+1} -> A_k) indexed by the natural numbers is essentially constant if there exists an index K such that every transition morphism f_k with k >= K is an isomorphism. Thus the tail of the system is constant up to isomorphism, while the early terms may vary arbitrarily.",
+ "examples": [
+  "The constant system M <- M <- M <- ... with all transition maps the identity on M.",
+  "A_k = Z for all k, with f_k = multiplication by 2 for k < 3 and f_k = identity for k >= 3 (essentially constant with K = 3).",
+  "A_k = 0 for k < 5 and A_k = Z/3 for k >= 5, with identity maps from index 5 on (essentially constant with K = 5).",
+  "A_k = Z/2 for all k with f_k the identity for k >= 1 and f_0 equal to the zero map (essentially constant with K = 1)."
+ ],
+ "nonexamples": [
+  "Z <- Z <- Z <- ... with every transition map multiplication by 2, so no transition map is an isomorphism.",
+  "Z/2^{k+1} -> Z/2^k reduction maps, where each transition map is surjective but not injective.",
+  "Nonzero vector spaces V_k with all transition maps zero, so no transition map is an isomorphism."
+ ],
+ "old_notion": "A constant system with all transition morphisms equal to identities, which is a strictly stronger condition.",
+ "leak": []
+}

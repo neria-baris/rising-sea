@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_V_04#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 30,
+ "term": "Hom_{A,Z}, Ext_{A,Z} (groupes et faisceaux Ext à supports dans Z)",
+ "move": "Derive internal and global Hom with closed supports.",
+ "guiding_question": "How can derived Hom obstructions be isolated on a closed part of a topos?",
+ "situation": "Let X be a topos with a sheaf of rings A, and let Z be a closed subtopos with open complement U. The ordinary internal Hom sheaf Hom_A(M,N) between A-modules M and N, together with its derived Ext sheaves, is well understood. Local sections of this Hom over X serve as the model example: morphisms and their obstructions can be computed sheaf by sheaf. The goal is to build Ext invariants for morphisms that can be read off on the closed part Z, so that obstructions living on Z can be separated from those living on U. The ordinary Hom does not achieve this, because it contains morphisms that are nonzero on U and therefore mix the two parts. What is missing is a notion P that selects, inside these Hom sheaves, the morphisms with the desired behaviour on Z, that is stable under passage to derived functors, and that is linked by long exact sequences to ordinary Ext and to Ext computed on U. How should such a notion P be defined so that derived obstructions can be isolated on a closed part of a topos?",
+ "forbidden_terms": [
+  "Hom_{A,Z}",
+  "Ext_{A,Z}",
+  "supported Ext",
+  "Ext with supports",
+  "Ext à supports",
+  "support",
+  "supported morphisms"
+ ],
+ "reference": "For a closed subtopos Z of a topos X with open complement U, Hom_{A,Z}(M,N) is the subsheaf ℋ^0_Z(Hom_A(M,N)) of the internal Hom sheaf consisting of the morphisms M→N whose support lies in Z. Its right derived functors Ext^q_{A,Z}(M,N) are the Ext sheaves with supports in Z, and Ext^q_{A,Z}(X;M,N) are their global sections over X.",
+ "examples": [
+  "The zero morphism M→N, which vanishes on U.",
+  "Any morphism M→i_*L, where i: Z→X is a closed immersion and L is a sheaf on Z, since i_*L vanishes on U.",
+  "Any morphism between two skyscraper sheaves at a point of Z, when X is R and Z is {0}, since both sheaves vanish on U.",
+  "Any morphism M→N where M vanishes on U, since its restriction to U is then zero."
+ ],
+ "nonexamples": [
+  "The identity morphism of A_X, which is nonzero on U whenever U is nonempty.",
+  "The extension by zero j_!A_U→A_X, which restricts to an isomorphism on U.",
+  "A morphism A_X→A_X given by multiplication by a unit, which is nonzero on every open part of U."
+ ],
+ "old_notion": "The ordinary internal Hom Hom_A(M,N) and its Ext sheaves, with no condition on where the morphisms are nonzero.",
+ "leak": []
+}

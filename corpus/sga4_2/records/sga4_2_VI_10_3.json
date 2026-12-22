@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_10#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 186,
+ "term": "topos localisé de E en le point p",
+ "move": "Take the universal limit over neighborhoods and use its mapping property to describe induced points.",
+ "guiding_question": "How can a construction at a point retain neighborhood information and behave functorially?",
+ "situation": "Consider a topos E and one of its points p. For a topological space at a point p, the neighbourhoods of p form a system of slices, and from this system one can build a germ-like object that records local behaviour at p. The aim is a comparable construction for an arbitrary topos E at p: one wants a topos that describes the points of E concentrated at p, and one wants those points to be understood as generalizations of p. An individual slice E/X over a chosen neighbourhood X of p depends on that choice and does not capture the whole system of neighbourhoods. Known facts: the points of E are organized over the points of E, and each slice carries local information. Missing is a notion P that produces a single topos from the entire system of neighbourhoods of p, without selecting one neighbourhood. One must show that the points of this topos are the generalizations of p in E, and that the construction is functorial in morphisms of points. One must also check that it is coherent when E is locally coherent.",
+ "forbidden_terms": [
+  "localized topos",
+  "topos localisé",
+  "localised topos",
+  "Loc_p(E)",
+  "fibred topos",
+  "localized at a point",
+  "fibre over p"
+ ],
+ "reference": "For a topos E and a point p of E, the localized topos Loc_p(E) is the fibre over p of the fibred topos Loc(E) → Point(E), where Loc(E) is the fibred topos over Point(E) whose fibres are the slices. Equivalently, by 8.4.2.1, Loc_p(E) is the limit of the slice topoi E/X taken over the neighbourhoods X of p.",
+ "examples": [
+  "E = Set, with its unique point p: Loc_p(E) is equivalent to Set.",
+  "E = Sh(X) for a finite topological space X, at a point p with minimal open neighbourhood U_p: Loc_p(E) is equivalent to Sh(U_p).",
+  "E = Sh(S) for the Sierpinski space S, at the point whose minimal open neighbourhood is the open point: Loc_p(E) is the topos of sheaves on that one-point open set.",
+  "E = Sh(X) for a finite poset-like space X, at any point p: Loc_p(E) is the topos of sheaves on the minimal open neighbourhood of p."
+ ],
+ "nonexamples": [
+  "The slice E/X for one fixed neighbourhood X of p: it depends on the chosen X and does not use the whole system of neighbourhoods.",
+  "The full topos E itself, with no localization at p: it does not retain the neighbourhood information at the point.",
+  "Sh(R) at the point 0, if one only remembers the single open interval (-1,1): this is a slice for one neighbourhood, not the assembled object."
+ ],
+ "old_notion": "The slice topos E/X over a single chosen neighbourhood X of p.",
+ "leak": []
+}

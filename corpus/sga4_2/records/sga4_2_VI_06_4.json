@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_06#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~2",
+ "page": 150,
+ "term": "catégorie fibrée",
+ "move": "Add stability under composition to the existence of universal lifts.",
+ "guiding_question": "What additional stability turns available universal operations into a coherent system?",
+ "situation": "Let π: ℱ → ℰ be a functor between categories, where objects of ℱ sit over objects of the base ℰ. The model case is familiar: for spaces over varying base spaces, pulling back a projection along a base map gives a projection over the new base, and successive pullback projections compose to a single pullback projection. The aim is to isolate a property of such a functor that captures this behaviour for an arbitrary base category, so that every arrow of ℰ can be transported to ℱ and the transports along composable arrows can be compared coherently. In the examples at hand, individual transports exist, but existence of individual transports alone does not control what happens to composites. Two good transports over composable base maps may fail to combine into a good transport over the composite, so repeated change of base need not act as a single change of base. What is missing is a stability requirement under composition that turns the available canonical operations into a coherent system, from which inverse-image functors and their comparison isomorphisms can be built. Identify a notion P of functor with this property, and show that it is the right framework for these constructions.",
+ "forbidden_terms": [
+  "catégorie fibrée",
+  "fibered category",
+  "fibred category",
+  "fibered",
+  "prefibered",
+  "cartesian",
+  "cartésien"
+ ],
+ "reference": "A category ℱ with a functor π: ℱ → ℰ is fibered over ℰ when it is prefibered over ℰ, meaning every morphism of ℰ admits a cartesian morphism in ℱ with any given target over its codomain, and the composite of any two composable cartesian morphisms of ℱ is again cartesian.",
+ "examples": [
+  "The identity functor 1_ℰ: ℰ → ℰ, in which every morphism is cartesian, so composites of cartesian morphisms are automatically cartesian.",
+  "The codomain functor cod: Arr(ℰ) → ℰ for a category ℰ with pullbacks, where cartesian morphisms are the pullback squares.",
+  "The projection from the Grothendieck construction of a pseudofunctor ℰ^op → Cat to ℰ, whose cartesian morphisms are the reindexing arrows.",
+  "The projection from the category of sets over varying bases to the base category, where cartesian morphisms are the pullback squares of sets."
+ ],
+ "nonexamples": [
+  "A discrete category with two objects over the arrow category 0 → 1, with object 0 over 0 and object 1 over 1; the arrow 0 → 1 has no cartesian lift.",
+  "A functor over a chain of three objects where every arrow has a cartesian lift, but the composite of two cartesian arrows is not cartesian.",
+  "The inclusion of a single object into a category with a non-identity endomorphism-free arrow out of it, where the arrow leaving the object cannot be lifted."
+ ],
+ "old_notion": "Prefibered functor: every morphism of the base has a cartesian lift, without any closure of cartesian morphisms under composition.",
+ "leak": []
+}

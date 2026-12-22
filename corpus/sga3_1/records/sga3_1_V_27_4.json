@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_27#4",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~6",
+ "page": 475,
+ "term": "fr(S) (endomorphisme de Frobenius absolu)",
+ "move": "Promote a characteristic-specific algebraic identity to a natural geometric operation.",
+ "guiding_question": "When does a special algebraic identity produce a functorial operation?",
+ "situation": "Consider schemes of characteristic p, that is, schemes whose structure sheaves are algebras over the field with p elements. Such a scheme carries a natural self-map that is additive and multiplicative on every local ring, and it is the model for how one might build a morphism out of ring-theoretic arithmetic. The model example is simple: on an algebra over F_p, a fixed exponentiation respects sums and products. The goal is to find a canonical self-map S -> S of every scheme of characteristic p that is compatible with all open sets and all morphisms between such schemes. What is missing is a notion P that tells us which rule on sections defines such a self-map and why the rule is independent of choices. The question is whether a notion P can be attached to every scheme of characteristic p so that it behaves functorially, meaning that it commutes with every morphism of schemes of characteristic p.",
+ "forbidden_terms": [
+  "Frobenius",
+  "fr(S)",
+  "absolute Frobenius",
+  "endomorphisme de Frobenius",
+  "Frobenius endomorphism",
+  "p-th power",
+  "power map"
+ ],
+ "reference": "For a scheme S of characteristic p, the absolute Frobenius fr(S) is the endomorphism of S that induces the identity on the underlying topological space. On each open set U it sends a section x of the structure sheaf O_S to x^p. This rule is compatible with restriction, so it defines a morphism of schemes.",
+ "examples": [
+  "Spec(F_p): the absolute Frobenius is the identity, since x^p = x for every x in F_p.",
+  "Spec(F_p[t]): the absolute Frobenius sends the coordinate t to t^p.",
+  "Spec(F_p[t]/(t^2)): the absolute Frobenius sends the class of t to 0, since t^p = 0.",
+  "Spec(F_{p^2}): the absolute Frobenius is an automorphism of the scheme, since F_{p^2} is perfect."
+ ],
+ "nonexamples": [
+  "Spec(F_p[t]) with the identity morphism: it induces the identity on sections but sends t to t, not to t^p.",
+  "Spec(F_p[t]) with the morphism induced by t -> t^2: it moves points of the underlying space when p is not 2.",
+  "Spec(Z): this scheme has characteristic 0, so the construction does not apply."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_24#2",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 189,
+ "term": "propriété P(Z, k)",
+ "move": "Abstract a family of local tests into a parameterized property.",
+ "guiding_question": "Which common structure makes one proof applicable to several properties?",
+ "situation": "A family of invariants of schemes lying over a field k is under study, where each invariant is checked over the whole scheme rather than at a single point. Several familiar invariants, namely regularity, reducedness, normality and Cohen–Macaulayness, are known to follow the same pattern of argument: a proof written for one of them transfers to the others once the setup is fixed. Earlier treatments verify this separately for each invariant, repeating nearly identical steps. The aim is a unified framework in which statements about where a notion P holds, and about relative morphisms that preserve it, can be proven once. What is missing is a precise criterion identifying which notions admit this uniform treatment, and a way to express the resulting characterization of such morphisms through the algebra at each point. One must determine what structure the distinct cases share so that a single argument covers all of them without re-deriving each case.",
+ "forbidden_terms": [
+  "propriété P(Z, k)",
+  "property P(Z, k)",
+  "propriété",
+  "property",
+  "stalk",
+  "local ring",
+  "for every point",
+  "pointwise"
+ ],
+ "reference": "A notion P of a locally noetherian k-scheme Z is defined by requiring that, for every point z of Z, the local ring O_{Z,z} together with its k-algebra structure satisfies a fixed predicate Q. The predicate Q must be a property of local noetherian k-algebras that is invariant under isomorphisms of both the field and the algebra. Thus P(Z, k) holds exactly when Q(O_{Z,z}, k) holds at every z in Z.",
+ "examples": [
+  "Spec k[x]: every local ring is a regular, hence normal and Cohen–Macaulay, local ring.",
+  "The affine plane A^2_k over k: every local ring is regular.",
+  "The projective line P^1_k over k: every local ring is a regular one-dimensional local ring or a field.",
+  "Spec of a finite separable extension k' of k: every local ring is a field, which is regular."
+ ],
+ "nonexamples": [
+  "The cuspidal cubic y^2 = x^3 over k: the local ring at the origin is not regular.",
+  "The nodal cubic y^2 = x^2(x+1) over k: the local ring at the node is not normal."
+ ],
+ "old_notion": "Separate ad hoc arguments for each of regularity, reducedness and normality, with no shared hypothesis.",
+ "leak": []
+}

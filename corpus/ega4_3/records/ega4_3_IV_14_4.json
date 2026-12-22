@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_14#4",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 113,
+ "term": "ouvert ultra-affine",
+ "move": "Promote the recoverable affine presentation to a class of local charts closed under refinement.",
+ "guiding_question": "Which local models form a basis and permit reconstruction of local maps from the reduced presentation?",
+ "situation": "Work on a ringed space X whose local pieces are to be described from closed points alone. In the classical setting, ordinary affine charts of a variety over an algebraically closed field, viewed through their closed points, serve as the local models that make such a variety tractable. A single collection of closed points, however, cannot describe a non-affine variety: no one chart covers the whole space, so local data must be glued along overlaps. The goal is to build charts for a closed-point presentation that mirror affine charts of schemes, with each chart carrying the precise ringed structure of its affine model so that overlap maps can be reconstructed. What is missing is a notion P of open subsets of X that singles out which open pieces behave like such models. Any candidate must make the affine model's structure sheaf and its restriction to the open piece determine a presentation that can be lifted and glued. Find the property P that lets these charts form a basis and reconstruct local maps from the reduced presentation.",
+ "forbidden_terms": [
+  "ultra-affine",
+  "ultra affine",
+  "ouvert ultra-affine",
+  "Jacobson",
+  "Spm"
+ ],
+ "reference": "An open subset U of a ringed space X is ultra-affine if the induced ringed space (U, O_X restricted to U) is isomorphic to Spm(A) for some Jacobson ring A. Here Spm(A) denotes the maximal spectrum of A equipped with its structure sheaf.",
+ "examples": [
+  "Spm(k[x]) for an algebraically closed field k, the maximal spectrum of a polynomial ring in one variable, as an open subset of itself.",
+  "Spm(Z[1/2]), the principal open subset D(2) of Spm(Z), since Z[1/2] is Jacobson.",
+  "Spm(k[x,y]/(xy-1)), the maximal spectrum of a finitely generated k-algebra, which is Jacobson by the Nullstellensatz.",
+  "Spm(A) for any field A, which is a single point with its structure sheaf."
+ ],
+ "nonexamples": [
+  "The punctured affine plane A^2 minus the origin, an open subset of Spm(k[x,y]) that is not affine and so is not isomorphic to any Spm(A).",
+  "Spec(k[x]) as a ringed space, which contains the generic point and so cannot be isomorphic to a maximal spectrum.",
+  "An open subset of Spm(A) whose induced ringed structure is not isomorphic to the structure sheaf of any Spm(B), for example a non-affine open in a variety."
+ ],
+ "old_notion": "Affine open subscheme: an open subset isomorphic to Spec(A) for some ring A, with all prime ideals included.",
+ "leak": []
+}

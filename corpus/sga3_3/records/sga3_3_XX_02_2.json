@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XX_02#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XX",
+ "page": 45,
+ "term": "coracine associée à la racine α (α∗)",
+ "move": "Extract a dual structural map from a unique factorization law.",
+ "guiding_question": "Can a reverse-direction map be recovered from a canonical product formula?",
+ "situation": "We work with a split reductive group G over a base scheme S, equipped with a split maximal torus T and the root system determined by T. Each root α gives a character of T, that is, a homomorphism from T to Gm. In SL₂, the diagonal torus carries a natural one-parameter subgroup whose composite with the root character is the squaring map on Gm, so the root character and this subgroup are closely linked. We want a canonical way to produce, for every root, a map in the reverse direction, from a split one-dimensional torus into T, obtained from the commutation and product formulas for elements of opposite root groups. The product decomposition of opposite root-group elements contains a unique factor lying in T, and that factor is the natural candidate. Our goal is a notion P that captures this torus component in a form usable uniformly for all roots of G over S, with its composite against the root controlled and the product formula re-expressible through root-group exponentials. The difficulty is that a root is only a character and does not by itself give a canonical map into the torus. What is missing is a way to package the torus factor into a well-defined object attached to each root.",
+ "forbidden_terms": [
+  "coracine",
+  "coroot",
+  "α∗",
+  "α∨",
+  "cocharacter",
+  "coracine associée"
+ ],
+ "reference": "For a split reductive group with split maximal torus T and a root α, the coroot α∗ is the morphism Gm → T whose composite with α is the squaring map t ↦ t². It is constructed from the unique torus factor in the canonical product formula for elements of opposite root groups (Theorem 2.1 of the source, with Corollary 2.7 expressing it via root-group exponentials).",
+ "examples": [
+  "SL₂ with diagonal torus: t ↦ diag(t, t⁻¹), whose composite with the root character is t ↦ t².",
+  "GL₂ with diagonal torus and root α = x₁/x₂: t ↦ diag(t, t⁻¹), composite t².",
+  "GL₃ with root e₁ − e₂: t ↦ diag(t, t⁻¹, 1), composite t².",
+  "PGL₂ with root a/b: t ↦ class of diag(t, t⁻¹), composite t²."
+ ],
+ "nonexamples": [
+  "GL₂ with t ↦ diag(t, 1): the composite with α is t, not t².",
+  "GL₂ with t ↦ diag(t², t⁻²): the composite with α is t⁴, not t².",
+  "The root character α itself, which goes from T to Gm rather than from Gm to T."
+ ],
+ "old_notion": "",
+ "leak": []
+}

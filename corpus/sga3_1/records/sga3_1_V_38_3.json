@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_V_38#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 559,
+ "term": "D′(G)",
+ "move": "Convert dual structure into a geometric object in a different category.",
+ "guiding_question": "Can an invariant of one category serve as the coordinate algebra of another?",
+ "situation": "Finite commutative group schemes over a field admit a clean duality: the group is recovered from the linear dual of its coordinate algebra, which is again a commutative object of the same kind. Consider now a commutative topologically flat formal group G over an artinian local ring k, such as the formal additive or multiplicative group, or the formal completion of a p-divisible group. Such a G is not generally finite, and it is not itself a finite algebraic group, so the finite recipe does not apply directly. One wants a duality that produces from G a commutative flat algebraic group over k, strong enough to yield an anti-equivalence with commutative flat algebraic groups over k. A natural candidate is an algebra built from G that inherits the group law and carries a commutative multiplication. What is missing is a notion P attached to G that makes this construction a well-defined commutative flat group over k and realizes the finite-group duality in the formal setting.",
+ "forbidden_terms": [
+  "D′(G)",
+  "D'(G)",
+  "Spec H(G)",
+  "H(G)",
+  "affine group scheme",
+  "Cartier dual"
+ ],
+ "reference": "For a commutative topologically flat k-formal group G over an artinian local ring k, D′(G) is defined as the affine k-group scheme Spec H(G), where H(G) is the commutative k-algebra attached to G by the continuous-dual construction. If this definition is adopted, D′(G) is a commutative, affine, flat k-group scheme.",
+ "examples": [
+  "The formal additive group Ĝ_a over k, a commutative topologically flat formal group.",
+  "The formal multiplicative group Ĝ_m over k, a commutative topologically flat formal group.",
+  "The formal completion of μ_{p^∞} over a field of characteristic p, a commutative formal group arising from a p-divisible group.",
+  "The inverse limit of a tower of finite commutative flat group schemes over k, when the limit is topologically flat."
+ ],
+ "nonexamples": [
+  "A noncommutative formal Lie group, whose law is not commutative.",
+  "The formal scheme Spf k[[t]] with no group law, which is commutative but carries no group structure.",
+  "A formal group whose coordinate ring is not topologically flat over k."
+ ],
+ "old_notion": "Cartier duality for finite commutative group schemes, defined via the linear dual of the coordinate algebra.",
+ "leak": []
+}

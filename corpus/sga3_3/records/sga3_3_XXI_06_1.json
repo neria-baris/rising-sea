@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXI_06#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~2",
+ "page": 105,
+ "term": "longueur d'une racine (long(α))",
+ "move": "Normalize each independent factor internally before combining its measurements into a global invariant.",
+ "guiding_question": "When independent components have arbitrary relative scales, can I normalize each separately so local invariants combine consistently?",
+ "situation": "A radicial datum R is a finite set of vectors in a lattice, together with dual data, and one studies how its roots interact through pairings and sums. For type B₂, the roots fall into two classes distinguished by a ratio of two in squared size, and this ratio is what makes the Cartan matrix non-symmetric. Consider now a product of an A₁ factor with a B₂ factor. The ratio on the B₂ part should remain two however the A₁ factor is scaled, since the two factors are orthogonal and carry independent scales. Yet normalizing all roots of R by one global minimum would impose a spurious ratio between unrelated components. What is missing is a notion P attached to each root, computed in a way that is local to the piece of R containing that root, so that P is unaffected by rescaling other pieces. With such a notion one could obtain a symmetric positive pairing on the root lattice and symmetrize the Cartan matrix. The goal is to show that P is well defined for every root of an arbitrary radicial datum, depends only on the component containing the root, and yields the required symmetric structure.",
+ "forbidden_terms": [
+  "longueur de α",
+  "long(α)",
+  "longueur",
+  "root length",
+  "length",
+  "long"
+ ],
+ "reference": "For a root α of a radicial datum R, long(α) denotes the length of α computed inside the irreducible component of R that contains α, using that component's own normalization. It is not computed in R as a whole. Thus long(α) depends only on the irreducible component containing α, and is unaffected by how other components are scaled.",
+ "examples": [
+  "A root α of an irreducible B₂ datum: long(α) is its length computed inside B₂.",
+  "A root of the A₁ factor in the product A₁×B₂: long(α) is its length inside A₁, independent of B₂.",
+  "A root of the B₂ factor in A₁×B₂, after the A₁ factor is rescaled: long(α) is unchanged, because it is computed inside B₂.",
+  "A root of an irreducible simply laced datum: all roots of the component receive the same value of long."
+ ],
+ "nonexamples": [
+  "The element α+β of the root lattice when α and β are orthogonal roots in different components and α+β is not a root of R: long is not defined on it.",
+  "The value obtained by normalizing all roots of a reducible R by one minimum across every component: this is a global quantity, not the component-wise one.",
+  "A vector of the dual lattice that is not a root of R: it has no associated component in R."
+ ],
+ "old_notion": "A single normalization of root lengths by the minimal length taken across all roots of R.",
+ "leak": []
+}

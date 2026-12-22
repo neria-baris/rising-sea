@@ -1,0 +1,35 @@
+{
+ "id": "ega2_II_12#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": 97,
+ "term": "morphisme propre",
+ "move": "Define a property of maps by demanding that a fragile topological property survive every change of base.",
+ "guiding_question": "Which behaviour of my good examples is what I actually use, and does it persist after every change of context? If not automatically, demand that it does.",
+ "situation": "Over a base scheme S, one studies morphisms f: X → Y and wants a relative notion of control over fibres that behaves like being complete. The model case is the projection P^n_Y → Y, the main theorem of elimination theory, which shows that projecting along a projective space keeps the image inside the base in a controlled way. Over the complex numbers there is a second model: compact complex manifolds mapping to a point, and the analytic analogue of this behaviour for maps of analytic spaces. The goal is to build a relative notion P of morphism that covers projective morphisms, is intrinsic rather than dependent on a chosen embedding, and is preserved under composition and under any change of base. Projectivity fails the intrinsic requirement, and it misses complete non-projective varieties. Naive attempts also fail: a projection-type map may have the right image on the base, but that property is not stable when the base changes, and quasi-compactness in the Zariski topology is far too weak to express the wanted control. What is missing is a precise statement of P strong enough to prove later finiteness theorems.",
+ "forbidden_terms": [
+  "proper morphism",
+  "morphisme propre",
+  "proper",
+  "propre",
+  "universally closed",
+  "separated",
+  "finite type",
+  "closed morphism"
+ ],
+ "reference": "A morphism f: X → Y of schemes is proper if it is separated and of finite type, and for every morphism Y' → Y the projection X ×_Y Y' → Y' is a closed map. Equivalently, f is separated, of finite type, and universally closed.",
+ "examples": [
+  "P^n_Y → Y, the projection from projective space over any scheme Y.",
+  "Spec L → Spec K for a finite field extension L/K.",
+  "An elliptic curve X → Spec k over a field k, a complete non-projective-embedding-free example in the sense of complete varieties.",
+  "A closed immersion Z → X of schemes."
+ ],
+ "nonexamples": [
+  "A^1_k → Spec k over a field k: finite type and separated, but not universally closed, since the closed set V(xt − 1) in A^1 × A^1 projects onto A^1 minus the origin.",
+  "The open immersion A^1_k → P^1_k: separated and of finite type, but its image is not closed.",
+  "The affine line with doubled origin over k → Spec k: of finite type but not separated."
+ ],
+ "old_notion": "Projective morphisms (which depend on an embedding) and complete varieties over a field, which the proper notion generalizes.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XIX_01#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 7,
+ "term": "rang réductif",
+ "move": "Measure the common size of maximal subobjects of a specified kind.",
+ "guiding_question": "Which maximal structures have a common size that can serve as an invariant?",
+ "situation": "Let k be a field and G a smooth affine group scheme over k. Inside G there are commutative subgroups of a special kind that cannot be enlarged while keeping that property. For GL_n, the diagonal matrices form such a subgroup, and its dimension is n. Other subgroups of this kind inside GL_n appear to have the same dimension, but this is not yet a usable invariant. The goal is to assign to G a single integer that measures its size through these subgroups, independent of which one is chosen, so that the integer behaves well under passage to a subgroup and its quotient. For connected G, the subgroups of this kind are known to be conjugate over an algebraic closure, so their dimensions agree. What is missing is a notion P: a precise class of subgroups of G, attached to G canonically, whose common size yields the invariant. Determine P, justify that the size is well defined, and show that the invariant is additive on short exact sequences of such groups.",
+ "forbidden_terms": [
+  "rang réductif",
+  "reductive rank",
+  "rgred",
+  "tores maximaux",
+  "maximal tori",
+  "common dimension",
+  "reductive",
+  "réductif"
+ ],
+ "reference": "For a smooth affine k-group G, the reductive rank rgred(G) is the common dimension of the maximal tori of G. This is well defined because all maximal tori of G have the same dimension, and it is an integer invariant of G.",
+ "examples": [
+  "GL_n over k: rank n, realized by the diagonal matrices.",
+  "SL_n over k: rank n-1, realized by the diagonal matrices of determinant 1.",
+  "G_m over k: rank 1, since G_m is itself a torus.",
+  "The trivial group over k: rank 0, since its only maximal torus is the trivial one."
+ ],
+ "nonexamples": [
+  "alpha_p = ker(Frobenius on G_a) in characteristic p: affine but not smooth.",
+  "An elliptic curve E over k: smooth but not affine, so it has no tori in the relevant sense."
+ ],
+ "old_notion": "The dimension of one fixed maximal torus of G, which depends on the choice of that torus.",
+ "leak": []
+}

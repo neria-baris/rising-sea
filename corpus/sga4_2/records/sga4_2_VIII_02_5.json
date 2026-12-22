@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VIII_02#5",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 228,
+ "term": "support (d'un faisceau abélien ou d'une section)",
+ "move": "Take the closed complement of the maximal vanishing open.",
+ "guiding_question": "How can a local vanishing condition produce a closed support?",
+ "situation": "One works with abelian sheaves on a scheme X, together with their sections over open subsets, and wants to localize cohomology and sheaf functors to a subset Y by writing them as relative versions attached to Y. A model case is a sheaf obtained by direct image along a closed immersion of Y: it vanishes on the open subset left over once Y is removed, so it is natural to say it is carried by Y. For a general sheaf or section, the obvious candidate for the region where it lives is the set of points where the stalk is nonzero. But this set can fail to be closed. For instance, take nonzero constant coefficients on a nonclosed open subset and extend them by zero to the whole space: the points with nonzero stalk form exactly that open subset, which is not closed, so it cannot serve as the subset Y indexing relative cohomology and the associated sheaf functors. What is missing is a notion P, assigned uniformly to a sheaf and to a single section, that always produces a closed subset of X, agrees with the model example in the closed immersion case, and is defined from a purely local vanishing condition rather than from stalks alone. With such a notion P one could then rewrite the relative cohomology and the sheaf-level functors attached to a closed subset in terms of objects living on Y.",
+ "forbidden_terms": [
+  "support",
+  "closed support",
+  "largest open",
+  "vanishes",
+  "support of a sheaf",
+  "complementary open"
+ ],
+ "reference": "The support of an abelian sheaf F (or of a section φ of F) is the Zariski-closed subset of X obtained by taking the largest open subset U on which F (resp. φ) vanishes and removing it from X, i.e. X \\ U.",
+ "examples": [
+  "Direct image of a sheaf on a closed subset Y along its closed immersion: the support is contained in Y",
+  "A skyscraper sheaf at a closed point x: the support is {x}",
+  "Nonzero constant sheaf extended by zero from a nonclosed open V: the support is the closure of V",
+  "A section of a sheaf that is zero on a dense open U: the support is contained in X \\ U"
+ ],
+ "nonexamples": [
+  "The set of points with nonzero stalk for a sheaf extended by zero from a nonclosed open: it is not closed, so it is not the support",
+  "An open subset on which a section is nonzero, taken as the support: it is not closed in general",
+  "A subset strictly smaller than X \\ U where U is the largest open of vanishing: it misses points of the closure"
+ ],
+ "old_notion": "The set of points where the stalk is nonzero, which need not be closed.",
+ "leak": [
+  "vanishes"
+ ]
+}

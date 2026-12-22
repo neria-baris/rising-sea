@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_29#7",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~6",
+ "page": 232,
+ "term": "pseudo-fonction sur X",
+ "move": "Redefine a function-like object as a partially defined map into the representing object, so that the general theory of maps applies to it.",
+ "guiding_question": "Can my ad hoc algebraic construction be restated as maps into a universal object, so that its functoriality comes for free?",
+ "situation": "Let X be a prescheme, not necessarily reduced or of finite type over a field. For a variety over C, rational functions give the standard way to speak of functions with poles: each is regular on a largest open set where it is defined. Meromorphic functions, defined as fractions, pull back only under restrictive hypotheses, and on a variety they differ sharply from the functions of the associated analytic space. The goal is an algebraic object that plays the role of a function on any prescheme, carries a well-behaved domain of definition, is stable under flat finitely presented base change, and forms an algebra whose units are the maps to the multiplicative group. One also wants to recover meromorphic functions under suitable hypotheses. What is missing is a notion P that assigns such a function-like object to each prescheme, characterized by a universal property rather than by fractions. Determine when a notion P of this kind agrees with the meromorphic functions, and whether it pulls back along flat maps.",
+ "forbidden_terms": [
+  "pseudo-function",
+  "pseudo-fonction",
+  "pseudo-morphism",
+  "pseudo-morphisme",
+  "Spec Z[T]",
+  "schematically dense",
+  "sections of O_X[T]"
+ ],
+ "reference": "For a prescheme X, a pseudo-function on X is a pseudo-morphism from X to Spec Z[T], that is, a morphism from some schematically dense open subset U of X to Spec Z[T], where two such morphisms are identified when they agree on a schematically dense open contained in both domains. Equivalently, a pseudo-function is an equivalence class of sections of O_X[T] over schematically dense open subsets of X, with sections identified when they agree on a smaller schematically dense open.",
+ "examples": [
+  "The integer 2 viewed as a section over the whole prescheme X, whose domain is all of X.",
+  "A regular function on a dense open subset of a reduced integral scheme, taken up to restriction to smaller dense opens.",
+  "The variable T viewed as the section T of O_X[T] over X itself, giving a function with domain all of X.",
+  "A rational function g/h on an integral variety, regarded on the open set where h is invertible, which is schematically dense."
+ ],
+ "nonexamples": [
+  "A regular function defined only on one connected component of a disjoint union X_1 ⊔ X_2, whose domain omits X_2 and so is not dense.",
+  "A section defined on the empty open subset of a nonempty scheme, whose domain is not schematically dense.",
+  "A function defined on an open set whose complement contains an irreducible component of X, so the domain is not schematically dense."
+ ],
+ "old_notion": "Meromorphic functions defined as fractions of regular functions, which pull back only under restrictive conditions.",
+ "leak": []
+}

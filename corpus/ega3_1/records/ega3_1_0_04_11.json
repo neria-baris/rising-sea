@@ -1,0 +1,34 @@
+{
+ "id": "ega3_1_0_04#11",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 31,
+ "term": "hypercohomologie par rapport à deux complexes",
+ "move": "Derive an operation in all its inputs simultaneously, group the indices by their role, and then determine which choices can be dropped.",
+ "guiding_question": "When an operation has several inputs, can I regularise them all symmetrically and then prove which regularisations were unnecessary?",
+ "situation": "Let C and C' be abelian categories with enough injectives, and let T be a functor of two variables from C times C' to an abelian category, additive in each argument. For functors of one variable the derived theory is well understood: a complex can be replaced by a suitable resolution, and taking cohomology of the image gives an invariant. The model example is Ext and Tor for pairs of complexes, as in Künneth-type formulas, where T is a Hom or a tensor product and each argument is itself a complex with its own degrees. The goal is a functor of two complex arguments that is derived in both variables at once, producing a single graded object together with spectral sequences relating it to the one-variable computations. What is missing is a notion P: an assignment, for each pair of complexes, that does not depend on choices and reduces to the expected answer when one argument is concentrated in degree zero. Resolving only one argument is asymmetric and, without an exactness hypothesis, not correct. Determine a notion P that is symmetric in the two arguments, prove its independence of choices, and identify conditions under which a resolution of one argument can be omitted.",
+ "forbidden_terms": [
+  "hypercohomology",
+  "hypercohomologie",
+  "Cartan-Eilenberg",
+  "total complex",
+  "bicomplex",
+  "quadricomplex",
+  "hypercohomology of a bifunctor"
+ ],
+ "reference": "For a bifunctor T and complexes K' in C and K'' in C' (with C and C' abelian categories having enough injectives), the hypercohomology R T(K', K'') relative to K' and K'' is the cohomology of the total complex of the double complex T(L', L''), where L' and L'' are Cartan-Eilenberg injective resolutions of K' and K'' respectively. This object is independent of the choice of resolutions up to canonical isomorphism. Its definition is symmetric in the two arguments.",
+ "examples": [
+  "T = Hom, K' = K'' = Z concentrated in degree 0: the result is Z in degree 0, matching Ext^0_Z(Z, Z).",
+  "T = tensor product, K' = Z/2 and K'' = Z/3 in degree 0 over Z: the result is zero in every degree, since Z/2 tensored derived with Z/3 vanishes.",
+  "T = tensor product, K' = K'' = Z/2 in degree 0 over Z: the result is nonzero in two adjacent degrees, reflecting Tor_1(Z/2, Z/2) = Z/2.",
+  "T = Hom, K' = Z/2 and K'' = Z in degree 0 over Z: the result is Z/2 in degree 1, matching Ext^1_Z(Z/2, Z)."
+ ],
+ "nonexamples": [
+  "Resolving only K' and computing the one-variable derived functor with K'' held fixed: asymmetric, and in general not independent of choices.",
+  "Applying T termwise to K' and K'' with no resolutions and taking cohomology: for K' = Z/2 and K'' = Z in degree 0 with T = Hom, this gives 0 and misses the Ext^1 class.",
+  "The ordinary tensor product of the two complexes with no resolutions: it is not derived, so it is not invariant under quasi-isomorphism."
+ ],
+ "old_notion": "The one-variable right derived functor applied to one complex at a time, with the other argument left unresolved.",
+ "leak": []
+}

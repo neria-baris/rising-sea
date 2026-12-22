@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_34#9",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 531,
+ "term": "variété formelle sur k",
+ "move": "Define a geometric class as the image of an algebraic construction.",
+ "guiding_question": "Which objects are completely described by the algebraic models already available?",
+ "situation": "Let k be a field. For a complete local k-algebra R, the formal spectrum of R is the local model: it encodes R completely and is the natural geometric object attached to it. The goal is to build a geometric category anti-equivalent to a class of topological k-algebras, so that projective and inductive limits of algebras correspond to limits and colimits of geometric objects. The difficulty is that a general formal scheme over k cannot be recovered from a single topological algebra. Local models do not by themselves cover arbitrary formal schemes, and the category built from them is too small to contain all the objects one needs. A natural strategy is to single out the formal schemes whose entire structure is captured by one of these algebraic models already at hand. One must show that the class of formal schemes satisfying a notion P contains the local models, is closed under the limit constructions required for the anti-equivalence, and is stable under the operations that produce the payoff. Determine which formal schemes over k satisfy a notion P, and verify that the resulting class behaves well under the limits needed.",
+ "forbidden_terms": [
+  "formal variety",
+  "variété formelle",
+  "formal varieties",
+  "profinite",
+  "profinite algebra",
+  "Spf(A)"
+ ],
+ "reference": "A formal variety over k is a formal scheme X over Spf(k) such that X is isomorphic to Spf(A) for some profinite k-algebra A, where a profinite k-algebra is an inverse limit of finite k-algebras. Its affine algebra is A.",
+ "examples": [
+  "Spf(k): the formal spectrum of the field k itself, with A = k finite and hence profinite.",
+  "Spf(k[[t]]): the formal spectrum of the power series ring in one variable, an inverse limit of the finite algebras k[t]/(t^n).",
+  "Spf(k[[x,y]]): the formal spectrum of the power series ring in two variables.",
+  "Spf(k^N): the formal spectrum of the countable product of copies of k, an inverse limit of finite products k^n."
+ ],
+ "nonexamples": [
+  "Spec(k[[t]]): an ordinary affine scheme, not a formal scheme over Spf(k).",
+  "Spf(k[t]) with the discrete topology: a formal scheme whose algebra k[t] is not an inverse limit of finite k-algebras."
+ ],
+ "old_notion": "",
+ "leak": []
+}

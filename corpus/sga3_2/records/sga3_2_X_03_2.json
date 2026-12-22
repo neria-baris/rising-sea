@@ -1,0 +1,35 @@
+{
+ "id": "sga3_2_X_03#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_X~1",
+ "page": 81,
+ "term": "groupe constant tordu",
+ "move": "Define twisted objects by local identification with a fixed model.",
+ "guiding_question": "Can an object be specified by local models and their gluing data?",
+ "situation": "Let S be a scheme and consider a group scheme R over S whose fibers are finite. Over S there is a well-understood model: a fixed ordinary group M gives a split group scheme M_S, whose Hom functors and Cartier-type duals can be computed directly. One wants to study R by descent, transferring character-duality statements from the split model to R, with the goal of proving that the dual of R is representable and of multiplicative type. The difficulty is that R need not be split globally. Its pullbacks along a covering of S may resemble the split model, yet no single global identification with the split model is given, and the known results do not apply to R as it stands. What is missing is a notion P of group scheme over S that is detected on a covering of S and that keeps track of how the local pieces are glued together. Can an object be specified by its local models and their gluing data, so that the duality theory of the split model descends to every object with property P?",
+ "forbidden_terms": [
+  "twisted constant group",
+  "groupe constant tordu",
+  "twisted constant",
+  "constant group",
+  "locally isomorphic",
+  "constant",
+  "twisted",
+  "fpqc"
+ ],
+ "reference": "A group scheme R over a scheme S is a twisted constant group if there exist an ordinary group M and a covering of S by fpqc morphisms S_i -> S such that, for each i, the base change R x_S S_i is isomorphic to the constant group scheme M_{S_i}. The group M is fixed across the covering, and the isomorphisms are part of the data, so M cannot change from one piece to another.",
+ "examples": [
+  "M_S itself, for any ordinary group M, over any base S.",
+  "Z/3 over Spec K, with the Galois group of a quadratic extension L/K acting by inversion; over L it becomes the split model M_L.",
+  "(Z/2)^2 over Spec K, with the Galois group of a quadratic extension L/K acting by swapping the two factors; over L it becomes split.",
+  "A finite group scheme over S obtained from M_S by an inner twist by a cocycle with values in Aut(M), where the cocycle is trivialized on a covering of S."
+ ],
+ "nonexamples": [
+  "mu_p over Spec F_p: it is infinitesimal, and no faithfully flat base change makes it isomorphic to a constant group scheme.",
+  "G_m over a field: it is connected, while every constant group scheme is a disjoint union of copies of the base.",
+  "The norm-one torus of a quadratic extension L/K: over L it becomes G_m, which is not a constant group scheme."
+ ],
+ "old_notion": "Constant group scheme: a group scheme globally isomorphic to M_S for a fixed ordinary group M.",
+ "leak": []
+}

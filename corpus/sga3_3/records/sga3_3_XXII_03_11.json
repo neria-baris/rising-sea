@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXII_03#11",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 130,
+ "term": "sous-groupe de Cartan (sur un corps algébriquement clos)",
+ "move": "Take the centralizer of a maximal torus.",
+ "guiding_question": "Which canonical closure of a simple object has the properties needed next?",
+ "situation": "Let G be a smooth connected affine group over an algebraically closed field k, and let T be a maximal torus of G. For G = GL_n, the diagonal matrices form such a torus T. It is smooth and connected, and its action on the Lie algebra of GL_n is easy to describe. The goal is to attach to every such G a canonical subgroup, built from T and independent of the choice of T, that is again smooth and connected and whose fibres behave well under the base changes used in the next steps. When G is reductive, this should recover a familiar object, but the construction must still work when G is not reductive, where T alone does not capture enough of the group's local structure. What is missing is a notion P: a closed subgroup of G, obtained from T by a canonical operation, that has the needed smoothness and connectedness in general and supports the fibre condition required by the next result. One wants to prove that such a P exists for every smooth connected G over k and that it is unique up to conjugacy.",
+ "forbidden_terms": [
+  "Cartan subgroup",
+  "sous-groupe de Cartan",
+  "Cartan",
+  "centralizer",
+  "centralisateur",
+  "self-centralizing"
+ ],
+ "reference": "Let G be a smooth connected algebraic group over an algebraically closed field k. A Cartan subgroup of G is the centralizer C_G(T) = {g in G : g t g^{-1} = t for all t in T} of a maximal torus T of G.",
+ "examples": [
+  "The diagonal torus T of GL_n, whose centralizer in GL_n is T itself.",
+  "The upper triangular Borel subgroup B of GL_2, whose Cartan subgroup is the diagonal torus T, since the unipotent radical acts nontrivially and so the centralizer of T in B is T.",
+  "The additive group G_a over k, whose only maximal torus is trivial, so its Cartan subgroup is G_a itself."
+ ],
+ "nonexamples": [
+  "The unipotent radical U of the upper triangular Borel of GL_2: it contains no nontrivial torus, so it cannot contain a torus's centralizer and is not one.",
+  "The normalizer of the diagonal torus in GL_2 (the monomial matrices): it contains T as a normal subgroup, but the Weyl element inverts T, so it is not the centralizer of T.",
+  "The upper triangular Borel subgroup B of GL_2 itself: it strictly contains the centralizer of its maximal torus, because the unipotent radical is not centralized by T."
+ ],
+ "old_notion": "A maximal torus of G, used as the stand-in for the subgroup in the reductive case, which fails to capture the full local structure when G is not reductive.",
+ "leak": []
+}

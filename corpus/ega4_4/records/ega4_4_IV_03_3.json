@@ -1,0 +1,33 @@
+{
+ "id": "ega4_4_IV_03#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 27,
+ "term": "faisceau tangent de X relativement à S",
+ "move": "Define the classical object as the dual of the universal object, and record the hypotheses under which the duality is well behaved.",
+ "guiding_question": "Is the object I am used to really primary, or is it the dual of something that behaves better under change of context?",
+ "situation": "Let X be a scheme over a base S, with structure sheaf of functions O_X. When X is a smooth manifold over a point, the vector fields on X form a sheaf of modules over the functions, closed under the Lie bracket, and they describe all infinitesimal motions of X. When X maps as a submersion onto S, the fields that move only along the fibres form a similar object, and it governs how the fibres vary. The problem is to produce, for an arbitrary morphism X to S, including singular X and non-smooth bases, a notion P attached to X over S with three properties: it is a sheaf of modules over O_X, it carries a Lie bracket, and it recovers the vector fields in the model case. A good candidate for P should behave well under change of base, so that restricting to a point of S does not destroy information. Existing constructions give such objects over a point, but they often fail to be locally free or do not commute with base change. What is missing is a notion P defined directly from the morphism, not assumed to exist in advance, whose formation is controlled by finiteness and flatness hypotheses. One aims to prove base change comparison statements for P and to determine when P is locally free of finite type.",
+ "forbidden_terms": [
+  "relative tangent sheaf",
+  "tangent sheaf",
+  "faisceau tangent",
+  "Θ_{X/S}",
+  "derivation",
+  "S-derivation",
+  "dual"
+ ],
+ "reference": "The relative tangent sheaf Θ_{X/S} of a morphism X → S is the sheaf of S-derivations of O_X into itself, that is, additive maps O_X → O_X satisfying the Leibniz rule and vanishing on O_S. Equivalently, it is the O_X-linear dual Hom(Ω_{X/S}, O_X) of the sheaf of relative Kähler differentials Ω_{X/S}. It carries a sheaf of Lie algebra structure given by the commutator of operators.",
+ "examples": [
+  "The sheaf of smooth vector fields on a smooth manifold M over a point, with the Lie bracket.",
+  "The sheaf of vertical vector fields, i.e. fields along the fibres, for a smooth submersion X → S.",
+  "For X = Spec k[x] over S = Spec k, the free module k[x]·∂/∂x.",
+  "For X = Spec k[x,y]/(y² − x³) over S = Spec k, the module of k-operators on O_X, which is not locally free."
+ ],
+ "nonexamples": [
+  "The module Ω_{X/S} of relative Kähler differentials itself: it is covariant, a sheaf of differential forms, and does not act on O_X.",
+  "The sheaf of additive endomorphisms of O_X vanishing on O_S: it lacks the Leibniz rule, so it has no natural Lie algebra structure from operator composition."
+ ],
+ "old_notion": "The tangent bundle of a smooth manifold, defined only when X is smooth over S and then automatically locally free.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_V_10#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~2",
+ "page": 77,
+ "term": "augmentation de 1-descente cohomologique relativement à G",
+ "move": "Relativize a reconstruction condition to chosen coefficients.",
+ "guiding_question": "What changes when reconstruction is needed only for selected coefficients?",
+ "situation": "Consider an augmented object θ: X → C_S^D of a diagram B, where X and the coefficient site are fixed, and the coefficients of interest form a class G. When reconstruction of B from X is required for all coefficients, a clean criterion exists, and it serves as the model for the relative setting. The goal is to show that reconstruction of B holds for the coefficients in G, while keeping the hypotheses on X as general as possible. The difficulty is that the unrestricted requirement is stronger than what the chosen class demands, so it excludes objects that would work. One must identify a notion P, attached to the pair (θ, G) rather than to all coefficients, that guarantees reconstruction on G and reduces to the full requirement when G is everything. No such notion P is currently available, and the existing tools only treat the unrestricted case. The task is to formulate P so that it can be checked in examples and to test whether it yields the desired conclusion.",
+ "forbidden_terms": [
+  "cohomological descent",
+  "1-cohomological descent",
+  "descente cohomologique",
+  "1-descente cohomologique",
+  "relative to G",
+  "relativement à G",
+  "fully faithful"
+ ],
+ "reference": "A D-object θ: X → C_S^D of B, augmented, is a 1-cohomological-descent augmentation relative to G if θ is flat and the restriction θ_G^* of θ to the coefficients in G is fully faithful. The condition is relative because only the coefficients in G are required to be reconstructed, rather than all coefficients as in the unrestricted notion.",
+ "examples": [
+  "The identity augmentation X → X of the constant diagram at X, which is flat and whose restriction to any G is fully faithful.",
+  "The Čech nerve of a surjective flat morphism U → X of finite presentation, with G the class of sheaves satisfying the standard hypotheses.",
+  "A flat hypercover of X by smooth schemes over a field, with G any class of coefficients for which the hypercover's restriction is fully faithful."
+ ],
+ "nonexamples": [
+  "The augmentation of the Čech nerve of a closed immersion Z → X, which is not flat.",
+  "The empty cover ∅ → X: it is flat, but its restriction to any nonzero class G fails to be fully faithful."
+ ],
+ "old_notion": "The unrestricted condition requiring reconstruction for all coefficients, which is stronger than needed when only a chosen class G matters.",
+ "leak": []
+}

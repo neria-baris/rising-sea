@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_17#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~4",
+ "page": 133,
+ "term": "normalement plat le long de Y en un point y",
+ "move": "Measure regular variation of each infinitesimal layer together by applying the existing flatness criterion to the associated graded object.",
+ "guiding_question": "If a deformation condition must control all orders along a subspace, can I express it as an ordinary condition on a single object that packages its layers?",
+ "situation": "Let X be a scheme and Y a closed subscheme cut out by a quasi-coherent ideal I. Take a quasi-coherent sheaf F on X. Its successive quotients I^n F / I^{n+1} F record how F behaves along Y, and for a smooth closed subvariety of a smooth variety these quotients are built from symmetric powers of the conormal bundle. One would like a single condition on F, checked at a point y of Y, that controls the behaviour of all these layers at once, so that a family of sheaves over Y can be tested order by order. Call the required property a notion P. The aim is a formulation of P that is local at y, can be verified on one object that packages all the layers, behaves well under change of base, and continues to hold on a neighbourhood of y once it holds at y. What is missing is a precise choice of the object to test and of the property it must have, together with a proof that the resulting condition is open and compatible with base change. Existing criteria work over noetherian bases, and the goal is to extend the framework beyond them.",
+ "forbidden_terms": [
+  "normally flat",
+  "normalement plat",
+  "normal flatness",
+  "flat",
+  "flatness",
+  "gr_I(F)",
+  "graded module"
+ ],
+ "reference": "F is normally flat along Y at a point y of Y if the graded module gr_I(F) = ⊕_{n≥0} I^n F / I^{n+1} F, localised at y, is a flat O_Y-module at y. F is normally flat along Y if this holds at every point y of Y.",
+ "examples": [
+  "F = O_X with Y a smooth closed subvariety of a smooth X: gr_I(O_X) = Sym(I/I^2) is locally free over O_Y, hence flat.",
+  "F = O_Y regarded as an O_X-module: I·F = 0, so gr_I(F) = F = O_Y, which is flat over O_Y.",
+  "Y = X and any flat F: I = 0, so gr_I(F) = F, which is flat.",
+  "F = O_X with Y a regular immersion (such as a smooth hypersurface), where gr_I(O_X) = Sym(I/I^2) is locally free over O_Y."
+ ],
+ "nonexamples": [
+  "X = Spec k[x,y], Y = {x = 0}, F = O_X/(xy): gr_1 is isomorphic to k = O_Y/(y), which is killed by y and so is torsion over O_Y = k[y].",
+  "X = Spec k[x,y], Y = {x = 0}, F = O_X/(xy) modulo the relation making xF torsion-free; the graded piece xF/x^2F acquires torsion over O_Y at the origin."
+ ],
+ "old_notion": "",
+ "leak": []
+}

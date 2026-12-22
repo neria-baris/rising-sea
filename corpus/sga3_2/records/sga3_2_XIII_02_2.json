@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XIII_02#2",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XIII",
+ "page": 202,
+ "term": "ouvert des points réguliers de G",
+ "move": "Promote a set of good points over a closed field to an open subobject whose formation commutes with base change.",
+ "guiding_question": "Is my set of good points cut out by an equation or universal property that stays the same after changing the ground ring?",
+ "situation": "Let G be a smooth affine group scheme of finite type over a field k. The aim is to build a theory of G over arbitrary fields and then over an arbitrary base scheme. Over an algebraically closed field, one can single out certain elements of G by a property, and the theory is organised around them. Over a non-closed or finite field, however, the set of k-rational elements with that property is too small to control the structure, and it changes unpredictably in families. In the model case GL_n over any field, one has a natural subscheme: the complement of the hypersurface where the discriminant of the characteristic polynomial vanishes. It is defined over the prime field and does not depend on which rational points exist. For a general G, one wants a single open subscheme whose formation commutes with arbitrary base change, and on which the key structure can be read off, such as the factorisation of the Killing polynomial and the invertibility of a cofactor at t=1. What is missing is a notion P that cuts out this subscheme by a condition that survives extension of the ground ring. Propose P.",
+ "forbidden_terms": [
+  "points réguliers",
+  "regular points",
+  "regular locus",
+  "régulier",
+  "regular",
+  "régularité"
+ ],
+ "reference": "Let U be the open subscheme of G produced by the construction in 2.7. Its formation commutes with arbitrary extension of the base field, and its geometric points are exactly those x in G(k̄) whose centralizer in G has dimension equal to the rank of G (the regular elements in Steinberg's sense).",
+ "examples": [
+  "diag(a, b) in GL_2(k̄) with a ≠ b: a regular semisimple element whose centralizer is a maximal torus of dimension 2 = rank.",
+  "[[1,1],[0,1]] in SL_2(k̄): a nontrivial unipotent element whose centralizer has dimension 1 = rank.",
+  "diag(a, b, c) in GL_3(k̄) with a, b, c pairwise distinct: centralizer is a torus of dimension 3 = rank.",
+  "A generic element of GL_n(k̄) with n distinct eigenvalues, for any n ≥ 1."
+ ],
+ "nonexamples": [
+  "The identity matrix in SL_2(k̄): its centralizer is all of SL_2, of dimension 3 > 1 = rank.",
+  "A scalar matrix λI in GL_n(k̄) with n ≥ 2: its centralizer is GL_n, of dimension n² > n = rank.",
+  "diag(1, 1, 2) in GL_3(k̄): its centralizer is GL_2 × GL_1, of dimension 5 > 3 = rank."
+ ],
+ "old_notion": "Pointwise regularity of k̄-points, which is only meaningful over algebraically closed fields and does not by itself form a subscheme compatible with base change.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega3_2_III_08#1",
+ "work": "ega3_2",
+ "author": "grothendieck",
+ "group": "ega3_2_III~2",
+ "page": 61,
+ "term": "d_p(x) (fonction de rang fibre par fibre de T_p)",
+ "move": "Replace a family of objects that do not glue well by a pointwise numerical invariant that is stable under field extension, then study it as a function on the base.",
+ "guiding_question": "Which number attached to each individual fibre is invariant under harmless changes of coordinates or scalars, so that its variation over the parameter space can be tested on the smallest one-parameter degenerations?",
+ "situation": "Consider a family of varieties over a base, where each member is an algebraic variety or a compact complex manifold. A model case is the Kodaira-Spencer picture, in which the cohomology of a member can jump upward at special parameters. In algebra, take a discrete valuation ring with one generic member and one special member. The goal is to show that these cohomology sizes are upper semicontinuous and constructible over arbitrary noetherian bases, and to link local constancy of these sizes with exactness of a complex of flat modules. The obstacle is that the modules built from the complex do not restrict correctly to individual members, so their ranks say nothing about the cohomology of those members. What is missing is a numerical invariant computed on each point of the base itself, unchanged under harmless changes of coordinates or scalars, whose variation can be tested on one-parameter degenerations. One must construct a notion P that assigns such a number to each point of the base, show that it can only jump upward under specialization, and show that it detects freeness when it does not jump.",
+ "forbidden_terms": [
+  "d_p",
+  "T_p",
+  "fibre rank",
+  "fiber rank",
+  "fibre dimension",
+  "fiber dimension",
+  "rang fibre par fibre"
+ ],
+ "reference": "For each point x of Spec(A) with residue field k(x), d_p(x) is the dimension over k(x) of the p-th homology of the complex P. ⊗_A k(x), where P. is the complex of flat A-modules under the standing hypotheses of the passage. Equivalently, d_p(x) = dim_{k(x)} H_p(P. ⊗_A k(x)).",
+ "examples": [
+  "A = Z, P. = (Z --p--> Z) in degrees 1 and 0, x = (p): H_1 and H_0 of P. ⊗ F_p are both F_p, so d_1(x) = d_0(x) = 1.",
+  "A = k[t], P. = (A --t--> A) in degrees 1 and 0, x = (t): H_1(P. ⊗ k) = k, so d_1(x) = 1.",
+  "A = k[t], P. = (A --t^2--> A) in degrees 1 and 0, x = (t): H_1(P. ⊗ k) = k, so d_1(x) = 1, while at the generic point d_1 = 0.",
+  "A = k (a field), any complex P.: d_p(x) equals dim_k H_p(P.) at the unique point x."
+ ],
+ "nonexamples": [
+  "The dimension of H_1(P.) ⊗ k(x), taking homology before tensoring: for A = k[t], P. = (A --t--> A), this is 0 at x = (t), while d_1(x) = 1.",
+  "The alternating sum of the ranks of the terms of P. ⊗ k(x): for A = k[t], P. = (A --t--> A), this is 0 at x = (t), while d_1(x) = 1.",
+  "The rank of the differential P_p ⊗ k(x) → P_{p-1} ⊗ k(x), which is a rank of a map rather than a homology dimension."
+ ],
+ "old_notion": "The constant rank of the module of p-th homology of P. over the base, which is only meaningful when that module is locally free.",
+ "leak": []
+}

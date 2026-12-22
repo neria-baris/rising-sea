@@ -1,0 +1,34 @@
+{
+ "id": "sga4_2_VI_01#1",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 110,
+ "term": "objet quasi-compact (d'un site)",
+ "move": "Test every covering family for a finite covering subfamily.",
+ "guiding_question": "How can compactness be recognized when covers are abstract arrows?",
+ "situation": "Consider the open subsets of an ordinary space, where a certain finiteness behaviour under collections of smaller open pieces that jointly fill them up is well understood and drives many theorems. In a general site, objects are not points of any space, and the pieces that play the role of open subsets are abstract arrows into the object, with no preferred topology. Sheaves on the site turn these arrows into images that can be compared. One is trying to prove that a notion P, transferred to an arbitrary object of the site, is preserved when passing to the associated sheaf, and that a finiteness principle of the classical kind identifies which objects have P. What is missing is a way to test P on an object using only its abstract arrows. Without a criterion that reads the arrows directly, one cannot decide P for an object whose underlying points are unavailable, and the sheaf-theoretic comparison cannot be carried out.",
+ "forbidden_terms": [
+  "quasi-compact",
+  "quasi-compacte",
+  "compact",
+  "compacité",
+  "compactness",
+  "covering family",
+  "finite subfamily"
+ ],
+ "reference": "An object X of a site C is quasi-compact if for every covering family (X_i → X) indexed by a set I, there exists a finite subset J of I such that the subfamily (X_i → X) indexed by J is still a covering family of X. The condition is stated purely in terms of covering families and their indexing sets, so it applies to objects with no underlying points.",
+ "examples": [
+  "The empty open subset of any topological space, since the empty subfamily already covers it.",
+  "A compact open subset of a topological space, viewed as an object of the site of open subsets.",
+  "The terminal object of any site, since every covering family of it is refined by finitely many members.",
+  "A single point viewed as an open subset of a Hausdorff space, which is trivially covered by finitely many members."
+ ],
+ "nonexamples": [
+  "The open unit interval (0,1) in the site of open subsets of the real line, which admits an open covering with no finite subcovering.",
+  "The affine line over an infinite field in the Zariski site, covered by the complements of the points of the field with no finite subfamily sufficing.",
+  "An infinite discrete space such as the natural numbers, viewed as an open subset of itself, whose covering by singletons needs all of its members."
+ ],
+ "old_notion": "Compactness of an open subset of a topological space, which this definition generalizes to abstract objects of a site.",
+ "leak": []
+}

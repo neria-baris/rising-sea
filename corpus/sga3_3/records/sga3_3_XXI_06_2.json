@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXI_06#2",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~2",
+ "page": 106,
+ "term": "matrice de Cartan de R relativement à ∆",
+ "move": "Compress a symmetric structure into the matrix of interaction coefficients between its elementary generators.",
+ "guiding_question": "Which coefficients of interactions among generators suffice to reconstruct the entire structure and its automorphisms?",
+ "situation": "Let R be a reduced root system in a Euclidean space, with a chosen base of simple roots. Classifying R up to isomorphism, and computing the automorphisms that preserve the base, requires an invariant that is small and finite. In A₂ the two simple roots play symmetric roles, while in B₂ one simple root is long and the other short, and this asymmetry must remain visible in whatever invariant we use. A full list of roots and their dual counterparts is redundant, and raw inner products depend on an arbitrary scale. The aim is to show that the reduced adjoint and simply connected cases are determined by a finite object, and that base-preserving automorphisms correspond to permutations of that object. What is missing is a notion P: finite data attached to ordered pairs of simple roots, independent of scale, that determines R up to a permutation of the base. Which such data suffice to reconstruct the whole structure and its symmetries?",
+ "forbidden_terms": [
+  "Cartan matrix",
+  "matrice de Cartan",
+  "Cartan",
+  "matrix",
+  "coroot",
+  "dual root"
+ ],
+ "reference": "For a base Δ of a root system R, the Cartan matrix of R relative to Δ is the square matrix indexed by Δ whose entry at (α, β) is the pairing ⟨α^∨, β⟩ = 2(α, β)/(α, α) of the dual root α^∨ with β. The matrix is indexed by the same set Δ for rows and columns.",
+ "examples": [
+  "A₂ with base {α₁, α₂}: diagonal 2, off-diagonal entries −1 and −1.",
+  "B₂ with base {α long, β short}: diagonal 2, off-diagonal entries −1 and −2 in the two positions.",
+  "G₂ with base {α short, β long}: diagonal 2, off-diagonal entries −1 and −3 in the two positions.",
+  "A₁×A₁ with orthogonal simple roots: the 2×2 identity matrix."
+ ],
+ "nonexamples": [
+  "Gram matrix [[2, −1], [−1, 1]] of B₂ simple roots with unnormalized lengths: diagonal entry 1 is not 2.",
+  "[[2, −1], [0, 2]] for two simple roots: a zero in one position without a zero in the transposed position."
+ ],
+ "old_notion": "The Gram matrix of the simple roots under the scalar product, which depends on the chosen normalization of lengths.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_IV_09#2",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 259,
+ "term": "G-espace homogène (relativement à la topologie T)",
+ "move": "Define a class of objects as those locally isomorphic to the standard construction, and characterise it by conditions that involve no choice.",
+ "guiding_question": "Which choice does my standard model depend on, and how can I describe the objects so that the choice only has to exist locally?",
+ "situation": "Fix a group scheme G over a base S, and a Grothendieck topology T on S. The basic model is a quotient of G by a subgroup scheme H, which carries a distinguished point whose stabiliser is H. Over a field this model is well understood. Some forms of it have no rational point: for example, the real conic x²+y²+z²=0 with the action of the special orthogonal group has no real point, yet it becomes isomorphic to the model after a finite extension. The goal is to describe, over an arbitrary base, all G-schemes that look like the basic model locally for T. Writing such a scheme as a quotient requires choosing a base point and its stabiliser. Over a general base there may be no section, and different sections give different subgroups, so the choice is not canonical. One wants a notion P of G-scheme, stated intrinsically in terms of the action and the structure map, that holds exactly when the scheme is locally of the basic form. Missing are the intrinsic conditions that suffice, and a proof that they are equivalent to local model structure.",
+ "forbidden_terms": [
+  "G-espace homogène",
+  "espace homogène",
+  "homogène",
+  "homogeneous",
+  "G-homogeneous space"
+ ],
+ "reference": "Let G be a group scheme over S and T a topology on S. A G-scheme X over S is a G-homogeneous space relative to T if the morphism Φ: G×_S X → X×_S X, (g,x) ↦ (gx,x), is a covering for T and the structure morphism X → S is a covering for T. Equivalently, T-locally on S, X is isomorphic as a G-scheme to the T-sheaf quotient of G by some subgroup scheme H.",
+ "examples": [
+  "G acting on itself by left translation (H trivial): Φ is an isomorphism, so the conditions hold.",
+  "The sphere x²+y²+z²=1 over R with SO(3) acting: it has real points and is locally isomorphic to SO(3)/SO(2).",
+  "The real conic x²+y²+z²=0 with SO(3) acting: no real point, but it has a point over C, so the structure map is covering for the étale topology.",
+  "The flag variety GL_n/B over a field, with GL_n acting by left translation."
+ ],
+ "nonexamples": [
+  "G_m acting on A^1 by scaling: the origin is fixed, so the orbit map Φ does not cover.",
+  "Two points over a field with trivial G-action: Φ has image only the diagonal, so it is not covering.",
+  "P^1 with G_m acting by scaling, which has two fixed points and an open orbit: Φ fails to be covering."
+ ],
+ "old_notion": "A quotient G/H for a fixed subgroup scheme H, which requires a global section of the structure map over the base.",
+ "leak": []
+}

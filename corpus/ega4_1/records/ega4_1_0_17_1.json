@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_0_17#1",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_0~4",
+ "page": 135,
+ "term": "module d'imperfection",
+ "move": "Promote the failure of a sequence to be exact into an object of its own, so that a yes/no property becomes the vanishing of a measurable invariant.",
+ "guiding_question": "Which implication in my theory fails only because one natural map is not injective, and what do I learn by treating its kernel as an invariant with its own functoriality?",
+ "situation": "Consider a tower of commutative rings A → B → C, where B is an A-algebra and C is a B-algebra. The first fundamental sequence of differentials relates Ω_{B/A}⊗_B C, Ω_{C/A} and Ω_{C/B}, and it ends in 0. One would like to control its left end in order to decide when an extension is separable and when it is formally smooth, and to express these properties through differentials alone. The model case is a field extension in characteristic p. For K = k(a^{1/p}) with a not a p-th power in k, the differential da is nonzero in Ω_k but becomes zero in Ω_K, because a is a p-th power in K. The sequence is not left exact in such cases, and the failure is a concrete phenomenon that has no name. Injectivity on the left holds under formal smoothness, but imperfect extensions escape the theory, so the exact sequences of differentials cannot be extended to the left or computed through towers. The goal is to isolate a notion P attached to the triple A → B → C, to study its functoriality in towers, and to use it to recover a one-line criterion for separability and compatibility with localisation. What is missing is a precise way to measure how far the left map is from being injective.",
+ "forbidden_terms": [
+  "imperfection module",
+  "module d'imperfection",
+  "imperfection",
+  "imperfection kernel",
+  "Y_{C/B/A}"
+ ],
+ "reference": "For ring homomorphisms u: A → B and v: B → C, the imperfection module of the C-algebra relative to A is the kernel Y_{C/B/A} of the canonical C-linear map δ_{C/B/A}: Ω_{B/A}⊗_B C → Ω_{C/A}. It is a C-module, and it measures the failure of the map δ to be injective.",
+ "examples": [
+  "A = F_p, B = F_p(a), C = B(a^{1/p}) with a not a p-th power: the class of da⊗1 is nonzero in the kernel.",
+  "A = F_p, B = F_p(t), C = F_p(t^{1/p}) viewed as a B-algebra: dt⊗1 lies in the kernel.",
+  "A = F_p(a), B = A, C = A(a^{1/p}) with a not a p-th power in A: the kernel is nonzero.",
+  "A = F_p(s,t), B = A, C = A(s^{1/p}, t^{1/p}): the kernel has rank 2 over C."
+ ],
+ "nonexamples": [
+  "A = B = Q, C = Q(√2): Ω_B is zero, so the kernel is zero.",
+  "A = B = k, C = k[x] for any field k: the map is an isomorphism onto a free module, so the kernel is zero.",
+  "A = F_p, B = F_p(t), C = B(√(t+1)) with p odd: this extension is separable, so the kernel is zero."
+ ],
+ "old_notion": "",
+ "leak": []
+}

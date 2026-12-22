@@ -1,0 +1,34 @@
+{
+ "id": "sga3_2_IX_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_IX",
+ "page": 40,
+ "term": "famille schématiquement dense de sous-préschémas",
+ "move": "Replace a condition on points by the property that the points were used to prove: a family of probes is sufficient if nothing can be nonzero yet invisible to all of them.",
+ "guiding_question": "Which family of small test objects is enough to detect every difference, even the infinitesimal ones that points cannot see?",
+ "situation": "Let S be a base scheme and G a group scheme of finite type over S, such as a multiplicative group. For each integer n, the n-torsion subgroup nG is a small test object, and one would like its behaviour to control everything else. Over an algebraically closed field of characteristic 0, the roots of unity in G_m are numerous and spread out enough that a morphism out of G_m is fixed by its values on them. The goal is to transfer this kind of rigidity to arbitrary bases, so that infinitesimal results proved over a field become statements over S, both for homomorphisms out of G and for subgroups of G. The obstacle is that in characteristic p the group schemes mu_{p^n} inside G_m all have the same single underlying point, so any criterion phrased in terms of points sees almost nothing of them, and nilpotent functions vanish at every such point without being zero. Over non-reduced bases the points do not record enough either. What is missing is a notion P, attached to a family of subschemes of a scheme, that is strong enough to control morphisms and subgroups in these infinitesimal and non-reduced settings, and that agrees with the naive expectation in the model cases.",
+ "forbidden_terms": [
+  "schematically dense",
+  "schematically dense family",
+  "schematic density",
+  "schématiquement dense",
+  "famille schématiquement dense",
+  "dense",
+  "density"
+ ],
+ "reference": "A family (Z_i) of subschemes of a scheme X is schematically dense if, for every open subscheme U of X and every closed subscheme U' of U containing Z_i ∩ U for all i, one has U' = U. Equivalently, no proper closed subscheme of an open subscheme of X contains all the Z_i ∩ U.",
+ "examples": [
+  "The reduced points of mu_n in G_m over an algebraically closed field of characteristic 0, for all n: infinitely many points on a curve, so no proper closed subscheme of G_m contains them all.",
+  "The generic point Spec K(X) of an integral scheme X, as a one-member family: any closed subscheme of X containing it is all of X.",
+  "All the subschemes mu_{p^n} of G_m over a field of characteristic p, for n at least 1: their ideals (x-1)^{p^n} have zero intersection, so no proper closed subscheme contains them all.",
+  "A nonempty open subscheme U of a reduced scheme X, as a one-member family: a closed subscheme of X containing U as a set must be X itself."
+ ],
+ "nonexamples": [
+  "The single subscheme mu_p of G_m in characteristic p: the closed subscheme mu_p itself contains it and is proper.",
+  "The reduced point Spec k of Spec k[x]/(x^2), as a one-member family: the point is contained in a proper closed subscheme that is not the whole.",
+  "The empty family of subschemes of a nonempty scheme: the empty closed subscheme contains all members and is not the whole scheme."
+ ],
+ "old_notion": "Topological (Zariski) density of the union of the underlying sets of the Z_i, which ignores nilpotent structure and so fails over non-reduced bases and for infinitesimal subgroups.",
+ "leak": []
+}

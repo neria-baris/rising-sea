@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXI_06#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXI~2",
+ "page": 107,
+ "term": "diagramme de Dynkin de R relativement à ∆",
+ "move": "Convert the structural coefficient matrix to its canonical labelled interaction graph.",
+ "guiding_question": "Which graph of interactions preserves enough information to reconstruct my algebraic data while making isomorphism and symmetry transparent?",
+ "situation": "Let R be a reduced root system in a Euclidean space and let ∆ be a fixed basis of simple roots of R, so that every root of R is an integer combination of elements of ∆. The inner products among the elements of ∆ already encode much of R: type A2 has two simple roots of equal length with negative inner product, while type B2 has two simple roots of different lengths. One wants to attach to ∆ a notion P that is compact enough to determine R up to isomorphism in the reduced adjoint or simply connected cases, and that makes the symmetries of the root datum visible as symmetries of P. The obvious candidate is the matrix of pairings between simple roots, but this matrix has many zeros, repeated diagonal entries, and depends on an arbitrary ordering of ∆. Any useful P must be invariant under relabelling of ∆ while keeping the relative lengths of the simple roots. What is missing is a construction of a notion P with exactly these properties, one that realises precisely the isomorphisms of root data. Establishing such a P would allow the classification of reduced adjoint and simply connected data and the computation of their automorphisms that preserve the base, including the threefold symmetry of type D4.",
+ "forbidden_terms": [
+  "Dynkin diagram",
+  "diagramme de Dynkin",
+  "Dynkin",
+  "diagram",
+  "linked simple roots"
+ ],
+ "reference": "Let ∆ be a simple root system of a root system R. The Dynkin diagram of R relative to ∆ is the set ∆, in which two distinct simple roots are joined by an edge exactly when they are not orthogonal, each element being labelled by the length of its root.",
+ "examples": [
+  "A2: two simple roots of equal length that are not orthogonal, joined by one edge, both labelled with the same length.",
+  "B2: two simple roots joined by one edge, labelled with the two different lengths of the roots.",
+  "G2: two simple roots joined by one edge whose labels have ratio three.",
+  "A1 × A1: two simple roots that are orthogonal, so the two vertices are not joined."
+ ],
+ "nonexamples": [
+  "The set of simple roots of B2 with its joining edge but without length labels, since the labelling is missing.",
+  "The 2×2 Cartan matrix of A2 as a plain array of numbers, which is not a labelled structure on the set ∆ itself.",
+  "The set of all positive roots of B2, which are not simple, so no linkage on them is defined by this notion."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "ega4_4_IV_35#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~7",
+ "page": 277,
+ "term": "Y(C) (sous-préschéma fermé associé à un cycle positif C)",
+ "move": "Realise a formal combination as the smallest geometric object having the prescribed structure at its generic points, then characterise the image.",
+ "guiding_question": "Can my numerical or formal data be realised by a canonical object determined by its generic behaviour, and which intrinsic conditions characterise the objects so obtained?",
+ "situation": "We work on a locally noetherian prescheme X and consider formal sums of points of X with positive integer coefficients, such as nP for a point P. On a smooth curve, the sum nP ought to become a thickened point, the fat point Spec(O_P/m_P^n), whose length is n. On a surface, a reduced curve D with multiplicity n ought to become the non-reduced curve given by g^n, where g is a local equation of D. We want a canonical object attached to any such formal sum, determined by the sum alone and not by a choice of local equations. The difficulty is that a formal sum of points carries no structure sheaf. Where local rings are not factorial, codimension-one points need not be principal, so no divisor supplies the needed ideal. We look for an operation that reads multiplicities only at the generic points involved and asks what canonical object this produces. Two questions follow. First, which intrinsic conditions does the resulting object satisfy, for instance concerning its dimension or hidden components? Second, under a regularity hypothesis (R_1), is the operation a bijection onto the objects satisfying those conditions? What is missing is a notion P that assigns to each formal sum such a canonical object and characterises its image.",
+ "forbidden_terms": [
+  "Y(C)",
+  "𝒥(C)",
+  "sous-préschéma fermé",
+  "closed subprescheme",
+  "closed subscheme",
+  "positive cycle",
+  "cycle"
+ ],
+ "reference": "For a locally noetherian prescheme X and a positive codimension-i cycle C = Σ n_x x, with n_x > 0 and x running over points of codimension i, Y(C) is the closed subprescheme of X that is the closed image of the disjoint sum of the spectra of the local rings at the points x of C. Its defining ideal is denoted 𝒥(C).",
+ "examples": [
+  "On a smooth curve over a field, for a closed point P, Y(nP) = Spec(O_P/m_P^n), a fat point of length n.",
+  "On a regular surface, for a reduced irreducible curve D with local equation g, Y(nD) is locally defined by g^n.",
+  "On A^2 over a field k, the cycle 3[(x)] gives the non-reduced line Spec k[x,y]/(x^3).",
+  "On a smooth curve, the cycle 2P + Q with Q distinct from P gives the disjoint union of Spec(O_P/m_P^2) and the reduced point Q."
+ ],
+ "nonexamples": [
+  "The reduced point Spec(O_P/m_P) on a smooth curve, which loses the multiplicity 2 carried by the sum 2P.",
+  "Spec k[x,y]/(x^2, xy) in A^2, a reduced line with an embedded point at the origin, which has an embedded component.",
+  "A reduced curve in a surface together with a disjoint isolated point, which is not of pure codimension one."
+ ],
+ "old_notion": "An effective Cartier divisor, which exists only where the formal sum is locally principal.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_08#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~2",
+ "page": 63,
+ "term": "morphisme associé à ψ et à θ (r_ψ)",
+ "move": "Present the source object as a trivial instance of the target's construction, so that maps into the target arise from maps of defining data followed by a base-change projection.",
+ "guiding_question": "What extra datum on the source do I need so that the coordinates of my target make sense there, and can the source be rewritten in the same form as the target?",
+ "situation": "You have a scheme X over a base Y, and a graded Y-algebra S of formal coordinates. An invertible sheaf L on X supplies sections of its powers, and a linear system on a variety gives a rational map to projective space, defined away from the common zeros of the sections. Classically, sections s0,...,sn of L yield x ↦ (s0(x):...:sn(x)), which is an honest ratio of coordinates after local trivialization. You want to describe morphisms from an arbitrary Y-scheme X into a fixed projective object over Y, as preparation for deciding when they are immersions. The sections of the target do not automatically live on X, so the datum must include L, and the resulting map may be defined only on part of X. What is missing is a notion P that attaches such a map to a compatible family of sections on X, specifies its domain of definition, and is stable under base change.",
+ "forbidden_terms": [
+  "morphisme associé",
+  "associated morphism",
+  "r_ψ",
+  "G(ψ)",
+  "graded homomorphism",
+  "Proj"
+ ],
+ "reference": "Given a graded homomorphism ψ from the pullback over X of a graded Y-algebra S into the direct sum of the powers of an invertible sheaf L on X, let G(ψ) be the open subset of X where the image of ψ generates the positive-degree part. The associated morphism r_ψ: G(ψ) → Proj(S) is the Y-morphism obtained by composing the restriction to G(ψ) of the Proj of ψ with the first projection of Proj(S) ×_Y X.",
+ "examples": [
+  "X = P^n_Y with S the polynomial algebra over Y and ψ the identity; G(ψ) = X and r_ψ is the identity.",
+  "X = A^1_k with S = k[T0,T1], ψ(T0) = 1 and ψ(T1) = t; G(ψ) = X and r_ψ sends t to (1:t).",
+  "X a closed subscheme of P^n_Y with ψ the restriction of the identity; r_ψ is the inclusion of X into P^n_Y.",
+  "X = Spec A over Y = Spec k with S = k[T0,...,Tn] and ψ(Ti) = ai where (a0,...,an) = A; G(ψ) = X and r_ψ is the classical point given by the coordinates ai."
+ ],
+ "nonexamples": [
+  "X = A^1_k with ψ(T0) = t and ψ(T1) = t; the map is defined only on X minus the origin, so it is not a morphism on all of X.",
+  "A ring map from S into the global functions of an affine X; the target is affine, not projective, so no coordinate ratio arises.",
+  "A graded homomorphism with ψ(S_1) = 0 on X; G(ψ) is empty, so no morphism on X is produced."
+ ],
+ "old_notion": "A morphism X → P^n defined everywhere on X by a fixed globally generated linear system of sections, with no domain of definition to track.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "sga3_2_XI_02#1",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XI",
+ "page": 116,
+ "term": "commute aux limites inductives d'anneaux",
+ "move": "Encode a finiteness property of an object as the requirement that its points commute with filtered limits of test objects.",
+ "guiding_question": "Does every instance of my structure over a huge object come from a finite stage, and can I state that without first building the space of instances?",
+ "situation": "We study functors F from affine schemes over a base S to sets, and we want to know when F is represented by a scheme. The model example is a scheme cut out by finitely many polynomial equations in finitely many variables: each point is described by finitely many coordinates satisfying finitely many relations, so a solution over a very large algebra is already visible over a smaller one. Our target is a representability criterion for functors, first for open immersions and then for the functors built in our later sections. The difficulty is that before representability we have no scheme, only a sheaf tested on infinitesimal data, and such a sheaf may secretly carry infinitely many defining conditions. Monomorphisms, formally étale maps, and fpqc sheaves can all look locally like open immersions without being one; the inclusion of the fraction field of k[t] into k[t] is a standard example. We need a notion P of the functor that describes how F behaves on large algebras written as increasing unions of smaller ones, and that can be tested without first building the space of instances. The task is to state P precisely, verify it on the model case, and show that it reduces representability to checking isomorphisms on preschemes that are locally of finite presentation.",
+ "forbidden_terms": [
+  "commute aux limites inductives d'anneaux",
+  "commutes with filtered inductive limits of rings",
+  "inductive limits",
+  "filtered colimits",
+  "direct limits",
+  "limites inductives",
+  "filtered"
+ ],
+ "reference": "A functor F over S is said to commute with filtered inductive limits of rings if, for every filtered projective system (S_i) of affine S-schemes over an affine open of S, with limit S_∞ and rings A_i of the S_i, the natural map colim_i F(S_i) → F(S_∞) is bijective. Equivalently, every element of F over the limit comes from a finite stage, and two elements that agree over the limit already agree at a finite stage.",
+ "examples": [
+  "A ↦ A^n, the functor of n-tuples of elements of A (affine n-space)",
+  "A ↦ GL_n(A), the functor of invertible n×n matrices over A",
+  "A ↦ A^×, the functor of units of A (since x y = 1 is witnessed at a finite stage)",
+  "A ↦ A[t], the functor of polynomials with coefficients in A"
+ ],
+ "nonexamples": [
+  "A ↦ A^N, the functor of sequences of elements of A (countable product of copies of A)",
+  "A ↦ A[[t]], the functor of formal power series over A"
+ ],
+ "old_notion": "Representability by a scheme that is locally of finite presentation over S, which is a stronger requirement.",
+ "leak": []
+}

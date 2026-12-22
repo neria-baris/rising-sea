@@ -1,0 +1,33 @@
+{
+ "id": "sga4_2_V_13#4",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~3",
+ "page": 103,
+ "term": "propriété P d'un morphisme (dans Sch^f/k)",
+ "move": "Generate an admissible class by combining several useful types of cover while imposing regularity on the source.",
+ "guiding_question": "Which elementary transformations can be composed to produce presentations with the regularity needed for comparison?",
+ "situation": "Let k be a field of characteristic zero, and consider schemes of finite type over k, some of them singular. A de Rham comparison and cohomological descent for such a scheme Y require a resolution by terms that are smooth over k, yet a singular Y cannot serve as its own smooth term. The abstract simplicial-resolution framework already handles smooth covers, and the goal is to specialize it to this setting. The model case is a single surjection from a smooth scheme that is controlled by one of two standard behaviours. What is missing is a notion P of maps between schemes over k that is stable under chaining finitely many such elementary steps, so that every map arising in a presentation of a singular scheme carries P. One must check that the chained steps keep the source smooth and that the comparison hypotheses survive each step. The question is which elementary transformations can be linked together to produce presentations regular enough for the comparison to go through.",
+ "forbidden_terms": [
+  "propriété P",
+  "property P",
+  "P-morphism",
+  "étale surjective",
+  "proper surjective",
+  "finite composite"
+ ],
+ "reference": "A morphism h: X → Y over S has property P if X is smooth over k and h is a finite composite of morphisms, each of which is either a sum of étale surjective morphisms or a sum of proper surjective morphisms.",
+ "examples": [
+  "The identity map of a smooth k-scheme, a one-step étale surjective morphism.",
+  "Spec of a separable quadratic extension of k mapping to Spec k, a finite étale surjection from a smooth source.",
+  "The blow-up of the affine plane at the origin mapping to the affine plane, a proper surjection with smooth source.",
+  "The map t ↦ t^2 from the affine line to itself in characteristic zero, a finite surjection from a smooth source."
+ ],
+ "nonexamples": [
+  "Spec k[x]/(x^2) mapping to Spec k: surjective and finite, but its source is not smooth.",
+  "The open immersion of the affine line minus the origin into the affine line: étale but not surjective.",
+  "The projection of a cuspidal cubic curve onto the affine line: surjective and proper, but the source is singular."
+ ],
+ "old_notion": "A stronger notion requiring every step to be a single étale surjection, which cannot handle singular or non-étale-coverable sources.",
+ "leak": []
+}

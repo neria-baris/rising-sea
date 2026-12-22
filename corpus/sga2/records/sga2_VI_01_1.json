@@ -1,0 +1,34 @@
+{
+ "id": "sga2_VI_01#1",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_VI",
+ "page": 65,
+ "term": "ExtiZ(X; F, G) et ExtiZ(F, G) (foncteurs Ext relatifs à Z)",
+ "move": "Take the intrinsic degree-zero functor that combines two known operations, and define the whole theory as its derived functors, leaving approximation by limits to be proved as a theorem.",
+ "guiding_question": "Is there a limit or approximation-dependent construction in my argument whose lowest-order term is an intrinsic operation that I could take as the definition and derive or complete from there?",
+ "situation": "Let X be a ringed space and Y a locally closed subspace. For sheaves of modules F and G on X, one wants a family of functors of two sheaf variables that records how homomorphisms from F to G behave along Y, and that reduces to the classical theory when Y is all of X. For a noetherian ring A, an ideal I, and modules M and N, the degree-zero piece consists of homomorphisms M to N killed by a power of I, and the higher pieces are a limit of classical groups over the quotients M/I^nM. Taking M = A recovers local cohomology. The goal is a notion P that gives this family the same toolkit as local cohomology: an excision property, spectral sequences comparing it with local cohomology and with the classical groups, a long exact sequence when the locus is cut into pieces, and a computation via thickenings of Y. What is missing is a single intrinsic construction, independent of any choice of thickening, of which the limit is the higher-order version. It must also work on a general ringed space rather than only in a prescheme setting with Y closed.",
+ "forbidden_terms": [
+  "ExtiZ",
+  "Ext^i_Z",
+  "ExtZ",
+  "Ext avec supports",
+  "Ext with supports",
+  "derived functor",
+  "supports"
+ ],
+ "reference": "For Y locally closed in a ringed space X and sheaves of O_X-modules F and G, the i-th group is the i-th right derived functor, in the variable G, of G mapsto Gamma_Y(Hom_{O_X}(F,G)), where Gamma_Y denotes sections with support in Y. The sheaf-valued version is the same construction carried out at the level of sheaves of abelian groups.",
+ "examples": [
+  "X = Spec A with A noetherian, Y = V(I), F = O_X, G quasi-coherent: the degree-i value is the local cohomology H^i_I(G).",
+  "Y empty: all the groups vanish in every degree.",
+  "Y = X: the groups are the ordinary groups Ext^i(F,G) of the classical theory.",
+  "A = k[t], Y = {t = 0}, F = G = O_X, degree 0: the sections of O_X killed by a power of t form the zero module."
+ ],
+ "nonexamples": [
+  "H^i(X,G), sheaf cohomology: the derived functor of global sections, with no homomorphism sheaf and no locus condition.",
+  "Hom(O_X,O_X) = O_X for X = Spec k[t] and a proper nonempty closed Y: the unrestricted degree-zero homomorphisms, which are not killed by a power of the ideal of Y.",
+  "The limit of Ext^i(F restricted to Y_n, G) over thickenings Y_n, taken with a fixed choice of ideal of definition: it depends on that choice, so it is an approximation rather than an intrinsic functor."
+ ],
+ "old_notion": "A limit over thickenings Y_n of classical Ext^i(F tensor O_{Y_n}, G), which depends on a chosen ideal of definition and requires Y closed in a prescheme.",
+ "leak": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sga2_III_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_III",
+ "page": 29,
+ "term": "support Supp M",
+ "move": "Replace an object by the set of places at which it remains non-zero after localization.",
+ "guiding_question": "Does my argument depend on the object itself, or only on the locus where it is non-trivial?",
+ "situation": "Let A be a commutative noetherian ring and M a finitely generated A-module, with Spec A its geometric space. Known results compare M with a closed set Y = V(I) through vanishing of Hom(N, M) for finitely generated test modules N that are annihilated by a power of I. The model example is a quotient A/I, whose behaviour is governed entirely by the closed set V(I). The difficulty is that the natural hypothesis on N, namely that its annihilator be a specific ideal, changes when N is replaced by N/IN, by I^r, or by a direct sum, even though the vanishing statements do not change. The problem is to find a hypothesis on N that is unaffected by these operations and depends only on the geometric locus where the module lives. What is missing is a notion P attached to M that records exactly this locus, is unchanged under the operations above, and behaves well when one passes to fractions at each point of Spec A. With such a notion one would prove the equivalences in the lemma, choose N freely in the proposition, and describe the extreme case in the remark. Identify notion P for M and show that the vanishing statements depend only on it.",
+ "forbidden_terms": [
+  "support",
+  "Supp",
+  "support de M",
+  "localization",
+  "localisé",
+  "prime ideals",
+  "M_p"
+ ],
+ "reference": "The support of M is the set of prime ideals p of A such that the localization M_p is nonzero, i.e. Supp M = {p in Spec A : M_p ≠ 0}. For a finitely generated module M this set equals V(Ann M), the closed set of primes containing the annihilator of M.",
+ "examples": [
+  "A = Z, M = Z/6Z: the set is {(2), (3)}, equal to V(6Z).",
+  "A = k[x], M = k[x]/(x-1)^2: the set is {(x-1)}, a single closed point.",
+  "A = Z, M = Q: the set is {(0)}, the generic point only, although Q/pQ = 0 for every p.",
+  "A any ring, M = 0: the set is empty."
+ ],
+ "nonexamples": [
+  "A = Z, M = Q: the set of maximal ideals m with M_m nonzero is empty, so it misses the generic point.",
+  "A = Z, M = Q: the set of primes p with M/pM nonzero is empty, so it also misses the generic point.",
+  "A = Z, M = Z/6Z: the annihilator 6Z is an ideal, not a set of primes, and it changes under replacing M by a different module with the same radical."
+ ],
+ "old_notion": "The annihilator Ann M, an ideal of A that is finer than the set of primes and is not invariant under the operations above.",
+ "leak": []
+}

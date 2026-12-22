@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_24#6",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~5",
+ "page": 192,
+ "term": "fibres formelles d'un anneau",
+ "move": "Analyze a comparison through its fibres over individual points.",
+ "guiding_question": "What new structure appears over each point after completion?",
+ "situation": "Let A be a semi-local noetherian ring, and let Â denote its completion with respect to the Jacobson radical. The completion map sends Spec Â to Spec A. For a complete local ring the completion is the ring itself, and the map is the identity on points, so every point of Spec A has a clean, field-valued behaviour upstairs. For a general semi-local ring, however, properties of A need not survive passage to Â: regularity, reducedness, or equidimensionality may hold for A and fail for its completion. We want to show that, over every point of Spec A, including the generic points of integral quotients A/a, the completion carries a notion P inherited from A. A natural route is to observe that completing A/a is a base change of completing A, so the behaviour over V(a) is governed by A itself. What is missing is a precise notion P that (i) can be checked at each point after completion, (ii) holds automatically for complete local rings, and (iii) lets us transfer the statement from a quotient to the generic point of an integral quotient. Without P, we cannot conclude the desired uniform statement over all primes.",
+ "forbidden_terms": [
+  "formal fibre",
+  "formal fibres",
+  "fibres formelles",
+  "fibre formelle",
+  "formal fiber",
+  "formal fibers"
+ ],
+ "reference": "Let A be a semi-local noetherian ring with completion Â, and let f: Spec(Â) → Spec(A) be the canonical morphism. For a prime p of A, the formal fibre at p is the scheme Spec(Â ⊗_A k(p)), that is, the fibre of f over p.",
+ "examples": [
+  "A = k[[t]], a complete local noetherian ring, where Â = A and the fibre over (0) is Spec of the fraction field.",
+  "A = Z_(p), a noetherian local ring whose completion is Z_p, with fibre over (0) equal to Spec of Q_p.",
+  "A = k[x]_(x), a local noetherian ring whose completion is k[[x]], with fibre over (0) equal to Spec of k((x)).",
+  "A = a finite field k, which is semi-local noetherian and whose completion is k itself."
+ ],
+ "nonexamples": [
+  "A = k[x], which is noetherian but not semi-local because it has infinitely many maximal ideals.",
+  "A = a valuation ring of infinite rank, which is local but not noetherian.",
+  "A = k[x_1, x_2, ...] localized at the ideal (x_1, x_2, ...), which is local but not noetherian."
+ ],
+ "old_notion": "The closed fibre alone, meaning only the fibre over the maximal ideal of A.",
+ "leak": []
+}

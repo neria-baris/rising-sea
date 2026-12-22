@@ -1,0 +1,34 @@
+{
+ "id": "sga3_3_XXII_02#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 124,
+ "term": "morphisme de S-groupes compatible avec les déploiements (morphisme de groupes déployés)",
+ "move": "Restrict to maps respecting the chosen splittings and record their root exponents.",
+ "guiding_question": "Which structure must a map preserve to induce a map between compact descriptions?",
+ "situation": "Over a base scheme S, one studies reductive group schemes G and G' that each contain a maximal torus T, together with the roots, coroots and Weyl group attached to the pair. A model case is the isogeny SL_n to PGL_n, which carries the diagonal torus of SL_n onto that of PGL_n and sends each elementary root subgroup to its counterpart. The goal is to describe an arbitrary homomorphism f: G to G' between such groups through data that is compact and numerical, rather than through the full morphism. A map on tori alone does not settle the question, because it does not record how f acts on the opposite root subgroups, and the behaviour over a base of positive characteristic is different. One would like to identify a notion P of morphism that is strong enough to induce a bijection of roots and an isomorphism of Weyl groups, yet weak enough to include Frobenius-type isogenies and inner twists by elements of the torus. At present each example must be checked by hand, and there is no uniform criterion that says when a given morphism carries the root data of G to the root data of G'.",
+ "forbidden_terms": [
+  "compatible with splittings",
+  "split",
+  "splitting",
+  "déploiement",
+  "déploiements",
+  "groupes déployés",
+  "compatible avec les déploiements"
+ ],
+ "reference": "A morphism f: G to G' of split reductive S-groups, with maximal tori T and T', is compatible with the splittings if its restriction f|_T factors as D_S(h) for some group homomorphism h: M' to M between the character groups of T' and T. In addition, there must be a bijection d: R to R' between the root sets and positive integers q(alpha) such that h(d(alpha)) = q(alpha) alpha and h(alpha^vee) = q(alpha) d(alpha)^vee for every root alpha.",
+ "examples": [
+  "The identity morphism of any split reductive S-group, with h the identity, d the identity and q(alpha) = 1 for all roots.",
+  "The isogeny SL_n to PGL_n, where h is the inclusion of the character lattice of the diagonal torus of PGL_n into that of SL_n, d is the identity on roots, and q = 1.",
+  "The relative Frobenius of SL_2 over a field of characteristic p, where the torus map is t to t^p, h is multiplication by p, d is the identity and q(alpha) = p.",
+  "Conjugation of SL_2 by a Weyl representative, which restricts to inversion on the torus, so h = -id, and sends each root to its negative with q = 1."
+ ],
+ "nonexamples": [
+  "The trivial homomorphism SL_2 to the trivial group: its torus restriction is trivial, but the two roots of SL_2 admit no bijection to the empty root set of the trivial group.",
+  "The inclusion of the Levi subgroup GL_2 into GL_3 as the upper-left block: it preserves the diagonal torus, but there are 2 roots against 6, so no bijection of roots exists.",
+  "The determinant map GL_2 to G_m: it is a morphism on tori, but G_m has no roots, so the two roots of GL_2 cannot be matched."
+ ],
+ "old_notion": "Morphisms of reductive groups that merely send a chosen maximal torus into a maximal torus of the target, with no condition relating the roots, coroots or Weyl groups.",
+ "leak": []
+}

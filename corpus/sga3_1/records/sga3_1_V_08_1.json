@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_08#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~2",
+ "page": 319,
+ "term": "géométriquement ponctuellement irréductible sur k",
+ "move": "Use symmetry to transfer a structural property of generic local models to every point and require it uniformly after extension.",
+ "guiding_question": "Can a transitive symmetry transfer the behaviour at generic points to every point, even after changing the coefficient field?",
+ "situation": "We study group schemes G over a field k, and in particular how their components behave when the base field is enlarged. Known results on such components assume a local finite-type hypothesis that one would like to remove. A scheme that holds together over k can fall into several pieces after extension, so pieces may meet or split and the component theory loses its grip. The model example is a homogeneous variety over a perfect field: a transitive symmetry action makes the local behaviour identical at every point, so a property checked at generic points propagates to all points. The aim is to find a notion P, stable under arbitrary extensions of k, that guarantees the components of X remain separated and well defined after any change of field. What is missing is a test for P that works without noetherianity or finite type, and that survives descent back to k. One must show that P is inherited by every point through symmetry and returns along faithfully flat extensions.",
+ "forbidden_terms": [
+  "géométriquement ponctuellement irréductible",
+  "géométriquement ponctuellement",
+  "ponctuellement irréductible",
+  "geometrically pointwise irreducible",
+  "geometrically pointwise",
+  "pointwise irreducible"
+ ],
+ "reference": "A k-scheme X is geometrically pointwise irreducible over k if, for every field extension K of k, each point of X_K lies in exactly one irreducible component of X_K. Equivalently, no point of any base change of X lies on two distinct irreducible components.",
+ "examples": [
+  "Spec k, the one-point scheme, whose base changes are again one point.",
+  "The projective line P^1 over k, which stays a single irreducible piece over every extension field.",
+  "The general linear group GL_n over k, whose base changes remain irreducible open subschemes of affine space.",
+  "An elliptic curve over Q, which remains irreducible after any field extension."
+ ],
+ "nonexamples": [
+  "The union of the two coordinate axes in the affine plane over k, where the origin lies on two components already over k.",
+  "The cone x^2 - a y^2 = 0 over k for a non-square a in k, which splits over k(sqrt(a)) into two lines meeting at the origin."
+ ],
+ "old_notion": "geometrically irreducible",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_IV_01#4",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 227,
+ "term": "morphisme de type fini en x",
+ "move": "Localise a global property to a point by asking only for the existence of one good neighbourhood of the point and of its image.",
+ "guiding_question": "Which part of my hypothesis can be checked near a single point, and which part only concerns how the pieces fit together?",
+ "situation": "Consider a map between geometric spaces, such as a variety over a field viewed near one of its points, with a point x on the source and its image y on the target. Near x, the coordinate functions on the source form an algebra over the coordinate functions near y on the target. One wants to study how properties of the map at x relate to properties of the base at y and of the fibre over y. However, a global condition on the map cannot be tested at a single point, because it also demands control over how many pieces are needed to cover the whole space. The goal is to isolate a notion P attached to the single point x that depends only on one suitable chart around x and one chart around y, not on any covering of the entire space. A notion P of this kind should be stable under restriction to smaller neighbourhoods and under composition with similar maps, so that later local results can assume it at points. What is missing is a precise local criterion for P, stated entirely in terms of charts near x and y, that matches the expected pointwise behaviour and can be checked without reference to the rest of the space.",
+ "forbidden_terms": [
+  "finite type",
+  "type fini",
+  "de type fini",
+  "finitely generated",
+  "finite",
+  "locally of finite type"
+ ],
+ "reference": "A morphism f: X -> Y is of finite type at x if there exist an affine open neighbourhood V of y = f(x) and an affine open neighbourhood U of x with f(U) contained in V, such that the ring O(U) is a finitely generated algebra over the ring O(V). The verbatim start of the passage contains a typo: the second neighbourhood should be U, and the inclusion should read f(U) contained in V.",
+ "examples": [
+  "The projection A^2_k -> A^1_k at any point, with U = A^2_k and V = A^1_k.",
+  "The closed immersion of the origin Spec k -> A^1_k, since k = k[t]/(t) is a finitely generated k[t]-algebra.",
+  "The open immersion G_m = Spec k[t, 1/t] -> A^1_k at any point, since k[t, 1/t] is generated over k[t] by 1/t.",
+  "Spec L -> Spec K for a finite field extension L/K, since L is a finitely generated K-algebra."
+ ],
+ "nonexamples": [
+  "Spec k[x_1, x_2, ...] -> Spec k, since the coordinate ring needs infinitely many generators over k near every point.",
+  "Spec k(t) -> A^1_k at the generic point, since the function field k(t) is not a finitely generated algebra over any affine coordinate ring of the target."
+ ],
+ "old_notion": "The global notion of a morphism of finite type, which requires finitely many affine charts covering the source and target with finitely generated coordinate rings, and so cannot be tested at a single point.",
+ "leak": []
+}

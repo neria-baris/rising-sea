@@ -1,0 +1,229 @@
+{
+ "dates": [
+  {
+   "item": "Published in Publ. Math. IHÉS 17 (1963), pp. 5-91; legal deposit in the 4th quarter of 1963. This is the second half of EGA III. The first half (§§1-5, with Chapter 0_III §§11-13) appeared as Publ. Math. IHÉS 11 in 1961.",
+   "source": "cited"
+  },
+  {
+   "item": "The spectral sequences of (6.9.8), in particular (6.9.8.3)-(6.9.8.4), were communicated to Grothendieck by J.-P. Serre in 1957. So part of the Tor/Künneth/hypercohomology material dates to the period of the Grothendieck-Riemann-Roch and duality work (1956-57).",
+   "source": "cited"
+  },
+  {
+   "item": "The §7 base-change material (functors of A-modules, the local complex computing R^q f_*, semicontinuity, the exchange property) was worked out around 1958-1962. It was announced in the 1958 ICM Edinburgh address and used in the FGA Bourbaki talks on Hilbert and Picard schemes (1960-62). Dieudonné wrote it up c. 1961-63.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The volume contains 'Errata et addenda, liste 2' to EGA 0_I, I and II. It refers ahead to an errata list to be inserted in Chapter IV, so it was finalized while EGA IV was in preparation (IV_1 appeared in 1964).",
+   "source": "cited"
+  },
+  {
+   "item": "Writing overlapped with SGA 1 (1960-61), SGA 2 (1962) and the start of SGA 3 and SGA 4 (1962-64). The proper base change theorem for étale cohomology (SGA 4, 1963-64) is the 'étale' sibling of §7.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "EGA 0_I, I (1960) and II (1961): preschemes, quasi-coherent modules, separated and quasi-compact morphisms, fibres X_s = X ×_S Spec k(s), flatness (0_I §6), adic rings and the topology of admissible rings (0_I §7, corrected in the errata).",
+   "source": "cited"
+  },
+  {
+   "item": "EGA III_1 (1961): Čech and derived-functor cohomology of quasi-coherent sheaves on affine schemes (the vanishing theorem), finiteness of R^q f_* for proper f, the comparison theorem and the theorem on formal functions. Also 0_III: spectral sequences, hypercohomology, the Mittag-Leffler condition.",
+   "source": "cited"
+  },
+  {
+   "item": "Bourbaki, Topologie générale, chap. III, 3rd ed. (completions of topological groups and rings), used to correct (0_I 7.2.4-7.2.6).",
+   "source": "cited"
+  },
+  {
+   "item": "Serre's spectral sequences relating global Tor/Künneth to hypercohomology (communicated in 1957).",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957): abelian categories, derived functors of functors with enough injectives, the Grothendieck spectral sequence for composite functors, hypercohomology spectral sequences, 'foncteurs spectraux'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956): Tor and Ext, the Künneth theorem, the Eilenberg-Zilber theorem, double complexes, hyperhomology, spectral sequences of double complexes.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956): coherent sheaf cohomology via Čech complexes on affine covers, finiteness for projective varieties, comparison with analytic cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Godement, Topologie algébrique et théorie des faisceaux (1958): flabby resolutions, Čech-to-derived comparison, sheaf cohomology with supports.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Leray's sheaves and spectral sequence of a continuous map; the Cartan seminar (1950-51) presentation of sheaf theory.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kodaira-Spencer deformation theory (1958-60): upper semicontinuity of dim H^q(X_t, F_t) in complex analytic families, and the jump phenomenon.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grauert's direct image theorem and his base-change/local-freeness criterion (Publ. Math. IHÉS 5, 1960): if t ↦ dim H^q(X_t, F_t) is constant on a reduced base, then R^q f_* F is locally free and commutes with base change.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Commutative algebra: Nakayama's lemma, flat modules (Bourbaki Alg. comm. ch. I-II, 1961), finitely presented modules, local criteria of flatness.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chow's lemma and Chow coordinates; Weil's Foundations (1946) and Zariski's work on specialization, as the older language for 'families of varieties'.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Construction of Hilbert, Quot and Picard schemes (FGA, Bourbaki talks 221, 232, 236; 1960-62). These need (a) representability of functors T ↦ H^0(X_T, F_T) and Hom/linear schemes V(Q), (b) flattening stratifications, (c) control of h^q along fibres. §7 provides exactly these tools.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Making Kodaira-Spencer semicontinuity and Grauert's criterion algebraic and valid over arbitrary (non-reduced, mixed-characteristic) bases. The characteristic-free, nilpotent-friendly formulation is what deformation theory and moduli over Z need.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Commuting formation of R^q f_* with passage to fibres, stated explicitly as the goal at (6.9.10): 'un cas où la formation des foncteurs dérivés R^q f_* commute au passage aux fibres, que nous retrouverons par une autre méthode au § 7'.",
+   "source": "cited"
+  },
+  {
+   "item": "Künneth formulas for the cohomology of a fibre product of schemes over a base. These were needed for Riemann-Roch, intersection theory and the cohomology of products (e.g. abelian varieties, correspondences).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck-Riemann-Roch and coherent duality (1957). These need base-change compatibility of f_* and Tor, and the Serre-communicated spectral sequences, which date from that period.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The Weil conjectures and the program of a cohomology in characteristic p. These are an indirect driver: the coherent theory serves as the template whose Künneth and base-change formalism is mirrored in étale cohomology (SGA 4 XII-XVII) and Lefschetz trace formulas.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Preparing EGA IV (generic flatness, constructibility, local structure of morphisms) and the projected chapters on Picard and Hilbert schemes, which rely on §7.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Local structure of cohomological functors (6.10): proving that, locally on the base, Rf_* of a complex is computed by a complex of flat (later: finite locally free) modules, so that all base-change questions reduce to linear algebra over A.",
+   "source": "cited"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Topology: Künneth and Eilenberg-Zilber for products of spaces, and the Leray-Serre spectral sequence of a fibration. The scheme X ×_S Y is treated as a 'product over a base', with global Tor replacing torsion terms.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Complex analytic families (Kodaira-Spencer, Grauert) versus algebraic families over arbitrary bases. Semicontinuity and 'constant dimension implies locally free' are transported from the analytic setting.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Sheaf cohomology as hyperhomology: a sheaf or complex on X is pushed to Y and then treated as a module-theoretic object. The analogy is a 'family of vector spaces H^q(X_s)' versus 'a module over the base'.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Fibres X_s = X ⊗ k(s) as reductions mod a prime. Base change to k(s) is the scheme analogue of reduction mod p for number fields, and the theory treats the generic fibre, closed fibres and infinitesimal neighbourhoods uniformly.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Homological algebra of modules (Tor, flatness, Nakayama) as a model for geometric statements. A geometric property such as 'H^q commutes with base change' becomes an exactness property of a functor of A-modules (half-exact, right exact, commutes with limits).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Topological proper base change, (Rf_*F)_s = RΓ(X_s, F|X_s) for proper maps, as the model for coherent base change. In coherent cohomology it fails without flatness hypotheses, which is why the flatness and Tor-hypotheses in (6.9.9)-(6.9.10) are needed.",
+   "source": "period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Derived categories and derived functors on complexes (Verdier, Hartshorne's Residues and Duality, 1966).",
+   "appeared": "1963-1967",
+   "reveals": "The 'foncteurs spectraux biréguliers' and paired spectral sequences of (6.9.8) are shadows of a single derived isomorphism, Lg^* Rf_* ≅ Rf'_* Lg'^* (Tor-independent base change). The flatness hypotheses in (6.9.9)-(6.9.10) are exactly what make derived tensor products collapse to ordinary ones. Tool: state the statement first at the level of complexes, then read off the degeneration conditions."
+  },
+  {
+   "item": "Perfect complexes and pseudo-coherence (SGA 6, Illusie, 1966-67).",
+   "appeared": "1966-1971",
+   "reveals": "The complex L of (6.10.1) and §7 (the 'Grothendieck complex') is a perfect complex representing Rf_*F for f proper and F flat. Semicontinuity is the upper semicontinuity of the fibre-rank of a perfect complex. The cohomology-and-base-change theorems are linear algebra of a bounded complex of finite projectives over A. Tool: replace a geometric object by the smallest algebraic invariant (a perfect complex) that controls every base change."
+  },
+  {
+   "item": "Mumford's Abelian Varieties §5 and Hartshorne's Algebraic Geometry III.12; Mumford's 'Lectures on curves on an algebraic surface'.",
+   "appeared": "1966-1977",
+   "reveals": "They distil §7 into the reusable package: the Grothendieck complex, semicontinuity, Grauert's corollary, and the 'cohomology and base change' criterion via surjectivity of φ^q(s). This shows the core idea is exactness properties of the functor M ↦ H^q(K ⊗ M)."
+  },
+  {
+   "item": "Theory of coherent (finitely presented) functors on modules (Auslander 1966; Hartshorne, 'Coherent functors', 1998).",
+   "appeared": "1966-1998",
+   "reveals": "§7's study of functors T(M) of A-modules (half-exact, commuting with limits, the exactness criteria of 7.2-7.3) is a theory of coherent functors. Representability of M ↦ H^0(X, F ⊗ M) by a module Q underlies the linear scheme V(Q). Tool: define a moduli object by first proving the corresponding functor of modules is coherent or left exact."
+  },
+  {
+   "item": "Artin's representability criteria and algebraic stacks (Artin 1969-74; Laumon-Moret-Bailly; Hall-Rydh; the Stacks Project).",
+   "appeared": "1969-present",
+   "reveals": "Cohomology and base change supplies the deformation/obstruction theories and the 'coherent' tangent and obstruction functors that Artin's axioms require. Stacks of coherent sheaves, Hom-stacks and Quot exist because §7-type statements hold uniformly. Tool: coherent cohomology commuting with base change is the property that turns a moduli functor into an algebraic space or stack."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Toën-Vezzosi, Lurie DAG/SAG).",
+   "appeared": "2000s",
+   "reveals": "With derived fibre products, base change Lg^* Rf_* ≅ Rf'_* Lg'^* holds for all quasi-compact quasi-separated morphisms with no flatness hypothesis. The flatness and Tor-independence conditions of §6 measure the failure of the classical fibre product to equal the derived one. Künneth becomes the statement that QCoh(X ×_S Y) ≅ QCoh(X) ⊗_{QCoh(S)} QCoh(Y). Tool: when a formula needs flatness, look for the derived object for which it holds unconditionally."
+  },
+  {
+   "item": "Determinant of cohomology and the Knudsen-Mumford det functor; Deligne-Riemann-Roch.",
+   "appeared": "1976-1987",
+   "reveals": "Because Rf_*F is locally perfect, its determinant line bundle is defined and commutes with base change even when individual R^q f_* jump. This shows that the right objects are the complex and its K-theoretic or determinantal invariants, not the individual cohomology sheaves."
+  },
+  {
+   "item": "Fourier-Mukai transforms and integral functors (Mukai 1981; Bondal-Orlov; Toën's derived Morita theory).",
+   "appeared": "1981-2007",
+   "reveals": "The projection formula, Künneth and base change of §6 are exactly the calculus needed to compose kernels on X ×_S Y. The 'global Tor' and hypercohomology of products from §6 become the convolution of kernels."
+  },
+  {
+   "item": "Six-functor formalisms (SGA 4 for étale; Liu-Zheng, Mann, Scholze's six-functor lectures).",
+   "appeared": "1963-2023",
+   "reveals": "Proper base change, the projection formula and Künneth are axioms of a six-functor formalism. §6-7 is the coherent instance. Comparing it with the étale version shows which properties are formal (adjunctions) and which need flatness or properness."
+  },
+  {
+   "item": "Condensed and analytic geometry (Clausen-Scholze, analytic stacks).",
+   "appeared": "2019-present",
+   "reveals": "Grauert's direct image theorem and algebraic proper base change become two instances of one statement about proper maps in a unified category of analytic rings. This explains why the analytic (Grauert, Kodaira-Spencer) and algebraic (EGA III_2) results look identical."
+  },
+  {
+   "item": "Motivic viewpoint (Grothendieck's motives, Voevodsky).",
+   "appeared": "1964-2000s",
+   "reveals": "Künneth decompositions and base-change compatibility are axioms required of any Weil cohomology. The coherent Künneth of §6 is the prototype that a 'universal' cohomology must satisfy."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA 0_I and EGA I, Le langage des schémas (Publ. Math. IHÉS 4, 1960), corrected by the errata list 2 in this volume.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA II, Étude globale élémentaire de quelques classes de morphismes (Publ. Math. IHÉS 8, 1961): proper and projective morphisms, ample sheaves.",
+   "source": "cited"
+  },
+  {
+   "item": "EGA III_1, Étude cohomologique des faisceaux cohérents, Première partie (Publ. Math. IHÉS 11, 1961), including 0_III §§11-13 on homological algebra.",
+   "source": "cited"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique', Tôhoku Math. J. 9 (1957).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'Théorèmes de dualité pour les faisceaux algébriques cohérents', Séminaire Bourbaki 149 (1957), and the Borel-Serre exposition of Grothendieck-Riemann-Roch (1958).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, 'The cohomology theory of abstract algebraic varieties', ICM Edinburgh 1958.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA (Fondements de la géométrie algébrique, Bourbaki talks 1957-62): 'Géométrie formelle et géométrie algébrique' (182), 'Technique de descente' (190, 195), 'Techniques de construction et théorèmes d'existence: les schémas de Hilbert' (221), 'Les schémas de Picard' (232, 236).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 1, Revêtements étales et groupe fondamental (1960-61), which uses flat base change and the formal-function results of EGA III_1.",
+   "source": "period knowledge"
+  }
+ ]
+}

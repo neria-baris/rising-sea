@@ -1,0 +1,237 @@
+{
+ "dates": [
+  {
+   "item": "Publication: Publ. Math. IHÉS no. 20, pp. 5-259. Legal deposit 2nd trimester 1964. The paper is known as EGA IV_1.",
+   "source": "cited"
+  },
+  {
+   "item": "Manuscript received 15 March 1963, so the redaction was essentially finished by early 1963.",
+   "source": "cited"
+  },
+  {
+   "item": "Content: Chapter 0 complements §§14-23 and Chapter IV §1. The 0 sections are: combinatorial dimension (§14); M-regular sequences and flatness (§15); dimension and depth of noetherian local rings (§16); regular rings and homological dimension (§17); extensions of algebras, Exal (§18); formally smooth algebras and Cohen rings (§19); derivations and differentials (§20); differentials in characteristic p, p-bases and imperfection (§21); differential criteria for smoothness and regularity (§22); Japanese rings (§23). Chapter IV §1 covers morphisms locally of finite presentation, constructible sets, Chevalley's theorem and the constructible topology (IV 1.9.12-1.9.13).",
+   "source": "cited (notation index) + period knowledge for section titles"
+  },
+  {
+   "item": "Mathematical development c. 1958-1962. The infinitesimal lifting characterisation of smooth and étale morphisms was worked out in SGA 1 (1960-61). Depth and local cohomology were developed in SGA 2 (1961-62). Formal smoothness, Exal and the Cohen-type structure results come from Grothendieck's notes of 1959-62, written up by Dieudonné. The rest of EGA IV appeared as IV_2 (1965), IV_3 (1966) and IV_4 (1967). Excellent rings are treated in IV_2 §7, and limit arguments for finite presentation in IV_3 §8. Both were planned when IV_1 was written.",
+   "source": "period knowledge"
+  }
+ ],
+ "available": [
+  {
+   "item": "Nagata, Local Rings (1962). Source of Nagata's pathologies: non-catenary noetherian rings, noetherian domains whose normalisation is not finite, and the theory of pseudo-geometric (= Japanese / Nagata) rings. This underlies the cautious hypotheses of 0 §23 and the later notion of excellence.",
+   "source": "cited"
+  },
+  {
+   "item": "Nagata, 'A Jacobian criterion of simple points' (Illinois J. Math. 1957). It gives the Jacobian criterion for regularity over imperfect fields and feeds 0 §22.",
+   "source": "cited"
+  },
+  {
+   "item": "Néron, minimal models of abelian varieties over local and global fields (Publ. IHÉS 21, 1964). It uses smoothness over Dedekind bases and the smoothening process. It is cited as contemporaneous work that needs relative smoothness over non-field bases.",
+   "source": "cited"
+  },
+  {
+   "item": "Cohen's structure theorem for complete local rings (1946): coefficient fields and Cohen rings in mixed characteristic. 0 §19 re-proves it via formal smoothness for the adic topology.",
+   "source": "period knowledge (in EGA cumulative bibliography)"
+  },
+  {
+   "item": "Serre, Auslander-Buchsbaum (1955-57): a noetherian local ring is regular iff it has finite global dimension. Consequences: localisations of regular rings are regular, and regular local rings are UFDs (Auslander-Buchsbaum 1959). This is the basis of 0 §17.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre, Algèbre locale-multiplicités (course 1957-58, mimeographed notes): Koszul complexes, depth, Cohen-Macaulay modules, dimension theory via Hilbert-Samuel polynomials. Compare P_q(M,n) in 0 16.2.1.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartan-Eilenberg, Homological Algebra (1956): Ext, Tor, projective and injective dimension, Hochschild cohomology and algebra extensions. These are the models for Exal and Ext-type invariants in 0 §§17-18.",
+   "source": "period knowledge (EGA bibliography)"
+  },
+  {
+   "item": "Grothendieck, 'Sur quelques points d'algèbre homologique' (Tôhoku 1957): abelian categories and derived functors.",
+   "source": "period knowledge (EGA bibliography)"
+  },
+  {
+   "item": "Serre, FAC (1955) and GAGA (1956): coherent sheaves and comparison with analytic geometry.",
+   "source": "period knowledge (EGA bibliography)"
+  },
+  {
+   "item": "Bourbaki, Algèbre commutative chapters 1-4 (1961) and 5-6 (1964): flatness, localisation, associated primes, valuations, integral dependence.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Zariski-Samuel, Commutative Algebra (1958-60): local rings, completions, derivations, separability. Zariski's 1947 simple points and the Jacobian criterion. MacLane's work on p-bases and separability of field extensions (1939).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Chevalley's constructibility theorem (Séminaire Chevalley 1955-56), with Tarski-Seidenberg elimination in the background.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Cartier's results on differentials in characteristic p, including the Cartier operator (1957-58). Teichmüller and MacLane p-bases. These underlie 0 §21 and its imperfection invariants.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Weil, Foundations of Algebraic Geometry (1946), and Zariski's main theorem. These supply the classical notions (simple points, regular extensions, separable generation) that EGA IV re-founds.",
+   "source": "period knowledge"
+  }
+ ],
+ "drivers": [
+  {
+   "item": "Building étale cohomology to prove the Weil conjectures (SGA 4, 1963-64). This needs a clean relative theory of smooth, étale and unramified morphisms over arbitrary bases, characterised by infinitesimal lifting. Hence formal smoothness (0 §19) and Exal (0 §18).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "The étale fundamental group and the Riemann existence theorem (SGA 1). Étale morphisms play the role of covering maps.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Imperfect residue fields in characteristic p. Regular does not imply smooth (Zariski's examples), so a sharp distinction between regularity and geometric regularity is needed. This leads to differential criteria, p-bases and imperfection modules (0 §§21-22).",
+   "source": "period knowledge, partly cited (Nagata Jacobian criterion)"
+  },
+  {
+   "item": "Nagata's pathological noetherian rings. They force an axiomatic search for a class of 'good' noetherian rings stable under finite type and completion behaviour: Japanese rings (0 §23), then excellent rings (IV_2 §7).",
+   "source": "cited (Nagata Local Rings) + period knowledge"
+  },
+  {
+   "item": "Arithmetic geometry over Dedekind and mixed-characteristic bases: Néron models, reduction of abelian varieties, and the Cohen structure theorem in mixed characteristic.",
+   "source": "cited (Néron) + period knowledge"
+  },
+  {
+   "item": "Deformation theory, formal moduli and the construction of Hilbert and Picard schemes (FGA Bourbaki talks 1959-62). Infinitesimal extensions classified by Exal are the obstruction groups.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Removing noetherian hypotheses on the base. 'Locally of finite presentation' (IV §1) is the condition that permits passage to the limit (IV_3 §8) and reduction to the noetherian or finite-type case.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Lefschetz-type theorems and local cohomology (SGA 2). Depth and Cohen-Macaulay conditions are the hypotheses there, hence 0 §16.",
+   "source": "period knowledge"
+  }
+ ],
+ "analogies_in_the_air": [
+  {
+   "item": "Smooth morphism ~ submersion, étale ~ local diffeomorphism or covering map, unramified ~ immersion. In the analytic case these are exactly the implicit-function-theorem conditions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Formal smoothness as a lifting property: lifting across nilpotent thickenings, analogous to homotopy lifting for fibrations.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Exal as an analogue of group-extension and Hochschild-cohomology classification: H^2 of an algebra classifies square-zero extensions. Exal is Ext^1 in a category of algebras.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Kähler differentials ~ cotangent bundle. Derivations ~ vector fields. p-bases ~ local coordinates in characteristic p.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Regular local ring ~ manifold point, and finite homological dimension ~ smoothness of the space (Serre).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Depth ~ codimension-type connectivity: vanishing of local cohomology is analogous to the link of a point being highly connected. Cohen-Macaulay ~ 'Poincaré-duality-like' local behaviour (dualising module).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Constructible sets and Chevalley's theorem ~ elimination of quantifiers for algebraically closed fields (Tarski, A. Robinson). The constructible topology is compact and totally disconnected, like a Stone space.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Number fields vs function fields: arithmetic Dedekind bases are treated uniformly with curves over fields (Néron models, mixed-characteristic Cohen rings). Japanese rings capture what is 'geometric' about rings of integers.",
+   "source": "cited (Néron, Nagata) + period knowledge"
+  }
+ ],
+ "later_lenses": [
+  {
+   "item": "Cotangent complex (Lichtenbaum-Schlessinger 1967; André, Quillen 1967-70; Illusie 1971-72).",
+   "appeared": "1967-1972",
+   "reveals": "Exal_A(B,L) = Ext^1(L_{B/A}, L), and the obstruction group is Ext^2. Formally smooth means L_{B/A} is concentrated in degree 0 and projective, i.e. Ω projective with vanishing H_1. The ad hoc exact sequences of 0 §§18-20 are truncations of the transitivity triangle. Tool: define 'smooth/étale' via a derived invariant of the morphism, then read off lifting properties."
+  },
+  {
+   "item": "Derived and spectral algebraic geometry (Toën-Vezzosi, Lurie 2000s).",
+   "appeared": "2004-2018",
+   "reveals": "Locally of finite presentation = compact object = the functor of points commutes with filtered colimits (IV_3 8.14). Smooth and étale become conditions on the cotangent complex in a homotopy-correct setting. This explains why finite presentation, not finite type, is the right finiteness condition: it is the categorical compactness notion."
+  },
+  {
+   "item": "Artin approximation and representability (Artin 1969); Schlessinger's criteria (1968).",
+   "appeared": "1968-1969",
+   "reveals": "Finite presentation plus infinitesimal lifting criteria (Exal-type obstruction theory) are exactly the inputs for algebraising formal deformations and building algebraic spaces and stacks. Formal smoothness is the hypothesis that makes deformation functors unobstructed."
+  },
+  {
+   "item": "Popescu's general Néron desingularisation (1985-86), and André's theorem on formally smooth local homomorphisms (1974).",
+   "appeared": "1974-1986",
+   "reveals": "Regular (geometrically regular, flat) homomorphisms of noetherian rings are filtered colimits of smooth ones. This explains why Grothendieck's 'formally smooth for the adic topology = geometrically regular' (0 §§19, 22) is the right bridge between regularity and smoothness. Tool: characterise a 'good' class of maps as the colimit closure of a finitely presented class."
+  },
+  {
+   "item": "Kunz's theorem (1969) and Frobenius techniques (F-singularities, perfectoid methods).",
+   "appeared": "1969 onward",
+   "reveals": "In characteristic p, regularity is flatness of Frobenius. This explains why p-bases and differentials of A over A^p (0 §21) control regularity and smoothness, and suggests Frobenius as an invariant replacing the Jacobian."
+  },
+  {
+   "item": "Spectral spaces (Hochster 1969); pro-étale (Bhatt-Scholze 2015) and condensed mathematics (Clausen-Scholze 2019).",
+   "appeared": "1969-2019",
+   "reveals": "The constructible (patch) topology of IV 1.9 is the profinite/Stone topology on the spectral space. Spec with the constructible topology is a profinite set, exactly the kind of object condensed and pro-étale theory takes as basic. Chevalley's theorem becomes continuity or openness in a compact Hausdorff topology. Tool: pass to the constructible topology to obtain compactness arguments."
+  },
+  {
+   "item": "Model-theoretic reading: types, quantifier elimination, ultraproducts.",
+   "appeared": "1960s onward (Robinson, Ax-Kochen, van den Dries)",
+   "reveals": "Constructible sets are definable sets. Chevalley's theorem is quantifier elimination for algebraically closed fields. The constructible topology is the type-space topology. This suggests uniformity and bound results for families of finite presentation."
+  },
+  {
+   "item": "Grothendieck duality and dualising complexes (Hartshorne, Residues and Duality, 1966).",
+   "appeared": "1966",
+   "reveals": "Cohen-Macaulay = dualising complex concentrated in one degree, and Gorenstein = invertible dualising module. This explains why depth and CM (0 §16) are the right regularity conditions for duality and Lefschetz theorems."
+  },
+  {
+   "item": "Excellent rings (EGA IV_2 §7) and their later refinements (Gabber's results on excellence and local uniformisation).",
+   "appeared": "1965 onward",
+   "reveals": "Japanese rings (0 §23) are the first approximation to a class closed under finite type and with geometrically regular formal fibres. Tool: define a class by the properties needed for induction and require stability under the basic operations."
+  },
+  {
+   "item": "The Stacks Project and Gabber-Ramero's non-noetherian commutative algebra.",
+   "appeared": "2005 onward",
+   "reveals": "Systematic removal of noetherian hypotheses confirms that the finite-presentation and lifting-property formulations of IV_1 were already the hypothesis-minimal ones."
+  },
+  {
+   "item": "Motivic and homotopical viewpoint (A^1-homotopy, Morel-Voevodsky 1999).",
+   "appeared": "1999",
+   "reveals": "Smooth schemes over a base are the 'manifolds' generating motivic homotopy. The relative-smoothness definition of IV is what makes the category Sm/S usable as a site of building blocks."
+  }
+ ],
+ "earlier_works_of_school": [
+  {
+   "item": "EGA I (Publ. IHÉS 4, 1960), including Chapter 0 §§1-7.",
+   "source": "period knowledge (implicit in 0 numbering continuing from earlier chapters)"
+  },
+  {
+   "item": "EGA II (Publ. IHÉS 8, 1961).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "EGA III_1 (Publ. IHÉS 11, 1961) and III_2 (Publ. IHÉS 17, 1963), including 0 §§8-13: formal geometry, comparison and existence theorems.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 1, Revêtements étales et groupe fondamental (1960-61): smooth, étale and unramified morphisms with infinitesimal criteria.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "SGA 2, Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz (1961-62): depth, Cohen-Macaulay, local cohomology.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "FGA, Grothendieck's Bourbaki talks (1957-62): descent, Hilbert and Picard schemes, formal geometry, deformation obstructions.",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Grothendieck, Tôhoku paper (1957).",
+   "source": "period knowledge"
+  },
+  {
+   "item": "Serre's FAC, GAGA and Algèbre locale-multiplicités. Serre was not formally of the school but provided its direct foundations.",
+   "source": "period knowledge"
+  }
+ ]
+}

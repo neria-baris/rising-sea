@@ -1,0 +1,32 @@
+{
+ "id": "ega2_II_14#4",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~3",
+ "page": "112",
+ "term": "quasi-fini",
+ "move": "Keep only the fibrewise shadow of a global finiteness property.",
+ "guiding_question": "If I drop the global compactness part of a strong property, what remains checkable point by point, and can the global property be recovered from it?",
+ "situation": "We study morphisms of schemes of finite type. The model case is an open piece of a curve mapping to the affine line: the preimage of each point is small, yet points of the source can escape toward the missing boundary. Global finiteness of such a map is too strong, because removing a single point of the source destroys it, while the arguments we want to run are local at points. We want a notion P that can be checked point by point, that survives restriction to open subsets, and from which a global conclusion can be recovered under extra hypotheses. Ideally P is stable under composition, base change and products, so that it can be transported through the standard constructions of algebraic geometry. The target is a characterization of P in several equivalent forms, at least one of them pointwise. We have the corresponding statements for proper maps, but no stable, named class that a later rigidity theorem about open immersions could assume as a hypothesis. Propose the notion P, state its equivalent forms, and check the closure properties that make it usable.",
+ "forbidden_terms": [
+  "quasi-finite",
+  "quasi-fini",
+  "quasi-finie",
+  "isolated in fibre",
+  "finite fibres"
+ ],
+ "reference": "A morphism of finite type f: X -> Y is quasi-finite if every point x of X is isolated in its fiber f^{-1}(f(x)). Equivalently, for every x in X the residue field extension k(x)/k(f(x)) is finite. The class is stable under composition, base change and products.",
+ "examples": [
+  "Any finite morphism, such as Spec B -> Spec A for a finite A-algebra B.",
+  "An open immersion U -> X of schemes of finite type, such as A^1 minus the origin included in A^1.",
+  "The map x -> x^2 from A^1 to A^1 over a field of characteristic not 2.",
+  "The étale morphism Spec L -> Spec K for a finite separable field extension L/K."
+ ],
+ "nonexamples": [
+  "The projection A^1 -> Spec k, whose fiber over the closed point is all of A^1.",
+  "The blow-up of A^2 at the origin, which maps the exceptional P^1 to a single point.",
+  "The projection A^2 -> A^1, whose fibers are all lines."
+ ],
+ "old_notion": "Finite morphism: a proper morphism with finite fibres, which is a stronger, global notion.",
+ "leak": []
+}

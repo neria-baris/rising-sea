@@ -1,0 +1,33 @@
+{
+ "id": "ega4_2_IV_13#3",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~3",
+ "page": 100,
+ "term": "propriété (S_k) d'un Module cohérent",
+ "move": "Replace an absolute equality by a family of truncated lower bounds.",
+ "guiding_question": "What finite threshold captures the portion of a strong property needed by a proof?",
+ "situation": "Consider a coherent sheaf F on a noetherian scheme X, and a family of conditions indexed by an integer k that interpolate between no restriction and full Cohen-Macaulayness. A Cohen-Macaulay module satisfies every condition in this family, so it serves as the model example: its local algebra controls singularities in all codimensions at once. The goal is to prove that a module with a notion P at every point is reduced or normal in low codimension, and to build a criterion that uses only the first few levels of the family. Full Cohen-Macaulayness is too strong. Many modules that arise in practice, such as section rings of nonsingular varieties, fail it in high codimension yet still have the control the proof needs. What is missing is a notion P that is weaker than Cohen-Macaulayness, is governed by a finite threshold, and can be tested at each point of the support using regular sequences.",
+ "forbidden_terms": [
+  "(S_k)",
+  "S_k",
+  "Serre condition",
+  "Serre",
+  "depth",
+  "prof",
+  "generization"
+ ],
+ "reference": "A coherent module F has property (S_k) at a point x if, for every generization x' of x, one has depth(F_{x'}) >= min(k, dim(F_{x'})). F has (S_k) if it has property (S_k) at every point of X.",
+ "examples": [
+  "The structure sheaf of a normal variety has (S_2) at every point.",
+  "A Cohen-Macaulay module has (S_k) for every integer k.",
+  "A locally free sheaf on a smooth variety has (S_k) for every k.",
+  "The structure sheaf of a normal surface has (S_2) at every point, since normal surfaces are Cohen-Macaulay."
+ ],
+ "nonexamples": [
+  "The coordinate ring of two planes meeting in a single point in affine 4-space fails (S_2) at the intersection point, where depth is 1 but min(2, dim) is 2.",
+  "The coordinate ring of a plane union a line meeting it at one point in affine 3-space fails (S_2) at that meeting point for the same depth reason."
+ ],
+ "old_notion": "Cohen-Macaulayness, which requires the depth condition at every point for all dimensions at once.",
+ "leak": []
+}

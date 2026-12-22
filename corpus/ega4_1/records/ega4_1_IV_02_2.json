@@ -1,0 +1,32 @@
+{
+ "id": "ega4_1_IV_02#2",
+ "work": "ega4_1",
+ "author": "grothendieck",
+ "group": "ega4_1_IV",
+ "page": 229,
+ "term": "morphisme de présentation finie en x",
+ "move": "Transport an algebraic property to a geometric one at a point by requiring it on some local chart.",
+ "guiding_question": "Given a good property of the local models, what does it mean for a global object to have it at one point, and is the answer independent of the model chosen?",
+ "situation": "We study morphisms f: X → Y of schemes over a base and want a pointwise criterion for their behaviour near a point x, in order to handle openness and constructibility of fibres. The model example is a closed subscheme of affine space over an arbitrary commutative ring, cut out near a point by finitely many equations. The chapter has shown that the algebraic version of the relevant finiteness condition is stable under base change and composition. Finite type at x is too weak, however: it places no bound on the relations needed near x. We want a notion P attached to a morphism at a point x, defined using a single pair of affine neighbourhoods, that holds for flat morphisms of the relevant kind. It must also be independent of the chosen neighbourhoods. The difficulty is to find a condition on the local ring map that reduces stability statements pointwise to ring statements and that does not depend on choices. For a given morphism at x, we need to decide whether notion P holds, and to prove that it can be checked on any admissible pair of affine neighbourhoods.",
+ "forbidden_terms": [
+  "finite presentation",
+  "présentation finie",
+  "finitely presented",
+  "de présentation finie",
+  "locally of finite presentation",
+  "presentation finie"
+ ],
+ "reference": "A morphism f: X → Y is of finite presentation at x if there exist an affine open neighbourhood V of y = f(x) and an affine open neighbourhood U of x with f(U) ⊂ V such that the ring O(U) is a finitely presented O(V)-algebra. Equivalently, O(U) ≅ O(V)[T_1, ..., T_n]/I for some n and some finitely generated ideal I. The condition is a pointwise notion that can be tested on one pair of affine neighbourhoods.",
+ "examples": [
+  "The identity morphism of any scheme, at any point.",
+  "The inclusion of a principal open D(g) into Spec A, since A[1/g] ≅ A[T]/(gT - 1).",
+  "The closed immersion Spec A[T]/(T^2 - a) → Spec A for a fixed element a of any ring A.",
+  "The projection A^n_R → Spec R for any ring R and any n."
+ ],
+ "nonexamples": [
+  "The projection A^∞_k → Spec k from affine space with infinitely many coordinates, which is not of finite type.",
+  "A quotient of a polynomial ring in finitely many variables by an ideal of relations that is not finitely generated, over a suitable non-noetherian base, which is of finite type but fails the condition at x."
+ ],
+ "old_notion": "Locally of finite type at x (finite type near x), which gives no bound on the relations near x.",
+ "leak": []
+}

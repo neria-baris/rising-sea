@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VIII_01#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VIII",
+ "page": 217,
+ "term": "foncteur fibre (géométrique) relatif à ξ",
+ "move": "Compose inverse image at the point with global sections on that point.",
+ "guiding_question": "How can a local observation be turned into a simple test?",
+ "situation": "Let X be a scheme and let Sh(X_ét) be the category of sheaves on its small étale site, whose objects model families of sets varying over X. Zariski-local invariants of such sheaves are well understood. They are filtered colimits of sections over Zariski neighbourhoods of a point, and they detect equivalences for Zariski sheaves. For étale sheaves, however, this kind of invariant is too coarse. A Zariski neighbourhood cannot see the separable branches that stay distinct after passing to étale covers. The goal is to build a set-valued invariant of the same shape, evaluated at one distinguished point where the local situation is trivialised, and compatible with pullback along morphisms of schemes. Consider a notion P: an assignment of sets to a point, exact on étale sheaves and jointly conservative. One would like to show that a morphism of étale sheaves is an isomorphism exactly when it induces bijections on the sets assigned by P, and to identify the point at which P should be evaluated. At present no such assignment is known for an arbitrary scheme, and it is unclear whether the required point can be chosen canonically.",
+ "forbidden_terms": [
+  "foncteur fibre",
+  "fibre functor",
+  "fiber functor",
+  "geometric point",
+  "point géométrique",
+  "fibre",
+  "fiber",
+  "stalk"
+ ],
+ "reference": "For a geometric point ξ → X, the fibre functor F ↦ F_ξ on the étale topos of X is the composite of the inverse image u*: Sh(X_ét) → Sh(ξ) with the global sections functor on ξ, valued in sets. Equivalently, F_ξ is the set of sections of u*F over ξ, which is the spectrum of a separably closed field.",
+ "examples": [
+  "The constant étale sheaf Z/nZ on a scheme over an algebraically closed field, whose value at ξ is a set with n elements.",
+  "The étale sheaf of sections of a finite étale cover of degree d, whose value at ξ is a set with d elements.",
+  "The sheaf represented by an étale scheme U → X, whose value at ξ is the set of lifts of ξ to U.",
+  "The empty sheaf, whose value at ξ is the empty set."
+ ],
+ "nonexamples": [
+  "The Zariski-local invariant at a closed point of a non-normal curve over a non-perfect field, which can collapse distinct separable branches.",
+  "The first cohomology group H^1 at a point, which is valued in abelian groups rather than sets.",
+  "The set of global sections of a sheaf over all of X, which depends on X as a whole rather than on a single point."
+ ],
+ "old_notion": "The Zariski-local invariant at a point, which is the analogous invariant for the Zariski topology and ignores separable branches of étale neighbourhoods.",
+ "leak": []
+}

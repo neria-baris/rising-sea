@@ -1,0 +1,37 @@
+{
+ "id": "sga3_1_I_01#10",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_I~1",
+ "page": 16,
+ "term": "foncteur de changement de base pS",
+ "move": "Use a universal product to transport objects to a new base.",
+ "guiding_question": "Which universal construction transports an object to a new base?",
+ "situation": "Work in a category C that has binary products and a terminal object, and fix an object S. Over S, one has the slice category C/S whose objects are morphisms X -> S. There is an obvious forgetful functor from C/S to C that remembers only the source of a structural map. In the model case of schemes, enlarging the base is done by hand: given a scheme X and a morphism S -> Y, one builds a new scheme over S through a separate explicit construction each time it is needed, in each separate setting (sheaves, torsors, cohomology classes). One wants to treat this operation uniformly, as a single functor from C to C/S, so that statements about a represented presheaf pulled back to S can be read off formally instead of being rechecked case by case. At present the independent constructions are only compared object by object, and the universal relationship between the new object over S and the original object in C is not recorded anywhere. What is missing is a functor from C to C/S that is tied to the forgetful functor by a canonical bijection on morphism sets, so that morphisms into the transported object are controlled by morphisms out of the original. Without it, one cannot show that the pullback of a represented presheaf is again represented by the corresponding object. Call the missing notion P: a functor C -> C/S whose defining property relates it to the forgetful functor.",
+ "forbidden_terms": [
+  "base change",
+  "changement de base",
+  "change of base",
+  "fibre product",
+  "product",
+  "right adjoint",
+  "adjoint",
+  "pullback"
+ ],
+ "reference": "The base change functor p_S: C -> C/S sends an object X of C to the object X × S of C/S, equipped with its second projection to S, and sends a morphism f to f × id_S. It is right adjoint to the forgetful functor i_S: C/S -> C, i.e. Hom_{C/S}(Y, X × S) ≅ Hom_C(i_S Y, X) naturally in X and Y.",
+ "examples": [
+  "C = Sets, S a set: X maps to the projection X × S -> S",
+  "C = Schemes over a base, S a scheme: X maps to X × S -> S",
+  "C = Top, S a space: X maps to the trivial family X × S -> S",
+  "C = a poset with meets: X maps to the meet X ∧ S in the slice below S"
+ ],
+ "nonexamples": [
+  "The forgetful functor C/S -> C itself, which goes the opposite direction and is a left adjoint rather than the transporting functor",
+  "The functor X -> X ⊔ S in Sets, which is a coproduct and does not satisfy the bijection on morphisms into it",
+  "A functor sending every X to the identity object S -> S, which ignores X and fails the natural bijection"
+ ],
+ "old_notion": "Ad hoc, case-by-case constructions of the extension of the base for each type of object, without a universal characterization.",
+ "leak": [
+  "pullback"
+ ]
+}

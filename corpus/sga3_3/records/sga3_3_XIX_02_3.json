@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XIX_02#3",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 18,
+ "term": "système de racines (de G par rapport à T)",
+ "move": "Choose an index set that simultaneously enumerates every fibre and decomposes the global object.",
+ "guiding_question": "When does a global list index all local components without omissions or duplication?",
+ "situation": "Let G be a reductive group scheme over a base S, equipped with a maximal torus T. Over a field, a split reductive group has finitely many nonzero characters of T occurring in its Lie algebra, and the Lie algebra decomposes into the torus part plus eigenspaces indexed by these characters. Over a general base, the picture is more delicate. At each point s of S one obtains a list of characters of the fibre G_s relative to T_s, but these lists are determined separately on each fibre and need not match as s varies. One wants to index the nonzero characters uniformly across S, so that the Lie algebra of G splits globally as the Lie algebra of T plus a direct sum of eigenspaces, one for each indexed character. The obstacle is that an individual character may exist only locally, and a choice made fibre by fibre may omit some characters or count others twice. What is missing is a notion P that selects a global finite family of characters of G relative to T whose restriction to each fibre gives exactly the fibrewise list, with no omissions and no repetitions. One would like to prove that any character occurring locally is one of the selected ones.",
+ "forbidden_terms": [
+  "root system",
+  "système de racines",
+  "roots",
+  "racines",
+  "root",
+  "racine"
+ ],
+ "reference": "A set R of roots of G relative to T is a root system when, for every point s of S, the map alpha -> alpha_s is a bijection from R onto the set of roots of G_s relative to T_s. Equivalently, the Lie algebra of G is the direct sum of the Lie algebra of T and the root spaces g_alpha for alpha in R, and the selected roots remain distinct on each fibre.",
+ "examples": [
+  "GL_n over any base S, with T the diagonal torus and R the set of characters e_i - e_j for i not equal to j.",
+  "SL_3 over Z, with T the diagonal torus and R the six characters e_i - e_j for i not equal to j.",
+  "A split torus G = T over any base, where R is the empty set, since there are no nonzero characters.",
+  "SL_2 over Z, with T the diagonal torus and R = {alpha, -alpha}, where alpha is the character t -> t_1/t_2."
+ ],
+ "nonexamples": [
+  "SL_2 over Z with T diagonal and R = {alpha} only, which fails bijectivity on each fibre because -alpha is omitted.",
+  "SL_3 over Z with T diagonal and R = {e_1 - e_2, e_1 - e_3}, which omits e_2 - e_3 and its negatives.",
+  "A choice of characters on the generic fibre that is not extended to the special fibre, so the fibrewise bijection fails at a point of S where a character collapses or is missing."
+ ],
+ "old_notion": "",
+ "leak": []
+}

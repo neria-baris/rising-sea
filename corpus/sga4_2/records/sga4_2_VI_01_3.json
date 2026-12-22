@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_VI_01#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VI~1",
+ "page": 112,
+ "term": "morphisme quasi-séparé",
+ "move": "Apply the relative compactness test to the diagonal.",
+ "guiding_question": "What map detects the ambiguity between two observations?",
+ "situation": "We study morphisms of geometric objects f: X → Y, where X and Y are assembled from local charts. For a scheme, the known good behaviour is this: when two affine charts overlap, their overlap can be covered by finitely many affine charts. Affine morphisms satisfy a strong form of this control, and the goal is to extend it to arbitrary morphisms of topos objects, where no topology on points is available. We want a property P of a morphism that holds for affine morphisms, is stable under base change, and forces the overlap of two charts to behave finitely. Right now we can only compare overlaps by looking at points, which fails for topos objects. The missing ingredient is a notion P that can be checked from the morphism itself, by comparing two local observations of X over Y. We want to find the natural condition on this comparison that makes the overlaps finite in the sense above, and to identify which familiar objects satisfy it.",
+ "forbidden_terms": [
+  "quasi-separated",
+  "quasi-séparé",
+  "quasi-compact",
+  "separated",
+  "diagonal",
+  "fiber product"
+ ],
+ "reference": "A morphism f: X → Y is quasi-separated if its diagonal morphism X → X ×_Y X is quasi-compact, meaning that the preimage of every quasi-compact open subset of X ×_Y X is quasi-compact in X.",
+ "examples": [
+  "Any affine morphism, e.g. Spec k[x] → Spec k.",
+  "Projective space P^n_k → Spec k, which is quasi-compact and separated, hence quasi-separated.",
+  "The affine line with doubled origin over a field k → Spec k, which is quasi-separated but not separated.",
+  "Any morphism from a noetherian scheme to a scheme over which the fibre products of affine opens stay noetherian, e.g. a finite-type morphism between noetherian schemes."
+ ],
+ "nonexamples": [
+  "Two affine schemes glued along an open subset that is an infinite disjoint union of nonempty affine opens: the overlap is not quasi-compact.",
+  "Two copies of Spec k[x_1, x_2, ...] glued along the complement of the origin: the overlap is not quasi-compact, since it is not covered by finitely many standard opens."
+ ],
+ "old_notion": "Separated morphism: the diagonal X → X ×_Y X is a closed immersion.",
+ "leak": []
+}

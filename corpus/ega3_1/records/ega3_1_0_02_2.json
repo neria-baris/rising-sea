@@ -1,0 +1,31 @@
+{
+ "id": "ega3_1_0_02#2",
+ "work": "ega3_1",
+ "author": "grothendieck",
+ "group": "ega3_1_0~1",
+ "page": 13,
+ "term": "application constructible (fonction constructible)",
+ "move": "Replace continuity of an invariant by piecewise constancy on a finite stratification that can be verified generically.",
+ "guiding_question": "Even if my quantity is not continuous, can I show it is constant on a dense open of every subfamily?",
+ "situation": "Let X be a topological space, T an arbitrary set, and h a map from X to T, so that each point t of T cuts out a fibre h^{-1}(t) inside X. Attached to each point are numerical invariants: the rank of a coherent sheaf's fibre after tensoring with the residue field, the dimension of a fibre of a morphism, and the number of geometric components of a fibre. As the point varies, these quantities jump on closed strata and remain constant on each stratum. Yet in general they are neither locally constant nor semicontinuous unless extra hypotheses such as flatness or properness are imposed, and T carries no order or topology to exploit. Current proofs handle such invariants by finding, over an integral base, a dense open set on which the value is fixed, and then repeating the argument on the complement. This process terminates only in special circumstances, so it cannot yet deliver the controlled variation needed as groundwork for semicontinuity theorems. The aim is to identify a notion P of regularity for h that holds without any hypotheses, can be verified by checking behaviour on irreducible closed subsets, and supports noetherian induction. What is missing is a precise formulation of P together with a proof that P gives the desired control.",
+ "forbidden_terms": [
+  "constructible",
+  "constructibility",
+  "constructible map",
+  "constructible subset",
+  "fonction constructible",
+  "application constructible"
+ ],
+ "reference": "A map h from a topological space X to a set T is constructible if, for every t in T, the fibre h^{-1}(t) is a constructible subset of X (a finite union of locally closed subsets), and h^{-1}(t) is empty for all but finitely many t in T. Consequently h^{-1}(S) is constructible for every subset S of T, being a finite union of fibres.",
+ "examples": [
+  "Any map from a finite topological space to a set, since every subset is constructible and only finitely many fibres can be nonempty.",
+  "The map from the affine line over an algebraically closed field k to a two-point set sending the origin to 1 and all other closed points to 0.",
+  "The structure map of a noetherian scheme X to a one-point set, whose only nonempty fibre is X itself, which is open in X."
+ ],
+ "nonexamples": [
+  "The identity map of the affine line over an algebraically closed field to itself: every fibre is a closed point, but infinitely many fibres are nonempty.",
+  "The indicator map from the real line with its Euclidean topology to a two-point set sending rationals to 0 and irrationals to 1: the fibre over 0 is the rationals, which is not a finite union of locally closed sets."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_III_01#3",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_III~1",
+ "page": 113,
+ "term": "X+ (foncteur X+ au-dessus de S)",
+ "move": "Turn the data to be lifted into an object of the same category as the lifts, so that lifting becomes the study of the fibres of a canonical map.",
+ "guiding_question": "Can I express the approximate or reduced data as an object of the same kind as the exact data, with a canonical map from exact to reduced?",
+ "situation": "Let A be an artinian local ring with residue field k and maximal ideal J, so S = Spec A and S_J = Spec(A/J) is the closed subscheme cut out by J. For a scheme X over S, one already has objects over the smaller base S_J: points, group morphisms, group laws and subgroups of X_J. The task is to lift this data from S_J to S, to find the obstructions to lifting, and to classify the solutions. Take A = k[ε] and J = (ε): a point of the special fibre is given, and one asks which points over A lie above it. For smooth X, the answers should be fibres resembling tangent spaces. The difficulty is that the comparison between S-data and S_J-data is not a morphism of functors over S, so one cannot take its kernel or its fibres, or place it in an exact sequence of groups. What is missing is a notion P: an S-functor, built from X and the base change, whose values on S-schemes Y capture the data over S_J, together with a canonical comparison from X to it that is a group morphism whenever X is a group. With such a notion, the lifting problem becomes the study of one map, and one hopes for an adjunction between groups over S and over S_J, and an exact sequence 1 → L → X → ... governing the lifts. Find P and prove these properties.",
+ "forbidden_terms": [
+  "X+",
+  "X^+",
+  "foncteur X+",
+  "X+ functor",
+  "Weil restriction",
+  "restriction of scalars"
+ ],
+ "reference": "For an S-functor X and the closed immersion S_J → S defined by J, X+ is the S-functor sending an S-scheme Y to Hom_S(Y_J, X) = X(Y_J), where Y_J = Y ×_S S_J. Equivalently, Hom_S(Y, X+) = Hom_{S_J}(Y_J, X_J), and the identity of X_J gives the canonical S-morphism p_X : X → X+.",
+ "examples": [
+  "X = G_m over k[ε]: X+ is the Weil restriction of G_m to k, an extension of G_m by G_a.",
+  "X = A^1 over k[ε]: X+ is the affine plane A^2 over k.",
+  "X = a constant finite set F over S: X+ is the same constant functor F.",
+  "X = a closed subscheme Z of X_J, pulled back to S: X+ is the functor Y ↦ Z(Y_J)."
+ ],
+ "nonexamples": [
+  "The plain functor Y ↦ X(Y) for X = A^1 over S: this is X itself, and X+ differs from it in general.",
+  "The base change X_J regarded as a functor: it is defined only on S_J-schemes, so it is not an S-functor."
+ ],
+ "old_notion": "The plain S-functor X with values X(Y), which ignores passage to S_J.",
+ "leak": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ega4_4_IV_10#1",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~2",
+ "page": 80,
+ "term": "dimension relative d'un morphisme au point x",
+ "move": "Turn a recurring invariant of the fibre through a point into a pointwise numerical invariant of the map.",
+ "guiding_question": "Which number attached to the fibre through each point keeps appearing in my criteria, and under what hypothesis does it become locally constant and computable by linear algebra?",
+ "situation": "Consider a family of varieties over a base, with a map between them of finite type, and a chosen point on the source. Across the family, the fibres through nearby points can differ in size: smooth families have fibres of constant dimension, while general flat maps need not, and a union of a plane and a transverse line over a field shows that a single global dimension of the fibres does not capture the situation. The model example is a submersion, where the fibres vary smoothly and their dimension at each point is exactly what one expects from the tangent geometry. Recurring criteria in the theory, such as those for quasi-finite, étale, and smooth morphisms, repeatedly use the size of the fibre through a point, yet this quantity has no short name and no clear rule for when it is locally constant. The goal is to relate the rank of the locally free module of differentials of a smooth morphism to the geometry of its fibres, and to express étaleness as smoothness together with fibre dimension zero. What is missing is a notion P that attaches to each point of the source a single integer measuring the fibre through it, is comparable to the rank of differentials, and becomes locally constant and computable by linear algebra under a suitable hypothesis.",
+ "forbidden_terms": [
+  "relative dimension",
+  "dimension relative",
+  "dim_x",
+  "local dimension of the fibre",
+  "fibre dimension at a point"
+ ],
+ "reference": "For a morphism f: X -> Y locally of finite type and a point x in X, the relative dimension of f at x, denoted dim_x f, is the non-negative integer equal to the local dimension at x of the fibre f^{-1}(f(x)) (the fibre taken with its induced scheme structure, so the dimension is that of the underlying topological space near x). It is the dimension at x of the closed fibre through x, measured locally rather than as a single global number.",
+ "examples": [
+  "A smooth morphism of relative dimension n, such as the projection A^n_k -> Spec k at any point: dim_x f = n everywhere.",
+  "The projection X x_k Y -> Y for varieties X, Y over a field, at a point x: the value equals dim_x of the factor X.",
+  "A finite morphism, such as Spec of a finite field extension over a field: dim_x f = 0 at every point."
+ ],
+ "nonexamples": [
+  "A morphism whose fibre over f(x) is a plane union a transverse line through x in the union: the fibre has different local dimensions at different points, so the value depends on which component one takes at x.",
+  "The map from a single point to a curve: dim_x f is not defined as a global constant by a single global dimension count, since the fibre dimension can jump across the source."
+ ],
+ "old_notion": "A single global fibre dimension of f over Y, or the rank of Ω at x as a stand-in for fibre dimension, which holds only under smoothness hypotheses.",
+ "leak": []
+}

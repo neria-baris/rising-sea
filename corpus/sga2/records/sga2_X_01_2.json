@@ -1,0 +1,31 @@
+{
+ "id": "sga2_X_01#2",
+ "work": "sga2",
+ "author": "grothendieck",
+ "group": "sga2_X",
+ "page": 98,
+ "term": "condition de Lefschetz effective Leff(X, Y)",
+ "move": "Complete a full-faithfulness hypothesis with an existence hypothesis on underlying objects only, letting all extra structure follow from full faithfulness.",
+ "guiding_question": "After I know that maps between approximate or limit objects are genuine, what is the smallest class of objects I must show to be genuine for all the structured ones to follow?",
+ "situation": "A smooth projective variety X over an algebraically closed field contains a hyperplane section Y, and one wants to compare the étale fundamental group of Y with those of Zariski neighbourhoods of Y inside X. The expected comparison is a limit statement: if every finite étale cover of Y extends to some neighbourhood, then the fundamental group of Y is the limit of the fundamental groups of the neighbourhoods. In the model case, where the local rings of Y at its closed points have depth at least three, one expects the comparison to hold. Existing tools already control morphisms between the approximate objects, so maps between completed pieces are known to be genuine. What is missing is a notion P asserting that objects of the relevant category are algebraic. Such a notion would let structured objects inherit their properties from the underlying module, reducing the proof to showing that a direct image of the completed sheaf is coherent. The problem is to identify the smallest class of objects that must satisfy P so that every structured object built from them is genuine.",
+ "forbidden_terms": [
+  "Lefschetz",
+  "effective Lefschetz",
+  "Leff",
+  "Lef",
+  "condition de Lefschetz effective",
+  "Lefschetz effective"
+ ],
+ "reference": "Leff(X, Y) holds when Lef(X, Y) holds and every locally free coherent sheaf on the formal completion of X along Y is isomorphic to the restriction of a locally free coherent sheaf defined on some open neighbourhood of Y in X. Here Lef(X, Y) is the condition that the restriction maps between morphisms of the formal completion and morphisms on X are bijective.",
+ "examples": [
+  "P^n with Y a hyperplane, for n at least 4",
+  "a smooth complete intersection of dimension at least 4 in projective space, with Y a hyperplane section",
+  "a smooth projective threefold whose hyperplane section Y has depth at least 3 at every closed point"
+ ],
+ "nonexamples": [
+  "a smooth projective surface with a curve section, where the local rings of the section have depth two",
+  "a projective pair whose hyperplane section has an isolated point of depth one, so that some bundle on the completion has no extension to a neighbourhood"
+ ],
+ "old_notion": "Lef(X, Y): the restriction maps on morphisms from the formal completion to X are bijective, with no condition on objects",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga4_2_V_01#2",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_V~1",
+ "page": 12,
+ "term": "Morphisme de topos annelés plat à gauche (resp. à droite)",
+ "move": "Test flatness of the target ring over the inverse-image source ring.",
+ "guiding_question": "When does a geometric morphism induce exact change of coefficients?",
+ "situation": "We study morphisms between ringed topoi, where each topos carries a sheaf of rings and a category of modules over that sheaf. Given a morphism u from a ringed topos (E', A') to (E, A), we want to understand when changing coefficients along u, which sends an A-module M to a module over A', preserves the good behaviour of sequences of modules. The model case is commutative algebra: for ordinary rings, when a ring map makes the target module well behaved over the source ring, extension of scalars preserves short sequences, and this gives a clean criterion. For topoi, the sheaf-level pullback is already well behaved, but the module-level pullback also involves a tensor product over the inverse-image ring, and this can fail to preserve sequences even when the sheaf-level pullback does. The goal is to isolate a notion P attached to u that guarantees the module pullback preserves sequences, to show P is stable under base change, and to relate P to the module-level behaviour. What is missing is a formulation of P that is intrinsic to u and can be checked without computing the tensor product directly.",
+ "forbidden_terms": [
+  "flat",
+  "flatness",
+  "flat morphism",
+  "flat on the left",
+  "plat",
+  "plat à gauche"
+ ],
+ "reference": "A morphism u: (E', A') → (E, A) of ringed topoi is flat on the left (resp. on the right) if A' is flat as a u^{-1}(A)-module (resp. as a right u^{-1}(A)-module). Equivalently, the module inverse image functor M ↦ A' ⊗_{u^{-1}(A)} u^{-1}(M) from A-modules to A'-modules is exact.",
+ "examples": [
+  "The identity morphism of any ringed topos, since A' = A is free over itself.",
+  "An open immersion of ringed spaces j: U → X, where the restriction j^{-1}(O_X) → O_U is an isomorphism.",
+  "The morphism of ringed topoi induced by a ring map R → S with S flat over R, viewed on the topoi of sheaves on a point.",
+  "The morphism induced by the inclusion Z → Q of rings, viewed on the topoi of sheaves on a point."
+ ],
+ "nonexamples": [
+  "The map Z → Z/pZ of rings, viewed on the topoi of sheaves on a point: the tensor product with Z/pZ kills p-torsion sequences non-exactly.",
+  "The closed immersion of k[x]/(x) into k[x] on a one-point space, where the target module k[x]/(x) has torsion over k[x]."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "sga4_2_VII_01#3",
+ "work": "sga4_2",
+ "author": "grothendieck",
+ "group": "sga4_2_VII",
+ "page": 201,
+ "term": "Et/X (catégorie des schémas étales sur X, avec topologie induite)",
+ "move": "Restrict the ambient covering rule to the slice of local maps.",
+ "guiding_question": "How can a global notion of neighbourhood become a local working category?",
+ "situation": "We study a fixed base object X and want to do sheaf-theoretic constructions over it. The global category of all objects mapping to X is too large: it contains many objects irrelevant to the local behaviour of X, and quantifying over it runs into set-theoretic size problems. In the model case of a topological space, one works with the open subsets over X, which form a site: a family of such subsets covers when its union is the whole. The goal is an analogous working category of neighbourhoods of X, small enough to form a site, with a notion of covering families that captures when local pieces assemble to cover X, so that the general theory of sites and topoi applies. What is missing is a notion P, singled out among the morphisms into X, that picks out the right local neighbourhoods and governs which families of them count as coverings. Without it, the sheaf-theoretic results proved for topological spaces cannot be transferred to this setting.",
+ "forbidden_terms": [
+  "Et/X",
+  "étale",
+  "etale",
+  "Xét",
+  "X_ét",
+  "étale site",
+  "étale topology",
+  "étale morphism"
+ ],
+ "reference": "For a scheme X, the small étale site X_ét is the category Et/X whose objects are the étale morphisms U → X and whose morphisms are X-morphisms between them, with the topology induced from the étale topology on (Sch)/X. Its covering families are the families {U_i → U} of étale morphisms into U that are jointly surjective.",
+ "examples": [
+  "The identity morphism X → X, which is étale and is the terminal object of Et/X.",
+  "An open immersion U → X, which is étale and gives a Zariski-open neighbourhood of X.",
+  "A finite separable field extension k′/k, viewed as Spec k′ → Spec k when X = Spec k.",
+  "The disjoint union X ⊔ X → X, which is étale and is covered by its two copies of X."
+ ],
+ "nonexamples": [
+  "The closed point inclusion Spec k → A¹_k, which is not flat and so not étale.",
+  "The nonreduced morphism Spec k[ε]/(ε²) → Spec k, which is flat but not unramified.",
+  "The Frobenius morphism A¹ → A¹ over F_p, which is finite and flat but ramified and so not étale."
+ ],
+ "old_notion": "The Zariski site of X, whose objects are open subsets of X and whose covers are open covers.",
+ "leak": []
+}

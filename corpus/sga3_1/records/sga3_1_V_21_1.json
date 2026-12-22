@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_21#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~5",
+ "page": 423,
+ "term": "OS-cogèbre",
+ "move": "Isolate the operations and identities actually used, independently of their original source.",
+ "guiding_question": "Which part of an existing structure suffices for the argument?",
+ "situation": "We study stable subobjects of representations of an affine group G over a base scheme S, and we want to show that every representation contains a smallest piece of finite type. For the group itself, the coordinate ring of G carries a structure map induced by the group multiplication, and the subobject argument uses this map together with the map to the base. The preceding construction, built on a group action, carries extra data: the group law, the inverse, and the action on points. The subobject argument does not use that extra data. We want to isolate the minimal data that still supports the argument and to build a notion P that captures it without a group in view. Over a projective base, the expected statement is that a smallest finite-type subobject exists for any object with notion P. What is missing is a precise list of the maps that must exist and the identities they must satisfy so that the subobject argument goes through unchanged. A candidate must reproduce the group case as a special instance and must allow base change without losing finiteness.",
+ "forbidden_terms": [
+  "OS-cogèbre",
+  "O_S-coalgebra",
+  "cogèbre",
+  "coalgebra",
+  "comultiplication",
+  "counit",
+  "coassociativity",
+  "coproduct"
+ ],
+ "reference": "An O_S-coalgebra is an O_S-module C equipped with O_S-linear maps Δ: C → C ⊗ C (comultiplication) and ε: C → O_S (counit). Δ must be coassociative, meaning (Δ ⊗ id)∘Δ = (id ⊗ Δ)∘Δ, and ε must satisfy the counit identities (ε ⊗ id)∘Δ = id = (id ⊗ ε)∘Δ, using the canonical identifications O_S ⊗ C ≅ C ≅ C ⊗ O_S.",
+ "examples": [
+  "O_S with Δ(c) = c·(1 ⊗ 1) and ε = id: the trivial case.",
+  "The divided power object over Z: free on e_0, e_1, ... with Δ(e_n) = Σ e_i ⊗ e_(n−i) and ε(e_n) = δ_(n,0).",
+  "The dual of a finite free O_S-algebra A, with Δ dual to multiplication and ε dual to the unit of A.",
+  "The coordinate ring of an affine group scheme over S, with Δ induced by the group multiplication and ε by the identity element."
+ ],
+ "nonexamples": [
+  "O_S with Δ = 0 and ε = id: coassociative, but the counit identity fails whenever S is nonempty.",
+  "O_S with Δ(c) = c ⊗ c and ε = id: coassociative, but (ε ⊗ id)(c ⊗ c) = c² ≠ c, so the counit identity fails."
+ ],
+ "old_notion": "A Hopf algebra: the coordinate algebra of an affine group, which additionally requires a multiplication and an antipode.",
+ "leak": []
+}

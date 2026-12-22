@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_04#3",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~1",
+ "page": 29,
+ "term": "espace tangent à X au point x (relativement à S)",
+ "move": "Redefine a pointwise classical invariant as the fibre of a global relative object, and recover the classical formula as a special case.",
+ "guiding_question": "Is my pointwise definition the fibre of some family-level object, and does it still agree at the awkward points?",
+ "situation": "Consider a morphism of schemes X → S and a point x of X, with its residue field at x. A familiar model comes from algebraic geometry over a field k: at a rational point of a variety, one can ask which infinitesimal motions pass through that point, and the answer is a finite-dimensional linear object that behaves well when the variety is smooth. The goal is to build a notion P attached to every point of every scheme over a base S, so that an S-morphism induces a linear map between the corresponding objects. P should also be stable under base change to points lying over x, so that computations can be transported along extensions of the base. What is missing is a construction that works when the residue field at x is not the base field, including inseparable extensions. Here the naive picture over the absolute base fails to see the relative structure, and it produces the wrong answer at some points. Describe what P should be, and check the cases where the residue field is inseparable.",
+ "forbidden_terms": [
+  "tangent space",
+  "espace tangent",
+  "tangent",
+  "tangente",
+  "Zariski",
+  "first-order directions"
+ ],
+ "reference": "Let X → S be a morphism of schemes and x a point of X with residue field k(x). The notion P at x is the set of k(x)-rational points of the fibre over x of the relative tangent bundle T_{X/S}, equivalently the dual of the k(x)-vector space Ω_{X/S} ⊗ k(x). For an S-morphism this gives a linear map between such sets, and the construction commutes with base change at points above x when Ω_{X/S} is of finite type.",
+ "examples": [
+  "X = A^1_k over S = Spec k, x the origin: a one-dimensional k-vector space.",
+  "X = Spec k[x,y]/(y^2 - x^3) over S = Spec k, x the origin of the cusp: a two-dimensional k-vector space.",
+  "X = A^1_k over S = Spec k, x a closed point with residue field k(x) a finite separable extension of k: a one-dimensional k(x)-vector space.",
+  "X = Spec L over S = Spec k with L/k finite separable, x the unique point: the zero vector space."
+ ],
+ "nonexamples": [
+  "X = S × A^1 over S = A^1_k, x a point over the origin: the absolute object over k is two-dimensional, but the relative object is one-dimensional, so the absolute object is a near miss.",
+  "A set of points of the fibre whose residue fields strictly contain k(x), for example points defined over an inseparable extension of k(x) rather than over k(x) itself."
+ ],
+ "old_notion": "The absolute Zariski-style first-order space: the dual of m_x/m_x^2 over the residue field, computed without reference to the base S.",
+ "leak": []
+}

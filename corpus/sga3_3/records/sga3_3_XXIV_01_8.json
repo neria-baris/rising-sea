@@ -1,0 +1,35 @@
+{
+ "id": "sga3_3_XXIV_01#8",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXIV~1",
+ "page": 223,
+ "term": "forme de G sur S",
+ "move": "Define the class of forms by local isomorphism and encode it by a torsor.",
+ "guiding_question": "How do local copies of a model differ on overlaps?",
+ "situation": "A classifier should recognize which group schemes over a base S behave like a fixed reductive group G, up to the ways they can differ. Known examples set the stage: for a split torus, or a nonsplit semisimple group, extending scalars to a larger base can reveal a model that looks split. The goal is to classify all objects that are indistinguishable from G after passing to a suitable covering of S. The difficulty is that an identification found after extension may fail to come from a single identification over S. The automorphism group of G measures the ambiguity of such identifications, but it does not record how the local identifications agree on overlaps of the covering. One must find a notion P that packages these compatible local identifications, so that its isomorphism classes can be counted by a cohomology group with coefficients in Aut(G). Missing is the precise property P that a group scheme must have so that its local models, taken over a topology of covers, are classified by this data.",
+ "forbidden_terms": [
+  "forme",
+  "form",
+  "forms",
+  "locally isomorphic",
+  "fpqc",
+  "étale",
+  "twisted",
+  "descent"
+ ],
+ "reference": "A form of a reductive group G over a base scheme S is an S-group scheme G' such that, for the fpqc topology, G' becomes isomorphic to G after base change along some fpqc covering of S. Equivalently, the same holds for the étale topology, or G' is a reductive group of the same type as G at every point of S.",
+ "examples": [
+  "G itself, viewed as a form of itself over S.",
+  "The norm-one torus R^1_{L/k}(G_m) for a quadratic étale extension L/k, a form of G_m that becomes split over L.",
+  "SL_1(D) for a central division algebra D of degree 2 over a field, a form of SL_2 that is not split.",
+  "SO(q) for a nondegenerate quadratic form q of dimension n, a form of the split orthogonal group SO_n."
+ ],
+ "nonexamples": [
+  "G_a, the additive group, which is not a form of G_m because the two are not isomorphic even after any base change.",
+  "The upper triangular Borel subgroup of GL_2, which is not reductive and so cannot be a form of GL_2.",
+  "The Weil restriction R_{L/k}(G_m), which has dimension 2 over k and so is not a form of G_m."
+ ],
+ "old_notion": "A group scheme isomorphic to G over S itself, with no base change or covering allowed.",
+ "leak": []
+}

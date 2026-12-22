@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_V_37#8",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~8",
+ "page": 557,
+ "term": "bialgèbre sur Ok",
+ "move": "Specify compatible local structures over all test objects.",
+ "guiding_question": "How can an algebraic structure be made compatible across all test bases?",
+ "situation": "Topologically flat formal groups over a complete local base are the geometric objects one wants to study, and a model example is a finite commutative group scheme, whose coordinate ring carries a multiplication, a unit, and a way to express translation. The goal is to encode a flat formal group by an algebraic datum that varies over all finite test rings, so that its behavior can be read from a family of finite pieces. Over a single field, the group-scheme picture is well understood. However, one object over the base is not enough: the base is not itself a finite test ring, and finite pieces do not automatically glue into a coherent whole. One would like a notion P that assigns, to every finite test ring, an algebraic structure of the same kind, and requires these structures to be stable under change of test ring. An equivalence between flat formal groups and objects satisfying notion P would let problems on the formal side be transported to the algebraic side. What is missing is a precise form of notion P that is local enough to be checked on finite rings and rigid enough to determine the formal group uniquely.",
+ "forbidden_terms": [
+  "bialgèbre sur Ok",
+  "bialgèbre",
+  "bialgebra",
+  "bialgebra over Ok",
+  "Ok",
+  "coalgebra",
+  "group object"
+ ],
+ "reference": "A bialgebra over O_k is a functor H that assigns to each finite-length k-algebra C a C-bialgebra H(C), meaning a coalgebra in C-groups carrying compatible group-object structure. The functor must be compatible with base change: for every morphism C → C' of finite-length k-algebras, the base change of H(C) to C' is identified with H(C'), so that each H(C) is a C-bialgebra.",
+ "examples": [
+  "C ↦ C[t] with Δt = t⊗1 + 1⊗t, the coordinate ring of the additive group, varying with C.",
+  "C ↦ C[t, t⁻¹] with Δt = t⊗t, the coordinate ring of the multiplicative group, varying with C.",
+  "C ↦ C[t]/(t^p − 1) with the group-like comultiplication, the coordinate ring of μ_p, varying with C.",
+  "C ↦ the coordinate ring of a fixed finite flat group scheme over k, base-changed to each C."
+ ],
+ "nonexamples": [
+  "C ↦ C[t] with multiplication and unit but no comultiplication, which is an algebra and not a bialgebra.",
+  "C ↦ C[t] with comultiplication Δt = t⊗1 + 1⊗t + a_C·(t⊗t), where the constants a_C are chosen independently for each C and do not respect base change.",
+  "A single bialgebra over k, with no family over the finite-length test rings and no compatibility condition."
+ ],
+ "old_notion": "A bialgebra over a single field k, which describes one group-like structure over one base and does not vary over finite test rings.",
+ "leak": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ega2_II_05#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~1",
+ "page": 36,
+ "term": "conditions de finitude (TF) et (TN) pour un S-module gradué",
+ "move": "Identify what a functor cannot see and restate the finiteness and vanishing conditions modulo that negligible class.",
+ "guiding_question": "What does my passage from algebraic data to geometric object forget, and which conditions become if-and-only-if once I work up to that?",
+ "situation": "Let S = k[x_0,...,x_r] be a polynomial ring graded by total degree, with irrelevant ideal S_+. Serre's dictionary attaches to each graded S-module M a sheaf M~ on projective space, and the coherent sheaves there are exactly the ones that arise from graded modules of a suitable kind. The functor M ↦ M~ is not faithful on the nose: it kills every module whose homogeneous pieces are concentrated in a few degrees, so a large module can produce nothing geometric, while two modules that differ only in low degrees have the same sheaf. One wants a notion P, defined for an arbitrary graded S-module, that records exactly which properties of M are visible in M~ and that marks the case in which M~ is zero. The obvious candidates ask about M in its entirety, but these are too strong: they forbid harmless behaviour in low degrees and miss the tail of M, where the sheaf lives. What is missing is a condition on M that depends only on the tail of its degrees, together with a converse statement for the case where the ring S_+ has a controlled presentation. Find such a notion P, check that it is invariant under the operations that do not change the sheaf, and prove the corresponding if-and-only-if statements.",
+ "forbidden_terms": [
+  "finitude",
+  "finite type",
+  "finitely generated",
+  "finite-type",
+  "(TF)",
+  "(TN)",
+  "conditions de finitude"
+ ],
+ "reference": "A graded S-module M satisfies (TF) if there is an integer n such that the direct sum of its homogeneous components of degree at least n, the sum over k ≥ n of M_k, is a finitely generated S_+-module. A graded S-module M satisfies (TN) if there is an integer n such that M_k = 0 for all k ≥ n.",
+ "examples": [
+  "S = k[x_0,...,x_r] itself: its tail is a finitely generated S_+-module, so it satisfies (TF), but it does not satisfy (TN).",
+  "S/S_+ = k, concentrated in degree 0: it satisfies (TN) and therefore also (TF).",
+  "k[x,x^{-1}]/k[x] (one variable): it is zero in all degrees ≥ 0, so it satisfies (TN).",
+  "S ⊕ k[x,x^{-1}]/k[x] (one variable): its tail is finitely generated from degree 0 on, so it satisfies (TF), though it is not finitely generated itself."
+ ],
+ "nonexamples": [
+  "k[x,x^{-1}] (Laurent polynomials in one variable): it is nonzero in every degree, so it fails (TN).",
+  "⊕_{k≥0} k·e_k with x acting by zero: its tail needs infinitely many generators, so it fails (TF) and also fails (TN)."
+ ],
+ "old_notion": "Plain finite generation of M and the condition M = 0, which are too strong because the sheaf functor ignores low degrees.",
+ "leak": []
+}

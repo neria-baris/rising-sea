@@ -1,0 +1,34 @@
+{
+ "id": "ega4_3_IV_13#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 100,
+ "term": "espace de Jacobson",
+ "move": "Require the canonical observable points to detect all locally described regions.",
+ "guiding_question": "When do the simplest canonical points in my space suffice to detect all locally describable information?",
+ "situation": "A research problem concerns schemes whose underlying spaces can be strange. Each scheme X comes with a canonical set S of distinguished points, and the question is which single property makes S sufficient to recover locally describable information about X. In the model case, the spectrum of a polynomial ring over an algebraically closed field, the distinguished points are abundant and detect the local structure of the space. The obstruction appears for the spectrum of a complete discrete valuation ring: its generic point forms a nonempty open singleton that is not a distinguished point, so S misses that open piece entirely. Known results show that even for excellent schemes this failure can occur, so one must decide when S suffices. The goal is to construct a notion P that isolates the spaces where S is enough, to prove that a notion P passes to locally describable subspaces, and to show that the distinguished points of such a subspace are exactly the distinguished points of the ambient space that meet it. One also wants a notion P to be local on the space. What is missing is a precise, checkable condition that captures exactly when the simplest canonical points detect all locally describable information.",
+ "forbidden_terms": [
+  "Jacobson",
+  "espace de Jacobson",
+  "Jacobson space",
+  "très dense",
+  "very dense",
+  "quasi-homeomorphism",
+  "closed points",
+  "points fermés"
+ ],
+ "reference": "A topological space X is a Jacobson space if its set X0 of closed points is very dense in X, meaning the canonical injection X0 to X is a quasi-homeomorphism (it induces a bijection between the open subsets of X and of X0). Equivalently, every nonempty locally closed subset of X contains a closed point of X.",
+ "examples": [
+  "Spec of Z, whose closed points are the primes (p) and whose nonempty locally closed subsets always contain one.",
+  "Affine space over a field k, whose closed points are the points with residue field finite over k.",
+  "Spec of a field, where the unique point is closed.",
+  "Spec of a finitely generated algebra over a field."
+ ],
+ "nonexamples": [
+  "Spec of a complete discrete valuation ring, whose generic point is a nonempty open singleton that is not closed.",
+  "Spec of Z localized at a prime p, where the open set consisting of the generic point has no closed point."
+ ],
+ "old_notion": "",
+ "leak": []
+}

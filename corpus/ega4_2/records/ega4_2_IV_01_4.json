@@ -1,0 +1,34 @@
+{
+ "id": "ega4_2_IV_01#4",
+ "work": "ega4_2",
+ "author": "grothendieck",
+ "group": "ega4_2_IV~1",
+ "page": 7,
+ "term": "fidèlement plat relativement à f (ou à Y)",
+ "move": "Add a detection condition to a preservation condition and express it in local tests.",
+ "guiding_question": "What additional condition makes a simplifying transformation reflect the properties it preserves?",
+ "situation": "Consider a morphism of schemes f: X → Y and a quasi-coherent sheaf on X whose base changes along maps into Y we can compute. The model case is a module over a ring, where a sequence can be checked to be exact after extending scalars, so a question about the total space becomes a question about the base. Our aim is a simplifying criterion: given a sheaf G on X, we want to conclude that a sequence of such sheaves is exact, or that G itself is zero, from the corresponding statement after base change. The obstruction is clear. Exactness of the base-changed sequence alone does not guarantee that the original object is nonzero, since a sheaf can vanish over some points of Y while remaining exact everywhere else. A notion P must therefore be identified that keeps every point of the base visible to the sheaf. What additional condition makes a simplifying transformation reflect the properties it preserves? We need P to survive base change, to be checkable fibre by fibre, and to suffice for descent of exactness along f.",
+ "forbidden_terms": [
+  "fidèlement plat",
+  "faithfully flat",
+  "plat",
+  "flat",
+  "faithful",
+  "fidèle",
+  "flatness"
+ ],
+ "reference": "A quasi-coherent O_X-module F is faithfully flat relative to f: X → Y if F is flat over Y, so that for every base change along Y' → Y the functor G ↦ G ⊗ O_{X'} is exact, and if for every point y of Y the fibre F ⊗ k(y) is nonzero. The first condition makes tensoring preserve exactness, and the second ensures that every point of Y is seen by F.",
+ "examples": [
+  "O_X regarded over X via the identity morphism X → X.",
+  "f_*O_X for a finite locally free surjective morphism f: X → Y, such as the trivial double cover Y ⊔ Y → Y.",
+  "A free sheaf O_X^{⊕2} of rank 2 on X over X via the identity morphism.",
+  "O_X for a finite étale surjective morphism of degree 3 onto a base Y."
+ ],
+ "nonexamples": [
+  "O_U for an open immersion U ⊂ X regarded over X: its fibres vanish at points outside U.",
+  "O_Z for a closed immersion Z ⊂ X regarded over X: its fibres vanish at points away from Z.",
+  "The skyscraper sheaf k(x) at a point x of X regarded over X: it fails exactness after base change and vanishes at most points."
+ ],
+ "old_notion": "Plain flatness over the base, meaning exactness of base change without requiring nonvanishing of the fibres.",
+ "leak": []
+}

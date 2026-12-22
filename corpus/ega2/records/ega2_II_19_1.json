@@ -1,0 +1,34 @@
+{
+ "id": "ega2_II_19#1",
+ "work": "ega2",
+ "author": "grothendieck",
+ "group": "ega2_II~4",
+ "page": 146,
+ "term": "courbe algébrique complète",
+ "move": "Rename a general compactness-type property in the special case where it recovers a classical notion, and let the general theory do the work.",
+ "guiding_question": "Which maximality or no-missing-points condition picks a canonical representative among objects that agree generically?",
+ "situation": "Let k be a field and let X be a curve over k, an integral separated scheme of finite type over k of dimension one. Its function field K(X) determines the normal model of X only up to points that may be missing, so two distinct normal curves with the same function field can differ by finitely many points. The model example is the projective line P^1_k, which realizes every place of its function field as a point, with no point missing at infinity. One wants to show that among all normal curves with a given function field there is a unique canonical representative, and that the assignment of a curve to its function field is a bijection onto isomorphism classes of such fields. The classical condition on a curve is phrased through an embedding into projective space, which is not intrinsic and does not survive a change of normalization. What is missing is a notion P of a curve over k, defined without reference to any embedding, that is preserved under passing to the normalization and that guarantees the existence and uniqueness of the canonical representative. Show that a notion P has these properties and that every function field admits exactly one normal curve with notion P realizing it.",
+ "forbidden_terms": [
+  "complete",
+  "complète",
+  "courbe algébrique complète",
+  "proper",
+  "propre",
+  "properness",
+  "universally closed"
+ ],
+ "reference": "A curve X over k is complete if the structure morphism X → Spec k is proper, equivalently universally closed. For curves, which are already separated and of finite type over k, this universal closedness is the only additional requirement.",
+ "examples": [
+  "P^1_k, the projective line over k.",
+  "A smooth projective plane cubic over k, such as the curve y^2 z = x^3 - x z^2 in P^2_k.",
+  "The smooth projective model of the function field of an affine curve over k.",
+  "A projective curve over k, which is complete for the standard reason that its structure morphism is closed and universally closed."
+ ],
+ "nonexamples": [
+  "The affine line A^1_k = Spec k[t], which misses the point at infinity.",
+  "The multiplicative group G_m,k = Spec k[t, t^{-1}], which misses both 0 and infinity.",
+  "The affine elliptic curve y^2 = x^3 - x, with its point at infinity removed."
+ ],
+ "old_notion": "A curve admitting a closed embedding into projective space, a stronger condition that depends on the chosen embedding.",
+ "leak": []
+}

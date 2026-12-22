@@ -1,0 +1,33 @@
+{
+ "id": "ega4_3_IV_07#1",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~2",
+ "page": 55,
+ "term": "propriété constructible (resp. ind-constructible) de préschémas algébriques",
+ "move": "Abstract the two recurrent tests for a property of parameter-dependent objects into a general criterion for the structure of its validity locus.",
+ "guiding_question": "What invariance and generic stability tests would let me prove a structural theorem for many different validity loci with one common argument?",
+ "situation": "A researcher studies families of algebraic objects over varying bases. Given a field k, a k-scheme X of finite type, and a coherent sheaf F on X, one asks which conditions on this triple remain controllable as the base changes. A classical model is spreading out a variety defined over a number field or a function field and asking whether a geometric property survives specialization. For a polynomial, absolute irreducibility gives an explicit instance of such a check. Across many different validity loci, one would like a single structural theorem: for an arbitrary base S, the set of points where the condition holds on the fibre should be describable in a controlled way. What is missing is a general notion P that gives one common argument for many such conditions, which can then be applied to each concrete locus. Existing criteria address subsets of a fixed space and do not obviously transfer to conditions on fibres over a changing residue field. The task is to find the right general notion P whose tests make these conditions behave well over every base.",
+ "forbidden_terms": [
+  "constructible",
+  "ind-constructible",
+  "constructible property",
+  "propriété constructible",
+  "constructibilité",
+  "ind-constructiblé"
+ ],
+ "reference": "P(X, F, k) is a constructible property (resp. ind-constructible) if P holds for (X, F, k) exactly when it holds for (X ⊗_k k', F ⊗_k k', k') for every field extension k' of k. For every integral noetherian scheme S and every finite-type morphism X → S, the set of points s of S at which P holds on the fibre either contains a nonempty open subset or has complement containing one (resp. contains a nonempty open subset whenever it contains the generic point of S).",
+ "examples": [
+  "X a k-scheme of finite type that is geometrically connected over k, with P = geometric connectedness.",
+  "X = Spec k[x,y]/(x^2+y^2-1) with k = Q, where P = geometric integrality of X.",
+  "X smooth over k, with P = smoothness of X over k.",
+  "F a locally free O_X-module of rank 2 on X = P^1_k, with P = local freeness of F."
+ ],
+ "nonexamples": [
+  "X = Spec Q[x]/(x^2+1) with P = 'X has a k-rational point': no Q-point, but a point over Q(i), so P fails invariance under field extension.",
+  "The polynomial x^2+1 over Q: irreducible over Q but not absolutely irreducible, since it splits over Q(i).",
+  "X = Spec Q[x]/(x^2-2) with P = 'X is geometrically connected': X is connected over Q but splits into two points over the algebraic closure."
+ ],
+ "old_notion": "Earlier noetherian criteria for subsets of a fixed space, which do not track invariance under field extension.",
+ "leak": []
+}

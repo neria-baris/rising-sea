@@ -1,0 +1,33 @@
+{
+ "id": "sga3_1_IV_07#6",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_IV~2",
+ "page": 243,
+ "term": "objet formellement principal homogène sous H",
+ "move": "Split a notion into a choice-free condition saying a canonical map is an isomorphism and a separate existence condition.",
+ "guiding_question": "Can I state the structure of my solution set without assuming that a solution exists, and treat existence as a separate question?",
+ "situation": "We study a functor X that assigns to each base scheme S a set X(S), with a right action by a group functor H. A model case is the set of solutions of a linear system with coefficients over a base. The solutions of the corresponding system with zero right-hand side form a group acting on the solution set, which is either empty or moved by that group. Fibres of a bundle with structure group H play a similar geometric role. The difficulty is that X(S) may be empty for some S and nonempty only after passing to a cover, so any description that presupposes a chosen point may not behave well under base change. We want a notion P of such an object X under H that records the compatibility between the action and the set of points without requiring that any point exist. Existence of global sections would then be a separate question, and local triviality would be a further layer built on top. The expected behaviour holds in the two model cases, but a precise formulation over arbitrary bases is still missing. The research problem is to find a notion P, stated in terms of the action and checkable on points over arbitrary test schemes, that is stable under base change and holds for X whenever X is a fibre of such a structure over a point.",
+ "forbidden_terms": [
+  "formally principal homogeneous",
+  "formellement principal homogène",
+  "principal homogeneous",
+  "torsor",
+  "homogeneous space",
+  "formal torsor"
+ ],
+ "reference": "An object X with a right operator group H is formally principal homogeneous under H if the canonical morphism X × H → X × X, (x, h) ↦ (x, xh), is an isomorphism. Equivalently, for every scheme S, the set X(S) is either empty or a principal homogeneous H(S)-set.",
+ "examples": [
+  "The group H acting on itself by right multiplication, which is nonempty and has a canonical point.",
+  "The empty object, for which X(S) is empty for every S.",
+  "The set of solutions of a linear system Ax = b over a field, when nonempty, under the kernel of A.",
+  "The scheme Isom(V, W) of linear isomorphisms between two vector spaces of equal dimension, under GL(V)."
+ ],
+ "nonexamples": [
+  "A single point with the trivial action of Z/2, which is transitive but not free, since (x, h) ↦ (x, x) fails to be an isomorphism.",
+  "Two points swapped by Z/2, which is free but not transitive, so the map misses the off-diagonal pairs.",
+  "The integers Z acting on themselves by translation by 2, which is free but not transitive, so the map is not surjective."
+ ],
+ "old_notion": "Principal homogeneous space: a set with a simply transitive group action that is required to have a point over the base.",
+ "leak": []
+}

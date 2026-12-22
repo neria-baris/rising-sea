@@ -1,0 +1,31 @@
+{
+ "id": "sga3_2_XVIII_01#8",
+ "work": "sga3_2",
+ "author": "grothendieck",
+ "group": "sga3_2_XVIII",
+ "page": 404,
+ "term": "germe de groupe",
+ "move": "Package multiplication and division as a relatively dense ternary graph with dense translations and partial associativity.",
+ "guiding_question": "Which local algebraic rules guarantee that an incomplete multiplication extends to an ambient group?",
+ "situation": "We are given a scheme X over a base S, equipped with a multiplication that is only partially defined: it is defined on a dense open part of X×X and need not be defined everywhere. The model case is a group variety built from a birational group law, where the operation is obtained by a quotient construction, as Artin's work on the subject acknowledges. The goal is to produce, over an arbitrary base S, a genuine group object that contains X as an open piece and carries an operation extending the given one. The difficulty is that density of the domain of definition in X×X does not control the behaviour of the law on a single fixed section: multiplication by a chosen point may fail to be defined on any dense open set, so the naive extension can break down exactly where it is needed. Filling this gap requires a notion P that controls how the partial law behaves at each point of X and keeps the local pieces consistent. One would like to know which finiteness and presentation conditions on the domain of the law make such a notion sufficient for a representable extension, and whether P can be verified locally on S in the fppf topology.",
+ "forbidden_terms": [
+  "germe de groupe",
+  "germ of group",
+  "germe",
+  "group germ"
+ ],
+ "reference": "A germ of group over S is an S-scheme X satisfying the standing hypothesis (♦) of the preceding text, together with a finitely presented subscheme W of X×_S X×_S X such that: (i) W is schematically dense in X×_S X, and the projections are open immersions as required by (♦); (ii) for every section a of X, the sets obtained by intersecting W with a×X×X and with its images under the other coordinate projections are schematically dense in X; and (iii) the law is associative wherever it is defined on W.",
+ "examples": [
+  "A group scheme G over S, with X = G and W = G×G×G, since the law is defined everywhere.",
+  "A split torus G_m over a field k, with X = G_m and the restricted multiplication defined on all of X×X.",
+  "A smooth affine algebraic group over a field, where every fixed section translates X onto itself and the domain of the law is all of X×X.",
+  "An open subgroup U of a group scheme G over S that is finitely presented, with W the preimage of U×U×U in G×G×G."
+ ],
+ "nonexamples": [
+  "A scheme with a law defined on a dense open of X×X whose domain misses the entire fibre over a fixed section a, so condition (ii) fails.",
+  "A scheme with a law defined only on the diagonal of X×X, which is not schematically dense in X×X.",
+  "A birational law on a variety that is defined on a dense open but whose domain fails to be finitely presented as a subscheme of X×X×X."
+ ],
+ "old_notion": "A total group law on X, which requires the operation to be defined everywhere on X×X and therefore excludes birational laws.",
+ "leak": []
+}

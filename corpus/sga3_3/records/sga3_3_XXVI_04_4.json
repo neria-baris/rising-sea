@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XXVI_04#4",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXVI~1",
+ "page": 309,
+ "term": "position osculatrice",
+ "move": "Name the position characterized by a parabolic intersection.",
+ "guiding_question": "When does combining two structures preserve their class?",
+ "situation": "Consider a reductive group G over a field and its subgroups that arise as stabilizers of nested flags of G-stable subspaces. In a vector space, stabilizers of nested flags can intersect in another flag stabilizer, and this clean behavior is what one hopes to capture for arbitrary pairs of such subgroups of G. The known results show that for two arbitrary flag-type subgroups the intersection need not retain flag-type structure, even when each factor has it. The model example makes the phenomenon concrete: two flags sharing a common refinement yield an intersection of the same type. The aim is to isolate a relative position of two such subgroups in which the intersection again has this structure, and to show that from the intersection one can recover each subgroup's flag data. Several equivalent tests on the pair are available, involving the intersection and the associated Levi-type subgroups, but it is not yet known which pairs satisfy them. What is missing is a notion P that singles out exactly those pairs for which the intersection keeps the flag-stabilizer structure, so that the recovery statements apply.",
+ "forbidden_terms": [
+  "osculating position",
+  "position osculatrice",
+  "osculating",
+  "osculatrice",
+  "parabolic",
+  "parabolic subgroup"
+ ],
+ "reference": "Two parabolic subgroups P and Q of G are in osculating position when they satisfy the equivalent conditions (i) through (v) of Proposition 4.4.1. One of these equivalent conditions is that the intersection P ∩ Q is itself a parabolic subgroup of G.",
+ "examples": [
+  "P = Q, a parabolic subgroup paired with itself, so the intersection is P.",
+  "Two parabolic subgroups of GL_3 that both contain the same upper-triangular Borel subgroup, so their intersection contains that Borel and is parabolic.",
+  "Two parabolic subgroups of GL_n that are stabilizers of flags sharing a common refinement, so their intersection is a flag stabilizer.",
+  "Two parabolic subgroups of SL_2 that are both the full group G, so the intersection is G."
+ ],
+ "nonexamples": [
+  "A parabolic subgroup P and its opposite P^- in GL_3, whose intersection is a Levi subgroup and not parabolic.",
+  "The two opposite Borel subgroups of SL_2, whose intersection is a maximal torus.",
+  "Two parabolic subgroups of GL_3 whose intersection is a torus, which is reductive but not parabolic."
+ ],
+ "old_notion": "",
+ "leak": []
+}

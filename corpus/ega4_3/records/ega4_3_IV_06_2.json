@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_06#2",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~2",
+ "page": 49,
+ "term": "préschémas essentiellement affines au-dessus de S (catégorie C)",
+ "move": "Allow arbitrary affine-like complexity over one finitely described model, using the factorization through that model to delineate a class.",
+ "guiding_question": "Can I represent complicated objects as simple relative constructions over finitely described models so that inverse-limit descriptions become actual objects?",
+ "situation": "Local class field theory and the reduction of abelian varieties produce pro-varieties: limits of algebraic systems indexed by a filtered set, together with morphisms between them as pro-objects. The model case is an affine proalgebraic group over a field, the spectrum of a filtered union of finitely generated Hopf algebras. One wants each such pro-variety to be an actual prescheme over a base S, and each morphism of pro-objects to be a morphism of preschemes, so that the classical geometry can be stated inside the category of preschemes. Some of these limits are affine, but others have a finite-type quotient that is not itself affine, such as an abelian variety. The problem is to find a notion P of preschemes over S that is closed under passage to limits, contains the affine relative spectra of arbitrary coordinate algebras, and still forces the structure to be controlled by a single sufficiently advanced finite model. Proving that the geometric category coincides with the category of pro-objects requires exactly this notion P, and no existing condition supplies it.",
+ "forbidden_terms": [
+  "essentially affine",
+  "essentiellement affine",
+  "essentiellement affines",
+  "préschémas essentiellement affines",
+  "finite presentation",
+  "factorization"
+ ],
+ "reference": "An S-prescheme X is essentially affine over S if its structural morphism factors as X → X0 → S, where X → X0 is affine and X0 → S is of finite presentation. The class C consists of the S-preschemes with this property.",
+ "examples": [
+  "Spec Z[x_1, x_2, ...] over Z: an affine S-prescheme, taken with X0 = S and the identity on S.",
+  "An abelian variety A over a field k: take X0 = A, so the map X → X0 is the identity and A → k is of finite type over a field.",
+  "The spectrum of a filtered union of finitely generated Hopf algebras over a field k: take X0 as a finite stage of the union, with the map to X0 affine.",
+  "The line with doubled origin over a field k: take X0 equal to X, which is of finite presentation over k."
+ ],
+ "nonexamples": [
+  "A disjoint union of countably many copies of the affine line over a field: it is not quasi-compact, but an affine morphism onto a quasi-compact X0 forces quasi-compactness.",
+  "A disjoint union of countably many copies of Spec k over a field k: the same quasi-compactness obstruction applies."
+ ],
+ "old_notion": "Preschemes of finite presentation over S, which exclude limits with infinitely generated coordinate algebras.",
+ "leak": []
+}

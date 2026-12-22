@@ -1,0 +1,34 @@
+{
+ "id": "sga3_1_II_03#1",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_II~1",
+ "page": 80,
+ "term": "représentation adjointe (relativement à M) de G, notée Ad",
+ "move": "Use a splitting to transfer conjugation to the kernel.",
+ "guiding_question": "When a structure splits over a quotient, how does that quotient act on the kernel?",
+ "situation": "Let G be a group functor over a base S, and let M be a fixed auxiliary datum on the base. The infinitesimal directions of G at the identity form a module, and the tangent group of G maps to G and contains a kernel of infinitesimal directions. For a matrix group, the model example is that an infinitesimal matrix X is moved by an element g of the group to gXg⁻¹, so the group visibly moves its own infinitesimal directions. The goal is to build, for an arbitrary group functor and for points over arbitrary extensions of S, a rule that lets each such point act on the module of infinitesimal directions, compatibly with composition and with base change. What is missing is a notion P that records how the group acts on the kernel of the tangent group, given that the tangent group is split over G by its zero section. Without P, one can describe the kernel but not how points of G move its elements. Establishing P would let one identify the derivative of the internal translation of a point with this action, and would make the action linear under a suitable smoothness hypothesis on the quotient.",
+ "forbidden_terms": [
+  "adjoint representation",
+  "adjoint action",
+  "représentation adjointe",
+  "adjoint",
+  "Ad",
+  "Lie algebra",
+  "Lie"
+ ],
+ "reference": "For a group functor G over S, the adjoint representation of G relative to M assigns to each x in G(S′) the S′-linear map Ad(x) on Lie(G/S, M)(S′) given by Ad(x)X = i⁻¹(s(x) i(X) s(x)⁻¹), where T_{G/S}(M) is viewed as a semidirect product with zero section s and kernel inclusion i. Equivalently, Ad(x) is the unique map making the conjugation by s(x) on T_{G/S}(M) restrict to the kernel.",
+ "examples": [
+  "GL_n over a field, with X in gl_n acted on by Ad(g)X = gXg⁻¹.",
+  "SL_2 over a field, acting on its Lie algebra sl_2 by conjugation.",
+  "A split torus G_m^r, where the action on its Lie algebra is trivial because the group is commutative.",
+  "A group functor G over S with M = S, where Ad(x) is the identity for every x in G(S′) if G is commutative."
+ ],
+ "nonexamples": [
+  "The scalar action X ↦ χ(x)X by a nontrivial character χ of G, which is linear but does not come from the group structure on the tangent group.",
+  "The map X ↦ x^T X x^{-T} on matrices, which uses transpose rather than inversion and does not define a group action.",
+  "The left-translation action of G on itself, which does not preserve infinitesimal directions at the identity."
+ ],
+ "old_notion": "The bare module Lie(G/S, M) with no action of G, which records the infinitesimal directions but not how points of G move them.",
+ "leak": []
+}

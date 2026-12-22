@@ -1,0 +1,33 @@
+{
+ "id": "sga3_3_XIX_01#1",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XIX",
+ "page": 6,
+ "term": "radical rad(G)",
+ "move": "Extract the largest invariant subobject of a specified solvable kind.",
+ "guiding_question": "Which maximal invariant part carries the solvable structure?",
+ "situation": "Let k be an algebraically closed field and G a connected smooth affine k-group. For G = GL_n, the centre is a scalar torus that sits inside G canonically, and quotienting by it leaves a group with nothing further to split off. For a general G, one wants a canonical closed subgroup that absorbs the part of G that can be quotiented away, so that the quotient carries the remaining structure. Attempts that pick an arbitrary subgroup with this property fail: the choice depends on auxiliary data, different choices give different subgroups, and the construction is not well defined. One would like a notion P that selects a unique subgroup of G, singled out by a maximality condition compatible with the group's own conjugation action and independent of choices. Several natural candidates agree in the examples computed so far, but no general argument shows that they coincide. What is missing is a precise statement of P that makes the subgroup canonical and lets one prove that the quotient by it has no remaining structure of that kind.",
+ "forbidden_terms": [
+  "radical",
+  "rad(G)",
+  "le radical",
+  "rad",
+  "solvable normal",
+  "Borel intersection"
+ ],
+ "reference": "For a connected smooth affine k-group G, rad(G) is the largest closed connected solvable normal subgroup of G, and every connected solvable normal subgroup of G is contained in it. It is smooth and equals the reduced neutral component of the intersection of all Borel subgroups of G.",
+ "examples": [
+  "GL_n over k: the scalar torus G_m, whose quotient PGL_n is semisimple.",
+  "A split torus T: the group T itself.",
+  "The upper unitriangular group U_n: the group U_n itself.",
+  "A Borel subgroup B of GL_n: the group B itself."
+ ],
+ "nonexamples": [
+  "SL_2: its subgroup of this type is trivial, since SL_2 is semisimple and not solvable.",
+  "The upper triangular Borel subgroup B of SL_2: connected and solvable, but not normal in SL_2, so it is not the largest such subgroup.",
+  "PGL_2: connected and semisimple, so its subgroup of this type is trivial, not PGL_2 itself."
+ ],
+ "old_notion": "A maximal connected solvable subgroup of G, which is generally not normal and is not canonical.",
+ "leak": []
+}

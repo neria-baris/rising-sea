@@ -1,0 +1,32 @@
+{
+ "id": "sga3_1_V_35#10",
+ "work": "sga3_1",
+ "author": "grothendieck",
+ "group": "sga3_1_V~7",
+ "page": 540,
+ "term": "morphisme topologiquement plat",
+ "move": "Define a useful map class through equivalent local and categorical criteria.",
+ "guiding_question": "Which equivalent tests identify maps on which descent works?",
+ "situation": "We study formal varieties over a field k and their morphisms, which are formal analogues of morphisms of schemes. Descent of formal varieties along a surjective map would hold if that map were an effective epimorphism, yet arbitrary epimorphisms need not be effective, so the descent problem remains open in general. Over a complete noetherian local ring, a pseudocompact module that is flat in the ordinary sense behaves well under completed tensor products, and such modules admit a clean local description as completed direct sums of copies of the base. The question is whether this behaviour can be packaged into a notion P for morphisms of formal varieties, meaning a property of a morphism that is checkable on coordinate rings. The goal is to identify a notion P such that a morphism satisfying P and surjective is an effective epimorphism, so that formal varieties can be descended along it. Several candidate criteria are available, including exactness of a completed tensor functor and a local description of the coordinate rings as modules, but which of these tests are equivalent and which one suffices for descent is unresolved. Identify the notion P.",
+ "forbidden_terms": [
+  "topologically flat",
+  "topological flatness",
+  "topologiquement plat",
+  "topologically free",
+  "topologiquement libre",
+  "topologically flat morphism"
+ ],
+ "reference": "A morphism f: X → Y of k-formal varieties is topologically flat if, for every affine formal open Spf A ⊂ X lying over Spf B ⊂ Y, the completed tensor product with A over B is exact on pseudocompact B-modules. Equivalently, the local components of A over B are topologically free pseudocompact B-modules.",
+ "examples": [
+  "The identity morphism of any k-formal variety.",
+  "Spf k[[t]] → Spf k, since over a field every pseudocompact module is topologically free.",
+  "Spf Z_p[[x]] → Spf Z_p, where Z_p[[x]] is a completed free module over Z_p.",
+  "Spf Z_p⟨x⟩ → Spf Z_p, the Tate algebra, whose completed direct sum description over Z_p gives topological freeness."
+ ],
+ "nonexamples": [
+  "The closed immersion Spf k → Spf k[[t]], since k is not flat over k[[t]].",
+  "Spf Z_p[[x]]/(px) → Spf Z_p, since the coordinate ring has p-torsion and so fails exactness of completed tensor products."
+ ],
+ "old_notion": "Ordinary flatness of the coordinate rings, which uses plain tensor products and does not match completed tensor products on pseudocompact modules.",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ega4_3_IV_13#3",
+ "work": "ega4_3",
+ "author": "grothendieck",
+ "group": "ega4_3_IV~3",
+ "page": 100,
+ "term": "anneau de Jacobson",
+ "move": "Translate a spatial reconstruction property into the exact condition on coordinates.",
+ "guiding_question": "Which property in an established algebraic dictionary exactly expresses my new geometric condition?",
+ "situation": "We study commutative rings through their prime spectra, equipped with the Zariski topology, and want to run closed-point arguments on schemes built from them. For finite-type algebras over a field, the closed points of the spectrum are well understood, and closed subsets can be tested against the closed points they contain. This gives a model example in which closed-point proofs work cleanly. The goal is a notion P that captures this behaviour for arbitrary rings, so that the same proofs can be carried out in the general scheme setting without finite-type hypotheses. The difficulty is that the existing topological language about closed points does not transfer directly, so the closed-point condition must be restated in a form that refers to the spectrum itself. We also need to check that the restated notion agrees with the known cases, including an arithmetic analogue of the field case. What is missing is a formulation of a notion P that is spatial in nature, can be verified algebraically, and is stable under localization and under passage to finite-type algebras.",
+ "forbidden_terms": [
+  "anneau de Jacobson",
+  "Jacobson ring",
+  "préschéma de Jacobson",
+  "Jacobson prescheme",
+  "Jacobson",
+  "Nullstellensatz"
+ ],
+ "reference": "A commutative ring A is called a Jacobson ring if Spec(A) is a Jacobson prescheme, meaning its underlying space is a Jacobson space: every locally closed subset of Spec(A) has its closed points dense in it. Equivalently, every prime ideal of A is the intersection of the maximal ideals containing it.",
+ "examples": [
+  "Any field k, where the only prime ideal is (0), which is maximal.",
+  "The ring Z of integers, where every nonzero prime is maximal and (0) is the intersection of all of them.",
+  "The polynomial ring k[x] over a field k, a finite-type algebra over a field.",
+  "The polynomial ring Z[x], a finite-type algebra over Z."
+ ],
+ "nonexamples": [
+  "The localization Z_(p) at a prime p, which is local with a unique maximal ideal pZ_(p), so the zero ideal is not an intersection of maximal ideals.",
+  "The formal power series ring k[[t]] over a field k, whose zero ideal is prime but lies in no maximal ideal other than (t), so it is not their intersection."
+ ],
+ "old_notion": "",
+ "leak": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "sga3_3_XXII_01#10",
+ "work": "sga3_3",
+ "author": "grothendieck",
+ "group": "sga3_3_XXII~1",
+ "page": 117,
+ "term": "type d’un groupe réductif sur un corps algébriquement clos",
+ "move": "Pass from the chosen datum to its isomorphism class.",
+ "guiding_question": "Which part of a description is independent of the choices used to obtain it?",
+ "situation": "Let k be an algebraically closed field and let G be a connected reductive group over k. Such groups are controlled by finite combinatorial data attached to a maximal torus T, and a concrete model is SL_n: its maximal torus, character lattice, and roots of the form e_i minus e_j together determine the group up to isomorphism. The aim is to attach to every such G a single invariant that records its essential shape and is unchanged by the arbitrary choices needed to write this data down. Those choices are a maximal torus, a Borel subgroup containing it, and the coordinates identifying the character lattice with Z^n. Such an invariant would let one compare groups without reference to a presentation, and it would partition families of groups into classes that vary well over a base. What is missing is a notion P: a property of the combinatorial data that depends only on G, survives every change of choices, and is strong enough to separate groups that differ in their structure, such as SL_n from PGL_n.",
+ "forbidden_terms": [
+  "type",
+  "root datum",
+  "donnée radicielle",
+  "type de G",
+  "classe de type"
+ ],
+ "reference": "For a reductive group G over an algebraically closed field k, the type of G is the isomorphism class of the root datum (X(T), Φ, X^∨(T), Φ^∨) computed from any maximal torus T of G and any Borel subgroup containing T; this class does not depend on those choices. For a torus, the type is the trivial root datum (X(T), X^*(T), ∅, ∅).",
+ "examples": [
+  "SL_n (n ≥ 2): root system A_{n-1} with character lattice the weight lattice, so the datum is simply connected.",
+  "PGL_n (n ≥ 2): root system A_{n-1} with character lattice the root lattice, so the datum is adjoint.",
+  "GL_n (n ≥ 2): root system A_{n-1} with character lattice Z^n, which is neither simply connected nor adjoint.",
+  "G_m: a torus, whose type is the trivial root datum (Z, Z, ∅, ∅)."
+ ],
+ "nonexamples": [
+  "G_a, the additive group of the field: unipotent and not reductive, so it has no root datum.",
+  "A Borel subgroup B of SL_2: solvable and not reductive, so its unipotent radical obstructs any root datum.",
+  "G_a^2, a vector group of dimension two: commutative and unipotent, with no nontrivial roots and not reductive."
+ ],
+ "old_notion": "The root datum read off from one fixed maximal torus and Borel subgroup, before the quotient by the choice of those data.",
+ "leak": []
+}

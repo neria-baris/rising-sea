@@ -1,0 +1,32 @@
+{
+ "id": "ega4_4_IV_17#2",
+ "work": "ega4_4",
+ "author": "grothendieck",
+ "group": "ega4_4_IV~4",
+ "page": 135,
+ "term": "algèbre strictement essentiellement étale",
+ "move": "Restrict to the extensions that are invisible to the target class of objects, by requiring that they not change the pointwise invariant.",
+ "guiding_question": "Which enlargements of my object can every good object already not tell apart from the original, and do they form a directed system with unique comparison maps?",
+ "situation": "Let A be a local ring. We study local A-algebras obtained from A by a finitely presented polynomial construction followed by localization. A typical example: adjoin to Z_(p) a root of a polynomial that has a simple root modulo p, then localize at the prime lying over p. Over the complex numbers, every neighbourhood of a closed point is of this form. The goal is to isolate the extensions of A that no henselian local ring can distinguish from A itself, and to use them to index the construction of the henselization of A. The difficulty is that the general class of such extensions may enlarge the residue field. Then two of them can admit several maps between them, or several maps into a henselian ring, so they do not form a system with a canonical limit that keeps the residue field fixed. What is missing is a notion P among these extensions, one that selects exactly the enlargements harmless for comparison: it should give at most one map between any two members and make any two members dominated by a third. Without P, the henselization cannot be defined canonically as a colimit over this class.",
+ "forbidden_terms": [
+  "strictly essentially étale",
+  "strictement essentiellement étale",
+  "essentially étale",
+  "essentiellement étale",
+  "étale",
+  "strictly étale"
+ ],
+ "reference": "A local A-algebra A' is strictly essentially étale if A' is essentially étale over A, meaning it is a localization of a finitely presented étale A-algebra, and the induced map on residue fields k(A) → k(A') is an isomorphism. Equivalently, A is henselian if and only if every strictly essentially étale A-algebra is A-isomorphic to A.",
+ "examples": [
+  "A = Z_(p) → Z_(p)[x]/(f), localized at the prime over p, where f has a simple root in F_p, so the residue field stays F_p.",
+  "A = Q → Q, the identity map, which is trivially essentially étale with the same residue field.",
+  "A = k[t]_(t) → k[t]_(t), the identity, or a localization of A at a prime with the same residue field, such as A → A_p for a prime p with A_p residue field unchanged."
+ ],
+ "nonexamples": [
+  "A = Q → Q(√2): essentially étale and local, but the residue field grows from Q to Q(√2).",
+  "A = Z_(p) → Z_(p)[ζ], localized at a prime above p with residue field enlarged to a finite extension of F_p.",
+  "A = Z_(p) → Z_(p)[√p] localized at its maximal ideal: local and finite but ramified, so not essentially étale."
+ ],
+ "old_notion": "Essentially étale local A-algebra, with no condition on the residue field.",
+ "leak": []
+}
