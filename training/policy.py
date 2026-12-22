@@ -11,6 +11,7 @@ import random
 import re
 import sys
 import tempfile
+import time
 import zlib
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -166,14 +167,26 @@ def make_verifier(dry_run: bool):
     return Verifier(config=schema.CONFIG, judges=None)
 
 
+RETRY_WAITS = [30, 120, 600] + [1200] * 16  # seconds; about 5.5 hours, enough for a Claude usage limit to reset
+
+
 def score(verifier, record, proposal) -> "schema.Verdict":
-    """Verify one proposal; unparsed ones get reward 0 without calling the verifier, errors count as a failure."""
+    """Verify one proposal. Unparsed ones get reward 0 without calling the verifier, and so do ones the judge's safety
+    filter refuses. Any other error is an outage: wait and retry, then raise, so it never becomes a false reward 0."""
     if not proposal.parse_ok:
         return schema.Verdict(record.id, proposal.sample_idx, 0.0, False, {"error": "unparsed"})
-    try:
-        return verifier.verify(record, proposal)
-    except Exception as e:  # a verifier outage must not kill a long run
-        return schema.Verdict(record.id, proposal.sample_idx, 0.0, False, {"error": "%s: %s" % (type(e).__name__, str(e)[:200])})
+    for wait in RETRY_WAITS + [None]:
+        try:
+            return verifier.verify(record, proposal)
+        except Exception as e:
+            err = "%s: %s" % (type(e).__name__, str(e)[-300:])
+            if "safeguards flagged" in str(e) or "can't help with this" in str(e):
+                print("verifier refused %s: %s" % (record.id, err), flush=True)
+                return schema.Verdict(record.id, proposal.sample_idx, 0.0, False, {"error": err})
+            if wait is None:
+                raise
+            print("verifier error, retry in %d s: %s" % (wait, err), flush=True)
+            time.sleep(wait)
 
 
 def score_all(verifier, pairs, workers: int = 4) -> List["schema.Verdict"]:

@@ -46,10 +46,12 @@
 
 ## Imported by
 
-- [scripts/poc_data.sh](scripts/poc_data.sh.md) (line 9, invoke)
-- [scripts/poc_data.sh](scripts/poc_data.sh.md) (line 10, invoke)
-- [scripts/poc_data.sh](scripts/poc_data.sh.md) (line 11, invoke)
-- [scripts/poc_data.sh](scripts/poc_data.sh.md) (line 12, invoke)
+- [scripts/survey_works.sh](scripts/survey_works.sh.md) (line 9, invoke)
+- [scripts/survey_works.sh](scripts/survey_works.sh.md) (line 10, invoke)
+- [scripts/survey_works.sh](scripts/survey_works.sh.md) (line 11, invoke)
+- [scripts/survey_works.sh](scripts/survey_works.sh.md) (line 12, invoke)
+- [training/arxiv_set.py](training/arxiv_set.py.md) (line 196, import)
+- [training/build.py](training/build.py.md) (line 22, import)
 
 ## Top-level constants
 

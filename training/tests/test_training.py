@@ -5,6 +5,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path[:0] = [str(ROOT / "training"), str(ROOT)]
@@ -68,6 +69,23 @@ class Math(unittest.TestCase):
         best = P.select_best(items)
         self.assertEqual(best[1].sample_idx, 2)             # highest passing, parsed
         self.assertIsNone(P.select_best([(prop(0), verdict(0, 0.2, False))]))
+
+
+class Outage(unittest.TestCase):
+    def test_retry_refusal_and_raise(self):
+        class V:
+            def __init__(self, *errors):
+                self.errors = list(errors)
+            def verify(self, r, p):
+                if self.errors:
+                    raise RuntimeError(self.errors.pop(0))
+                return schema.Verdict(r.id, p.sample_idx, 0.9, True)
+        with mock.patch.object(P, "RETRY_WAITS", [0, 0]):
+            self.assertEqual(P.score(V("usage limit", "usage limit"), rec(), prop(0)).reward, 0.9)
+            for refusal in ("safeguards flagged this message", "Haiku can't help with this."):
+                self.assertIn("error", P.score(V(refusal), rec(), prop(0)).stages)
+            with self.assertRaises(RuntimeError):
+                P.score(V("down", "down", "down"), rec(), prop(0))
 
 
 class GrpoStep(unittest.TestCase):

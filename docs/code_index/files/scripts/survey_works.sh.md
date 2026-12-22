@@ -1,6 +1,6 @@
-# `scripts/poc_data.sh`
+# `scripts/survey_works.sh`
 
-- Source: [scripts/poc_data.sh](../../../../scripts/poc_data.sh)
+- Source: [scripts/survey_works.sh](../../../../scripts/survey_works.sh)
 - Kind: shell
 - Lines: 15
 - Purpose: Data stage: survey stages up to moves (no critic), P works at a time.

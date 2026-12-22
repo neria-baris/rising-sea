@@ -19,12 +19,63 @@ Edge counts are file-to-file edges between different subpackages.
 ### `harness/lean_gate.py`
 - -> none
 - <- harness/harness.py
-### `scripts/poc_data.sh`
+### `scripts/env.sh`
+- -> none
+- <- scripts/train_all.sh
+### `scripts/survey_works.sh`
 - -> survey.py
+- <- none
+### `scripts/train_all.sh`
+- -> scripts/env.sh, training/evaluate.py, training/train_grpo.py, training/train_sft.py
 - <- none
 ### `survey.py`
 - -> harness/harness.py
-- <- scripts/poc_data.sh
+- <- scripts/survey_works.sh, training/arxiv_set.py, training/build.py
+### `training/arxiv_set.py`
+- -> survey.py, training/build.py
+- <- training/tests/test_arxiv_set.py
+### `training/build.py`
+- -> survey.py
+- <- training/arxiv_set.py, training/tests/test_build.py, training/verifier/verifier.py
+### `training/evaluate.py`
+- -> training/policy.py, training/schema.py
+- <- scripts/train_all.sh, training/tests/test_training.py
+### `training/policy.py`
+- -> training/schema.py, training/verifier/__init__.py
+- <- training/evaluate.py, training/tests/test_training.py, training/train_grpo.py, training/train_sft.py
+### `training/schema.py`
+- -> none
+- <- training/evaluate.py, training/policy.py, training/tests/test_training.py, training/tests/test_verifier.py, training/train_grpo.py, training/train_sft.py, training/verifier/backends.py, training/verifier/calibrate.py, training/verifier/verifier.py
+### `training/tests/test_arxiv_set.py`
+- -> training/arxiv_set.py
+- <- none
+### `training/tests/test_build.py`
+- -> training/build.py
+- <- none
+### `training/tests/test_training.py`
+- -> training/evaluate.py, training/policy.py, training/schema.py, training/train_grpo.py, training/train_sft.py
+- <- none
+### `training/tests/test_verifier.py`
+- -> training/schema.py, training/verifier/__init__.py, training/verifier/backends.py, training/verifier/calibrate.py
+- <- none
+### `training/train_grpo.py`
+- -> training/policy.py, training/schema.py
+- <- scripts/train_all.sh, training/tests/test_training.py
+### `training/train_sft.py`
+- -> training/policy.py, training/schema.py
+- <- scripts/train_all.sh, training/tests/test_training.py
+### `training/verifier/__init__.py`
+- -> training/verifier/verifier.py
+- <- training/policy.py, training/tests/test_verifier.py
+### `training/verifier/backends.py`
+- -> training/schema.py
+- <- training/tests/test_verifier.py, training/verifier/verifier.py
+### `training/verifier/calibrate.py`
+- -> training/schema.py, training/verifier/verifier.py
+- <- training/tests/test_verifier.py
+### `training/verifier/verifier.py`
+- -> training/build.py, training/schema.py, training/verifier/backends.py
+- <- training/verifier/__init__.py, training/verifier/calibrate.py
 
 ## (c) Dependency trees per entry-point group
 
@@ -46,13 +97,122 @@ harness/harness.py
 harness/lean_gate.py (see above)
 ```
 
-### scripts (top level)
+### other: training
 
 ```text
-scripts/poc_data.sh
+training/arxiv_set.py
     survey.py
         harness/harness.py
             harness/lean_gate.py
+    training/build.py
+        survey.py (see above)
+training/build.py (see above)
+training/evaluate.py
+    training/policy.py
+        training/schema.py
+        training/verifier/__init__.py
+            training/verifier/verifier.py
+                training/build.py (see above)
+                training/schema.py (see above)
+                training/verifier/backends.py
+                    training/schema.py (see above)
+    training/schema.py (see above)
+training/policy.py (see above)
+training/schema.py (see above)
+training/train_grpo.py
+    training/policy.py (see above)
+    training/schema.py (see above)
+training/train_sft.py
+    training/policy.py (see above)
+    training/schema.py (see above)
+```
+
+### other: training/tests
+
+```text
+training/tests/test_arxiv_set.py
+    training/arxiv_set.py
+        survey.py
+            harness/harness.py
+                harness/lean_gate.py
+        training/build.py
+            survey.py (see above)
+training/tests/test_build.py
+    training/build.py (see above)
+training/tests/test_training.py
+    training/evaluate.py
+        training/policy.py
+            training/schema.py
+            training/verifier/__init__.py
+                training/verifier/verifier.py
+                    training/build.py (see above)
+                    training/schema.py (see above)
+                    training/verifier/backends.py
+                        training/schema.py (see above)
+        training/schema.py (see above)
+    training/policy.py (see above)
+    training/schema.py (see above)
+    training/train_grpo.py
+        training/policy.py (see above)
+        training/schema.py (see above)
+    training/train_sft.py
+        training/policy.py (see above)
+        training/schema.py (see above)
+training/tests/test_verifier.py
+    training/schema.py (see above)
+    training/verifier/__init__.py (see above)
+    training/verifier/backends.py (see above)
+    training/verifier/calibrate.py
+        training/schema.py (see above)
+        training/verifier/verifier.py (see above)
+```
+
+### other: training/verifier
+
+```text
+training/verifier/__init__.py
+    training/verifier/verifier.py
+        training/build.py
+            survey.py
+                harness/harness.py
+                    harness/lean_gate.py
+        training/schema.py
+        training/verifier/backends.py
+            training/schema.py (see above)
+training/verifier/backends.py (see above)
+training/verifier/calibrate.py
+    training/schema.py (see above)
+    training/verifier/verifier.py (see above)
+training/verifier/verifier.py (see above)
+```
+
+### scripts (top level)
+
+```text
+scripts/env.sh
+scripts/survey_works.sh
+    survey.py
+        harness/harness.py
+            harness/lean_gate.py
+scripts/train_all.sh
+    scripts/env.sh (see above)
+    training/evaluate.py
+        training/policy.py
+            training/schema.py
+            training/verifier/__init__.py
+                training/verifier/verifier.py
+                    training/build.py
+                        survey.py (see above)
+                    training/schema.py (see above)
+                    training/verifier/backends.py
+                        training/schema.py (see above)
+        training/schema.py (see above)
+    training/train_grpo.py
+        training/policy.py (see above)
+        training/schema.py (see above)
+    training/train_sft.py
+        training/policy.py (see above)
+        training/schema.py (see above)
 ```
 
 ## (d) Import cycles (strongly connected components)

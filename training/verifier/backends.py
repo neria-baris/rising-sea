@@ -113,8 +113,8 @@ class ClaudeJudge(_Base):
                   timeout=self.timeout)
         self._add(out.get("cost_usd_estimate"))
         if out.get("exit") != 0:
-            raise JudgeError("claude worker failed: exit=%s subtype=%s %s" % (out.get("exit"), out.get("subtype"),
-                                                                              out.get("stderr_tail", "")[-200:]))
+            raise JudgeError("claude worker failed: exit=%s subtype=%s %s %s" % (
+                out.get("exit"), out.get("subtype"), out.get("stderr_tail", "")[-200:], str(out.get("result"))[:200]))
         return out.get("result", "")
 
     def decide(self, question, options):
